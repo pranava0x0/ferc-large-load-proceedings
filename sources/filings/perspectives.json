@@ -1952,5 +1952,122 @@
     "quote": "the inclusion in LARS of pairs of generation and load that do not reduce the need for Network Upgrades (e.g., those not electrically proximate) risks crowding out those pairs that do create greater efficiencies",
     "quote_page": 7,
     "target": "LARS"
+  },
+  {
+    "slugs": [
+      "answer-er27-25-miso"
+    ],
+    "theme": "Generator access",
+    "title": "Clean power trade groups say LARS is a generator interconnection process and must meet open access",
+    "speaker": "American Clean Power Association and Southern Renewable Energy Association",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Answering MISO’s November 9 answer, the two trade groups said LARS awards interconnection service, so calling it load-driven does not excuse it from open access rules. They named three gates a generator must pass: a contract with the load before applying, the transmission owner’s agreement to the point of interconnection, and an application only the load-serving entity can file. They again asked FERC to reject LARS.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5183",
+    "locator": "PDF pp. 3–7, 13",
+    "stance": "asks FERC to reject",
+    "quote": "LARS conditions access on the consent of entities that have the incentive to favor their own or affiliated generation",
+    "quote_page": 7,
+    "target": "LARS"
+  },
+  {
+    "slugs": [
+      "answer-er27-25-miso"
+    ],
+    "theme": "Customer costs",
+    "title": "Advocates file expert testimony that LARS moves generator costs to load",
+    "speaker": "Clean Energy Advocates",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The advocates and two Michigan community groups replied to MISO’s answer with testimony from Houtan Moaveni of Grid Strategies. He said an upgrade needed by both the load and its paired generator is charged as a load project even where the generator would pay a share under current rules. The reply also noted that LARS asks to take effect December 2, 2026, about ten weeks before the February 14, 2027 date MISO requested for the cost-recovery agreements. They asked FERC to reject LARS or issue a deficiency letter.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-5114",
+    "locator": "PDF pp. 1–4, 18–19; testimony pp. 26–31",
+    "stance": "asks FERC to reject",
+    "quote": "The Commission is being asked to approve LARS while the terms said to protect other customers remain proposed",
+    "quote_page": 19,
+    "target": "LARS"
+  },
+  {
+    "slugs": [
+      "rec-20261118-5238",
+      "rec-20261119-5278",
+      "rec-20261124-5183"
+    ],
+    "theme": "Generator access",
+    "title": "MISO says LARS serves pairs already matched and is not a matchmaking process",
+    "speaker": "Midcontinent Independent System Operator",
+    "kind": "party",
+    "relation": "direct",
+    "text": "In a second answer, MISO said LARS studies a load and a generator that have already contracted with each other, so the transmission customer files the application and the point of interconnection is fixed beforehand. It said the transmission owner is obliged to agree on a point before the application and gains no new power to move it. MISO added that LARS has no cap on entries, so it needs no reserved places for independent producers, and that it need not wait for the cost-recovery agreements.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-5212",
+    "locator": "PDF pp. 4–9"
+  },
+  {
+    "slugs": [
+      "filing-er27-527-miso-grits"
+    ],
+    "theme": "Review timetable",
+    "title": "Power suppliers back MISO’s request for comments by January 15",
+    "speaker": "Electric Power Supply Association",
+    "kind": "party",
+    "relation": "direct",
+    "text": "EPSA supported MISO’s motion to move the comment date on its own flexible service filing from December 7, 2026 to January 15, 2027, and asked FERC to rule by November 30. It said the extra time would produce a fuller record and still fit the 120-day effective date MISO requested.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5245",
+    "locator": "PDF pp. 1–2",
+    "stance": "procedural",
+    "quote": "EPSA respectfully requests that the Commission grant MISO’s motion to extend the comment period in this proceeding so that comments would be due on January 15, 2027",
+    "quote_page": 2,
+    "target": "MISO’s motion for more time"
+  },
+  {
+    "slugs": [
+      "rec-20261119-5243"
+    ],
+    "theme": "Review timetable",
+    "title": "A flexible-load developer asks for more time on SPP’s price-adaptive service",
+    "speaker": "Antora Energy",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Antora, which builds thermal storage that charges on low-cost power, supported the Clean Energy Advocates’ motion to move comments on Price Adaptive Load Service from December 10, 2026 to January 15, 2027. Failing that, it asked for at least December 17. It said the 21-day period spans Thanksgiving and overlaps comment periods in other regions, and that more time need not delay FERC action by February 17, 2027.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-5179",
+    "locator": "PDF pp. 1–3",
+    "stance": "procedural",
+    "quote": "the extension should not impact the Commission’s ability to act by SPP’s requested February 17, 2027",
+    "quote_page": 3,
+    "target": "the motion to extend comments on SPP’s Price Adaptive Load Service"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5343"
+    ],
+    "theme": "Who pays",
+    "title": "A consultant asks FERC to trace who pays when a California project shrinks",
+    "speaker": "Svolgere Group",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Svolgere Group supported CAISO’s plan for earlier, curtailable connections in principle. It asked FERC to review CAISO’s service rules together with the security terms in the three utilities’ separate filings, and to state what a customer owes after cancelling or reducing a project. It also asked for aggregate reporting on waits for interim service and on how often those customers are curtailed.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261123-5061",
+    "locator": "PDF pp. 1–2",
+    "stance": "supports with changes",
+    "quote": "The Commission should condition approval on an explanation of cost responsibility and proportionate reporting on performance",
+    "quote_page": 2,
+    "target": "CAISO’s large-load tariff amendment"
+  },
+  {
+    "slugs": [
+      "compliance-er26-1479-pjm"
+    ],
+    "theme": "Co-location",
+    "title": "Constellation opposes PJM withdrawing its interim co-location terms",
+    "speaker": "Constellation Energy Generation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJM moved on November 16 to withdraw its August compliance filing in favor of the new large-load filing. Constellation opposed. It argued the withdrawal rule covers only voluntary rate filings FERC has not acted on, and that the August terms should stay on file until FERC rules on the new proposal, for which PJM requested a March 16, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5244",
+    "locator": "PDF pp. 1–4",
+    "stance": "opposes",
+    "quote": "Denying PJM’s motion to withdraw avoids that risk by preserving the fully briefed Interim NITS terms as a backstop",
+    "quote_page": 3,
+    "target": "PJM’s motion to withdraw"
   }
 ]
