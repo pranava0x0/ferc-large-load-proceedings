@@ -847,3 +847,13 @@ Format: date · area · description · root cause (code/test/data/source) · sta
   protest as "mixed" (it asks FERC to reject or accept and suspend) and the consumer advocates' protest as
   "against" (it protests specific provisions, not the whole filing). A read stance now sets the side, and
   `build-record-data` stops when tenets.json disagrees with one. Status: Fixed.
+- **2026-11-28 · Reading queue · extension motions counted as replies** (code). `PROCEDURE` in
+  `tools/curation-queue.mjs` ended its match at the first period, so "Motion of … et al. for Extension of Time"
+  and "… Operator Inc. for Extension …" were queued as positions to read. Fixed with an abbreviation allowance and
+  four regression titles. Status: Fixed.
+- **2026-11-28 · Filing matrix · NYISO row still said comments were due Dec 7** (data). The Nov 18 errata notice
+  moved ER27-517 to Dec 14 and the timeline said so; the matrix gist did not. CAISO's row likewise gave Dec 7 for a
+  filing whose live docket (ER27-532) carries Dec 16. Both corrected. Status: Fixed.
+- **2026-11-28 · EL26-68 · SPP's Nov 20 response is not public** (source). Cited in a Nov 24 motion as served on
+  the parties; absent from the sheet on Nov 28. Status: Open, recheck next sweep.
+
