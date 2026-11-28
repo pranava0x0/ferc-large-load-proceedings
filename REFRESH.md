@@ -21,7 +21,11 @@ Driven by real dates, not a calendar interval:
 | ~~2026-11-09~~ | PJM filed registry compliance in ER26-3515-002 (20261109-5217); Ohio sought rehearing in -001 (20261109-5209). PJM separately recoded its Oct 29 backstop proposal as a §205 filing in ER27-454-000 (20261109-5216). |
 | ~~2026-11-12~~ | ~~NEPOOL vote on ISO-NE's large-load filing~~. ISO-NE filed Nov 13 in a NEW docket, **ER27-484-000** (20261113-5007, read): NEPOOL supported everything except the Large Load Cost Recovery Agreement. Nothing was added to the EL26-72 sheet itself. |
 | ~~2026-11-18~~ | ~~PJM Members Committee vote on the governance package~~. Met; no voting result posted as of Nov 21 (guessed `mc-voting-results` URLs 302; do not guess, read the MC page in a browser). |
-| 2026-12-04 | ER27-484 comments due 5 pm ET (combined notice 20261113-3088, read). ISO-NE asked for Dec 7 and EPSA supports it; FERC has not ruled. |
+| ~~2026-11-28 sweep~~ | 65 sheets, 124 new accessions, 21 read. FERC granted Dec 16 on SCE/PG&E/SDG&E (20261125-3002). Pending motions: ER27-484 to Jan 14 (20261124-5062), ER27-527 to Jan 15 (MISO's own, 20261124-5163), SPP's three to Jan 15 (NRDC et al.) or Dec 21 (DCC, 20261125-5153), EL26-68 answers to Jan 15, and the earlier ER27-526 request. |
+| 2026-11-30 | Comments due in ER27-454 and ER26-3515-002. Rulings asked for by this date on the ER27-484 and ER27-527 extension motions. |
+| 2026-12-01 to 12-04 | FERC action due on MISO's LARS (ER27-25, Dec 2 effective date asked). Rulings asked for on the SPP extension motions (Dec 1 DCC, Dec 4 NRDC). |
+| 2026-12-04 | ER27-484 comments due 5 pm ET (combined notice 20261113-3088, read). ISO-NE asked for Dec 7 and EPSA supports it; three public interest groups asked for Jan 14. FERC has not ruled. |
+| 2026-12-09 to 12-15 | PJM base capacity auction for 2029/30. Eight consumer advocate offices asked the Board on Nov 18 to postpone it; look for the Board's reply and any FERC filing. |
 | 2026-12-21 | EL27-11 (Exelon complaint): PJM's answer, comments and interventions (notice 20261113-3006, read). |
 | 2026-11-30 | ER26-3515-002 and ER27-454-000 comments due 5 pm ET (Nov 10 notice, 20261110-3030). ER27-330 comments and interventions due 5 pm ET (FERC's Nov 2 combined notice, 20261102-3050, read; also covers the -001 errata). Also watch for answers to the ER26-3380-001 rehearing requests and a FERC rehearing notice. |
 | 2027-01-11 | EL26-108 backstop paper-hearing initial briefs (reply briefs Jan 26), per FERC's Oct 23 notice. |
@@ -483,3 +487,13 @@ The stance becomes the reply's side on the Filings row and leads its docket's di
 - **`timeout` is not on macOS.** A sweep wrapped in it exited instantly and left the previous run's checkpoint directory looking fresh; check file mtimes before trusting a sheets directory.
 - **The eLibrary full-text box ORs words.** "large load" returned 361 rows and a quoted OR query 802; the applicant search plus the docket sweep is the reliable route.
 
+### 2026-11-28
+- **Playwright without an install.** The sweep ran with `NODE_PATH` pointed at another project's pnpm store (`…/node_modules/.pnpm/playwright@1.58.2/node_modules`) and the system Chrome. No `npm install` here.
+- **Run the Python ingest tools under `-I` with a wrapper.** `python3 -I` drops the user site, so `fitz` will not import. A five-line wrapper that appends `site.getusersitepackages()` and `runpy`s the tool keeps downloaded PDFs away from the import path.
+- **A docket description is not the document.** eLibrary calls four Nov 16 rows on EL26-71 a "Response to the Show Cause Order". Two are one-page pointers to the owner's ER docket, and Startrans's (filed twice) says its tariff needs no change. Open the file before writing that a party answered.
+- **A response can be served and still not be on the public sheet.** A Nov 24 motion cites SPP's Nov 20 response in EL26-68 and says a copy went to the parties. The sheet showed nothing on Nov 28. Next sweep: read the EL26-68 sheet first, then run the SPP applicant search (not run this time).
+- **The procedure rule stopped at the period in "et al." and "Inc.",** so four plain extension motions entered the reading queue. The regex is case-insensitive, so "a period before a capital" cannot be the test; it now allows a short list of abbreviations. Regression titles are in `tests/positions.test.mjs`.
+- **`sources/news-evidence.json` keeps its entries under `items`.** Keys added at the top level are ignored and every new quote fails `verify-quotes`.
+- **`tenets.json` docs need committed text under `sources/text/abeyance/`.** Do not add a record-tier (`rec-…`) slug there to fix a filer name; `verify-record` fails.
+- **Three tests move with `newsCapture`:** the lead summary's "Where it stands on" date, `sources/discourse/index.json` (`build-discourse-index.mjs`), and any event naming ER27-25 must cite `misolars1002`.
+- **Not verified, carried forward:** the Nov 18 Members vote tally (known only from Gov. Shapiro's statement); whether NERC's petition is RD27-3 (eLibrary search, Nov 17) or RR27-1-000 (Morgan Lewis, comments due Nov 20), which may be two filings; the advocates' auction letter itself; POWER, Latitude Media and Morgan Lewis pages were fetched and not used. `commentaryCapture` stays 2026-11-12 because the Discourse tab was not revised.

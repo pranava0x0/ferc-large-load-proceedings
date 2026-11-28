@@ -5,6 +5,21 @@
   load lazily. Every tab still reads `D.SOURCES` from the core file, so a further cut (timeline bodies, sources
   per tab) needs a design, not a move. Measure with the throttled pass in uat.md before and after.
 
+- **Comment-date board (2026-11-28, HIGH).** One table on Filings or Timeline: each open docket, the noticed
+  comment date, who asked to move it and to when, and FERC's ruling. Eight motions and one grant now sit in
+  timeline prose and matrix gists, and the dates are what readers come for this month.
+- **Contract terms side by side (2026-11-28, HIGH).** A table of the security and minimum-commitment terms in
+  each region's filing: SPP's $500,000 per MW and $25 million cap, the PJM owners' 80% to 100% benchmark, MISO's
+  two cost recovery agreements, the three California utilities' security terms, ISO-NE's and NYISO's. Needs the
+  California owner filings read (only CAISO's letter was).
+- **Intervenor matrix (2026-11-28, medium).** Who intervened where: Google in about 17 regional dockets, API in 6,
+  SEIA in every California owner docket. The doc-less intervention rows are already in `sheet-baseline.json`.
+- **Legislation lane (2026-11-28, medium).** Four motions cite a pending bill (the Bipartisan American
+  Affordability and Jobs Act, section 2107 on transmission cost allocation) as a reason to wait past Jan 3. Read
+  the bill text before adding a track; the site has only the motions' description of it.
+- **Curtailment triggers compared (2026-11-28, low).** NYISO's $200/MWh, CAISO's interim service agreement,
+  SPP's price-adaptive bids, MISO's GRITS conditions, in one table.
+- **Read SPP's EL26-68 response when it posts,** and run the SPP applicant search skipped on Nov 28.
 - **Watch the Nov 30 comment filings in ER26-3515-002 and ER27-454-000**, any ER26-3515-001 rehearing action and any actual withdrawal in ER27-330. PJM’s registry compliance and Ohio’s Nov 9 rehearing request are now on Filings. These are separate from the Nov 16 show cause deadline.
 
 - **idea (2026-07-14, LOW) — let the "from record to rule" strip collapse.** UAT: the strip is always

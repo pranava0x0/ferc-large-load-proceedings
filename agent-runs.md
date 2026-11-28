@@ -724,3 +724,13 @@ check the code before building.
 
 Main loop (Claude Opus 5.5): topic merges (mapping + tool + test), dated "not yet" check in check-staleness,
 Morongo stance, backlog prune. Three more backlog entries were already done in code.
+
+## 2026-11-28 · Refresh after the filings (branch jam/pr-issue-review-f9e1f0)
+| Agent | Model | Task | Tokens | Tool uses | Result |
+|---|---|---|---|---|---|
+| general-purpose | Claude Sonnet 5.5 | Commentary sweep, Nov 17 to Nov 28 | 211,981 | 78 | 26 findings; 12 passed `news-sweep-plan --check`, 4 pages re-read and used |
+
+Main loop (Claude Fable 5.2): 65-sheet sweep, 21 filings read, 7 positions, procedure-rule fix, timeline and matrix
+refresh. One agent was enough; the filings were read inline from page text. The context ran long because whole
+filings were printed to read them: next time print the argument section and the conclusion only.
+
