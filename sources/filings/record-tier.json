@@ -10718,6 +10718,27 @@
   ]
  },
  {
+  "accession": "20261116-5301",
+  "dockets": [
+   "EL26-71-000"
+  ],
+  "filed": "2026-11-16",
+  "filer": "Startrans IO, L.L.C.",
+  "description": "Motion of Startrans IO, L.L.C. in Response to the Show Cause Order under EL26-71.",
+  "title": "Motion of Startrans IO, L.L.C. in Response to the Show Cause Order",
+  "kind": "motion",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5301",
+  "files": [
+   {
+    "label": "Startrans - EL26-71 Large Load letter (final 2026-11-16).pdf",
+    "bytes": 244569,
+    "sha256": "093f1276e7f24b45f7a4a43d476b3cd4d9af5714dcea2a90035f2f8e8b727dda",
+    "text": "sources/filings/text/20261116-5301_001.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
   "accession": "20261116-5311",
   "dockets": [
    "ER27-521-000"
@@ -11174,6 +11195,71 @@
   ]
  },
  {
+  "accession": "20261116-5387",
+  "dockets": [
+   "EL26-71-000",
+   "ER27-508-000"
+  ],
+  "filed": "2026-11-16",
+  "filer": "Southern California Edison Company",
+  "description": "Response to 11/16/2026, Show Cause Order of Southern California Edison Company under ER27-508, et al.",
+  "title": "Response to 11/16/2026, Show Cause Order of Southern California Edison Company",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5387",
+  "files": [
+   {
+    "label": "EL26-71 Notice Letter.pdf",
+    "bytes": 162546,
+    "sha256": "8d2ede763136d38812ab369e9fbd95915ba4c2b0c34a7649a7b531515a1a36d1",
+    "text": "sources/filings/text/20261116-5387_001.txt",
+    "pages": 2
+   }
+  ]
+ },
+ {
+  "accession": "20261116-5388",
+  "dockets": [
+   "EL26-71-000",
+   "ER27-512-000"
+  ],
+  "filed": "2026-11-16",
+  "filer": "DCR Transmission, L.L.C.",
+  "description": "Response to 06/18/2026, Show Cause Order of California Independent System Operator Corporation, et. al., under ER27-512, et al.",
+  "title": "Response to 06/18/2026, Show Cause Order of California Independent System Operator Corporation, et. al.,",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5388",
+  "files": [
+   {
+    "label": "DCRT - EL26-71 OSC Large Load Filing Letter (final 2026-11-16).pdf",
+    "bytes": 253489,
+    "sha256": "447044cf2fe04d55efcd5312911c853d87cd0d3834f46ff53c584066a1859568",
+    "text": "sources/filings/text/20261116-5388_001.txt",
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261116-5399",
+  "dockets": [
+   "EL26-71-000"
+  ],
+  "filed": "2026-11-16",
+  "filer": "Startrans IO, L.L.C.",
+  "description": "Response to June 18, 2026, Show Cause Order of California Independent System Operator Corporation under EL26-71.",
+  "title": "Response to June 18, 2026, Show Cause Order of California Independent System Operator Corporation",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5399",
+  "files": [
+   {
+    "label": "Startrans - EL26-71 Large Load letter (final 2026-11-16).pdf",
+    "bytes": 244569,
+    "sha256": "093f1276e7f24b45f7a4a43d476b3cd4d9af5714dcea2a90035f2f8e8b727dda",
+    "text": "sources/filings/text/20261116-5399_001.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
   "accession": "20261118-3050",
   "dockets": [
    "ER27-517-000"
@@ -11610,6 +11696,368 @@
     "sha256": "61133000c8d5f286067cd44fe0d705f8cd718a8aab226c744432fbed6224e978",
     "text": "sources/filings/text/20261120-5248_001.txt",
     "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261123-5061",
+  "dockets": [
+   "ER27-532-000"
+  ],
+  "filed": "2026-11-23",
+  "filer": "Svolgere Group",
+  "description": "Comments of Svolgere Group in support of California Independent System Operator's 11/16/2026 Large Load Tariff Amendment under ER27-532.",
+  "title": "Comments of Svolgere Group in support of California Independent System Operator's 11/16/2026 Large Load Tariff Amendment",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261123-5061",
+  "files": [
+   {
+    "label": "Svolgere CAISO ER27532000.pdf",
+    "bytes": 77170,
+    "sha256": "e4f7978b056ae33eebf34b462632413883d56a25e8935e1597e6d669621b41db",
+    "text": "sources/filings/text/20261123-5061_001.txt",
+    "pages": 2
+   }
+  ]
+ },
+ {
+  "accession": "20261123-5193",
+  "dockets": [
+   "EL26-72-000",
+   "ER27-484-000"
+  ],
+  "filed": "2026-11-23",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Anthony Salisbury in support of the direction of ISO New England Inc.'s revisions related to the Integration of Large Loads to the Transmission System under ER27-484 et al.",
+  "title": "Comments of Anthony Salisbury in support of the direction of ISO New England Inc.'s revisions related to the Integration of Large Loads to the Transmission…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261123-5193",
+  "files": [
+   {
+    "label": "comment-ferc-large-loads-2026.txt",
+    "bytes": 11630,
+    "sha256": "c838e9d56bb7211fb08a419dee50505bb15a45cd4328668c583bfd6cc2d20f4c",
+    "text": "sources/filings/text/20261123-5193_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261124-5062",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-11-24",
+  "filer": "Environmental Defense FundEARTHJUSTICEConservation Law Foundation ,",
+  "description": "Motion of Public Interest Organizations for 40-day extension of time to file comments on the revisions related to the Integration of Large Loads to the Transmission System filed by ISO New England, Inc. et al. under ER27-484.",
+  "title": "Motion of Public Interest Organizations for 40-day extension of time to file comments on the revisions related to the Integration of Large Loads to the…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5062",
+  "files": [
+   {
+    "label": "ER27-484 PIO Motion for Extended Comments on ISO-NE Filing.pdf",
+    "bytes": 199834,
+    "sha256": "518343b480973ac385eb1a96d91a034f3a4497b606d64e68b5cb3df97e24b1a7",
+    "text": "sources/filings/text/20261124-5062_001.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261124-5163",
+  "dockets": [
+   "ER27-527-000"
+  ],
+  "filed": "2026-11-24",
+  "filer": "Midcontinent Independent System Operator Inc.",
+  "description": "Motion of Midcontinent Independent System Operator Inc. for Extension of Time to 01/15/2027 to Submit Comments under ER27-527.",
+  "title": "Motion of Midcontinent Independent System Operator Inc. for Extension of Time to 01/15/2027 to Submit Comments",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5163",
+  "files": [
+   {
+    "label": "GRITS Motion for Extension of Time.pdf",
+    "bytes": 160937,
+    "sha256": "945b9d7cf192f2bc7441af67b8cf39a35953fc495ed9cbcb9973aecf85b9881e",
+    "text": "sources/filings/text/20261124-5163_001.txt",
+    "pages": 4
+   }
+  ]
+ },
+ {
+  "accession": "20261124-5183",
+  "dockets": [
+   "ER27-25-000"
+  ],
+  "filed": "2026-11-24",
+  "filer": "American Clean Power AssociationSouthern Renewable Energy Association",
+  "description": "Motion for Leave to Answer and Answer of the American Clean Power Association et al. to the 11/09/2026 Motion for Leave to Answer and Answer of Midcontinent Independent System Operator Inc. under ER27-25.",
+  "title": "Motion for Leave to Answer and Answer of the American Clean Power Association et al. to the 11/09/2026 Motion for Leave to Answer and Answer of Midcontinent…",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5183",
+  "files": [
+   {
+    "label": "ER27-25_Clean_Energy_Trades_Answer_to_MISO_FINAL.pdf",
+    "bytes": 213682,
+    "sha256": "e6caf70434e7ded5b9a24a1db3561141014651849adab6bdadb27550df8b39e3",
+    "text": "sources/filings/text/20261124-5183_001.txt",
+    "pages": 14
+   }
+  ]
+ },
+ {
+  "accession": "20261124-5216",
+  "dockets": [
+   "ER27-577-000"
+  ],
+  "filed": "2026-11-24",
+  "filer": "Natural Resources Defense CouncilSustainable FERC ProjectAdvanced Power Alliance ,EARTHJUSTICE ,Sierra Club ,",
+  "description": "Motion of Natural Resources Defense Council et al. for Extension of Time until 01/15/2027 to Submit Comments under ER27-577.",
+  "title": "Motion of Natural Resources Defense Council et al. for Extension of Time until 01/15/2027 to Submit Comments",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5216",
+  "files": [
+   {
+    "label": "E27- 577 Motion for Extension final.pdf",
+    "bytes": 237410,
+    "sha256": "2e8e2101b1d7e0e03cbc23c4b6af0fc861f9be2d4a70cf1a657e2efb54abf489",
+    "text": "sources/filings/text/20261124-5216_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261124-5231",
+  "dockets": [
+   "ER27-578-000"
+  ],
+  "filed": "2026-11-24",
+  "filer": "Natural Resources Defense CouncilSustainable FERC ProjectAdvanced Power Alliance ,EARTHJUSTICE ,Sierra Club ,",
+  "description": "Motion of Natural Resources Defense Council et al. to request the comment deadline be extended to 01/15/2027 re Southwest Power Pool, Inc.'s Revisions to Add Price Adaptive Load Service under ER27-578.",
+  "title": "Motion of Natural Resources Defense Council et al. to request the comment deadline be extended to 01/15/2027 re Southwest Power Pool, Inc.'s Revisions to…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5231",
+  "files": [
+   {
+    "label": "E27- 578 Motion for Extension final.pdf",
+    "bytes": 237986,
+    "sha256": "c51d290ffa53d3a438d82c3c3323ae2337d11d113afeff105d38ed72111b034c",
+    "text": "sources/filings/text/20261124-5231_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261124-5243",
+  "dockets": [
+   "ER27-559-000"
+  ],
+  "filed": "2026-11-24",
+  "filer": "Natural Resources Defense CouncilSustainable FERC ProjectAdvanced Power Alliance ,EARTHJUSTICE ,Sierra Club ,",
+  "description": "Motion of Natural Resources Defense Council et al. for Extension of Time until 01/15/2027 to Submit Comments under ER27-559.",
+  "title": "Motion of Natural Resources Defense Council et al. for Extension of Time until 01/15/2027 to Submit Comments",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5243",
+  "files": [
+   {
+    "label": "E27- 559 Motion for Extension final.pdf",
+    "bytes": 237946,
+    "sha256": "2d4a45f38949c4713b22ef6067ac064e96eac4034eefc07d2d28d8e6d597d82b",
+    "text": "sources/filings/text/20261124-5243_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261124-5244",
+  "dockets": [
+   "ER26-1479-002"
+  ],
+  "filed": "2026-11-24",
+  "filer": "Constellation Energy Generation, LLC",
+  "description": "Answer of Constellation Energy Generation, LLC in Opposition to PJM Interconnection, L.L.C.'s 11/16/2026 Motion to Withdraw under ER26-1479.",
+  "title": "Answer of Constellation Energy Generation, LLC in Opposition to PJM Interconnection, L.L.C.'s 11/16/2026 Motion to Withdraw",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5244",
+  "files": [
+   {
+    "label": "Answer of Constellation Energy.pdf",
+    "bytes": 160651,
+    "sha256": "befc4a3b2aafa61fd61fadf4ceac9346b9ffd6884a70cd1c993d4fcb73ae614c",
+    "text": "sources/filings/text/20261124-5244_001.txt",
+    "pages": 6
+   }
+  ]
+ },
+ {
+  "accession": "20261124-5245",
+  "dockets": [
+   "ER27-527-000"
+  ],
+  "filed": "2026-11-24",
+  "filer": "Electric Power Supply Association",
+  "description": "Answer of Electric Power Supply Association in Support of Midcontinent Independent System Operator, Inc.'s 11/24/2026 Motion for Extension of Time under ER27-527.",
+  "title": "Answer of Electric Power Supply Association in Support of Midcontinent Independent System Operator, Inc.'s 11/24/2026 Motion for Extension of Time",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5245",
+  "files": [
+   {
+    "label": "EPSA Answer in Support of MISO Extension Request.pdf",
+    "bytes": 205590,
+    "sha256": "e022efad3865a49932386f725c98f69089712cd9dc14259ed61f8802ed6b9034",
+    "text": "sources/filings/text/20261124-5245_001.txt",
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261124-5265",
+  "dockets": [
+   "EL26-68-000"
+  ],
+  "filed": "2026-11-24",
+  "filer": "Natural Resources Defense CouncilSustainable FERC ProjectAdvanced Power Alliance ,EARTHJUSTICE ,Sierra Club ,",
+  "description": "Motion of Natural Resources Defense Council et al. for Extension of Comment Deadline until 01/15/2027 for Southwest Power Pool, Inc.'s 11/20/2026 filing et al. under EL26-68.",
+  "title": "Motion of Natural Resources Defense Council et al. for Extension of Comment Deadline until 01/15/2027 for Southwest Power Pool, Inc.'s 11/20/2026 filing et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5265",
+  "files": [
+   {
+    "label": "EL26-68-000 Motion for Extension final.pdf",
+    "bytes": 240794,
+    "sha256": "cd3ef6736816428af73354641fa629f97dc1040dc6ea9230bb0d61eb0addeee7",
+    "text": "sources/filings/text/20261124-5265_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261125-3002",
+  "dockets": [
+   "ER27-508-000",
+   "ER27-513-000",
+   "ER27-521-000"
+  ],
+  "filed": "2026-11-25",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Notice Granting Extension of Time re Southern California Edison Company et al. under ER27-508 et al.",
+  "title": "Notice Granting Extension of Time re Southern California Edison Company et al",
+  "kind": "notice",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-3002",
+  "files": [
+   {
+    "label": "ER27-508-000 EOT.docx",
+    "bytes": 53625,
+    "sha256": "64f551e87187da5c7bd08cd37517b6c6c92849fd8e9f1e28242e5f59382464f2",
+    "text": "sources/filings/text/20261125-3002_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261125-5114",
+  "dockets": [
+   "ER27-25-000"
+  ],
+  "filed": "2026-11-25",
+  "filer": "EARTHJUSTICE",
+  "description": "Motion for Leave to Reply and Reply of Clean Energy Advocates and Community Organizations re the 11/09/2026 Answer of the Midcontinent Independent System Operator, Inc. under ER27-25.",
+  "title": "Motion for Leave to Reply and Reply of Clean Energy Advocates and Community Organizations re the 11/09/2026 Answer of the Midcontinent Independent System…",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-5114",
+  "files": [
+   {
+    "label": "ER27_25_Reply_LARS.pdf",
+    "bytes": 701677,
+    "sha256": "2e62c12b67553dbd48af501514487805740924cea4c9eabb30628afdc0fddfd3",
+    "text": "sources/filings/text/20261125-5114_001.txt",
+    "pages": 71
+   }
+  ]
+ },
+ {
+  "accession": "20261125-5153",
+  "dockets": [
+   "ER27-559-000",
+   "ER27-577-000",
+   "ER27-578-000"
+  ],
+  "filed": "2026-11-25",
+  "filer": "Data Center Coalition",
+  "description": "Motion for Extension of Time to File Comments and Request for Expedited Action of the Data Center Coalition under ER27-559, et. al.",
+  "title": "Motion for Extension of Time to File Comments and Request for Expedited Action of the Data Center Coalition",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-5153",
+  "files": [
+   {
+    "label": "SPP Extension of Time Request.pdf",
+    "bytes": 161815,
+    "sha256": "e4ef2dd5d39e3556a83e2d0f16de9b98b382d19d6a479646ccd451e86acd9d87",
+    "text": "sources/filings/text/20261125-5153_001.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261125-5179",
+  "dockets": [
+   "ER27-578-000"
+  ],
+  "filed": "2026-11-25",
+  "filer": "Antora Energy, Inc.",
+  "description": "Answer of Antora Energy in Support of Motion for Extension of Time to Submit Comments filed by Clean Energy Advocates on 11/24/2026 under ER27-578.",
+  "title": "Answer of Antora Energy in Support of Motion for Extension of Time to Submit Comments filed by Clean Energy Advocates on 11/24/2026",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-5179",
+  "files": [
+   {
+    "label": "Antora Answer in Support of Motion for Extension (ER27-578).pdf",
+    "bytes": 149819,
+    "sha256": "ff64ba85ab3463ef1277aa9d453b1fcb0dea810e65d41528f2e900d692345e24",
+    "text": "sources/filings/text/20261125-5179_001.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261125-5185",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-11-25",
+  "filer": "Individual No Affiliation",
+  "description": "Supplemental Comments of Anthony Salisbury on the revisions related to the Integration of Large Loads to the Transmission System filed by ISO New England, Inc. et al. under ER27-484.",
+  "title": "Supplemental Comments of Anthony Salisbury on the revisions related to the Integration of Large Loads to the Transmission System filed by ISO New England,…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-5185",
+  "files": [
+   {
+    "label": "SUPPLEMENT-FILING-COPY.txt",
+    "bytes": 8154,
+    "sha256": "278e5c411644699d9aa535710712e7883a2f93aba00fd772175ac3149ba6d848",
+    "text": "sources/filings/text/20261125-5185_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261125-5212",
+  "dockets": [
+   "ER27-25-000"
+  ],
+  "filed": "2026-11-25",
+  "filer": "Midcontinent Independent System Operator Inc.",
+  "description": "Motion for Leave to Answer and Answer of Midcontinent Independent System Operator Inc. to Certain Answers and Protests filed under ER27-25.",
+  "title": "Motion for Leave to Answer and Answer of Midcontinent Independent System Operator Inc. to Certain Answers and Protests filed",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-5212",
+  "files": [
+   {
+    "label": "MISO Supplemental LARS Answer_ER27-25-000.pdf",
+    "bytes": 225233,
+    "sha256": "fe6aef9f66f2b2e1ab0b945c454b91c1c11c87998251b4cc8c6fe3c05fc3b790",
+    "text": "sources/filings/text/20261125-5212_001.txt",
+    "pages": 12
    }
   ]
  }
