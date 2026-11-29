@@ -377,6 +377,48 @@ details.acc[open] .acc-chev { transform: rotate(90deg); }
 .fm-none-observed { color: var(--text-muted); border-style: dashed; }
 .fm-upcoming { color: var(--text-muted); opacity: 0.75; }
 .fm-na { color: var(--text-muted); opacity: 0.55; }
+.fm-more { font-size: 12.5px; margin: 0 0 10px; }
+/* Comment-date board (Timeline → Comment dates). A real table on wide screens; under 720px each row
+   becomes a card and the column names move into the cells (data-label), so nothing scrolls sideways. */
+.cd-sec .fm-head { margin-bottom: 2px; }
+.cd-lede { font-size: 13px; color: var(--text-secondary); margin: 4px 0 6px; max-width: 70ch; }
+.cd-tally { font-size: 13px; margin: 0 0 12px; }
+.cd-table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+.cd-table th, .cd-table td { border-top: 1px solid var(--rule); padding: 9px 10px 9px 0; text-align: left; vertical-align: top; font-weight: 400; }
+.cd-table thead th { border-top: 0; font-size: 11px; font-weight: 700; color: var(--text-muted); padding-bottom: 5px; }
+.cd-table th[scope=row] { width: 30%; }
+.cd-table td[data-label="Comments due"] { width: 18%; }
+.cd-table td[data-label=FERC] { width: 22%; }
+.cd-rto { display: inline-block; font-size: 10px; font-weight: 700; color: var(--text-muted); border: 1px solid var(--rule); border-radius: 4px; padding: 0 5px; margin-right: 6px; }
+.cd-filer { font-weight: 700; color: var(--ink); font-size: 13px; }
+.cd-docket { display: block; font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+.cd-what, .cd-sub { display: block; font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+.cd-go { font-size: 12px; white-space: nowrap; }
+.cd-due { display: block; font-size: 14px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+.cd-in { display: block; font-size: 11px; color: var(--text-muted); }
+.cd-row.past .cd-due { color: var(--text-muted); font-weight: 400; }
+.cd-asks { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.cd-ask-when { font-size: 11px; color: var(--text-muted); margin-right: 2px; }
+.cd-ask.ruled { color: var(--text-muted); }
+.cd-none { font-size: 12px; color: var(--text-muted); }
+.cd-chip { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.cd-pending { color: var(--deadline); background: var(--deadline-bg); }
+.cd-granted, .cd-errata { color: var(--on-accent); background: var(--accent); border-color: var(--accent); }
+.cd-noticed { color: var(--text-muted); }
+.cd-dk { font-size: 11.5px; color: var(--text-muted); margin-top: 2px; }
+.cd-dk summary { cursor: pointer; }
+.cd-dk ul { margin: 4px 0 0; padding-left: 16px; }
+.cd-table .srcs { margin-top: 6px; }
+@media (max-width: 720px) {
+  .cd-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .cd-table, .cd-table tbody, .cd-table tr, .cd-table th, .cd-table td { display: block; width: auto; }
+  .cd-table th[scope=row], .cd-table td[data-label] { width: auto; }
+  .cd-table tr { border: 1px solid var(--rule); border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; background: var(--surface); }
+  .cd-table th, .cd-table td { border-top: 0; padding: 0 0 8px; }
+  .cd-table td:last-child { padding-bottom: 0; }
+  .cd-table td::before { content: attr(data-label); display: block; font-size: 10.5px; font-weight: 700; color: var(--text-muted); margin-bottom: 1px; }
+}
+@media (pointer: coarse) { .cd-dk summary, .cd-go { display: flex; align-items: center; width: fit-content; min-height: 44px; } }
 .fm-obs-h { font-size: 12.5px; margin: 14px 0 6px; }
 .fm-obs-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .fm-obs { border-top: 1px solid var(--rule); padding-top: 8px; }

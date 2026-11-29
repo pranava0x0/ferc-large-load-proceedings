@@ -5,9 +5,11 @@
   load lazily. Every tab still reads `D.SOURCES` from the core file, so a further cut (timeline bodies, sources
   per tab) needs a design, not a move. Measure with the throttled pass in uat.md before and after.
 
-- **Comment-date board (2026-11-28, HIGH).** One table on Filings or Timeline: each open docket, the noticed
-  comment date, who asked to move it and to when, and FERC's ruling. Eight motions and one grant now sit in
-  timeline prose and matrix gists, and the dates are what readers come for this month.
+- **Comment-date board, next steps (2026-11-28, medium).** The board shipped on Timeline (`#timeline/dates`,
+  `procedural.commentDates`) for the 29 dockets filed in answer to the show cause orders. Still to do: carry it
+  into `llms.txt` and the docket pages; add the dated steps outside those filings (ER27-454 on Nov 30, EL27-11 on
+  Dec 21, the EL26-108 briefs on Jan 11); commit the Nov 13 notice (20261113-3088) so ER27-484's date is tested
+  like the rest. It is on no swept sheet, so `ingest-record-tier` refuses it.
 - **Contract terms side by side (2026-11-28, HIGH).** A table of the security and minimum-commitment terms in
   each region's filing: SPP's $500,000 per MW and $25 million cap, the PJM owners' 80% to 100% benchmark, MISO's
   two cost recovery agreements, the three California utilities' security terms, ISO-NE's and NYISO's. Needs the

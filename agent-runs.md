@@ -734,3 +734,5 @@ Main loop (Claude Fable 5.2): 65-sheet sweep, 21 filings read, 7 positions, proc
 refresh. One agent was enough; the filings were read inline from page text. The context ran long because whole
 filings were printed to read them: next time print the argument section and the conclusion only.
 
+Follow-on, same session: comment-date board (data, renderer, four tests, `#timeline/dates`). No agents. About 45
+tool calls inline; two FERC notices fetched to check the 29 noticed dates, one of them now committed as page text.

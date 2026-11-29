@@ -1130,7 +1130,7 @@ window.FERC_DATA = (function () {
     cnf1116: {
       label: "FERC combined notice #1, 20261116-3055", short: "FERC combined notice", org: "FERC", tier: "ferc",
       url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-3055", published: "2026-11-16", captured: "2026-11-17",
-      note: "Read against the original. It lists ER27-506 (CAISO), ER27-517 (NYISO), ER27-518 (LS Power Grid New York), ER27-520 (PJM Transmission Owners) and the California transmission owners’ filings through ER27-515, each with a comment date of 5 p.m. Eastern on Dec 7, 2026. PJM’s ER27-531 and ER27-522 and MISO’s ER27-526 and ER27-527 are not in it. The notice is not committed here.",
+      note: "Read against the original. It lists ER27-506 (CAISO), ER27-517 (NYISO), ER27-518 (LS Power Grid New York), ER27-520 (PJM Transmission Owners) and the California transmission owners’ filings through ER27-515, each with a comment date of 5 p.m. Eastern on Dec 7, 2026. PJM’s ER27-531 and ER27-522 and MISO’s ER27-526 and ER27-527 are not in it. Page text in sources/filings/text/20261116-3055_001.txt.",
     },
     cnf1113: {
       label: "FERC combined notice #2, 20261113-3088", short: "FERC combined notice", org: "FERC", tier: "ferc",
@@ -1212,6 +1212,11 @@ window.FERC_DATA = (function () {
       label: "Constellation, expedited motion for a nine-day extension, ER27-513, ER27-508 and ER27-521", short: "Constellation motion", org: "Constellation Energy Generation", tier: "secondary",
       url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261119-5279", published: "2026-11-19", captured: "2026-11-21",
       note: "Read against the original; FERC eLibrary accession 20261119-5279. Asks to move the Dec 7 comment date on the PG&E, SCE and SDG&E filings by nine days.",
+    },
+    cocext1118: {
+      label: "Community Organizations and Clean Energy Advocates, motion for a 30-day extension, ER27-526", short: "Community and clean energy motion", org: "Sierra Club and others", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261118-5011", published: "2026-11-18", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261118-5011, dated Nov 17 and docketed Nov 18. Community Collaboration on Climate Change, the Michigan Environmental Justice Coalition, the Midwest Tribal Energy Resources Association, Sierra Club, the Natural Resources Defense Council, the Sustainable FERC Project, Fresh Energy and the Clean Grid Alliance ask to move the Dec 16 comment date on MISO’s filing to Jan 15, 2027, with a ruling by Nov 23.",
     },
     ext1125: {
       label: "FERC notice granting extension of time, 20261125-3002", short: "FERC extension notice", org: "FERC", tier: "ferc",
@@ -3487,6 +3492,100 @@ window.FERC_DATA = (function () {
           gist: "Joint motion of ISO New England and the Participating Transmission Owners Administrative Committee to hold the proceeding in abeyance, following through on the intent signaled Jun 29. Granted Aug 14 (letter order 20260814-3056, 196 FERC ¶ 61,132); responses reset to Nov 16, 2026.",
           src: ["isonews0629", "elibrary0803"], accession: "20260803-5083", reader: "motion-el26-72-isone-abeyance", verified_at: "2026-08-03",
         },
+      ],
+    },
+
+    // Comment dates on the section 205 filings made in answer to the show cause orders. One row per docket,
+    // or one row for a set of small dockets that share a date (`dockets`). `noticed` is the date in FERC's
+    // own notice. `moved` is a FERC action that changed it ("granted" on a motion, or "errata"). `asks` are
+    // requests to change it; an ask with no `outcome` has not been ruled on. The operative date is DERIVED
+    // (moved.to, else noticed.date), never written, so a ruling is one edit: add `moved`, set the outcome.
+    commentDates: {
+      asOf: "2026-11-28",
+      note: "Each filing made in answer to the show cause orders has its own comment date, set by a FERC notice. A request to move a date changes nothing until FERC rules on it. All times are 5 p.m. Eastern.",
+      rows: [
+        { rto: "ISO-NE", filer: "ISO-NE, NEPOOL and the transmission owners", docket: "ER27-484", what: "Large-load tariff revisions",
+          doc: "isone-large-load/filing-er27-484-isone-large-loads", noticed: { date: "2026-12-04", src: "cnf1113" },
+          asks: [
+            { by: "ISO-NE", to: "2026-12-07", filed: "2026-11-13", note: "Asked in the filing itself for a 24-day period. The notice set 21 days.", src: "isone1113" },
+            { by: "Public Interest Organizations", who: "Conservation Law Foundation, Earthjustice and Environmental Defense Fund", to: "2027-01-14", filed: "2026-11-24", rulingBy: "2026-11-30", src: "pioext1124", doc: "isone-large-load/rec-20261124-5062" },
+          ] },
+        { rto: "PJM", filer: "PJM", docket: "ER27-531", what: "Fast Energization Process, three transmission services and co-location compliance",
+          doc: "pjm-large-load/filing-er27-531-pjm-large-loads", noticed: { date: "2027-01-15", src: "cnf1118", note: "The 60 days PJM asked for." } },
+        { rto: "PJM", filer: "PJM", docket: "ER27-522", what: "Ride-through and operating requirements for large computational loads",
+          doc: "pjm-large-load/filing-er27-522-pjm-ride-through", noticed: { date: "2026-12-07", src: "cnf1118" } },
+        { rto: "PJM", filer: "PJM Transmission Owners", docket: "ER27-520", what: "Tariff revisions for service to co-located and large loads",
+          doc: "pjm-tos-large-load/filing-er27-520-pjm-tos-large-loads", noticed: { date: "2026-12-07", src: "cnf1116" },
+          moved: { date: "2026-11-18", to: "2027-01-15", how: "errata", src: "errata1118", doc: "pjm-tos-large-load/rec-20261118-3051" } },
+        { rto: "MISO", filer: "MISO and its transmission owners", docket: "ER27-526", what: "Large Load Project Review, cost recovery agreements and two new services",
+          doc: "miso-large-load/filing-er27-526-miso-large-loads", noticed: { date: "2026-12-16", src: "cnf1118" },
+          asks: [
+            { by: "Community Organizations and Clean Energy Advocates", who: "Sierra Club, Natural Resources Defense Council, Fresh Energy, Clean Grid Alliance and four others", to: "2027-01-15", filed: "2026-11-18", rulingBy: "2026-11-23", src: "cocext1118", doc: "miso-large-load/rec-20261118-5011" },
+          ] },
+        { rto: "MISO", filer: "MISO", docket: "ER27-527", what: "GRITS, a firm and non-firm contract demand service",
+          doc: "miso-large-load/filing-er27-527-miso-grits", noticed: { date: "2026-12-07", src: "cnf1118" },
+          asks: [
+            { by: "MISO", to: "2027-01-15", filed: "2026-11-24", src: "misoext1124", doc: "miso-large-load/rec-20261124-5163",
+              backed: [{ by: "Electric Power Supply Association", note: "Asks FERC to act by Nov 30.", src: "epsa1124", doc: "miso-large-load/rec-20261124-5245" }] },
+          ] },
+        { rto: "SPP", filer: "SPP", docket: "ER27-559", what: "High Impact Large Load transmission service and operating rules",
+          doc: "spp-large-load/rec-20261118-5252", noticed: { date: "2026-12-09", src: "cnf1119" },
+          asks: [
+            { by: "Clean Energy Advocates", who: "Natural Resources Defense Council, Sustainable FERC Project, Advanced Power Alliance, Earthjustice and Sierra Club", to: "2027-01-15", filed: "2026-11-24", rulingBy: "2026-12-04", src: "ceaext1124", doc: "spp-large-load/rec-20261124-5243", note: "The motion gives the noticed date as Dec 10; the notice says Dec 9." },
+            { by: "Data Center Coalition", to: "2026-12-21", filed: "2026-11-25", rulingBy: "2026-12-01", src: "dccext1125", doc: "spp-large-load/rec-20261125-5153" },
+          ] },
+        { rto: "SPP", filer: "SPP", docket: "ER27-577", what: "Load Safe Harbor Limit on upgrade costs",
+          doc: "spp-large-load/rec-20261119-5227", noticed: { date: "2026-12-10", src: "cnf1119" },
+          asks: [
+            { by: "Clean Energy Advocates", who: "Natural Resources Defense Council, Sustainable FERC Project, Advanced Power Alliance, Earthjustice and Sierra Club", to: "2027-01-15", filed: "2026-11-24", rulingBy: "2026-12-04", src: "ceaext1124", doc: "spp-large-load/rec-20261124-5216" },
+            { by: "Data Center Coalition", to: "2026-12-21", filed: "2026-11-25", rulingBy: "2026-12-01", src: "dccext1125", doc: "spp-large-load/rec-20261125-5153" },
+          ] },
+        { rto: "SPP", filer: "SPP", docket: "ER27-578", what: "Price Adaptive Load Service",
+          doc: "spp-large-load/rec-20261119-5243", noticed: { date: "2026-12-10", src: "cnf1120" },
+          asks: [
+            { by: "Clean Energy Advocates", who: "Natural Resources Defense Council, Sustainable FERC Project, Advanced Power Alliance, Earthjustice and Sierra Club", to: "2027-01-15", filed: "2026-11-24", rulingBy: "2026-12-04", src: "ceaext1124", doc: "spp-large-load/rec-20261124-5231",
+              backed: [{ by: "Antora Energy", note: "Supports Jan 15, or Dec 17 at the least.", src: "antora1125", doc: "spp-large-load/rec-20261125-5179" }] },
+            { by: "Data Center Coalition", to: "2026-12-21", filed: "2026-11-25", rulingBy: "2026-12-01", src: "dccext1125", doc: "spp-large-load/rec-20261125-5153" },
+          ] },
+        { rto: "SPP", filer: "SPP", docket: "EL26-68", what: "Answers to SPP’s Nov 20 response to the show cause order",
+          noticed: { date: "2026-12-21", src: "abeyance0814", note: "Set by the Aug 14 abeyance order. SPP served the response on the parties; it was not on the public docket sheet on Nov 28." },
+          asks: [
+            { by: "Clean Energy Advocates", who: "Natural Resources Defense Council, Sustainable FERC Project, Advanced Power Alliance, Earthjustice and Sierra Club", to: "2027-01-15", filed: "2026-11-24", rulingBy: "2026-12-04", src: "ceaext1124", doc: "sc-spp/rec-20261124-5265" },
+          ] },
+        { rto: "CAISO", filer: "CAISO", docket: "ER27-506", what: "Large-load amendment, first filing",
+          doc: "caiso-large-load/filing-er27-506-caiso-large-loads", noticed: { date: "2026-12-07", src: "cnf1116", note: "Refiled the same day as ER27-532. A Nov 18 amendment in this docket (ER27-506-001) is noticed for Dec 9." } },
+        { rto: "CAISO", filer: "CAISO", docket: "ER27-532", what: "Large-load amendment, refiled: a 50 MW definition and Flexible Interim Load Interconnection",
+          doc: "caiso-large-load/rec-20261116-5343", noticed: { date: "2026-12-16", src: "cnf1118" } },
+        { rto: "CAISO", filer: "Southern California Edison", docket: "ER27-508", what: "Transmission owner tariff revisions",
+          doc: "caiso-large-load/rec-20261116-5210", noticed: { date: "2026-12-07", src: "cnf1116" },
+          moved: { date: "2026-11-25", to: "2026-12-16", how: "granted", src: "ext1125", doc: "caiso-large-load/rec-20261125-3002" }, asks: [{ by: "Constellation", to: "2026-12-16", filed: "2026-11-19", rulingBy: "2026-11-23", outcome: "granted", src: "ceg1119", doc: "caiso-large-load/rec-20261119-5279" }] },
+        { rto: "CAISO", filer: "Pacific Gas and Electric", docket: "ER27-513", what: "Transmission owner tariff revisions",
+          doc: "caiso-large-load/rec-20261116-5257", noticed: { date: "2026-12-07", src: "cnf1116" },
+          moved: { date: "2026-11-25", to: "2026-12-16", how: "granted", src: "ext1125", doc: "caiso-large-load/rec-20261125-3002" }, asks: [{ by: "Constellation", to: "2026-12-16", filed: "2026-11-19", rulingBy: "2026-11-23", outcome: "granted", src: "ceg1119", doc: "caiso-large-load/rec-20261119-5279" }] },
+        { rto: "CAISO", filer: "San Diego Gas & Electric", docket: "ER27-521", what: "Transmission owner tariff revisions",
+          doc: "caiso-large-load/rec-20261116-5311", noticed: { date: "2026-12-07", src: "cnf1118" },
+          moved: { date: "2026-11-25", to: "2026-12-16", how: "granted", src: "ext1125", doc: "caiso-large-load/rec-20261125-3002" }, asks: [{ by: "Constellation", to: "2026-12-16", filed: "2026-11-19", rulingBy: "2026-11-23", outcome: "granted", src: "ceg1119", doc: "caiso-large-load/rec-20261119-5279" }] },
+        { rto: "CAISO", filer: "Eight smaller California transmission owners", what: "Transmission owner tariff revisions",
+          dockets: [
+            { docket: "ER27-499", filer: "Citizens Sunrise Transmission", src: "cnf1116" }, { docket: "ER27-500", filer: "Citizens Sycamore-Penasquitos Transmission", src: "cnf1116" },
+            { docket: "ER27-501", filer: "Citizens S-Line Transmission", src: "cnf1116" }, { docket: "ER27-512", filer: "DCR Transmission", src: "cnf1116" },
+            { docket: "ER27-515", filer: "SunZia Transmission", src: "cnf1116" }, { docket: "ER27-523", filer: "Viridon Path 15", src: "cnf1118" },
+            { docket: "ER27-528", filer: "LS Power Grid California", src: "cnf1118" }, { docket: "ER27-534", filer: "DesertLink", src: "cnf1118" },
+          ],
+          noticed: { date: "2026-12-07", src: "cnf1116" } },
+        { rto: "CAISO", filer: "Three smaller California transmission owners", what: "Transmission owner tariff revisions",
+          dockets: [
+            { docket: "ER27-530", filer: "Horizon West Transmission", src: "cnf1118" }, { docket: "ER27-533", filer: "GridLiance West", src: "cnf1118" },
+            { docket: "ER27-535", filer: "Trans Bay Cable", src: "cnf1118" },
+          ],
+          noticed: { date: "2026-12-16", src: "cnf1118" } },
+        { rto: "NYISO", filer: "NYISO", docket: "ER27-517", what: "Large Load Integration Procedures and two withdrawal services",
+          doc: "nyiso-large-load/filing-er27-517-nyiso-large-loads", noticed: { date: "2026-12-07", src: "cnf1116" },
+          moved: { date: "2026-11-18", to: "2026-12-14", how: "errata", src: "errata1118", doc: "nyiso-large-load/rec-20261118-3050" } },
+        { rto: "NYISO", filer: "New York Transmission Owners", docket: "ER27-529", what: "Tariff revisions for integrating large loads",
+          doc: "nyiso-large-load/rec-20261116-5335", noticed: { date: "2026-12-07", src: "cnf1118" } },
+        { rto: "NYISO", filer: "LS Power Grid New York", docket: "ER27-518", what: "Cost recovery for upgrades driven by large loads",
+          doc: "nyiso-large-load/rec-20261116-5286", noticed: { date: "2026-12-07", src: "cnf1116" } },
       ],
     },
   };
