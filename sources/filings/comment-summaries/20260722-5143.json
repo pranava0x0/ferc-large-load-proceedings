@@ -1,0 +1,152 @@
+{
+  "accession": "20260722-5143",
+  "filer": "SPP",
+  "org_type": "rto_iso",
+  "target": "the Marlowe motion for settlement procedures in EL26-68-000",
+  "overall_summary": "SPP asks FERC to deny and dismiss a motion for nationwide settlement procedures or a settlement judge. It says the motion cuts against FERC's region by region approach, comes too early, and rests partly on the movant's own commercial interests.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Commission should deny the Marlowe Motion as described below and allow SPP to move forward with responding to the Commission with regional solutions to the issues outlined in this docket.",
+      "concern": "SPP wants the motion denied so it can respond with regional solutions.",
+      "bins": [
+        "th:procedure",
+        "rg:spp"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Because of the vast regional differences in such things as cost allocation, cost transparency, study processes, network upgrades, and market operations, it would be impossible to resolve all the issues presented by the Commission in the Show Cause Orders in a single settlement proceeding.",
+      "concern": "Regional differences make one national settlement impossible.",
+      "bins": [
+        "th:procedure",
+        "pr:study",
+        "pr:cost"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "In reality, it would be impracticable, if not impossible, to effectively manage settlement proceedings involving the hundreds of parties that are expected to participate in the Show Cause Order proceedings.",
+      "concern": "A settlement process with hundreds of parties could not be managed.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "Because no proposed tariff revisions have been filed and no administrative record has been developed, there is presently no concrete controversy suitable for settlement.",
+      "concern": "The motion is premature because nothing has been filed to settle.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "Granting the Motion at this early stage would invert the ordinary sequence contemplated by Sections 205 and 206 of the FPA by requiring settlement discussions before parties have articulated the proposals that might ultimately require resolution.",
+      "concern": "Settlement talks would come before the proposals they would settle.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 6
+    },
+    {
+      "id": 6,
+      "text": "These commercial interests provide no basis to support a nationwide settlement proceeding.",
+      "concern": "The movant's own commercial interests do not justify a settlement proceeding.",
+      "bins": [
+        "topic:movant-commercial-interest"
+      ],
+      "page": 3
+    },
+    {
+      "id": 7,
+      "text": "SPP and its stakeholders’ time is better spent working together on solutions to potential issues outlined in the SPP Show Cause Order rather than being required to participate in convoluted national settlement proceedings that will not result in solutions specific to the SPP region.",
+      "concern": "Stakeholder time is better spent on SPP-specific solutions.",
+      "bins": [
+        "rg:spp",
+        "th:procedure"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Settlement procedures are unwarranted and premature",
+      "stance": "oppose",
+      "description": "SPP says the motion cuts across FERC's regional approach, would be unmanageable with hundreds of parties, and comes before any tariff proposal or record exists.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Regional study processes differ too much",
+      "stance": "oppose",
+      "description": "SPP lists study processes among the regional differences that rule out one national settlement.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Regional cost allocation differs too much",
+      "stance": "oppose",
+      "description": "SPP lists cost allocation and cost transparency among the differences that rule out a single settlement.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "SPP should answer through its stakeholder process",
+      "stance": "support",
+      "description": "SPP wants to keep working with its stakeholders on solutions specific to its region instead of joining a national settlement process.",
+      "quote_ids": [
+        1,
+        7
+      ]
+    },
+    {
+      "key": "topic:movant-commercial-interest",
+      "name": "Movant's commercial interest is no basis",
+      "stance": "oppose",
+      "description": "SPP notes the movant seeks consideration of a framework she authored and says that interest does not support a settlement proceeding.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260722-5143",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-07-22",
+  "source_text": "sources/text/abeyance/filing-20260722-5143.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

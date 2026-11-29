@@ -1,0 +1,153 @@
+{
+  "accession": "20261113-5103",
+  "filer": "Valley Electric Association",
+  "org_type": "transmission_owner",
+  "target": "FERC's June 18 show cause order to CAISO",
+  "overall_summary": "Valley Electric, a rural cooperative that is not a public utility, asks FERC to rescind the show cause order as to it, as FERC said it would on request. It says large loads in its area would connect to a public utility's 230 kV system that stays in the proceeding, and it asks for more time if FERC has not acted by Nov 16.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "VEA sells approximately 577,130 MWh’s of electricity per year; therefore, it is exempt from Part II of the FPA pursuant to Section 201(f).",
+      "concern": "It is a non-public utility outside FERC's Part II jurisdiction.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 6
+    },
+    {
+      "id": 2,
+      "text": "VEA stands in the same position as the Six Cities and WAPA.",
+      "concern": "FERC already granted rescission to similar non-public utilities.",
+      "bins": [
+        "th:procedure",
+        "rg:caiso"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "Large loads seeking service in VEA’s territory likely would not interconnect to VEA’s 138 kV facilities, given the option to interconnect with GLW’s more robust 230 kV system.",
+      "concern": "Large loads in its area would connect to another owner's 230 kV system.",
+      "bins": [
+        "pr:study",
+        "rg:caiso"
+      ],
+      "page": 9
+    },
+    {
+      "id": 4,
+      "text": "Rescinding the Show Cause Order as to VEA leaves no gap in the Commission’s review",
+      "concern": "The public utility owner of the 230 kV system stays a respondent.",
+      "bins": [
+        "th:retail",
+        "rg:caiso"
+      ],
+      "page": 9
+    },
+    {
+      "id": 5,
+      "text": "Rescission will not diminish the CAISO’s visibility into or authority over large loads in VEA’s territory.",
+      "concern": "It stays subject to the CAISO tariff and its reporting requirements.",
+      "bins": [
+        "th:registry",
+        "rg:caiso"
+      ],
+      "page": 7
+    },
+    {
+      "id": 6,
+      "text": "If VEA determines that changes to its TO Tariff are needed to address the issues in the Show Cause Order, VEA will file proposed revisions with the Commission.",
+      "concern": "It commits to file tariff changes if they prove necessary.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 7
+    },
+    {
+      "id": 7,
+      "text": "Requiring VEA to prepare a response to a Section 206 order from which the Commission has said it will remove VEA would serve no purpose.",
+      "concern": "It seeks an extension of its response deadline until FERC rules.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Cooperative is outside FERC's jurisdiction",
+      "stance": "support",
+      "description": "Valley Electric says it sells far less than the 4 million MWh limit, so it is exempt from Part II of the FPA, and that FERC's review continues through the public utility that owns the 230 kV system.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Rescind the order and extend time",
+      "stance": "support",
+      "description": "It asks FERC to rescind the show cause order as to it, as it did for the Six Cities and WAPA, and to extend its response time if FERC has not acted by Nov 16.",
+      "quote_ids": [
+        2,
+        7
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "Rescission leaves CAISO oversight intact",
+      "stance": "support",
+      "description": "It says CAISO supports the motion, that it stays bound by the CAISO tariff and will file tariff revisions if needed.",
+      "quote_ids": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Large loads would use the 230 kV system",
+      "stance": "neutral",
+      "description": "It explains that large load requests in its territory would likely be studied by GridLiance West on its 230 kV system and not on its own 138 kV facilities.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "CAISO keeps visibility into large loads",
+      "stance": "neutral",
+      "description": "It says it remains the load serving entity and will meet CAISO forecasting, telemetry and scheduling requirements for any large load in its territory.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "motion-el26-71-valley-electric-rescind",
+  "proceeding": "sc-caiso",
+  "docket": "EL26-71-000",
+  "filed": "2026-11-13",
+  "source_text": "sources/text/abeyance/motion-el26-71-valley-electric-rescind.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [
+      "procedure",
+      "registry",
+      "retail"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

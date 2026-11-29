@@ -1,0 +1,59 @@
+{
+  "accession": "20261001-5390",
+  "filer": "Jessica Kivell",
+  "org_type": "individual",
+  "target": "the MISO large load show cause proceeding",
+  "overall_summary": "A Pulaski County, Arkansas customer asks FERC to keep transparency, cost responsibility, reliable planning and protection of existing customers central as large loads such as data centers grow. The filing is a one-page cover letter.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "My comment asks the Commission to keep transparency, cost responsibility, reliable planning, and protection of existing customers at the center of its consideration of rapidly growing large loads such as data centers.",
+      "concern": "Existing customers should be protected and costs assigned fairly as data centers grow.",
+      "bins": [
+        "pr:cost",
+        "th:adequacy"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Protect existing customers from costs",
+      "stance": "support",
+      "description": "The filer wants cost responsibility and protection of existing customers kept central to the Commission's review of large loads.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Plan reliably for growing load",
+      "stance": "support",
+      "description": "The filer asks that reliable planning stay at the center of how rapidly growing large loads are handled.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20261001-5390",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-10-01",
+  "source_text": "sources/text/abeyance/filing-20261001-5390.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": []
+  }
+}

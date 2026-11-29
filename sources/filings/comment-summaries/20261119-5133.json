@@ -1,0 +1,176 @@
+{
+  "accession": "20261119-5133",
+  "filer": "Olabanji John Ogunyemi",
+  "org_type": "individual",
+  "target": "FERC's June 18 show cause order to PJM",
+  "overall_summary": "A project finance professional supports the reforms because lenders and tax credit buyers need defined terms before they fund solar and storage that will serve large loads. He asks FERC to direct PJM to set study timelines, firm cost estimates, clear flexible load services and defined co-location terms in its tariff.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Capital providers commit only against terms they can underwrite: a known path to interconnection and service, a cost exposure they can quantify, and a schedule that fits the project's other deadlines.",
+      "concern": "Financing depends on a known path, quantifiable cost and a workable schedule.",
+      "bins": [
+        "th:credit",
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "For a solar project financed against the credit, a delay in interconnection or service studies is no longer only a delay.",
+      "concern": "Under the federal credit deadline, study delay can cost a solar project its credit.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "I encourage the Commission to require that the procedures PJM adopts for large loads, and for the generation serving them, include defined study timelines of that kind, so that projects can plan against the statutory deadline with confidence.",
+      "concern": "PJM large load procedures should carry defined study timelines.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "A pro forma agreement with estimates that are binding, or bounded within a stated range, would let capital providers size their commitments with confidence while still protecting other customers from cost shifts.",
+      "concern": "Cost recovery agreements should have binding or bounded upgrade estimates.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "Clear rules defining how such a flexible load is served, and how its storage is treated, would let that storage be financed on firmer ground and built where it can do the most for reliability.",
+      "concern": "Clear flexible load service rules would support storage financing.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 6,
+      "text": "Defined Tariff terms would allow generation serving these loads to be underwritten on the same basis as other generation, and would reduce the number of projects that stall before financial close.",
+      "concern": "Co-location and proximate generation terms should be fixed in the tariff.",
+      "bins": [
+        "pr:proximate",
+        "pr:colo"
+      ],
+      "page": 4
+    },
+    {
+      "id": 7,
+      "text": "In reporting how it will ensure adequate generation to serve large loads, PJM should account for the output that generation actually delivers, not only its nameplate capacity.",
+      "concern": "PJM's adequacy report should count delivered output.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Study timelines support financing",
+      "stance": "support",
+      "description": "He supports large load study procedures and asks that they carry defined timelines, because delay can cost a solar project its federal credit and its financing.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Cost estimates should be firm",
+      "stance": "support",
+      "description": "He supports cost transparency and a pro forma agreement, and asks for binding or bounded estimates so lenders can size debt.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Clear flexible load services help storage",
+      "stance": "support",
+      "description": "He says clear rules for flexible large loads would let storage paired with those loads be financed.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Define proximate generation terms in advance",
+      "stance": "support",
+      "description": "He asks that rates, terms and conditions for generation serving proximate load be set out in the tariff so lenders can underwrite them.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Co-location terms should be defined",
+      "stance": "support",
+      "description": "He wants co-located load terms fixed before financial close so projects do not stall.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Financeable terms need certainty",
+      "stance": "support",
+      "description": "He says lenders and tax credit buyers fund only projects with a known interconnection path, quantifiable cost and a fitting schedule.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Adequacy should count delivered output",
+      "stance": "support",
+      "description": "He asks that PJM's generation adequacy report reflect delivered output and not nameplate capacity alone.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM tariff should set financeable terms",
+      "stance": "support",
+      "description": "He urges FERC to direct PJM to put these terms in its tariff.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261119-5133",
+  "proceeding": "sc-pjm",
+  "docket": "EL26-67-000",
+  "filed": "2026-11-19",
+  "source_text": "sources/filings/text/20261119-5133_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "flex",
+      "proximate",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "credit"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

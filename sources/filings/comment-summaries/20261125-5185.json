@@ -1,0 +1,172 @@
+{
+  "accession": "20261125-5185",
+  "filer": "Anthony Salisbury",
+  "org_type": "individual",
+  "target": "ISO-NE's Nov 13 large load tariff filing and FERC's June 18 show cause order",
+  "overall_summary": "In supplemental comments, a Maine resident asks FERC to condition acceptance of ISO-NE's framework on the show cause order's own directives. He wants alternative transmission technologies studied, a megawatt threshold for behind-the-meter netting, firmer cost recovery terms, study discipline, and gross-demand ancillary charges for co-located load.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I ask the Commission to accept the filing only if the tariff requires the evaluation the order describes, in every large-load study, with the study-report demonstration the order specifies when conventional upgrades are chosen instead.",
+      "concern": "Alternative transmission technologies should be evaluated in every large load study.",
+      "bins": [
+        "pr:study",
+        "rg:isone"
+      ],
+      "page": null
+    },
+    {
+      "id": 2,
+      "text": "On a system that size, the difference between the least-cost solution and the default solution is not a rounding error.",
+      "concern": "Unnecessary builds add cost to other customers on a small system.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": null
+    },
+    {
+      "id": 3,
+      "text": "I ask the Commission not to accept a framework that leaves the netting rule untouched: the tariff should set a megawatt materiality threshold for netting at a particular electrical location, end or re-price netting above it, and provide the reasonable transition the order envisions for customers below it.",
+      "concern": "Behind-the-meter netting needs a megawatt threshold.",
+      "bins": [
+        "pr:colo",
+        "pr:cost"
+      ],
+      "page": null
+    },
+    {
+      "id": 4,
+      "text": "A minimum contribution keyed to anything less than the studied request invites the shortfall the agreement exists to prevent.",
+      "concern": "The minimum contribution should rest on the megawatts requested.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": null
+    },
+    {
+      "id": 5,
+      "text": "That workpaper would convert the crediting my original comments asked the Commission to enforce into a public, annual, checkable record.",
+      "concern": "A formula rate workpaper would make crediting auditable.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": null
+    },
+    {
+      "id": 6,
+      "text": "An unfiled side agreement should never displace the pro forma one.",
+      "concern": "A load's own agreement with a transmission owner should substitute only if filed and comparably protective.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": null
+    },
+    {
+      "id": 7,
+      "text": "I ask the Commission to treat the study deadline, the escalating readiness requirements, and the duplicate-request disclosure as elements of the framework it accepts, not as details to be settled later.",
+      "concern": "Study deadlines, readiness steps and duplicate request disclosure belong in the accepted framework.",
+      "bins": [
+        "pr:study",
+        "th:registry"
+      ],
+      "page": null
+    },
+    {
+      "id": 8,
+      "text": "Both points are cost causation in its simplest form: pay for what you use, and name who is responsible.",
+      "concern": "Co-located load should pay gross-demand ancillary charges and always have a responsible customer.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": null
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Require alternative technology evaluation",
+      "stance": "support",
+      "description": "He asks FERC to condition acceptance on the order's directive to evaluate alternative transmission technologies in every large load study, and on its study deadline and readiness requirements.",
+      "quote_ids": [
+        1,
+        7
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Hold cost recovery to the order's terms",
+      "stance": "support",
+      "description": "He asks for a minimum contribution based on requested megawatts, an auditable crediting workpaper, and filed agreements that match the pro forma protections.",
+      "quote_ids": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Limit netting and charge co-located load",
+      "stance": "support",
+      "description": "He wants a megawatt threshold on behind-the-meter netting, gross-demand ancillary charges, and a responsible customer for every co-located arrangement.",
+      "quote_ids": [
+        3,
+        8
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Side agreements need filing",
+      "stance": "oppose",
+      "description": "He accepts a load's own agreement as a substitute only if it is filed and gives comparable or greater protection against cost shifting.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Disclose duplicate study requests",
+      "stance": "support",
+      "description": "He asks that duplicate request disclosure be part of the accepted framework to curb speculative demand.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "Accept ISO-NE filing only with order directives",
+      "stance": "mixed",
+      "description": "He supports the framework's direction but asks that acceptance depend on the tariff meeting the show cause order's specific directives.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261125-5185",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-11-25",
+  "source_text": "sources/filings/text/20261125-5185_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "study"
+    ],
+    "th": [
+      "credit",
+      "registry"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "accession": "20261026-4001",
+  "filer": "National Congress of American Indians",
+  "org_type": "other",
+  "target": "the show cause proceedings on large load interconnection",
+  "overall_summary": "NCAI transmits a resolution asking FERC to impose a moratorium on approvals supporting hyperscale data centers until an independent impact assessment is done. It also asks for binding cost protections for ratepayers and mandatory Tribal consultation.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NCAI formally calls upon the FERC to impose an immediate moratorium on the issuance of any related certificates, transmission approvals, or regulatory authorizations supporting hyperscale data centers until a comprehensive, independent impact assessment is completed.",
+      "concern": "FERC should pause approvals for hyperscale data centers pending an independent assessment.",
+      "bins": [
+        "topic:hyperscale-moratorium",
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "without proper regulatory safeguards, the substantial costs of these infrastructure upgrades are frequently shifted onto existing residential and Tribal ratepayers.",
+      "concern": "Upgrade costs get pushed onto existing residential and Tribal customers.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "The FERC must require rigorous, independent, and conflict-free assessments of how these facilities impact regional resource adequacy and transmission congestion, ensuring transparent economic analysis of the true costs required to support their operations.",
+      "concern": "FERC should require independent assessments of resource adequacy and congestion effects.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "The FERC must engage Tribal Nations as sovereign partners at the outset of any transmission planning or interconnection process related to these developments",
+      "concern": "Tribal Nations must be consulted from the start of planning and interconnection.",
+      "bins": [
+        "topic:tribal-consultation"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:hyperscale-moratorium",
+      "name": "Pause data center approvals pending assessment",
+      "stance": "support",
+      "description": "NCAI asks FERC to halt certificates, transmission approvals and authorizations supporting hyperscale data centers until an independent assessment is complete.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Facility operators bear upgrade costs",
+      "stance": "support",
+      "description": "NCAI says costs attributable to data center demand should fall on facility operators and not on existing residential or Tribal ratepayers.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Independent adequacy and congestion assessment",
+      "stance": "support",
+      "description": "NCAI wants rigorous, independent, conflict-free assessments of resource adequacy and congestion effects of large facilities.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "topic:tribal-consultation",
+      "name": "Mandatory government-to-government Tribal consultation",
+      "stance": "support",
+      "description": "NCAI asks FERC to engage Tribal Nations as sovereign partners at the start of planning and interconnection processes.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20261026-4001",
+  "proceeding": "sc-multi",
+  "docket": "EL26-67-000",
+  "filed": "2026-10-26",
+  "source_text": "sources/text/abeyance/filing-20261026-4001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": []
+  }
+}

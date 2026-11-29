@@ -1,0 +1,98 @@
+{
+  "accession": "20260722-5175",
+  "filer": "Allegheny Electric Cooperative",
+  "org_type": "transmission_owner",
+  "target": "FERC's June 18 show cause order to PJM",
+  "overall_summary": "Allegheny, a non-profit generation and transmission cooperative, asks FERC to rescind the show cause order as to it because it is not a public utility. It offers to help PJM respond.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Allegheny is not a public utility subject to FERC jurisdiction, pursuant to Section 201(f) of the Federal Power Act.",
+      "concern": "It is a cooperative outside FERC's public utility jurisdiction.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "Allegheny believes that the Show Cause Order directed to it was issued in error.",
+      "concern": "The order should not have been directed to it.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "Allegheny respectfully requests that the Commission rescind the PJM Show Cause Order against it, as a non-public utility",
+      "concern": "It requests rescission of the order as to itself.",
+      "bins": [
+        "th:procedure",
+        "rg:pjm"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "pledges to cooperate with PJM, to the extent that PJM requests assistance from Allegheny, in crafting its response.",
+      "concern": "It will help PJM respond.",
+      "bins": [
+        "rg:pjm"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Non-public utility outside FERC jurisdiction",
+      "stance": "oppose",
+      "description": "Allegheny says Section 201(f) exempts it from FERC jurisdiction, like the other non-public utilities the order excluded.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Rescind the order as to Allegheny",
+      "stance": "support",
+      "description": "Allegheny asks for rescission under Rule 212 and a waiver of any notice and comment periods.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "Will assist PJM's response",
+      "stance": "neutral",
+      "description": "Allegheny acknowledges FERC's authority to review its tariff provisions within PJM's tariff and pledges cooperation with PJM.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260722-5175",
+  "proceeding": "sc-pjm",
+  "docket": "EL26-67-000",
+  "filed": "2026-07-22",
+  "source_text": "sources/text/abeyance/filing-20260722-5175.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "retail"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

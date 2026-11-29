@@ -1,0 +1,116 @@
+{
+  "accession": "20261120-5356",
+  "filer": "Electricity Consumers Resource Council",
+  "org_type": "industrial",
+  "target": "NERC's petition to register computational load entities",
+  "overall_summary": "ELCON, which represents large industrial consumers, generally supports the registration criteria because they exclude manufacturing and industrial loads. It asks FERC to keep that distinction clear and to examine carefully whether section 215 reaches end-use customers as users.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ELCON generally supports these efforts to ensure reliable interconnection of emerging large computational loads while balancing the need to facilitate economic growth.",
+      "concern": "General support for the registration effort.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "ELCON urges the Commission to ensure that the approved regulatory criteria maintains an unambiguous distinction between facilities whose primary commercial output is computational and industrial sites with incidental IT usage for process controls or enterprise management.",
+      "concern": "Industrial sites with incidental IT must stay outside registration.",
+      "bins": [
+        "topic:industrial-load-exclusion"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The LLWG's technical data further demonstrates that the emerging reliability risks prompting federal response and the subsequent large load registration efforts are driven almost exclusively by electronic computational loads, which are projected to represent approximately 90% of large load additions by 2027.",
+      "concern": "Reliability risk comes from computational loads, not industrial loads.",
+      "bins": [
+        "topic:industrial-load-exclusion"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "ELCON cautions the Commission to fully consider the broader jurisdictional implications of interpreting the statutory term \"users\" under FPA Section 215 to grant federal compliance jurisdiction over “end-use customers.”",
+      "concern": "Warns that treating end-use customers as users has wide jurisdictional implications.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "The existing NERC framework is built upon registered entities, such as Transmission Operators and Balancing Authorities, that possess the wide-area visibility, control room protocols, and institutional mandate to plan and operate the grid.",
+      "concern": "Consumers lack the capabilities of existing registered entities.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 5
+    },
+    {
+      "id": 6,
+      "text": "ELCON respectfully requests that the Commission approve NERC's proposed registry criteria with the recognition that traditional industrial and manufacturing loads fall outside the intended scope of these criteria, as they do not exhibit the targeted risk behaviors.",
+      "concern": "Asks for approval with recognition that industrial load is outside scope.",
+      "bins": [
+        "topic:industrial-load-exclusion",
+        "th:registry"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Approve criteria with industrial carve-out",
+      "stance": "support",
+      "description": "ELCON generally supports the registry for computational loads and asks FERC to approve the criteria with industrial and manufacturing loads recognized as outside them.",
+      "quote_ids": [
+        1,
+        6
+      ]
+    },
+    {
+      "key": "topic:industrial-load-exclusion",
+      "name": "Keep industrial load outside registration",
+      "stance": "support",
+      "description": "ELCON says industrial loads are process driven and predictable, unlike computational loads. It asks FERC to preserve an unambiguous line between the two.",
+      "quote_ids": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Section 215 reach over consumers unclear",
+      "stance": "mixed",
+      "description": "ELCON cautions that Congress may not have meant section 215 users to include end-use customers. It asks FERC to examine those limits so this docket sets no unintended precedent.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261120-5356",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-11-20",
+  "source_text": "sources/filings/text/20261120-5356_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry",
+      "retail"
+    ],
+    "rg": []
+  }
+}

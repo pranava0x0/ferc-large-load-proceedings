@@ -1,0 +1,256 @@
+{
+  "accession": "20261120-5383",
+  "filer": "Data Center Coalition",
+  "org_type": "trade_assoc",
+  "target": "NERC's petition to register computational load entities",
+  "overall_summary": "The Data Center Coalition says NERC's registration criteria exceed FERC's authority under section 215 and are too vague to give notice of who must register. It asks FERC to remand the criteria to NERC, and argues the 50 MW threshold should be 75 MW.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NERC’s proposed registration criteria exceed the bounds of the Commission’s jurisdiction under the FPA.",
+      "concern": "The criteria go beyond section 215 of the Federal Power Act.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "NERC’s proposal, however, would require the registration of retail loads based on little more than that they have been supplied with electricity over equipment that connects at some point with the BPS.",
+      "concern": "Retail customers would register only because upstream equipment touches the bulk power system.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "An entity that owns a building served at retail by a utility employs nothing on the BPS.",
+      "concern": "A retail customer is not a user of the bulk power system.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 9
+    },
+    {
+      "id": 4,
+      "text": "Transmission Owners, Transmission Operators, Balancing Authorities, and Distribution Providers that serve computational loads are already registered entities subject to the Commission’s jurisdiction and NERC may require them to address the integration of large loads through interconnection requirements and other Reliability Standards.",
+      "concern": "Reliability risks can be handled through entities already registered.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 14
+    },
+    {
+      "id": 5,
+      "text": "Accordingly, the Commission should find that NERC’s proposed registration criteria exceed the bounds of FPA Section 215 and remand them to NERC with directions to revise the Computational Load Site definition and associated registry criteria to align with the limitations established by Congress.",
+      "concern": "DCC asks FERC to remand the criteria to NERC for revision.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 15
+    },
+    {
+      "id": 6,
+      "text": "DCC is not opposed to a computational load registration framework that borrows from the owner/operator framework NERC applies in the transmission and generation context.",
+      "concern": "DCC accepts an owner and operator model if it fits how data centers are organized.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 15
+    },
+    {
+      "id": 7,
+      "text": "NERC’s proposed registry criteria also fails to provide clear notice of the scope of entities that are subject to the registration requirements.",
+      "concern": "Entities cannot tell from the criteria whether they must register.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 3
+    },
+    {
+      "id": 8,
+      "text": "It is, for instance, not clear whether the owner of a data center shell, the tenant owning the computational equipment within the shell, the entity owning other aspects of the data center site (e.g. real estate, power infrastructure), or all of the above is properly classified as the Computational Load Owner.",
+      "concern": "Several parties at a data center could be the owner.",
+      "bins": [
+        "topic:owner-operator-definitions"
+      ],
+      "page": 3
+    },
+    {
+      "id": 9,
+      "text": "The problem with this definition is that there are multiple entities involved in a data center that have the potential to impact the day-to-day control of the site’s “electrical operations.”",
+      "concern": "NERC's description of an operator fits many parties at one site.",
+      "bins": [
+        "topic:owner-operator-definitions"
+      ],
+      "page": 16
+    },
+    {
+      "id": 10,
+      "text": "This problem is likely to be particularly acute at multi-tenant sites.",
+      "concern": "Multi-tenant data centers face the most confusion about who registers.",
+      "bins": [
+        "topic:owner-operator-definitions"
+      ],
+      "page": 17
+    },
+    {
+      "id": 11,
+      "text": "And leaving the determination of whether loads should be treated as being at a single location to the discretion of a Regional Entity means that the standard applied in one region may be radically different than the standard applied in another.",
+      "concern": "Single location left to Regional Entity discretion will vary by region.",
+      "bins": [
+        "topic:site-definition"
+      ],
+      "page": 20
+    },
+    {
+      "id": 12,
+      "text": "Indeed, whether a load “primarily” consists of IT infrastructure used for computational activities is largely subjective, which means that the determination of whether a large load qualifies as a Computational Load Site will, as with other components of the definition, be left to Regional Entities to determine on a case-by-case basis.",
+      "concern": "The word primarily leaves mixed-use loads guessing whether they are covered.",
+      "bins": [
+        "topic:site-definition"
+      ],
+      "page": 22
+    },
+    {
+      "id": 13,
+      "text": "The practical effect of this timeline is that compliance with these standards could be required as early as the end of 2027 or early 2028 while entities are awaiting a Regional Entity’s determination as to whether they meet NERC’s vague registration criteria.",
+      "concern": "Compliance dates could arrive before registration decisions are made.",
+      "bins": [
+        "topic:implementation-timeline"
+      ],
+      "page": 5
+    },
+    {
+      "id": 14,
+      "text": "NERC also has failed to demonstrate that its proposal to register entities that own or operate a computational load of 50 MW or more is just and reasonable.",
+      "concern": "NERC has not justified the 50 MW level.",
+      "bins": [
+        "topic:registration-threshold"
+      ],
+      "page": 5
+    },
+    {
+      "id": 15,
+      "text": "But NERC has not demonstrated that loads above 50 MW pose an aggregate risk to the BPS.",
+      "concern": "NERC's own data show little added coverage from the 50 MW level.",
+      "bins": [
+        "topic:registration-threshold"
+      ],
+      "page": 24
+    },
+    {
+      "id": 16,
+      "text": "Increasing the threshold to 75 MW would strike a reasonable balance between protecting against reliability risks and avoiding unnecessary compliance burdens.",
+      "concern": "DCC proposes a 75 MW threshold.",
+      "bins": [
+        "topic:registration-threshold"
+      ],
+      "page": 25
+    },
+    {
+      "id": 17,
+      "text": "the Commission should direct NERC to specify in the registry criteria that the amount of connected load will be based on the amount of load that has been placed in service.",
+      "concern": "For phased campuses, count only load in service toward the threshold.",
+      "bins": [
+        "topic:phased-campuses"
+      ],
+      "page": 25
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Registration exceeds section 215 authority",
+      "stance": "oppose",
+      "description": "DCC says the criteria reach retail customers that are not users, owners or operators of the bulk power system. It asks FERC to remand them and notes that already registered entities can address the risks.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Accepts registry but criteria lack notice",
+      "stance": "mixed",
+      "description": "DCC does not oppose an owner and operator registration framework. It says the proposed criteria do not give clear notice of who must register.",
+      "quote_ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "key": "topic:owner-operator-definitions",
+      "name": "Owner and operator definitions are unclear",
+      "stance": "oppose",
+      "description": "DCC says many parties at a data center could be called the owner or operator. It says this is worst at multi-tenant sites.",
+      "quote_ids": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "key": "topic:site-definition",
+      "name": "Site definition is subjective and varies",
+      "stance": "oppose",
+      "description": "DCC says leaving single location and the word primarily to Regional Entity discretion will produce different results across regions. It says mixed-use loads cannot tell whether they are covered.",
+      "quote_ids": [
+        11,
+        12
+      ]
+    },
+    {
+      "key": "topic:registration-threshold",
+      "name": "50 MW threshold reaches low-impact loads",
+      "stance": "oppose",
+      "description": "DCC says NERC has not shown that loads above 50 MW pose an aggregate risk. It proposes a 75 MW threshold as a reasonable balance.",
+      "quote_ids": [
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "key": "topic:implementation-timeline",
+      "name": "Compliance could precede registration decisions",
+      "stance": "oppose",
+      "description": "DCC says compliance with the new standards could be required by the end of 2027 or early 2028. Entities would still be waiting for Regional Entity registration decisions.",
+      "quote_ids": [
+        13
+      ]
+    },
+    {
+      "key": "topic:phased-campuses",
+      "name": "Count only load placed in service",
+      "stance": "mixed",
+      "description": "DCC says it is unclear whether a phased campus is measured by energized load or planned load. It asks FERC to direct NERC to use load placed in service.",
+      "quote_ids": [
+        17
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261120-5383",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-11-20",
+  "source_text": "sources/filings/text/20261120-5383_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry",
+      "retail"
+    ],
+    "rg": []
+  }
+}

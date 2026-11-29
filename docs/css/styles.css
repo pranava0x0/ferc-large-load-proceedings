@@ -1631,3 +1631,36 @@ details.acc { margin-top: 6px; }
   .fd-who, .fd-kind { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .fd-tease, .fd-unread { grid-column: auto; }
 }
+
+/* Comparison table: a status line per cell (the site's reading), and the parameter table under it. */
+.xw-st { margin: 0 0 6px; font-size: 12px; line-height: 1.35; }
+.xw-st-k { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; }
+.xw-st-k::before { content: ""; width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--ink); box-sizing: border-box; flex: none; }
+.xw-st-filed .xw-st-k::before { background: var(--ink); }
+.xw-st-alternative .xw-st-k::before, .xw-st-owners .xw-st-k::before, .xw-st-partial .xw-st-k::before { background: linear-gradient(90deg, var(--ink) 50%, transparent 50%); }
+.xw-st-why { display: block; color: var(--text-muted); }
+.xw-note { font-size: 12.5px; color: var(--text-muted); margin: -10px 0 20px; max-width: 70ch; }
+.xw-params caption { padding-top: 4px; }
+
+/* Comment analysis inside a proceeding (Filings tab). */
+.ca { margin: 14px 0 0; border: 1px solid var(--rule); border-radius: 6px; }
+.ca-sum { cursor: pointer; padding: 9px 12px; font-size: 14px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.ca-t { font-weight: 700; }
+.ca-n { color: var(--text-muted); font-size: 12.5px; }
+.ca-body { padding: 0 12px 12px; }
+.ca-note { font-size: 12.5px; color: var(--text-muted); margin: 0 0 10px; max-width: 70ch; }
+.ca-h { font-size: 12.5px; font-weight: 700; color: var(--text-secondary); margin: 14px 0 6px; }
+.ca-fl { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+.ca-fl li { font-size: 13px; line-height: 1.45; }
+.ca-filer { font-weight: 700; }
+.ca-type { color: var(--text-muted); font-size: 12px; }
+.ca-sumry, .ca-target { display: block; }
+.ca-target { color: var(--text-muted); font-size: 12px; }
+.ca-issue { border-top: 1px solid var(--rule); }
+.ca-isum { cursor: pointer; padding: 8px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 13.5px; }
+.ca-ititle { font-weight: 700; }
+.ca-issue > .cm-binitem { margin: 0 0 12px; }
+.ca-q { margin: 0; padding-left: 1.1em; font-size: 12.5px; line-height: 1.5; color: var(--text-secondary); }
+.ca-q li + li { margin-top: 4px; }
+.fg-filtering .ca { display: none; }
+@media (pointer: coarse) { .ca-sum, .ca-isum { min-height: 44px; } }
