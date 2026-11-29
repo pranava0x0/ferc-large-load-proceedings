@@ -830,6 +830,15 @@ Format: date · area · description · root cause (code/test/data/source) · sta
   20250423-5217 (ACEG, co-location) timed out twice. **Root cause:** source-side (restricted) and environment (timeout).
   **Status:** Open for 20250423-5217 (retry); the five restricted files are a known structural gap, do not re-fetch.
 
+### 2026-11-29 · record tier · a 4,906-page petition ingested whole
+- **Area:** `tools/ingest-record-tier.py`. **What:** NERC's RD27-3 petition produced 8.7 MB of page text and a 17 MB reader, nearly all of it exhibits. **Root cause:** code bug; ingest had no way to keep a filing's argument and leave its exhibits to eLibrary. **Status:** Fixed; `BODY_PAGES` caps the petition at 66 pages and the reader states the range.
+
+### 2026-11-29 · readers · position quote checked against the cover letter
+- **Area:** `tools/build-filing-readers.mjs`, `tools/build-record-data.mjs`, `docs/js/app.js`. **What:** EdgeConneX's quote is on p. 3 of the filing's second file; the build checked it against the one-page cover letter and the app would have linked there. **Root cause:** code bug; a position's reading was always the first file of its accession. **Status:** Fixed with an optional `quote_slug`, validated to be a reading of the same accession.
+
+### 2026-11-29 · tests · ER27-484 notice no longer a known gap
+- **Area:** `tests/procedural.test.mjs`. **What:** the board test listed ER27-484 as unverifiable because its notice (20261113-3088) was not committed. It is now in the record tier, so the test checks 28 dockets and allows one exception (EL26-68). **Root cause:** test bug (stale exception list). **Status:** Fixed.
+
 ### 2026-11-21 · record tier · tariff sheets ingested as readings
 - **Area:** `tools/ingest-record-tier.py`. **What:** SPP's clean and redline tariff sheets (`Clean8548-….pdf`, `Marked8551-….pdf`) were kept as readings. **Root cause:** code bug; `\bclean\b` does not match before a digit. **Status:** Fixed in the Nov 21 refresh commit; the filter now uses letter lookarounds.
 

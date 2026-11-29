@@ -8,12 +8,23 @@
 - **Comment-date board, next steps (2026-11-28, medium).** The board shipped on Timeline (`#timeline/dates`,
   `procedural.commentDates`) for the 29 dockets filed in answer to the show cause orders. Still to do: carry it
   into `llms.txt` and the docket pages; add the dated steps outside those filings (ER27-454 on Nov 30, EL27-11 on
-  Dec 21, the EL26-108 briefs on Jan 11); commit the Nov 13 notice (20261113-3088) so ER27-484's date is tested
-  like the rest. It is on no swept sheet, so `ingest-record-tier` refuses it.
+  Dec 21, the EL26-108 briefs on Jan 11); add RD27-3's Dec 17 date (now a Timeline deadline only). Done 2026-11-29: the Nov 13 notice is committed and
+  ER27-484's date is tested.
 - **Contract terms side by side (2026-11-28, HIGH).** A table of the security and minimum-commitment terms in
   each region's filing: SPP's $500,000 per MW and $25 million cap, the PJM owners' 80% to 100% benchmark, MISO's
-  two cost recovery agreements, the three California utilities' security terms, ISO-NE's and NYISO's. Needs the
-  California owner filings read (only CAISO's letter was).
+  two cost recovery agreements, the three California utilities' security terms, ISO-NE's and NYISO's. The
+  California and New York owner filings were read on 2026-11-29 and their terms are in `perspectives.json`
+  (SCE, PG&E and SDG&E: security of five years of a minimum annual revenue obligation; New York: 15-year
+  recovery with a residual charge on early exit). The table itself is the remaining work.
+- **NERC lane (2026-11-29, medium).** The registry (RR27-1) and standards (RD27-3) are on the Timeline and in
+  Filings as context. Worth a card on the Now tab if FERC acts: it is the first time end-use customers would be
+  registered, and data center groups contest the authority. Read the Dec 17 comments on the standards.
+- **Unread from the Nov 16 week (2026-11-29, medium).** LS Power Grid New York, the smaller California owners,
+  SPP's deficiency response (20261119-5176), PJM's EL25-49 withdrawal motion, Rep. Spartz's Nov 10 comment
+  (20261110-4002), three short RR27-1 comments.
+- **Retail agreements filed at FERC out of caution (2026-11-29, low).** Cheyenne Light filed Microsoft's three
+  facility agreements citing the PJM order. Search for other utilities doing the same; it would show the orders
+  reaching past the six RTOs.
 - **Intervenor matrix (2026-11-28, medium).** Who intervened where: Google in about 17 regional dockets, API in 6,
   SEIA in every California owner docket. The doc-less intervention rows are already in `sheet-baseline.json`.
 - **Legislation lane (2026-11-28, medium).** Four motions cite a pending bill (the Bipartisan American

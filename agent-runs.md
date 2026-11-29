@@ -736,3 +736,9 @@ filings were printed to read them: next time print the argument section and the 
 
 Follow-on, same session: comment-date board (data, renderer, four tests, `#timeline/dates`). No agents. About 45
 tool calls inline; two FERC notices fetched to check the 29 noticed dates, one of them now committed as page text.
+
+## 2026-11-29 · Dockets around the Nov 16 filing date (same branch)
+No agents. Main loop (Claude Fable 5.2), about 75 tool calls: four phrase searches of eLibrary, seven docket
+sheets swept, 19 filings fetched and ingested (549 in the record tier), 16 positions with page-checked quotes,
+seven timeline events. The costly step was a 4,906-page petition ingested whole before the page cap existed, and
+two early reads that printed too much text; later reads used a regex with a character cap per hit.
