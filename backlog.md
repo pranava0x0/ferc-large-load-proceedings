@@ -1,5 +1,18 @@
 # backlog.md
 
+- **Comment analysis, next chunks (2026-11-29, medium).** Chunk 1 is done: 36 filings across the six show cause
+  dockets, three response dockets and NERC RR27-1, about 707K agent tokens. Sized and waiting for a go-ahead:
+  MISO LARS (24 filings, 107K body tokens), MISO ZGIA (11, 45K), MISO IRR (14, 76K), ATC (5, 19K); then the PJM
+  rounds, which are an order of magnitude larger: co-location (161 filings, 1.07M), large load definition
+  (73, 475K), backstop (63, 386K), governance AD26-7 (108, 453K). Add each id to `ROUNDS` in
+  `tools/filing-comments.mjs`. Comments on the November response filings are mostly due Dec 7 to mid-January;
+  rerun `corpus` and `worklist` after each ingest.
+- **A person should review the 36 comment summaries (2026-11-29, medium).** They are model-read with
+  `verified: false`. Quotes are checked against the text by code; stance and bin choice are not.
+- **Parameter table gaps (2026-11-29, low).** MISO's behind-the-meter rule is "None read". PJM's Readiness
+  Deposit amount and NYISO's security terms were not found in the transmittal pages searched and may sit in the
+  tariff sheets.
+
 - **`core-data.js` is the largest blocking asset (107 KB gzip, 374 KB raw; checked 2026-11-23).** (medium)
   `build-delivery-data` already split the News bodies into lazy `news-data.js`, and comments and the record tier
   load lazily. Every tab still reads `D.SOURCES` from the core file, so a further cut (timeline bodies, sources
