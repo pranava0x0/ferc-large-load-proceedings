@@ -1,0 +1,160 @@
+{
+  "accession": "20260708-5103",
+  "filer": "Global Capacity Alliance",
+  "org_type": "trade_assoc",
+  "target": "FERC's June 18 show cause orders to the RTOs and ISOs",
+  "overall_summary": "The Alliance moves to intervene and proposes front-of-the-meter netting, which pairs a co-located load and resource under a private contract until upgrades are built. It asks FERC to direct RTOs to evaluate this framework in their responses.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Front-of-The-Meter (FTM) Netting can unlock this market, allowing interim flexible load to firm their service privately by bringing-your-own-capacity (BYOC, e.g. gas or BESS) while upgrades are built.",
+      "concern": "Flexible loads can firm service with their own capacity while waiting for upgrades.",
+      "bins": [
+        "pr:flex",
+        "pr:colo"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "developers are exploring Behind-The-Meter (BTM) configurations, which inadvertently divorce new generation from grid planning, obscures real-time operations and introduces cost-shifting concerns.",
+      "concern": "Behind-the-meter setups hide generation from grid planning.",
+      "bins": [
+        "pr:colo",
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "FTM-Netting requires no changes to existing transmission planning processes.",
+      "concern": "The framework fits current planning rules.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "During system-wide emergencies, the Market Participant deterministically drops the shield, returning both assets to standard SCED dispatch and curtailment.",
+      "concern": "The protection ends in system emergencies, so reliability is preserved.",
+      "bins": [
+        "pr:flex",
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "To firm their load developers must fund new resources without ratepayer subsidy that eventually integrate into the market.",
+      "concern": "Developers, not ratepayers, fund the new capacity.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 6,
+      "text": "the GCA urges the Commission to direct the RTOs and ISOs, in responding to the June 18, 2026, Show Cause Orders, to actively evaluate and incorporate Front-of-the-Meter (FTM) Netting frameworks and independent standard-setting coordination pathways into their respective compliance strategies.",
+      "concern": "RTOs should evaluate FTM netting in their show cause responses.",
+      "bins": [
+        "pr:flex",
+        "th:procedure"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Pair flexible load with its own resource",
+      "stance": "support",
+      "description": "The Alliance proposes netting a co-located load and resource under a private contract so the load is shielded from routine curtailment, with a release in emergencies.",
+      "quote_ids": [
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Prefer front-of-meter to behind-the-meter",
+      "stance": "support",
+      "description": "The Alliance says separately metered pairs stay visible to RTO planning, unlike behind-the-meter configurations.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Keep new generation visible to RTOs",
+      "stance": "support",
+      "description": "The Alliance says netting halts the move behind the meter and keeps generation in planning models.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Netting needs no planning changes",
+      "stance": "support",
+      "description": "The Alliance says paired assets are studied as standard independent interconnections under existing processes.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Emergency release preserves reliability",
+      "stance": "support",
+      "description": "The Alliance says the load drops its shield in system-wide emergencies and returns to standard dispatch and curtailment.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Developers fund capacity without subsidy",
+      "stance": "support",
+      "description": "The Alliance says developers pay for firming resources, which can lower average rates by raising utilization.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Direct RTOs to evaluate FTM netting",
+      "stance": "support",
+      "description": "The Alliance asks for intervenor status and for RTOs to incorporate its framework and independent standard-setting pathways into compliance strategies.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260708-5103",
+  "proceeding": "sc-multi",
+  "docket": "EL26-67-000",
+  "filed": "2026-07-08",
+  "source_text": "sources/text/abeyance/filing-20260708-5103.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "procedure",
+      "registry"
+    ],
+    "rg": []
+  }
+}

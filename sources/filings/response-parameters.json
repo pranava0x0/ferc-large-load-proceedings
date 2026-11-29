@@ -1,0 +1,542 @@
+{
+ "note": "Parameters the six operators (and, where `by` names one, a transmission owner) put in the filings answering the June 18, 2026 orders. Each value cites a reading and page with a verbatim quote. An empty cell means no value has been read from the filing; it does not mean the filing is silent.",
+ "asOf": "2026-11-29",
+ "rows": [
+  {
+   "key": "threshold",
+   "label": "Large load threshold",
+   "cells": {
+    "PJM": [
+     {
+      "v": "Over 50 MW at one location",
+      "slug": "filing-er27-531-pjm-large-loads",
+      "pg": 7,
+      "quote": "PJM will require Large Loads (i.e., loads over 50 MW at a single location) to be identified on a registry"
+     }
+    ],
+    "MISO": [
+     {
+      "v": "50 MW new, or 25 MW of growth at an existing load",
+      "slug": "filing-er27-526-miso-large-loads",
+      "pg": 54,
+      "quote": "establishes the LLPR process for new loads of 50 MW or more and existing loads increasing by at least 25 MW in the aggregate"
+     }
+    ],
+    "SPP": [
+     {
+      "v": "10 MW at 69 kV or below; 50 MW above 69 kV",
+      "slug": "rec-20261118-5252",
+      "pg": 1,
+      "quote": "(1) 10 MW or more if connected to the Transmission System at a voltage level less than or equal to 69 kV; or (2) 50 MW or more if connected to the Transmission System at a voltage level greater than 69 kV"
+     }
+    ],
+    "CAISO": [
+     {
+      "v": "Peak load of 50 MW or more",
+      "slug": "filing-er27-506-caiso-large-loads",
+      "pg": 11,
+      "quote": "peak load of 50 MW or greater"
+     }
+    ],
+    "ISO-NE": [
+     {
+      "v": "50 MW",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 17,
+      "quote": "The definition includes a 50 MW load size which is reasonable for the New England transmission system."
+     }
+    ],
+    "NYISO": [
+     {
+      "v": "Peak of 50 MW or more",
+      "slug": "filing-er27-517-nyiso-large-loads",
+      "pg": 10,
+      "quote": "that has a peak Load of 50 MW or greater connected to the New York State Transmission System"
+     },
+     {
+      "v": "10 MW of growth after a change in use",
+      "slug": "filing-er27-517-nyiso-large-loads",
+      "pg": 38,
+      "quote": "a smaller increase in the peak, gross load amount by 10 MW or greater compared to the baseline MW value"
+     }
+    ]
+   }
+  },
+  {
+   "key": "study",
+   "label": "Study time",
+   "cells": {
+    "PJM": [
+     {
+      "v": "12 months",
+      "slug": "filing-er27-531-pjm-large-loads",
+      "pg": 8,
+      "quote": "The Fast Energization Process proposes key reforms to the existing process to complete studies in 12 months"
+     }
+    ],
+    "MISO": [
+     {
+      "v": "About five months",
+      "slug": "filing-er27-526-miso-large-loads",
+      "pg": 12,
+      "quote": "LLPR is an expedited process designed to be completed in approximately five months."
+     },
+     {
+      "v": "Three cycles a year",
+      "slug": "filing-er27-526-miso-large-loads",
+      "pg": 55,
+      "quote": "Requires LLPR studies three times in a 365-day period with application deadlines posted at least 90 calendar days in advance."
+     }
+    ],
+    "SPP": [
+     {
+      "v": "PALS: report 90 days after study assumptions are agreed",
+      "slug": "rec-20261119-5243",
+      "pg": 15,
+      "quote": "SPP will send a study report to the Transmission Customer and Host Transmission Owner within ninety (90) Calendar Days of all parties"
+     }
+    ],
+    "CAISO": [
+     {
+      "v": "Set in each transmission owner's tariff",
+      "slug": "filing-er27-506-caiso-large-loads",
+      "pg": 28,
+      "quote": "the PTOs will continue to govern and study all load interconnection requests pursuant to their tariffs"
+     }
+    ],
+    "ISO-NE": [
+     {
+      "v": "Final study 120 days after the preliminary one",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 39,
+      "quote": "publish a final Large Load System Impact Study report within 120 days of publishing the preliminary Large Load System Impact Study report"
+     }
+    ],
+    "NYISO": [
+     {
+      "v": "18 to 24 months, with a 90-day system impact study",
+      "slug": "filing-er27-517-nyiso-large-loads",
+      "pg": 14,
+      "quote": "between one year and six months and two years, including a 90-day period for the performance of the System Impact Study"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fees",
+   "label": "Fees and study deposits",
+   "cells": {
+    "PJM": [
+     {
+      "v": "Readiness Deposits, at risk at two decision points",
+      "slug": "filing-er27-531-pjm-large-loads",
+      "pg": 33,
+      "quote": "having Readiness Deposits posted with the Applications and at risk at Decision Points I and II"
+     }
+    ],
+    "MISO": [
+     {
+      "v": "$250,000 application fee",
+      "slug": "filing-er27-526-miso-large-loads",
+      "pg": 14,
+      "quote": "application fee of $250,000"
+     }
+    ],
+    "SPP": [
+     {
+      "v": "PALS: $2,000 application fee",
+      "slug": "rec-20261119-5243",
+      "pg": 15,
+      "quote": "commits it to pay a $2,000 non- refundable application fee"
+     },
+     {
+      "v": "PALS: owner study deposit of up to $10,000",
+      "slug": "rec-20261119-5243",
+      "pg": 15,
+      "quote": "the Host Transmission Owner may require an advance deposit equal to the estimated study cost or $10,000, whichever is less."
+     }
+    ],
+    "CAISO": [
+     {
+      "v": "$500,000 plus $1,000 per MW",
+      "by": "PG&E",
+      "slug": "rec-20261116-5257",
+      "pg": 13,
+      "quote": "The study deposit requirement includes a $500,000 cash deposit and financial security in the amount of $1,000 per MW of requested maximum load"
+     },
+     {
+      "v": "$250,000; readiness deposit of twice that",
+      "by": "SCE",
+      "slug": "rec-20261116-5210",
+      "pg": 10,
+      "quote": "an Interconnection Study Deposit of $250,000, a Commercial Readiness Deposit equal to two times the study deposit"
+     }
+    ],
+    "ISO-NE": [
+     {
+      "v": "$50,000 fee plus a $150,000 study deposit",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 34,
+      "quote": "Initial, non-refundable application fee of $50,000 o Study deposit of $150,000"
+     }
+    ],
+    "NYISO": [
+     {
+      "v": "$100,000 to $200,000 by project size; $100,000 more in the transition cycle",
+      "slug": "filing-er27-517-nyiso-large-loads",
+      "pg": 31,
+      "quote": "Less than 200 MW $100,000 $200,000 Less than 500 MW and greater than or equal to 200 MW $150,000 $250,000 Greater than or equal to 500 MW $200,000 $300,000"
+     }
+    ]
+   }
+  },
+  {
+   "key": "commit",
+   "label": "Cost commitment and security",
+   "cells": {
+    "PJM": [
+     {
+      "v": "Agreement runs at least 10 years from first service",
+      "by": "PJM TOs",
+      "slug": "filing-er27-520-pjm-tos-large-loads",
+      "pg": 80,
+      "quote": "at least ten (10) years after the first Service Date"
+     },
+     {
+      "v": "Upgrade costs stay in the load's zone for 15 years",
+      "by": "PJM TOs",
+      "slug": "filing-er27-520-pjm-tos-large-loads",
+      "pg": 3,
+      "quote": "for 15 years"
+     }
+    ],
+    "MISO": [
+     {
+      "v": "Security equal to the upgrade capital costs",
+      "slug": "filing-er27-526-miso-large-loads",
+      "pg": 26,
+      "quote": "require financial security equal to the Large Load Network Upgrade capital costs once the LL-CRA is executed"
+     }
+    ],
+    "SPP": [
+     {
+      "v": "Customer pays above the lesser of $25 million or $500,000 per MW",
+      "slug": "rec-20261119-5227",
+      "pg": 10,
+      "quote": "The LSHL will require Transmission Customers to pay for any Network Upgrade costs identified in the SPP transmission service process that exceed the lesser of $25 million or $500,000 per MW of transmission service requested."
+     },
+     {
+      "v": "Recovered over no more than 40 years",
+      "slug": "rec-20261119-5227",
+      "pg": 10,
+      "quote": "The directly assigned amount will be recovered as a Transmission Owner-calculated revenue requirement, based on the Transmission Owner’s standard revenue requirement methodology, for no more than forty (40) years."
+     }
+    ],
+    "CAISO": [
+     {
+      "v": "15-year minimum revenue obligation, 5 years of security",
+      "by": "SCE",
+      "slug": "rec-20261116-5210",
+      "pg": 22,
+      "quote": "a 15-year minimum transmission revenue obligation backed by 5 years of security"
+     },
+     {
+      "v": "Security of 5 times the minimum annual obligation",
+      "by": "PG&E",
+      "slug": "rec-20261116-5257",
+      "pg": 31,
+      "quote": "a Financial Security requirement equal to five (5) times the Minimum Annual Revenue Obligation"
+     }
+    ],
+    "ISO-NE": [
+     {
+      "v": "Cost Recovery Charge: the load's revenue requirement less what it pays for service",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 63,
+      "quote": "the Cost Recovery Charge equals the Large Load Revenue Requirement less the Applicable Transmission Service Payments in each period"
+     }
+    ],
+    "NYISO": [
+     {
+      "v": "Cost recovery over a 15-year term",
+      "by": "NY TOs",
+      "slug": "rec-20261116-5335",
+      "pg": 3,
+      "quote": "compresses cost recovery into a 15-year term"
+     },
+     {
+      "v": "20-year minimum revenue contribution per upgrade",
+      "by": "LS Power Grid NY",
+      "slug": "rec-20261116-5286",
+      "pg": 5,
+      "quote": "MTRC Term begins on the actual Upgrade In-Service Date and ends on the day immediately preceding its twentieth anniversary"
+     }
+    ]
+   }
+  },
+  {
+   "key": "btm",
+   "label": "Behind-the-meter generation",
+   "cells": {
+    "PJM": [
+     {
+      "v": "Netting capped at 50 MW",
+      "slug": "filing-er27-531-pjm-large-loads",
+      "pg": 28,
+      "quote": "PJM is proposing revisions to Part III, section 34.2 and Schedule 8 of the RAA to implement the 50 MW netting limit"
+     }
+    ],
+    "MISO": [],
+    "SPP": [
+     {
+      "v": "Requests of 5 MW or more are studied for system impact",
+      "slug": "rec-20261118-5252",
+      "pg": 20,
+      "quote": "For interconnection requests of 5 MW or more that may impact the Transmission System, SPP will evaluate any identified impacts"
+     }
+    ],
+    "CAISO": [
+     {
+      "v": "Backup-only or non-exporting generation stays under retail rules",
+      "slug": "filing-er27-506-caiso-large-loads",
+      "pg": 28,
+      "quote": "These will include large loads with back-up generation only to be used during outages or islanding, and large loads with non-exporting behind-the-meter generation."
+     }
+    ],
+    "ISO-NE": [
+     {
+      "v": "No netting for large loads (threshold of zero MW)",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 18,
+      "quote": "the ISO proposes a netting threshold of zero MW (which applies only to Large Loads)."
+     }
+    ],
+    "NYISO": [
+     {
+      "v": "Ends its behind-the-meter net generation program",
+      "slug": "filing-er27-517-nyiso-large-loads",
+      "pg": 112,
+      "quote": "As such, the NYISO proposes to sunset the program"
+     }
+    ]
+   }
+  },
+  {
+   "key": "flex",
+   "label": "Flexible service and when it is cut",
+   "cells": {
+    "PJM": [
+     {
+      "v": "Interim NITS: interruptible use of spare headroom",
+      "slug": "filing-er27-531-pjm-large-loads",
+      "pg": 38,
+      "quote": "Interim NITS is a transmission service that allows Eligible Customers serving Eligible Load or Large Load to utilize head room on the system as-available on an interruptible basis"
+     },
+     {
+      "v": "Firm Contract Demand: cut on par with firm service",
+      "slug": "filing-er27-531-pjm-large-loads",
+      "pg": 47,
+      "quote": "FCD Transmission Service will be treated as equivalent to NITS and Firm Point-to-Point Transmission Services for purposes of Curtailment."
+     }
+    ],
+    "MISO": [
+     {
+      "v": "GRITS: firm and non-firm contract demand",
+      "slug": "filing-er27-527-miso-grits",
+      "pg": 1,
+      "quote": "GRITS provides a permanent firm and non-firm contract demand-based, Transmission Service option for Large Loads willing and able to limit their withdrawals under specified price and reliability conditions."
+     },
+     {
+      "v": "Interim Non-Firm NITS during build-out",
+      "slug": "filing-er27-526-miso-large-loads",
+      "pg": 5,
+      "quote": "The new Transmission Services available to Large Loads include Firm Service Step Up and Interim Non-Firm NITS service."
+     }
+    ],
+    "SPP": [
+     {
+      "v": "PALS: non-firm, one to ten years",
+      "slug": "rec-20261119-5243",
+      "pg": 3,
+      "quote": "PALS is available for renewable terms of one to ten years and is not tied to the construction of Network Upgrades."
+     },
+     {
+      "v": "Dispatched to 0 MW above $25/MWh",
+      "slug": "rec-20261119-5243",
+      "pg": 31,
+      "quote": "If the LMP at the PAL Settlement Location is above $25, then the PAL will receive Dispatch Instructions for a 0 MW withdrawal."
+     }
+    ],
+    "CAISO": [
+     {
+      "v": "FILI: energize before upgrades finish",
+      "slug": "filing-er27-506-caiso-large-loads",
+      "pg": 3,
+      "quote": "The CAISO’s Flexible Interim Load Interconnection (FILI) can permit earlier energization while network upgrades are pending"
+     },
+     {
+      "v": "Curtailable at all times",
+      "by": "PG&E",
+      "slug": "rec-20261116-5257",
+      "pg": 39,
+      "quote": "FILLI Interconnection Service is subject to curtailment at all times"
+     }
+    ],
+    "ISO-NE": [
+     {
+      "v": "Interim Contract Demand Service for up to 7 years",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 27,
+      "quote": "Interim Contract Demand Service shall be available for a term of no more than seven years, or the length of time required to place the required Large Load Network Upgrades in-service, whichever is longer"
+     },
+     {
+      "v": "Re-dispatched above $250/MWh",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 31,
+      "quote": "all or a portion of a Large Load’s Interim Contract Demand Service and Non-Firm Contract Demand Service will be re-dispatched when the Large Load’s applicable LMP exceeds a Large Load Re-Dispatch Price of $250/MWh."
+     }
+    ],
+    "NYISO": [
+     {
+      "v": "Firm and Non-Firm Withdrawal Service",
+      "slug": "filing-er27-517-nyiso-large-loads",
+      "pg": 2,
+      "quote": "“Firm Withdrawal Service” and “Non-Firm Withdrawal Service”"
+     },
+     {
+      "v": "Non-firm cut at a local price of $200/MWh",
+      "slug": "filing-er27-517-nyiso-large-loads",
+      "pg": 3,
+      "quote": "Non-Firm Withdrawal Service would be curtailed when the applicable nodal Locational- Based Marginal Price (“LBMP”) for a Large Load reaches $200 MW/h"
+     }
+    ]
+   }
+  },
+  {
+   "key": "proximate",
+   "label": "Test for nearby generation",
+   "cells": {
+    "PJM": [
+     {
+      "v": "Load and generation studied in one cycle",
+      "slug": "filing-er27-531-pjm-large-loads",
+      "pg": 73,
+      "quote": "Generation and load studied together in one Cycle; IRRs optimized for the whole cohort; interim deliverability schedules"
+     }
+    ],
+    "MISO": [
+     {
+      "v": "Load of 200 MW or more with a 15-year generation partner",
+      "slug": "filing-er27-526-miso-large-loads",
+      "pg": 15,
+      "quote": "If the Large Load is greater than or equal to 200 MW and has formally partnered with a generator for a minimum of fifteen years, then the applicants will go through the LARS study process."
+     },
+     {
+      "v": "Generation up to 150% of the load's peak, same Local Resource Zone",
+      "slug": "filing-er27-526-miso-large-loads",
+      "pg": 45,
+      "quote": "limits the requested interconnection service to 150 percent of the paired load’s peak demand, and requires the load and generation to be located in the same Local Resource Zone"
+     }
+    ],
+    "SPP": [
+     {
+      "v": "Five study pathways by request size and impact",
+      "slug": "rec-20261118-5252",
+      "pg": 20,
+      "quote": "Business Practice 7250 establishes five study pathways based on the size of the request and its injection or impact on the Transmission System."
+     }
+    ],
+    "CAISO": [
+     {
+      "v": "None adopted",
+      "slug": "filing-er27-506-caiso-large-loads",
+      "pg": 7,
+      "quote": "does not propose to replicate generation-linked mechanisms developed or proposed in other ISO/RTO regions"
+     }
+    ],
+    "ISO-NE": [
+     {
+      "v": "Same substation and voltage level as the generator",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 18,
+      "quote": "Electrically Proximate Large Load is a configuration where a Large Load’s Point of Delivery is located at (or directly connected radially through dedicated facilities to) the same substation and voltage level as a Generating Facility’s Point of Interconnection"
+     }
+    ],
+    "NYISO": [
+     {
+      "v": "Same Capacity Region as the load",
+      "slug": "filing-er27-517-nyiso-large-loads",
+      "pg": 42,
+      "quote": "for a Partner Resource Arrangement, the Resource must be located in the same Capacity Region as the given Large Load."
+     }
+    ]
+   }
+  },
+  {
+   "key": "effective",
+   "label": "Requested effective date",
+   "cells": {
+    "PJM": [
+     {
+      "v": "March 16, 2027",
+      "slug": "filing-er27-531-pjm-large-loads",
+      "pg": 9,
+      "quote": "PJM therefore seeks an effective date of March 16, 2027"
+     }
+    ],
+    "MISO": [
+     {
+      "v": "February 14, 2027",
+      "slug": "filing-er27-526-miso-large-loads",
+      "pg": 65,
+      "quote": "MISO requests that the proposed revisions become effective 90-days from the date of filing (i.e., February 14, 2027)"
+     }
+    ],
+    "SPP": [
+     {
+      "v": "February 16, 2027 (ER27-559)",
+      "slug": "rec-20261118-5252",
+      "pg": 24,
+      "quote": "to become effective February 16, 2027"
+     },
+     {
+      "v": "February 17, 2027 (ER27-577)",
+      "slug": "rec-20261119-5227",
+      "pg": 22,
+      "quote": "to become effective February 17, 2027"
+     },
+     {
+      "v": "PALS: date left open while software is built",
+      "slug": "rec-20261119-5243",
+      "pg": 2,
+      "quote": "SPP requests an effective date of “12/31/9998”"
+     }
+    ],
+    "CAISO": [
+     {
+      "v": "February 16, 2027",
+      "slug": "filing-er27-506-caiso-large-loads",
+      "pg": 13,
+      "quote": "the CAISO tariff revisions’ effective date of February 16, 2027"
+     }
+    ],
+    "ISO-NE": [
+     {
+      "v": "November 14, 2026, one day after filing",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 93,
+      "quote": "to become effective on November 14, 2026, one day after filing"
+     }
+    ],
+    "NYISO": [
+     {
+      "v": "February 1, 2027; market rules June 1, 2028",
+      "slug": "filing-er27-517-nyiso-large-loads",
+      "pg": 4,
+      "quote": "the NYISO is requesting a February 1, 2027 effective date for the LLIP-related tariff provisions described in Parts II and III, June 1, 2028 for the Large Load market participation provisions"
+     }
+    ]
+   }
+  }
+ ]
+}

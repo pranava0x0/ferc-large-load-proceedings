@@ -1,0 +1,172 @@
+{
+  "accession": "20261120-5213",
+  "filer": "EdgeConneX",
+  "org_type": "data_center",
+  "target": "NERC's petition to register computational load entities",
+  "overall_summary": "EdgeConneX, a colocation data center provider, asks FERC to reject the proposed rules of procedure revisions. It says the definitions leave colocated tenants unaddressed, so registrants such as itself would owe data and operating duties that tenants control, and NERC's fallback registration mechanisms are unlikely to work.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Commission should reject NERC's proposed ROP revisions because, among other fundamental flaws, they fail to create a certain and predictable regulatory regime; threaten to impose obligations on entities that do not control the relevant functions and information; and rely on the availability of NERC mechanisms that are unlikely to apply in many situations.",
+      "concern": "Asks FERC to reject the revisions as uncertain and misdirected.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "However, as ECX and other stakeholders warned in comments to NERC,7 it is unclear whether these definitions apply to colocated tenants that operate information technology at Computational Load Sites.",
+      "concern": "The owner and operator definitions do not say whether colocated tenants are covered.",
+      "bins": [
+        "topic:colocated-tenants"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Many potential CLO registrants, such as ECX, however, do not own or operate any servers that hold or manage computational data.",
+      "concern": "Colocation hosts do not hold the data the standards require.",
+      "bins": [
+        "topic:colocated-tenants"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "Beyond that, under its lease agreements with its tenants, ECX is subject to strict confidentiality agreements that would in many cases prevent it from sharing any information it does have as to future usage.",
+      "concern": "Lease confidentiality blocks sharing tenant information.",
+      "bins": [
+        "topic:compliance-burden"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "Thus, even though ECX may be regulated as a CLO under NERC's proposal, to the extent that Transmission Owners and Distribution Providers require forecasts of actual future behavior, it cannot meet the requirements of NERC's standards.",
+      "concern": "A registered colocation host could not meet the standards' data requirements.",
+      "bins": [
+        "topic:compliance-burden"
+      ],
+      "page": 5
+    },
+    {
+      "id": 6,
+      "text": "In particular, in a colocated tenant scenario, ECX cannot provide the required information at the individual tenant level because tenants generally possess their own specific data and maintain the exclusive authority to release such data.",
+      "concern": "Real-time data duties sit with tenants, not the host.",
+      "bins": [
+        "topic:colocated-tenants"
+      ],
+      "page": 5
+    },
+    {
+      "id": 7,
+      "text": "Beyond that, it would be contrary to the public interest and sound policy to impose obligations on some entities that do not possess the ability to meet them while not imposing similar obligations on those that do.",
+      "concern": "Obligations should fall on entities able to meet them.",
+      "bins": [
+        "topic:colocated-tenants"
+      ],
+      "page": 6
+    },
+    {
+      "id": 8,
+      "text": "NERC did not then provide a clear proposal to address the reality that NERC acknowledged – that tenants often control necessary information and functions.",
+      "concern": "NERC acknowledged the tenant problem but did not solve it.",
+      "bins": [
+        "topic:colocated-tenants"
+      ],
+      "page": 7
+    },
+    {
+      "id": 9,
+      "text": "Instead, it proposes that the Commission give it a blank check to allow the Regional Entities to address these serious concerns later in individual cases.",
+      "concern": "Leaves resolution to case-by-case Regional Entity decisions.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 7
+    },
+    {
+      "id": 10,
+      "text": "If, as appears to be the case, colocated tenants are not required to register under NERC's proposal, then this mechanism would not apply.",
+      "concern": "The Joint Registration Organization route fails if tenants are not registered.",
+      "bins": [
+        "topic:colocated-tenants"
+      ],
+      "page": 8
+    },
+    {
+      "id": 11,
+      "text": "Absent a regulatory requirement, tenants have little incentive to take on such obligations.",
+      "concern": "Tenants will not voluntarily take on transferred compliance duties.",
+      "bins": [
+        "topic:colocated-tenants"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Reject revisions as uncertain and unpredictable",
+      "stance": "oppose",
+      "description": "EdgeConneX asks FERC to reject the revisions because they lack the certainty FERC has required, burden entities that do not control the needed information, and rely on mechanisms that may not apply.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:colocated-tenants",
+      "name": "Definitions leave colocated tenants unaddressed",
+      "stance": "oppose",
+      "description": "EdgeConneX says tenants hold the data and operational control, yet the definitions do not clearly reach them. It says the fallback transfer and joint registration mechanisms depend on tenants that are not required to register.",
+      "quote_ids": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        10,
+        11
+      ]
+    },
+    {
+      "key": "topic:compliance-burden",
+      "name": "Host cannot meet tenant-dependent requirements",
+      "stance": "oppose",
+      "description": "EdgeConneX says a registered colocation host could not supply forecasts or tenant-level data, because it does not hold that information and lease confidentiality terms bar sharing it.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Case-by-case fixes give no certainty",
+      "stance": "oppose",
+      "description": "EdgeConneX says NERC's plan to let Regional Entities sort out tenant questions later asks FERC for a blank check and does not give predictable treatment.",
+      "quote_ids": [
+        9
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261120-5213-2",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-11-20",
+  "source_text": "sources/filings/text/20261120-5213_002.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "registry"
+    ],
+    "rg": []
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "accession": "20261120-5382",
+  "filer": "QTS Data Centers",
+  "org_type": "data_center",
+  "target": "NERC's petition to register computational load entities",
+  "overall_summary": "QTS supports a Computational Load Registry and expects to register, but asks FERC to approve it only with text changes and adopted interpretations. The requests cover what counts as one site, who is the owner and operator, where voltage is measured, phased campuses, and relief for existing sites that cannot meet a requirement for engineering reasons.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "QTS supports registration of Computational Load Owners and Computational Load Operators, and it supports this Commission’s and NERC’s efforts to bring computational load under reliability oversight.",
+      "concern": "QTS backs registering data center owners and operators.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "NERC built the registration criteria on a sound structure.",
+      "concern": "The owner and operator structure, multiple connection points and ancillary load counting are sound.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "QTS’s position is that the registration criteria must be clear, unambiguous, and uniformly applicable across the country and across the NERC regions, and that any obligations that follow must be achievable and implementable.",
+      "concern": "Registration criteria must be clear and applied the same way in every region.",
+      "bins": [
+        "th:registry",
+        "topic:registration-text-clarity"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "A Regional Entity applies the approved text of the Rules of Procedure, so an interpretation stated only in an attachment does not bind any Regional Entity unless the Commission’s order adopts it.",
+      "concern": "NERC's answers in its comment responses carry no force unless FERC adopts them.",
+      "bins": [
+        "topic:registration-text-clarity"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "Clarity must reside in the text.",
+      "concern": "Guidance documents and case-by-case review cannot substitute for clear rule text.",
+      "bins": [
+        "topic:registration-text-clarity"
+      ],
+      "page": 7
+    },
+    {
+      "id": 6,
+      "text": "A registry criterion that supports both readings cannot be applied consistently.",
+      "concern": "The phrase single location can be read narrowly or broadly, so results will differ.",
+      "bins": [
+        "topic:site-definition"
+      ],
+      "page": 7
+    },
+    {
+      "id": 7,
+      "text": "The extent of a site decides both who registers and whether the 50 MW threshold is met.",
+      "concern": "How a campus is divided into sites determines whether it crosses 50 MW.",
+      "bins": [
+        "topic:site-definition",
+        "topic:registration-threshold"
+      ],
+      "page": 6
+    },
+    {
+      "id": 8,
+      "text": "Control of electrical demand is the fact that identifies the operator.",
+      "concern": "The operator should be defined by who controls site demand.",
+      "bins": [
+        "topic:owner-operator-definitions"
+      ],
+      "page": 10
+    },
+    {
+      "id": 9,
+      "text": "A definition that reaches a party unable to change demand produces violations rather than performance, and it leaves the Transmission Operator without a single accountable contact during an event.",
+      "concern": "Naming a party that cannot change demand as operator creates violations and no clear contact.",
+      "bins": [
+        "topic:owner-operator-definitions",
+        "topic:compliance-burden"
+      ],
+      "page": 10
+    },
+    {
+      "id": 10,
+      "text": "Ownership of the electrical infrastructure answers the question under either delivery model.",
+      "concern": "Defining the owner by site electrical infrastructure gives one answer whether the utility or QTS owns the substation.",
+      "bins": [
+        "topic:owner-operator-definitions"
+      ],
+      "page": 11
+    },
+    {
+      "id": 11,
+      "text": "Without a stated measuring point, different Regional Entities can reach different results for identical equipment.",
+      "concern": "The rules do not say where the 100 kV voltage is measured.",
+      "bins": [
+        "topic:voltage-measurement-point"
+      ],
+      "page": 13
+    },
+    {
+      "id": 12,
+      "text": "A Computational Load Owner and a Computational Load Operator register once for a site.",
+      "concern": "Later phases of a campus should update a registration, not create a new one.",
+      "bins": [
+        "topic:phased-campuses"
+      ],
+      "page": 15
+    },
+    {
+      "id": 13,
+      "text": "A registry criterion must tell a candidate whether it registers.",
+      "concern": "Owners of steady-load sites need an answer before registration begins.",
+      "bins": [
+        "topic:steady-load-sites"
+      ],
+      "page": 16
+    },
+    {
+      "id": 14,
+      "text": "QTS does not ask the Commission to exclude such sites.",
+      "concern": "QTS wants a stated answer on steady-load sites and does not seek their exclusion.",
+      "bins": [
+        "topic:steady-load-sites"
+      ],
+      "page": 16
+    },
+    {
+      "id": 15,
+      "text": "Each of those mechanisms requires the other party to agree, and none supplies authority where the other party declines.",
+      "concern": "Agreements and joint registration cannot make tenants or utilities cooperate.",
+      "bins": [
+        "topic:compliance-burden"
+      ],
+      "page": 17
+    },
+    {
+      "id": 16,
+      "text": "Some existing sites cannot implement a particular requirement for reasons of engineering rather than cost.",
+      "concern": "Existing buildings may have no space or no available device for a requirement.",
+      "bins": [
+        "topic:compliance-burden"
+      ],
+      "page": 19
+    },
+    {
+      "id": 17,
+      "text": "QTS supports prompt Commission action.",
+      "concern": "QTS agrees with NERC's request for expedited action.",
+      "bins": [
+        "topic:implementation-timeline"
+      ],
+      "page": 22
+    },
+    {
+      "id": 18,
+      "text": "Resolving these questions need not delay approval.",
+      "concern": "The interpretations can be in the approval order and the text changes can follow in a compliance filing.",
+      "bins": [
+        "topic:implementation-timeline"
+      ],
+      "page": 22
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Supports registry with clear criteria",
+      "stance": "support",
+      "description": "QTS backs registering computational load owners and operators and calls NERC's structure sound. It conditions that support on criteria that are clear and apply the same way in every region.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:registration-text-clarity",
+      "name": "Clarity must be in rule text",
+      "stance": "oppose",
+      "description": "QTS says NERC's answers in its comment responses do not bind Regional Entities unless FERC adopts them. It argues clarity has to reside in the approved text.",
+      "quote_ids": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:site-definition",
+      "name": "Single location needs a defined test",
+      "stance": "oppose",
+      "description": "QTS says the phrase single location supports both a narrow and a broad reading, so a rule that allows both cannot be applied consistently. The extent of a site also decides who registers.",
+      "quote_ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "key": "topic:registration-threshold",
+      "name": "Site extent decides threshold status",
+      "stance": "neutral",
+      "description": "QTS does not challenge the 50 MW level. It notes that how a campus is divided into sites determines whether the threshold is met.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:owner-operator-definitions",
+      "name": "Define owner and operator by control",
+      "stance": "oppose",
+      "description": "QTS asks that the operator be the entity that controls site demand and the owner be the entity that owns the site's electrical infrastructure. It says a definition reaching a party that cannot change demand produces violations and no clear contact.",
+      "quote_ids": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "key": "topic:voltage-measurement-point",
+      "name": "Adopt NERC's voltage measurement reading",
+      "stance": "support",
+      "description": "QTS says the text does not state where voltage is measured, so Regional Entities could reach different results for identical equipment. It asks FERC to adopt NERC's reading in its order.",
+      "quote_ids": [
+        11
+      ]
+    },
+    {
+      "key": "topic:phased-campuses",
+      "name": "Register once across campus phases",
+      "stance": "support",
+      "description": "QTS agrees with NERC that owners and operators register once for a site and update their information as later phases enter service. It asks FERC to adopt that statement.",
+      "quote_ids": [
+        12
+      ]
+    },
+    {
+      "key": "topic:steady-load-sites",
+      "name": "State whether steady-load sites register",
+      "stance": "neutral",
+      "description": "QTS does not ask to exclude sites whose load does not fluctuate. It asks that the criteria tell those owners before registration begins whether they are covered.",
+      "quote_ids": [
+        13,
+        14
+      ]
+    },
+    {
+      "key": "topic:compliance-burden",
+      "name": "Duties must match who can perform",
+      "stance": "oppose",
+      "description": "QTS says agreements and joint registration cannot compel tenants or utilities to act, so duties can land on a party that cannot perform them. It also says some existing sites cannot meet a requirement for engineering reasons.",
+      "quote_ids": [
+        9,
+        15,
+        16
+      ]
+    },
+    {
+      "key": "topic:implementation-timeline",
+      "name": "Prompt action with clarity attached",
+      "stance": "support",
+      "description": "QTS supports prompt action on the petition. It says the order can resolve its questions without delaying approval.",
+      "quote_ids": [
+        17,
+        18
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261120-5382",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-11-20",
+  "source_text": "sources/filings/text/20261120-5382_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry"
+    ],
+    "rg": []
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "accession": "20260810-5108",
+  "filer": "Natural Gas Supply Association",
+  "org_type": "oil_gas",
+  "target": "the RTO and ISO informational reports on resource adequacy",
+  "overall_summary": "NGSA asks FERC to require RTOs and ISOs to add a section to their reports assessing whether gas pipelines and fuel supply can support load growth. It says delivery infrastructure, not supply, is the constraint.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the Commission should direct regional transmission organizations (RTOs) and independent system operators (ISOs) to supplement these reports with an assessment of whether existing natural gas infrastructure and fuel supply arrangements are sufficient to support anticipated growth in electricity demand.",
+      "concern": "Reports should assess whether gas infrastructure and fuel supply can support demand growth.",
+      "bins": [
+        "th:adequacy",
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Because of its scalability, reliability, and rapid dispatchability, natural gas will remain a significant fuel source to support much of this new electrical demand.",
+      "concern": "Gas will supply much of the new demand.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Multiple interstate pipeline mainlines currently run near maximum capacity during peak periods.",
+      "concern": "Pipelines are already near capacity at peak.",
+      "bins": [
+        "topic:gas-pipeline-constraints"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Simply put, generation cannot be separated from fuel assurance.",
+      "concern": "Fuel availability is part of reliability.",
+      "bins": [
+        "topic:gas-pipeline-constraints",
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "At a minimum, such information should be mandated in any updates or future Informational Reports required by the Commission.",
+      "concern": "Fuel reporting should be required in future reports.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:adequacy",
+      "name": "Fuel adequacy is part of reliability",
+      "stance": "support",
+      "description": "NGSA says natural gas will serve much of the new demand and that fuel assurance must be treated as a core part of resource adequacy.",
+      "quote_ids": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Add gas reporting to RTO reports",
+      "stance": "support",
+      "description": "NGSA asks FERC to direct RTOs and ISOs to add a dedicated gas infrastructure section to current and future informational reports.",
+      "quote_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "key": "topic:gas-pipeline-constraints",
+      "name": "Pipeline delivery limits threaten reliability",
+      "stance": "oppose",
+      "description": "NGSA says delivery infrastructure is more limiting than supply and that near-capacity pipelines could limit new gas generation, especially in winter.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260810-5108",
+  "proceeding": "sc-multi",
+  "docket": "EL26-67-000",
+  "filed": "2026-08-10",
+  "source_text": "sources/text/abeyance/filing-20260810-5108.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "adequacy",
+      "registry"
+    ],
+    "rg": []
+  }
+}

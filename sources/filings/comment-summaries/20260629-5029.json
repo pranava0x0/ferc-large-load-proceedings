@@ -1,0 +1,87 @@
+{
+  "accession": "20260629-5029",
+  "filer": "Lisa Melton (L.M. Marlowe)",
+  "org_type": "individual",
+  "target": "the SPP and CAISO large load show cause proceedings",
+  "overall_summary": "An independent author says the record shows large-load costs are being shifted onto residential and small commercial customers. She urges cost assignment to the loads that cause them and reserves rights in her own proprietary stability framework.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the burdens created by these loads are being socialized onto residential and small-commercial ratepayers rather than assigned on a cost-causation basis.",
+      "concern": "Large-load burdens are being spread to residential and small commercial customers.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Commenter urges the Commission to ensure that any deterministic stability or cost-allocation methodology adopted or referenced in these dockets assigns burden to the loads that cause it and preserves reliability invariants at the point of interconnection.",
+      "concern": "Any methodology should assign burden to the causing loads and preserve reliability at the interconnection point.",
+      "bins": [
+        "pr:cost",
+        "th:adequacy"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Commenter reserves all rights, including the right to seek appropriate relief in the proper forum.",
+      "concern": "She reserves rights over her proprietary framework if a methodology derives from it.",
+      "bins": [
+        "topic:proprietary-framework-reservation"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Assign costs to causing loads",
+      "stance": "support",
+      "description": "The filer says burdens are being socialized onto small ratepayers and wants them assigned on a cost-causation basis.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Preserve reliability at interconnection",
+      "stance": "support",
+      "description": "The filer asks that any stability methodology preserve reliability invariants at the point of interconnection.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:proprietary-framework-reservation",
+      "name": "Reserves rights in proprietary framework",
+      "stance": "neutral",
+      "description": "The filer gives notice of a claimed proprietary interest in a stability framework and reserves all rights without asking for adjudication.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260629-5029",
+  "proceeding": "sc-multi",
+  "docket": "EL26-68-000",
+  "filed": "2026-06-29",
+  "source_text": "sources/text/abeyance/filing-20260629-5029.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": []
+  }
+}

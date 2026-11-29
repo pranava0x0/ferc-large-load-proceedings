@@ -1,0 +1,96 @@
+{
+  "accession": "20260812-5158",
+  "filer": "Morongo Transmission",
+  "org_type": "transmission_owner",
+  "target": "FERC's order to show cause to CAISO",
+  "overall_summary": "Morongo Transmission says its tariff needs no amendment because it is a non-load-serving transmission owner with no end-use customers. It will stay a party because resource adequacy and large load interconnection matter to the Tribe.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Morongo Transmission respectfully submits that no amendments to its tariff are required in response to the Order to Show Cause because Morongo Transmission is a non-load-serving Participating Transmission Owner under the California Independent System Operator (“CAISO”) tariff with no end-use customers.",
+      "concern": "No tariff change is needed because it serves no load.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "SCE could implement those reforms to its own tariff without Morongo Transmission needing to take further action to amend the Morongo Tariff.",
+      "concern": "Its load interconnection sections defer to Southern California Edison's tariff.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "to the extent that the Commission determines any residual or conforming amendments are required to the Morongo Tariff, Morongo Transmission will make compliance filings as directed.",
+      "concern": "It will file any conforming amendments FERC requires.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "The Order to Show Cause nonetheless targets a range of issues of great importance to Morongo Transmission and the Tribe, including resource adequacy and reform of large load interconnection processes.",
+      "concern": "The Tribe cares about resource adequacy and large load reform.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Tariff is just and needs no change",
+      "stance": "oppose",
+      "description": "Morongo says its tariff is just and reasonable and unaffected because it is non-load-serving and its interconnection sections defer to SCE's tariff.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Will file conforming amendments if directed",
+      "stance": "neutral",
+      "description": "Morongo will make compliance filings if FERC finds any residual amendments are required.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Tribe wants a voice on adequacy",
+      "stance": "support",
+      "description": "Morongo says resource adequacy and large load reform matter to the Tribe's economic opportunity and affordable, reliable power, and it will remain a party.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "answer-el26-71-morongo",
+  "proceeding": "sc-multi",
+  "docket": "EL26-71-000",
+  "filed": "2026-08-12",
+  "source_text": "sources/text/abeyance/answer-el26-71-morongo.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

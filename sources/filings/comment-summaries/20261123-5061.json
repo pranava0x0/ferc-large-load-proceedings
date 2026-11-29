@@ -1,0 +1,172 @@
+{
+  "accession": "20261123-5061",
+  "filer": "Svolgere Group",
+  "org_type": "other",
+  "target": "CAISO's Nov 16 large load tariff amendment",
+  "overall_summary": "Svolgere Group supports in principle CAISO's proposal for earlier connection with curtailment. It asks FERC to explain how costs and security are allocated if a project shrinks or is cancelled, and to require proportionate reporting on how often interim customers are curtailed.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support in principle the California Independent System Operator (CAISO) proposal for earlier connections that can operate safely under curtailment.",
+      "concern": "It supports earlier connection subject to curtailment.",
+      "bins": [
+        "pr:flex",
+        "rg:caiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "There may be significant costs incurred to construct facilities to satisfy a level of load that ultimately is not achieved by a large load customer.",
+      "concern": "Facilities built for load that never arrives create cost risk.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "It would seem prudent to review all applicable terms to determine if and how they interact to protect other customers.",
+      "concern": "The CAISO and utility terms should be reviewed together for customer protection.",
+      "bins": [
+        "pr:cost",
+        "rg:caiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "Count collateral once and distinguish security still available to collect from payments already received.",
+      "concern": "Security and amounts owed should be counted without double counting.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "text": "Please assess whether the proposed replenishment deadlines protect other customers after a draw on security.",
+      "concern": "FERC should test the replenishment deadlines.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 1
+    },
+    {
+      "id": 6,
+      "text": "Applicable state agencies should continue to consider matters relating to retail rates.",
+      "concern": "State agencies keep authority over retail rates.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 1
+    },
+    {
+      "id": 7,
+      "text": "I request aggregate reporting on how long customers wait to obtain interim service and how often, and for how long, they are curtailed.",
+      "concern": "It asks for aggregate reporting on interim service waits and curtailments.",
+      "bins": [
+        "pr:flex",
+        "th:registry"
+      ],
+      "page": 2
+    },
+    {
+      "id": 8,
+      "text": "The Commission should condition approval on an explanation of cost responsibility and proportionate reporting on performance.",
+      "concern": "Approval should depend on a cost responsibility explanation and proportionate reporting.",
+      "bins": [
+        "pr:cost",
+        "pr:flex"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Support interim service with reporting",
+      "stance": "support",
+      "description": "It supports earlier connection under curtailment and asks for aggregate reporting on wait times and curtailment frequency, scaled to its cost and use.",
+      "quote_ids": [
+        1,
+        7,
+        8
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Explain cost responsibility if projects change",
+      "stance": "mixed",
+      "description": "It asks FERC to explain how costs fall when a project is cancelled or reduced, and to review CAISO and utility terms together so other customers are protected.",
+      "quote_ids": [
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Test security and replenishment terms",
+      "stance": "mixed",
+      "description": "It asks FERC to compare security release schedules with remaining obligations, count collateral once, and check replenishment deadlines after a draw.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "State agencies keep retail rate role",
+      "stance": "support",
+      "description": "It says state agencies should continue to consider retail rate matters.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Report interim service performance",
+      "stance": "support",
+      "description": "It asks that existing CAISO and utility data be used for reporting on interim service so prospective customers know the frequency and extent of curtailments.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "CAISO proposal supported in principle",
+      "stance": "support",
+      "description": "It supports the CAISO amendment in principle and asks FERC to condition approval on cost explanation and reporting.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261123-5061",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filed": "2026-11-23",
+  "source_text": "sources/filings/text/20261123-5061_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "credit",
+      "registry",
+      "retail"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "accession": "20260814-5198",
+  "filer": "Organization of MISO States",
+  "org_type": "state_assoc",
+  "target": "MISO's July 20 informational report",
+  "overall_summary": "OMS says states keep primary responsibility for resource adequacy and customer affordability, and that many large load actions happen in state proceedings the MISO report does not capture. It asks for transparency and for expedited processes that stay narrow.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "States remain primarily responsible for determining resource adequacy needs through utility oversight, resource planning, and retail regulatory processes",
+      "concern": "States, not the RTO, set resource adequacy needs.",
+      "bins": [
+        "th:retail",
+        "th:adequacy",
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "many important resource adequacy and affordability policy and implementation issues are being addressed through state proceedings and utility-specific processes that are not fully reflected in MISO's informational report",
+      "concern": "The MISO report misses state-level work.",
+      "bins": [
+        "rg:miso",
+        "th:retail"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "state commissions are implementing retail tariffs, approving special contracts, requiring resource adequacy demonstrations, establishing interruptible service requirements, and adopting",
+      "concern": "State commissions already use tariffs and contracts to protect customers.",
+      "bins": [
+        "pr:cost",
+        "th:retail"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "existing interconnection processes should remain the primary pathway for connecting new resources, with expedited or alternative processes narrowly tailored to address specific circumstances without creating parallel processes that reduce transparency or undermine efficient regional planning.",
+      "concern": "Expedited processes should be narrow and not create parallel tracks.",
+      "bins": [
+        "pr:study",
+        "rg:miso"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "States need transparency to fulfill their responsibilities",
+      "concern": "States need visibility into wholesale planning and cost allocation.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 5
+    },
+    {
+      "id": 6,
+      "text": "the unique characteristics and uncertainty associated with very large loads warrant enhanced coordination between MISO, load-serving entities, transmission owners, and state regulators",
+      "concern": "Very large loads call for more coordination, with load studied as rigorously as generation.",
+      "bins": [
+        "th:adequacy",
+        "rg:miso"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "States keep authority over resource adequacy",
+      "stance": "support",
+      "description": "OMS says states determine resource adequacy needs and cost decisions, and regional policies should complement and not displace that role.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Existing adequacy framework works with coordination",
+      "stance": "support",
+      "description": "OMS says the MISO and state framework is a durable base and that large loads call for added coordination and rigorous load evaluation.",
+      "quote_ids": [
+        1,
+        6
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "MISO report omits state proceedings",
+      "stance": "mixed",
+      "description": "OMS works constructively with MISO but says the informational report does not fully reflect non-jurisdictional state actions.",
+      "quote_ids": [
+        1,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "State tariffs prevent cost shifting",
+      "stance": "support",
+      "description": "OMS says state retail tariffs, special contracts and statutes already assign costs to new large loads and should be considered with regional reforms.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Keep expedited processes narrowly tailored",
+      "stance": "support",
+      "description": "OMS accepts new tools for speed to power but wants existing interconnection processes to remain primary.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "States need planning transparency",
+      "stance": "support",
+      "description": "OMS says states need visibility into planning assumptions, reliability analyses and cost allocation to evaluate customer impacts.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260814-5198",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-08-14",
+  "source_text": "sources/text/abeyance/filing-20260814-5198.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "registry",
+      "retail"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

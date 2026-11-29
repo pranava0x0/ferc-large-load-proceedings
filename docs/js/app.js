@@ -571,23 +571,38 @@
   // Five reforms down, six markets across: each cell lists what the operator (or, where named, its
   // transmission owners) proposed, one bullet per point, each linked to the page it quotes.
   // An empty cell means the filings do not take the reform up (or, for SPP, have not been filed).
-  var xwMatrix = null, XW_MARKETS = ["PJM", "MISO", "SPP", "CAISO", "ISO-NE", "NYISO"];
+  var xwMatrix = null, xwStatus = null, xwStatusKeys = null, xwStatusNote = "", xwParams = null, XW_MARKETS = ["PJM", "MISO", "SPP", "CAISO", "ISO-NE", "NYISO"];
+  // One cited line: an optional filer, the text, and the page it rests on (the quote is the link's title).
+  function xwCite(x, text, docketOf) {
+    var dk = (docketOf[x.slug] || "").replace(/-000$/, "");
+    return "<li>" + (x.by ? '<span class="xw-by">' + esc(x.by) + ":</span> " : "") + esc(text) +
+      ' <a class="mono" href="reading/' + esc(x.slug) + "/text.html#p-" + x.pg + '" title="' + esc((dk ? dk + ": " : "") + "“" + x.quote + "”") + '">p.&nbsp;' + x.pg + "</a></li>";
+  }
   function xwTable() {
     if (!xwMatrix) return "";
     var docketOf = {}; (xwAnswers || []).forEach(function (a) { docketOf[a.slug] = a.docket; });
     var rows = D.categories.map(function (c) {
       return '<tr><th scope="row">' + esc(c.title) + "</th>" + XW_MARKETS.map(function (m) {
         var xs = xwMatrix[m] && xwMatrix[m][c.key];
-        return xs && xs.length ? '<td><ul class="xw-ul">' + xs.map(function (x) {
-          var dk = (docketOf[x.slug] || "").replace(/-000$/, "");
-          return "<li>" + (x.by ? '<span class="xw-by">' + esc(x.by) + ":</span> " : "") + esc(x.t) +
-            ' <a class="mono" href="reading/' + esc(x.slug) + "/text.html#p-" + x.pg + '" title="' + esc((dk ? dk + ": " : "") + "“" + x.quote + "”") + '">p.&nbsp;' + x.pg + "</a></li>";
-        }).join("") + "</ul></td>"
-          : '<td class="xw-t-none">' + (m === "SPP" ? "Not filed yet; due Nov 20" : "Not addressed") + "</td>";
+        var st = xwStatus && xwStatus[m] && xwStatus[m][c.key];
+        var chip = st && xwStatusKeys ? '<p class="xw-st xw-st-' + esc(st.k) + '"><span class="xw-st-k">' + esc(xwStatusKeys[st.k]) + '</span><span class="xw-st-why">' + esc(st.why) + "</span></p>" : "";
+        return xs && xs.length ? "<td>" + chip + '<ul class="xw-ul">' + xs.map(function (x) { return xwCite(x, x.t, docketOf); }).join("") + "</ul></td>"
+          : '<td class="xw-t-none">Not addressed</td>';
+      }).join("") + "</tr>";
+    }).join("");
+    var heads = XW_MARKETS.map(function (m) { return '<th scope="col">' + esc(m) + "</th>"; }).join("");
+    // The second table: the numbers and tests each filing sets. A blank cell is a value not read yet.
+    var prow = (xwParams || []).map(function (r) {
+      return '<tr><th scope="row">' + esc(r.label) + "</th>" + XW_MARKETS.map(function (m) {
+        var xs = r.cells[m] || [];
+        return xs.length ? '<td><ul class="xw-ul">' + xs.map(function (x) { return xwCite(x, x.v, docketOf); }).join("") + "</ul></td>" : '<td class="xw-t-none">None read</td>';
       }).join("") + "</tr>";
     }).join("");
     return '<div class="table-wrap xw-t-wrap"><table class="xw-t"><caption class="sr-only">Responses to the June orders, by reform and market</caption><thead><tr><th scope="col">Reform</th>' +
-      XW_MARKETS.map(function (m) { return '<th scope="col">' + esc(m) + "</th>"; }).join("") + "</tr></thead><tbody>" + rows + "</tbody></table></div>";
+      heads + "</tr></thead><tbody>" + rows + "</tbody></table></div>" +
+      (xwStatusNote ? '<p class="xw-note">' + esc(xwStatusNote) + "</p>" : "") +
+      (prow ? '<div class="table-wrap xw-t-wrap"><table class="xw-t xw-params"><caption>Key parameters in the filings</caption><thead><tr><th scope="col">Parameter</th>' +
+        heads + "</tr></thead><tbody>" + prow + '</tbody></table></div><p class="xw-note">“None read” means this site has not read a value from the filing. It does not mean the filing is silent.</p>' : "");
   }
   function renderCrosswalk() {
     var host = document.getElementById("xwalk");
@@ -611,7 +626,9 @@
   function loadCrosswalk() {
     if (xwAnswers) { renderCrosswalk(); return; }
     fetch("data/answers.json?v=" + ASSET_VER).then(function (r) { if (!r.ok) throw Error(r.status); return r.json(); }).then(function (j) {
-      xwAnswers = j.answers || []; xwMatrix = j.matrix || null; renderCrosswalk();
+      xwAnswers = j.answers || []; xwMatrix = j.matrix || null;
+      xwStatus = j.status || null; xwStatusKeys = j.statusKeys || null; xwStatusNote = j.statusNote || ""; xwParams = j.params || null;
+      renderCrosswalk();
     }).catch(function (err) {
       console.error("answers.json failed to load", err);
       // Every place that waits on this file hears about the failure and can try again.
@@ -2118,6 +2135,58 @@
       q.forEach(function (f) { if (f) f(); });
     });
   }
+  // Comment analysis for a proceeding (data/comment-analysis.json, tools/filing-comments.mjs): what each
+  // filer argued, grouped by issue, every position resting on quotes that link to the filing's page.
+  var caData = null, caWait = null;
+  function caLoad(done) {
+    if (caData) { done(caData); return; }
+    if (caWait) { caWait.push(done); return; }
+    caWait = [done];
+    fetch("data/comment-analysis.json?v=" + ASSET_VER).then(function (r) { if (!r.ok) throw Error(r.status); return r.json(); })
+      .then(function (j) { caData = j; return j; }, function (err) { console.error("comment-analysis.json failed to load", err); return null; })
+      .then(function (j) { var q = caWait; caWait = null; q.forEach(function (f) { f(j); }); });
+  }
+  var CA_STANCE = { support: "Supports", oppose: "Opposes", mixed: "Mixed", neutral: "Describes" };
+  function caIssueTitle(i) {
+    if (i.label) return i.label;
+    var s = i.key.slice(i.key.indexOf(":") + 1).replace(/-/g, " ");
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+  function caHtml(j, id) {
+    var r = j && j.rounds && j.rounds[id];
+    if (!r) return '<p class="xw-none" role="status">The analysis did not load. Close and reopen this section to try again.</p>';
+    var first = {}; r.filings.forEach(function (f) { first[f.accession] = f; });
+    var filers = r.filings.map(function (f) {
+      var dup = f.duplicateOf && first[f.duplicateOf];
+      return '<li><a class="ca-filer" href="reading/' + esc(f.slug) + '/">' + esc(f.filer) + '</a> <span class="ca-type">' + esc(j.types[f.org_type] || f.org_type) + " · " + esc(fmtISO(f.filed)) + "</span>" +
+        (dup ? '<span class="ca-sumry">The same text as its other filing that day, counted once below.</span>'
+          : '<span class="ca-sumry">' + esc(f.summary) + '</span><span class="ca-target">Answering: ' + esc(f.target) + "</span>") + "</li>";
+    }).join("");
+    var issues = r.issues.map(function (i) {
+      var tally = {}; i.positions.forEach(function (p) { tally[p.stance] = (tally[p.stance] || 0) + 1; });
+      var chips = ["support", "oppose", "mixed", "neutral"].filter(function (s) { return tally[s]; }).map(function (s) {
+        return '<span class="cm-bin ' + s + '">' + tally[s] + " " + { support: "support", oppose: "oppose", mixed: "mixed", neutral: "describe" }[s] + "</span>";
+      }).join("");
+      return '<details class="ca-issue"><summary class="ca-isum"><span class="ca-ititle">' + esc(caIssueTitle(i)) + '</span><span class="cm-bins">' + chips + "</span></summary>" +
+        i.positions.map(function (p) {
+          return '<div class="cm-binitem ' + esc(p.stance) + '"><div class="cm-binitem-head"><span class="cm-binitem-name">' + esc(p.filer) + ": " + esc(p.name) + '</span><span class="cm-binitem-stance ' + esc(p.stance) + '">' + CA_STANCE[p.stance] + "</span></div>" +
+            '<p class="cm-binitem-desc">' + esc(p.description) + '</p><ul class="ca-q">' + p.quotes.map(function (q) {
+              return "<li>“" + esc(q.t) + "”" + ' <a class="mono" href="reading/' + esc(p.slug) + "/text.html" + (q.pg ? "#p-" + q.pg + '">p.&nbsp;' + q.pg : '">text') + "</a>" + "</li>";
+            }).join("") + "</ul></div>";
+        }).join("") + "</details>";
+    }).join("");
+    return '<p class="ca-note">Read by a model and not yet reviewed by a person. Every quote is checked against the filing’s text. A stance is the filer’s, toward what it was answering.</p>' +
+      '<h5 class="ca-h">Who filed</h5><ul class="ca-fl">' + filers + '</ul><h5 class="ca-h">By issue</h5>' + issues;
+  }
+  document.addEventListener("toggle", function (ev) {
+    var el = ev.target;
+    if (!el.classList || !el.classList.contains("ca") || !el.open || el.hasAttribute("data-done")) return;
+    caLoad(function (j) {
+      var body = el.querySelector(".ca-body");
+      body.innerHTML = caHtml(j, el.getAttribute("data-ca"));
+      if (j) el.setAttribute("data-done", "");
+    });
+  }, true);
   function renderFilings() {
     var R = window.FERC_RECORD;
     if (!R || !R.groups) return head("Filings", "The filings record did not load (js/record-data.js).");
@@ -2136,6 +2205,8 @@
         ' <span class="mono">' + esc(fmtISO(g.newest).replace(/, \d{4}$/, "")) + "</span></span></summary>" +
         '<div class="fg-body">' + linkLine(R, g.link, "fg-link") +
         (g.about ? '<p class="fg-about">' + esc(g.about) + "</p>" : "") + (g.status ? '<p class="fg-status">' + esc(g.status) + "</p>" : "") +
+        (g.ca ? '<details class="ca" data-ca="' + esc(g.id) + '"><summary class="ca-sum"><span class="ca-t">Comment analysis</span> <span class="ca-n">' + g.ca.filings + (g.ca.filings === 1 ? " filing" : " filings") + " read, " + g.ca.issues + (g.ca.issues === 1 ? " issue" : " issues") +
+          '</span></summary><div class="ca-body"><p class="cm-loading" role="status">Loading the analysis…</p></div></details>' : "") +
         // A heading says what the rows are: the documents on this proceeding's docket sheet.
         '<h4 class="fg-docs-h">Filings in ' + esc(g.docket) + "</h4>" +
         '<div class="fdocs">' + docSections(R, g) + "</div></div></details>";

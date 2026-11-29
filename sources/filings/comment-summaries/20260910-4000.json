@@ -1,0 +1,200 @@
+{
+  "accession": "20260910-4000",
+  "filer": "Rep. Victoria Spartz",
+  "org_type": "elected",
+  "target": "FERC's June 18 show cause order to MISO and large-load cost shifting in Indiana",
+  "overall_summary": "A member of Congress asks the Energy and Interior Secretaries, with FERC copied, for an independent federal review of the grid, water and cost effects of the LEAP district and other Indiana data centers. She wants a full accounting of who pays for generation and transmission and what enforceable protections exist against stranded costs.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I write to request an independent federal review of the energy generation, grid resiliency, transmission, water-resource, and consumer-cost implications of the rapidly expanding LEAP Research and Innovation District in Lebanon, Indiana, and other major data-center projects across the state.",
+      "concern": "Requests an independent federal review of LEAP and other Indiana data centers.",
+      "bins": [
+        "th:procedure",
+        "rg:miso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Hoosier families, farmers, small businesses, and existing industries should not subsidize extraordinary private projects through higher utility bills, taxpayer-funded infrastructure, or reduced reliability.",
+      "concern": "Existing customers should not subsidize large private projects.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Non-disclosure agreements and confidentiality arrangements have further limited transparency on matters affecting Indiana’s grid, water resources, taxpayers, and utility customers.",
+      "concern": "Confidentiality arrangements hide the true energy, water and cost demands.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "MISO’s reliability analysis identified new transmission violations and worsened existing reliability issues from the additional LEAP load, requiring Corrective Action Plans across multiple Indiana utility systems, including projects assigned to Wabash Valley Power Alliance, Duke Energy Indiana, and AES Indiana.",
+      "concern": "LEAP load creates reliability violations needing corrective projects in several utility systems.",
+      "bins": [
+        "th:adequacy",
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "Together with the approximately $222 million LEAP Phase 1 transmission network, these projects require hundreds of millions of dollars across multiple utility territories and raise a central question: who is ultimately paying?",
+      "concern": "Transmission for LEAP costs hundreds of millions and the payer is unclear.",
+      "bins": [
+        "pr:cost",
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 6,
+      "text": "Please also identify all tangible and enforceable commitments protecting customers and taxpayers, including Cost Recovery Agreements, minimum-demand commitments, financial guarantees, collateral, take-or-pay provisions, and other protections against stranded costs if projected loads are delayed, reduced, or never materialize.",
+      "concern": "Asks for all enforceable commitments that protect customers against stranded costs.",
+      "bins": [
+        "th:credit",
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 7,
+      "text": "Indiana was historically a significant net exporter of electricity, but it has become a net importer as generation has declined and demand has increased.",
+      "concern": "Indiana has shifted to a net importer as firm generation retires and load grows.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 8,
+      "text": "The cumulative effects of these loads on generation, transmission, utility rates, water resources, and taxpayers must be evaluated, not merely each project in isolation.",
+      "concern": "Wants the combined effect of all Indiana data centers reviewed together.",
+      "bins": [
+        "th:registry",
+        "topic:cumulative-data-center-review"
+      ],
+      "page": 5
+    },
+    {
+      "id": 9,
+      "text": "An independent analysis must consider current and future water demands, including population growth, economic development, agriculture, and other reasonably foreseeable uses, and determine whether the watershed can sustainably support LEAP and surrounding communities during normal, drought, and other stressed conditions.",
+      "concern": "Wants an independent water analysis of the White River watershed.",
+      "bins": [
+        "topic:water-resource-review"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Independent federal review is needed",
+      "stance": "support",
+      "description": "She asks the Departments to coordinate with FERC and other agencies on an independent review of reliability, water, infrastructure, cost allocation and transparency.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Existing customers must not pay",
+      "stance": "support",
+      "description": "She argues households, farmers and small businesses should not fund large private projects, and asks who is ultimately paying for LEAP transmission.",
+      "quote_ids": [
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Load data must be disclosed",
+      "stance": "support",
+      "description": "She says confidentiality arrangements keep demand, infrastructure and cost figures from the public and asks for a full accounting.",
+      "quote_ids": [
+        3,
+        8
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Retirements and load growth strain reliability",
+      "stance": "oppose",
+      "description": "She describes Indiana as a net importer with firm generation retiring while large loads arrive, and points to MISO reliability violations from LEAP.",
+      "quote_ids": [
+        4,
+        7
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Enforceable stranded cost protections required",
+      "stance": "support",
+      "description": "She asks for identification of cost recovery agreements, guarantees, collateral and take-or-pay terms that protect customers if loads do not materialize.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "MISO safeguards look inadequate",
+      "stance": "oppose",
+      "description": "She cites MISO's reliability findings on LEAP and FERC's preliminary finding on MISO's tariff as grounds for concern about cost shifting.",
+      "quote_ids": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:cumulative-data-center-review",
+      "name": "Review all Indiana data centers together",
+      "stance": "support",
+      "description": "She asks that the review cover Google, Amazon, Meta and other developers and weigh their cumulative effects.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "topic:water-resource-review",
+      "name": "Watershed capacity needs independent analysis",
+      "stance": "support",
+      "description": "She asks for an independent look at whether the White River watershed can supply LEAP and existing users, including in drought.",
+      "quote_ids": [
+        9
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260910-4000",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-09-10",
+  "source_text": "sources/text/abeyance/filing-20260910-4000.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "adequacy",
+      "credit",
+      "procedure",
+      "registry"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}
