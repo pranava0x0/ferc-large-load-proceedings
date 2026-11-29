@@ -1,0 +1,274 @@
+--- PAGE 1 ---
+RR27-1-000 | 1
+UNITED STATES OF AMERICA
+FEDERAL ENERGY REGULATORY COMMISSION
+North American Electric Reliability Corporation
+Docket No. RR27-1-000
+COMMENTS OF BLACKFLARE, INC.
+Computational Load Registration Criteria
+November 20, 2026
+1. Interest and requested disposition
+BlackFlare, Inc. supports approval of NERC’s proposed Computational Load 
+Owner (CLO) and Computational Load Operator (CLOP) functions and the 
+registration framework filed on October 21, 2026. The Commission should 
+accompany approval with a direction to complete and publish the planned 
+Registration Reference, addressing the implementation matters below. 
+These recommendations support prompt registration of qualifying entities; 
+they do not request a new exemption, substitute threshold, or delay in 
+necessary reliability protections. [1, pp. 29–33]
+BlackFlare is a development-stage technology developer and systems 
+integrator working on modular computational infrastructure coordinated 
+with onsite generation and supervisory power-management controls. Its 
+concepts include independent and limited-grid configurations. BlackFlare 
+does not claim commissioned installations, validated integrated field 
+performance, current NERC registration, or an existing facility meeting the 
+proposed thresholds. Its interest is in technically accurate and consistently 
+administered registration of emerging electrical architectures.
+--- PAGE 2 ---
+RR27-1-000 | 2
+The July 16 order directed development of registry revisions and Reliability 
+Standards through distinct processes. Approval of these Rules of Procedure 
+revisions is governed by Federal Power Act section 215(f) and 18 C.F.R. § 
+39.10; it does not itself approve the separate standards petition NERC filed 
+November 16. Registration guidance should explain the difference between 
+identification and registration, the applicability of approved standards, and 
+their effective compliance dates. It should not create additional enforceable 
+performance requirements outside the applicable approval process. [2, pp. 1
+–2, 5–7; 3; 5, pp. 1–5, 55–60]
+2. Make threshold calculations reproducible
+Appendix 5B, Sections III.c.1 and III.c.2, apply the same threshold to the 
+owner and operator functions: at least 50 MW of total connected Load, 
+supplied through equipment connected at 100 kV or above through one or 
+more connection points. BlackFlare supports this framework while 
+preserving the existing material-impact review. Neither a subthreshold 
+facility nor a qualifying facility should be assumed to have a particular 
+reliability impact solely from its size. [1, Attachment 2-C, Section III(c) and 
+Determination of Material Impact]
+NERC already explains that ancillary electrical loads are included, that site 
+boundaries depend on relevant physical and operational relationships 
+rather than parcel lines alone, and that the relevant voltage ordinarily 
+concerns the high side of supplying equipment connected to the Bulk-Power 
+System (BPS). Those explanations should be carried into a common 
+calculation record and worked examples, so similarly situated facilities
+--- PAGE 3 ---
+RR27-1-000 | 3
+receive consistent treatment across Regional Entities. [1, pp. 25–27; 
+Attachment 4-A, pp. 15–18]
+For each determination, identify the site boundary, included buildings and 
+ancillary equipment, calculation basis and date, supplying-equipment 
+voltage, and all relevant connection points. Distinguish total connected load 
+from maximum operating demand, forecast demand, measured peak 
+imports and an enforceable import ceiling. Record onsite generation 
+separately; do not subtract its nameplate rating from connected load. A low 
+energy purchase or observed import peak does not establish the largest 
+grid demand possible in another operating mode.
+Worked examples should cover redundant feeds serving the same 
+equipment, mixed-voltage connections, common cooling or electrical 
+infrastructure, independent neighboring facilities, and staged modular 
+deployment. They should explain how each load is counted once without 
+treating feed ratings as additional load, and how common infrastructure is 
+attributed without artificial fragmentation or automatic aggregation of 
+unrelated sites. Where installed redundant load equipment creates a 
+genuine calculation question, the guidance should state and justify its 
+treatment rather than allowing applicants to select an assumed diversity 
+factor. This implements the filed site definition without inventing a fixed 
+distance, percentage, or new numerical threshold. [1, Attachment 2-A, 
+Computational Load Site; pp. 25–27; Attachment 4-A, pp. 11–18]
+--- PAGE 4 ---
+RR27-1-000 | 4
+3. Evaluate generation-backed operating modes
+The registration record should distinguish a physically isolated installation 
+without BPS-connected supply from a connected facility that normally 
+imports little or nothing. Onsite generation, storage, grid-forming controls 
+and islanding capability are not interchangeable arrangements. A connected 
+facility may affect the system through load loss, generator failure, transfer 
+to backup supply, protection operation, switching, or restoration. NERC’s 
+technical record already recognizes that equipment and backup 
+configurations influence electrical behavior. [1, Attachment 1-A, pp. 12–14; 
+Attachment 2-A, Computational Load Site]
+Where a candidate relies on an operating restriction to explain its 
+configuration or support a materiality determination, the record should 
+identify normal, parallel, backup, islanded and restoration modes that are 
+actually available. It should state the boundary of any import limit, its 
+contractual or physical basis, exceptions, and the behavior expected when 
+generation or supervisory controls fail. A grid-connected backup connection 
+remains relevant even if rarely used. An asserted ability to curtail computing 
+demand is not equivalent to evidence that the required response occurs 
+during the relevant disturbance.
+Evidence should match the claim. Connection documents and a one-line 
+diagram may establish topology; equipment ratings establish different facts 
+from measured response; an enforceable agreement establishes obligations 
+but does not by itself validate dynamic performance. If a materiality claim 
+depends on a control response, supporting analysis should identify 
+assumptions, the model’s verification and validation status, relevant 
+operating measurements or tests, and failure behavior. Distinguish
+--- PAGE 5 ---
+RR27-1-000 | 5
+commanded reduction from measured electrical reduction and intentional 
+curtailment from involuntary disconnection. This is a proportional 
+evidentiary principle, not a universal new registration-testing requirement. 
+[1, Attachment 1-B, pp. 29–34]
+Generation or flexibility should not automatically replace the connected-load 
+calculation or remove an otherwise qualifying entity. Conversely, technically 
+substantiated differences should remain available for the existing case-
+specific materiality and applicable-standards processes. Appendix 5B and 
+Appendix 5A already provide for review of both individual and aggregate 
+reliability effects, including registration below thresholds or exclusion above 
+them when demonstrated under the prescribed process. BlackFlare seeks 
+consistent use of those mechanisms, not a parallel exemption route. [1, 
+Attachment 2-C, Determination of Material Impact and Limitation of 
+responsibilities; Attachment 2-B, Sections III.A.1.f and III.D]
+4. Match registration to verifiable responsibility
+Appendix 2 distinguishes ownership and maintenance from operation. The 
+petition explains that passive financial interests are not the intended owner 
+function and that operational control and relevant communications inform 
+the operator inquiry. Implementation examples should apply those 
+distinctions to multitenant campuses, colocation arrangements, separate 
+compute and power operators, and shared electrical infrastructure. A utility 
+billing contact, equipment vendor, landlord or tenant should not be 
+assigned a function merely because of that commercial label. [1, pp. 27–28; 
+Attachment 2-A, CLO and CLOP definitions]
+--- PAGE 6 ---
+RR27-1-000 | 6
+A concise responsibility schedule should identify the entities with ownership 
+and maintenance responsibilities, authority over site electrical operation 
+and transfers, control of relevant load changes, and responsibility for 
+operational communications. Supporting agreements should demonstrate 
+the actual allocation of authority. Contracting out an activity should not be 
+confused with an effective transfer of compliance responsibility. Nor should 
+the guidance assume every site has exactly one owner and one operator 
+where the facts establish divided functions.
+Existing mechanisms should be used before creating new arrangements. 
+Appendix 5B, Section II, footnote 6 recognizes qualifying written transfers to 
+an entity registered for the appropriate function. Appendix 5A, Sections 
+III.A.5–6 and Rules of Procedure Sections 507–508 distinguish a Joint 
+Registration Organization, whose lead accepts the covered functional 
+compliance responsibilities, from Coordinated Functional Registration, in 
+which registered entities allocate specified responsibilities. Guidance should 
+show which mechanism fits a proposed arrangement, how gaps or overlaps 
+are identified, and how changes are recorded. These mechanisms do not 
+make an ordinary service contract sufficient by itself. [1, Attachment 2-B, 
+Sections III.A.5–6; Attachment 2-C, Section II n.6 and Section IV; 4, Sections 
+507–508]
+Co-located generation should be evaluated under its own applicable 
+registration functions as well. A generation provider is not automatically the 
+computational-load operator, and registering one function should not 
+obscure the entity responsible for another. The factual inquiry should follow 
+the relevant assets, authority and activities. [1, Attachment 4-A, pp. 3–9]
+--- PAGE 7 ---
+RR27-1-000 | 7
+5. Keep determinations current and reviewable
+Appendix 5A, Section III.A.11 already requires registration information to 
+reflect relevant changes and assigns responsibilities to both registered 
+entities and Regional Entities. NERC also explains that a phased site is 
+addressed when the actual site meets the definition and thresholds; later 
+phases update the registration rather than require a new entity registration. 
+The Registration Reference should make that existing approach practical 
+through examples and a dated record separating connected equipment 
+from unbuilt forecasts. [1, Attachment 2-B, Section III.A.11; Attachment 4-A, 
+pp. 7, 19]
+Examples should address threshold-crossing expansion, changed supply 
+voltage or site boundaries, transfers of ownership or operational authority, 
+and generation or grid-transfer changes that materially affect the basis of a 
+prior determination. For a restriction relied upon in a materiality decision, 
+the record should identify how continuing validity will be checked and when 
+changes require notice under existing rules. BlackFlare does not propose an 
+arbitrary annual certification interval or an additional periodic data-
+collection program.
+Individual determinations should identify the facts and calculations relied 
+upon, the applicable criterion and the existing review route. Appendix 5A 
+already provides a NERC-led Registration Review Panel, reasoned decisions 
+subject to appropriate public disclosure, and an appeals process. Its distinct 
+burdens for materiality requests and disputes about applying registry 
+criteria should remain intact. NERC should use appropriately redacted 
+examples and published Panel decisions to resolve recurring cross-Regional
+--- PAGE 8 ---
+RR27-1-000 | 8
+interpretation questions, without inventing an automatic stay or replacing 
+those procedures. [1, Attachment 2-B, Sections III.D.2.c, III.D.7–11 and VI]
+6. Obtain necessary evidence securely
+The Registration Reference should connect each requested record to a 
+registration fact: a one-line diagram and connection documents for topology 
+and voltage; a dated load schedule for the threshold calculation; ownership 
+and control records for functional responsibility; and relevant operating 
+restrictions for a configuration or materiality claim. Existing records and 
+targeted clarification should ordinarily precede demands for new 
+engineering work. Unknown or preliminary information should be identified 
+as such rather than presented as an established operating fact.
+NERC’s existing confidentiality rules provide the governing framework. 
+Implementation instructions should identify secure submission routes, 
+appropriate confidentiality markings, access arrangements and public-
+redaction procedures. A request for exceptional proprietary detail should 
+explain why that detail is necessary to determine registration or the 
+asserted reliability effect. Proprietary control algorithms and unrelated 
+commercial terms should not be collected routinely, while evidence 
+necessary for an authorized reliability determination must remain available. 
+Neither all site information nor location information alone should be 
+characterized automatically as Critical Energy Infrastructure Information. 
+These recommendations remain subject to lawful disclosure and 
+governmental-access requirements. [4, Sections 1501–1506; 1, Attachment 
+2-B, Sections III.D.2.e and III.D.10]
+--- PAGE 9 ---
+RR27-1-000 | 9
+7. Requested Commission action
+BlackFlare respectfully requests approval of the filed CLO/CLOP registration 
+framework, with a direction that NERC complete and publish its planned 
+Registration Reference in time to inform initial individual determinations. 
+The guidance should implement, rather than alter, the approved criteria and 
+existing procedural protections. BlackFlare proposes the following 
+implementation language for that guidance:
+For each computational-load registration determination, document the 
+site boundary and rationale, total connected-load calculation including 
+ancillary loads, relevant supply-equipment voltage and connection 
+points, development or operating configuration, and entities 
+responsible for the owner and operator functions. Record generation, 
+storage, operating modes and enforceable import restrictions 
+separately where relevant; do not presume that they reduce total 
+connected load or eliminate reliability effects. Apply the existing 
+update, coordinated-registration, confidentiality and review 
+procedures.
+The Commission should support consistent examples, evidence 
+requirements proportionate to the determination, and clear separation of 
+registration guidance from separately approved Reliability Standards. These 
+measures would improve regulatory certainty and reliability visibility without 
+delaying warranted protection or awarding reliability credit to unverified 
+development claims.
+--- PAGE 10 ---
+RR27-1-000 | 10
+Respectfully submitted,
+/s/ Thomas McLaughlin
+Thomas McLaughlin, Founder & CEO
+BlackFlare, Inc.
+comms@blkfla.re | (202) 888-3178
+November 20, 2026
+References
+[1] NERC, Petition for Approval of Revisions to the NERC Rules of Procedure 
+Regarding Computational Load and Request for Expedited Action, 
+Docket No. RR27-1-000, filed October 21, 2026, Accession No. 20261021-
+5204.
+[2] Reliability Standard(s) Pertaining to Computational Load Integration, 196 
+FERC ¶ 61,031, Docket No. RD26-7-000, July 16, 2026, pp. 1–2, 5–7.
+[3] Federal Power Act § 215(f), 16 U.S.C. § 824o(f); 18 C.F.R. § 39.10 (changes 
+to Electric Reliability Organization rules).
+[4] NERC, Rules of Procedure, current official compilation reviewed 
+November 19, 2026, Sections 507–508 and 1501–1506.
+[5] NERC, Petition for Approval of Reliability Standards to Support the 
+Integration of Computational Load and Request for Expedited Action, 
+filed November 16, 2026, pp. 1–5, 55–60.
+--- PAGE 11 ---
+RR27-1-000 | 11
+Certificate of Service
+I hereby certify that I have this day served the foregoing Comments of 
+BlackFlare, Inc. in Docket No. RR27-1-000 by electronic mail upon the 
+applicant, North American Electric Reliability Corporation, through its 
+designated representatives, Soo Jin Kim (soo.jin.kim@nerc.net) and Marisa 
+Hecht (marisa.hecht@nerc.net), in accordance with Rule 2010 of the 
+Commission’s Rules of Practice and Procedure, 18 C.F.R. § 385.2010.
+Dated: November 20, 2026
+/s/ Thomas McLaughlin
+Thomas McLaughlin, Founder & CEO
+BlackFlare, Inc.
+Corporate correspondence address:
+105 Grandview Road
+Boyertown, PA 19512
+(202) 888-3178 | comms@blkfla.re

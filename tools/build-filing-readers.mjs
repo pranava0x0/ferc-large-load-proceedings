@@ -33,10 +33,13 @@ for(const v of voices){verifyUrl(v.url);if(!['direct','related'].includes(v.rela
 const STANCE_LABEL={'supports':'Supports','supports with changes':'Supports with changes','opposes in part':'Opposes in part','opposes':'Opposes','asks FERC to reject':'Asks FERC to reject','procedural':'Procedural'};
 const byAccession=new Map();for(const r of catalog)if(r.accession&&!r.parent&&!byAccession.has(r.accession))byAccession.set(r.accession,r);
 const voiceAcc=v=>{try{return new URL(v.url).searchParams.get('accession_number');}catch{return null;}};
+// A filing whose argument sits behind a cover letter names the file the quote is in (quote_slug), which must be
+// a reading of the same accession.
+const ownOf=v=>{if(!v.quote_slug)return byAccession.get(voiceAcc(v));const r=bySlug.get(v.quote_slug);if(!r||r.accession!==voiceAcc(v))throw Error('quote_slug is not a reading of '+voiceAcc(v)+': '+v.title);return r;};
 for(const v of voices){
  if(v.stance!==undefined&&!STANCE_LABEL[v.stance])throw Error('invalid stance "'+v.stance+'" in '+v.title);
  if(v.quote===undefined)continue;
- const own=byAccession.get(voiceAcc(v));if(!own)throw Error('position quote has no reading: '+v.title);
+ const own=ownOf(v);if(!own)throw Error('position quote has no reading: '+v.title);
  const pg=read(join(out,own.slug,'source.json')).pages[(v.quote_page||0)-1];
  if(!pg||!norm(pg.text).includes(norm(v.quote)))throw Error(own.slug+' position quote not on PDF p. '+v.quote_page+': '+v.quote.slice(0,80));
 }
@@ -180,7 +183,7 @@ for(const r of catalog){
 // Positions read for this site lead each docket's page; keyword excerpts follow for everything else.
 const positionsIn=k=>voices.filter(v=>v.stance!=='procedural'&&docketKey(byAccession.get(voiceAcc(v))||{})===k);
 // The title already names the filer ("Geronimo says…"), so the filer goes in the byline, not the heading.
-const positionCard=v=>{const own=byAccession.get(voiceAcc(v));return '<article class="finding"><h3><a href="'+own.slug+'/">'+esc(v.title)+'</a></h3><p class="meta">'+esc(v.speaker)+' · '+(v.stance?esc(STANCE_LABEL[v.stance])+' · ':'')+esc(own.docket)+' · '+esc(own.issued)+'</p><p>'+esc(v.text)+'</p>'+(v.quote?'<blockquote>'+esc(v.quote)+' <cite><a href="'+own.slug+'/text.html#p-'+v.quote_page+'">PDF p. '+v.quote_page+'</a></cite></blockquote>':'')+'</article>';};
+const positionCard=v=>{const own=ownOf(v);return '<article class="finding"><h3><a href="'+own.slug+'/">'+esc(v.title)+'</a></h3><p class="meta">'+esc(v.speaker)+' · '+(v.stance?esc(STANCE_LABEL[v.stance])+' · ':'')+esc(own.docket)+' · '+esc(own.issued)+'</p><p>'+esc(v.text)+'</p>'+(v.quote?'<blockquote>'+esc(v.quote)+' <cite><a href="'+own.slug+'/text.html#p-'+v.quote_page+'">PDF p. '+v.quote_page+'</a></cite></blockquote>':'')+'</article>';};
 for(const k of new Set([...filingThread.keys(),...voices.map(v=>docketKey(byAccession.get(voiceAcc(v))||{})).filter(Boolean)])){
  const topicsInDocket=filingThread.get(k)||new Map(),staked=positionsIn(k);
  if(!staked.length&&!topicsInDocket.size)continue;
@@ -253,7 +256,7 @@ for(const r of catalog){
  // A record-tier document keeps its original on eLibrary only; the page names the hash the text came from.
  const pdf=servedPdf.get(r.slug);
  const originals='<a href="'+esc(r.url)+'">Official source ('+esc(sourceHost(r.url))+')</a>'+(pdf?'<a href="'+pdf+'">Original PDF</a>':r.tier==='record'?'':'<a href="'+raw+'">Archived original</a>')+(r.mirror?'<a href="'+esc(r.mirror)+'">Also at '+esc(sourceHost(r.mirror))+'</a>':'');
- const sourceNav='<nav class="tools" aria-label="Source material">'+originals+'<a href="text.html">Full text</a><a href="source.json">Page data (JSON)</a></nav>'+(r.tier==='record'?'<p class="muted">'+(r.ocr?'Text recognized by OCR from a scanned original with no text layer; quotes may carry recognition errors. ':'Text extracted from the eLibrary original ')+'(SHA-256 <code>'+esc(r.sha256.slice(0,16))+'…</code>). Download the original from the official source.</p>':'');
+ const sourceNav='<nav class="tools" aria-label="Source material">'+originals+'<a href="text.html">Full text</a><a href="source.json">Page data (JSON)</a></nav>'+(r.tier==='record'?'<p class="muted">'+(r.ocr?'Text recognized by OCR from a scanned original with no text layer; quotes may carry recognition errors. ':'Text extracted from the eLibrary original ')+'(SHA-256 <code>'+esc(r.sha256.slice(0,16))+'…</code>). '+(r.partial?esc(r.partial)+' ':'')+'Download the original from the official source.</p>':'');
  const readings=curated.length?'<h2 id="findings">'+evidenceHeading+'</h2>'+ (local.length>3?'<nav class="contents" aria-label="Section readings">'+local.map(c=>'<a href="#'+pin(c.title)+'">'+esc(c.title)+'</a>').join('')+'</nav>':'')+claims:'';
  // Other parties' views stay off this page's text: a reader sees what THIS document says. They are listed
  // as links, by speaker, so the trail to them survives without mixing their words into this reading.

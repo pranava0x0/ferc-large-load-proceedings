@@ -543,6 +543,27 @@
       "occasion": "Second answer in ER27-25-000, filed November 25, 2026, PDF p. 5",
       "evidence": "LARS is not intended to be a market of Transmission Customers seeking service on behalf of large loads to find generation developers who want to serve those large loads.",
       "captured_at": "2026-11-28"
+    },
+    "nerc-first-time-customers": {
+      "src": "nercrop1021",
+      "speaker": "North American Electric Reliability Corporation",
+      "occasion": "Petition for approval of Rules of Procedure revisions on computational load, RR27-1-000, filed October 21, 2026, PDF p. 7",
+      "evidence": "NERC is proposing for the first time to regulate certain large customers based on their impact on the reliable operation of the BPS.",
+      "captured_at": "2026-11-28"
+    },
+    "dcc-nerc-section-215": {
+      "src": "dccnerc1120",
+      "speaker": "Data Center Coalition",
+      "occasion": "Comments on NERC’s registration criteria, RR27-1-000, filed November 20, 2026, PDF p. 15",
+      "evidence": "the Commission should find that NERC’s proposed registration criteria exceed the bounds of FPA Section 215 and remand them to NERC",
+      "captured_at": "2026-11-28"
+    },
+    "cheyenne-abundance-of-caution": {
+      "src": "cheyenne1124",
+      "speaker": "Cheyenne Light, Fuel and Power",
+      "occasion": "Filing of Load Facility Expansion Agreements, ER27-634-000, filed November 24, 2026, PDF p. 2",
+      "evidence": "Cheyenne Light is filing these Agreements out of an abundance of caution in light of the Commission’s more recent statements related to cost recovery agreements for transmission costs caused by large load customers.",
+      "captured_at": "2026-11-28"
     }
   }
 }

@@ -2008,7 +2008,7 @@
       : d.position
       // A position read for this site: what the filer argues, in our words, then one sentence in theirs.
       ? '<p class="fd-sum">' + esc(d.position.text) + "</p>" +
-        (d.position.quote ? '<blockquote class="fd-pq">“' + esc(d.position.quote) + '” <a href="reading/' + esc(d.slug) + "/text.html#p-" + esc(d.position.pg) + '">PDF p. ' + esc(d.position.pg) + "</a></blockquote>" : "")
+        (d.position.quote ? '<blockquote class="fd-pq">“' + esc(d.position.quote) + '” <a href="reading/' + esc(d.position.slug || d.slug) + "/text.html#p-" + esc(d.position.pg) + '">PDF p. ' + esc(d.position.pg) + "</a></blockquote>" : "")
       : '<p class="fd-sum na">Not yet read for this site. ' + esc(d.title) + "</p>";
     // Topics link to the theme filter, so the label does something. Themes matched by keyword in an
     // unread document say so, and their link includes the keyword matches.

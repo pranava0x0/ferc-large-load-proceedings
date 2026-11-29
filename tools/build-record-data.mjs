@@ -77,7 +77,7 @@ export function build() {
     const acc = /accession_number=([\d-]+)/.exec(v.url || "")?.[1];
     if (!acc || !v.stance || v.stance === "procedural") continue;
     if (positions.has(acc)) throw Error("two positions with a stance for one filing, " + acc + ": keep one");
-    positions.set(acc, { speaker: v.speaker, title: v.title, text: v.text, stance: v.stance, locator: v.locator, ...(v.quote ? { quote: v.quote, pg: v.quote_page } : {}),
+    positions.set(acc, { speaker: v.speaker, title: v.title, text: v.text, stance: v.stance, locator: v.locator, ...(v.quote ? { quote: v.quote, pg: v.quote_page, ...(v.quote_slug ? { slug: v.quote_slug } : {}) } : {}),
       target: v.target || (v.slugs.some((x) => /^(?:order-|e-\d)/.test(x)) ? "FERC’s order" : "the proposal") });
   }
   const SC = { "EL26-67": "sc-pjm", "EL26-68": "sc-spp", "EL26-69": "sc-nyiso", "EL26-70": "sc-miso", "EL26-71": "sc-caiso", "EL26-72": "sc-isone" };

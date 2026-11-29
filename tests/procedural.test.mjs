@@ -157,10 +157,9 @@ test("comment-date board: every noticed date matches the committed FERC notice",
     assert.equal(listed, slashDate(r.noticed.date), `${docket}: notice ${acc} says ${listed}`);
     checked++;
   }
-  // ER27-484's notice (20261113-3088) is on no swept sheet, so its text is not committed. EL26-68's date
-  // comes from the abeyance order and is checked against the docket card below.
-  assert.deepEqual(unverified.sort(), ["EL26-68", "ER27-484"], "only the two known exceptions lack a committed notice");
-  assert.ok(checked >= 27, `checked ${checked} dockets against notice text`);
+  // EL26-68's date comes from the abeyance order and is checked against the docket card below.
+  assert.deepEqual(unverified.sort(), ["EL26-68"], "only the one known exception lacks a committed notice");
+  assert.ok(checked >= 28, `checked ${checked} dockets against notice text`);
   const spp = D.dockets.find((d) => d.rto === "SPP");
   assert.equal(B.rows.find((r) => r.docket === "EL26-68").noticed.date, spp.abeyance.answers, "EL26-68 answers date is the abeyance order's");
 });

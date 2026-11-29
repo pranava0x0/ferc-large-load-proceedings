@@ -1,0 +1,837 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+) 
+North American Electric Reliability 
+Corporation 
+ ) 
+ ) 
+ Docket No. RR27-1-000
+) 
+ 
+MOTION TO INTERVENE AND  
+COMMENTS OF THE DATA CENTER COALITION 
+ 
+Pursuant to Rules 212 and 214 of the Rules of Practice and Procedure of the Federal Energy 
+Regulatory Commission (“FERC” or the “Commission”)1 and the Commission’s October 22, 2026 
+Combined Notice of Filings #1,2 the Data Center Coalition (“DCC”)3 hereby moves to intervene 
+and submits these comments on the North American Electric Reliability Corporation’s (“NERC”) 
+petition to establish registration criteria applicable to computational loads.4 
+Maintaining grid reliability is a top priority for the DCC and its members.  Data centers 
+depend on a reliable grid to ensure that they can deliver the services that are essential to 
+maintaining America’s position at the forefront of the global economy.  DCC and its members 
+have supported efforts to develop reliability requirements that facilitate the integration of large 
+loads while preserving the reliable operation of the transmission system.  DCC recognizes that the 
+operational characteristics of data centers and other large loads may warrant the application of 
+certain new reliability requirements and supports the establishment of clear reliability standards 
+ 
+1 18 C.F.R. §§ 385.212 and 385.214. 
+2 N. Am. Elec. Reliability Corp., et al., Docket Nos. RR27-1-000, et al., Combined Notice of Filings #1 (Oct. 
+22, 2026).  
+3 The DCC is a membership organization of leading data center owners and operators.  Public testimony and 
+written comments submitted by DCC do not necessarily reflect the views of each individual DCC member.  A list of 
+current DCC members is accessible at https://www.datacentercoalition.org/members. 
+4 N. Am. Elec. Reliability Corp., Docket No. RR27-1-000, Petition of the North American Electric Reliability 
+Corporation for Approval of Revisions to the NERC Rules of Procedure Regarding Computational Load and Request 
+for Expedited Action (Oct. 21, 2026) (“Computational Load Petition”).
+--- PAGE 2 ---
+- 2 - 
+and registration criteria that are necessary to maintain the reliability of the Bulk-Power System 
+(“BPS”).5  
+DCC and its members appreciate NERC’s efforts to comply with the Commission’s 
+directive and address reliability risks associated with the integration of large loads into the BPS.  
+DCC worked collaboratively with NERC and other stakeholders throughout the stakeholder 
+process to develop registration criteria that would identify and define the large loads with unique 
+operating characteristics that may pose risks to grid reliability.  Throughout the stakeholder 
+process, DCC emphasized the need for clear registration criteria that account for the unique 
+ownership and operating structures of data centers, provide the industry with notice as to what 
+entities would be subject to this new regulatory regime, and respect the jurisdictional limitations 
+established by Section 215 of the Federal Power Act (“FPA”). 
+NERC’s proposed registration criteria for Computational Load Operators and 
+Computational Load Owners fall short of this standard.  As a starting point, NERC’s proposed 
+registration criteria exceed the bounds of the Commission’s jurisdiction under the FPA.  FERC 
+and NERC’s authority under Section 215 of the FPA is limited to “users, owners, and operators of 
+the bulk-power system.”6  The Commission has recognized that a customer that receives electric 
+service at retail and does not directly receive, sell, purchase, or transmit power over the BPS is not 
+a “user” for purposes of Section 215 of the FPA.  NERC’s proposal, however, would require the 
+registration of retail loads based on little more than that they have been supplied with electricity 
+over equipment that connects at some point with the BPS.  Such an approach is inconsistent with 
+the plain language of Section 215 of the FPA and Commission precedent.  
+ 
+5 Reliability Standard(s) Pertaining to Computational Load Integration, 196 FERC ¶ 61,031, at P 1 (2026).  
+6 16 U.S.C. § 824o(b)(1).
+--- PAGE 3 ---
+- 3 - 
+NERC’s proposed registry criteria also fails to provide clear notice of the scope of entities 
+that are subject to the registration requirements.  The Commission has explained that the 
+registration criteria and reliability standards proposed by NERC must “be clear and unambiguous 
+regarding what is required and who is required to comply”7 and “[t]here should be clear criteria 
+for whether an entity is in compliance with a Reliability Standard.”8  NERC itself has maintained 
+that “clear brightline Registry Criteria supported by careful technical analysis will ensure 
+transparent, consistent, predictable, just, and reasonable application of Reliability Standards to 
+new registered entities.”9  And the Commission has rejected NERC proposals that do not meet this 
+standard and are “vague, potentially unenforceable and may lack safeguards to produce consistent 
+results.”10 
+ 
+NERC’s proposed definitions do not account for the complex organizational and operating 
+frameworks that are common for large loads and has the potential to lead to significant confusion 
+about what entities must register under its registration framework.  It is, for instance, not clear 
+whether the owner of a data center shell, the tenant owning the computational equipment within 
+the shell, the entity owning other aspects of the data center site (e.g. real estate, power 
+infrastructure), or all of the above is properly classified as the Computational Load Owner.  
+Moreover, it remains unclear whether in a multi-tenant data center structure—as is relatively 
+common in the industry—all tenants must register as either Computational Load Operators or 
+Computational Load Owners.  
+ 
+7 N. Am. Elec. Reliability Corp., 116 FERC ¶ 61,062, at P 241 (2006). 
+8 Mandatory Reliability Standards for the Bulk-Power System, Order No. 693, 118 FERC ¶ 61,218, at P 5 
+(2007) (“Order No. 693”), order on reh’g, Order No. 693-A, 120 FERC ¶ 61,053, at P 47 (2007) (“Order No. 693-
+A”).  
+9 N. Am. Elec. Reliability Corp., 187 FERC ¶ 61,196, at P 25 (2024). 
+10 Transmission Planning Reliability Standards, Order No. 762, 139 FERC ¶ 61,060, at P 12 (2012).
+--- PAGE 4 ---
+- 4 - 
+  The confusion created by NERC’s vague Computational Load Operator and 
+Computational Load Owner definitions is further compounded by the lack of any meaningful 
+guidance on the scope of the definition of Computational Load Site.  In particular, NERC has not 
+provided meaningful guidance on what constitutes a “single location” that “primarily contains 
+information technology infrastructure.”11  The result is that many data center developers and other 
+computational loads will not know whether projects located in the vicinity of each other will 
+constitute multiple sites with distinct registration requirements or whether mixed use sites have 
+sufficient IT infrastructure to trigger a determination from a Regional Entity that they “primarily” 
+contain IT infrastructure and must be registered.   
+Taken together these ambiguities will result in developers and numerous other entities that 
+play a role in the ownership, maintenance, or operation of computational load having to await case-
+by-case subjective determinations by Regional Entities based on a registration reference document 
+that has not yet been developed to determine whether they must register with NERC.12  NERC’s 
+ambiguous computational load registration criteria and proposal to implement its new registration 
+requirements on a case-by-case basis based on yet to be drafted guidance is not consistent with the 
+requirements of the FPA and could prove hugely disruptive to efforts to reliably integrate large 
+loads onto the grid. 
+The potential for disruption is particularly acute given misalignment between the 
+registration timeline and the anticipated compliance timelines for NERC’s new reliability 
+standards for computational load.  NERC plans to make its new reliability standards applicable to 
+ 
+11 Computational Load Petition at 24.  
+12 Id. at 26 (“To that end, as entities are registered, the site associated with their functions would be considered 
+on a case-by-case basis…”); id. at 32 (“NERC and the Regional Entities have initiated work on the Computational 
+Load Owner and Computational Load Operator Registration Reference document that will provide guidance and 
+consistency across the ERO Enterprise.”).
+--- PAGE 5 ---
+- 5 - 
+Computational Load Operators and Computational Load Owners effective the first day of the first 
+calendar quarter after FERC approval with a phased-in compliance timeline that commences 
+within three months of the effective date for certain standards.13  The practical effect of this 
+timeline is that compliance with these standards could be required as early as the end of 2027 or 
+early 2028 while entities are awaiting a Regional Entity’s determination as to whether they meet 
+NERC’s vague registration criteria.14 
+NERC also has failed to demonstrate that its proposal to register entities that own or operate 
+a computational load of 50 MW or more is just and reasonable.  The Commission has explained 
+that “[t]he registration criteria adopted by NERC and approved by the Commission … are designed 
+to ensure that only those facilities needed to maintain the reliability of the Bulk-Power System are 
+subject to the Reliability Standards.”15  NERC has not demonstrated that computational loads that 
+ 
+13 N. Am. Elec. Reliability Corp., Docket No. RD27-3-000, Petition of the North American Electric Reliability 
+Corporation for Approval of Reliability Standards to Support the Integration of Computational Load and Request for 
+Expedited Action at 57 (Nov. 16, 2026) (“In the first phase, applicable entities must implement Requirements R7 
+through R8 pertaining to qualified change and modeling data specifications within three months of the effective 
+date.”).  See also NERC Implementation Plan – Project 2026-02 Computational Loads Computational Load 
+Interconnection, 
+Studies, 
+and 
+Modeling 
+CLO-001-1 
+at 
+3 
+(Oct. 
+2026), 
+available 
+at: 
+https://www.nerc.com/standards/reliability-standards-under-development/2026-02-computational-loads 
+(“This 
+implementation plan provides that Reliability Standard CLO-001-1 and the definitions of Computational Load Site 
+and Computational Load Owner would become effective the first day of the first calendar quarter after regulatory 
+approval, with a phased-in compliance timeline spanning nine (9) months following the effective date.”); NERC 
+Implementation Plan - Project 2026-02 Computational Loads Computational Load Operational Data and 
+Communications CLO-002-1 at 3 (Oct. 2026), available at: https://www.nerc.com/standards/reliability-standards-
+under-development/2026-02-computational-loads (“This implementation plan provides that Reliability Standard 
+CLO-002-1 and the definitions of Computational Load Operator and Operating Instruction would become effective 
+the first day of the first calendar quarter following regulatory approval, with a phased-in compliance timeline spanning 
+twelve (12) months from the effective date.”).  
+14 Given that it took NERC nearly three years to register Inverter-Based Resources—entities with which it 
+has more familiarity with than computational load—as Category 2 Generator Operators and Generator Owners, it is 
+probable that most entities subject to NERC’s new computational load reliability standards will not be registered until 
+after these standards go into effect. See NERC IBR Registration Initiative (last visited Nov. 11, 2026), 
+https://www.nerc.com/initiatives/ibr-registration-initiative-quick-reference-guide (indicating that NERC commenced 
+the registration process for Category 2 Generator Operators and Generator Owners in May 2023 and concluded the 
+process in May 2026).  
+15 Order No. 693 at P 30; Order No. 693-A at P 47.
+--- PAGE 6 ---
+- 6 - 
+are under 75 MW and will have little impact on the grid must register to preserve the reliability of 
+the BPS.  
+There is a better path forward.  The Commission has previously required NERC to revise 
+its reliability standards and registration criteria to ensure that they “are objective and sufficiently 
+detailed so that applicable entities understand what is required of them.”16  It should take the same 
+step here.17  Specifically, the Commission should exercise its authority under FPA Section 215 
+and remand the proposal to NERC to allow NERC to revise its proposed computational load 
+registration criteria to align with the limits imposed by Section 215 and provide industry with 
+certainty as to what entities must in fact register with NERC as a Computational Load Owner and 
+Computational Load Operator and comply with NERC’s computational load reliability standards.   
+I. 
+COMMENTS  
+A. 
+NERC’s Registry Criteria Exceeds The Bounds Of FPA Section 215 
+The Commission and NERC’s reliability authority is defined, and limited, by Section 215 
+of the FPA.  Section 215(b)(1) gives the Commission jurisdiction over the Electric Reliability 
+Organization (“ERO”), regional entities, and “all users, owners, and operators of the bulk-power 
+system” for purposes of approving and enforcing reliability standards.18  The “bulk-power system” 
+is defined as “facilities and control systems necessary for operating an interconnected electric 
+energy transmission network” and “electric energy from generation facilities needed to maintain 
+transmission system reliability.” 19  It expressly “does not include facilities used in the local 
+ 
+16 N. Am. Elec. Reliability Corp., 187 FERC ¶ 61,204, at P 47 (2024). 
+17 S.C. Pub. Serv. Auth. v. FERC, 762 F.3d 41, 79 (D.C. Cir. 2014). 
+18 16 U.S.C. § 824o(b)(1).  See also 18 C.F.R. § 39.2(a), (c) (subjecting “users, owners, and operators of the 
+Bulk-Power System” to the Commission’s reliability jurisdiction and requiring each to register “for each region within 
+which it uses, owns or operates Bulk-Power System facilities”). 
+19 16 U.S.C. § 824o(a)(1).
+--- PAGE 7 ---
+- 7 - 
+distribution of electric energy.”20  The ERO’s authority extends to “only the bulk-power system,”21 
+and Section 215 expressly preserves state authority “to ensure the safety, adequacy, and reliability 
+of electric service within that State.”22 
+NERC’s proposed registry criteria cannot be squared with these limitations.  While NERC 
+historically has required the registration of owners and operators of elements of the bulk electric 
+system, NERC for the first time proposes to require the registration of entities that own and operate 
+“buildings, structures, or installations . . . that . . . [p]rimarily contains information technology 
+infrastructure.”23  The sole nexus that an entity must have with the BPS to trigger a registration 
+obligation under NERC’s proposal is that its building, structure, or installation “is supplied through 
+electrical equipment that is connected to the BPS”24 at a “voltage level greater than or equal to 
+100kV.”25   
+Notably, NERC’s explanation of these requirements confirms that its registry criteria is not 
+limited solely to entities that are connected directly to, or taking service directly from, the BPS.  
+In particular, NERC explains that the “focus of the criterion is not on the common point of 
+connection, as may be typically defined in an interconnection agreement, but rather the kV level 
+to which the electrical equipment supplying the Computational Load Site is connected to the BPS,” 
+which “would typically be the high-side voltage level of the electrical equipment connected to the 
+BPS that is supplying the Computational Load Site...”26  Regional Entities will apply that test 
+ 
+20 Id. 
+21 Id. § 824o(i)(1) (emphasis added). 
+22 Id. § 824o(i)(3). 
+23 Computational Load Petition at 5.  
+24 Id.  
+25 Id. at 29.  
+26 Id., Att. 4, NERC Consideration of Comments at 16 (Sept. 30, 2026).
+--- PAGE 8 ---
+- 8 - 
+“irrespective of electrical equipment ownership”27 or the “site’s service or interconnection 
+agreement voltage.”28   
+The implication appears to be that any entity who is supplied with electricity over 
+equipment that connects to the BPS at some point is a candidate for registration.  For instance, a 
+data center that receives retail service from a local utility at 34.5 kV could be registered because 
+the utility’s distribution facilities used to deliver power to the data center are connected to a 115 
+kV line—even though the data center does not own a BPS facility, operate a BPS facility, and does 
+not directly buy, sell, or transmit electricity over the BPS.  NERC’s primary justification for this 
+unprecedented expansion of its authority is that “‘users’ of the BPS should be broadly defined to 
+encompass all those who ‘use’ the BPS, including large end-users of electricity connected to the 
+BPS.”29  But NERC’s position that the term user extends to any entity that is supplied with 
+electricity over equipment that connects to the BPS is inconsistent with a proper interpretation of 
+the statute and Commission precedent.   
+The term “user” should be construed in accordance with its “ordinary or natural 
+meaning.”30  In ordinary usage, to “use” something is to employ it or put it into action or service.31  
+The Supreme Court has construed the word in precisely that way, holding that “use” requires 
+“active employment” of the thing in question, not simple proximity to it or passive benefit from 
+it.32   
+ 
+27 Id. at 27.  
+28 Id., Att. 4, NERC Consideration of Comments at 11 (Sept. 30, 2026). 
+29 Id. at 21.  
+30 See, e.g., FDIC v. Meyer, 510 U.S. 471, 476 (1994). 
+31 Dubin v. United States, 599 U.S. 110, 118 (2023) (“The ‘ordinary or natural meaning’ of ‘use’ is ‘variously 
+defined as ‘[t]o convert to one’s service,’ ‘to employ,’ ‘to avail oneself of,’ and ‘to carry out a purpose or action by 
+means of.’”) (quoting Bailey v. United States, 516 U.S. 137, 145 (1995)). 
+32 Bailey v. United States, 516 U.S. at 143.
+--- PAGE 9 ---
+- 9 - 
+An entity that owns a building served at retail by a utility employs nothing on the BPS.  It 
+does not schedule or transmit power over BPS facilities, buy or sell energy on them, or own, 
+operate, or control any BPS facilities.  Instead, the utilities and transmission customers that buy, 
+schedule, and deliver energy to the site use the BPS, with the building’s owner simply taking 
+delivery at the end of a chain of facilities that others own and operate.  To call a computational 
+load a “user” of the BPS merely because it is supplied with electricity from the BPS has no limiting 
+principle, as every electric customer in the country is, in some sense, at the end of a chain that 
+begins on and involves the BPS.   
+If Congress had intended to subject individual retail customers to registration and 
+mandatory reliability standards because the facilities they own or operate are supplied, at some 
+point upstream, with power that traveled over the BPS, it would have said so expressly.33  But it 
+did not.  And when Congress wanted to address retail customers in Section 215, it knew how to 
+do so.  Section 215(c)(2)(B) requires the ERO to “allocate equitably reasonable dues, fees, and 
+other charges among end users for all activities under this section.”34  The Commission has 
+construed “end user” to mean a “retail consumer of electricity” and has expressly distinguished 
+that term from the jurisdictional phrase “user, owner, or operator of the Bulk-Power System.”35  
+The omission of any reference to end user in the provisions defining the jurisdiction of the 
+ 
+33 Whitman v. Am. Trucking Ass’ns, 531 U.S. 457, 468 (2001) (Congress “does not hide elephants in 
+mouseholes”); West Virginia v. EPA, 597 U.S. 697, 716 (2022) (stating that “courts expect Congress to speak clearly 
+if it wishes to assign to an agency decisions of vast economic and political significance”) (internal citation and 
+quotation omitted).  
+34 16 U.S.C. § 824o(c)(2)(B). 
+35 Rules Concerning Certification of the Electric Reliability Organization; and Procedures for the 
+Establishment, Approval, and Enforcement of Electric Reliability Standards, Order No. 672, 114 FERC ¶ 61,104, at 
+P 101 (2006) (“Order No. 672”), order on reh’g, Order No. 672-A, 114 FERC ¶ 61,328, at PP 8, 13 (2006) (“Order 
+No. 672-A”).
+--- PAGE 10 ---
+- 10 - 
+Commission and NERC support the conclusion that a customer is not a “user” of the BPS merely 
+because it consumes energy at retail.36 
+Indeed, the Commission took precisely this view at the beginning of its implementation of 
+Section 215.  In the rulemaking that established the ERO framework, NERC itself proposed to 
+define a user as an entity “that sells, purchases, or transmits electric power directly over the Bulk-
+Power System,” and to exclude “customers that receive service at retail that do not otherwise sell, 
+purchase, or transmit power over the Bulk-Power System or own, operate or maintain, control or 
+operate facilities or systems that are part of the Bulk-Power System.”37  In response, the National 
+Rural Electric Cooperative Association (“NRECA”) cautioned that treating an entity as a user 
+merely because its electricity is delivered over higher-voltage facilities upstream is “not a 
+meaningful basis for interpreting the Commission’s jurisdiction,” because “the same reasoning 
+would apply to a large industrial customer or, ultimately, even a single residential customer.”38  
+Although the Commission did not adopt a specific definition of the term “user” at that time, the 
+Commission agreed that 
+a customer that receives electric service at retail and does not 
+otherwise directly receive, sell, purchase, or transmit power over the 
+Bulk-Power System or own, operate or maintain, control or operate 
+facilities or systems that are part of the Bulk-Power System would 
+not in general be considered to be a user of the Bulk-Power 
+System.39 
+ 
+36 Russello v. United States, 464 U.S. 16, 23 (1983) (stating that where Congress “includes particular language 
+in one section of a statute but omits it in another section of the same Act, it is generally presumed that Congress acts 
+intentionally and purposely in the disparate inclusion or exclusion”). 
+37 Order No. 672 at P 79.  NERC explained that it “considers a user to be a direct user that transacts business 
+on the Bulk-Power System” and that the definition “would exclude an end-use customer who receives electric energy 
+indirectly from the Bulk-Power System.”  Id. 
+38 Id. at PP 82-83. 
+39 Id. at P 98.
+--- PAGE 11 ---
+- 11 - 
+The Commission went on to explain that, “[g]enerally, a person directly connected to the Bulk-
+Power System selling, purchasing, or transmitting electric energy over the Bulk-Power System is 
+a User of the Bulk-Power System.”40  While the Commission acknowledged that there may be 
+instances where the term “user” could extend to a large industrial customer, the example that it 
+provided was of a “large industrial customer that receives electric energy directly from the Bulk-
+Power System.”41  The touchstone the Commission identified was clear:  a customer becomes a 
+“user” by directly receiving, selling, purchasing, or transmitting power over the BPS, or by owning 
+or operating BPS facilities.  A retail customer that does none of those things is not a “user.” 
+NERC’s proposed use of the phrase “supplied through electrical equipment that is 
+connected to the BPS” to identify entities that must register with it contains no limiting principle.  
+Virtually every retail customer in the United States is, at some point, supplied through electrical 
+equipment that is connected to the BPS: distribution feeders are energized from distribution 
+substations and those substations are supplied by transformers whose high sides connect to the 
+transmission network.  NERC’s definition does not specify how many steps of distribution 
+equipment may intervene between the customer and the BPS, require that the equipment be owned 
+by or dedicated to the use of the customer, or require the customer to have any operational 
+relationship with the BPS at all.  Under NERC’s theory, the only thing separating a 50 MW data 
+center served at distribution voltage from a commercial office building or a residential customer 
+is the size of the load—a policy choice embedded in NERC’s Rules of Procedure, not a 
+jurisdictional line drawn by Congress. 
+ 
+40 Id. at P 99. 
+41 Id. (emphasis added).
+--- PAGE 12 ---
+- 12 - 
+None of the authorities NERC cites support a different result.  NERC relies principally on 
+U.S. Senator Craig Thomas’s statement that mandatory reliability rules “will apply to all users of 
+the transmission grid.”42  That statement, by its terms, concerns users of the transmission grid—
+not entities that own or operate buildings, structures, or other installations that do not directly 
+transact or take service over the BPS.  Likewise, Senator Jeff Bingaman’s statement “[t]he 
+reliability system needs to apply to all users” merely begs the question of what actions render an 
+entity a user of the BPS.43  NERC also invokes Order No. 672’s observation that a large industrial 
+customer may be a user,44 but omits that the Commission’s concern was limited to a customer that 
+“receives electric energy directly from the Bulk-Power System.”45  And NERC’s observation that 
+neither the FPA nor the Commission’s regulations define “users” of the BPS46 does not mean the 
+term is boundless.   
+NERC’s remaining authorities fare no better.  NERC cites the Commission’s 
+determination, in a proceeding involving the U.S. Army Corps of Engineers, that Congress 
+intended Section 215 to be comprehensive.47  But the federal entities at issue in that proceeding 
+owned and operated BPS facilities; no one disputed that they were within the statutory categories.  
+Instead, the issue in that case was whether the entities were exempt from registration by virtue of 
+their status as federal agencies.  Saying that the statute applies comprehensively to all users does 
+not answer whether a retail customer that does not actively engage in transactions on the 
+ 
+42 Computational Load Petition at 21-22 (quoting 148 Cong. Rec. S1874 (daily ed. Mar. 14, 2002) (statement 
+of Sen. Thomas)). 
+43 Id. at 22 (quoting 148 Cong. Rec. S1874 (daily ed. Mar. 14, 2002) (statement of Sen. Bingaman)). 
+44 Id. (citing Order No. 672 at P 99). 
+45 Order No. 672 at P 99 (emphasis added). 
+46 Computational Load Petition at 8. 
+47 Id. at 22, n.65 (citing Order Addressing Applicability of Section 215 of the Federal Power Act to Federal 
+Entities, 129 FERC ¶ 61,033 (2009), reh’g denied, 130 FERC ¶ 61,002 (2010)).
+--- PAGE 13 ---
+- 13 - 
+transmission system or own or operate parts of the BPS is a user at all—a question that the 
+Commission already addressed in Order No. 672.48   
+At its core, NERC’s theory is that an entity should be deemed to be a “user” of the BPS 
+based on whether it has a material impact on BPS reliability.49  But impact is not use.  Order No. 
+672 made clear that the touchstone of the Commission’s jurisdiction is whether a customer directly 
+receives, sells, purchases, or transmits power over the BPS, not whether its consumption affects 
+the grid.50  Virtually any large load, and many aggregations of small loads, can affect BPS 
+reliability; an impact-based test would reach “a large industrial customer or, ultimately, even a 
+single residential customer”51 and therefore produce exactly the result commenters warned against 
+and the Commission declined to adopt.  Grid impacts may properly determine which users, owners, 
+and operators should be registered, but it cannot expand the scope of these terms. 
+The breadth of NERC’s standard also cannot be reconciled with Section 215’s exclusion 
+of “facilities used in the local distribution of electric energy.”52  If every customer supplied through 
+distribution equipment that is ultimately connected to the BPS were a “user” of the BPS, the local 
+distribution exclusion would do no meaningful work because virtually every distribution-level 
+customer could be subject to federal registration and mandatory reliability standards by virtue of 
+the very distribution facilities Congress excluded.  Congress’s decision to exclude facilities used 
+in local distribution from FERC’s jurisdiction supports a narrower reading of the term “user” than 
+ 
+48 Order No. 672 at P 98. 
+49 Computational Load Petition at 29 (“NERC must identify the owners, operators, and users of the BPS who 
+have a material impact on the BPS.”). 
+50 Order No. 672 at PP 98-99.  
+51 Id. at P 82. 
+52 16 U.S.C. § 824o(a)(1).
+--- PAGE 14 ---
+- 14 - 
+the one advocated for by NERC in this proceeding.53 
+Finally, the Commission’s July 16, 2026 order directing NERC to develop registry criteria 
+for computational loads54 did not resolve the jurisdictional question NERC’s proposal presents.  
+NERC characterizes that order as indicating the Commission’s “agreement that the risks to the 
+BPS should be addressed through registration of computational load.”55  But a directive to develop 
+and file proposed criteria is not a determination that any particular criteria fall within Section 215.  
+The statute requires the Commission to find that any proposed ERO rule satisfies Section 215 
+before approving it,56 and that determination must be made on the criteria NERC has actually filed. 
+Rejecting NERC’s jurisdictional theory does not mean that the reliability risks that NERC 
+has identified must go unaddressed.  Transmission Owners, Transmission Operators, Balancing 
+Authorities, and Distribution Providers that serve computational loads are already registered 
+entities subject to the Commission’s jurisdiction and NERC may require them to address the 
+integration of large loads through interconnection requirements and other Reliability Standards.57  
+Additionally, to the extent that NERC believes that remedying reliability risks requires registering 
+computational loads directly, NERC could cure the jurisdictional defects of its proposal by limiting 
+registration to computational loads that are “directly connected to the [BPS],” either directly or 
+through a system primarily designed to serve the customer, and that are “selling, purchasing, or 
+transmitting energy over the [BPS].”58     
+ 
+53 Corley v. United States, 556 U.S. 303, 314 (2009) (stating that a construction that renders a statutory 
+limitation “inoperative or superfluous, void or insignificant” should be avoided) (citation omitted). 
+54 Reliability Standard(s) Pertaining to Computational Load Integration, 196 FERC ¶ 61,031 (2026). 
+55 Computational Load Petition, Att. 4, NERC Consideration of Comments at 18-19 (Aug. 19, 2026). 
+56 16 U.S.C. § 824o(f). 
+57 See, e.g., Computational Load Petition, Att. 4, Comments of the Electricity Consumers Resource Council 
+(Sept. 18, 2026) (identifying FAC-001 interconnection requirements and existing registered entities as mechanisms to 
+address large load risks “without the jurisdictional overreach of direct end-user registration”). 
+58 Order No. 672 at P 99.
+--- PAGE 15 ---
+- 15 - 
+Accordingly, the Commission should find that NERC’s proposed registration criteria 
+exceed the bounds of FPA Section 215 and remand them to NERC with directions to revise the 
+Computational Load Site definition and associated registry criteria to align with the limitations 
+established by Congress. 
+B. 
+NERC’s Proposed Computational Load Operator and Computational Load 
+Owner Definitions Fail To Meet The Commission’s Clear And Unambiguous 
+Standard  
+ 
+NERC proposes to add Computational Load Operator and Computational Load Owner as 
+functional entities to NERC’s registry criteria.59  NERC explains that once registered on the NERC 
+compliance registry, Computational Load Operators and Computational Load Owners would need 
+to comply with mandatory reliability standards that will be “filed at a later date for Commission 
+approval along with associated implementation plans.”60  NERC says that its adoption of these two 
+new functional entities is modeled off of the registration criteria it uses for Transmission Owners, 
+Transmission Operators, Generator Owners, and Generator Operators, which “allows different 
+entities to be responsible only for the activities that they are contractually set up for as the owner 
+or operator.”61 
+DCC is not opposed to a computational load registration framework that borrows from the 
+owner/operator framework NERC applies in the transmission and generation context.  However, 
+if NERC is going to register entities based on their ownership or operation of a computational load, 
+the registration criteria must reflect the ownership and operating structures that characterize data 
+centers and other computational loads so that the entities that make up these structures have clear 
+notice whether registration is required.  Unlike the owners and operators of generation and 
+ 
+59 Computational Load Petition at 2.  
+60 Id. at 4, 6. 
+61 Id. at 27.
+--- PAGE 16 ---
+- 16 - 
+transmission, the ownership and operating structures of data centers and other computational loads 
+do not align with the simple owner/operator distinctions that apply in the generation and 
+transmission context.   
+NERC’s proposed definitions for Computational Load Operator and Computational Load 
+Owner fail to address the dynamic roles that different entities play in the ownership and operation 
+of a computational load.  To begin with, NERC has proposed to circularly define Computational 
+Load Operator as “the entity that operates a Computational Load Site.”62  There are, however, 
+numerous entities that play a role in operating the “buildings, structures, or installations” at a data 
+center, including the landlord, tenant, facilities manager, critical facilities operator, and numerous 
+other entities.  The task of identifying the operator can be even more complicated in a co-located 
+tenant model where there may be multiple tenants leasing space within a data center, each with its 
+own service providers, contractors, and equipment.     
+NERC states that a Computational Load Operator is generally an entity that “can impact 
+the day-to-day control of the Computational Load Site’s electrical operations or has 
+communications capabilities with its transmission or reliability entities.”63  The problem with this 
+definition is that there are multiple entities involved in a data center that have the potential to 
+impact the day-to-day control of the site’s “electrical operations.”  For instance, the graphics 
+processing unit (“GPU”) operator may have significant control over a computational load’s energy 
+demand on a given day while the critical facilities operator may control the electrical plant serving 
+the load from the grid while the on-site generator operator operates backup generation.  NERC’s 
+ 
+62 Id. at 4.   
+63 Id. at 27.
+--- PAGE 17 ---
+- 17 - 
+clarification is simply too broad to provide any meaningful guidance as to which entity is required 
+to register as the Computational Load Operator.64   
+This problem is likely to be particularly acute at multi-tenant sites.  In some cases, a data 
+center may contain multiple tenants that each may operate loads that are less than NERC’s 
+proposed 50 MW threshold.  For instance, a data center may have three tenants, each of which 
+operates its own equipment and has the potential to impact the electrical operations at the site.  It 
+is unclear in this situation whether the tenants would be required to register individually, whether 
+the registration obligation may fall to some other entity that is responsible for the operations of the 
+data center as a whole but may not be responsible for the tenants’ installations, or whether no entity 
+would meet the requirements for registration as a Computational Load Operator at all.   
+NERC’s definition of Computational Load Owner is even less clear.  NERC has proposed 
+to define Computational Load Owner as “the entity that owns and maintains a Computational Load 
+Site.”65  NERC explains it has included “maintain” in the Computational Load Owner definition 
+on the grounds that “it is intended to be the entity that plays a more active role in ownership rather 
+than a passive role.”66  But while this distinction helps to clarify that passive owners of a 
+computational load need not register, NERC’s attempted clarification does not clarify which of the 
+various entities playing an active role within a data center or other computational is required to 
+register as a Computational Load Owner.  Indeed, in certain data center structures, the entity that 
+owns the data center shell, the GPUs, the real estate, the electrical infrastructure, and others could 
+ 
+64 With respect to the entity that “has communications capabilities with its transmission or reliability entities,” 
+it is possible that many computational loads that are not directly connected to the BPS will not have such entity since 
+their service provider will be the one to interface with the transmission and reliability entities.   
+65 Computational Load Petition at 4.  
+66 Id. at 28.
+--- PAGE 18 ---
+- 18 - 
+all be considered entities that own and maintain “buildings, structures, or installations” containing 
+information technology infrastructure.   
+In short, NERC’s definitions of Computational Load Operator and Computational Load 
+Owner do not provide the “clear and unambiguous” notice that the FPA and Commission precedent 
+require.67  Rather than approving criteria that will force entities to await a case-by-case 
+determination by a Regional Entity before their reliability obligations become clear, the 
+Commission should remand the criteria back to NERC with instructions to revise these terms to 
+better account for the ownership and organizational structures of computational loads.   
+C. 
+NERC’s Computational Load Site Definition Compounds The Uncertainty 
+Created By Its Registration Criteria   
+ 
+Both the definition of Computational Load Operator and Computational Load Owner hinge 
+on whether an entity is owning, maintaining, or operating a “Computational Load Site.”  NERC 
+proposes to define a Computational Load Site as one or more buildings, structures, or installations 
+at a single location that: 
+1) Primarily contains information technology infrastructure used for: 
+•  creating, executing, and delivering software applications and services; 
+•  artificial intelligence training, deployment, and delivery; 
+•  cryptocurrency mining; or 
+•  other computational activities at a data center; and 
+ 
+2) is supplied through electrical equipment that is connected to the BPS.68 
+NERC says that this definition can be broken down into several discrete concepts, including that: 
+(1) the site is a “single location” and (2) that the site “primarily contains information technology 
+infrastructure.”69   
+ 
+67 N. Am. Elec. Reliability Corp., 116 FERC ¶ 61,062, at P 241 (2006). 
+68 Computational Load Petition at 5.   
+69 Id. at 24.
+--- PAGE 19 ---
+- 19 - 
+As with the definitions of Computational Load Operator and Computational Load Owner, 
+each of these components of NERC’s definition of Computational Load Site are ambiguous and 
+fail to provide entities with sufficient notice as to whether their project is a Computational Load 
+Site.  The lack of clarity as to whether a load will in fact qualify as a Computational Load Site 
+further compounds the uncertainty that entities will face regarding whether they must register and 
+comply with NERC’s yet to be established reliability standards.   
+1. 
+Single Location 
+NERC asserts that its use of “single location” in the definition of Computational Load Site 
+is based on the use of a similar concept that has been adopted by the Commission in implementing 
+the Public Utility Regulatory Policies Act (“PURPA”).70  Yet NERC concedes that it will not 
+actually borrow PURPA’s definitions.71  NERC instead says that it will apply PURPA’s concept 
+of a single site since it “convey[s] that the MW calculation for purposes of the registry criteria 
+threshold … should not aggregate distinct sites that may be geographically near but unrelated 
+operationally or do not share other characteristics.”72  But NERC does not provide any clear 
+guidance or rule—as PURPA and the Commission’s implementing regulations do—that would 
+allow customers to determine whether their load will be treated as a single site for purposes of 
+NERC’s criteria. 
+NERC says that it will rely on “factors pertaining to the buildings, structures, or 
+installations, including, but not limited to, ownership, shared or common infrastructure (e.g., 
+auxiliary or cooling load), or coordinated use across the information technology infrastructure to 
+ 
+70 Id. at 25.  
+71 Id. 
+72 Id.
+--- PAGE 20 ---
+- 20 - 
+perform its computational activities[.]”73 But while this non-exclusive list of factors provides 
+NERC with broad latitude to aggregate loads as it sees fit, it does not provide advance notice to 
+customers of whether their characteristics will result in them being aggregated together with other 
+loads in the vicinity.  And leaving the determination of whether loads should be treated as being 
+at a single location to the discretion of a Regional Entity means that the standard applied in one 
+region may be radically different than the standard applied in another.  Such an open-ended 
+definition of site does not provide the “clear and unambiguous” notice “regarding … who is 
+required to comply” that the FPA demands.74   
+The phased development of data center campuses illustrates the problem. Data center 
+campuses are commonly built out over several years, and their buildings may be separated by roads 
+or parcel lines, energized years apart, and fed from different stations while sharing cooling and 
+auxiliary load.   Applying NERC’s non-exclusive list of factors, one Regional Entity could treat 
+such a campus as a single Computational Load Site because its buildings share cooling and 
+auxiliary load, while another could treat it as several sites because its buildings came into service 
+at different times and are supplied from different stations.  Each reading carries a different 
+registration count and compliance cost, yet the same physical campus can be classified either way 
+depending on the Regional Entity. 
+The Commission has developed rules and presumptions in the PURPA context that avoid 
+the uncertainty NERC’s definition of single location will introduce into the registration process.  
+Specifically, in Order Nos. 70 and 872, FERC adopted and then refined rules for determining 
+whether qualifying facilities under PURPA were to be considered at the same site for purposes of 
+ 
+73 NERC adds that a “single location does not necessarily refer to real estate boundaries, such as parcels.” Id. 
+74 Order No. 693 at P 5.
+--- PAGE 21 ---
+- 21 - 
+determining a facility’s power production capacity.75  FERC’s rules generally establish that 
+qualifying facilities that are under common ownership and that are within one mile of each other 
+are irrebuttably presumed to be located at a single site, qualifying facilities located greater than 
+one mile and less than ten miles from each other are rebuttably presumed to be located at different 
+sites, and qualifying facilities located ten miles or more from each other are irrebuttably presumed 
+to be at different sites.76   
+While the precise framework that the Commission has adopted for qualifying facilities does 
+not necessarily need to be carried over directly to the NERC context, NERC should strive to 
+provide a similar level of clarity and predictability in its definition of Computational Load Site.  
+This could, for instance, include limiting the definition of Computational Load Site to entities that 
+share buildings, structures, or installations within a prescribed distance (e.g., 1 mile) under a 
+common ownership.   
+2. 
+Primarily Contains IT Infrastructure 
+NERC supports its use of the phrase “[p]rimarily contains information technology 
+infrastructure” to define a Computational Load Site on the grounds that it is “intended to indicate 
+that entities with the infrastructure performing computational activities that contribute to the 
+unique impacts to the BPS are registration candidates…”77  But NERC’s use of primarily leaves 
+entities that may have some degree of IT infrastructure guessing as to whether the amount of such 
+ 
+75 Small Power Production and Cogeneration Facilities – Qualifying Status, Order No. 70, FERC Stats. & 
+Regs. ¶ 30,134, 10 FERC ¶ 61,230, order on reh’g, Order No. 70-A, FERC Stats. & Regs. ¶ 30,159, 11 FERC ¶ 
+61,119, order on reh’g, Order No. 70-B, FERC Stats. & Regs. ¶ 30,176, 12 FERC ¶ 61,128, order on reh’g, FERC 
+Stats. & Regs. ¶ 30,192 (1980), 12 FERC ¶ 61,306, amending regulations, Order No. 70-D, FERC Stats. & Regs. ¶ 
+30,234, 14 FERC ¶ 61,076, amending regulations, Order No. 70-E, FERC Stats. & Regs. ¶ 30,274, 15 FERC ¶ 61,281 
+(1981); Qualifying Facility Rates and Requirements Implementation Issues Under the Public Utility Regulatory 
+Policies Act of 1978, Order No. 872, 172 FERC ¶ 61,041, order on reh’g & clarifying in part, Order No. 872-A, 173 
+FERC ¶ 61,158 (2020). 
+76 18 C.F.R. § 292.204(a)(2)(i)(A)-(C).  
+77 Computational Load Petition at 25.
+--- PAGE 22 ---
+- 22 - 
+infrastructure they own, maintain, or operate is sufficient to require that they register with NERC.  
+Indeed, whether a load “primarily” consists of IT infrastructure used for computational activities 
+is largely subjective, which means that the determination of whether a large load qualifies as a 
+Computational Load Site will, as with other components of the definition, be left to Regional 
+Entities to determine on a case-by-case basis.  
+There is no reason NERC could not adopt a more objective definition that would be 
+consistent with the Commission’s admonition that registration criteria and reliability standards 
+include “safeguards to produce consistent results.”78  The Electric Reliability Council of Texas, 
+Inc. (“ERCOT”), for example, has defined  Large Computational Load as “[a] Large Load in which 
+50% or greater of the Demand at the site consists of power electronic based load, specifically 
+computational load, such as data centers and cryptocurrency mining facilities.”79  A similar bright-
+line approach could be adopted by NERC so that entities know whether the information technology 
+infrastructure included in their project is sufficient to trigger a registration requirement. 
+NERC defends its decision not to adopt a more objective definition on the grounds that it 
+“does not anticipate the lack of a numerical percentage will introduce issues in defining 
+Computational Load Sites” given that most data centers’ IT-related equipment makes up 60-95% 
+of a data center’s demand.80  NERC’s defense, however, assumes that all computational loads will 
+be data centers and demonstrates a fundamental lack of understanding regarding the different 
+structures that may encompass large loads with lower levels of IT equipment.  Specifically, NERC 
+ignores that there could be other load types or mixed use loads for which the determination of 
+whether their load is “primarily” based on IT infrastructure is more nuanced.  For instance, a 
+ 
+78 Transmission Planning Reliability Standards, Order No. 762, 139 FERC ¶ 61,060, at P 12 (2012). 
+79 ERCOT Nodal Protocols, Section 2 (Definitions - Large Computational Load (LCL)).  
+80 Computational Load Petition at 26.
+--- PAGE 23 ---
+- 23 - 
+semiconductor chip manufacturer that uses a significant portion of its energy demand on testing 
+the chips it produces on server racks will be left to wonder whether its mere testing of its products 
+is sufficient for it to trigger NERC registration requirements.   
+NERC attempts to brush away concerns that certain manufacturing or generating facilities 
+with computational equipment will be required to register as Computational Load Operators or 
+Computational Load Owners by asserting that “the site associated with their functions would be 
+considered on a case-by-case basis such that Regional Entities reviewing each site would not look 
+to register manufacturing facilities or generating facilities that may have certain computational 
+equipment that helps run their manufacturing processes or generating operations.”81  But leaving 
+registration decisions to the unfettered discretion of Regional Entities will provide little comfort 
+or guidance to loads that may have significant computational equipment in addition to their or their 
+tenants other non-computational operations.  
+D. 
+NERC’s 50 MW Threshold Will Encompass Loads That Are Unlikely To 
+Impact The BPS 
+ 
+The Commission has explained that “[t]he registration criteria adopted by NERC and 
+approved by the Commission … are designed to ensure that only those facilities needed to maintain 
+the reliability of the Bulk-Power System are subject to the Reliability Standards.”82  The 
+registration criteria that NERC has proposed, however, do not meet this standard.  Specifically, 
+NERC’s proposal to register any Computational Load Operator or Computational Load Owner 
+“with a total connected Load greater than or equal to 50 MW” will result in entities being subject 
+to a potentially burdensome regulatory regime that are unlikely to have an impact on the BPS.83   
+ 
+81 Id. at 26.   
+82 Order No. 693 at P 30. 
+83 Computational Load Petition at 5.
+--- PAGE 24 ---
+- 24 - 
+NERC’s primary basis for its 50 MW threshold appears to be that this threshold, when 
+coupled with the requirement that loads be supplied through electrical equipment connected at a 
+voltage level greater than or equal to 100 kV, results in the computational loads that pose an 
+aggregate risk to the BPS being registered.84  But NERC has not demonstrated that loads above 50 
+MW pose an aggregate risk to the BPS.  If anything, the information provided by NERC indicates 
+that if the threshold were to be raised to 75 MW—the incremental risk to the BPS would be 
+minimal.  Specifically, if the threshold were raised to 75 MW, approximately 63,960 MW or 80% 
+of current and forecasted computational load, compared to 68,288 MW or 86%, under the 50 MW 
+threshold, would be required to register by the end of 2027.85  
+While NERC explained in the stakeholder process that it was declining to adopt a 75 MW 
+threshold on the basis that there are number of sites “similar in size” to those that have created 
+unforeseen dynamic behaviors,86 NERC has not provided any evidence that this incremental 
+coverage materially changes aggregate BPS reliability risk.  Moreover, NERC retains the ability 
+to register entities below the threshold through the material impact process set forth in NERC’s 
+Rules of Procedure and thus, on the rare occasion NERC finds that a load under the 75 MW 
+threshold may impact the BPS, NERC could register such load.87 
+ 
+84 Id. at 31 (“As such, the threshold encompasses those Computational Load Sites that are of the size and 
+connected voltage that cause aggregate impacts, creating reliability risk, when connected to the BPS if not mitigated 
+appropriately.”).  
+85 Id., Att. 1-E at 4. 
+86 Id., Att. 4, NERC Consideration of Comments at 14 (Aug. 19, 2026) (“NERC further concluded that 
+increasing the threshold to 75 MW would decrease the number of CLS that are similar in size that have been seen to 
+create unforeseen and difficult-to-explain dynamic behaviors impacting the BPS and declines to increase the threshold 
+to 75 MW.”).  See also id., Att. 4, NERC Consideration of Comments at 14 (Sept. 30, 2026); id., Att. 1-E, Technical 
+Reasoning Update at 3-4 (Aug. 19, 2026).  
+87 N. Am. Elec. Reliability Corp., 187 FERC ¶ 61,196, at P 8 (2024) (“An entity that does not have elements 
+that fall within the BES definition may nevertheless be registered if it can be demonstrated that the entity has a material 
+impact on BES reliability.”).
+--- PAGE 25 ---
+- 25 - 
+Increasing the threshold to 75 MW would strike a reasonable balance between protecting 
+against reliability risks and avoiding unnecessary compliance burdens.  Accepting the proposed 
+50 MW threshold only would capture approximately 4.3 GW of additional load nationwide—load 
+that NERC still would have the ability to register upon a demonstration that doing so is necessary 
+to maintain reliability.  While a 75 MW threshold would not materially change aggregate reliability 
+risk, it would avoid imposing unnecessary compliance costs on computational loads and the 
+customers that they serve.  
+E. 
+NERC Should Clarify The Treatment Of Load Ramps And Multi-Phase 
+Developments 
+ 
+NERC also should clarify how its proposed MW threshold would apply to data centers and 
+other computational loads whose loads are brought online in stages.  It is common for data centers 
+to be built in phases with distinct blocks of capacity coming online at different times.  Although 
+NERC has stated that it “will register a [Computational Load Owner] and a [Computational Load 
+Operator] as soon as the site, regardless of whether there will be future phases, meets the 
+Computational Load Site definition and the registry criteria thresholds for that site,”88 it remains 
+unclear whether the connected load of a phased campus is measured by the load that is energized 
+and in service or by the load that may be constructed but not yet energized.   
+ 
+To eliminate this ambiguity and provide clear notice to entities of their compliance 
+obligations, the Commission should direct NERC to specify in the registry criteria that the amount 
+of connected load will be based on the amount of load that has been placed in service.  Determining 
+the compliance obligations of computational loads based on the amount of load placed in service 
+is consistent with the objective of maintaining reliability and will avoid imposing unnecessary 
+ 
+88 Computational Load Petition, Att. 4, NERC Consideration of Comments at 7 (Sept. 30, 2026).
+--- PAGE 26 ---
+- 26 - 
+compliance obligations on customers prior to when their load can have a material impact on the 
+reliability of the grid.    
+II. 
+MOTION TO INTERVENE  
+DCC respectfully moves to intervene in this proceeding. DCC is the membership 
+organization for the U.S. data center industry, representing leading data center owners and 
+operators that develop, operate, and maintain data center infrastructure and teams across the 
+country.  DCC members operate data centers that constitute significant loads across North America 
+and DCC has been an active stakeholder in efforts to ensure reliability, enable new generation, and 
+discipline load forecasts.  
+DCC’s member companies provide the essential digital infrastructure that underpins the 
+modern economy and supports critical public services, including cloud computing, artificial 
+intelligence, emergency response systems, and public safety operations.  From 2017 to 2023, the 
+data center industry contributed $3.5 trillion to U.S. GDP.  As the industry unlocks unprecedented 
+economic opportunities across North America, supporting reliability is a foundational priority for 
+DCC members and the communities they serve.  DCC advocates for grid reforms that maintain 
+reliability, minimize unnecessary cost burdens, align with cost causation principles, facilitate 
+responsible load growth, support the development of new generation, and enhance grid resilience 
+system-wide without imposing undue costs on existing ratepayers.   
+For the above reasons, DCC has a substantial interest in the outcome of this proceeding 
+that cannot be represented adequately by any other participant to this proceeding.  DCC’s 
+intervention is in the public interest and its motion for leave to intervene in this proceeding should 
+be granted.
+--- PAGE 27 ---
+- 27 - 
+III. 
+CORRESPONDENCE AND COMMUNICATIONS 
+DCC requests that the following names be placed on the official service list for this 
+proceeding by the Commission and that all correspondence and communications with respect to 
+this proceeding be addressed to the following:89 
+Morgan A. Sipple 
+Director, Energy Policy – FERC and RTOs 
+DATA CENTER COALITION 
+1250 H Street, NW 
+Washington, DC  20005 
+morgan@datacentercoalition.org  
+ 
+ 
+Stephen J. Hug 
+Ben N. Reiter 
+AKIN GUMP STRAUSS HAUER & FELD LLP 
+2001 K Street, N.W. 
+Washington, D.C.  20006 
+Tel: (202) 887-4000 
+shug@akingump.com  
+breiter@akingump.com 
+ 
+IV. 
+CONCLUSION 
+For the reasons set forth above, DCC respectfully requests that the Commission issue an 
+order consistent with this comment.  
+ 
+Respectfully submitted, 
+ 
+ 
+ 
+/s/ Stephen J. Hug 
+Morgan A. Sipple 
+Director, Energy Policy – FERC and RTOs 
+DATA CENTER COALITION 
+1250 H Street, NW 
+Washington, DC  20005 
+morgan@datacentercoalition.org  
+ 
+Data Center Coalition 
+Stephen J. Hug 
+Ben N. Reiter 
+AKIN GUMP STRAUSS HAUER & FELD LLP 
+2001 K Street, N.W. 
+Washington, D.C.  20006 
+Tel: (202) 887-4000 
+shug@akingump.com 
+breiter@akingump.com 
+ 
+ 
+ 
+Dated: November 20, 2026 
+ 
+Counsel for the Data Center Coalition 
+ 
+89 DCC respectfully requests waiver of Rule 203(b)(3) of the Commission’s regulations, 18 C.F.R. § 
+385.203(b)(3), in order to permit designation of more than two persons for service in this proceeding.
+--- PAGE 28 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served a copy of the foregoing document on the persons 
+designated on the official service list compiled by the Secretary in this proceeding. 
+ 
+Dated at Washington, D.C., this 20th day of November 2026. 
+/s/ Stephen J. Hug 
+ 
+ 
+ 
+Stephen Hug

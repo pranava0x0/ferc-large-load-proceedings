@@ -28,6 +28,8 @@
   "caiso-large-load": "CAISO large loads",
   "nyiso-large-load": "NYISO large loads",
   "spp-large-load": "SPP large loads",
+  "nerc-computational-load": "NERC computational load",
+  "cheyenne-load-agreements": "Cheyenne Light agreements",
   "senate-oversight": "Senate oversight hearing"
  },
  "themeLabels": {
@@ -5675,6 +5677,401 @@
    "themes": [
     "colo",
     "credit"
+   ]
+  },
+  {
+   "id": "filed-0bc43a4bed",
+   "kind": "filed",
+   "who": "Southern California Edison",
+   "title": "SCE asks for a 15-year minimum payment backed by five years of security",
+   "text": "SCE filed its own interconnection procedures for loads of 50 MW or more and a 15-year Transmission Service Request Agreement. A customer posts security equal to the estimated cost of the network upgrades it triggers and owes a Minimum Annual Revenue Obligation: its scheduled megawatts times the hours in the year, times 80% and 75%, times the Regional Access Charge. It also posts security equal to five years of that obligation at full capacity. Leaving after service begins triggers an exit fee equal to all remaining security. An application needs a $250,000 study deposit and a readiness deposit of twice that. SCE asked for a February 16, 2027 effective date.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5210",
+   "locator": "PDF pp. 13–15, 22–24, 34",
+   "docs": [
+    {
+     "slug": "rec-20261116-5210",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "cost",
+    "registry",
+    "credit"
+   ]
+  },
+  {
+   "id": "filed-60345bd55b",
+   "kind": "filed",
+   "who": "Pacific Gas and Electric",
+   "title": "PG&E pairs upfront payment for upgrades with refunds over fifteen years",
+   "text": "PG&E proposed that a large load pay upfront for its interconnection network upgrades and earn the money back over fifteen years, at 75% of the transmission revenue its usage produces. Ending service early stops the refunds, and the unrefunded balance serves as an exit fee. For upgrades CAISO identifies as reliability needs, a Cost Assurance Agreement sets a Minimum Annual Revenue Obligation using the same formula as SCE, secured by five times the annual amount. Applicants pay a $25,000 fee and a $500,000 study deposit plus $1,000 per MW of security, and requests that affect one another are studied in clusters. PG&E asked for a February 16, 2027 effective date.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5257",
+   "locator": "PDF pp. 13–18, 25–34",
+   "docs": [
+    {
+     "slug": "rec-20261116-5257",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load",
+    "sc-caiso"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "cost",
+    "adequacy",
+    "credit"
+   ]
+  },
+  {
+   "id": "filed-d9be442526",
+   "kind": "filed",
+   "who": "San Diego Gas & Electric",
+   "title": "SDG&E sizes security to the lifetime cost of the upgrades",
+   "text": "SDG&E took a different route from SCE and PG&E. The customer funds its direct facilities in advance and posts security equal, in present value, to the forecast lifetime revenue requirement of the network upgrades built for it. Minimum annual transmission revenues are set in advance, either rising with inflation or levelized, and any shortfall is drawn from the security and credited to other customers’ rates. If the load never starts or stops operating, SDG&E draws all that remains. Applicants pay a $50,000 fee and study deposits of $100,000 to $200,000 per study. SDG&E asked for a February 16, 2027 effective date.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5311",
+   "locator": "PDF pp. 6–7, 13–16, 24",
+   "docs": [
+    {
+     "slug": "rec-20261116-5311",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "cost",
+    "registry",
+    "adequacy"
+   ]
+  },
+  {
+   "id": "filed-c4e80aac06",
+   "kind": "filed",
+   "who": "New York Transmission Owners",
+   "title": "New York’s transmission owners would recover each upgrade from the load within 15 years",
+   "text": "The New York Transmission Owners filed a default Cost Recovery Agreement, a formula rate and a security agreement for large loads. The owner builds the network upgrade and the load repays it through a monthly carrying charge over 15 years, a shorter period than the equipment’s service life. A letter of credit under the security agreement covers default, abandonment and the residual charge owed on early termination. Facilities study deposits start at $300,000 for projects of 50 MW to 199 MW. The owners asked for a February 1, 2027 effective date and said the first study cluster under NYISO’s new rules will not finish facilities studies until the third quarter of 2028.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5335",
+   "locator": "PDF pp. 16–20, 31, 34",
+   "docs": [
+    {
+     "slug": "rec-20261116-5335",
+     "group": "nyiso-large-load"
+    }
+   ],
+   "groups": [
+    "nyiso-large-load",
+    "sc-nyiso"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "cost",
+    "registry"
+   ]
+  },
+  {
+   "id": "filed-2fc2608055",
+   "kind": "filed",
+   "who": "North American Electric Reliability Corporation",
+   "title": "NERC asks to register data center owners and operators for the first time",
+   "text": "NERC asked FERC to approve two new registered functions, Computational Load Owner and Computational Load Operator, covering sites with 50 MW or more of connected load supplied at 100 kV or above. It said the thresholds take in about 86% of the computational load projected by the end of 2027. Registered entities would have to follow mandatory reliability standards filed separately. NERC cited a 2024 event in which about 1,500 MW of load dropped off after a line fault and a July 2026 event of nearly 3,900 MW, and asked for expedited action.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261021-5204",
+   "locator": "PDF pp. 5–9, 19–20",
+   "docs": [
+    {
+     "slug": "rec-20261021-5204",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": [
+    "registry",
+    "adequacy"
+   ]
+  },
+  {
+   "id": "filed-807c13bc33",
+   "kind": "filed",
+   "who": "North American Electric Reliability Corporation",
+   "title": "NERC files five standards for computational load and asks for quick approval",
+   "text": "NERC filed three new standards (CLO-001-1, CLO-002-1 and CLO-003-1) and revisions to two facility interconnection standards. They cover interconnection requirements and studies, operating data and communications, protection coordination and high-resolution disturbance monitoring at sites of 50 MW or more connected at 100 kV or above. The standards would take effect on the first day of the first calendar quarter after FERC approves them, with compliance phased in. Ride-through performance is left to a separate drafting project. FERC’s notice set comments for December 17, 2026.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261117-5143",
+   "locator": "PDF pp. 6–9, 19, 28–29, 59–61",
+   "docs": [
+    {
+     "slug": "rec-20261117-5143",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "registry",
+    "adequacy"
+   ]
+  },
+  {
+   "id": "filed-8846e8fb71",
+   "kind": "filed",
+   "who": "PJM Interconnection",
+   "title": "PJM backs registration and asks that NERC’s registry talk to the regional ones",
+   "text": "PJM supported the petition. It asked FERC to encourage information sharing among NERC, the regional entities and transmission providers, so that NERC’s compliance registry and the planning registries being built by grid operators and states do not diverge. It noted that NERC can register a computational load only once it is in commercial operation, which leaves forecasting of loads not yet built to those other registries.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5332",
+   "locator": "PDF pp. 1–3",
+   "docs": [
+    {
+     "slug": "rec-20261021-5204",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261120-5332",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load",
+    "pjm-large-load-definition",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "registry",
+    "retail"
+   ]
+  },
+  {
+   "id": "filed-cd05cb19cc",
+   "kind": "filed",
+   "who": "American Public Power Association, Large Public Power Council and Transmission Access Policy Study Group",
+   "title": "Public power groups support registration and ask FERC to leave wider questions open",
+   "text": "The three public power groups supported approval of the two new registered functions, saying large computational loads can affect bulk power system reliability and are users of that system under section 215. They asked FERC to approve the criteria without deciding broader questions about the scope of the bulk power system and who counts as its user.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5390",
+   "locator": "PDF pp. 3–4",
+   "docs": [
+    {
+     "slug": "rec-20261021-5204",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261120-5390",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "adequacy"
+   ]
+  },
+  {
+   "id": "filed-6405e16203",
+   "kind": "filed",
+   "who": "Data Center Coalition",
+   "title": "Data Center Coalition says NERC cannot register retail customers under section 215",
+   "text": "The coalition argued that a customer does not become a user of the bulk power system by consuming power at retail, and that an impact-based test would reach almost any large load. It asked FERC to find the criteria beyond section 215 and send them back to NERC. It also said the owner and operator definitions do not give clear notice of who must register, and asked that connected load be counted only once placed in service.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5383",
+   "locator": "PDF pp. 6–15, 18, 25",
+   "docs": [
+    {
+     "slug": "rec-20261021-5204",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261120-5383",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": [
+    "retail"
+   ]
+  },
+  {
+   "id": "filed-bf93dc1a9a",
+   "kind": "filed",
+   "who": "Electricity Customer Alliance",
+   "title": "A customer alliance asks FERC to slow down before registering end-use customers",
+   "text": "The alliance did not dispute the coordination gaps NERC found. It asked FERC to deny expedited treatment and examine further whether section 215 reaches end-use customers, noting the statute speaks of users in one place and end users in another. It also asked how regional entities would treat a site served through a utility’s intermediate facilities.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5367",
+   "locator": "PDF pp. 1, 4–8, 12–13",
+   "docs": [
+    {
+     "slug": "rec-20261021-5204",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261120-5367",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-e8a11a6ef9",
+   "kind": "filed",
+   "who": "QTS Data Centers",
+   "title": "QTS supports registration and asks for three changes to the definitions",
+   "text": "QTS, a data center developer, supported bringing computational load under reliability oversight. It asked FERC to approve the criteria and direct a compliance filing that settles how far a single site extends and how load is added up across points of connection, who the operator is, and that the owner is the entity owning the site’s electrical infrastructure.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5382",
+   "locator": "PDF pp. 4–11",
+   "docs": [
+    {
+     "slug": "rec-20261021-5204",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261120-5382",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": [
+    "adequacy"
+   ]
+  },
+  {
+   "id": "filed-8bb55b76af",
+   "kind": "filed",
+   "who": "EdgeConneX",
+   "title": "EdgeConneX asks FERC to reject criteria it calls vague",
+   "text": "EdgeConneX, a data center company, said the proposed rules could put obligations on entities that do not control the relevant functions or information while leaving out the entities that do. It asked FERC to reject the revisions as unclear.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5213",
+   "locator": "PDF pp. 2–3, 8–9",
+   "docs": [
+    {
+     "slug": "rec-20261021-5204",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261120-5213-2",
+     "group": null
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-52a7d6ad55",
+   "kind": "filed",
+   "who": "Electricity Consumers Resource Council",
+   "title": "Industrial customers back the criteria as long as factories stay out",
+   "text": "ELCON, which represents large industrial power users, generally supported the petition and commended NERC for finding that industrial and manufacturing loads do not show the same operating risks. It asked FERC to keep a clear line between sites whose main output is computation and industrial sites with incidental computing, and voiced wider concern about regulating end-use customers.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5356",
+   "locator": "PDF pp. 1–3",
+   "docs": [
+    {
+     "slug": "rec-20261021-5204",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261120-5356",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-544a61eefa",
+   "kind": "filed",
+   "who": "Valley Electric Association",
+   "title": "A Nevada cooperative asks to be dropped from California’s show cause order",
+   "text": "Valley Electric, a rural cooperative in Pahrump, Nevada that is a participating transmission owner in CAISO, asked FERC to rescind the order as to it. It relied on the order’s own footnote offering that to any non-public utility that asks, and on the exemption for cooperatives selling under 4 million megawatt hours a year. It asked for more time to respond if FERC had not ruled by November 16.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261113-5103",
+   "locator": "PDF pp. 1–6",
+   "docs": [
+    {
+     "slug": "rec-20261113-5103",
+     "group": "sc-caiso"
+    }
+   ],
+   "groups": [
+    "sc-caiso"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-cc42f8d6bf",
+   "kind": "filed",
+   "who": "Midcontinent Independent System Operator",
+   "title": "MISO tells FERC its zero-injection agreement answers part of the show cause order",
+   "text": "Answering FERC’s October 9 deficiency letter, MISO said its Zero Injection Generator Interconnection Agreement, for generators that serve load on site without injecting power to the grid, responds to several concerns in the show cause order and fits with its November 16 filings. It clarified cross-references, said it will post study results on its Extranet as it does for other queue projects, and filed corrected tariff sheets.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261123-5262",
+   "locator": "PDF pp. 1–5",
+   "docs": [
+    {
+     "slug": "rec-20261123-5262",
+     "group": "miso-zgia"
+    }
+   ],
+   "groups": [
+    "miso-zgia",
+    "sc-miso"
+   ],
+   "date": null,
+   "themes": [
+    "study"
+   ]
+  },
+  {
+   "id": "filed-578b7df1f5",
+   "kind": "filed",
+   "who": "Cheyenne Light, Fuel and Power",
+   "title": "A Wyoming utility files Microsoft’s data center agreements at FERC out of caution",
+   "text": "Cheyenne Light filed three retail facility expansion agreements under which Microsoft pays for new delivery facilities for three data center campuses through contributions in aid of construction. The utility said the agreements satisfy Wyoming law barring large-load costs from being shifted to other retail customers, and that it was filing them in case FERC has authority over them, citing the cost recovery findings in the PJM show cause order. It asked for a December 24, 2026 effective date.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5256",
+   "locator": "PDF pp. 1–2",
+   "docs": [
+    {
+     "slug": "rec-20261124-5256",
+     "group": "cheyenne-load-agreements"
+    }
+   ],
+   "groups": [
+    "cheyenne-load-agreements",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "cost",
+    "retail"
    ]
   }
  ]
