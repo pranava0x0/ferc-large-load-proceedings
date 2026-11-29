@@ -742,3 +742,21 @@ No agents. Main loop (Claude Fable 5.2), about 75 tool calls: four phrase search
 sheets swept, 19 filings fetched and ingested (549 in the record tier), 16 positions with page-checked quotes,
 seven timeline events. The costly step was a 4,906-page petition ingested whole before the page cap existed, and
 two early reads that printed too much text; later reads used a regex with a character cap per hit.
+
+## 2026-11-29 · Comment analysis for the show cause record, and the response comparison (same branch)
+
+| Run | Model | Filings | Tokens | Tool uses |
+|---|---|---|---|---|
+| Batch A (show cause dockets, short filings) | Sonnet 5.5 | 14 | 143,520 | n/a |
+| Batch B1 (show cause dockets, long filings) | Sonnet 5.5 | 5 | 141,637 | n/a |
+| Batch B2 (CAISO owners, individuals) | Sonnet 5.5 | 7 | 129,674 | 12 |
+| Batch C1 (NERC RR27-1) | Sonnet 5.5 | 8 | 150,005 | 20 |
+| Batch C2 (QTS, Data Center Coalition) | Sonnet 5.5 | 2 | 142,265 | 6 |
+
+Five readers, never more than two at once, 707,101 tokens for 36 filings (about 85K body tokens), so roughly
+20K per filing and most of that is each reader's setup. All 36 passed `fix` on their own; the main loop ran no
+separate audit, only the validator and a spot read of two summaries. Batches of 2 cost as much as batches of
+14, so later chunks should pack 8 to 14 short filings per reader and 4 to 5 long ones. The parameter table and
+the status per reform were done inline with a page-aware regex helper (about 12 searches), no agents. Two
+mistakes cost tokens: a `grep` on a one-line `source.json` printed a whole filing, and the first parameter
+regexes for PJM matched nothing because the filing writes "loads over 50 MW" with no defined-term phrasing.

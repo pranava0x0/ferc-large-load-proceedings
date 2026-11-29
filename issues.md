@@ -7,6 +7,20 @@ Format: date · area · description · root cause (code/test/data/source) · sta
 
 ## Open
 
+- **2026-11-29 · data · three comparison bullets for SPP stated a figure their quote did not carry.** The
+  bullet for the PALS deposit named a $2,000 fee, the cost bullet named $500,000 and the nearby-generation
+  bullet named 5 MW, while each quote held only part of that. The page test passed because it checks that the
+  quote is on the page, not that the bullet's number is in the quote. Root cause: test gap. Fixed: the bullets
+  and one quote are corrected, and `tests/response-analysis.test.mjs` now requires every dollar, MW and percent
+  figure in a bullet or parameter to be in its quote. Durations are exempt because filings spell them out.
+- **2026-11-29 · data · two comments have no page numbers.** Anthony Salisbury's two ISO-NE comments
+  (20261123-5193, 20261125-5185) were lodged as plain text, so the reader shows one unnumbered page and their
+  18 quotes link to the text without a page. Source-side; not a gap to close.
+- **2026-11-29 · data · stance in the comment analysis is toward what the filer answered, which is not always
+  the reform.** Constellation opposes the PJM owners' clarification request and its bin on eligibility reads
+  "support" for looser terms. The page says whose stance it is and names the target beside each filer; a
+  reviewer should still read these 36 before the "not yet reviewed" label comes off. Open.
+
 - **2026-11-11 · test/data · the quote sweep never reached the "Where things stand" track cards, so five
   quotes shipped checked by nothing.** `tools/verify-quotes.mjs` sweeps timeline bodies, briefing questions,
   docket prose and the Overview summary, but not `tracks[].status.line` — the card that restates the same

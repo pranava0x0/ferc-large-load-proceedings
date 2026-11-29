@@ -330,6 +330,32 @@ fails while any watched reply is unread, so a refresh that ingests one is not do
 Requests for more time, errata, abeyance motions and FERC notices are procedure and never enter the queue.
 The stance becomes the reply's side on the Filings row and leads its docket's discussion page.
 
+### Comment analysis and the response comparison (added 2026-11-29)
+
+Comments, protests and answers on the show cause dockets, the dockets opened in answer to them and NERC's
+computational-load dockets get the same quote-centric reading as RM26-4. Spec:
+`sources/filings/comment-analysis-spec.md`. Which proceedings are read is `ROUNDS` in `tools/filing-comments.mjs`.
+
+```sh
+node tools/filing-comments.mjs corpus     # after ingesting filings or adding a proceeding to ROUNDS
+node tools/filing-comments.mjs worklist   # filings with no summary that passes; smallest first
+# one reader per filing (or a small batch), body text only, then for each:
+node tools/filing-comments.mjs fix <accession>
+node tools/filing-comments.mjs validate
+node tools/filing-comments.mjs build      # docs/data/comment-analysis.json
+node tools/build-record-data.mjs          # AFTER the roll-up: it marks which proceedings have an analysis
+node tools/stamp-assets.mjs
+```
+
+Order matters: `build-record-data` reads the roll-up to set each proceeding's `ca` count, and a test fails if
+the two disagree. A text filed twice in one proceeding is hashed on its pages and counted once.
+
+The comparison table (Now > By reform, Filings > Compare) has two hand-kept sources, both tested against the
+reader pages: `sources/filings/reform-matrix.json` (bullets, plus a `status` per market and reform from
+`statusKeys`) and `sources/filings/response-parameters.json` (thresholds, study time, fees, security,
+behind-the-meter rules, flexible service, the nearby-generation test, effective dates). A dollar, MW or percent
+figure in a bullet or value must appear in the quote under it. An empty parameter cell renders "None read".
+
 ## Gotchas learned the hard way
 
 - **A green `verify-quotes` run does not mean YOUR quote was checked.** The sweep enumerates named
