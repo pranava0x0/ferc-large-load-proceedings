@@ -60,6 +60,8 @@ test("every parameter value quotes its reading's page verbatim", () => {
       assert.ok(pg, r.key + " " + mk + ": no page " + x.pg + " in " + x.slug);
       assert.ok(pg.includes(norm(x.quote)), r.key + " " + mk + ": quote not on p. " + x.pg + ": " + x.quote.slice(0, 50));
       figuresInQuote(x.v, x.quote, r.key + " " + mk);
+      // A limit the filing lets run longer is not a cap: "no more than seven years ... whichever is longer".
+      if (/whichever is (?:longer|greater|later)/i.test(x.quote)) assert.ok(/longer|greater|later|at least/i.test(x.v), r.key + " " + mk + ": the value drops the quote's exception: " + x.v);
       cells++;
     }
   }
