@@ -10007,6 +10007,27 @@
   ]
  },
  {
+  "accession": "20261021-5204",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-10-21",
+  "filer": "North American Electric Reliability Corporation",
+  "description": "Petition of the North American Electric Reliability Corporation for Approval of Revisions to the NERC Rules of Procedure Regarding Computational Load and Request for Expedited Action under RR27-1.",
+  "title": "Petition of the North American Electric Reliability Corporation for Approval of Revisions to the NERC Rules of Procedure Regarding Computational Load and…",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261021-5204",
+  "files": [
+   {
+    "label": "Petition for Approval of NERC Registry Criteria CLO-CLOP.pdf",
+    "bytes": 19441711,
+    "sha256": "adfbdac1b4d5c893aff2412df0c93710f916b5ea10741084c427918f2f17b322",
+    "text": "sources/filings/text/20261021-5204_001.txt",
+    "pages": 692
+   }
+  ]
+ },
+ {
   "accession": "20261022-5130",
   "dockets": [
    "ER27-25-000"
@@ -10251,6 +10272,27 @@
   ]
  },
  {
+  "accession": "20261102-5143",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-11-02",
+  "filer": "PERSISTENCE ANALYTICS GROUP LLC",
+  "description": "Comments of Persistence Analytics Group LLC re North American Electric Reliability Corporation's Petition for Approval of Revisions to the NERC Rules of Procedure Regarding Computational Load under RR27-1.",
+  "title": "Comments of Persistence Analytics Group LLC re North American Electric Reliability Corporation's Petition for Approval of Revisions to the NERC Rules of…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261102-5143",
+  "files": [
+   {
+    "label": "PAG_Comments_FERC_RR27-1-000.pdf",
+    "bytes": 72805,
+    "sha256": "82ce2e1db394a2edecaa4aab13a0f310527abb331ac14ddc9e6aa068f1191119",
+    "text": "sources/filings/text/20261102-5143_001.txt",
+    "pages": 2
+   }
+  ]
+ },
+ {
   "accession": "20261104-5209",
   "dockets": [
    "EL27-11-000"
@@ -10268,6 +10310,69 @@
     "sha256": "2e2b979b70cd5051e005718a9c705960650bb17be488786084a235ed8f36ad91",
     "text": "sources/filings/text/20261104-5209_001.txt",
     "pages": 13
+   }
+  ]
+ },
+ {
+  "accession": "20261109-5054",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-11-09",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Jacquelyn Omotalade re North American Electric Reliability Corporation's Petition for Approval of Revisions to its Rules of Procedure Regarding Computational Load under RR27-1.",
+  "title": "Comments of Jacquelyn Omotalade re North American Electric Reliability Corporation's Petition for Approval of Revisions to its Rules of Procedure Regarding…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261109-5054",
+  "files": [
+   {
+    "label": "1-RR27-1_Omotalade_Comment.pdf",
+    "bytes": 4619,
+    "sha256": "51409437cdae2a01a5655495605d463419c2244ef4fde12f0d15421833615a3b",
+    "text": "sources/filings/text/20261109-5054_001.txt",
+    "pages": 2
+   }
+  ]
+ },
+ {
+  "accession": "20261113-3088",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-11-13",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Combined Notice of Filings #2, November 13, 2026: This notice contains information concerning multiple filings received by FERC.",
+  "title": "Combined Notice of Filings #2, November 13, 2026: This notice contains information concerning multiple filings received by FERC",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261113-3088",
+  "files": [
+   {
+    "label": "CNF111326B.docx",
+    "bytes": 40626,
+    "sha256": "f3836ccd7555dabcc6fe8868b8c3f36b9052411c25ecdd9bbd40caf5c13ea7fb",
+    "text": "sources/filings/text/20261113-3088_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261113-5103",
+  "dockets": [
+   "EL26-71-000"
+  ],
+  "filed": "2026-11-13",
+  "filer": "Valley Electric Association, Inc.",
+  "description": "Motion to Rescind Show Cause Order and Conditional Request for Extension of Time of Valley Electric Association, Inc. under EL26-71.",
+  "title": "Motion to Rescind Show Cause Order and Conditional Request for Extension of Time of Valley Electric Association, Inc",
+  "kind": "motion",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261113-5103",
+  "files": [
+   {
+    "label": "VEA Motion to Rescind - EL26-71 - (Final).pdf",
+    "bytes": 537403,
+    "sha256": "d1ca6d9459e78db0cc2e6914dc59b24cb8fe9fd8405db1eadd8271f8b103ee49",
+    "text": "sources/filings/text/20261113-5103_001.txt",
+    "pages": 43
    }
   ]
  },
@@ -11291,6 +11396,49 @@
   ]
  },
  {
+  "accession": "20261117-3139",
+  "dockets": [
+   "RD27-3-000"
+  ],
+  "filed": "2026-11-17",
+  "filer": "SECRETARY OF THE COMMISSION - FERC",
+  "description": "Combined Notice of Filings #1, November 17, 2026: This notice contains information concerning multiple filings received by FERC.",
+  "title": "Combined Notice of Filings #1, November 17, 2026: This notice contains information concerning multiple filings received by FERC",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261117-3139",
+  "files": [
+   {
+    "label": "CNF111726.docx",
+    "bytes": 35690,
+    "sha256": "a785adbbb5c6e52f21e21966576116c60de1cd6e1db8a90811f57a950a38cfc5",
+    "text": "sources/filings/text/20261117-3139_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261117-5143",
+  "dockets": [
+   "RD27-3-000"
+  ],
+  "filed": "2026-11-17",
+  "filer": "North American Electric Reliability Corporation",
+  "description": "Petition of the North American Electric Reliability Corporation for Approval of Reliability Standards to Support the Integration of Computational Load and Request for Expedited Action under RD27-3.",
+  "title": "Petition of the North American Electric Reliability Corporation for Approval of Reliability Standards to Support the Integration of Computational Load and…",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261117-5143",
+  "files": [
+   {
+    "label": "Petition for Approval of Foundational Large Load Standards_packaged.pdf",
+    "bytes": 55586054,
+    "sha256": "0771248bcbb662db92e0f259f65354523fadf1c06084c0db0669bd790f0aaf2c",
+    "text": "sources/filings/text/20261117-5143_001.txt",
+    "pages": 66,
+    "partial": "Pages 1 to 66 of 4,906, the petition itself. The exhibits are in the eLibrary original."
+   }
+  ]
+ },
+ {
   "accession": "20261118-3050",
   "dockets": [
    "ER27-517-000"
@@ -11383,6 +11531,54 @@
     "sha256": "2c164f112a35f8f102d1d6351c6933eed505fa296fbe3c3d9d6e6f5088c63637",
     "text": "sources/filings/text/20261118-5011_001.txt",
     "pages": 8
+   }
+  ]
+ },
+ {
+  "accession": "20261118-5181",
+  "dockets": [
+   "ER27-506-001"
+  ],
+  "filed": "2026-11-18",
+  "filer": "California Independent System Operator Corporation",
+  "description": "California Independent System Operator Corporation submits tariff filing per 35: 2026-11-18 Amendment to Large Load Amendment in Original Docket Number to be effective N/A under ER27-506 Filing Type : 80",
+  "title": "2026-11-18 Amendment to Large Load Amendment in Original Docket Number",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261118-5181",
+  "files": [
+   {
+    "label": "2026-11-18_Amendment_Filing_ER27-506.pdf",
+    "bytes": 181191,
+    "sha256": "91b290f6b236b87ac605b93f3e57c342f2483b1de663274c08eecc4cf8ee6f2d",
+    "text": "sources/filings/text/20261118-5181_001.txt",
+    "pages": 3
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 50645,
+    "sha256": "8d1b6f1b7a3e9ceeff06aeaec7b9e1b25e10a8216f119202de1e70c53984caf3",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   }
+  ]
+ },
+ {
+  "accession": "20261118-5188",
+  "dockets": [
+   "ER27-506-001"
+  ],
+  "filed": "2026-11-18",
+  "filer": "California Independent System Operator Corporation",
+  "description": "California Independent System Operator Corporation submits tariff filing per 35.17(a): 2026-11-18 Withdraw Entire Proceeding - Large Load Amdt in this docket number to be effective N/A under ER27-506 Filing Type : 90",
+  "title": "2026-11-18 Withdraw Entire Proceeding - Large Load Amdt in this docket number",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261118-5188",
+  "files": [
+   {
+    "label": "2026-11-18_Withdrawal_Filing_in-docket-no-ER27-506.pdf",
+    "bytes": 327335,
+    "sha256": "cfc4e85fd8e69799ae58263904e8460c09c07fcae9edda88e732c7031bda3655",
+    "text": "sources/filings/text/20261118-5188_001.txt",
+    "pages": 3
    }
   ]
  },
@@ -11709,6 +11905,34 @@
   ]
  },
  {
+  "accession": "20261120-5213",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-11-20",
+  "filer": "EdgeConneX, Inc.",
+  "description": "Motion to Intervene and Comments of EdgeConneX, Inc. in opposition to North American Electric Reliability Corporation's Petition for Approval of Revisions to its Rules of Procedure Regarding Computational Load under RR27-1.",
+  "title": "Motion to Intervene and Comments of EdgeConneX, Inc. in opposition to North American Electric Reliability Corporation's Petition for Approval of Revisions…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5213",
+  "files": [
+   {
+    "label": "ECX FERC RR-27-1-000 Cover Letter 11.20.26.pdf",
+    "bytes": 150605,
+    "sha256": "adbe3fafe5c0ee20650f59d3d12d17111f10a5a13d4872f9553b354c82962aea",
+    "text": "sources/filings/text/20261120-5213_001.txt",
+    "pages": 1
+   },
+   {
+    "label": "ECX FERC RR27-1-000 ROP Comments 11.20.26.pdf",
+    "bytes": 222565,
+    "sha256": "e023ca77136351bf162464d42016104b55a38dc82f7658305098d634a48bf23e",
+    "text": "sources/filings/text/20261120-5213_002.txt",
+    "pages": 10
+   }
+  ]
+ },
+ {
   "accession": "20261120-5248",
   "dockets": [
    "EL26-70-000",
@@ -11727,6 +11951,153 @@
     "sha256": "61133000c8d5f286067cd44fe0d705f8cd718a8aab226c744432fbed6224e978",
     "text": "sources/filings/text/20261120-5248_001.txt",
     "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261120-5322",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-11-20",
+  "filer": "BlackFlare, Inc.",
+  "description": "Comments of BlackFlare, Inc. in support of North American Electric Reliability Corporation's Petition for Approval of Revisions to its Rules of Procedure Regarding Computational Load under RR27-1.",
+  "title": "Comments of BlackFlare, Inc. in support of North American Electric Reliability Corporation's Petition for Approval of Revisions to its Rules of Procedure…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5322",
+  "files": [
+   {
+    "label": "BlackFlare_FERC_RR27-1-000_Computational_Load_Registration_Comments_2026-11-20.pdf",
+    "bytes": 94040,
+    "sha256": "c2a5e85307eae41d71203f40a774f130f25af9333442e6945e3e77d3b65a00b5",
+    "text": "sources/filings/text/20261120-5322_001.txt",
+    "pages": 11
+   }
+  ]
+ },
+ {
+  "accession": "20261120-5332",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-11-20",
+  "filer": "PJM Interconnection, L.L.C.",
+  "description": "Comments of PJM Interconnection, L.L.C. in support of North American Electric Reliability Corporation's Petition for Approval of Revisions to its Rules of Procedure Regarding Computational Load under RR27-1.",
+  "title": "Comments of PJM Interconnection, L.L.C. in support of North American Electric Reliability Corporation's Petition for Approval of Revisions to its Rules of…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5332",
+  "files": [
+   {
+    "label": "20261120-rr27-1-000.pdf",
+    "bytes": 194611,
+    "sha256": "3f6f1bc78d01e0e78080cacd867c14e0ff38d2e1a20ed2f8ff6e34ba7aaf756e",
+    "text": "sources/filings/text/20261120-5332_001.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261120-5356",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-11-20",
+  "filer": "Electricity Consumers Resource Council",
+  "description": "Motion to Intervene and Comments of Electricity Consumers Resource Council in response to the North American Electric Reliability Corporation’s Petition for Approval of Revisions to the Rules of Procedure under RR27-1.",
+  "title": "Motion to Intervene and Comments of Electricity Consumers Resource Council in response to the North American Electric Reliability Corporation’s Petition for…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5356",
+  "files": [
+   {
+    "label": "RR27-1  ELCON Comments NERC Computational Load proposal.pdf",
+    "bytes": 140118,
+    "sha256": "f80769121ed50215e547f64f71334fb05a7dbe7253e112562baf8678ea72b8c4",
+    "text": "sources/filings/text/20261120-5356_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261120-5367",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-11-20",
+  "filer": "Electricity Customer Alliance",
+  "description": "Comments and Request for Additional Proceedings of Electricity Customer Alliance re North American Electric Reliability Corporation's Petition for Approval of Revisions to its Rules of Procedure Regarding Computational Load under RR27-1.",
+  "title": "Comments and Request for Additional Proceedings of Electricity Customer Alliance re North American Electric Reliability Corporation's Petition for Approval…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5367",
+  "files": [
+   {
+    "label": "RR27-1-000 ECA Comments Filed.pdf",
+    "bytes": 234597,
+    "sha256": "61d4540788653fa063328848c73ccfd472fb38cfb3133deb4b8cb4cc83c60ba7",
+    "text": "sources/filings/text/20261120-5367_001.txt",
+    "pages": 15
+   }
+  ]
+ },
+ {
+  "accession": "20261120-5382",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-11-20",
+  "filer": "QTS Data Centers",
+  "description": "Motion to Intervene and Comments of QTS Data Centers on the Petition of the North American Electric Reliability Corporation filed on 10/21/2026 under RR27-1.",
+  "title": "Motion to Intervene and Comments of QTS Data Centers on the Petition of the North American Electric Reliability Corporation filed on 10/21/2026",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5382",
+  "files": [
+   {
+    "label": "QTS Motion to Intervene and Comments (RR27-1-000).pdf",
+    "bytes": 254249,
+    "sha256": "80ce2e000284b9360fe192c55a4c1a4782e0aa40fe64585103ee8ea701af7946",
+    "text": "sources/filings/text/20261120-5382_001.txt",
+    "pages": 25
+   }
+  ]
+ },
+ {
+  "accession": "20261120-5383",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-11-20",
+  "filer": "Data Center Coalition",
+  "description": "Motion to Intervene and Comments of the Data Center Coalition on North American Electric Reliability Corporation’s Petition filed on 10/21/2026 under RR27-1.",
+  "title": "Motion to Intervene and Comments of the Data Center Coalition on North American Electric Reliability Corporation’s Petition filed on 10/21/2026",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5383",
+  "files": [
+   {
+    "label": "DCC MTI and Comments - NERC Computational Load Registration.pdf",
+    "bytes": 353583,
+    "sha256": "b8279de67e9e057693933c87d14c0e9c0e1e50a1b5796df9aff65455b537ff9d",
+    "text": "sources/filings/text/20261120-5383_001.txt",
+    "pages": 28
+   }
+  ]
+ },
+ {
+  "accession": "20261120-5390",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-11-20",
+  "filer": "American Public Power AssociationLarge Public Power CouncilTransmission Access Policy Study Group ,",
+  "description": "Motion to Intervene and Comments of American Public Power Association, et al. in support of the North American Electric Reliability Corporation’s Petition filed on 10/21/2026 under RR27-1.",
+  "title": "Motion to Intervene and Comments of American Public Power Association, et al. in support of the North American Electric Reliability Corporation’s Petition…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5390",
+  "files": [
+   {
+    "label": "20261120 - RR27-1 - APPA-LPPC-TAPS Comments on Computational Load Registry Criteria (Corrected).pdf",
+    "bytes": 176375,
+    "sha256": "a66c30c69fe863a123a92073b2174b9ca653089807cc0dbb467e1de707c07e3e",
+    "text": "sources/filings/text/20261120-5390_001.txt",
+    "pages": 6
    }
   ]
  },
@@ -11770,6 +12141,45 @@
     "sha256": "c838e9d56bb7211fb08a419dee50505bb15a45cd4328668c583bfd6cc2d20f4c",
     "text": "sources/filings/text/20261123-5193_001.txt",
     "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261123-5262",
+  "dockets": [
+   "ER26-3552-001"
+  ],
+  "filed": "2026-11-23",
+  "filer": "Midcontinent Independent System Operator, Inc.",
+  "description": "Midcontinent Independent System Operator, Inc. submits tariff filing per 35.17(b): 2026-11-23_Deficiency Resp. Zero Injection Generator Interconnection Agreement to be effective 10/18/2026 under ER26-3552 Filing Type : 180",
+  "title": "2026-11-23_Deficiency Resp. Zero Injection Generator Interconnection Agreement",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261123-5262",
+  "files": [
+   {
+    "label": "Deficiency Letter Response_ZGIA.pdf",
+    "bytes": 379672,
+    "sha256": "437f8f8ca49c2c546808ddd7ec5e0ac607bd904d6ec17d4b41407376fcfc46c2",
+    "text": "sources/filings/text/20261123-5262_001.txt",
+    "pages": 15
+   },
+   {
+    "label": "Tab A - Redline Tariff Sheets.pdf",
+    "bytes": 2317647,
+    "sha256": "11e61c07c8d5206d4d2db7889361b0923598c777a4676bc449b29bf2b96d11a6",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Tab B - Clean Tariff Sheets.pdf",
+    "bytes": 1467464,
+    "sha256": "c31995ec6bf6facca6afaf4f764c0a8ae7ed2bfdf5610f7cd3aa1657f66883e2",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 2385476,
+    "sha256": "c8af98b2415167b5422ba06786f9e57d1780af85743268560d78f216c3ab1740",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
    }
   ]
  },
@@ -11938,6 +12348,61 @@
     "sha256": "e022efad3865a49932386f725c98f69089712cd9dc14259ed61f8802ed6b9034",
     "text": "sources/filings/text/20261124-5245_001.txt",
     "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261124-5256",
+  "dockets": [
+   "ER27-634-000"
+  ],
+  "filed": "2026-11-24",
+  "filer": "Cheyenne Light, Fuel and Power Company",
+  "description": "Cheyenne Light, Fuel and Power Company submits tariff filing per 35.13(a)(2)(iii: Filing of Load Facility Expansion Agreements to be effective 12/24/2026 under ER27-634 Filing Type : 10",
+  "title": "Filing of Load Facility Expansion Agreements",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5256",
+  "files": [
+   {
+    "label": "Facility Expansion Agreements TL_Final.pdf",
+    "bytes": 225047,
+    "sha256": "36f6763cf626edffe527d8af77744fd9cbcdeaddbd25571e5ad047a5d41fd383",
+    "text": "sources/filings/text/20261124-5256_001.txt",
+    "pages": 4
+   },
+   {
+    "label": "Att. A - FEA - Meadowlark PUBLIC.pdf",
+    "bytes": 2773684,
+    "sha256": "7c64c583378a93db63d15b75acfb662b136fec5ffeb6b5f42bcddc180d526a69",
+    "text": "sources/filings/text/20261124-5256_002.txt",
+    "pages": 23
+   },
+   {
+    "label": "Att. B - FEA - Equality PUBLIC.pdf",
+    "bytes": 5211498,
+    "sha256": "6b65d10aab3257ef82d235303005e9c5faab98862dff2c673e7b4537f939d7b9",
+    "text": "sources/filings/text/20261124-5256_003.txt",
+    "pages": 23
+   },
+   {
+    "label": "Att. C - FEA - Frontier PUBLIC.pdf",
+    "bytes": 2789495,
+    "sha256": "4eb00a45a4bdffa66a500ff6170c653d5446405230daefd3a5a55f2342d2bf02",
+    "text": "sources/filings/text/20261124-5256_004.txt",
+    "pages": 23
+   },
+   {
+    "label": "Att. D - Proposed Protective Agreement.pdf",
+    "bytes": 165966,
+    "sha256": "32b9b1fe37d0167d6a7fbdf268bb27f1800b23b705621e9986e6b39f82446c8b",
+    "text": "sources/filings/text/20261124-5256_005.txt",
+    "pages": 13
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 9986310,
+    "sha256": "c635c058c594d20b1b54d725365aabbde3b572b4745ae617d8382cbfa46d29e4",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
    }
   ]
  },

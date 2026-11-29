@@ -5,7 +5,7 @@ import {mkdir, readFile, writeFile, rename} from "node:fs/promises";
 import {join, resolve} from "node:path";
 const {chromium} = createRequire(import.meta.url)("playwright");
 const [out,start="2026-06-18",end=new Date().toISOString().slice(0,10),...named]=process.argv.slice(2);
-const docketPattern=/^(?:EL|ER|AD)\d{2}-\d+-\d{3}$/;
+const docketPattern=/^(?:EL|ER|AD|RD|RR)\d{2}-\d+-\d{3}$/;
 if (!out || ![start,end].every(s=>/^\d{4}-\d\d-\d\d$/.test(s) && new Date(s+"T12:00:00Z").toISOString().startsWith(s)) || start>end || !named.every(d=>docketPattern.test(d))) {
   console.error("Usage: node tools/sweep-show-cause.mjs OUT_DIR [SINCE THROUGH [DOCKET ...]]");process.exit(2);
 }

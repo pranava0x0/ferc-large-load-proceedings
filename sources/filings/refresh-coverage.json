@@ -1309,6 +1309,71 @@
         "documentless": 0
       },
       "recordAccessions": []
+    },
+    {
+      "docket": "ER27-506-001",
+      "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-506&sub_docket=001",
+      "scope": "related",
+      "status": "sheet listed in full on Nov 28; rows not individually reviewed",
+      "totalRows": 4,
+      "rowsRead": 4,
+      "classificationCounts": {
+        "for review": 3,
+        "documentless": 1
+      },
+      "recordAccessions": []
+    },
+    {
+      "docket": "ER26-3552-001",
+      "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER26-3552&sub_docket=001",
+      "scope": "related",
+      "status": "sheet listed in full on Nov 28; rows not individually reviewed",
+      "totalRows": 2,
+      "rowsRead": 2,
+      "classificationCounts": {
+        "for review": 2,
+        "documentless": 0
+      },
+      "recordAccessions": []
+    },
+    {
+      "docket": "RD27-3-000",
+      "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=RD27-3&sub_docket=000",
+      "scope": "related",
+      "status": "sheet listed in full on Nov 28; rows not individually reviewed",
+      "totalRows": 7,
+      "rowsRead": 7,
+      "classificationCounts": {
+        "for review": 2,
+        "documentless": 5
+      },
+      "recordAccessions": []
+    },
+    {
+      "docket": "RR27-1-000",
+      "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=RR27-1&sub_docket=000",
+      "scope": "related",
+      "status": "sheet listed in full on Nov 28; rows not individually reviewed",
+      "totalRows": 26,
+      "rowsRead": 26,
+      "classificationCounts": {
+        "for review": 13,
+        "documentless": 13
+      },
+      "recordAccessions": []
+    },
+    {
+      "docket": "ER27-634-000",
+      "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-634&sub_docket=000",
+      "scope": "related",
+      "status": "sheet listed in full on Nov 28; rows not individually reviewed",
+      "totalRows": 3,
+      "rowsRead": 3,
+      "classificationCounts": {
+        "for review": 3,
+        "documentless": 0
+      },
+      "recordAccessions": []
     }
   ],
   "records": {

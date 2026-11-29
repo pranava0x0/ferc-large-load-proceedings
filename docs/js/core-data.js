@@ -1258,6 +1258,76 @@ window.FERC_DATA = (function () {
       url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5244", published: "2026-11-24", captured: "2026-11-28",
       note: "Read against the original; FERC eLibrary accession 20261124-5244. Span in sources/news-evidence.json.",
     },
+    nercrop1021: {
+      label: "NERC, petition to register computational load owners and operators, RR27-1-000", short: "NERC registry petition", org: "North American Electric Reliability Corporation", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261021-5204", published: "2026-10-21", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261021-5204. Span in sources/news-evidence.json.",
+    },
+    nercstd1117: {
+      label: "NERC, petition for approval of computational load reliability standards, RD27-3-000 (pages 1 to 66 of 4,906)", short: "NERC standards petition", org: "North American Electric Reliability Corporation", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261117-5143", published: "2026-11-17", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261117-5143.",
+    },
+    cnf1117rd: {
+      label: "FERC combined notice of filings, 20261117-3139", short: "FERC combined notice", org: "FERC", tier: "ferc",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261117-3139", published: "2026-11-17", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261117-3139.",
+    },
+    caisowd1118: {
+      label: "CAISO, notice of withdrawal and motion to terminate ER27-506", short: "CAISO withdrawal", org: "California ISO", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261118-5188", published: "2026-11-18", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261118-5188.",
+    },
+    caisoamd1118: {
+      label: "CAISO, amendment changing the filing code in ER27-506", short: "CAISO amendment", org: "California ISO", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261118-5181", published: "2026-11-18", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261118-5181.",
+    },
+    dccnerc1120: {
+      label: "Data Center Coalition, protest and comments in RR27-1-000", short: "Data Center Coalition comments", org: "Data Center Coalition", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5383", published: "2026-11-20", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261120-5383. Span in sources/news-evidence.json.",
+    },
+    ecanerc1120: {
+      label: "Electricity Customer Alliance, comments in RR27-1-000", short: "Electricity Customer Alliance comments", org: "Electricity Customer Alliance", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5367", published: "2026-11-20", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261120-5367.",
+    },
+    ecxnerc1120: {
+      label: "EdgeConneX, motion to intervene and comments in RR27-1-000", short: "EdgeConneX comments", org: "EdgeConneX", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5213", published: "2026-11-20", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261120-5213.",
+    },
+    qtsnerc1120: {
+      label: "QTS Data Centers, comments in RR27-1-000", short: "QTS comments", org: "QTS Data Centers", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5382", published: "2026-11-20", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261120-5382.",
+    },
+    pjmnerc1120: {
+      label: "PJM, comments in RR27-1-000", short: "PJM comments", org: "PJM Interconnection", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5332", published: "2026-11-20", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261120-5332.",
+    },
+    appanerc1120: {
+      label: "APPA, LPPC and TAPS, comments in RR27-1-000", short: "Public power comments", org: "American Public Power Association", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5390", published: "2026-11-20", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261120-5390.",
+    },
+    elconnerc1120: {
+      label: "ELCON, comments in RR27-1-000", short: "ELCON comments", org: "Electricity Consumers Resource Council", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5356", published: "2026-11-20", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261120-5356.",
+    },
+    misozgia1123: {
+      label: "MISO, response to the Oct 9 deficiency letter, ER26-3552-001", short: "MISO deficiency response", org: "MISO", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261123-5262", published: "2026-11-23", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261123-5262.",
+    },
+    cheyenne1124: {
+      label: "Cheyenne Light, Fuel and Power, filing of three Load Facility Expansion Agreements, ER27-634-000", short: "Cheyenne Light filing", org: "Cheyenne Light, Fuel and Power", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5256", published: "2026-11-24", captured: "2026-11-28",
+      note: "Read against the original; FERC eLibrary accession 20261124-5256. Span in sources/news-evidence.json.",
+    },
     caisoltrs1116: {
       label: "Startrans, SCE and DCR Transmission, letters filed in EL26-71-000 on Nov 16", short: "EL26-71 letters", org: "Startrans IO, Southern California Edison and DCR Transmission", tier: "secondary",
       url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5301", published: "2026-11-16", captured: "2026-11-28",
@@ -1812,6 +1882,13 @@ window.FERC_DATA = (function () {
       src: ["ad268notice1015", "pjmpilong1021", "pjmreg1028"],
     },
     {
+      date: "Oct 21, 2026", iso: "2026-10-21d", kind: "milestone", track: "context",
+      title: "NERC asks FERC to let it register large data centers",
+      body: "NERC files Rules of Procedure revisions in RR27-1 that create two registered functions, Computational Load Owner and Computational Load Operator, for sites with 50 MW or more of connected load supplied at 100 kV or above. It says the thresholds take in about 86% of the computational load projected by the end of 2027. It cites a 2024 event in which about 1,500 MW of load dropped off the system and asks for expedited action. The petition answers a FERC order of July 16, 2026, and says what is new about it: “NERC is proposing for the first time to regulate certain large customers based on their impact on the reliable operation of the BPS.” Registered sites would have to follow reliability standards NERC filed separately on Nov 17. Comments were due Nov 20.",
+      doc: "nerc-computational-load/rec-20261021-5204",
+      src: ["nercrop1021"],
+    },
+    {
       date: "Oct 22, 2026", iso: "2026-10-22", kind: "milestone", track: "context",
       title: "PJM consults its Members Committee and the transmission owners on the backstop refiling",
       body: "The special Members Committee went ahead as scheduled. PJM's Oct 29 filing records it: “As required by Tariff, section 9.2(b), PJM consulted the Members Committee and the Transmission Owners on October 22, 2026, seven days prior to submitting this filing.” PJM's Inside Lines says the amended proposal was reviewed at that meeting. It was a consultation with no vote.",
@@ -2013,6 +2090,13 @@ window.FERC_DATA = (function () {
       src: ["esearch1117"],
     },
     {
+      date: "Nov 17, 2026", iso: "2026-11-17", kind: "milestone", track: "context",
+      title: "NERC files five reliability standards for computational load",
+      body: "The second half of NERC’s plan arrives in RD27-3: three new standards (CLO-001-1, CLO-002-1 and CLO-003-1) and revisions to two facility interconnection standards (FAC-001-5 and FAC-002-5), which the NERC Board adopted on Oct 26. They would apply to the sites registered under the Oct 21 petition. The standards would take effect on the first day of the first calendar quarter after FERC approves them, with compliance phased in. Requirements for riding through voltage and frequency disturbances are left to a separate drafting project. The petition is 66 pages with 4,840 pages of exhibits. FERC’s notice sets comments for 5 p.m. Eastern on Dec 17.",
+      doc: "nerc-computational-load/rec-20261117-5143",
+      src: ["nercstd1117", "cnf1117rd"],
+    },
+    {
       date: "Nov 18, 2026", iso: "2026-11-18", kind: "milestone", track: "gov",
       title: "PJM’s Members vote for the governance revisions",
       body: "Pennsylvania Gov. Josh Shapiro said the same day that “PJM Members voted in favor of self-serving rules that ensure the grid will continue to be held captive by greedy corporate interests, with a painfully slow decision-making process and no meaningful voice for democratically elected leaders.” PJM had posted no tally that this sweep could find by Nov 28, so the margin is not known here. The agenda, posted Nov 11, says “The committee will be asked to approve/endorse the proposed OA, Tariff and RAA revisions as a package at this meeting.” Those revisions write the Members’ Sept 30 term sheet into PJM’s governing documents. A Members vote is advisory until the Board decides what to file at FERC. The same agenda lists a stakeholder discussion with the Board that covers “the new large load initiatives”.",
@@ -2025,11 +2109,32 @@ window.FERC_DATA = (function () {
       src: ["mdopc1118", "udive1119"],
     },
     {
+      date: "Nov 18, 2026", iso: "2026-11-18c", kind: "milestone", track: "sc6",
+      title: "CAISO moves to withdraw its first filing and keep only ER27-532",
+      body: "CAISO files a notice of withdrawal and asks FERC to close ER27-506. It says it filed the Nov 16 tariff amendment with a filing code meant for compliance filings, refiled the same tariff records the same day in ER27-532, and that the refiling changes nothing of substance. A first attempt to withdraw on Nov 17 was rejected by FERC’s eTariff system, so CAISO first amended the filing code (ER27-506-001), which is why that sub-docket carries its own Dec 9 comment date. FERC had not acted on the withdrawal by Nov 28. CAISO’s proposal and its answer to the show cause order now sit in ER27-532, where comments are due Dec 16.",
+      doc: "caiso-large-load/rec-20261118-5188",
+      src: ["caisowd1118", "caisoamd1118", "cnf1118"],
+    },
+    {
       date: "Nov 19, 2026", iso: "2026-11-19", kind: "milestone", track: "sc6",
       title: "SPP files its large-load reforms in three new dockets",
       body: "SPP, the last of the six, files under §205 a day ahead of its Nov 20 deadline. ER27-559-000 (Nov 18) adds transmission service and operating rules for High Impact Large Loads of 50 MW or more and interconnection rules for non-transmission facilities, effective Feb 16, 2027. ER27-577-000 caps how much of a load’s network upgrade cost all customers pay at $500,000 per MW, with a $25 million aggregate cap; the rest is assigned to the load. ER27-578-000 creates Price Adaptive Load Service, a non-firm service for loads that bid as dispatchable demand in SPP’s markets. Each letter asks FERC to consider the three, together with a response in EL26-68 itself on co-location rates, as SPP’s response to the show cause order. That last piece was not on the EL26-68 sheet through Nov 20. Comments are due Dec 9 and Dec 10.",
       doc: "spp-large-load/rec-20261118-5252",
       src: ["spp1118", "spp1119lshl", "spp1119pals", "cnf1119", "cnf1120"],
+    },
+    {
+      date: "Nov 20, 2026", iso: "2026-11-20", kind: "milestone", track: "context",
+      title: "Data center groups contest NERC’s authority to register them",
+      body: "Comments on NERC’s registry petition split by who would be registered. PJM, the public power groups (APPA, LPPC and TAPS) and industrial customers (ELCON) support it; PJM asks that NERC’s registry and the planning registries grid operators are building share information, and ELCON asks that factories with incidental computing stay out. QTS, a data center developer, supports registration and asks for clearer definitions of a site, its owner and its operator. The Data Center Coalition argues a retail customer is not a user of the bulk power system: “the Commission should find that NERC’s proposed registration criteria exceed the bounds of FPA Section 215 and remand them to NERC”. EdgeConneX asks FERC to reject the criteria as unclear, and the Electricity Customer Alliance asks FERC to deny expedited treatment and examine whether end-use customers can be registered at all.",
+      doc: "nerc-computational-load/rec-20261120-5383",
+      src: ["dccnerc1120", "ecanerc1120", "ecxnerc1120", "qtsnerc1120", "pjmnerc1120", "appanerc1120", "elconnerc1120"],
+    },
+    {
+      date: "Nov 23, 2026", iso: "2026-11-23", kind: "milestone", track: "context",
+      title: "MISO answers the deficiency letter on its zero-injection agreement",
+      body: "MISO responds in ER26-3552 to FERC’s Oct 9 letter on the Zero Injection Generator Interconnection Agreement, its path for generators that serve load on site without injecting power to the grid. It says the proposal responds to several concerns in the show cause order, clarifies defined terms and cross-references, and says it will post study results for these requests on its Extranet as it does for other queue projects. The response restarts FERC’s clock on the filing.",
+      doc: "miso-zgia/rec-20261123-5262",
+      src: ["misozgia1123"],
     },
     {
       date: "Nov 24, 2026", iso: "2026-11-24", kind: "milestone", track: "sc6",
@@ -2044,6 +2149,13 @@ window.FERC_DATA = (function () {
       body: "PJM moved on Nov 16 to withdraw its Aug 17 partial compliance filing in ER26-1479, since ER27-531 refiles those changes. Constellation answers that the withdrawal rule reaches only section 205 filings FERC has not acted on, and PJM made this one to comply with an order. It asks FERC to keep the filing in place until it acts on ER27-531: “Denying PJM’s motion to withdraw avoids that risk by preserving the fully briefed Interim NITS terms as a backstop”. PJM has asked for a March 16, 2027 effective date for the new filing.",
       doc: "pjm-colocation/rec-20261124-5244",
       src: ["cegans1124"],
+    },
+    {
+      date: "Nov 24, 2026", iso: "2026-11-24c", kind: "milestone", track: "context",
+      title: "A Wyoming utility files Microsoft’s data center agreements at FERC to be safe",
+      body: "Cheyenne Light, Fuel and Power, a Black Hills subsidiary, files three retail Load Facility Expansion Agreements with Microsoft in ER27-634, one for each of three data center campuses. Microsoft pays for the new distribution and transmission-level facilities through contributions in aid of construction. The utility says the agreements meet Wyoming’s bar on shifting large-load costs to other retail customers, and explains why a retail contract is at FERC at all: “Cheyenne Light is filing these Agreements out of an abundance of caution in light of the Commission’s more recent statements related to cost recovery agreements for transmission costs caused by large load customers.” Its footnote cites the cost recovery findings in the PJM show cause order. It asks for a Dec 24, 2026 effective date.",
+      doc: "cheyenne-load-agreements/rec-20261124-5256",
+      src: ["cheyenne1124"],
     },
     {
       date: "Nov 25, 2026", iso: "2026-11-25", kind: "ferc", track: "sc6",
@@ -2075,7 +2187,7 @@ window.FERC_DATA = (function () {
     {
       date: "Dec 7, 2026", iso: "2026-12-07", kind: "deadline", track: "e2",
       title: "Comments due on several of the Nov 16 filings",
-      body: "FERC’s Nov 16 and Nov 18 combined notices set 5 p.m. Eastern on Dec 7 for comments on CAISO’s first filing (ER27-506), LS Power Grid New York’s (ER27-518), the New York Transmission Owners’ (ER27-529), PJM’s ride-through filing (ER27-522), MISO’s GRITS filing (ER27-527) and the smaller California transmission owners’ filings. The date has since moved for the largest ones. Two Nov 18 errata notices put NYISO’s ER27-517 on Dec 14 and the PJM Transmission Owners’ ER27-520 on Jan 15, 2027. A Nov 25 notice put the PG&E, SCE and SDG&E filings on Dec 16, where CAISO’s refiled ER27-532 already sat. MISO asked on Nov 24 to move its own GRITS date to Jan 15.",
+      body: "FERC’s Nov 16 and Nov 18 combined notices set 5 p.m. Eastern on Dec 7 for comments on CAISO’s first filing (ER27-506, which CAISO moved on Nov 18 to withdraw), LS Power Grid New York’s (ER27-518), the New York Transmission Owners’ (ER27-529), PJM’s ride-through filing (ER27-522), MISO’s GRITS filing (ER27-527) and the smaller California transmission owners’ filings. The date has since moved for the largest ones. Two Nov 18 errata notices put NYISO’s ER27-517 on Dec 14 and the PJM Transmission Owners’ ER27-520 on Jan 15, 2027. A Nov 25 notice put the PG&E, SCE and SDG&E filings on Dec 16, where CAISO’s refiled ER27-532 already sat. MISO asked on Nov 24 to move its own GRITS date to Jan 15.",
       src: ["cnf1116", "cnf1118", "errata1118", "ceg1119", "ext1125", "misoext1124"],
     },
     {
@@ -2095,6 +2207,13 @@ window.FERC_DATA = (function () {
       title: "Answers due 30 days after the rescheduled responses",
       body: "The response is not the end of the process. After each respondent files its show-cause answer or proposed tariff changes, other parties get 30 days to answer. The Aug 14 abeyance orders turned that relative window into a fixed date: answers are due Dec 16, 2026, or Dec 21 in SPP's docket. This is where large-load customers, generators, states, consumer advocates and existing customers can contest whether a filing actually solves cost allocation, transparency, flexible service and co-location. It is also the window that does not open at all for any respondent that files under §205 instead, since that suspends its duty to respond and leaves the proceeding paused.",
       src: ["e7", "natlaw", "abeyance0814"],
+    },
+    {
+      date: "Dec 17, 2026", iso: "2026-12-17", kind: "deadline", track: "context",
+      title: "Comments due on NERC’s computational load standards",
+      body: "FERC’s Nov 17 combined notice sets 5 p.m. Eastern on Dec 17 for comments on RD27-3, the five reliability standards NERC wants applied to data center sites of 50 MW or more. The registry petition those standards depend on (RR27-1) closed for comment on Nov 20 and was pending on Nov 28.",
+      doc: "nerc-computational-load/rec-20261117-3139",
+      src: ["cnf1117rd", "nercstd1117"],
     },
     {
       date: "After the response records close", iso: "2026-12-17", kind: "ferc", track: "sc6",
@@ -2327,7 +2446,7 @@ window.FERC_DATA = (function () {
       respondentList: ["AEP Oklahoma Transmission Company, Inc.", "AEP Southwestern Transmission Company, Inc.", "Deseret Generation & Transmission Co-operative, Inc.", "Empire District Electric Company", "Evergy Kansas Central, Inc.", "Evergy Kansas South, Inc.", "Evergy Metro, Inc.", "Evergy Missouri West, Inc.", "GridLiance High Plains LLC", "ITC Great Plains, LLC", "Mountrail-Williams Electric Cooperative", "NextEra Energy Transmission Southwest, LLC", "NorthWestern Energy Public Service Corporation", "Oklahoma Gas and Electric Company", "Prairie Wind Transmission, LLC", "Public Service Company of Oklahoma", "Southwestern Electric Power Company", "Southwestern Public Service Company", "Transource Missouri, LLC", "Transource Oklahoma, LLC", "Tri-State Generation and Transmission Association, Inc.", "Upper Missouri G. & T. Electric Cooperative, Inc."],
     },
     {
-      item: "E-10", rto: "CAISO", rtoFull: "California Independent System Operator Corp.", docket: "EL26-71-000", next: { iso: "2026-12-07", what: "Comments due on CAISO’s filing (ER27-506)." }, url: "e10", pdf: "orders/e-10-caiso-el26-71-000.pdf",
+      item: "E-10", rto: "CAISO", rtoFull: "California Independent System Operator Corp.", docket: "EL26-71-000", next: { iso: "2026-12-07", what: "Comments due on eight smaller California transmission owners’ filings and on CAISO’s first filing (ER27-506), which CAISO has moved to withdraw." }, url: "e10", pdf: "orders/e-10-caiso-el26-71-000.pdf",
       region: "California (+ WEIM footprint)", cite: "195 FERC ¶ 61,214", pages: 118,
       respondents: "CAISO + 24 Participating Transmission Owners",
       // The Aug 14, 2026 order that stopped this docket's clock. Text committed at
@@ -2934,8 +3053,8 @@ window.FERC_DATA = (function () {
           asks: [
             { by: "Clean Energy Advocates", who: "Natural Resources Defense Council, Sustainable FERC Project, Advanced Power Alliance, Earthjustice and Sierra Club", to: "2027-01-15", filed: "2026-11-24", rulingBy: "2026-12-04", src: "ceaext1124", doc: "sc-spp/rec-20261124-5265" },
           ] },
-        { rto: "CAISO", filer: "CAISO", docket: "ER27-506", what: "Large-load amendment, first filing",
-          doc: "caiso-large-load/filing-er27-506-caiso-large-loads", noticed: { date: "2026-12-07", src: "cnf1116", note: "Refiled the same day as ER27-532. A Nov 18 amendment in this docket (ER27-506-001) is noticed for Dec 9." } },
+        { rto: "CAISO", filer: "CAISO", docket: "ER27-506", what: "Large-load amendment, first filing (CAISO moved to withdraw it on Nov 18)",
+          doc: "caiso-large-load/filing-er27-506-caiso-large-loads", noticed: { date: "2026-12-07", src: "cnf1116", note: "Refiled the same day as ER27-532 with the same tariff records. CAISO moved on Nov 18 to withdraw this filing and close the docket; FERC had not acted by Nov 28. A Nov 18 amendment (ER27-506-001), noticed for Dec 9, only changes the filing code so the withdrawal can go through." } },
         { rto: "CAISO", filer: "CAISO", docket: "ER27-532", what: "Large-load amendment, refiled: a 50 MW definition and Flexible Interim Load Interconnection",
           doc: "caiso-large-load/rec-20261116-5343", noticed: { date: "2026-12-16", src: "cnf1118" } },
         { rto: "CAISO", filer: "Southern California Edison", docket: "ER27-508", what: "Transmission owner tariff revisions",
