@@ -10272,6 +10272,37 @@
   ]
  },
  {
+  "accession": "20261116-3055",
+  "dockets": [
+   "ER27-499-000",
+   "ER27-500-000",
+   "ER27-501-000",
+   "ER27-506-000",
+   "ER27-508-000",
+   "ER27-512-000",
+   "ER27-513-000",
+   "ER27-515-000",
+   "ER27-517-000",
+   "ER27-518-000",
+   "ER27-520-000"
+  ],
+  "filed": "2026-11-16",
+  "filer": "SECRETARY OF THE COMMISSION - FERC",
+  "description": "Combined Notice of Filings #1, November 16, 2026: This notice contains information concerning multiple filings received by FERC.",
+  "title": "Combined Notice of Filings #1, November 16, 2026: This notice contains information concerning multiple filings received by FERC",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-3055",
+  "files": [
+   {
+    "label": "CNF111626.docx",
+    "bytes": 42584,
+    "sha256": "01c5e0944a2f74cd8f9588b421875317ac9d897452ecbf1d901fdf48b9cb0417",
+    "text": "sources/filings/text/20261116-3055_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
   "accession": "20261116-5105",
   "dockets": [
    "ER27-499-000"
