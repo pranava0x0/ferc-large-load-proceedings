@@ -760,3 +760,12 @@ separate audit, only the validator and a spot read of two summaries. Batches of 
 the status per reform were done inline with a page-aware regex helper (about 12 searches), no agents. Two
 mistakes cost tokens: a `grep` on a one-line `source.json` printed a whole filing, and the first parameter
 regexes for PJM matched nothing because the filing writes "loads over 50 MW" with no defined-term phrasing.
+
+## 2026-11-29 · PR 48 continuation (November filings, review)
+| Agent | Model | Task | Tokens | Tool uses | Result |
+|---|---|---|---|---|---|
+| general-purpose | Claude Sonnet 5.5 | Read 17 unread November filings into positions | 231,293 | 34 | 17 entries, quotes checked; flagged judgment calls |
+| general-purpose | Claude Opus 5.5 | Review of PR 48's hand edits, four lenses | 212,274 | 44 | no must-fix; 5 should-fix (LS Power security offset, L.L.C. regex, ISO-NE ask outcome, 3-word quote, SPP cells), all fixed |
+
+Main loop (Claude Opus 5.5): Nov 24 to 29 sweep and ingest, unstanced positions on Filings rows, review fixes,
+track chips hidden on the comment-date board, nav check against #48's head.

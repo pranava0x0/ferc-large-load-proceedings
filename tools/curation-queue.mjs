@@ -25,8 +25,9 @@ export const WATCH = ["miso-lars", "isone-large-load", "pjm-large-load", "pjm-to
 
 export const FERC = /^(?:secretary of the commission|ferc\b|federal energy regulatory commission|office of energy market regulation)/i;
 // The motion itself is procedure; an answer supporting or opposing a pause or more time is a position on the case.
-// The match stays inside the title's first sentence. The period of "et al.", "Inc.", "Corp." and "L.L.C." does not end it.
-export const PROCEDURE = /^(?:(?:joint |expedited |emergency |conditional )*motion|request)\b(?! for leave)(?!.*\b(?:rehearing|clarification|protest|answer)\b)(?:[^.]|(?<=\b(?:al|Inc|Corp|Co|L\.L\.C|L\.P))\.)*\b(?:extension|extended|abeyance|shortened|expedited action)\b|\berrata\b|^notice\b(?!.*\b(?:protest|comments?|answer)\b)|^(?:motion to intervene|notice of intervention|doc-less motion)(?!.*\b(?:comments?|protest|answer|clarification|rehearing)\b)/i;
+// The match stays inside the title's first sentence. The period of "et al.", "Inc.", "Corp.", "Assn." or of any
+// single-letter abbreviation ("L.L.C.", "L.P.") does not end it.
+export const PROCEDURE = /^(?:(?:joint |expedited |emergency |conditional )*motion|request)\b(?! for leave)(?!.*\b(?:rehearing|clarification|protest|answer)\b)(?:[^.]|(?<=\b(?:al|Inc|Corp|Co|Assn|[A-Z]))\.)*\b(?:extension|extended|abeyance|shortened|expedited action)\b|\berrata\b|^notice\b(?!.*\b(?:protest|comments?|answer)\b)|^(?:motion to intervene|notice of intervention|doc-less motion)(?!.*\b(?:comments?|protest|answer|clarification|rehearing)\b)/i;
 // eLibrary types many protests and rehearing requests as "filing", "request" or "motion", so read the title too.
 const RESPONSE = /protest|comments|answer|rehearing|brief|statement of position|clarification|motion to rescind/i;
 // Filings from individuals are counted but not queued: a policy choice, since the site curates organizations' positions.

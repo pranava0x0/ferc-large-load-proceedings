@@ -183,9 +183,12 @@ test("comment-date board: moves and requests say what their documents say", () =
       const t = flat(txt);
       assert.ok(t.includes(longDate(a.to)), `${id}: ${a.by} asks for ${a.to}`);
       if (a.rulingBy) assert.ok(t.includes(longDate(a.rulingBy)), `${id}: ${a.by} asks for a ruling by ${a.rulingBy}`);
-      if (a.outcome) {
-        assert.equal(a.outcome, "granted", `${id}: the only outcome recorded so far`);
+      if (a.outcome === "granted") {
         assert.ok(r.moved && r.moved.how === "granted" && r.moved.to === a.to, `${id}: a granted request is the date FERC set`);
+      } else if (a.outcome) {
+        // A request FERC's notice did not follow: the date shown must be the noticed one, not the ask.
+        assert.match(a.outcome, /^not adopted: the notice set /, `${id}: outcome "${a.outcome}"`);
+        assert.ok(!r.moved && r.noticed.date !== a.to, `${id}: a request not adopted leaves the noticed date`);
       }
       asks++;
     }

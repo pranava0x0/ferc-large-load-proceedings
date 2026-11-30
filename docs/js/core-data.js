@@ -3008,7 +3008,7 @@ window.FERC_DATA = (function () {
         { rto: "ISO-NE", filer: "ISO-NE, NEPOOL and the transmission owners", docket: "ER27-484", what: "Large-load tariff revisions",
           doc: "isone-large-load/filing-er27-484-isone-large-loads", noticed: { date: "2026-12-04", src: "cnf1113" },
           asks: [
-            { by: "ISO-NE", to: "2026-12-07", filed: "2026-11-13", note: "Asked in the filing itself for a 24-day period. The notice set 21 days.", src: "isone1113" },
+            { by: "ISO-NE", to: "2026-12-07", filed: "2026-11-13", outcome: "not adopted: the notice set Dec 4", note: "Asked in the filing itself for a 24-day period. The notice set 21 days.", src: "isone1113" },
             { by: "Public Interest Organizations", who: "Conservation Law Foundation, Earthjustice and Environmental Defense Fund", to: "2027-01-14", filed: "2026-11-24", rulingBy: "2026-11-30", src: "pioext1124", doc: "isone-large-load/rec-20261124-5062" },
           ] },
         { rto: "PJM", filer: "PJM", docket: "ER27-531", what: "Fast Energization Process, three transmission services and co-location compliance",

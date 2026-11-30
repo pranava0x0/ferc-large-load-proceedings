@@ -2699,6 +2699,7 @@
     starts[0].parentNode.insertBefore(bar, starts[0]);
     bar.parentNode.insertBefore(wrap, bar.nextSibling);
     var pick = subtabPick[name] || defs[0][0];
+    if (name === "timeline") syncTrackChips(panel, pick);
     defs.forEach(function (d, i) {
       var pane = document.createElement("div"); pane.className = "st-pane"; pane.id = "stp-" + name + "-" + d[0]; pane.setAttribute("role", "tabpanel"); pane.tabIndex = 0; pane.setAttribute("aria-labelledby", "st-" + name + "-" + d[0]);
       // Collect from this pane's start up to the next pane's start (or the end of the panel).
@@ -2716,6 +2717,8 @@
       bar.appendChild(b);
     });
   }
+  // Track chips filter the rail, not the comment-date board: hide them on that pane.
+  function syncTrackChips(panel, key) { var c = panel.querySelector(".trk-chips"); if (c) c.hidden = key === "dates"; }
   function pickSubtab(name, key) {
     subtabPick[name] = key;
     var panel = panelFor(name);
@@ -2730,6 +2733,7 @@
     }
     panel.querySelectorAll(".st-tab").forEach(function (b) { var on = b.id === "st-" + name + "-" + key; b.setAttribute("aria-selected", on ? "true" : "false"); b.tabIndex = on ? 0 : -1; });
     panel.querySelectorAll(".st-pane").forEach(function (p) { p.hidden = p.id !== "stp-" + name + "-" + key; });
+    if (name === "timeline") syncTrackChips(panel, key);
     if (name === "timeline" && !panel.hidden) writeTimelineHash(timelineTrack);   // the board's pane is part of the address
   }
   // Anything that scrolls to or opens an element first shows the pane holding it.
