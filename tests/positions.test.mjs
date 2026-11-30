@@ -94,6 +94,8 @@ test("procedure means the motion itself, not a party's answer about it", async (
     "Request for Rehearing and Request for Expedited Action", "Request for Clarification and for Extension of Time",
     "Request for Rehearing of Order Granting Abeyance", "Motion to Protest and for Extension of Time"]) assert.ok(!proc(t), t);
   assert.ok(proc("Motion for Abeyance of Southwest Power Pool, Inc."));
+  // A company suffix's periods do not end the title's first sentence.
+  for (const t of ["Motion of PJM Interconnection, L.L.C. for Extension of Time", "Motion of Example Power, L.P. for Extension of Time"]) assert.ok(proc(t), t);
 });
 
 test("a filing read without a stance still shows what it says on its Filings row", () => {

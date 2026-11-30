@@ -103,3 +103,8 @@ Each step lands as its own PR and must not raise any cost.
 2. Market pages (level 1), linked from the status table. Cuts the PJM questions to about 1–2.
 3. The reform grid becomes a compact 5 × 6 matrix of cells. Cuts the cross-market question from 10 to about 2.
 4. Tabs fold to Now, Markets, Reforms, Documents, plus a Reference menu.
+
+**2026-11-29, status chips in the comparison table:** each reform cell now opens with how the operator answered
+it (tariff change filed, own approach, left to owners...). On macOS Chrome the taller cells put the two reform-table
+questions at 1.64 on a tablet (baseline 1); CI's Linux run stays within budget. Not re-baselined, since CI is the
+gate. If CI starts failing on these two, shorten the chips before raising the baseline.

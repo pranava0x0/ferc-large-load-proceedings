@@ -139,7 +139,7 @@
       "v": "$250,000 application fee",
       "slug": "filing-er27-526-miso-large-loads",
       "pg": 14,
-      "quote": "application fee of $250,000"
+      "quote": "must submit a Large Load Application to MISO as well as a non-refundable application fee of $250,000"
      }
     ],
     "SPP": [
@@ -203,11 +203,11 @@
       "quote": "at least ten (10) years after the first Service Date"
      },
      {
-      "v": "Upgrade costs stay in the load's zone for 15 years",
+      "v": "Upgrade costs charged to large-load zones for 15 years, then shared regionally",
       "by": "PJM TOs",
       "slug": "filing-er27-520-pjm-tos-large-loads",
       "pg": 3,
-      "quote": "for 15 years"
+      "quote": "this allocation methodology will apply to each portfolio of IRRs identified through PJM’s Fast Energization Process for 15 years."
      }
     ],
     "MISO": [
@@ -289,7 +289,7 @@
     "MISO": [],
     "SPP": [
      {
-      "v": "Requests of 5 MW or more are studied for system impact",
+      "v": "Generators of 5 MW or more on non-transmission facilities are studied for system impact",
       "slug": "rec-20261118-5252",
       "pg": 20,
       "quote": "For interconnection requests of 5 MW or more that may impact the Transmission System, SPP will evaluate any identified impacts"
@@ -440,7 +440,7 @@
     ],
     "SPP": [
      {
-      "v": "Five study pathways by request size and impact",
+      "v": "No nearby-generation test read; requests sort into five study pathways by size and grid impact",
       "slug": "rec-20261118-5252",
       "pg": 20,
       "quote": "Business Practice 7250 establishes five study pathways based on the size of the request and its injection or impact on the Transmission System."

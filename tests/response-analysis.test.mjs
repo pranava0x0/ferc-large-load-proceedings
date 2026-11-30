@@ -56,6 +56,8 @@ test("every parameter value quotes its reading's page verbatim", () => {
     assert.deepEqual(Object.keys(r.cells), MARKETS, r.key + ": one column per market, in order");
     for (const [mk, xs] of Object.entries(r.cells)) for (const x of xs) {
       assert.ok(x.v && x.v.split(/\s+/).length <= 16 && !/[—–]/.test(x.v), r.key + " " + mk + ": value is a short plain phrase: " + x.v);
+      // A three-word quote ("for 15 years") passes a verbatim check without supporting the value.
+      assert.ok(norm(x.quote).split(" ").length >= 6, r.key + " " + mk + ": quote too short to support the value: " + x.quote);
       const pg = page(x.slug, x.pg);
       assert.ok(pg, r.key + " " + mk + ": no page " + x.pg + " in " + x.slug);
       assert.ok(pg.includes(norm(x.quote)), r.key + " " + mk + ": quote not on p. " + x.pg + ": " + x.quote.slice(0, 50));
@@ -88,7 +90,7 @@ test("every filing in the comment corpus has a summary that validates, and the c
   }
 });
 
-test("the comment roll-up matches its sources, and every quote in it is on a page of its own filing", () => {
+test("the comment roll-up matches its sources, and every quote in it carries a page of its own filing", () => {
   const out = json("docs/data/comment-analysis.json");
   assert.deepEqual(out, JSON.parse(JSON.stringify(buildRollup())), "comment-analysis.json is stale: run node tools/filing-comments.mjs build");
   let quotes = 0, positions = 0;

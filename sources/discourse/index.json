@@ -6292,11 +6292,11 @@
    ]
   },
   {
-   "id": "filed-b44f2d46b3",
+   "id": "filed-0b454640ff",
    "kind": "filed",
    "who": "DesertLink",
    "title": "DesertLink asks for 100% operational security on a 20-year revenue floor",
-   "text": "DesertLink owns the Harry Allen to Eldorado 500 kV line and serves no retail load. It adds Section 10A and an Appendix VI process with a $250,000 study deposit and readiness deposits that reach 20% of estimated upgrade construction cost. Its cost recovery agreement sets a 20-year Minimum Transmission Revenue Contribution for each large-load upgrade. Operational security equals 100% of the remaining obligation, and early exit triggers a termination fee for the rest. It also revises its Formula Rate Template. It asked for a January 16, 2027 effective date.",
+   "text": "DesertLink owns the Harry Allen to Eldorado 500 kV line and serves no retail load. It adds Section 10A and an Appendix VI process with a $250,000 study deposit and readiness deposits that reach 20% of estimated upgrade construction cost. Its cost recovery agreement sets a 20-year Minimum Transmission Revenue Contribution for each large-load upgrade. Operational security equals 100% of the remaining obligation, reduced dollar for dollar by security the load already posts under its retail agreement, and early exit triggers a termination fee for the rest. It also revises its Formula Rate Template. It asked for a January 16, 2027 effective date.",
    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5346",
    "locator": "PDF pp. 2–8",
    "docs": [
@@ -6340,11 +6340,11 @@
    ]
   },
   {
-   "id": "filed-fdabcc4837",
+   "id": "filed-736747ca3b",
    "kind": "filed",
    "who": "LS Power Grid California",
    "title": "LS Power Grid California asks for 100% operational security on a 20-year revenue floor",
-   "text": "LS Power Grid California owns two STATCOM projects and serves no retail load. It adds Section 10A and a large-load interconnection process with a $250,000 study deposit and readiness deposits that reach 20% of estimated upgrade construction cost. A new cost recovery agreement sets a 20-year Minimum Transmission Revenue Contribution for each large-load upgrade, with a termination fee for early exit. Operational security equals 100% of the remaining obligation. It proposes no formula rate template changes. It asked for a January 16, 2027 effective date.",
+   "text": "LS Power Grid California owns two STATCOM projects and serves no retail load. It adds Section 10A and a large-load interconnection process with a $250,000 study deposit and readiness deposits that reach 20% of estimated upgrade construction cost. A new cost recovery agreement sets a 20-year Minimum Transmission Revenue Contribution for each large-load upgrade, with a termination fee for early exit. Operational security equals 100% of the remaining obligation, reduced dollar for dollar by security the load already posts under its retail agreement. It proposes no formula rate template changes. It asked for a January 16, 2027 effective date.",
    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5329",
    "locator": "PDF pp. 2–8",
    "docs": [
@@ -6364,11 +6364,11 @@
    ]
   },
   {
-   "id": "filed-35ebc47a3b",
+   "id": "filed-f09ba5f3e8",
    "kind": "filed",
    "who": "LS Power Grid New York",
-   "title": "LS Power Grid New York asks for 100% security on large-load upgrades",
-   "text": "In the NYISO region, LS Power Grid New York seeks revisions to Rate Schedule 10 so it can recover the cost of large-load-driven upgrades. A pro forma cost recovery agreement sets a 20-year minimum revenue contribution, backed by construction security, operational security and a termination fee. NYISO bills and collects the payments. No upgrade is listed as of the effective date, so no rates change at the start. Each upgrade needs its own later section 205 filing. It asked for a January 16, 2027 effective date.",
+   "title": "LS Power Grid New York asks for 20 years of revenue on large-load upgrades, backed by security",
+   "text": "In the NYISO region, LS Power Grid New York seeks revisions to Rate Schedule 10 so it can recover the cost of large-load-driven upgrades. A pro forma cost recovery agreement sets a 20-year minimum revenue contribution, backed by construction security, operational security and a termination fee. Security the load already posts under its retail agreement counts toward the operational security. NYISO bills and collects the payments. No upgrade is listed as of the effective date, so no rates change at the start. Each upgrade needs its own later section 205 filing. It asked for a January 16, 2027 effective date.",
    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5286",
    "locator": "PDF pp. 2–6",
    "docs": [
@@ -6383,7 +6383,8 @@
    ],
    "date": null,
    "themes": [
-    "cost"
+    "cost",
+    "retail"
    ]
   },
   {
