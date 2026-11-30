@@ -154,7 +154,7 @@ def main() -> int:
                 pdf = f["file"].lower().endswith(".pdf")
                 body = "".join(f"--- PAGE {i} ---\n{t}\n" for i, t in enumerate(texts[f["file"]], 1)) if pdf else texts[f["file"]][0] + "\n"
                 entry.update(text=f"sources/filings/text/{name}", pages=len(texts[f["file"]]) if pdf else None)
-                if cut and f is main_files[0]:
+                if cut and total > cut and f is main_files[0]:
                     entry["partial"] = f"Pages 1 to {cut} of {total:,}, the petition itself. The exhibits are in the eLibrary original."
                 if not a.dry_run:
                     TEXT.mkdir(parents=True, exist_ok=True)

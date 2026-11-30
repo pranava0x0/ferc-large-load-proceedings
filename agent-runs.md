@@ -769,3 +769,14 @@ regexes for PJM matched nothing because the filing writes "loads over 50 MW" wit
 
 Main loop (Claude Opus 5.5): Nov 24 to 29 sweep and ingest, unstanced positions on Filings rows, review fixes,
 track chips hidden on the comment-date board, nav check against #48's head.
+
+### 2026-11-29 · post-merge review of PR 48's code
+
+| Agent | Model | Task | Tokens | Tool uses | Outcome |
+|---|---|---|---|---|---|
+| general-purpose | Claude Fable 5.2 | Adversarial read of the 800 code lines PR 48 merged | 156,344 | 11 | 10 findings; 6 fixed, 4 dropped (covered by tests, contrived, or inline-link scale) |
+
+Main loop: PR text, triage and fixes, one CLI test, browser check of the markers and the retry path, branch
+cleanup (13 local and 26 remote branches whose work is on main). One agent was enough: the earlier review
+covered the hand edits, this one covered tooling and UI code, and their findings did not overlap.
+
