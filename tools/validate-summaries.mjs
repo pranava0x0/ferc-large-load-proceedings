@@ -36,7 +36,7 @@ if (!existsSync(MANIFEST)) {
 }
 const BUCKET_BY_ACC = new Map(JSON.parse(readFileSync(MANIFEST, "utf8")).comments.map((c) => [c.acc, c.bucket]));
 
-const norm = (x) => x.replace(/[​‌‍﻿⁠]/g, "").replace(/---\s*PAGE\s*\d+\s*---/g, " ").replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, "-").replace(/\s+/g, " ").trim();
+export const norm = (x) => x.replace(/[​‌‍﻿⁠]/g, "").replace(/---\s*PAGE\s*\d+\s*---/g, " ").replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, "-").replace(/\s+/g, " ").trim();
 
 // Deterministic style + quality checks (free; would otherwise need an LLM audit pass).
 // AI-register words and em-dashes are banned in curator prose (not in quotes — those are verbatim).
@@ -69,7 +69,7 @@ function sourceTextFor(s) {
 
 // quote is verbatim if its normalized text is covered (>=92%) by runs (>=8 chars) found in the source,
 // allowing source-side gaps (footnotes / page markers spliced into the body by the PDF text layer).
-function verbatimCoverage(quote, nsrc) {
+export function verbatimCoverage(quote, nsrc) {
   const nq = norm(quote);
   if (!nq) return 0;
   if (nsrc.includes(nq)) return 1;

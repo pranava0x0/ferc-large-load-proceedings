@@ -77,9 +77,19 @@ export function build() {
     const acc = /accession_number=([\d-]+)/.exec(v.url || "")?.[1];
     if (!acc || !v.stance || v.stance === "procedural") continue;
     if (positions.has(acc)) throw Error("two positions with a stance for one filing, " + acc + ": keep one");
-    positions.set(acc, { speaker: v.speaker, title: v.title, text: v.text, stance: v.stance, locator: v.locator, ...(v.quote ? { quote: v.quote, pg: v.quote_page } : {}),
+    positions.set(acc, { speaker: v.speaker, title: v.title, text: v.text, stance: v.stance, locator: v.locator, ...(v.quote ? { quote: v.quote, pg: v.quote_page, ...(v.quote_slug ? { slug: v.quote_slug } : {}) } : {}),
       target: v.target || (v.slugs.some((x) => /^(?:order-|e-\d)/.test(x)) ? "FERC’s order" : "the proposal") });
   }
+  // A filing read for this site without a stance (an owner's own tariff filing, a procedural motion) still shows
+  // what it says on its Filings row, when exactly one direct position describes it.
+  const notes = new Map(), noteCount = new Map();
+  for (const v of readJSON("sources", "filings", "perspectives.json")) {
+    const acc = /accession_number=([\d-]+)/.exec(v.url || "")?.[1];
+    if (!acc || v.kind !== "party" || v.relation !== "direct" || (v.stance && v.stance !== "procedural")) continue;
+    noteCount.set(acc, (noteCount.get(acc) || 0) + 1);
+    notes.set(acc, { speaker: v.speaker, title: v.title, text: v.text, locator: v.locator, ...(v.quote ? { quote: v.quote, pg: v.quote_page, ...(v.quote_slug ? { slug: v.quote_slug } : {}) } : {}) });
+  }
+  for (const [acc, n] of noteCount) if (n > 1 || positions.has(acc)) notes.delete(acc);
   const SC = { "EL26-67": "sc-pjm", "EL26-68": "sc-spp", "EL26-69": "sc-nyiso", "EL26-70": "sc-miso", "EL26-71": "sc-caiso", "EL26-72": "sc-isone" };
   const byId = new Map(proceedings.map((g) => [g.id, { ...g, docs: [] }]));
   const groupOf = (c) => {
@@ -115,6 +125,7 @@ export function build() {
       // protest) states the side itself. Anything else stays unlabeled rather than guessed.
       // A read position (quote-checked) sets the label; a hand-set side must agree with it.
       ...(positions.has(c.accession) ? { position: positions.get(c.accession), stance: stanceText(positions.get(c.accession)), side: sideOf(positions.get(c.accession), cur) } : {}),
+      ...(!positions.has(c.accession) && notes.has(c.accession) ? { position: notes.get(c.accession) } : {}),
       ...(positions.has(c.accession) ? {} : cur.side ? { side: cur.side } : titleSide(c.title) ? { side: titleSide(c.title), sideFrom: "title" } : titleStance(c.title) ? { stance: titleStance(c.title) } : {}),
       ...(cur.pdfUrl || dm.source_url ? { pdfUrl: cur.pdfUrl || dm.source_url } : {}),
       url: c.url || null,
@@ -129,13 +140,14 @@ export function build() {
     if (order) r.points.forEach((p, i) => { if (p.reform) answers.push({ item: order.item, rto: order.rto, reform: p.reform, slug: c.slug, group: gid, filer: doc.filer, date: doc.date, docket: c.docket, n: i + 1, point: p.point, quote: p.quote, pg: p.pg ?? null }); });
   }
   const order = proceedings.map((g) => g.id);
+  const caCounts = commentAnalysisCounts();
   const groups = [...byId.values()].filter((g) => g.docs.length).map((g) => {
     useAnchors(g.link && g.link.anchors);
     const docs = g.docs.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.filer.localeCompare(b.filer)));
     const themeCount = {};
     for (const d of docs) for (const t of d.themes || []) themeCount[t] = (themeCount[t] || 0) + 1;
     const { match, ...rest } = g;
-    return { ...rest, docs, newest: docs[0].date, themes: Object.keys(themeCount).sort((a, b) => themeCount[b] - themeCount[a]) };
+    return { ...rest, docs, newest: docs[0].date, themes: Object.keys(themeCount).sort((a, b) => themeCount[b] - themeCount[a]), ...(caCounts[g.id] ? { ca: caCounts[g.id] } : {}) };
   }).sort((a, b) => (a.kind !== b.kind ? (a.kind === "show-cause" ? -1 : 1) : a.kind === "show-cause" ? order.indexOf(a.id) - order.indexOf(b.id) : a.newest < b.newest ? 1 : -1));
   const anchors = Object.fromEntries([...usedAnchors].sort().map((id) => [id, anchorIndex.get(id)]));
   const videos = chapters.videos.map((v) => {
@@ -151,14 +163,30 @@ export function build() {
   // Each proceeding's quoted points ship in their own file, fetched when the reader opens it.
   const pointFiles = Object.fromEntries(groups.map((g) => [g.id, Object.fromEntries(g.docs.filter((d) => pointsBySlug.has(d.slug)).map((d) => [d.slug, pointsBySlug.get(d.slug)]))]));
   answers.sort((a, b) => (a.item === b.item ? (a.date < b.date ? 1 : a.date > b.date ? -1 : a.slug.localeCompare(b.slug) || a.n - b.n) : +a.item.slice(2) - +b.item.slice(2)));
-  return { data: { asOf: filings.asOf, videosAsOf: chapters.asOf, themes, anchors, groups, videos }, pointFiles, answers: { asOf: filings.asOf, answers, matrix: reformMatrix() }, stats: { readings, points } };
+  return { data: { asOf: filings.asOf, videosAsOf: chapters.asOf, themes, anchors, groups, videos }, pointFiles, answers: { asOf: filings.asOf, answers, ...reformMatrix() }, stats: { readings, points } };
 }
 
 // The Now tab's comparison table: one plain line per market and reform, each backed by a page-cited
 // quote (sources/filings/reform-matrix.json; tests/filing-readers checks the quotes against the page text).
+// Beside it: a status per market and reform (the site's reading, each resting on that cell's bullets) and
+// the parameter table (sources/filings/response-parameters.json), quoted the same way.
 function reformMatrix() {
-  const f = join(ROOT, "sources", "filings", "reform-matrix.json");
-  return existsSync(f) ? JSON.parse(readFileSync(f, "utf8")).cells : null;
+  const f = join(ROOT, "sources", "filings", "reform-matrix.json"), p = join(ROOT, "sources", "filings", "response-parameters.json");
+  if (!existsSync(f)) return { matrix: null };
+  const m = JSON.parse(readFileSync(f, "utf8"));
+  for (const [mk, row] of Object.entries(m.status || {})) for (const [k, s] of Object.entries(row)) {
+    if (!m.statusKeys[s.k]) throw Error(`reform-matrix status ${mk} ${k}: unknown key "${s.k}"`);
+    if (!(m.cells[mk] && m.cells[mk][k] && m.cells[mk][k].length)) throw Error(`reform-matrix status ${mk} ${k} has no bullets under it`);
+  }
+  return { matrix: m.cells, status: m.status || null, statusKeys: m.statusKeys || null, statusNote: m.statusNote || "",
+    params: existsSync(p) ? JSON.parse(readFileSync(p, "utf8")).rows : null };
+}
+// Proceedings with a comment analysis (tools/filing-comments.mjs build), so the page shows the section
+// and fetches the roll-up only when a reader opens it.
+function commentAnalysisCounts() {
+  const f = join(ROOT, "docs", "data", "comment-analysis.json");
+  if (!existsSync(f)) return {};
+  return Object.fromEntries(Object.entries(JSON.parse(readFileSync(f, "utf8")).rounds).map(([id, r]) => [id, { filings: r.filings.filter((x) => !x.duplicateOf).length, issues: r.issues.length }]));
 }
 
 // A read stance sets the side; a hand-set side in tenets.json that disagrees is a stale label, so the build stops.

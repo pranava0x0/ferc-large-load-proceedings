@@ -1,0 +1,97 @@
+{
+  "accession": "20261120-5332",
+  "filer": "PJM Interconnection",
+  "org_type": "rto_iso",
+  "target": "NERC's petition to register computational load entities",
+  "overall_summary": "PJM strongly supports the registration system. It asks FERC to encourage information sharing among NERC, Regional Entities and transmission providers so the NERC registry and RTO and state registries fit together, and to support planning for projected load before commercial operation.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "PJM is very supportive of the proposed ROP revisions related to the new registration system for computational load.",
+      "concern": "PJM backs the petition.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Encourage additional work on ensuring information sharing between NERC, the Regional Entities, and Transmission Providers so that the various registries being developed at NERC (for regulatory purposes) and at the RTOs and states (for planning and operational purposes) can complement each other.",
+      "concern": "Wants NERC, RTO and state registries to share information and complement each other.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Such a coordinated approach would also avoid new seams issues developing should there be a multitude of different types of registries in place across an Interconnection.",
+      "concern": "Coordination avoids seams among registries.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "However, from a planning viewpoint, it is critical that all entities charged with planning and forecasting be able to plan for projected verifiable data center load.",
+      "concern": "Registration covers only operating loads, but planners need projected load data.",
+      "bins": [
+        "topic:load-forecasting"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "PJM respectfully requests that the Commission provide direction on the above issues in its Order approving the proposed revisions to the ROP intended to create new computational load registration requirements.",
+      "concern": "Asks FERC to give this direction in its approval order.",
+      "bins": [
+        "th:registry",
+        "topic:load-forecasting"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Support registry with coordinated information sharing",
+      "stance": "support",
+      "description": "PJM supports the registration system and asks FERC to direct work on protected information sharing so NERC, RTO and state registries complement each other and avoid seams.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "key": "topic:load-forecasting",
+      "name": "Planners need data on projected load",
+      "stance": "mixed",
+      "description": "PJM notes registration reaches only loads in commercial operation. It urges FERC to encourage coordination so planners can use verifiable projected data center load.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261120-5332",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-11-20",
+  "source_text": "sources/filings/text/20261120-5332_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry"
+    ],
+    "rg": []
+  }
+}

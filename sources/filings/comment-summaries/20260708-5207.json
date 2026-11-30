@@ -1,0 +1,96 @@
+{
+  "accession": "20260708-5207",
+  "filer": "Lisa Melton (L.M. Marlowe)",
+  "org_type": "individual",
+  "target": "the show cause dockets on large load integration",
+  "overall_summary": "An intervenor moves for settlement procedures and a settlement conference, or a settlement judge, across the large load dockets. She says the ongoing reliability emergency makes settlement timely and states her own interest as author of a framework.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "respectfully moves the Commission to establish settlement procedures and convene a settlement conference in these proceedings, or, in the alternative, to appoint a settlement judge to facilitate the resolution of the reliability and cost-allocation matters presented.",
+      "concern": "She asks for a settlement conference or a settlement judge.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Movant proposes that any such settlement procedures be directed, in the first instance, to the discrete and shared technical questions common to these dockets",
+      "concern": "Settlement should start with shared technical questions.",
+      "bins": [
+        "th:procedure",
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Settlement procedures may run in parallel with the responses the Commission has directed and need not await their conclusion",
+      "concern": "Settlement need not wait for the directed responses.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Movant is the author and rights-holder of a framework responsive to these questions, and seeks its consideration",
+      "concern": "She discloses her own interest in a framework.",
+      "bins": [
+        "topic:proprietary-framework-interest"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Convene settlement now in parallel",
+      "stance": "support",
+      "description": "The movant asks for settlement procedures or a settlement judge now, running alongside the Commission's directed responses.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Settle observability and cost-causation first",
+      "stance": "support",
+      "description": "The movant would start settlement with large-load observability, cost allocation, curtailment priority and boundary verification.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:proprietary-framework-interest",
+      "name": "Discloses interest in own framework",
+      "stance": "neutral",
+      "description": "The movant says she authored a framework responsive to these questions and seeks its consideration, leaving adoption terms to another forum.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260708-5207",
+  "proceeding": "sc-multi",
+  "docket": "EL26-67-000",
+  "filed": "2026-07-08",
+  "source_text": "sources/text/abeyance/filing-20260708-5207.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "registry"
+    ],
+    "rg": []
+  }
+}

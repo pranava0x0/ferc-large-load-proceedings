@@ -1,0 +1,131 @@
+{
+  "accession": "20261102-5143",
+  "filer": "Persistence Analytics Group",
+  "org_type": "other",
+  "target": "NERC's petition to register computational load entities",
+  "overall_summary": "An infrastructure assessment firm does not oppose the registration criteria. It asks that implementation guidance document how owners and operators are identified, how complex campuses are treated, when registrations are updated, and how registration evidence differs from standards compliance evidence.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The proposed separate CLO and CLOP categories appropriately recognize that ownership and operational control may reside with different entities.",
+      "concern": "Endorses separate owner and operator categories.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The objective should be a traceable designation based on actual functions, rather than entity names or contractual labels alone.",
+      "concern": "Owner and operator designations should rest on documented actual functions.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Implementation guidance should clarify how the proposed site definition and registration criteria are applied when those arrangements differ across a campus.",
+      "concern": "Wants consistent treatment of multi-building, multi-owner campuses.",
+      "bins": [
+        "topic:complex-campus-guidance"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "This recommendation does not ask NERC to expand the proposed thresholds; it concerns consistent application of the criteria NERC has placed before the Commission.",
+      "concern": "Accepts the thresholds as proposed.",
+      "bins": [
+        "topic:registration-threshold"
+      ],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "text": "PAG recommends proportionate guidance specifying when a registrant should evaluate and communicate such changes for possible registration updates, using existing NERC and Regional Entity procedures as appropriate.",
+      "concern": "Wants guidance on updating registrations after material changes.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 6,
+      "text": "Registration guidance should therefore distinguish the evidence supporting entity identification and site applicability from the distinct technical data and performance records that may be required under applicable Reliability Standards once approved and effective.",
+      "concern": "Keeps registration evidence separate from standards compliance records.",
+      "bins": [
+        "topic:compliance-burden"
+      ],
+      "page": 2
+    },
+    {
+      "id": 7,
+      "text": "NERC and the Regional Entities should consider implementation guidance identifying the responsible point of contact and documentation needed to substantiate owner/operator functions, while avoiding duplicative requests for records already available through established registration processes.",
+      "concern": "Wants clear contacts and no duplicate information requests.",
+      "bins": [
+        "topic:compliance-burden"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Registry needs evidence-based owner designations",
+      "stance": "support",
+      "description": "The filer endorses separate owner and operator categories. It asks that designations rest on documented functions and that registrations be updated when material facts change.",
+      "quote_ids": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "key": "topic:registration-threshold",
+      "name": "Thresholds accepted as proposed",
+      "stance": "neutral",
+      "description": "The filer does not ask NERC to expand the proposed thresholds and focuses on applying the criteria consistently.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:complex-campus-guidance",
+      "name": "Guidance needed for complex campuses",
+      "stance": "mixed",
+      "description": "The filer asks for implementation guidance on how the site definition applies when buildings, connection points and operators differ across one campus.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:compliance-burden",
+      "name": "Separate registration from compliance evidence",
+      "stance": "mixed",
+      "description": "The filer asks that registration evidence be kept distinct from later standards compliance records and that information requests avoid duplication.",
+      "quote_ids": [
+        6,
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261102-5143",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-11-02",
+  "source_text": "sources/filings/text/20261102-5143_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry"
+    ],
+    "rg": []
+  }
+}

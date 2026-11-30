@@ -42,7 +42,8 @@ test("the queue treats requests for more time and FERC notices as procedure", ()
 
 test("every response to MISO's LARS filing shows which side it takes", () => {
   const g = record.groups.find((x) => x.id === "miso-lars");
-  const responses = g.docs.filter((d) => d.filer !== "MISO" && !/^Individual/i.test(d.filer) && d.kind !== "filing");
+  // MISO is the applicant. Its later answers arrive from eLibrary under its full name.
+  const responses = g.docs.filter((d) => !/^(?:MISO$|Midcontinent Independent System Operator)/.test(d.filer) && !/^Individual/i.test(d.filer) && d.kind !== "filing");
   assert.ok(responses.length >= 20, `only ${responses.length} LARS responses`);
   for (const d of responses) assert.ok(d.side || d.stance, `${d.filer} (${d.accession}) shows no side`);
   // A party's own comments or protest carries a stance read from its text, so the list reads one way.
@@ -76,6 +77,12 @@ test("procedure means the motion itself, not a party's answer about it", async (
   const { proceduralFiling } = await import("../tools/curation-queue.mjs");
   const proc = (title, filer = "Some Party") => proceduralFiling({ title, filer });
   assert.ok(proc("Expedited Motion for a Nine-Day Extension of Comment Deadline of Constellation Energy Generation, LLC"));
+  // Filed Nov 24, 2026: "et al." and "Inc." ended the match early and four motions for more time entered the queue.
+  for (const t of ["Motion of Natural Resources Defense Council et al. for Extension of Time until 01/15/2027 to Submit Comments under ER27-577.",
+    "Motion of Midcontinent Independent System Operator Inc. for Extension of Time to 01/15/2027 to Submit Comments under ER27-527.",
+    "Motion of Natural Resources Defense Council et al. to request the comment deadline be extended to 01/15/2027 re Southwest Power Pool, Inc.'s Revisions to Add Price Adaptive Load Service"])
+    assert.ok(proc(t), t);
+  assert.ok(!proc("Motion to Dismiss of X Company. The filer also notes an earlier extension."), "a later sentence does not make a motion procedure");
   assert.ok(proc("Motion of Community Organizations and Clean Energy Advocates for a 30-day extension of time"));
   assert.ok(proc("Errata Notice Extending Comment Period re PECO Energy Company", "SECRETARY OF THE COMMISSION, FERC"));
   assert.ok(!proc("Preliminary Answer of PJM Interconnection L.L.C. Opposing Fast-Track Processing and Motion for Extension of Time"));
@@ -87,4 +94,16 @@ test("procedure means the motion itself, not a party's answer about it", async (
     "Request for Rehearing and Request for Expedited Action", "Request for Clarification and for Extension of Time",
     "Request for Rehearing of Order Granting Abeyance", "Motion to Protest and for Extension of Time"]) assert.ok(!proc(t), t);
   assert.ok(proc("Motion for Abeyance of Southwest Power Pool, Inc."));
+  // A company suffix's periods do not end the title's first sentence.
+  for (const t of ["Motion of PJM Interconnection, L.L.C. for Extension of Time", "Motion of Example Power, L.P. for Extension of Time"]) assert.ok(proc(t), t);
+});
+
+test("a filing read without a stance still shows what it says on its Filings row", () => {
+  const docs = record.groups.flatMap((g) => g.docs);
+  // SPP's CHILL deficiency response has no full reading; its read position is what the row shows.
+  const spp = docs.find((d) => d.accession === "20261119-5176");
+  assert.ok(spp && !spp.summary && spp.position && spp.position.quote, "SPP's deficiency response shows its read summary and quote");
+  assert.equal(spp.stance, undefined, "an operator's own filing carries no stance");
+  const noted = docs.filter((d) => d.position && !d.stance && !d.summary);
+  assert.ok(noted.length >= 5, `only ${noted.length} unstanced filings show a read summary in place of "Not yet read"`);
 });

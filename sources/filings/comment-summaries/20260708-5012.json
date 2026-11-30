@@ -1,0 +1,278 @@
+{
+  "accession": "20260708-5012",
+  "filer": "Maven Solutions",
+  "org_type": "other",
+  "target": "FERC's June 18 show cause order to PJM",
+  "overall_summary": "Maven Solutions applies its own scoring method, the Civic Bankability Rating Standard, to PJM's large-load tariff posture. It scores PJM as Conditional with two keystone flags and asks FERC to require tariff revisions or a detailed showing on each of the five reform categories.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "PJM's current tariff posture on large-load interconnection scores CONDITIONAL under the Civic Bankability Rating Standard with two active keystone flags",
+      "concern": "Rates PJM's tariff posture Conditional on its own scoring method.",
+      "bins": [
+        "rg:pjm"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "Efficiency without measurable customer-facing commitments is not reform.",
+      "concern": "Study process reform needs measurable commitments to customers.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 8
+    },
+    {
+      "id": 3,
+      "text": "PJM should be required to file proposed tariff revisions that include: (i) a bounded time-to-service commitment for large-load interconnection studies, disaggregated by requested service size class; (ii) quarterly public reporting of median and 90th-percentile completion times, disaggregated by service size and by region; and (iii) a customer-remedy mechanism for delayed studies.",
+      "concern": "Wants time-bounded studies, quarterly reporting and a remedy for delays.",
+      "bins": [
+        "pr:study",
+        "th:registry"
+      ],
+      "page": 12
+    },
+    {
+      "id": 4,
+      "text": "Under CBRS Ratepayer Protection, the current PJM tariff posture fails to allocate the costs of transmission upgrades and capacity procurement attributable to large-load interconnection to the responsible load class.",
+      "concern": "PJM's tariff does not assign large-load upgrade and capacity costs to the load that causes them.",
+      "bins": [
+        "pr:cost",
+        "rg:pjm"
+      ],
+      "page": 9
+    },
+    {
+      "id": 5,
+      "text": "attributes transmission upgrade costs and capacity procurement costs caused by large-load interconnection to the responsible load class, not to Load Serving Entities or residential rate classes;",
+      "concern": "Assign upgrade and capacity costs to the responsible load class.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 12
+    },
+    {
+      "id": 6,
+      "text": "includes a mechanism for retroactive adjustment where actual load materialization differs from the load presented at interconnection.",
+      "concern": "Adjust cost allocation if actual load differs from what was forecast.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 12
+    },
+    {
+      "id": 7,
+      "text": "Reform in Category (3) of this Show Cause docket should be tested for consistency with dispositions in those parallel proceedings before final Commission action.",
+      "concern": "Check co-location reforms against PJM's parallel co-location dockets first.",
+      "bins": [
+        "pr:colo",
+        "rg:pjm"
+      ],
+      "page": 9
+    },
+    {
+      "id": 8,
+      "text": "The posture recognizes co-location as a service class but does not yet include measurable reliability-hold-harmless mechanisms, financial surety instruments backing switching-event ratepayer exposure, or reciprocity provisions between co-located generation and the load it serves.",
+      "concern": "PJM co-location rules lack hold-harmless terms, surety and reciprocity.",
+      "bins": [
+        "pr:colo",
+        "th:credit"
+      ],
+      "page": 9
+    },
+    {
+      "id": 9,
+      "text": "Under CBRS Financial Surety, the current PJM tariff posture does not provide financial surety instruments backing large-load commitments to their contracted service level, does not include compensation for contribution to reliability from flexible or curtailable loads, and does not yet coordinate operationally with state VPP or FERC Order 2222 pathways.",
+      "concern": "No surety, no compensation for flexible load and no link to VPP or Order 2222 paths.",
+      "bins": [
+        "pr:flex",
+        "th:credit"
+      ],
+      "page": 10
+    },
+    {
+      "id": 10,
+      "text": "PJM should be required to file proposed tariff revisions establishing one or more new large-load tariff classes that: (i) provide for curtailable or interruptible service with defined compensation;",
+      "concern": "Create new curtailable or interruptible large-load tariff classes.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 12
+    },
+    {
+      "id": 11,
+      "text": "The posture treats generation-load pairs of this type as structurally independent when they are, functionally and financially, tightly coupled.",
+      "concern": "PJM studies generation for proximate loads as if it were independent of the load.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 11
+    },
+    {
+      "id": 12,
+      "text": "The study process for generation serving electrically proximate or co-located loads should incorporate: (i) reciprocity with the study process for the load it serves;",
+      "concern": "Study proximate generation together with the load it serves.",
+      "bins": [
+        "pr:proximate",
+        "pr:study"
+      ],
+      "page": 12
+    },
+    {
+      "id": 13,
+      "text": "The PJM system is under greater documented ratepayer and reliability stress than any regional grid in the modern capacity-market era.",
+      "concern": "PJM shows the heaviest documented ratepayer and reliability stress.",
+      "bins": [
+        "th:adequacy",
+        "rg:pjm"
+      ],
+      "page": 3
+    },
+    {
+      "id": 14,
+      "text": "Maven respectfully requests that the Commission require PJM to submit tariff revisions or, in the alternative, a detailed evidentiary showing that addresses each of the five categories consistent with the recommendations set out herein.",
+      "concern": "Asks FERC to require tariff revisions or a full showing on all five categories.",
+      "bins": [
+        "th:procedure",
+        "rg:pjm"
+      ],
+      "page": 13
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:pjm",
+      "name": "PJM tariff posture is inadequate",
+      "stance": "oppose",
+      "description": "Maven rates PJM Conditional with two keystone flags and cites capacity shortfalls and cost increases as the record behind the rating.",
+      "quote_ids": [
+        1,
+        4,
+        7,
+        13,
+        14
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Studies need time limits and reporting",
+      "stance": "support",
+      "description": "Maven wants bounded study times, quarterly public reporting and a remedy for delayed studies.",
+      "quote_ids": [
+        2,
+        3,
+        12
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Study timelines must be reported publicly",
+      "stance": "support",
+      "description": "Maven asks for public reporting of median and 90th percentile completion times by size and region.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Large loads must bear their causal costs",
+      "stance": "support",
+      "description": "Maven asks for cost assignment to the responsible load class, public disclosure per cluster, and adjustment if load does not materialize.",
+      "quote_ids": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Co-location needs hold-harmless terms",
+      "stance": "support",
+      "description": "Maven wants reliability hold-harmless mechanisms, surety and reciprocity, and consistency with PJM's parallel co-location proceedings.",
+      "quote_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Financial surety must back commitments",
+      "stance": "support",
+      "description": "Maven argues large-load commitments and switching event exposure need financial surety instruments.",
+      "quote_ids": [
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Create flexible load tariff classes",
+      "stance": "support",
+      "description": "Maven asks for curtailable or interruptible classes with compensation and coordination with state virtual power plant programs and Order 2222.",
+      "quote_ids": [
+        9,
+        10
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Study proximate generation with its load",
+      "stance": "support",
+      "description": "Maven says generation serving nearby load is tightly coupled to it and the study process should reflect that.",
+      "quote_ids": [
+        11,
+        12
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "PJM capacity shortfall is documented",
+      "stance": "oppose",
+      "description": "Maven points to the 2027/28 auction falling below the reliability requirement and the July heat event as evidence of stress.",
+      "quote_ids": [
+        13
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Require tariff revisions or a showing",
+      "stance": "support",
+      "description": "Maven asks FERC to require PJM to file revisions or a detailed showing on all five categories, and reserves the right to supplement.",
+      "quote_ids": [
+        14
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260708-5012",
+  "proceeding": "sc-pjm",
+  "docket": "EL26-67-000",
+  "filed": "2026-07-08",
+  "source_text": "sources/text/abeyance/filing-20260708-5012.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "flex",
+      "proximate",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "credit",
+      "procedure",
+      "registry"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

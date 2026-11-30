@@ -1,0 +1,191 @@
+{
+  "accession": "20261120-5322",
+  "filer": "BlackFlare, Inc.",
+  "org_type": "data_center",
+  "target": "NERC's petition to register computational load entities",
+  "overall_summary": "BlackFlare, a development-stage developer of computational infrastructure with onsite generation, supports approval of the registration framework. It asks FERC to direct NERC to publish a Registration Reference with worked examples, evidence standards, responsibility schedules and confidentiality procedures, without new exemptions.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "BlackFlare, Inc. supports approval of NERC's proposed Computational Load Owner (CLO) and Computational Load Operator (CLOP) functions and the registration framework filed on October 21, 2026.",
+      "concern": "Supports the registration framework.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The Commission should accompany approval with a direction to complete and publish the planned Registration Reference, addressing the implementation matters below.",
+      "concern": "Wants FERC to direct publication of implementation guidance.",
+      "bins": [
+        "th:registry",
+        "topic:implementation-guidance"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "BlackFlare supports this framework while preserving the existing material-impact review.",
+      "concern": "Accepts the 50 MW and 100 kV thresholds.",
+      "bins": [
+        "topic:registration-threshold"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Worked examples should cover redundant feeds serving the same equipment, mixed-voltage connections, common cooling or electrical infrastructure, independent neighboring facilities, and staged modular deployment.",
+      "concern": "Asks for worked examples so facilities are treated consistently.",
+      "bins": [
+        "topic:registration-threshold",
+        "topic:implementation-guidance"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "Record onsite generation separately; do not subtract its nameplate rating from connected load.",
+      "concern": "Onsite generation should not reduce the connected load count.",
+      "bins": [
+        "topic:co-located-generation"
+      ],
+      "page": 3
+    },
+    {
+      "id": 6,
+      "text": "A grid-connected backup connection remains relevant even if rarely used.",
+      "concern": "Rarely used grid backup still matters for registration.",
+      "bins": [
+        "topic:co-located-generation"
+      ],
+      "page": 4
+    },
+    {
+      "id": 7,
+      "text": "BlackFlare seeks consistent use of those mechanisms, not a parallel exemption route.",
+      "concern": "Wants the existing materiality review used consistently, with no new exemption path.",
+      "bins": [
+        "topic:co-located-generation"
+      ],
+      "page": 5
+    },
+    {
+      "id": 8,
+      "text": "A utility billing contact, equipment vendor, landlord or tenant should not be assigned a function merely because of that commercial label.",
+      "concern": "Owner and operator roles should follow actual authority.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 5
+    },
+    {
+      "id": 9,
+      "text": "Existing records and targeted clarification should ordinarily precede demands for new engineering work.",
+      "concern": "Wants evidence requests kept proportionate.",
+      "bins": [
+        "topic:compliance-burden"
+      ],
+      "page": 8
+    },
+    {
+      "id": 10,
+      "text": "Proprietary control algorithms and unrelated commercial terms should not be collected routinely, while evidence necessary for an authorized reliability determination must remain available.",
+      "concern": "Wants confidentiality protections for submitted evidence.",
+      "bins": [
+        "topic:compliance-burden"
+      ],
+      "page": 8
+    },
+    {
+      "id": 11,
+      "text": "Registration guidance should explain the difference between identification and registration, the applicability of approved standards, and their effective compliance dates.",
+      "concern": "Keep registration guidance separate from the standards petition.",
+      "bins": [
+        "topic:implementation-timeline"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Approve framework and publish registration guidance",
+      "stance": "support",
+      "description": "BlackFlare supports the owner and operator registration framework. It asks FERC to direct NERC to complete its Registration Reference and to assign roles by actual authority.",
+      "quote_ids": [
+        1,
+        2,
+        8
+      ]
+    },
+    {
+      "key": "topic:registration-threshold",
+      "name": "Thresholds fine if calculated reproducibly",
+      "stance": "support",
+      "description": "BlackFlare supports the 50 MW and 100 kV criteria and the material-impact review. It asks for a common calculation record and worked examples so Regional Entities treat similar sites alike.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "topic:implementation-guidance",
+      "name": "Direct NERC to publish worked examples",
+      "stance": "support",
+      "description": "BlackFlare wants the Registration Reference completed before initial individual determinations, with examples, a responsibility schedule and a record of changes.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "key": "topic:co-located-generation",
+      "name": "Onsite generation does not cut connected load",
+      "stance": "mixed",
+      "description": "BlackFlare says generation or flexibility should not automatically remove a qualifying entity, and that a grid backup connection stays relevant. Technically supported differences should go through the existing materiality review.",
+      "quote_ids": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "topic:compliance-burden",
+      "name": "Keep evidence requests proportionate and confidential",
+      "stance": "mixed",
+      "description": "BlackFlare asks that registration evidence use existing records first, rely on NERC's confidentiality rules, and avoid routine collection of proprietary detail.",
+      "quote_ids": [
+        9,
+        10
+      ]
+    },
+    {
+      "key": "topic:implementation-timeline",
+      "name": "Keep registration apart from standards",
+      "stance": "mixed",
+      "description": "BlackFlare says approving the rules of procedure does not approve the separate standards petition, and guidance should not add enforceable requirements outside that process.",
+      "quote_ids": [
+        11
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261120-5322",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-11-20",
+  "source_text": "sources/filings/text/20261120-5322_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry"
+    ],
+    "rg": []
+  }
+}

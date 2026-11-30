@@ -494,6 +494,76 @@
       "occasion": "Utility Dive Q&A published November 16, 2026",
       "evidence": "PJM has significant challenges ahead. This is not a normal demand spike that we're seeing. The market was not designed for the circumstances we have with such large-load growth. And some of the PJM states are at the epicenter of data center growth.",
       "captured_at": "2026-11-18"
+    },
+    "shapiro-pjm-vote": {
+      "src": "shapiro1118",
+      "speaker": "Josh Shapiro, Governor of Pennsylvania",
+      "occasion": "Statement on the PJM Members’ governance vote, November 18, 2026",
+      "evidence": "Instead of adopting commonsense governance reforms that give customers more power and help lower costs, PJM Members voted in favor of self-serving rules that ensure the grid will continue to be held captive by greedy corporate interests, with a painfully slow decision-making process and no meaningful voice for democratically elected leaders.",
+      "captured_at": "2026-11-28"
+    },
+    "mdopc-auction-delay": {
+      "src": "mdopc1118",
+      "speaker": "Maryland Office of People’s Counsel",
+      "occasion": "Bulletin on the state consumer advocates’ letter to the PJM Board, November 18, 2026",
+      "evidence": "The IMM has estimated that data centers already have driven up costs for the previous four capacity auctions by $29.4 billion—46 percent of the $63.6 billion in total capacity charges for the four years the auctions cover. “Existing data centers and forecasted data center growth are driving up Maryland customer bills,” People’s Counsel David S. Lapp said. “It is common sense that ordinary households should not be paying billions in added costs for data centers, yet that is what is highly likely to happen if PJM proceeds with its December auction that includes a massive amount of forecasted data center electric demand growth. The auction must be delayed until PJM changes the rules to protect existing customers.” The state consumer advocates ask the PJM Board to immediately direct PJM to request federal regulatory approval for postponing the December auction “until data center loads, both real and speculative, can be removed from the load forecast” and a separate auction for data centers proceeds.",
+      "captured_at": "2026-11-28"
+    },
+    "shields-auction-delay": {
+      "src": "udive1119",
+      "speaker": "Jeffrey Shields, PJM spokesman",
+      "occasion": "Email to Utility Dive, article published November 19, 2026",
+      "evidence": "“The system urgently needs capacity to meet rising demand. Postponing the auction this close to its execution could destabilize the market and increase the risk of power interruptions when customers need electricity most.”",
+      "captured_at": "2026-11-28"
+    },
+    "cea-baaja-spp": {
+      "src": "ceaext1124",
+      "speaker": "Clean Energy Advocates",
+      "occasion": "Motion for extension of time, EL26-68-000, filed November 24, 2026, PDF p. 3",
+      "evidence": "BAAJA Section 2107 contains directives regarding transmission cost allocation that may be inconsistent with SPP’s filings.",
+      "captured_at": "2026-11-28"
+    },
+    "constellation-backstop": {
+      "src": "cegans1124",
+      "speaker": "Constellation Energy Generation",
+      "occasion": "Answer in opposition to PJM’s motion to withdraw, ER26-1479-002, filed November 24, 2026, PDF p. 3",
+      "evidence": "Denying PJM’s motion to withdraw avoids that risk by preserving the fully briefed Interim NITS terms as a backstop",
+      "captured_at": "2026-11-28"
+    },
+    "acp-lars-consent": {
+      "src": "acpans1124",
+      "speaker": "American Clean Power Association and Southern Renewable Energy Association",
+      "occasion": "Answer in ER27-25-000, filed November 24, 2026, PDF p. 7",
+      "evidence": "LARS conditions access on the consent of entities that have the incentive to favor their own or affiliated generation—the very incentive that Order Nos. 888 and 2003 were adopted to address.",
+      "captured_at": "2026-11-28"
+    },
+    "miso-lars-not-market": {
+      "src": "misoans1125",
+      "speaker": "Midcontinent Independent System Operator",
+      "occasion": "Second answer in ER27-25-000, filed November 25, 2026, PDF p. 5",
+      "evidence": "LARS is not intended to be a market of Transmission Customers seeking service on behalf of large loads to find generation developers who want to serve those large loads.",
+      "captured_at": "2026-11-28"
+    },
+    "nerc-first-time-customers": {
+      "src": "nercrop1021",
+      "speaker": "North American Electric Reliability Corporation",
+      "occasion": "Petition for approval of Rules of Procedure revisions on computational load, RR27-1-000, filed October 21, 2026, PDF p. 7",
+      "evidence": "NERC is proposing for the first time to regulate certain large customers based on their impact on the reliable operation of the BPS.",
+      "captured_at": "2026-11-28"
+    },
+    "dcc-nerc-section-215": {
+      "src": "dccnerc1120",
+      "speaker": "Data Center Coalition",
+      "occasion": "Comments on NERC’s registration criteria, RR27-1-000, filed November 20, 2026, PDF p. 15",
+      "evidence": "the Commission should find that NERC’s proposed registration criteria exceed the bounds of FPA Section 215 and remand them to NERC",
+      "captured_at": "2026-11-28"
+    },
+    "cheyenne-abundance-of-caution": {
+      "src": "cheyenne1124",
+      "speaker": "Cheyenne Light, Fuel and Power",
+      "occasion": "Filing of Load Facility Expansion Agreements, ER27-634-000, filed November 24, 2026, PDF p. 2",
+      "evidence": "Cheyenne Light is filing these Agreements out of an abundance of caution in light of the Commission’s more recent statements related to cost recovery agreements for transmission costs caused by large load customers.",
+      "captured_at": "2026-11-28"
     }
   }
 }

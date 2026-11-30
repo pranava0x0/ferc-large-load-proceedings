@@ -724,3 +724,48 @@ check the code before building.
 
 Main loop (Claude Opus 5.5): topic merges (mapping + tool + test), dated "not yet" check in check-staleness,
 Morongo stance, backlog prune. Three more backlog entries were already done in code.
+
+## 2026-11-28 · Refresh after the filings (branch jam/pr-issue-review-f9e1f0)
+| Agent | Model | Task | Tokens | Tool uses | Result |
+|---|---|---|---|---|---|
+| general-purpose | Claude Sonnet 5.5 | Commentary sweep, Nov 17 to Nov 28 | 211,981 | 78 | 26 findings; 12 passed `news-sweep-plan --check`, 4 pages re-read and used |
+
+Main loop (Claude Fable 5.2): 65-sheet sweep, 21 filings read, 7 positions, procedure-rule fix, timeline and matrix
+refresh. One agent was enough; the filings were read inline from page text. The context ran long because whole
+filings were printed to read them: next time print the argument section and the conclusion only.
+
+Follow-on, same session: comment-date board (data, renderer, four tests, `#timeline/dates`). No agents. About 45
+tool calls inline; two FERC notices fetched to check the 29 noticed dates, one of them now committed as page text.
+
+## 2026-11-29 · Dockets around the Nov 16 filing date (same branch)
+No agents. Main loop (Claude Fable 5.2), about 75 tool calls: four phrase searches of eLibrary, seven docket
+sheets swept, 19 filings fetched and ingested (549 in the record tier), 16 positions with page-checked quotes,
+seven timeline events. The costly step was a 4,906-page petition ingested whole before the page cap existed, and
+two early reads that printed too much text; later reads used a regex with a character cap per hit.
+
+## 2026-11-29 · Comment analysis for the show cause record, and the response comparison (same branch)
+
+| Run | Model | Filings | Tokens | Tool uses |
+|---|---|---|---|---|
+| Batch A (show cause dockets, short filings) | Sonnet 5.5 | 14 | 143,520 | n/a |
+| Batch B1 (show cause dockets, long filings) | Sonnet 5.5 | 5 | 141,637 | n/a |
+| Batch B2 (CAISO owners, individuals) | Sonnet 5.5 | 7 | 129,674 | 12 |
+| Batch C1 (NERC RR27-1) | Sonnet 5.5 | 8 | 150,005 | 20 |
+| Batch C2 (QTS, Data Center Coalition) | Sonnet 5.5 | 2 | 142,265 | 6 |
+
+Five readers, never more than two at once, 707,101 tokens for 36 filings (about 85K body tokens), so roughly
+20K per filing and most of that is each reader's setup. All 36 passed `fix` on their own; the main loop ran no
+separate audit, only the validator and a spot read of two summaries. Batches of 2 cost as much as batches of
+14, so later chunks should pack 8 to 14 short filings per reader and 4 to 5 long ones. The parameter table and
+the status per reform were done inline with a page-aware regex helper (about 12 searches), no agents. Two
+mistakes cost tokens: a `grep` on a one-line `source.json` printed a whole filing, and the first parameter
+regexes for PJM matched nothing because the filing writes "loads over 50 MW" with no defined-term phrasing.
+
+## 2026-11-29 · PR 48 continuation (November filings, review)
+| Agent | Model | Task | Tokens | Tool uses | Result |
+|---|---|---|---|---|---|
+| general-purpose | Claude Sonnet 5.5 | Read 17 unread November filings into positions | 231,293 | 34 | 17 entries, quotes checked; flagged judgment calls |
+| general-purpose | Claude Opus 5.5 | Review of PR 48's hand edits, four lenses | 212,274 | 44 | no must-fix; 5 should-fix (LS Power security offset, L.L.C. regex, ISO-NE ask outcome, 3-word quote, SPP cells), all fixed |
+
+Main loop (Claude Opus 5.5): Nov 24 to 29 sweep and ingest, unstanced positions on Filings rows, review fixes,
+track chips hidden on the comment-date board, nav check against #48's head.

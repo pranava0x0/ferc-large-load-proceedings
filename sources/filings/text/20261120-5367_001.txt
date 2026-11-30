@@ -1,0 +1,432 @@
+--- PAGE 1 ---
+1 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+) 
+North American Electric Reliability Corporation 
+) 
+Docket No. RR27-1-000 
+ 
+) 
+COMMENTS AND REQUEST FOR ADDITIONAL PROCEEDINGS OF 
+ELECTRICITY CUSTOMER ALLIANCE 
+The Electricity Customer Alliance (ECA) respectfully submits these comments and 
+request for additional proceedings regarding the North American Electric Reliability 
+Corporation’s (NERC) October 21, 2026 petition to revise its Rules of Procedure to require 
+registration of Computational Load Owners and Computational Load Operators. The 
+Commission directed NERC to submit proposed registry criteria and initial standards associated 
+with the integration of large computational loads and any associated definitions by December 31, 
+2026 in a short order issued on July 16, 2026.1 The Petition that is the subject of the instant 
+proceeding presents the proposed registry criteria for the Commission’s review under Section 
+215(f) of the Federal Power Act, 16 U.S.C. § 824o(f).2 
+While ECA agrees that the operational and reliability impacts of computational loads 
+require immediate and sustained action to guard against potential risks to the reliable operation 
+of the Bulk-Power System, we are concerned that NERC and the Commission have not fully 
+examined the implications of extending the mandatory reliability standards framework to end-
+use customers for the first time. As discussed further below, ECA requests that the Commission 
+reject NERC’s request for expedited action and conduct additional examination of the 
+ 
+1 Reliability Standards Pertaining to Computational Load Integration, 196 FERC ¶ 61,031 at PP 10–11 (2026). 
+2 Petition of the North American Electric Reliability Corporation for Approval of Revisions to the NERC Rules of 
+Procedure Regarding Computational Load and Request for Expedited Action, Docket No. RR27-1-000 (Oct. 21, 
+2026) (Petition).
+--- PAGE 2 ---
+2 
+implications of such a significant and unprecedented expansion of the reliability standards 
+framework before acting on the Petition.  
+ABOUT THE ELECTRICITY CUSTOMER ALLIANCE (ECA) 
+ECA is a growing national coalition dedicated to advancing customer-centric solutions 
+that modernize the grid, support economic growth and the development of digital infrastructure 
+and advanced manufacturing, and keep electricity affordable and reliable for all users. Members 
+and participants in ECA include a diverse range of customers, from large customers in the 
+technology, industrial, and manufacturing segments, to smaller commercial customers and 
+residential ratepayer advocates. ECA works to elevate customer perspectives and align customer 
+segments to identify and advance common ground approaches to the challenges of load growth, 
+electricity affordability, grid expansion and modernization, and electricity market governance 
+and accountability.3 
+SUMMARY OF COMMENTS 
+ECA agrees that sudden reductions in large computational loads and gaps in the 
+information available to grid operators regarding the electrical and operating characteristics of 
+these loads warrant prompt action to ensure reliable operation of the bulk power system. NERC’s 
+Large Loads Working Group (LLWG) has advanced the industry’s understanding of these risks 
+and identified important steps to address them through ongoing reliability assessments, industry 
+surveys, and NERC Alerts. ECA appreciates that work and NERC’s efforts to engage with 
+customers through a robust stakeholder process. The question before the Commission is whether 
+taking the significant additional step of making end-use customers directly accountable under 
+ 
+3 For more information, visit www.electricitycustomers.org.
+--- PAGE 3 ---
+3 
+NERC’s mandatory reliability standards framework for the first time is an appropriate response, 
+as both a policy and a legal matter, to large computational load growth. 
+Before moving forward on the Petition, the Commission should carefully examine three 
+critical issues raised by NERC’s registry proposal.  
+First, and most importantly, direct registration of end-use customers would alter 
+responsibilities for grid reliability and security in fundamental ways. Unlike existing functional 
+entities, end-use customers by their nature do not engage in system planning, operations, and 
+real-time communications or have insights into broader grid operating and security practices and 
+protocols. Inserting entities without these responsibilities, insights, or a wide-area view of grid 
+planning and operations could have important implications for reliable operation of the Bulk-
+Power System. The Petition leaves important questions about how end-use customers would 
+integrate into and operate within that framework unanswered, instead deferring to the 
+contemporaneous development of initial reliability standards and commitments to early 
+engagement with newly registering computational load entities. Early engagement is important 
+and welcome, but the Petition nonetheless raises significant policy questions, with potential 
+precedential impacts beyond the computational loads at issue today, that NERC and the 
+Commission should fully examine before approving such a significant change to the reliability 
+standards framework. 
+Second, NERC has yet to show that taking on the complications and novel questions of 
+direct registration of end-use customers for the first time would address the identified risks more 
+effectively and efficiently than other alternatives, such as adopting new reliability standards and 
+directing actions applicable to existing registered entities who then can enforce those standards 
+on end use customers through interconnection and tariff requirements. Grid operators are already
+--- PAGE 4 ---
+4 
+developing and implementing voltage and frequency ride-through requirements that are aimed at 
+these same risks and addressing the risks highlighted in recent reliability events. These 
+requirements, and the imposition of penalties and liability on end-use computational load 
+customers for failing to comply with them under interconnection agreements and Commission-
+approved tariffs, could more efficiently address observed reliability risks in the near-term 
+without taking the unprecedented step of including entities not responsible for broad system 
+operations and security into the reliability standards framework. Moreover, the Commission and 
+NERC should consider whether revisiting the registration of load-serving entities (who were 
+removed from the registry in 2015) would better fill identified gaps while recognizing that end-
+use customers like the computational loads sought to be registered here do not have the same 
+insight, visibility, and role in planning, operations, and communication protocols.   
+Third, the Commission and NERC must reconcile the proposed registry criteria with the 
+scope of Section 215 of the Federal Power Act. While the debate in Congress on the enactment 
+of Section 215 included broad references to ensuring completeness of the new reliability 
+standards regime in addressing Bulk-Power System reliability, those broad statements did not 
+specifically address whether the term “users” in the statute’s grant of reliability jurisdiction 
+should extend to end-use customers. Similarly, while the Commission has expressed general 
+concern regarding the potential for large customers with a direct connection to the Bulk-Power 
+System to avoid the reliability standards framework, it has not weighed in on the specific 
+question of registering end-use customers, and in fact has explicitly declined to do so absent 
+consideration in the context of specific proposed reliability standards. At a minimum, before 
+approving the registration criteria, the Commission should require NERC to explain how 
+Regional Entities will account for Bulk Electric System exclusions and determine when the
+--- PAGE 5 ---
+5 
+owner or operator of a computational load site served through intermediate utility facilities is a 
+direct user of the Bulk-Power System. 
+COMMENTS 
+I. 
+Direct registration of end-use customers in the reliability standards framework 
+has important implications for ensuring the reliable operation of the Bulk-Power 
+System that must be carefully examined before approving the new registry 
+criteria. 
+As NERC appropriately recognizes, the proposed registration criteria would, for the first 
+time, register certain large end-use customers (defined as Computational Load Owner and 
+Computational Load Operator) based on the potential impact of their electrical and operating 
+characteristics on the reliable operation of the Bulk-Power System.4 NERC’s framework has to 
+date focused on registering the entities that generate, transmit, or deliver electricity and have 
+defined responsibilities and visibility regarding planning and system operations. Those entities 
+have developed communications protocols, control room practices, and training to fulfill these 
+responsibilities and interact with each other. These existing registered entities and protocols and 
+practices have been developed over decades and have been tested during system events and 
+emergencies. Inserting end-use customers in this established and tested framework—especially 
+when those entities do not have the wider-area view and responsibility of transmission operators, 
+distribution operators, and other registered entities—could have significant implications for how 
+this framework operates going forward. This is especially true when it comes to operations and 
+communications in real-time and during emergencies; inserting new entities with a more limited 
+scope of responsibility or insights regarding broader system planning, operations, and 
+communications could present new risks that warrant examination.5   
+ 
+4 Petition at 4, 27–28. 
+5See Comments on Proposed Computational Load Entity Rule of Procedure Revisions of Electricity Customer 
+Alliance, Electricity Consumers Resource Council (ELCON), and Industrial Energy Consumers of America at 1–3
+--- PAGE 6 ---
+6 
+NERC, in examining the impact of computational loads on the reliable operation of the 
+Bulk-Power System and studying recent computational load-related reliability events, has 
+identified certain gaps in real-time coordination, communications, training, and operational 
+readiness.6 To be clear, ECA does not dispute that identified gaps in addressing the potential 
+reliability impacts of computational loads must be filled to protect all customers and the grid 
+from potential Bulk-Power System reliability events. However, the Petition and supporting 
+material do not make a sufficient case that it is just, reasonable, and in the public interest to 
+address these gaps by taking the unprecedented step of creating broad new categories of 
+functional entity types that would, for the first time, draw end-use customers into the mandatory 
+and enforceable reliability standards regime.  
+NERC’s identification of gaps in the integration of large load end use customers into 
+existing communications protocols, training requirements, and operational readiness practices is 
+a recognition that the end-use customers it seeks to register are atypical from existing registered 
+entities in their scope, wide-area view of planning and operations, and available tools to engage 
+in planning, operations, and communications under the NERC Reliability Standards.7 NERC also 
+recognizes that creating this new registration criteria will require substantial implementation 
+work.8  For example, it makes broad recommendations that new registrants coordinate with 
+Transmission Operators, Balancing Authorities, and Reliability Coordinators, follow operating 
+protocols, and train personnel to receive operating instructions.9 Further, NERC’s Board has 
+ 
+(May 15, 2026), reproduced in Petition, Attachment 4-B; see also ELCON, Sector 8 Policy Input for the NERC 
+Board of Trustees & Member Representatives Committee, at 1–3 (Oct. 7, 2026). 
+6 Petition at 6, 14–15, 27–28, and Attachment 1-B, Assessment of Gaps in Existing Practices, Requirements, and 
+Reliability Standards for Emerging Large Loads (Mar. 2026) (Gap Assessment) at 15, 41–42, 53. 
+7 See, e.g., Gap Assessment at 15, 51. 
+8 Petition at 32-33 
+9 Gap Assessment at 53.
+--- PAGE 7 ---
+7 
+recently adopted proposed standard CLO-002-1. This new reliability standard would require 
+Computational Load Operators to follow instructions issued by their Transmission Operator, 
+Balancing Authority, or Reliability Coordinator, subject to specified exceptions. It would also 
+establish communications capability and training requirements, including a procedure for 
+confirming certain oral instructions during an emergency.10  
+While ECA appreciates this recognition of the numerous extensive steps that must be 
+taken to bring end-use customers into the reliability standards framework in a way that ensures 
+reliable operations, it also lays bare the policy question that NERC and FERC must fully address 
+before such a significant expansion of the mandatory reliability standards framework and of the 
+reach of Section 215 of the Federal Power Act (FPA). Significant questions remain about how 
+end-use customers like computational loads under the instant Petition (and potentially other 
+customers in the future given the broad precedent set here) will fit into the existing framework of 
+registered entities with direct planning and operational visibility into the Bulk-Power System and 
+well-defined communications protocols.    
+NERC proposes early outreach, registration guidance, and the use of existing 
+mechanisms for allocating compliance responsibilities among entities.11 While these measures 
+can help candidates understand the registration process, they do not resolve the underlying 
+allocation of operational responsibility and need for clear communications and operational 
+protocols that should come before approving a new registration category and the significant 
+compliance obligations that come with it. During a reliability event, a gap in who receives an 
+instruction, who can act on it, or who confirms the action has been taken can delay the response. 
+ 
+10 NERC, CLO-002-1, Computational Load Operational Data and Communications, Requirements R8–R15 (Board 
+adopted Oct. 26, 2026), https://www.nerc.com/standards/reliability-standards/clo/clo-002-1. 
+11 Petition at 31–33.
+--- PAGE 8 ---
+8 
+The prospect of early engagement is welcome but insufficient to support expedited approval of a 
+change with these consequences. 
+ECA acknowledges that the Commission has directed NERC to take expedited action to 
+establish new or modified Reliability Standards and revisions to its Rules of Procedure, including 
+registry criteria necessary for registration of computational load entities, to address reliability 
+risks to the Bulk-Power System associated with computational loads.12 The Commission’s order 
+does not, however, address the policy and legal questions surrounding the potential registration 
+of end-use customers for the first time. It must do that here based on a sufficient record that 
+addresses those questions. 
+For these reasons, ECA urges the Commission to reject the request for expedited 
+consideration and conduct a further examination of creating new categories of registered entities 
+consisting, for the first time, of end-use customers. Under FPA Section 215, the Commission has 
+discretion to consider the reliability and public interest implications of proposed registration 
+criteria, including whether those criteria represent the most effective approach to addressing 
+emerging reliability challenges.13 While ECA agrees that time is of the essence in addressing 
+emergent technical and operational issues associated with lare computational loads, as noted 
+below, ongoing responsive efforts are underway within the existing NERC framework (via 
+responses to NERC Alerts, continued reliability assessments, and specific analysis) and at 
+regional grid operators. These efforts give the Commission time to develop the full record that is 
+necessary before embarking on such a significant and precedent-setting change to the NERC 
+registry criteria and reliability standards framework. 
+ 
+12 Order Directing the North American Electric Reliability Corporation to file Reliability Standard(s) 
+Pertaining to Computational Load Integration, 196 FERC ¶ 61,031 (2026). 
+13 See 16 U.S.C. § 824o(f) (providing the Commission broad discretion to examine Electric Reliability Organization 
+(ERO) rule changes and propose changes on its own motion).
+--- PAGE 9 ---
+9 
+II. 
+The Commission and NERC should more fully consider other alternatives to 
+expanding the registry requirements to end-use customers. 
+Several streams of ongoing work are actively considering the reliability challenges of 
+computational loads. During NERC’s stakeholder engagement process, ECA and other 
+commenters suggested that NERC consider whether new reliability standards placed on existing 
+registered entities with planning and operational oversight of the Bulk-Power System, which 
+would then be imposed on computational loads through interconnection requirements and tariffs, 
+would more efficiently address identified risks when compared to creating an entirely new class 
+of registered entities. 14 The technical work of the Electric Power Research Institute (EPRI) on 
+the reliable integration of large loads supports this approach; its “Reliability Mosaic” framework 
+emphases that “[r]eliability is a responsibility on the load’s part to ‘do no harm’ to the grid,” with 
+that responsibility “[e]nforced by interconnection requirements across a footprint.”15  
+In response to ECA and other commenters, NERC acknowledged that transmission 
+owners can impose modeling or disturbance ride-through requirements through interconnection 
+requirements under FAC-001, but asserted that they may lack authority to impose performance-
+based financial penalties and would otherwise bear responsibility for aspects of customer 
+performance they cannot control.16 NERC’s response warrants closer examination, in particular 
+of the ability for tariffs, interconnection agreements, and service agreements to be designed to 
+create enforceable obligations on computational loads while also recognizing the fact that these 
+end-user customers do not have the visibility into system planning and operations that other 
+ 
+14 See Comments on Proposed Computational Load Entity Rule of Procedure Revisions of Electricity Customer 
+Alliance, Electricity Consumers Resource Council (ELCON), and Industrial Energy Consumers of America (May 
+15, 2026), reproduced in Petition, Attachment 4-B. 
+15 See David Porter, EPRI, “DCFlex & Flex MOSAIC™: Harnessing Value From Large Loads”, presented to 
+National Association of State Utility Consumer Advocates Annual Meeting (Nov. 16, 2026), available at 
+https://www.nasuca.org/wp-content/uploads/2026/07/NASUCA-EPRI-11.26-Final-Porter.pptx. 
+16 Petition, Attachment 4-B, Consideration of Comments, at 13–14.
+--- PAGE 10 ---
+10 
+registered entities possess. It is not clear from NERC’s statements in response to commenters 
+and the Gap Assessment why it believes performance under these agreements and tariffs cannot 
+be financially enforced. The Commission and NERC should specifically identify which 
+information, study, coordination, and performance gaps would remain after strengthening 
+requirements on existing registered entities and using those instruments to establish enforceable 
+obligations for customers. It should also explain why any remaining gap requires direct 
+registration of the customer. 
+Work that is well underway in many regions of the country to address the need for 
+operational requirements on large loads to address potential reliability risks in interconnection 
+agreements and tariffs informs this examination. For example, the Midcontinent Independent 
+System Operator (MISO) filed proposed large load interconnection reliability requirements in 
+Docket No. ER26-3650-000, including requirements related to modeling, load forecasting, data 
+visibility, ramping, and voltage and frequency ride-through.17 Similarly, PJM has filed a 
+framework of operational requirements for large loads, including requirements for minimum 
+voltage and frequency ride-through, ramp rates, telemetry and metering, communications, and 
+more.18 ERCOT developed large computational load ride-through requirements took effect 
+August 1, 2026.19  
+These efforts offer practical evidence about which requirements can be implemented 
+through existing arrangements and their enforceability. They also underscore the need to 
+coordinate the scope, performance criteria, and implementation dates of regional tariff and 
+ 
+17 MISO, Interconnection Reliability Requirements for Large Loads, Docket No. ER26-3650-000 (filed Aug. 28, 
+2026). 
+18 PJM, Proposal to Address Operational Requirements for Large Computational Load and Establish an Annual 
+Transmission Service Reporting Requirement, Docket No. ER27-522 (filed Nov. 16, 2026). 
+19 ERCOT, Nodal Operating Guide Revision Request No. 282, https://www.ercot.com/mktrules/issues/NOGRR282; 
+NERC, Weekly Regulatory Updates, Nov. 9–15, 2026, at 1 (Project 2026-03).
+--- PAGE 11 ---
+11 
+interconnection requirements with NERC’s separate work on registry criteria and reliability 
+standards. If both efforts proceed without coordination, customers and transmission providers 
+could have to revisit equipment settings, studies, or agreements developed to meet regional 
+requirements, delaying measures already underway. Competing or conflicting requirements 
+could also create issues during a reliability event. 
+In addition, ECA and others asked NERC to revisit its decision over a decade ago to 
+remove load-serving entities as a class of registered entities, and whether load-serving entities 
+would be more appropriately placed to address identified risks given their planning and 
+operational responsibilities for their customers.20 ECA continues to believe that the Commission 
+and NERC should also reexamine whether targeted registration of load-serving entities could 
+address the identified gaps in real-time coordination, communications, training, and operational 
+readiness. The Commission approved removing that function from the registry in 2015 after 
+considering how load data would remain available and reliability activities would continue.21 
+The present proceeding raises a related question under materially different load conditions. 
+NERC should examine whether assigning defined responsibilities for obtaining forecasts, 
+coordinating customer communications, or administering enforceable service requirements to the 
+load-serving entities that serve these loads directly—and that are already integrated into 
+planning, operations, and communications—would fill identified gaps that existing registration 
+categories leave open. The analysis should account for who actually has the authority and 
+capability to perform each function.  
+ 
+20 See Comments on Proposed Computational Load Entity Rule of Procedure Revisions of Electricity Customer 
+Alliance, Electricity Consumers Resource Council (ELCON), and Industrial Energy Consumers of America (May 
+15, 2026), reproduced in Petition, Attachment 4-B. 
+21 North American Electric Reliability Corp, 153 FERC ¶ 61,024 (2015).
+--- PAGE 12 ---
+12 
+III. 
+The Commission and NERC must reconcile the proposed registry criteria with 
+the scope of FPA Section 215. 
+Finally, the Commission and NERC must address how incorporating end-use customers 
+into the registry and the reliability standards framework is consistent with the scope of FPA 
+Section 215’s application to “users, owners, and operators of the bulk-power system.”22 In the 
+Petition, NERC asserts that registration of computational load entities is consistent with 
+Congressional intent when it enacted Section 215 and with Commission precedent in 
+implementing that section.23   
+To be sure, Senators debating Section 215 before its enactment made broad statements 
+that the mandatory and enforceable reliability standards emanating from that section should 
+apply to “all users” and that “[n]o one will be exempt.”24 However, these general statements 
+about the intent for the new mandatory reliability regime to be complete and address all 
+identified risks to the reliable operation of the Bulk-Power System do not answer the specific 
+question of who is considered a “user” of that system subject to mandatory and enforceable 
+standards under the statute. Additionally, while Section 215(b)(1) extends the Commission’s 
+reliability jurisdiction to “users” of the Bulk-Power System, Section 215(c)(2)(B) specifically 
+refers to “end users” when addressing allocation of the Electric Reliability Organization’s dues, 
+fees, and other charges.25 This distinction suggests that Congress considered who may bear the 
+costs of NERC’s operations to be a separate question from who is subject to its mandatory and 
+enforceable standards.  
+ 
+22 16 U.S.C. § 824o(b)(1). 
+23 Petition at 21-23. 
+24 See id. (citing Congressional record). 
+25 16 U.S.C. § 824o(c)(2)(B).
+--- PAGE 13 ---
+13 
+NERC also references the Commission’s discussion in Order No. 672 of the definition of 
+“[u]ser of the Bulk-Power System” and the general concern it stated there that “a large industrial 
+customer that receives electric energy directly from the Bulk-Power System may not be defined 
+as a user of the Bulk-Power System, even though it may directly affect the reliability of the Bulk-
+Power System.”26 However, in that same discussion, the Commission also explained that “a 
+customer that receives electric service at retail and does not otherwise directly receive, sell, 
+purchase, or transmit power over the Bulk-Power System or own, operate or maintain, control or 
+operate facilities or systems that are part of the Bulk-Power System would not in general be 
+considered to be a user of the Bulk-Power System.”27 Rather than sanction broad inclusion of 
+end-use customers in the reliability standards regime, as NERC suggests, the Commission 
+appeared to focus on direct connection to the Bulk-Power System or ownership of Bulk-Power 
+System assets as the potential test for whether an end-use customer is a considered a “user” 
+under FPA Section 215(b)(1). In any event, as NERC acknowledges, the Commission ultimately 
+determined in Order No. 672 that the scope of the term “user” would “be best considered in the 
+context of” its consideration of a future reliability standard.28 Notably, NERC has presented the 
+registration criteria here separately from specific reliability standards that would provide context 
+for the Commission’s consideration.  
+For these reasons, ECA respectfully disagrees that Commission precedent has settled or 
+even given direction on the question of the scope of FPA Section 215 regarding end users, and 
+submits that further consideration is needed. At a minimum, the Commission should require 
+ 
+26 Rules Concerning Certification of the Electric Reliability Organization and Procedures for the Establishment, 
+Approval, and Enforcement of Electric Reliability Standards, Order No. 672, 114 FERC ¶ 61,104 at P 99 (2006) 
+(Order No. 672) (emphasis added). 
+27 Id. at P 98 (emphasis added).  
+28 Id. at P 99.
+--- PAGE 14 ---
+14 
+additional clarity regarding the application of NERC’s proposed definition of “Computational 
+Load Site” and registration threshold in light of the discussion above regarding the scope of 
+Section 215(b)(1) and the Commission’s prior focus on direct connection to the Bulk-Power 
+System as a guide to its potential jurisdictional reach. NERC uses the phrase “supplied through 
+electrical equipment that is connected” to the Bulk-Power System to define “Computational 
+Load Site”, and similarly uses the phrase “supplied through electrical equipment that is 
+connected at a voltage level greater than or equal to 100 kV from one or more points of 
+connection” to define the registration threshold.29 NERC explains the focus of the definition is 
+“on the kV level to which the electrical equipment supplying the Computational Load Site is 
+connected to the [Bulk-Power System].”30 NERC acknowledges, however, that this can differ 
+from the customer’s contractual point of interconnection, and that it will apply irrespective of 
+ownership of the supplying equipment.31  
+The Commission should require NERC to further explain how Regional Entities will 
+determine which facilities are part of the Bulk-Power System, how they will account for Bulk 
+Electric System exclusions, and in what circumstances a computational load site served through 
+intermediate utility facilities constitutes “direct” use of the Bulk-Power System by its owner or 
+operator. This further clarity is necessary to determine the actual jurisdictional reach of NERC’s 
+proposed registration criteria and to avoid complicated disputes in registering computational 
+loads that could slow down work to address the emergent threats to reliability NERC has 
+identified.  
+ 
+29 Petition at 24–31. 
+30 Id. at 26. 
+31 Id. at 26-27.
+--- PAGE 15 ---
+15 
+CONCLUSION 
+ECA appreciates the opportunity to provide its views and looks forward to working with 
+the Commission, NERC, and stakeholders to ensure that large loads are integrated reliably. For 
+the reasons discussed above, ECA respectfully requests that the Commission reject the request 
+for expedited approach of NERC’s proposed registration criteria and instead conduct further 
+examination of the operational, jurisdictional, and implementation questions raised by the 
+proposed registration criteria. 
+Respectfully submitted, 
+ 
+Jeff Dennis 
+Executive Director 
+Electricity Customer Alliance 
+1250 H Street NW Suite 510 
+Washington, D.C. 20005 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+jeff@electricitycustomers.org  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Dennis@co2efficient.com 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(571) 338-7547

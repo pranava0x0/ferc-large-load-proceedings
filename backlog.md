@@ -1,10 +1,51 @@
 # backlog.md
 
+- **Comment analysis, next chunks (2026-11-29, medium).** Chunk 1 is done: 36 filings across the six show cause
+  dockets, three response dockets and NERC RR27-1, about 707K agent tokens. Sized and waiting for a go-ahead:
+  MISO LARS (24 filings, 107K body tokens), MISO ZGIA (11, 45K), MISO IRR (14, 76K), ATC (5, 19K); then the PJM
+  rounds, which are an order of magnitude larger: co-location (161 filings, 1.07M), large load definition
+  (73, 475K), backstop (63, 386K), governance AD26-7 (108, 453K). Add each id to `ROUNDS` in
+  `tools/filing-comments.mjs`. Comments on the November response filings are mostly due Dec 7 to mid-January;
+  rerun `corpus` and `worklist` after each ingest.
+- **A person should review the 36 comment summaries (2026-11-29, medium).** They are model-read with
+  `verified: false`. Quotes are checked against the text by code; stance and bin choice are not.
+- **Parameter table gaps (2026-11-29, low).** MISO's behind-the-meter rule is "None read". PJM's Readiness
+  Deposit amount and NYISO's security terms were not found in the transmittal pages searched and may sit in the
+  tariff sheets.
+
 - **`core-data.js` is the largest blocking asset (107 KB gzip, 374 KB raw; checked 2026-11-23).** (medium)
   `build-delivery-data` already split the News bodies into lazy `news-data.js`, and comments and the record tier
   load lazily. Every tab still reads `D.SOURCES` from the core file, so a further cut (timeline bodies, sources
   per tab) needs a design, not a move. Measure with the throttled pass in uat.md before and after.
 
+- **Comment-date board, next steps (2026-11-28, medium).** The board shipped on Timeline (`#timeline/dates`,
+  `procedural.commentDates`) for the 29 dockets filed in answer to the show cause orders. Still to do: carry it
+  into `llms.txt` and the docket pages; add the dated steps outside those filings (ER27-454 on Nov 30, EL27-11 on
+  Dec 21, the EL26-108 briefs on Jan 11); add RD27-3's Dec 17 date (now a Timeline deadline only). Done 2026-11-29: the Nov 13 notice is committed and
+  ER27-484's date is tested.
+- **Contract terms side by side (2026-11-28, HIGH).** A table of the security and minimum-commitment terms in
+  each region's filing: SPP's $500,000 per MW and $25 million cap, the PJM owners' 80% to 100% benchmark, MISO's
+  two cost recovery agreements, the three California utilities' security terms, ISO-NE's and NYISO's. The
+  California and New York owner filings were read on 2026-11-29 and their terms are in `perspectives.json`
+  (SCE, PG&E and SDG&E: security of five years of a minimum annual revenue obligation; New York: 15-year
+  recovery with a residual charge on early exit). The table itself is the remaining work.
+- **NERC lane (2026-11-29, medium).** The registry (RR27-1) and standards (RD27-3) are on the Timeline and in
+  Filings as context. Worth a card on the Now tab if FERC acts: it is the first time end-use customers would be
+  registered, and data center groups contest the authority. Read the Dec 17 comments on the standards.
+- **Unread from the Nov 16 week (2026-11-29, medium).** LS Power Grid New York, the smaller California owners,
+  SPP's deficiency response (20261119-5176), PJM's EL25-49 withdrawal motion, Rep. Spartz's Nov 10 comment
+  (20261110-4002), three short RR27-1 comments.
+- **Retail agreements filed at FERC out of caution (2026-11-29, low).** Cheyenne Light filed Microsoft's three
+  facility agreements citing the PJM order. Search for other utilities doing the same; it would show the orders
+  reaching past the six RTOs.
+- **Intervenor matrix (2026-11-28, medium).** Who intervened where: Google in about 17 regional dockets, API in 6,
+  SEIA in every California owner docket. The doc-less intervention rows are already in `sheet-baseline.json`.
+- **Legislation lane (2026-11-28, medium).** Four motions cite a pending bill (the Bipartisan American
+  Affordability and Jobs Act, section 2107 on transmission cost allocation) as a reason to wait past Jan 3. Read
+  the bill text before adding a track; the site has only the motions' description of it.
+- **Curtailment triggers compared (2026-11-28, low).** NYISO's $200/MWh, CAISO's interim service agreement,
+  SPP's price-adaptive bids, MISO's GRITS conditions, in one table.
+- **Read SPP's EL26-68 response when it posts,** and run the SPP applicant search skipped on Nov 28.
 - **Watch the Nov 30 comment filings in ER26-3515-002 and ER27-454-000**, any ER26-3515-001 rehearing action and any actual withdrawal in ER27-330. PJM’s registry compliance and Ohio’s Nov 9 rehearing request are now on Filings. These are separate from the Nov 16 show cause deadline.
 
 - **idea (2026-07-14, LOW) — let the "from record to rule" strip collapse.** UAT: the strip is always

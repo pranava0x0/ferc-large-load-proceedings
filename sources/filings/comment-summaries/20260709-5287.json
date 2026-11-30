@@ -1,0 +1,202 @@
+{
+  "accession": "20260709-5287",
+  "filer": "New Era Energy & Digital",
+  "org_type": "data_center",
+  "target": "FERC's June 18 show cause order to PJM",
+  "overall_summary": "A data center developer in PJM moves to intervene and offers two limited comments. It asks PJM to study load paired with nearby generation on an enforceable maximum net withdrawal, and to fast-track uprates and reactivations of retired plants in its resource adequacy report.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "New Era Energy & Digital Inc. is a data center developer pursuing data center and energy development in the PJM service area.",
+      "concern": "Identifies itself as a data center developer in PJM.",
+      "bins": [
+        "rg:pjm"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Where a large load is paired with dependable nearby generation and accepts binding operational limits on its reliance on the transmission system, PJM should evaluate the project based on the facility’s enforceable maximum net withdrawal from the transmission system, rather than assuming the facility will impose its full gross demand (the facility’s total electricity need before accounting for nearby generation) on the grid at all times.",
+      "concern": "Study paired load on its enforceable net withdrawal, not full gross demand.",
+      "bins": [
+        "pr:colo",
+        "pr:proximate",
+        "pr:study"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "A Maximum Net Withdrawal framework would not replace reliability analysis.",
+      "concern": "The framework keeps reliability analysis in place.",
+      "bins": [
+        "topic:maximum-net-withdrawal"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "That same principle supports studying the associated load based on an enforceable cap on net withdrawals where the load and generation are operated as a controlled configuration.",
+      "concern": "FERC's own reasoning on limited impacts supports a net withdrawal cap.",
+      "bins": [
+        "topic:maximum-net-withdrawal",
+        "pr:colo"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "PJM should also explain what transmission service the Eligible Customer must take for a large load operated subject to an enforceable Maximum Net Withdrawal.",
+      "concern": "PJM should say what transmission service such a load needs.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 5
+    },
+    {
+      "id": 6,
+      "text": "Large-load growth presents a supply problem as well as a load-service problem.",
+      "concern": "Large-load growth is a supply issue too.",
+      "bins": [
+        "th:adequacy",
+        "rg:pjm"
+      ],
+      "page": 5
+    },
+    {
+      "id": 7,
+      "text": "In particular, PJM should address whether its Tariff provides an adequate pathway for expedited treatment of uprates at existing generating facilities.",
+      "concern": "Asks for a fast track for uprates at existing plants.",
+      "bins": [
+        "topic:fast-track-uprates-reactivation",
+        "th:adequacy"
+      ],
+      "page": 5
+    },
+    {
+      "id": 8,
+      "text": "PJM should also address whether its Tariff provides an adequate pathway for expedited reconnection or reactivation of retired or mothballed capacity.",
+      "concern": "Asks for a fast track for reactivating retired or mothballed capacity.",
+      "bins": [
+        "topic:fast-track-uprates-reactivation",
+        "th:adequacy"
+      ],
+      "page": 6
+    },
+    {
+      "id": 9,
+      "text": "New Era Energy & Digital submits these limited comments to identify two issues that PJM should address in its forthcoming filings in this proceeding.",
+      "concern": "Limited comments, with a right to reply after PJM files.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:pjm",
+      "name": "PJM should address supply and load together",
+      "stance": "support",
+      "description": "As a PJM data center developer it supports the show cause proceeding and wants PJM's filings to treat supply growth as part of serving large load.",
+      "quote_ids": [
+        1,
+        6
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Co-located configurations merit tailored treatment",
+      "stance": "support",
+      "description": "It says FERC's reasoning on matched output and limited impacts supports studying co-located load on an enforceable cap.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Define service for proximate load",
+      "stance": "support",
+      "description": "It asks PJM to say what transmission service a customer needs for load operated under a net withdrawal limit.",
+      "quote_ids": [
+        2,
+        5
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study net withdrawal, not gross demand",
+      "stance": "support",
+      "description": "It asks PJM to study load paired with dependable nearby generation on its binding net withdrawal.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:maximum-net-withdrawal",
+      "name": "Maximum net withdrawal as a study basis",
+      "stance": "support",
+      "description": "It proposes a binding cap, real-time metering, operational controls, operator visibility and tariff consequences for exceeding the limit.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Resource adequacy report should address supply",
+      "stance": "support",
+      "description": "It wants PJM's report to cover faster ways to add safe supply, not only faster service to load.",
+      "quote_ids": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "key": "topic:fast-track-uprates-reactivation",
+      "name": "Fast track uprates and reactivations",
+      "stance": "support",
+      "description": "It asks for limited scope study of uprates and reactivation of retired capacity where impacts are bounded and reliability review stays in place.",
+      "quote_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Limited comments with rights reserved",
+      "stance": "neutral",
+      "description": "It files limited comments now and reserves the right to comment after PJM and the transmission owners file.",
+      "quote_ids": [
+        9
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260709-5287",
+  "proceeding": "sc-pjm",
+  "docket": "EL26-67-000",
+  "filed": "2026-07-09",
+  "source_text": "sources/text/abeyance/filing-20260709-5287.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "proximate",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

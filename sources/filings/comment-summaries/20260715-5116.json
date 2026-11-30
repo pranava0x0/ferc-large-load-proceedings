@@ -1,0 +1,101 @@
+{
+  "accession": "20260715-5116",
+  "filer": "Southwest Power Pool Transmission Owner Group",
+  "org_type": "transmission_owner",
+  "target": "the motion for settlement procedures",
+  "overall_summary": "The SPP transmission owners ask FERC to deny a motion for nationwide settlement procedures as premature. They say it undercuts FERC's regional approach, burdens hundreds of parties, and rests on the movant's interest in her own framework.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Commission should deny the Motion because it is premature and would profoundly disrupt the Commission’s well-reasoned decision to address the challenge of large load additions on a regional basis",
+      "concern": "The motion is premature and disrupts the regional approach.",
+      "bins": [
+        "th:procedure",
+        "rg:spp"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "A nationwide settlement proceeding would actively distract from resolution of the issues",
+      "concern": "A nationwide process would distract and be less transparent.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Movant’s request would require those parties to undertake the costly process of hiring local counsel to participate in settlement proceedings at the Commission.",
+      "concern": "Settlement would burden parties outside Washington.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "Movant’s proposal almost certainly would create a procedural headache and would not address the region-specific concerns that are the focal point of these proceedings.",
+      "concern": "A nationwide process would not address region-specific concerns.",
+      "bins": [
+        "th:procedure",
+        "rg:spp"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "That is no basis for Movant to request the mandatory participation of the entire utility industry in her self-centered, proposed settlement proceeding.",
+      "concern": "The movant's framework interest does not justify industry-wide settlement.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Deny nationwide settlement as premature",
+      "stance": "oppose",
+      "description": "The group says settlement procedures are discretionary, would burden hundreds of parties and distract from the show cause proceedings.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "Regional stakeholder process should proceed",
+      "stance": "support",
+      "description": "The group backs FERC's choice to address large loads region by region, with the 90-day abeyance for stakeholder development of section 205 filings.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260715-5116",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-07-15",
+  "source_text": "sources/text/abeyance/filing-20260715-5116.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}
