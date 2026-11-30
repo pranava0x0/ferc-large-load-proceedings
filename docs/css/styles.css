@@ -418,7 +418,11 @@ details.acc[open] .acc-chev { transform: rotate(90deg); }
   .cd-table td:last-child { padding-bottom: 0; }
   .cd-table td::before { content: attr(data-label); display: block; font-size: 10.5px; font-weight: 700; color: var(--text-muted); margin-bottom: 1px; }
 }
-@media (pointer: coarse) { .cd-dk summary, .cd-go { display: flex; align-items: center; width: fit-content; min-height: 44px; } }
+/* The summary stays a list item so it keeps its disclosure triangle. */
+@media (pointer: coarse) {
+  .cd-go { display: flex; align-items: center; width: fit-content; min-height: 44px; }
+  .cd-dk summary { width: fit-content; min-height: 44px; padding: 13px 0; box-sizing: border-box; }
+}
 .fm-obs-h { font-size: 12.5px; margin: 14px 0 6px; }
 .fm-obs-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .fm-obs { border-top: 1px solid var(--rule); padding-top: 8px; }
@@ -1664,4 +1668,7 @@ details.acc { margin-top: 6px; }
 .ca-q { margin: 0; padding-left: 1.1em; font-size: 12.5px; line-height: 1.5; color: var(--text-secondary); }
 .ca-q li + li { margin-top: 4px; }
 .fg-filtering .ca { display: none; }
+/* A flex summary loses its native triangle, so these draw their own. */
+.ca-sum::before, .ca-isum::before { content: "\25B8"; color: var(--accent); }
+details[open] > .ca-sum::before, details[open] > .ca-isum::before { content: "\25BE"; }
 @media (pointer: coarse) { .ca-sum, .ca-isum { min-height: 44px; } }

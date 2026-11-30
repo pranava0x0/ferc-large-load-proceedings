@@ -131,7 +131,12 @@ const files = () => (existsSync(DIR) ? readdirSync(DIR).filter((f) => f.endsWith
 const load = (f) => JSON.parse(readFileSync(join(DIR, f), "utf8"));
 export function validateAll() {
   const byAcc = new Map(corpus().map((c) => [c.accession, c]));
-  return files().map((f) => { const s = load(f); return { acc: s.accession, file: f, ...validate(s, byAcc.get(s.accession)) }; });
+  return files().map((f) => {
+    const s = load(f), r = validate(s, byAcc.get(s.accession));
+    // One summary per filing, named for it: a stray copy would count the filing twice in the roll-up.
+    if (f !== s.accession + ".json") r.errs.push("file is named " + f + " but holds accession " + s.accession);
+    return { acc: s.accession, file: f, ...r };
+  });
 }
 
 // The by-issue roll-up the Filings tab reads: for each proceeding, each issue with every filer's
@@ -202,7 +207,12 @@ if (fileURLToPath(import.meta.url) === process.argv[1]) {
   } else if (cmd === "build") {
     const bad = validateAll().filter((r) => r.errs.length);
     if (bad.length) { console.error("not built: " + bad.length + " summaries fail validation"); process.exit(1); }
-    const text = JSON.stringify(buildRollup()) + "\n";
+    const rollup = buildRollup(), text = JSON.stringify(rollup) + "\n";
+    // Say what the roll-up covers every time, and refuse an empty one: nothing summarized is not a build.
+    const have = new Set(files().map((f) => f.replace(/\.json$/, ""))), want = corpus().filter((c) => !c.duplicate_of);
+    const missing = want.filter((c) => !have.has(c.accession));
+    if (!Object.keys(rollup.rounds).length) { console.error("not built: no summaries in sources/filings/comment-summaries/"); process.exit(1); }
+    console.log((want.length - missing.length) + " of " + want.length + " filings summarized" + (missing.length ? "; missing: " + missing.map((c) => c.accession).join(", ") : ""));
     if (process.argv.includes("--check")) {
       const same = existsSync(OUT) && readFileSync(OUT, "utf8") === text;
       console.log(same ? "comment-analysis.json matches its sources" : "comment-analysis.json is stale: run node tools/filing-comments.mjs build");
