@@ -602,7 +602,7 @@
       heads + "</tr></thead><tbody>" + rows + "</tbody></table></div>" +
       (xwStatusNote ? '<p class="xw-note">' + esc(xwStatusNote) + "</p>" : "") +
       (prow ? '<div class="table-wrap xw-t-wrap"><table class="xw-t xw-params"><caption>Key parameters in the filings</caption><thead><tr><th scope="col">Parameter</th>' +
-        heads + "</tr></thead><tbody>" + prow + '</tbody></table></div><p class="xw-note">“None read” means this site has not read a value from the filing. It does not mean the filing is silent.</p>' : "");
+        heads + "</tr></thead><tbody>" + prow + '</tbody></table></div><p class="xw-note">“None read” means this site has not read a value from the filing. The filing may still set one.</p>' : "");
   }
   function renderCrosswalk() {
     var host = document.getElementById("xwalk");
@@ -780,7 +780,8 @@
   }
   function renderCommentDates() {
     var B = D.procedural && D.procedural.commentDates;
-    if (!B || !B.rows || !B.rows.length) return "";
+    // An empty board still renders its section: the Timeline sub-tabs are built from it.
+    if (!B || !B.rows || !B.rows.length) return '<section class="cd-sec" aria-labelledby="cd-h"><h3 class="tl-sec" id="cd-h">Comment dates</h3><p class="cd-lede">No comment dates are on record.</p></section>';
     var today = todayISO();
     var noYear = function (iso) { return fmtISO(iso).replace(/, \d{4}$/, ""); };
     var go = function (doc, label) { return doc ? ' <a class="cd-go" href="#filings/' + esc(doc) + '">' + label + "</a>" : ""; };
@@ -2184,7 +2185,8 @@
     caLoad(function (j) {
       var body = el.querySelector(".ca-body");
       body.innerHTML = caHtml(j, el.getAttribute("data-ca"));
-      if (j) el.setAttribute("data-done", "");
+      // Done only once this proceeding's analysis is on the page, so a failed or out-of-step load retries on reopen.
+      if (j && j.rounds && j.rounds[el.getAttribute("data-ca")]) el.setAttribute("data-done", "");
     });
   }, true);
   function renderFilings() {
