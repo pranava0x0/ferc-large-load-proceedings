@@ -6073,6 +6073,410 @@
     "cost",
     "retail"
    ]
+  },
+  {
+   "id": "filed-c36089e2f6",
+   "kind": "filed",
+   "who": "Citizens Sunrise Transmission",
+   "title": "Citizens Sunrise points large-load requests to SDG&E’s tariff",
+   "text": "Citizens Sunrise holds a 30-year leasehold in about 50% of one segment of the Sunrise Powerlink, bought in 2012 for about $86 million. SDG&E owns and operates the line, and Citizens Sunrise has no end-use customers. It proposes tariff revisions saying that study, planning, interconnection and expansion requests for its interest are governed by SDG&E’s TO Tariff. It adds no application fee, study process or security of its own. It asked for a January 15, 2027 effective date and promised a compliance filing if CAISO or SDG&E changes affect its text.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5105",
+   "locator": "PDF pp. 2–5",
+   "docs": [
+    {
+     "slug": "rec-20261116-5105",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load",
+    "sc-caiso"
+   ],
+   "date": null,
+   "themes": [
+    "study"
+   ]
+  },
+  {
+   "id": "filed-539fa6e92e",
+   "kind": "filed",
+   "who": "Citizens Sycamore-Penasquitos Transmission",
+   "title": "Citizens Sycamore-Penasquitos points large-load requests to SDG&E’s tariff",
+   "text": "Citizens Sycamore holds a 30-year leasehold in about 12.92% of the underground segment of the Sycamore-Penasquitos line, bought in 2019 for about $27 million. SDG&E owns and operates the line, and Citizens Sycamore has no end-use customers. It proposes revisions to Sections 8, 9 and 10 and to its definitions so that SDG&E’s TO Tariff governs interconnection, study and expansion requests. It adds no fees or security of its own. It asked for a January 15, 2027 effective date.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5109",
+   "locator": "PDF pp. 2–5",
+   "docs": [
+    {
+     "slug": "rec-20261116-5109",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load"
+   ],
+   "date": null,
+   "themes": [
+    "study"
+   ]
+  },
+  {
+   "id": "filed-b36f75b11a",
+   "kind": "filed",
+   "who": "Citizens S-Line Transmission",
+   "title": "Citizens S-Line points large-load requests to IID’s policies and tariff",
+   "text": "Citizens S-Line holds a 40-year leasehold in the added transfer capability from the S-Line Upgrade, bought in 2024 for about $40 million. IID owns and operates the line, which sits in IID’s balancing authority area, and Citizens S-Line has no end-use customers. It expands Sections 3, 8, 9 and 10 to match the other two Citizens Energy tariffs and adds Section 16.12, so IID’s policies and Open Access Transmission Tariff govern interconnection and study. It asked for a January 15, 2027 effective date.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5110",
+   "locator": "PDF pp. 2–5",
+   "docs": [
+    {
+     "slug": "rec-20261116-5110",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load"
+   ],
+   "date": null,
+   "themes": [
+    "study"
+   ]
+  },
+  {
+   "id": "filed-ca8c22f544",
+   "kind": "filed",
+   "who": "DCR Transmission",
+   "title": "DCR Transmission files a 50 MW large-load process for its single Ten West line",
+   "text": "DCR Transmission owns the 125-mile, 500 kV Ten West Link between Arizona and Southern California. It adopts CAISO’s 50 MW large-load definition and adds a new Appendix IV with a rolling application process and a pro forma Large Load Interconnection Agreement. Each of the application and the Facilities Study carries a $200,000 non-refundable fee. Security for network upgrades is the lesser of 15% of assigned cost, $20,000 per MW, or $7.5 million, and no less than $500,000. Its steps average about 85 days. It offers interim flexible service but no new transmission services, and it reimburses upgrades above $10 million with a five-year claw back. It asked for a February 15, 2027 effective date.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5249",
+   "locator": "PDF pp. 7–9, 11, 18–20, 158",
+   "docs": [
+    {
+     "slug": "rec-20261116-5249",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load",
+    "sc-caiso"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "cost",
+    "flex",
+    "registry"
+   ]
+  },
+  {
+   "id": "filed-a9b8a51160",
+   "kind": "filed",
+   "who": "Startrans IO",
+   "title": "Startrans says it holds minority stakes and needs no tariff changes",
+   "text": "Startrans holds minority interests of 2.15% to 6.25% in the Mead-Phoenix and Mead-Adelanto lines. Other owners administer service on both lines under operating agreements, so Startrans only relays interconnection and expansion requests to them. It says it cannot set large-load application, study, cost recovery or co-location rules on its own, and that its TO Tariff remains just and reasonable. It filed no revisions and will stay a party to the proceeding.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5399",
+   "locator": "PDF pp. 1–3",
+   "docs": [
+    {
+     "slug": "rec-20261116-5399",
+     "group": "sc-caiso"
+    }
+   ],
+   "groups": [
+    "sc-caiso",
+    "pjm-colocation"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "cost",
+    "colo"
+   ]
+  },
+  {
+   "id": "filed-8fc4af6322",
+   "kind": "filed",
+   "who": "SunZia Transmission",
+   "title": "SunZia says CAISO’s tariff governs and it serves no load",
+   "text": "SunZia owns a 552-mile, 3,021 MW HVDC line whose full capacity is committed to two wind-company subscribers under 30-year firm service. It serves no load, so its tariff is silent on load interconnection. It amends Section 8 to say the CAISO Tariff controls interconnection of generating units, storage co-located with large load, and co-located generation with large loads. It supports applying the new procedures to electrically proximate loads. It asked for an effective date 60 days after FERC’s order and reserved the right to amend after reading other owners’ filings.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5274",
+   "locator": "PDF pp. 2, 5–6",
+   "docs": [
+    {
+     "slug": "rec-20261116-5274",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load",
+    "pjm-colocation",
+    "sc-caiso"
+   ],
+   "date": null,
+   "themes": [
+    "colo",
+    "proximate"
+   ]
+  },
+  {
+   "id": "filed-e9c27e16d9",
+   "kind": "filed",
+   "who": "Viridon Path 15",
+   "title": "Viridon Path 15 files a serial study process and defers cost terms",
+   "text": "Viridon Path 15 owns only a transmission service rights interest in the Path 15 Upgrade, which WAPA owns. It adopts CAISO’s 50 MW large-load definition and adds Section 10a with a serial study process completed in 60 to 90 days. It requires applicants to disclose other requests for the same large load or its affiliates, and it requires PTOs to coordinate and share system impact studies. It proposes no agreement form or cost recovery terms of its own and will comment on other owners’ forms. It has no pending large-load requests and asked for a February 16, 2027 effective date.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5312",
+   "locator": "PDF pp. 2–10, 14",
+   "docs": [
+    {
+     "slug": "rec-20261116-5312",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load",
+    "sc-caiso"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "cost",
+    "registry"
+   ]
+  },
+  {
+   "id": "filed-dd84f30823",
+   "kind": "filed",
+   "who": "Horizon West Transmission",
+   "title": "Horizon West sets small fees, tiered deposits and full upgrade cost recovery",
+   "text": "Horizon West is a non-load-serving PTO with no retail customers. It adopts the 50 MW definition and requires a $5,000 non-refundable application fee. It adds a refundable study deposit of $35,000 plus $1,000 per MW under 80 MW, $150,000 from 80 MW to under 200 MW, and $250,000 above 200 MW. A new Cost Recovery Agreement makes the customer pay 100% of actual network upgrade costs, backed by financial security that falls as it pays. It asked for a 30-day comment period, a February 16, 2027 effective date, and an end to the show cause proceeding as to Horizon West.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5337",
+   "locator": "PDF pp. 5–8, 14–15",
+   "docs": [
+    {
+     "slug": "rec-20261116-5337",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "cost",
+    "registry",
+    "retail"
+   ]
+  },
+  {
+   "id": "filed-1858026444",
+   "kind": "filed",
+   "who": "GridLiance West",
+   "title": "GridLiance West files the same tiered deposits and full upgrade cost recovery",
+   "text": "GridLiance West owns about 165 miles of 230 kV line in southern Nevada and serves no retail load. Its filing follows the same terms as Horizon West’s. It requires a $5,000 non-refundable application fee and a refundable study deposit of $35,000 plus $1,000 per MW under 80 MW, $150,000 from 80 MW to under 200 MW, and $250,000 above 200 MW. A Cost Recovery Agreement makes the customer pay 100 percent of actual network upgrade costs, with security that falls as it pays. It asked for a 30-day comment period and a February 16, 2027 effective date.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5345",
+   "locator": "PDF pp. 5–8, 14–15",
+   "docs": [
+    {
+     "slug": "rec-20261116-5345",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "cost",
+    "retail"
+   ]
+  },
+  {
+   "id": "filed-b44f2d46b3",
+   "kind": "filed",
+   "who": "DesertLink",
+   "title": "DesertLink asks for 100% operational security on a 20-year revenue floor",
+   "text": "DesertLink owns the Harry Allen to Eldorado 500 kV line and serves no retail load. It adds Section 10A and an Appendix VI process with a $250,000 study deposit and readiness deposits that reach 20% of estimated upgrade construction cost. Its cost recovery agreement sets a 20-year Minimum Transmission Revenue Contribution for each large-load upgrade. Operational security equals 100% of the remaining obligation, and early exit triggers a termination fee for the rest. It also revises its Formula Rate Template. It asked for a January 16, 2027 effective date.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5346",
+   "locator": "PDF pp. 2–8",
+   "docs": [
+    {
+     "slug": "rec-20261116-5346",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "cost",
+    "retail"
+   ]
+  },
+  {
+   "id": "filed-295250acef",
+   "kind": "filed",
+   "who": "Trans Bay Cable",
+   "title": "Trans Bay Cable files the same tiered deposits and full upgrade cost recovery",
+   "text": "Trans Bay Cable owns a 53-mile, 400 MW submarine cable between PG&E’s Pittsburg and Potrero substations and serves no retail load. It uses the same terms as Horizon West. It requires a $5,000 non-refundable application fee and a refundable study deposit of $35,000 plus $1,000 per MW under 80 MW, $150,000 from 80 MW to under 200 MW, and $250,000 above 200 MW. Customers pay 100% of actual network upgrade costs under a Cost Recovery Agreement. It asked for a 30-day comment period and a February 16, 2027 effective date.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5348",
+   "locator": "PDF pp. 5–8, 14–15",
+   "docs": [
+    {
+     "slug": "rec-20261116-5348",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "cost",
+    "retail"
+   ]
+  },
+  {
+   "id": "filed-fdabcc4837",
+   "kind": "filed",
+   "who": "LS Power Grid California",
+   "title": "LS Power Grid California asks for 100% operational security on a 20-year revenue floor",
+   "text": "LS Power Grid California owns two STATCOM projects and serves no retail load. It adds Section 10A and a large-load interconnection process with a $250,000 study deposit and readiness deposits that reach 20% of estimated upgrade construction cost. A new cost recovery agreement sets a 20-year Minimum Transmission Revenue Contribution for each large-load upgrade, with a termination fee for early exit. Operational security equals 100% of the remaining obligation. It proposes no formula rate template changes. It asked for a January 16, 2027 effective date.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5329",
+   "locator": "PDF pp. 2–8",
+   "docs": [
+    {
+     "slug": "rec-20261116-5329",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "cost",
+    "retail"
+   ]
+  },
+  {
+   "id": "filed-35ebc47a3b",
+   "kind": "filed",
+   "who": "LS Power Grid New York",
+   "title": "LS Power Grid New York asks for 100% security on large-load upgrades",
+   "text": "In the NYISO region, LS Power Grid New York seeks revisions to Rate Schedule 10 so it can recover the cost of large-load-driven upgrades. A pro forma cost recovery agreement sets a 20-year minimum revenue contribution, backed by construction security, operational security and a termination fee. NYISO bills and collects the payments. No upgrade is listed as of the effective date, so no rates change at the start. Each upgrade needs its own later section 205 filing. It asked for a January 16, 2027 effective date.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5286",
+   "locator": "PDF pp. 2–6",
+   "docs": [
+    {
+     "slug": "rec-20261116-5286",
+     "group": "nyiso-large-load"
+    }
+   ],
+   "groups": [
+    "nyiso-large-load",
+    "sc-nyiso"
+   ],
+   "date": null,
+   "themes": [
+    "cost"
+   ]
+  },
+  {
+   "id": "filed-3f93dd893c",
+   "kind": "filed",
+   "who": "Southwest Power Pool",
+   "title": "SPP explains how outages affect curtailment of conditional large loads",
+   "text": "In response to FERC’s October 21 deficiency letter, SPP explained its proposal for conditional high impact large loads supported by specific generators. A planned outage submitted at least 14 days ahead reduces what the supporting resources must cover, and a load whose supporting resources are all on such outages is treated like one without designated resources. SPP set no cap on outage length. Compensation for rescheduling an outage applies only in Emergency Conditions, and the outage must be submitted at least 60 days ahead. No party protested the August filing.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261119-5176",
+   "locator": "PDF pp. 2–7",
+   "docs": [
+    {
+     "slug": "rec-20261119-5176",
+     "group": "spp-chills"
+    }
+   ],
+   "groups": [
+    "spp-chills",
+    "sc-spp"
+   ],
+   "date": null,
+   "themes": [
+    "flex"
+   ]
+  },
+  {
+   "id": "filed-bdf4feda71",
+   "kind": "filed",
+   "who": "PJM Interconnection",
+   "title": "PJM moves to withdraw its August co-location compliance filing",
+   "text": "PJM asked FERC to withdraw its August 17, 2026 compliance filing in ER26-1479-002 and end that docket. It said it would file new tariff revisions the same day answering both the co-location compliance order and the large-load show cause order, and would resubmit the August revisions there. PJM said parties can address the same revisions in the new docket. It asked to withdraw nothing else.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5250",
+   "locator": "PDF pp. 1–3",
+   "docs": [
+    {
+     "slug": "rec-20261116-5250",
+     "group": "pjm-colocation"
+    }
+   ],
+   "groups": [
+    "pjm-colocation",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "colo"
+   ]
+  },
+  {
+   "id": "filed-a34e0a629c",
+   "kind": "filed",
+   "who": "PJM Interconnection",
+   "title": "PJM lists its November 16 large-load filings and their dates",
+   "text": "PJM’s notice lists three November 16 filings. ER27-522-000 sets ride-through and other operational requirements for large computational load and an annual transmission service report, effective January 16, 2027. ER27-531-000 sets the Fast Energization Process and new transmission services, with a 60-day comment period and a March 16, 2027 effective date for some parts. The third is the motion to withdraw ER26-1479-002, with answers due December 1, 2026.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261118-5286",
+   "locator": "PDF pp. 1–2",
+   "docs": [
+    {
+     "slug": "rec-20261118-5286",
+     "group": "pjm-colocation"
+    }
+   ],
+   "groups": [
+    "pjm-colocation",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-3b46bff3f5",
+   "kind": "filed",
+   "who": "BlackFlare, Inc.",
+   "title": "BlackFlare backs NERC’s registry petition and asks for worked examples",
+   "text": "BlackFlare supports approval of the computational load owner and operator functions and the 50 MW threshold. It asks FERC to direct NERC to publish a Registration Reference with worked examples for counting connected load, treating onsite generation, and assigning owner and operator roles. It says onsite generation should not be subtracted from connected load. It states it has no commissioned installations and is not registered.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5322",
+   "locator": "PDF pp. 1–9",
+   "docs": [
+    {
+     "slug": "rec-20261120-5322",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load",
+    "pjm-large-load-definition"
+   ],
+   "date": null,
+   "themes": [
+    "colo",
+    "registry",
+    "retail"
+   ]
   }
  ]
 }
