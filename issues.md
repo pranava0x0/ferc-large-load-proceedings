@@ -144,6 +144,24 @@ Format: date · area · description · root cause (code/test/data/source) · sta
 
 ## Fixed
 
+- **2026-11-29 · tooling and UI · review of the code PR 48 merged (root cause: code bug, all six).** Fixed in
+  the review-fixes branch after the merge.
+  - `filing-comments.mjs build` and `build --check` passed with no summaries on disk: an empty roll-up
+    compared equal to an empty file. Build now refuses an empty roll-up and prints `N of M filings
+    summarized` with any missing accessions, on `--check` too. Tested through the CLI.
+  - A summary file not named for its accession validated and would count its filing twice. Now a hard error.
+  - A comment analysis panel whose proceeding was missing from the loaded roll-up showed "did not load" and
+    then never retried, because it was marked done on any successful fetch. It is marked done only when
+    its own proceeding rendered. Checked in the browser with a panel for an id the roll-up does not hold.
+  - The comment-date board returned nothing when it had no rows, which would have removed all four
+    Timeline sub-tabs. It renders an explicit empty state.
+  - The comment analysis summaries are flex rows and had no disclosure marker on any device; the docket
+    list on the date board lost its triangle on touch screens. Both show one now.
+  - The ingest note for a capped filing would read "Pages 1 to 66 of 40" if the source came back shorter
+    than the cap. The note is written only when pages were cut.
+  Not changed: inline page links in the analysis stay at text size (inline links in prose, as elsewhere on
+  the site); the one-letter abbreviation rule in the procedure filter can misread a contrived title.
+
 - **2026-11-10 · Sources and navigation.** News hid the official source chip on two filing stories, and page numbers in Filings did not open the original text. The citation now stays on each story; filing page numbers open the exact archive page. The Comments issue directory pushed the policy map down on phones; the compact picker now stays in sync when an earlier issue response arrives late. The E-7 docket link now appears beside the order. See the [all-tab browser results](uat.md#every-tab-clicks-and-scroll-november-10).
 - **2026-11-10 · Recording text.** The November 9 caption gap is closed for all 15 indexed videos: 14 have English caption files; the Senate hearing has an official transcript. Public caption requests can still be rate-limited on a future run.
 

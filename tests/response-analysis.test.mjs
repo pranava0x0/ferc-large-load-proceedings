@@ -3,6 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
+import { execFileSync } from "node:child_process";
 import { buildCorpus, buildRollup, validateAll } from "../tools/filing-comments.mjs";
 
 const root = new URL("../", import.meta.url), read = (f) => readFileSync(new URL(f, root), "utf8"), json = (f) => JSON.parse(read(f));
@@ -109,6 +110,7 @@ test("the comment roll-up matches its sources, and every quote in it carries a p
   assert.ok(positions >= 100 && quotes >= 200, "the roll-up is nearly empty (" + positions + " positions, " + quotes + " quotes)");
   // A text filed twice is counted once: the duplicate's positions are not in the issues.
   const dups = Object.values(out.rounds).flatMap((r) => r.filings.filter((f) => f.duplicateOf));
+  assert.ok(dups.length >= 1, "the corpus holds a filing lodged twice; none is marked a duplicate");
   for (const d of dups) assert.ok(!Object.values(out.rounds).some((r) => r.issues.some((i) => i.positions.some((p) => p.slug === d.slug))), d.accession + " is a duplicate but still counted");
 });
 
@@ -116,4 +118,15 @@ test("the record marks which proceedings have a comment analysis", () => {
   const out = json("docs/data/comment-analysis.json"), rec = read("docs/js/record-data.js");
   const marked = (rec.match(/"ca":\{/g) || []).length;
   assert.equal(marked, Object.keys(out.rounds).length, "record-data.js is stale: run node tools/build-record-data.mjs after the roll-up");
+});
+
+// The roll-up check must say how many filings it covers. A check that compared an empty roll-up to an
+// empty file used to print "matches" and exit 0.
+test("the roll-up check reports its coverage, and each summary file is named for its filing", () => {
+  const out = execFileSync(process.execPath, ["tools/filing-comments.mjs", "build", "--check"], { encoding: "utf8" });
+  const m = out.match(/^(\d+) of (\d+) filings summarized/m);
+  assert.ok(m && +m[1] > 0 && m[1] === m[2], "build --check did not report full coverage: " + out.trim());
+  const res = validateAll();
+  assert.ok(res.length > 0, "no summaries were validated");
+  for (const r of res) assert.equal(r.file, r.acc + ".json", r.file + " holds " + r.acc);
 });
