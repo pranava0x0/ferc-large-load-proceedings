@@ -1952,5 +1952,645 @@
     "quote": "the inclusion in LARS of pairs of generation and load that do not reduce the need for Network Upgrades (e.g., those not electrically proximate) risks crowding out those pairs that do create greater efficiencies",
     "quote_page": 7,
     "target": "LARS"
+  },
+  {
+    "slugs": [
+      "answer-er27-25-miso"
+    ],
+    "theme": "Generator access",
+    "title": "Clean power trade groups say LARS is a generator interconnection process and must meet open access",
+    "speaker": "American Clean Power Association and Southern Renewable Energy Association",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Answering MISO’s November 9 answer, the two trade groups said LARS awards interconnection service, so calling it load-driven does not excuse it from open access rules. They named three gates a generator must pass: a contract with the load before applying, the transmission owner’s agreement to the point of interconnection, and an application only the load-serving entity can file. They again asked FERC to reject LARS.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5183",
+    "locator": "PDF pp. 3–7, 13",
+    "stance": "asks FERC to reject",
+    "quote": "LARS conditions access on the consent of entities that have the incentive to favor their own or affiliated generation",
+    "quote_page": 7,
+    "target": "LARS"
+  },
+  {
+    "slugs": [
+      "answer-er27-25-miso"
+    ],
+    "theme": "Customer costs",
+    "title": "Advocates file expert testimony that LARS moves generator costs to load",
+    "speaker": "Clean Energy Advocates",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The advocates and two Michigan community groups replied to MISO’s answer with testimony from Houtan Moaveni of Grid Strategies. He said an upgrade needed by both the load and its paired generator is charged as a load project even where the generator would pay a share under current rules. The reply also noted that LARS asks to take effect December 2, 2026, about ten weeks before the February 14, 2027 date MISO requested for the cost-recovery agreements. They asked FERC to reject LARS or issue a deficiency letter.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-5114",
+    "locator": "PDF pp. 1–4, 18–19; testimony pp. 26–31",
+    "stance": "asks FERC to reject",
+    "quote": "The Commission is being asked to approve LARS while the terms said to protect other customers remain proposed",
+    "quote_page": 19,
+    "target": "LARS"
+  },
+  {
+    "slugs": [
+      "rec-20261118-5238",
+      "rec-20261119-5278",
+      "rec-20261124-5183"
+    ],
+    "theme": "Generator access",
+    "title": "MISO says LARS serves pairs already matched and is not a matchmaking process",
+    "speaker": "Midcontinent Independent System Operator",
+    "kind": "party",
+    "relation": "direct",
+    "text": "In a second answer, MISO said LARS studies a load and a generator that have already contracted with each other, so the transmission customer files the application and the point of interconnection is fixed beforehand. It said the transmission owner is obliged to agree on a point before the application and gains no new power to move it. MISO added that LARS has no cap on entries, so it needs no reserved places for independent producers, and that it need not wait for the cost-recovery agreements.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-5212",
+    "locator": "PDF pp. 4–9"
+  },
+  {
+    "slugs": [
+      "filing-er27-527-miso-grits"
+    ],
+    "theme": "Review timetable",
+    "title": "Power suppliers back MISO’s request for comments by January 15",
+    "speaker": "Electric Power Supply Association",
+    "kind": "party",
+    "relation": "direct",
+    "text": "EPSA supported MISO’s motion to move the comment date on its own flexible service filing from December 7, 2026 to January 15, 2027, and asked FERC to rule by November 30. It said the extra time would produce a fuller record and still fit the 120-day effective date MISO requested.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5245",
+    "locator": "PDF pp. 1–2",
+    "stance": "procedural",
+    "quote": "EPSA respectfully requests that the Commission grant MISO’s motion to extend the comment period in this proceeding so that comments would be due on January 15, 2027",
+    "quote_page": 2,
+    "target": "MISO’s motion for more time"
+  },
+  {
+    "slugs": [
+      "rec-20261119-5243"
+    ],
+    "theme": "Review timetable",
+    "title": "A flexible-load developer asks for more time on SPP’s price-adaptive service",
+    "speaker": "Antora Energy",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Antora, which builds thermal storage that charges on low-cost power, supported the Clean Energy Advocates’ motion to move comments on Price Adaptive Load Service from December 10, 2026 to January 15, 2027. Failing that, it asked for at least December 17. It said the 21-day period spans Thanksgiving and overlaps comment periods in other regions, and that more time need not delay FERC action by February 17, 2027.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-5179",
+    "locator": "PDF pp. 1–3",
+    "stance": "procedural",
+    "quote": "the extension should not impact the Commission’s ability to act by SPP’s requested February 17, 2027",
+    "quote_page": 3,
+    "target": "the motion to extend comments on SPP’s Price Adaptive Load Service"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5343"
+    ],
+    "theme": "Who pays",
+    "title": "A consultant asks FERC to trace who pays when a California project shrinks",
+    "speaker": "Svolgere Group",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Svolgere Group supported CAISO’s plan for earlier, curtailable connections in principle. It asked FERC to review CAISO’s service rules together with the security terms in the three utilities’ separate filings, and to state what a customer owes after cancelling or reducing a project. It also asked for aggregate reporting on waits for interim service and on how often those customers are curtailed.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261123-5061",
+    "locator": "PDF pp. 1–2",
+    "stance": "supports with changes",
+    "quote": "The Commission should condition approval on an explanation of cost responsibility and proportionate reporting on performance",
+    "quote_page": 2,
+    "target": "CAISO’s large-load tariff amendment"
+  },
+  {
+    "slugs": [
+      "compliance-er26-1479-pjm"
+    ],
+    "theme": "Co-location",
+    "title": "Constellation opposes PJM withdrawing its interim co-location terms",
+    "speaker": "Constellation Energy Generation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJM moved on November 16 to withdraw its August compliance filing in favor of the new large-load filing. Constellation opposed. It argued the withdrawal rule covers only voluntary rate filings FERC has not acted on, and that the August terms should stay on file until FERC rules on the new proposal, for which PJM requested a March 16, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5244",
+    "locator": "PDF pp. 1–4",
+    "stance": "opposes",
+    "quote": "Denying PJM’s motion to withdraw avoids that risk by preserving the fully briefed Interim NITS terms as a backstop",
+    "quote_page": 3,
+    "target": "PJM’s motion to withdraw"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5210"
+    ],
+    "theme": "Credit support",
+    "title": "SCE asks for a 15-year minimum payment backed by five years of security",
+    "speaker": "Southern California Edison",
+    "kind": "party",
+    "relation": "direct",
+    "text": "SCE filed its own interconnection procedures for loads of 50 MW or more and a 15-year Transmission Service Request Agreement. A customer posts security equal to the estimated cost of the network upgrades it triggers and owes a Minimum Annual Revenue Obligation: its scheduled megawatts times the hours in the year, times 80% and 75%, times the Regional Access Charge. It also posts security equal to five years of that obligation at full capacity. Leaving after service begins triggers an exit fee equal to all remaining security. An application needs a $250,000 study deposit and a readiness deposit of twice that. SCE asked for a February 16, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5210",
+    "locator": "PDF pp. 13–15, 22–24, 34",
+    "quote": "The customer must also post security for the MARO equal to five years of the MARO at full capacity.",
+    "quote_page": 24
+  },
+  {
+    "slugs": [
+      "rec-20261116-5257"
+    ],
+    "theme": "Credit support",
+    "title": "PG&E pairs upfront payment for upgrades with refunds over fifteen years",
+    "speaker": "Pacific Gas and Electric",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PG&E proposed that a large load pay upfront for its interconnection network upgrades and earn the money back over fifteen years, at 75% of the transmission revenue its usage produces. Ending service early stops the refunds, and the unrefunded balance serves as an exit fee. For upgrades CAISO identifies as reliability needs, a Cost Assurance Agreement sets a Minimum Annual Revenue Obligation using the same formula as SCE, secured by five times the annual amount. Applicants pay a $25,000 fee and a $500,000 study deposit plus $1,000 per MW of security, and requests that affect one another are studied in clusters. PG&E asked for a February 16, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5257",
+    "locator": "PDF pp. 13–18, 25–34",
+    "quote": "The Financial Security requirement shall equal five (5) years times the Minimum Annual Revenue Obligation calculated using the formula discussed above.",
+    "quote_page": 33
+  },
+  {
+    "slugs": [
+      "rec-20261116-5311"
+    ],
+    "theme": "Credit support",
+    "title": "SDG&E sizes security to the lifetime cost of the upgrades",
+    "speaker": "San Diego Gas & Electric",
+    "kind": "party",
+    "relation": "direct",
+    "text": "SDG&E took a different route from SCE and PG&E. The customer funds its direct facilities in advance and posts security equal, in present value, to the forecast lifetime revenue requirement of the network upgrades built for it. Minimum annual transmission revenues are set in advance, either rising with inflation or levelized, and any shortfall is drawn from the security and credited to other customers’ rates. If the load never starts or stops operating, SDG&E draws all that remains. Applicants pay a $50,000 fee and study deposits of $100,000 to $200,000 per study. SDG&E asked for a February 16, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5311",
+    "locator": "PDF pp. 6–7, 13–16, 24",
+    "quote": "SDG&E will draw all remaining security (effectively, an “exit fee”)",
+    "quote_page": 14
+  },
+  {
+    "slugs": [
+      "rec-20261116-5335"
+    ],
+    "theme": "Who pays",
+    "title": "New York’s transmission owners would recover each upgrade from the load within 15 years",
+    "speaker": "New York Transmission Owners",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The New York Transmission Owners filed a default Cost Recovery Agreement, a formula rate and a security agreement for large loads. The owner builds the network upgrade and the load repays it through a monthly carrying charge over 15 years, a shorter period than the equipment’s service life. A letter of credit under the security agreement covers default, abandonment and the residual charge owed on early termination. Facilities study deposits start at $300,000 for projects of 50 MW to 199 MW. The owners asked for a February 1, 2027 effective date and said the first study cluster under NYISO’s new rules will not finish facilities studies until the third quarter of 2028.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5335",
+    "locator": "PDF pp. 16–20, 31, 34",
+    "quote": "The Large Load, however, pays the full cost within the 15-year term rather than over the decades the equipment will be in service.",
+    "quote_page": 17
+  },
+  {
+    "slugs": [
+      "rec-20261021-5204"
+    ],
+    "theme": "Reliability standards",
+    "title": "NERC asks to register data center owners and operators for the first time",
+    "speaker": "North American Electric Reliability Corporation",
+    "kind": "party",
+    "relation": "related",
+    "text": "NERC asked FERC to approve two new registered functions, Computational Load Owner and Computational Load Operator, covering sites with 50 MW or more of connected load supplied at 100 kV or above. It said the thresholds take in about 86% of the computational load projected by the end of 2027. Registered entities would have to follow mandatory reliability standards filed separately. NERC cited a 2024 event in which about 1,500 MW of load dropped off after a line fault and a July 2026 event of nearly 3,900 MW, and asked for expedited action.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261021-5204",
+    "locator": "PDF pp. 5–9, 19–20",
+    "quote": "NERC is proposing for the first time to regulate certain large customers based on their impact on the reliable operation of the BPS.",
+    "quote_page": 7
+  },
+  {
+    "slugs": [
+      "rec-20261117-5143"
+    ],
+    "theme": "Reliability standards",
+    "title": "NERC files five standards for computational load and asks for quick approval",
+    "speaker": "North American Electric Reliability Corporation",
+    "kind": "party",
+    "relation": "related",
+    "text": "NERC filed three new standards (CLO-001-1, CLO-002-1 and CLO-003-1) and revisions to two facility interconnection standards. They cover interconnection requirements and studies, operating data and communications, protection coordination and high-resolution disturbance monitoring at sites of 50 MW or more connected at 100 kV or above. The standards would take effect on the first day of the first calendar quarter after FERC approves them, with compliance phased in. Ride-through performance is left to a separate drafting project. FERC’s notice set comments for December 17, 2026.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261117-5143",
+    "locator": "PDF pp. 6–9, 19, 28–29, 59–61",
+    "quote": "Preliminary analysis of the event estimates the magnitude of load reduction at approximately 3,900 MW.",
+    "quote_page": 19
+  },
+  {
+    "slugs": [
+      "rec-20261021-5204",
+      "rec-20261120-5332"
+    ],
+    "theme": "Reliability standards",
+    "title": "PJM backs registration and asks that NERC’s registry talk to the regional ones",
+    "speaker": "PJM Interconnection",
+    "kind": "party",
+    "relation": "related",
+    "text": "PJM supported the petition. It asked FERC to encourage information sharing among NERC, the regional entities and transmission providers, so that NERC’s compliance registry and the planning registries being built by grid operators and states do not diverge. It noted that NERC can register a computational load only once it is in commercial operation, which leaves forecasting of loads not yet built to those other registries.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5332",
+    "locator": "PDF pp. 1–3",
+    "stance": "supports",
+    "quote": "PJM supports NERC’s filed petition to establish a registration system for new computational loads.",
+    "quote_page": 1,
+    "target": "NERC’s registration criteria"
+  },
+  {
+    "slugs": [
+      "rec-20261021-5204",
+      "rec-20261120-5390"
+    ],
+    "theme": "Reliability standards",
+    "title": "Public power groups support registration and ask FERC to leave wider questions open",
+    "speaker": "American Public Power Association, Large Public Power Council and Transmission Access Policy Study Group",
+    "kind": "party",
+    "relation": "related",
+    "text": "The three public power groups supported approval of the two new registered functions, saying large computational loads can affect bulk power system reliability and are users of that system under section 215. They asked FERC to approve the criteria without deciding broader questions about the scope of the bulk power system and who counts as its user.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5390",
+    "locator": "PDF pp. 3–4",
+    "stance": "supports",
+    "quote": "We support approval of NERC’s proposed registration criteria for Computational Load Owner and Computational Load Operator.",
+    "quote_page": 3,
+    "target": "NERC’s registration criteria"
+  },
+  {
+    "slugs": [
+      "rec-20261021-5204",
+      "rec-20261120-5383"
+    ],
+    "theme": "Registry scope",
+    "title": "Data Center Coalition says NERC cannot register retail customers under section 215",
+    "speaker": "Data Center Coalition",
+    "kind": "party",
+    "relation": "related",
+    "text": "The coalition argued that a customer does not become a user of the bulk power system by consuming power at retail, and that an impact-based test would reach almost any large load. It asked FERC to find the criteria beyond section 215 and send them back to NERC. It also said the owner and operator definitions do not give clear notice of who must register, and asked that connected load be counted only once placed in service.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5383",
+    "locator": "PDF pp. 6–15, 18, 25",
+    "stance": "asks FERC to reject",
+    "quote": "the Commission should find that NERC’s proposed registration criteria exceed the bounds of FPA Section 215 and remand them to NERC",
+    "quote_page": 15,
+    "target": "NERC’s registration criteria"
+  },
+  {
+    "slugs": [
+      "rec-20261021-5204",
+      "rec-20261120-5367"
+    ],
+    "theme": "Registry scope",
+    "title": "A customer alliance asks FERC to slow down before registering end-use customers",
+    "speaker": "Electricity Customer Alliance",
+    "kind": "party",
+    "relation": "related",
+    "text": "The alliance did not dispute the coordination gaps NERC found. It asked FERC to deny expedited treatment and examine further whether section 215 reaches end-use customers, noting the statute speaks of users in one place and end users in another. It also asked how regional entities would treat a site served through a utility’s intermediate facilities.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5367",
+    "locator": "PDF pp. 1, 4–8, 12–13",
+    "stance": "opposes in part",
+    "quote": "ECA urges the Commission to reject the request for expedited consideration and conduct a further examination of creating new categories of registered entities consisting, for the first time, of end-use customers.",
+    "quote_page": 8,
+    "target": "NERC’s registration criteria"
+  },
+  {
+    "slugs": [
+      "rec-20261021-5204",
+      "rec-20261120-5382"
+    ],
+    "theme": "Registry scope",
+    "title": "QTS supports registration and asks for three changes to the definitions",
+    "speaker": "QTS Data Centers",
+    "kind": "party",
+    "relation": "related",
+    "text": "QTS, a data center developer, supported bringing computational load under reliability oversight. It asked FERC to approve the criteria and direct a compliance filing that settles how far a single site extends and how load is added up across points of connection, who the operator is, and that the owner is the entity owning the site’s electrical infrastructure.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5382",
+    "locator": "PDF pp. 4–11",
+    "stance": "supports with changes",
+    "quote": "QTS supports registration of Computational Load Owners and Computational Load Operators",
+    "quote_page": 4,
+    "target": "NERC’s registration criteria"
+  },
+  {
+    "slugs": [
+      "rec-20261021-5204",
+      "rec-20261120-5213-2"
+    ],
+    "theme": "Registry scope",
+    "title": "EdgeConneX asks FERC to reject criteria it calls vague",
+    "speaker": "EdgeConneX",
+    "kind": "party",
+    "relation": "related",
+    "text": "EdgeConneX, a data center company, said the proposed rules could put obligations on entities that do not control the relevant functions or information while leaving out the entities that do. It asked FERC to reject the revisions as unclear.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5213",
+    "locator": "PDF pp. 2–3, 8–9",
+    "stance": "asks FERC to reject",
+    "quote": "they fail to create a certain and predictable regulatory regime",
+    "quote_page": 3,
+    "quote_slug": "rec-20261120-5213-2",
+    "target": "NERC’s registration criteria"
+  },
+  {
+    "slugs": [
+      "rec-20261021-5204",
+      "rec-20261120-5356"
+    ],
+    "theme": "Registry scope",
+    "title": "Industrial customers back the criteria as long as factories stay out",
+    "speaker": "Electricity Consumers Resource Council",
+    "kind": "party",
+    "relation": "related",
+    "text": "ELCON, which represents large industrial power users, generally supported the petition and commended NERC for finding that industrial and manufacturing loads do not show the same operating risks. It asked FERC to keep a clear line between sites whose main output is computation and industrial sites with incidental computing, and voiced wider concern about regulating end-use customers.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5356",
+    "locator": "PDF pp. 1–3",
+    "stance": "supports with changes",
+    "quote": "industrial and manufacturing loads do not exhibit these operational risks",
+    "quote_page": 2,
+    "target": "NERC’s registration criteria"
+  },
+  {
+    "slugs": [
+      "rec-20261113-5103"
+    ],
+    "theme": "Federal and state authority",
+    "title": "A Nevada cooperative asks to be dropped from California’s show cause order",
+    "speaker": "Valley Electric Association",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Valley Electric, a rural cooperative in Pahrump, Nevada that is a participating transmission owner in CAISO, asked FERC to rescind the order as to it. It relied on the order’s own footnote offering that to any non-public utility that asks, and on the exemption for cooperatives selling under 4 million megawatt hours a year. It asked for more time to respond if FERC had not ruled by November 16.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261113-5103",
+    "locator": "PDF pp. 1–6",
+    "stance": "procedural",
+    "quote": "VEA is a non-public utility under Section 201(f) of the Federal Power Act and asks the Commission to rescind its June 18, 2026 show cause order as to VEA",
+    "quote_page": 1,
+    "target": "the E-10 show cause order"
+  },
+  {
+    "slugs": [
+      "rec-20261123-5262"
+    ],
+    "theme": "Co-location",
+    "title": "MISO tells FERC its zero-injection agreement answers part of the show cause order",
+    "speaker": "Midcontinent Independent System Operator",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Answering FERC’s October 9 deficiency letter, MISO said its Zero Injection Generator Interconnection Agreement, for generators that serve load on site without injecting power to the grid, responds to several concerns in the show cause order and fits with its November 16 filings. It clarified cross-references, said it will post study results on its Extranet as it does for other queue projects, and filed corrected tariff sheets.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261123-5262",
+    "locator": "PDF pp. 1–5",
+    "quote": "The proposal responds to several concerns articulated in the Show Cause Order",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "rec-20261124-5256"
+    ],
+    "theme": "Who pays",
+    "title": "A Wyoming utility files Microsoft’s data center agreements at FERC out of caution",
+    "speaker": "Cheyenne Light, Fuel and Power",
+    "kind": "party",
+    "relation": "related",
+    "text": "Cheyenne Light filed three retail facility expansion agreements under which Microsoft pays for new delivery facilities for three data center campuses through contributions in aid of construction. The utility said the agreements satisfy Wyoming law barring large-load costs from being shifted to other retail customers, and that it was filing them in case FERC has authority over them, citing the cost recovery findings in the PJM show cause order. It asked for a December 24, 2026 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5256",
+    "locator": "PDF pp. 1–2",
+    "quote": "Cheyenne Light is filing these Agreements out of an abundance of caution in light of the Commission’s more recent statements related to cost recovery agreements for transmission costs caused by large load customers.",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "rec-20261116-5105"
+    ],
+    "theme": "Transmission ownership",
+    "title": "Citizens Sunrise points large-load requests to SDG&E’s tariff",
+    "speaker": "Citizens Sunrise Transmission",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Citizens Sunrise holds a 30-year leasehold in about 50% of one segment of the Sunrise Powerlink, bought in 2012 for about $86 million. SDG&E owns and operates the line, and Citizens Sunrise has no end-use customers. It proposes tariff revisions saying that study, planning, interconnection and expansion requests for its interest are governed by SDG&E’s TO Tariff. It adds no application fee, study process or security of its own. It asked for a January 15, 2027 effective date and promised a compliance filing if CAISO or SDG&E changes affect its text.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5105",
+    "locator": "PDF pp. 2–5",
+    "quote": "Citizens Sunrise has a limited, leasehold interest in only a portion of the overall Sunrise Project transmission line.",
+    "quote_page": 3
+  },
+  {
+    "slugs": [
+      "rec-20261116-5109"
+    ],
+    "theme": "Transmission ownership",
+    "title": "Citizens Sycamore-Penasquitos points large-load requests to SDG&E’s tariff",
+    "speaker": "Citizens Sycamore-Penasquitos Transmission",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Citizens Sycamore holds a 30-year leasehold in about 12.92% of the underground segment of the Sycamore-Penasquitos line, bought in 2019 for about $27 million. SDG&E owns and operates the line, and Citizens Sycamore has no end-use customers. It proposes revisions to Sections 8, 9 and 10 and to its definitions so that SDG&E’s TO Tariff governs interconnection, study and expansion requests. It adds no fees or security of its own. It asked for a January 15, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5109",
+    "locator": "PDF pp. 2–5",
+    "quote": "Citizens Sycamore has a limited, less than 13% leasehold interest in a single segment of the overall Sycamore Project transmission line.",
+    "quote_page": 3
+  },
+  {
+    "slugs": [
+      "rec-20261116-5110"
+    ],
+    "theme": "Transmission ownership",
+    "title": "Citizens S-Line points large-load requests to IID’s policies and tariff",
+    "speaker": "Citizens S-Line Transmission",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Citizens S-Line holds a 40-year leasehold in the added transfer capability from the S-Line Upgrade, bought in 2024 for about $40 million. IID owns and operates the line, which sits in IID’s balancing authority area, and Citizens S-Line has no end-use customers. It expands Sections 3, 8, 9 and 10 to match the other two Citizens Energy tariffs and adds Section 16.12, so IID’s policies and Open Access Transmission Tariff govern interconnection and study. It asked for a January 15, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5110",
+    "locator": "PDF pp. 2–5",
+    "quote": "Citizens S-Line has a limited leasehold interest in an Entitlement to incremental transfer capacity associated with a single upgrade project on the S-Line.",
+    "quote_page": 3
+  },
+  {
+    "slugs": [
+      "rec-20261116-5249"
+    ],
+    "theme": "Study design",
+    "title": "DCR Transmission files a 50 MW large-load process for its single Ten West line",
+    "speaker": "DCR Transmission",
+    "kind": "party",
+    "relation": "direct",
+    "text": "DCR Transmission owns the 125-mile, 500 kV Ten West Link between Arizona and Southern California. It adopts CAISO’s 50 MW large-load definition and adds a new Appendix IV with a rolling application process and a pro forma Large Load Interconnection Agreement. Each of the application and the Facilities Study carries a $200,000 non-refundable fee. Security for network upgrades is the lesser of 15% of assigned cost, $20,000 per MW, or $7.5 million, and no less than $500,000. Its steps average about 85 days. It offers interim flexible service but no new transmission services, and it reimburses upgrades above $10 million with a five-year claw back. It asked for a February 15, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5249",
+    "locator": "PDF pp. 7–9, 11, 18–20, 158",
+    "quote": "DCRT will not be administrating transmission service to Large Load Interconnection Customers. The CAISO will be providing that service.",
+    "quote_page": 7
+  },
+  {
+    "slugs": [
+      "rec-20261116-5399"
+    ],
+    "theme": "Transmission ownership",
+    "title": "Startrans says it holds minority stakes and needs no tariff changes",
+    "speaker": "Startrans IO",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Startrans holds minority interests of 2.15% to 6.25% in the Mead-Phoenix and Mead-Adelanto lines. Other owners administer service on both lines under operating agreements, so Startrans only relays interconnection and expansion requests to them. It says it cannot set large-load application, study, cost recovery or co-location rules on its own, and that its TO Tariff remains just and reasonable. It filed no revisions and will stay a party to the proceeding.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5399",
+    "locator": "PDF pp. 1–3",
+    "quote": "Startrans does not have the legal authority to compel expansion and interconnection.",
+    "quote_page": 3
+  },
+  {
+    "slugs": [
+      "rec-20261116-5274"
+    ],
+    "theme": "Transmission ownership",
+    "title": "SunZia says CAISO’s tariff governs and it serves no load",
+    "speaker": "SunZia Transmission",
+    "kind": "party",
+    "relation": "direct",
+    "text": "SunZia owns a 552-mile, 3,021 MW HVDC line whose full capacity is committed to two wind-company subscribers under 30-year firm service. It serves no load, so its tariff is silent on load interconnection. It amends Section 8 to say the CAISO Tariff controls interconnection of generating units, storage co-located with large load, and co-located generation with large loads. It supports applying the new procedures to electrically proximate loads. It asked for an effective date 60 days after FERC’s order and reserved the right to amend after reading other owners’ filings.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5274",
+    "locator": "PDF pp. 2, 5–6",
+    "quote": "SunZia Transmission does not directly serve load and, accordingly, there are no provisions in its TO Tariff that address the interconnection of the load to the SunZia Transmission System.",
+    "quote_page": 5
+  },
+  {
+    "slugs": [
+      "rec-20261116-5312"
+    ],
+    "theme": "Study design",
+    "title": "Viridon Path 15 files a serial study process and defers cost terms",
+    "speaker": "Viridon Path 15",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Viridon Path 15 owns only a transmission service rights interest in the Path 15 Upgrade, which WAPA owns. It adopts CAISO’s 50 MW large-load definition and adds Section 10a with a serial study process completed in 60 to 90 days. It requires applicants to disclose other requests for the same large load or its affiliates, and it requires PTOs to coordinate and share system impact studies. It proposes no agreement form or cost recovery terms of its own and will comment on other owners’ forms. It has no pending large-load requests and asked for a February 16, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5312",
+    "locator": "PDF pp. 2–10, 14",
+    "quote": "the TO Tariff Revisions do not include a separate pro forma Large Load Interconnection Agreement or cost recovery mechanisms.",
+    "quote_page": 14
+  },
+  {
+    "slugs": [
+      "rec-20261116-5337"
+    ],
+    "theme": "Credit support",
+    "title": "Horizon West sets small fees, tiered deposits and full upgrade cost recovery",
+    "speaker": "Horizon West Transmission",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Horizon West is a non-load-serving PTO with no retail customers. It adopts the 50 MW definition and requires a $5,000 non-refundable application fee. It adds a refundable study deposit of $35,000 plus $1,000 per MW under 80 MW, $150,000 from 80 MW to under 200 MW, and $250,000 above 200 MW. A new Cost Recovery Agreement makes the customer pay 100% of actual network upgrade costs, backed by financial security that falls as it pays. It asked for a 30-day comment period, a February 16, 2027 effective date, and an end to the show cause proceeding as to Horizon West.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5337",
+    "locator": "PDF pp. 5–8, 14–15",
+    "quote": "The Cost Recovery Agreement requires the Eligible Customer to pay 100% of the actual costs of the Large Load Network Upgrades through the Total Required Revenue Commitment.",
+    "quote_page": 14
+  },
+  {
+    "slugs": [
+      "rec-20261116-5345"
+    ],
+    "theme": "Credit support",
+    "title": "GridLiance West files the same tiered deposits and full upgrade cost recovery",
+    "speaker": "GridLiance West",
+    "kind": "party",
+    "relation": "direct",
+    "text": "GridLiance West owns about 165 miles of 230 kV line in southern Nevada and serves no retail load. Its filing follows the same terms as Horizon West’s. It requires a $5,000 non-refundable application fee and a refundable study deposit of $35,000 plus $1,000 per MW under 80 MW, $150,000 from 80 MW to under 200 MW, and $250,000 above 200 MW. A Cost Recovery Agreement makes the customer pay 100 percent of actual network upgrade costs, with security that falls as it pays. It asked for a 30-day comment period and a February 16, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5345",
+    "locator": "PDF pp. 5–8, 14–15",
+    "quote": "The Cost Recovery Agreement requires the Eligible Customer to pay 100 percent of the actual costs of the Large Load Network Upgrades through the Total Required Revenue Commitment.",
+    "quote_page": 14
+  },
+  {
+    "slugs": [
+      "rec-20261116-5346"
+    ],
+    "theme": "Credit support",
+    "title": "DesertLink asks for 100% operational security on a 20-year revenue floor",
+    "speaker": "DesertLink",
+    "kind": "party",
+    "relation": "direct",
+    "text": "DesertLink owns the Harry Allen to Eldorado 500 kV line and serves no retail load. It adds Section 10A and an Appendix VI process with a $250,000 study deposit and readiness deposits that reach 20% of estimated upgrade construction cost. Its cost recovery agreement sets a 20-year Minimum Transmission Revenue Contribution for each large-load upgrade. Operational security equals 100% of the remaining obligation, reduced dollar for dollar by security the load already posts under its retail agreement, and early exit triggers a termination fee for the rest. It also revises its Formula Rate Template. It asked for a January 16, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5346",
+    "locator": "PDF pp. 2–8",
+    "quote": "The Termination Fee is an accelerated contractual termination charge, not a penalty.",
+    "quote_page": 7
+  },
+  {
+    "slugs": [
+      "rec-20261116-5348"
+    ],
+    "theme": "Credit support",
+    "title": "Trans Bay Cable files the same tiered deposits and full upgrade cost recovery",
+    "speaker": "Trans Bay Cable",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Trans Bay Cable owns a 53-mile, 400 MW submarine cable between PG&E’s Pittsburg and Potrero substations and serves no retail load. It uses the same terms as Horizon West. It requires a $5,000 non-refundable application fee and a refundable study deposit of $35,000 plus $1,000 per MW under 80 MW, $150,000 from 80 MW to under 200 MW, and $250,000 above 200 MW. Customers pay 100% of actual network upgrade costs under a Cost Recovery Agreement. It asked for a 30-day comment period and a February 16, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5348",
+    "locator": "PDF pp. 5–8, 14–15",
+    "quote": "The Cost Recovery Agreement requires the Eligible Customer to pay 100% of the actual costs of the Large Load Network Upgrades through the Total Required Revenue Commitment.",
+    "quote_page": 14
+  },
+  {
+    "slugs": [
+      "rec-20261116-5329"
+    ],
+    "theme": "Credit support",
+    "title": "LS Power Grid California asks for 100% operational security on a 20-year revenue floor",
+    "speaker": "LS Power Grid California",
+    "kind": "party",
+    "relation": "direct",
+    "text": "LS Power Grid California owns two STATCOM projects and serves no retail load. It adds Section 10A and a large-load interconnection process with a $250,000 study deposit and readiness deposits that reach 20% of estimated upgrade construction cost. A new cost recovery agreement sets a 20-year Minimum Transmission Revenue Contribution for each large-load upgrade, with a termination fee for early exit. Operational security equals 100% of the remaining obligation, reduced dollar for dollar by security the load already posts under its retail agreement. It proposes no formula rate template changes. It asked for a January 16, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5329",
+    "locator": "PDF pp. 2–8",
+    "quote": "Operational Security must be delivered no later than thirty Calendar Days before the earliest expected in-service date and equals one hundred percent (100%) of the nominal Remaining Cumulative Revenue Responsibility.",
+    "quote_page": 7
+  },
+  {
+    "slugs": [
+      "rec-20261116-5286"
+    ],
+    "theme": "Credit support",
+    "title": "LS Power Grid New York asks for 20 years of revenue on large-load upgrades, backed by security",
+    "speaker": "LS Power Grid New York",
+    "kind": "party",
+    "relation": "direct",
+    "text": "In the NYISO region, LS Power Grid New York seeks revisions to Rate Schedule 10 so it can recover the cost of large-load-driven upgrades. A pro forma cost recovery agreement sets a 20-year minimum revenue contribution, backed by construction security, operational security and a termination fee. Security the load already posts under its retail agreement counts toward the operational security. NYISO bills and collects the payments. No upgrade is listed as of the effective date, so no rates change at the start. Each upgrade needs its own later section 205 filing. It asked for a January 16, 2027 effective date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5286",
+    "locator": "PDF pp. 2–6",
+    "quote": "The CRA requires Operational Security equal to one hundred percent (100%) of the nominal Remaining Cumulative Revenue Responsibility.",
+    "quote_page": 6
+  },
+  {
+    "slugs": [
+      "rec-20261119-5176"
+    ],
+    "theme": "Curtailment",
+    "title": "SPP explains how outages affect curtailment of conditional large loads",
+    "speaker": "Southwest Power Pool",
+    "kind": "party",
+    "relation": "direct",
+    "text": "In response to FERC’s October 21 deficiency letter, SPP explained its proposal for conditional high impact large loads supported by specific generators. A planned outage submitted at least 14 days ahead reduces what the supporting resources must cover, and a load whose supporting resources are all on such outages is treated like one without designated resources. SPP set no cap on outage length. Compensation for rescheduling an outage applies only in Emergency Conditions, and the outage must be submitted at least 60 days ahead. No party protested the August filing.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261119-5176",
+    "locator": "PDF pp. 2–7",
+    "quote": "A supporting Resource for an Option 2 CHILL is only eligible for compensation if it rescheduled its approved Scheduled Resource Outage in Emergency Conditions.",
+    "quote_page": 6
+  },
+  {
+    "slugs": [
+      "rec-20261116-5250"
+    ],
+    "theme": "Co-location",
+    "title": "PJM moves to withdraw its August co-location compliance filing",
+    "speaker": "PJM Interconnection",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJM asked FERC to withdraw its August 17, 2026 compliance filing in ER26-1479-002 and end that docket. It said it would file new tariff revisions the same day answering both the co-location compliance order and the large-load show cause order, and would resubmit the August revisions there. PJM said parties can address the same revisions in the new docket. It asked to withdraw nothing else.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5250",
+    "locator": "PDF pp. 1–3",
+    "stance": "procedural",
+    "quote": "No party will be harmed by this withdrawal and termination because parties will have the opportunity to address the same proposed Tariff revisions",
+    "quote_page": 2,
+    "target": "its August 17 compliance filing"
+  },
+  {
+    "slugs": [
+      "rec-20261118-5286"
+    ],
+    "theme": "Filing deadlines",
+    "title": "PJM lists its November 16 large-load filings and their dates",
+    "speaker": "PJM Interconnection",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJM’s notice lists three November 16 filings. ER27-522-000 sets ride-through and other operational requirements for large computational load and an annual transmission service report, effective January 16, 2027. ER27-531-000 sets the Fast Energization Process and new transmission services, with a 60-day comment period and a March 16, 2027 effective date for some parts. The third is the motion to withdraw ER26-1479-002, with answers due December 1, 2026.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261118-5286",
+    "locator": "PDF pp. 1–2",
+    "quote": "the new and revised tariff records submitted in Docket Nos. ER27-522-000 and ER27-531-000 are responsive to and consistent with the preliminary findings made by the Commission",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "rec-20261120-5322"
+    ],
+    "theme": "Registry scope",
+    "title": "BlackFlare backs NERC’s registry petition and asks for worked examples",
+    "speaker": "BlackFlare, Inc.",
+    "kind": "party",
+    "relation": "related",
+    "text": "BlackFlare supports approval of the computational load owner and operator functions and the 50 MW threshold. It asks FERC to direct NERC to publish a Registration Reference with worked examples for counting connected load, treating onsite generation, and assigning owner and operator roles. It says onsite generation should not be subtracted from connected load. It states it has no commissioned installations and is not registered.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5322",
+    "locator": "PDF pp. 1–9",
+    "stance": "supports",
+    "quote": "BlackFlare, Inc. supports approval of NERC’s proposed Computational Load Owner (CLO) and Computational Load Operator (CLOP) functions and the registration framework",
+    "quote_page": 1,
+    "target": "NERC’s registry petition"
   }
 ]

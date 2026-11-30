@@ -1,0 +1,114 @@
+{
+  "accession": "20261120-5390",
+  "filer": "APPA, LPPC and TAPS",
+  "org_type": "trade_assoc",
+  "target": "NERC's petition to register computational load entities",
+  "overall_summary": "The public power groups support the registration criteria and say registered owners and operators are users of the bulk-power system under section 215. They ask FERC to state that approval does not decide the wider scope of the bulk-power system or who else counts as a user.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "We support approval of NERC's proposed registration criteria for Computational Load Owner and Computational Load Operator.",
+      "concern": "Supports the registration criteria.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "Registering the entities that own and operate these loads is an essential step toward subjecting them to enforceable reliability standards that address those risks.",
+      "concern": "Registration is the step toward enforceable standards.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "NERC's proposed criteria appropriately focus registration on computational loads that pose material reliability risks.",
+      "concern": "The 50 MW and 100 kV criteria target material risk.",
+      "bins": [
+        "topic:registration-threshold"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "Those entities are properly registered pursuant to Federal Power Act section 215's authority over “users…of the bulk-power system.”",
+      "concern": "Registered loads are users of the bulk-power system under section 215.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "The Commission can—and should—approve NERC's proposed criteria without resolving broader questions about the boundaries of the bulk-power system or which other entities may qualify as its users.",
+      "concern": "Approval should leave broader scope questions open.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 4
+    },
+    {
+      "id": 6,
+      "text": "Nor does registering a computational load owner or operator require treating every facility through which the site receives electricity as part of the bulk-power system.",
+      "concern": "Registration does not widen the bulk-power system definition.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Registration is an essential reliability step",
+      "stance": "support",
+      "description": "The groups support the registration criteria and say registering owners and operators is a needed step toward enforceable reliability standards.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:registration-threshold",
+      "name": "Thresholds target material reliability risk",
+      "stance": "support",
+      "description": "The groups say the 50 MW and 100 kV criteria properly focus registration on loads that pose material risk to the bulk-power system.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Approval should not decide wider scope",
+      "stance": "mixed",
+      "description": "The groups say registered loads are section 215 users. They ask FERC to state that approval makes no broader finding on the bulk-power system boundary or on other users.",
+      "quote_ids": [
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261120-5390",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-11-20",
+  "source_text": "sources/filings/text/20261120-5390_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry",
+      "retail"
+    ],
+    "rg": []
+  }
+}

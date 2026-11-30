@@ -37,6 +37,9 @@ ELI = "https://elibrary.ferc.gov/eLibrary/filelist?accession_number="
 # remains the source for them. A file is skipped only when its accession keeps at least one other file.
 SKIP = re.compile(r"(?<![a-z])(?:clean|redline[ds]?|marked)(?![a-z])|FERC GENERATED TARIFF|certificate of service|^Clean Tariff|^Marked Tariff", re.I)
 WORDS = re.compile(r"[A-Za-z]{3,}")
+# A filing whose exhibits dwarf its argument keeps the argument only. NERC's RD27-3 petition is 66 pages
+# followed by 4,840 pages of standards drafts, ballots and comment tables (8.7 MB of text).
+BODY_PAGES = {"20261117-5143": 66}
 TOPIC = re.compile(r"large[- ]load|show cause|co-locat|EL2[56]-(?:49|6[7-9]|7[0-2])|\bOSC\b", re.I)
 
 
@@ -123,6 +126,9 @@ def main() -> int:
             p = inv.parent / f["file"]
             texts[f["file"]] = pdf_pages(p) if p.suffix.lower() == ".pdf" else [p.read_text(errors="replace").strip()] if p.suffix.lower() == ".txt" else [docx_text(p)]
         main_files = [f for f in captured if not SKIP.search(f["label"])] or captured[:1]
+        cut, total = BODY_PAGES.get(acc), len(texts[main_files[0]["file"]])
+        if cut:
+            texts[main_files[0]["file"]] = texts[main_files[0]["file"]][:cut]
         if not relevant(row, "\n".join(texts[main_files[0]["file"]]), base):
             logging.info("%s: not about large loads (%s)", acc, row["desc"][:80]); skipped += 1; continue
         files = []
@@ -148,6 +154,8 @@ def main() -> int:
                 pdf = f["file"].lower().endswith(".pdf")
                 body = "".join(f"--- PAGE {i} ---\n{t}\n" for i, t in enumerate(texts[f["file"]], 1)) if pdf else texts[f["file"]][0] + "\n"
                 entry.update(text=f"sources/filings/text/{name}", pages=len(texts[f["file"]]) if pdf else None)
+                if cut and f is main_files[0]:
+                    entry["partial"] = f"Pages 1 to {cut} of {total:,}, the petition itself. The exhibits are in the eLibrary original."
                 if not a.dry_run:
                     TEXT.mkdir(parents=True, exist_ok=True)
                     out = TEXT / name

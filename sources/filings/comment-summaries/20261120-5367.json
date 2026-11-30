@@ -1,0 +1,223 @@
+{
+  "accession": "20261120-5367",
+  "filer": "Electricity Customer Alliance",
+  "org_type": "consumer_advocate",
+  "target": "NERC's petition to register computational load entities",
+  "overall_summary": "ECA agrees the reliability risks need prompt action but asks FERC to reject expedited approval and examine registering end-use customers for the first time. It points to alternatives through existing registered entities, interconnection requirements and tariffs, and to open questions about the scope of section 215.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ECA requests that the Commission reject NERC's request for expedited action and conduct additional examination of the",
+      "concern": "Asks FERC to reject expedited action and examine the change further.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Unlike existing functional entities, end-use customers by their nature do not engage in system planning, operations, and real-time communications or have insights into broader grid operating and security practices and protocols.",
+      "concern": "End-use customers lack the visibility of existing registered entities.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "The Petition leaves important questions about how end-use customers would integrate into and operate within that framework unanswered, instead deferring to the contemporaneous development of initial reliability standards and commitments to early engagement with newly registering computational load entities.",
+      "concern": "Key questions on how registrants fit the framework are deferred.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "However, the Petition and supporting material do not make a sufficient case that it is just, reasonable, and in the public interest to address these gaps by taking the unprecedented step of creating broad new categories of functional entity types that would, for the first time, draw end-use customers into the mandatory and enforceable reliability standards regime.",
+      "concern": "NERC has not justified registering end-use customers.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "While these measures can help candidates understand the registration process, they do not resolve the underlying allocation of operational responsibility and need for clear communications and operational protocols that should come before approving a new registration category and the significant compliance obligations that come with it.",
+      "concern": "Early outreach does not settle who is responsible during an event.",
+      "bins": [
+        "th:registry",
+        "topic:compliance-burden"
+      ],
+      "page": 7
+    },
+    {
+      "id": 6,
+      "text": "The Commission and NERC should specifically identify which information, study, coordination, and performance gaps would remain after strengthening requirements on existing registered entities and using those instruments to establish enforceable obligations for customers.",
+      "concern": "Wants a gap analysis of the alternative through tariffs and interconnection agreements.",
+      "bins": [
+        "topic:alternatives-to-registration"
+      ],
+      "page": 10
+    },
+    {
+      "id": 7,
+      "text": "Similarly, PJM has filed a framework of operational requirements for large loads, including requirements for minimum voltage and frequency ride-through, ramp rates, telemetry and metering, communications, and more.",
+      "concern": "Regional tariff work already addresses the same risks.",
+      "bins": [
+        "topic:alternatives-to-registration"
+      ],
+      "page": 10
+    },
+    {
+      "id": 8,
+      "text": "If both efforts proceed without coordination, customers and transmission providers could have to revisit equipment settings, studies, or agreements developed to meet regional requirements, delaying measures already underway.",
+      "concern": "Uncoordinated NERC and regional requirements could cause rework and delay.",
+      "bins": [
+        "topic:implementation-timeline",
+        "topic:alternatives-to-registration"
+      ],
+      "page": 11
+    },
+    {
+      "id": 9,
+      "text": "ECA continues to believe that the Commission and NERC should also reexamine whether targeted registration of load-serving entities could address the identified gaps in real-time coordination, communications, training, and operational readiness.",
+      "concern": "Suggests registering load-serving entities instead.",
+      "bins": [
+        "topic:alternatives-to-registration"
+      ],
+      "page": 11
+    },
+    {
+      "id": 10,
+      "text": "However, these general statements about the intent for the new mandatory reliability regime to be complete and address all identified risks to the reliable operation of the Bulk-Power System do not answer the specific question of who is considered a “user” of that system subject to mandatory and enforceable standards under the statute.",
+      "concern": "Legislative statements do not settle whether end-use customers are users.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 12
+    },
+    {
+      "id": 11,
+      "text": "For these reasons, ECA respectfully disagrees that Commission precedent has settled or even given direction on the question of the scope of FPA Section 215 regarding end users, and submits that further consideration is needed.",
+      "concern": "Disputes that precedent resolves the user question.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 13
+    },
+    {
+      "id": 12,
+      "text": "The Commission should require NERC to further explain how Regional Entities will determine which facilities are part of the Bulk-Power System, how they will account for Bulk Electric System exclusions, and in what circumstances a computational load site served through intermediate utility facilities constitutes “direct” use of the Bulk-Power System by its owner or operator.",
+      "concern": "Wants NERC to explain how direct use is determined for sites served through utility facilities.",
+      "bins": [
+        "th:retail",
+        "topic:registration-threshold"
+      ],
+      "page": 14
+    },
+    {
+      "id": 13,
+      "text": "ECA respectfully requests that the Commission reject the request for expedited approach of NERC's proposed registration criteria and instead conduct further examination of the operational, jurisdictional, and implementation questions raised by the proposed registration criteria.",
+      "concern": "Final request to reject expedited approval and examine further.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 15
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Reject expedited approval, examine further",
+      "stance": "oppose",
+      "description": "ECA asks FERC to deny expedited action and to examine the operational, jurisdictional and implementation questions before acting on the petition.",
+      "quote_ids": [
+        1,
+        13
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Registering end-use customers is unjustified so far",
+      "stance": "oppose",
+      "description": "ECA says end-use customers lack the planning and operating visibility of existing registered entities. It says the petition leaves their role in emergencies unanswered and does not justify the unprecedented step.",
+      "quote_ids": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:alternatives-to-registration",
+      "name": "Use tariffs and existing entities instead",
+      "stance": "oppose",
+      "description": "ECA says new standards on existing registered entities, enforced through interconnection agreements and tariffs, or registering load-serving entities, may close the gaps more efficiently. It points to MISO, PJM and ERCOT work already underway.",
+      "quote_ids": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Section 215 reach over end users unsettled",
+      "stance": "oppose",
+      "description": "ECA says Congress and FERC precedent have not settled whether end-use customers are users under section 215. It asks FERC to require NERC to explain how direct use of the bulk-power system is determined.",
+      "quote_ids": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "key": "topic:registration-threshold",
+      "name": "Site definition needs clearer application",
+      "stance": "mixed",
+      "description": "ECA asks for more clarity on how the site definition and 100 kV test apply to sites served through intermediate utility facilities.",
+      "quote_ids": [
+        12
+      ]
+    },
+    {
+      "key": "topic:compliance-burden",
+      "name": "Compliance duties come before clear protocols",
+      "stance": "oppose",
+      "description": "ECA says significant compliance obligations should not attach before responsibilities and communication protocols are settled.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:implementation-timeline",
+      "name": "Coordinate NERC and regional timelines",
+      "stance": "mixed",
+      "description": "ECA says NERC's work and regional tariff requirements should be coordinated on scope and dates so customers do not have to redo equipment settings and studies.",
+      "quote_ids": [
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261120-5367",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-11-20",
+  "source_text": "sources/filings/text/20261120-5367_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "registry",
+      "retail"
+    ],
+    "rg": []
+  }
+}

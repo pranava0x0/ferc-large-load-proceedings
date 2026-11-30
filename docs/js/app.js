@@ -285,6 +285,7 @@
       '<div class="fm-head"><h4 id="fm-h">What has been filed</h4>' +
       '<span class="fm-asof mono">checked ' + esc(F.asOf) + "</span></div>" +
       '<p class="fm-lede">' + esc(F.note) + "</p>" +
+      (D.procedural.commentDates ? '<p class="fm-more"><a href="#timeline/dates">Comment dates for each filing, and who has asked to move them</a></p>' : "") +
       '<div class="fm-scroll"><table class="fm-table"><caption class="sr-only">Observed filings by grid operator and procedural step. ' +
       esc(tally.seen + " of " + tally.total + " generation-adequacy reports observed.") + '</caption>' +
       "<thead><tr><th scope=\"col\">Grid operator</th>" + headCells + "</tr></thead>" +
@@ -570,23 +571,38 @@
   // Five reforms down, six markets across: each cell lists what the operator (or, where named, its
   // transmission owners) proposed, one bullet per point, each linked to the page it quotes.
   // An empty cell means the filings do not take the reform up (or, for SPP, have not been filed).
-  var xwMatrix = null, XW_MARKETS = ["PJM", "MISO", "SPP", "CAISO", "ISO-NE", "NYISO"];
+  var xwMatrix = null, xwStatus = null, xwStatusKeys = null, xwStatusNote = "", xwParams = null, XW_MARKETS = ["PJM", "MISO", "SPP", "CAISO", "ISO-NE", "NYISO"];
+  // One cited line: an optional filer, the text, and the page it rests on (the quote is the link's title).
+  function xwCite(x, text, docketOf) {
+    var dk = (docketOf[x.slug] || "").replace(/-000$/, "");
+    return "<li>" + (x.by ? '<span class="xw-by">' + esc(x.by) + ":</span> " : "") + esc(text) +
+      ' <a class="mono" href="reading/' + esc(x.slug) + "/text.html#p-" + x.pg + '" title="' + esc((dk ? dk + ": " : "") + "“" + x.quote + "”") + '">p.&nbsp;' + x.pg + "</a></li>";
+  }
   function xwTable() {
     if (!xwMatrix) return "";
     var docketOf = {}; (xwAnswers || []).forEach(function (a) { docketOf[a.slug] = a.docket; });
     var rows = D.categories.map(function (c) {
       return '<tr><th scope="row">' + esc(c.title) + "</th>" + XW_MARKETS.map(function (m) {
         var xs = xwMatrix[m] && xwMatrix[m][c.key];
-        return xs && xs.length ? '<td><ul class="xw-ul">' + xs.map(function (x) {
-          var dk = (docketOf[x.slug] || "").replace(/-000$/, "");
-          return "<li>" + (x.by ? '<span class="xw-by">' + esc(x.by) + ":</span> " : "") + esc(x.t) +
-            ' <a class="mono" href="reading/' + esc(x.slug) + "/text.html#p-" + x.pg + '" title="' + esc((dk ? dk + ": " : "") + "“" + x.quote + "”") + '">p.&nbsp;' + x.pg + "</a></li>";
-        }).join("") + "</ul></td>"
-          : '<td class="xw-t-none">' + (m === "SPP" ? "Not filed yet; due Nov 20" : "Not addressed") + "</td>";
+        var st = xwStatus && xwStatus[m] && xwStatus[m][c.key];
+        var chip = st && xwStatusKeys ? '<p class="xw-st xw-st-' + esc(st.k) + '"><span class="xw-st-k">' + esc(xwStatusKeys[st.k]) + '</span><span class="xw-st-why">' + esc(st.why) + "</span></p>" : "";
+        return xs && xs.length ? "<td>" + chip + '<ul class="xw-ul">' + xs.map(function (x) { return xwCite(x, x.t, docketOf); }).join("") + "</ul></td>"
+          : '<td class="xw-t-none">Not addressed</td>';
+      }).join("") + "</tr>";
+    }).join("");
+    var heads = XW_MARKETS.map(function (m) { return '<th scope="col">' + esc(m) + "</th>"; }).join("");
+    // The second table: the numbers and tests each filing sets. A blank cell is a value not read yet.
+    var prow = (xwParams || []).map(function (r) {
+      return '<tr><th scope="row">' + esc(r.label) + "</th>" + XW_MARKETS.map(function (m) {
+        var xs = r.cells[m] || [];
+        return xs.length ? '<td><ul class="xw-ul">' + xs.map(function (x) { return xwCite(x, x.v, docketOf); }).join("") + "</ul></td>" : '<td class="xw-t-none">None read</td>';
       }).join("") + "</tr>";
     }).join("");
     return '<div class="table-wrap xw-t-wrap"><table class="xw-t"><caption class="sr-only">Responses to the June orders, by reform and market</caption><thead><tr><th scope="col">Reform</th>' +
-      XW_MARKETS.map(function (m) { return '<th scope="col">' + esc(m) + "</th>"; }).join("") + "</tr></thead><tbody>" + rows + "</tbody></table></div>";
+      heads + "</tr></thead><tbody>" + rows + "</tbody></table></div>" +
+      (xwStatusNote ? '<p class="xw-note">' + esc(xwStatusNote) + "</p>" : "") +
+      (prow ? '<div class="table-wrap xw-t-wrap"><table class="xw-t xw-params"><caption>Key parameters in the filings</caption><thead><tr><th scope="col">Parameter</th>' +
+        heads + "</tr></thead><tbody>" + prow + '</tbody></table></div><p class="xw-note">“None read” means this site has not read a value from the filing. It does not mean the filing is silent.</p>' : "");
   }
   function renderCrosswalk() {
     var host = document.getElementById("xwalk");
@@ -610,7 +626,9 @@
   function loadCrosswalk() {
     if (xwAnswers) { renderCrosswalk(); return; }
     fetch("data/answers.json?v=" + ASSET_VER).then(function (r) { if (!r.ok) throw Error(r.status); return r.json(); }).then(function (j) {
-      xwAnswers = j.answers || []; xwMatrix = j.matrix || null; renderCrosswalk();
+      xwAnswers = j.answers || []; xwMatrix = j.matrix || null;
+      xwStatus = j.status || null; xwStatusKeys = j.statusKeys || null; xwStatusNote = j.statusNote || ""; xwParams = j.params || null;
+      renderCrosswalk();
     }).catch(function (err) {
       console.error("answers.json failed to load", err);
       // Every place that waits on this file hears about the failure and can try again.
@@ -748,6 +766,71 @@
       }).join("") + "</div>";
   }
 
+  // ---- Comment-date board (data.js → procedural.commentDates) -------------------------------------
+  // One row per docket: the date FERC noticed, any FERC action that moved it, who asked to move it and to
+  // when. The date shown is derived (cdDue), so a ruling is a data edit: add `moved`, set the ask's outcome.
+  function cdDue(r) { return (r.moved && r.moved.to) || r.noticed.date; }
+  function cdOpen(r) { return (r.asks || []).filter(function (a) { return !a.outcome; }); }
+  var CD_STATE = { pending: "Request pending", granted: "Moved by FERC", errata: "Corrected by FERC", noticed: "As noticed" };
+  function cdState(r) { return cdOpen(r).length ? "pending" : r.moved ? r.moved.how : "noticed"; }
+  function cdSrc(r) {
+    var ids = [r.noticed.src].concat((r.dockets || []).map(function (d) { return d.src; }), r.moved ? [r.moved.src] : []);
+    (r.asks || []).forEach(function (a) { ids.push(a.src); (a.backed || []).forEach(function (b) { ids.push(b.src); }); });
+    return ids.filter(function (id, i) { return id && ids.indexOf(id) === i; });
+  }
+  function renderCommentDates() {
+    var B = D.procedural && D.procedural.commentDates;
+    if (!B || !B.rows || !B.rows.length) return "";
+    var today = todayISO();
+    var noYear = function (iso) { return fmtISO(iso).replace(/, \d{4}$/, ""); };
+    var go = function (doc, label) { return doc ? ' <a class="cd-go" href="#filings/' + esc(doc) + '">' + label + "</a>" : ""; };
+    // Open dates first, soonest at the top; a date that has passed sinks to the end and reads "closed".
+    var rows = B.rows.map(function (r, i) { return { r: r, i: i, due: cdDue(r) }; }).sort(function (a, b) {
+      var ap = a.due < today, bp = b.due < today;
+      return ap !== bp ? (ap ? 1 : -1) : a.due < b.due ? -1 : a.due > b.due ? 1 : a.i - b.i;
+    });
+    var count = function (list) { return list.reduce(function (n, x) { return n + (x.r.dockets ? x.r.dockets.length : 1); }, 0); };
+    var open = rows.filter(function (x) { return x.due >= today; });
+    var next = open[0];
+    var body = rows.map(function (x) {
+      var r = x.r, st = cdState(r), past = x.due < today;
+      var dk = r.dockets
+        ? '<details class="cd-dk"><summary>' + r.dockets.length + " dockets</summary><ul>" + r.dockets.map(function (d) {
+          return '<li><span class="mono">' + esc(d.docket) + "</span> " + esc(d.filer) + "</li>"; }).join("") + "</ul></details>"
+        : '<span class="cd-docket mono">' + esc(r.docket) + "</span>";
+      var asks = (r.asks || []).map(function (a) {
+        return '<li class="cd-ask' + (a.outcome ? " ruled" : "") + '"><span class="cd-ask-when mono">' + esc(noYear(a.filed)) + "</span> <b>" + esc(a.by) + "</b> " +
+          'asked for <span class="mono">' + esc(fmtISO(a.to)) + "</span>." +
+          (a.outcome ? " " + esc(a.outcome.charAt(0).toUpperCase() + a.outcome.slice(1)) + "." : a.rulingBy ? " Ruling wanted by " + esc(noYear(a.rulingBy)) + "." : "") +
+          go(a.doc, "Read the motion") +
+          (a.who ? '<span class="cd-sub">' + esc(a.who) + "</span>" : "") +
+          (a.note ? '<span class="cd-sub">' + esc(a.note) + "</span>" : "") +
+          (a.backed || []).map(function (b) { return '<span class="cd-sub"><b>' + esc(b.by) + "</b> supports it. " + esc(b.note || "") + go(b.doc, "Read the answer") + "</span>"; }).join("") + "</li>";
+      }).join("");
+      var ferc = '<span class="cd-chip cd-' + st + '">' + esc(CD_STATE[st]) + "</span>" +
+        (r.moved ? '<span class="cd-sub">' + (r.moved.how === "errata" ? "An errata notice of " : "A notice of ") + esc(noYear(r.moved.date)) +
+          (r.moved.how === "errata" ? " corrects the date." : " grants the request.") + go(r.moved.doc, "Read the notice") + "</span>" : "") +
+        (cdOpen(r).length ? '<span class="cd-sub">No ruling as of ' + esc(noYear(B.asOf)) + ".</span>" : "");
+      return '<tr role="row" class="cd-row' + (past ? " past" : "") + '" data-rto="' + esc(r.rto) + '">' +
+        '<th role="rowheader" scope="row"><span class="cd-rto">' + esc(r.rto) + '</span><span class="cd-filer">' + esc(r.filer) + "</span>" + dk +
+        '<span class="cd-what">' + esc(r.what) + "</span>" + go(r.doc, "Read the filing") + "</th>" +
+        '<td role="cell" data-label="Comments due"><span class="cd-due mono">' + esc(fmtISO(x.due)) + '</span><span class="cd-in">' + (past ? "closed" : inDays(daysUntil(x.due))) + "</span>" +
+        (r.moved ? '<span class="cd-sub">was ' + esc(fmtISO(r.noticed.date)) + "</span>" : "") +
+        (r.noticed.note ? '<span class="cd-sub">' + esc(r.noticed.note) + "</span>" : "") + "</td>" +
+        '<td role="cell" data-label="Asked to move">' + (asks ? '<ul class="cd-asks">' + asks + "</ul>" : '<span class="cd-none">No request</span>') + "</td>" +
+        '<td role="cell" data-label="FERC">' + ferc + srcChips(cdSrc(r)) + "</td></tr>";
+    }).join("");
+    var pending = count(rows.filter(function (x) { return cdOpen(x.r).length; })), moved = count(rows.filter(function (x) { return x.r.moved; }));
+    return '<section class="cd-sec" aria-labelledby="cd-h">' +
+      '<div class="fm-head"><h3 class="tl-sec" id="cd-h">Comment dates</h3><span class="fm-asof mono">checked ' + esc(B.asOf) + "</span></div>" +
+      '<p class="cd-lede">' + esc(B.note) + "</p>" +
+      '<p class="cd-tally">' + (next ? "Next: <b>" + esc(fmtISO(next.due)) + "</b>, " + esc(next.r.rto + " " + (next.r.docket || next.r.filer)) + " (" + inDays(daysUntil(next.due)) + "). " : "Every date has passed. ") +
+      count(rows) + " dockets. " + pending + (pending === 1 ? " has" : " have") + " a request pending and FERC has moved " + moved + ".</p>" +
+      '<table class="cd-table" role="table"><caption class="sr-only">Comment dates on the filings made in answer to the show cause orders, soonest first.</caption>' +
+      '<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Filing</th><th role="columnheader" scope="col">Comments due</th><th role="columnheader" scope="col">Asked to move</th><th role="columnheader" scope="col">FERC</th></tr></thead>' +
+      '<tbody role="rowgroup">' + body + "</tbody></table></section>";
+  }
+
   // Newest first: what is ahead, then what happened, most recent at the top. A row is the date, the
   // title and its lane; the body and sources open on demand. Nothing starts open.
   function renderTimeline() {
@@ -767,7 +850,8 @@
     return head("Timeline", "") + timelineGraphic() +
       trackChips() +
       '<span class="sr-only" role="status" aria-live="polite" id="tl-filterstatus"></span>' +
-      (ahead.length ? '<h3 class="tl-sec">Ahead</h3><div class="timeline">' + ahead.map(function (x) { return row(x, true); }).join("") + "</div>" : "") +
+      '<h3 class="tl-sec">Ahead</h3>' + (ahead.length ? '<div class="timeline">' + ahead.map(function (x) { return row(x, true); }).join("") + "</div>" : '<p class="cd-none">Nothing dated ahead.</p>') +
+      renderCommentDates() +
       '<h3 class="tl-sec" id="tl-latest">So far</h3><div class="timeline">' + past.map(function (x, i) { return row(x, i < 6); }).join("") + "</div>" +
       accSection("The five proceedings", "Each runs on its own clock.", trackCards(), false, TRACK_IDS.length) +
       accSection("Why six tailored orders instead of one rule", "Our reading of the strategic shift, with sources.", top, false, (D.toplines || []).length);
@@ -1941,7 +2025,7 @@
       : d.position
       // A position read for this site: what the filer argues, in our words, then one sentence in theirs.
       ? '<p class="fd-sum">' + esc(d.position.text) + "</p>" +
-        (d.position.quote ? '<blockquote class="fd-pq">“' + esc(d.position.quote) + '” <a href="reading/' + esc(d.slug) + "/text.html#p-" + esc(d.position.pg) + '">PDF p. ' + esc(d.position.pg) + "</a></blockquote>" : "")
+        (d.position.quote ? '<blockquote class="fd-pq">“' + esc(d.position.quote) + '” <a href="reading/' + esc(d.position.slug || d.slug) + "/text.html#p-" + esc(d.position.pg) + '">PDF p. ' + esc(d.position.pg) + "</a></blockquote>" : "")
       : '<p class="fd-sum na">Not yet read for this site. ' + esc(d.title) + "</p>";
     // Topics link to the theme filter, so the label does something. Themes matched by keyword in an
     // unread document say so, and their link includes the keyword matches.
@@ -2051,6 +2135,58 @@
       q.forEach(function (f) { if (f) f(); });
     });
   }
+  // Comment analysis for a proceeding (data/comment-analysis.json, tools/filing-comments.mjs): what each
+  // filer argued, grouped by issue, every position resting on quotes that link to the filing's page.
+  var caData = null, caWait = null;
+  function caLoad(done) {
+    if (caData) { done(caData); return; }
+    if (caWait) { caWait.push(done); return; }
+    caWait = [done];
+    fetch("data/comment-analysis.json?v=" + ASSET_VER).then(function (r) { if (!r.ok) throw Error(r.status); return r.json(); })
+      .then(function (j) { caData = j; return j; }, function (err) { console.error("comment-analysis.json failed to load", err); return null; })
+      .then(function (j) { var q = caWait; caWait = null; q.forEach(function (f) { f(j); }); });
+  }
+  var CA_STANCE = { support: "Supports", oppose: "Opposes", mixed: "Mixed", neutral: "Describes" };
+  function caIssueTitle(i) {
+    if (i.label) return i.label;
+    var s = i.key.slice(i.key.indexOf(":") + 1).replace(/-/g, " ");
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+  function caHtml(j, id) {
+    var r = j && j.rounds && j.rounds[id];
+    if (!r) return '<p class="xw-none" role="status">The analysis did not load. Close and reopen this section to try again.</p>';
+    var first = {}; r.filings.forEach(function (f) { first[f.accession] = f; });
+    var filers = r.filings.map(function (f) {
+      var dup = f.duplicateOf && first[f.duplicateOf];
+      return '<li><a class="ca-filer" href="reading/' + esc(f.slug) + '/">' + esc(f.filer) + '</a> <span class="ca-type">' + esc(j.types[f.org_type] || f.org_type) + " · " + esc(fmtISO(f.filed)) + "</span>" +
+        (dup ? '<span class="ca-sumry">The same text as its other filing that day, counted once below.</span>'
+          : '<span class="ca-sumry">' + esc(f.summary) + '</span><span class="ca-target">Answering: ' + esc(f.target) + "</span>") + "</li>";
+    }).join("");
+    var issues = r.issues.map(function (i) {
+      var tally = {}; i.positions.forEach(function (p) { tally[p.stance] = (tally[p.stance] || 0) + 1; });
+      var chips = ["support", "oppose", "mixed", "neutral"].filter(function (s) { return tally[s]; }).map(function (s) {
+        return '<span class="cm-bin ' + s + '">' + tally[s] + " " + { support: "support", oppose: "oppose", mixed: "mixed", neutral: "describe" }[s] + "</span>";
+      }).join("");
+      return '<details class="ca-issue"><summary class="ca-isum"><span class="ca-ititle">' + esc(caIssueTitle(i)) + '</span><span class="cm-bins">' + chips + "</span></summary>" +
+        i.positions.map(function (p) {
+          return '<div class="cm-binitem ' + esc(p.stance) + '"><div class="cm-binitem-head"><span class="cm-binitem-name">' + esc(p.filer) + ": " + esc(p.name) + '</span><span class="cm-binitem-stance ' + esc(p.stance) + '">' + CA_STANCE[p.stance] + "</span></div>" +
+            '<p class="cm-binitem-desc">' + esc(p.description) + '</p><ul class="ca-q">' + p.quotes.map(function (q) {
+              return "<li>“" + esc(q.t) + "”" + ' <a class="mono" href="reading/' + esc(p.slug) + "/text.html" + (q.pg ? "#p-" + q.pg + '">p.&nbsp;' + q.pg : '">text') + "</a>" + "</li>";
+            }).join("") + "</ul></div>";
+        }).join("") + "</details>";
+    }).join("");
+    return '<p class="ca-note">Read by a model and not yet reviewed by a person. Every quote is checked against the filing’s text. A stance is the filer’s, toward what it was answering.</p>' +
+      '<h5 class="ca-h">Who filed</h5><ul class="ca-fl">' + filers + '</ul><h5 class="ca-h">By issue</h5>' + issues;
+  }
+  document.addEventListener("toggle", function (ev) {
+    var el = ev.target;
+    if (!el.classList || !el.classList.contains("ca") || !el.open || el.hasAttribute("data-done")) return;
+    caLoad(function (j) {
+      var body = el.querySelector(".ca-body");
+      body.innerHTML = caHtml(j, el.getAttribute("data-ca"));
+      if (j) el.setAttribute("data-done", "");
+    });
+  }, true);
   function renderFilings() {
     var R = window.FERC_RECORD;
     if (!R || !R.groups) return head("Filings", "The filings record did not load (js/record-data.js).");
@@ -2069,6 +2205,8 @@
         ' <span class="mono">' + esc(fmtISO(g.newest).replace(/, \d{4}$/, "")) + "</span></span></summary>" +
         '<div class="fg-body">' + linkLine(R, g.link, "fg-link") +
         (g.about ? '<p class="fg-about">' + esc(g.about) + "</p>" : "") + (g.status ? '<p class="fg-status">' + esc(g.status) + "</p>" : "") +
+        (g.ca ? '<details class="ca" data-ca="' + esc(g.id) + '"><summary class="ca-sum"><span class="ca-t">Comment analysis</span> <span class="ca-n">' + g.ca.filings + (g.ca.filings === 1 ? " filing" : " filings") + " read, " + g.ca.issues + (g.ca.issues === 1 ? " issue" : " issues") +
+          '</span></summary><div class="ca-body"><p class="cm-loading" role="status">Loading the analysis…</p></div></details>' : "") +
         // A heading says what the rows are: the documents on this proceeding's docket sheet.
         '<h4 class="fg-docs-h">Filings in ' + esc(g.docket) + "</h4>" +
         '<div class="fdocs">' + docSections(R, g) + "</div></div></details>";
@@ -2411,8 +2549,9 @@
   }
   // Timeline URL state: "#timeline/track/gov". Same shape as the Comments hash, minus the query grammar,
   // because a filtered rail is worth sharing but has exactly one parameter. "all" writes the bare "#timeline".
+  // The Comment dates pane has its own address, "#timeline/dates"; the track filter does not apply to it.
   function writeTimelineHash(track) {
-    var body = "#timeline" + (track && track !== "all" ? "/track/" + track : "");
+    var body = "#timeline" + (subtabPick.timeline === "dates" ? "/dates" : track && track !== "all" ? "/track/" + track : "");
     if (history.replaceState) history.replaceState(null, "", body);
     else location.hash = body.slice(1);
     setCrumbs("timeline", body.slice(10));
@@ -2466,6 +2605,14 @@
       // "#timeline/at/<iso>" opens one event on the unfiltered rail; the address then settles to "#timeline".
       var at = /^at\/([A-Za-z0-9-]+)$/.exec(rest || "");
       var track = parseTimelineRest(rest);
+      // "#timeline/dates" opens the comment-date board. A track or event link leaves it, since neither
+      // applies there; a bare "#timeline" keeps whichever pane was open. Settled before activate() so the
+      // hash it writes names the pane on screen.
+      var wantDates = rest === "dates";
+      if (wantDates || (rest && subtabPick.timeline === "dates")) {
+        if (rendered.timeline) pickSubtab("timeline", wantDates ? "dates" : "ahead");
+        else subtabPick.timeline = wantDates ? "dates" : "ahead";
+      }
       if (!rendered.timeline) pendingTimelineTrack = track;   // wireTimeline consumes and clears it
       else if (applyTimelineTrack) applyTimelineTrack(track); // already wired: set live state now
       activate("timeline", focus);
@@ -2530,7 +2677,7 @@
     dockets: [["june", "June 18 orders", "#reforms-h"], ["reforms", "Five reforms", "details.acc"], ["dockets", "Dockets", ".section-head", 1], ["follow", "File or follow", ".section-head", 2]],
     filings: [["compare", "Compare", ".cmp-sec"], ["pjm", "PJM", ".fg-mkt[data-mkt=pjm]"], ["miso", "MISO", ".fg-mkt[data-mkt=miso]"], ["spp", "SPP", ".fg-mkt[data-mkt=spp]"], ["caiso", "CAISO", ".fg-mkt[data-mkt=caiso]"],
       ["isone", "ISO-NE", ".fg-mkt[data-mkt=isone]"], ["nyiso", "NYISO", ".fg-mkt[data-mkt=nyiso]"], ["other", "Other", ".fg-mkt[data-mkt=other]"], ["mw", "Megawatts", ".fc-sec"]],
-    timeline: [["ahead", "Ahead", ".tl-sec", 0], ["sofar", "So far", "#tl-latest"], ["background", "Background", "details.acc"]],
+    timeline: [["ahead", "Ahead", ".tl-sec", 0], ["dates", "Comment dates", ".cd-sec"], ["sofar", "So far", "#tl-latest"], ["background", "Background", "details.acc"]],
     commissioners: [["appearances", "Appearances", "section#appears"], ["june", "June 18 statements", "#commish-h"]]
   };
   var subtabPick = {};
@@ -2552,6 +2699,7 @@
     starts[0].parentNode.insertBefore(bar, starts[0]);
     bar.parentNode.insertBefore(wrap, bar.nextSibling);
     var pick = subtabPick[name] || defs[0][0];
+    if (name === "timeline") syncTrackChips(panel, pick);
     defs.forEach(function (d, i) {
       var pane = document.createElement("div"); pane.className = "st-pane"; pane.id = "stp-" + name + "-" + d[0]; pane.setAttribute("role", "tabpanel"); pane.tabIndex = 0; pane.setAttribute("aria-labelledby", "st-" + name + "-" + d[0]);
       // Collect from this pane's start up to the next pane's start (or the end of the panel).
@@ -2569,6 +2717,8 @@
       bar.appendChild(b);
     });
   }
+  // Track chips filter the rail, not the comment-date board: hide them on that pane.
+  function syncTrackChips(panel, key) { var c = panel.querySelector(".trk-chips"); if (c) c.hidden = key === "dates"; }
   function pickSubtab(name, key) {
     subtabPick[name] = key;
     var panel = panelFor(name);
@@ -2583,6 +2733,8 @@
     }
     panel.querySelectorAll(".st-tab").forEach(function (b) { var on = b.id === "st-" + name + "-" + key; b.setAttribute("aria-selected", on ? "true" : "false"); b.tabIndex = on ? 0 : -1; });
     panel.querySelectorAll(".st-pane").forEach(function (p) { p.hidden = p.id !== "stp-" + name + "-" + key; });
+    if (name === "timeline") syncTrackChips(panel, key);
+    if (name === "timeline" && !panel.hidden) writeTimelineHash(timelineTrack);   // the board's pane is part of the address
   }
   // Anything that scrolls to or opens an element first shows the pane holding it.
   function show(el, opts) {

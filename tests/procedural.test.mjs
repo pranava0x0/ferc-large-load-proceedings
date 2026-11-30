@@ -99,3 +99,106 @@ test("the two-clocks collision callout is derived from the data, not written int
     assert.match(iso, /^\d{4}-\d{2}-\d{2}$/, `${label} is a plain ISO date the renderer can compare`);
   }
 });
+
+/* ---- Comment-date board (D.procedural.commentDates), rendered on Timeline → Comment dates -------------
+ * Each date drives when a reader files, so each is checked against the committed text of the notice or
+ * motion it came from. Every loop below counts what it verified: an empty board must fail, not pass. */
+import { existsSync } from "node:fs";
+const B = P.commentDates;
+const root = join(here, "..");
+const flat = (s) => s.replace(/\s+/g, " ");
+const accOf = (srcId) => (/accession_number=(\d{8}-\d{4})/i.exec((D.SOURCES[srcId] || {}).url || "") || [])[1];
+const textOf = (acc) => { const f = join(root, "sources", "filings", "text", acc + "_001.txt"); return existsSync(f) ? readFileSync(f, "utf8") : null; };
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const longDate = (iso) => { const [y, m, d] = iso.split("-").map(Number); return `${MONTHS[m - 1]} ${d}, ${y}`; };
+const slashDate = (iso) => { const [y, m, d] = iso.split("-").map(Number); return `${m}/${d}/${String(y).slice(2)}`; };
+// A combined notice lists "Docket Numbers: … Comment Date: 5 pm ET m/d/yy" per filing.
+const noticeDates = (txt) => { const out = {}; for (const m of txt.matchAll(/Docket Numbers?:\s*(\S+)[\s\S]*?Comment Date:\s*5 pm ET (\d+\/\d+\/\d+)/g)) out[m[1]] = m[2]; return out; };
+const boardDockets = () => B.rows.flatMap((r) => (r.dockets ? r.dockets.map((d) => ({ docket: d.docket, src: d.src, r })) : [{ docket: r.docket, src: r.noticed.src, r }]));
+const recordDocs = (() => {
+  const c = { window: {} }; vm.createContext(c);
+  vm.runInContext(readFileSync(join(root, "docs", "js", "record-data.js"), "utf8"), c);
+  return new Set(c.window.FERC_RECORD.groups.flatMap((g) => g.docs.map((d) => g.id + "/" + d.slug)));
+})();
+
+test("comment-date board: rows are complete, sourced and unique", () => {
+  assert.ok(B && Array.isArray(B.rows) && B.rows.length >= 15, "the board has rows");
+  assert.equal(B.asOf, P.filings.asOf, "the board is re-checked whenever the filing matrix is");
+  const rtos = new Set(D.dockets.map((d) => d.rto));
+  let srcs = 0, docs = 0;
+  for (const r of B.rows) {
+    const id = r.docket || r.filer;
+    assert.ok(rtos.has(r.rto), `${id}: rto is one of the six`);
+    assert.ok(r.filer && r.what, `${id}: filer and what`);
+    assert.ok(!!r.docket !== !!(r.dockets && r.dockets.length), `${id}: one docket or a non-empty set, never both`);
+    assert.ok(isISO(r.noticed.date), `${id}: noticed date`);
+    if (r.moved) {
+      assert.ok(["granted", "errata"].includes(r.moved.how), `${id}: moved.how`);
+      assert.ok(isISO(r.moved.date) && isISO(r.moved.to) && r.moved.to !== r.noticed.date, `${id}: a move changes the date`);
+    }
+    const ids = [r.noticed.src, ...(r.dockets || []).map((d) => d.src), r.moved && r.moved.src, ...(r.asks || []).flatMap((a) => [a.src, ...(a.backed || []).map((b) => b.src)])].filter(Boolean);
+    for (const s of ids) { assert.ok(D.SOURCES[s], `${id}: source ${s} resolves`); srcs++; }
+    const links = [r.doc, r.moved && r.moved.doc, ...(r.asks || []).flatMap((a) => [a.doc, ...(a.backed || []).map((b) => b.doc)])].filter(Boolean);
+    for (const l of links) { assert.ok(recordDocs.has(l), `${id}: ${l} is in the reading room`); docs++; }
+  }
+  const all = boardDockets().map((x) => x.docket);
+  assert.equal(new Set(all).size, all.length, "no docket appears twice");
+  assert.ok(srcs >= 40 && docs >= 25, `sources and links were checked (${srcs}, ${docs})`);
+});
+
+test("comment-date board: every noticed date matches the committed FERC notice", () => {
+  const unverified = [];
+  let checked = 0;
+  for (const { docket, src } of boardDockets()) {
+    const acc = accOf(src), txt = acc && textOf(acc);
+    const listed = txt && noticeDates(txt)[docket + "-000"];
+    if (!listed) { unverified.push(docket); continue; }
+    const r = B.rows.find((x) => x.docket === docket || (x.dockets || []).some((d) => d.docket === docket));
+    assert.equal(listed, slashDate(r.noticed.date), `${docket}: notice ${acc} says ${listed}`);
+    checked++;
+  }
+  // EL26-68's date comes from the abeyance order and is checked against the docket card below.
+  assert.deepEqual(unverified.sort(), ["EL26-68"], "only the one known exception lacks a committed notice");
+  assert.ok(checked >= 28, `checked ${checked} dockets against notice text`);
+  const spp = D.dockets.find((d) => d.rto === "SPP");
+  assert.equal(B.rows.find((r) => r.docket === "EL26-68").noticed.date, spp.abeyance.answers, "EL26-68 answers date is the abeyance order's");
+});
+
+test("comment-date board: moves and requests say what their documents say", () => {
+  let moves = 0, asks = 0;
+  for (const r of B.rows) {
+    const id = r.docket || r.filer;
+    if (r.moved) {
+      const txt = textOf(r.moved.doc.split("rec-")[1]);
+      assert.ok(txt, `${id}: the notice that moved the date is committed`);
+      const t = flat(txt);
+      assert.ok(t.includes(longDate(r.moved.to)) || t.includes(slashDate(r.moved.to)), `${id}: the notice names ${r.moved.to}`);
+      assert.ok(t.includes(r.docket), `${id}: the notice names the docket`);
+      moves++;
+    }
+    for (const a of r.asks || []) {
+      const s = D.SOURCES[a.src];
+      const txt = s.text ? readFileSync(join(root, s.text), "utf8") : textOf(a.doc.split("rec-")[1]);
+      assert.ok(txt, `${id}: ${a.by}'s request is committed`);
+      const t = flat(txt);
+      assert.ok(t.includes(longDate(a.to)), `${id}: ${a.by} asks for ${a.to}`);
+      if (a.rulingBy) assert.ok(t.includes(longDate(a.rulingBy)), `${id}: ${a.by} asks for a ruling by ${a.rulingBy}`);
+      if (a.outcome === "granted") {
+        assert.ok(r.moved && r.moved.how === "granted" && r.moved.to === a.to, `${id}: a granted request is the date FERC set`);
+      } else if (a.outcome) {
+        // A request FERC's notice did not follow: the date shown must be the noticed one, not the ask.
+        assert.match(a.outcome, /^not adopted: the notice set /, `${id}: outcome "${a.outcome}"`);
+        assert.ok(!r.moved && r.noticed.date !== a.to, `${id}: a request not adopted leaves the noticed date`);
+      }
+      asks++;
+    }
+  }
+  assert.ok(moves >= 5 && asks >= 14, `checked ${moves} moves and ${asks} requests`);
+});
+
+test("comment-date board: the app renders it and the deep link is wired", () => {
+  const app = readFileSync(join(root, "docs", "js", "app.js"), "utf8");
+  assert.ok(app.includes('["dates", "Comment dates", ".cd-sec"]'), "Timeline has a Comment dates pane");
+  assert.ok(/renderCommentDates\(\) \+/.test(app), "the timeline calls the board");
+  assert.ok(app.includes('var wantDates = rest === "dates"') && app.includes('subtabPick.timeline === "dates" ? "/dates"'), "#timeline/dates opens the pane and stays in the address");
+});

@@ -1,0 +1,89 @@
+{
+  "accession": "20261116-5301",
+  "filer": "Startrans IO, L.L.C.",
+  "org_type": "transmission_owner",
+  "target": "FERC's June 18 show cause order to CAISO",
+  "overall_summary": "Startrans says the show cause order does not reach its tariff and that no amendment is needed. It holds only minority interests in two lines that other owners administer, so it cannot set large load study or interconnection terms itself. It will stay a party to the proceeding.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Startrans does not provide transmission-related services for either the MPP or MAP.",
+      "concern": "Other owners administer all service over the lines Startrans holds interests in.",
+      "bins": [
+        "pr:study",
+        "rg:caiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Therefore, Startrans does not have the legal authority to compel expansion and interconnection.",
+      "concern": "Expansion and interconnection need approval from the other owners and management committees.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Such provisions have no current application to Startrans’ Mead Transmission Interests, which are covered solely by Sections 8, 9, and 10.",
+      "concern": "The generally applicable interconnection and study sections of its tariff do not apply to its current facilities.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "Accordingly, Startrans respectfully submits that the Startrans TO Tariff remains just and reasonable and not unduly discriminatory or preferential, and that no amendment is required in response to the Show Cause Order.",
+      "concern": "Its tariff stays just and reasonable and needs no change.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "No authority to set study terms",
+      "stance": "oppose",
+      "description": "Startrans says it cannot compel expansion or interconnection on facilities it only partly owns. Any large load study procedures would have to come through the project owners and their committees.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "No tariff amendment is needed",
+      "stance": "oppose",
+      "description": "Startrans holds that its transmission owner tariff remains just and reasonable and that the show cause order requires no revision to it.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261116-5301",
+  "proceeding": "sc-caiso",
+  "docket": "EL26-71-000",
+  "filed": "2026-11-16",
+  "source_text": "sources/filings/text/20261116-5301_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

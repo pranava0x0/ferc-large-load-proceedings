@@ -1,0 +1,180 @@
+{
+  "accession": "20261120-5248",
+  "filer": "Olabanji John Ogunyemi",
+  "org_type": "individual",
+  "target": "MISO's Nov 16 large load tariff filing",
+  "overall_summary": "A project finance professional largely supports MISO's filing because its defined review periods and paired-generation study move toward financeable terms. He asks FERC to keep the timelines, make the paired study workable for solar and storage, clarify a paired generator's rights, and protect existing generators.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support the defined periods in the Filing and encourage the Commission to preserve them.",
+      "concern": "He backs MISO's stated review periods.",
+      "bins": [
+        "pr:study",
+        "rg:miso"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "A solar project financed against the credit cannot absorb an open-ended study.",
+      "concern": "Federal credit deadlines make open-ended studies unworkable for solar.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "I encourage the Commission to ask MISO whether a lower threshold, or a scaled coordinated process for smaller pairs, is feasible, since solar and storage projects sized to serve loads in that range would otherwise lack a coordinated path.",
+      "concern": "Loads of 50 MW to 200 MW paired with nearby generation have no coordinated study path.",
+      "bins": [
+        "pr:proximate",
+        "pr:colo"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "The Tariff should state clearly what happens to a paired generator's interconnection service if the load is delayed, curtailed, defaults or exits before the fifteen-year period ends, so that the generator's lenders can assess that risk at financial close.",
+      "concern": "A paired generator's interconnection rights need to be spelled out if the load leaves.",
+      "bins": [
+        "th:credit",
+        "pr:colo"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "I encourage the Commission to confirm that battery storage, alone or with solar, may also serve as the paired resource in LARS.",
+      "concern": "Storage should qualify as paired generation.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 3
+    },
+    {
+      "id": 6,
+      "text": "I support this structure, which protects other customers from cost shifts.",
+      "concern": "He supports pro forma cost recovery agreements and the transparency dashboard.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 7,
+      "text": "Cost estimates and true-up mechanisms that are predictable, and bounded where possible, make the load a more creditworthy counterparty and the generation serving it easier to finance.",
+      "concern": "Predictable cost terms help finance the generator serving the load.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 4
+    },
+    {
+      "id": 8,
+      "text": "Uncertainty on this point would affect the financing of generation that is already serving the grid.",
+      "concern": "Existing generators should not lose service or absorb new upgrade costs.",
+      "bins": [
+        "topic:existing-generator-protection"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Keep MISO's defined review periods",
+      "stance": "support",
+      "description": "He supports MISO's set study cycles and review periods because solar projects financed against a federal credit with a deadline cannot absorb open-ended studies.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Cost agreements protect customers and lenders",
+      "stance": "support",
+      "description": "He supports the pro forma cost recovery agreements and asks for predictable, bounded estimates.",
+      "quote_ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Paired generation study needs fixes",
+      "stance": "mixed",
+      "description": "He supports the paired-generation study but asks for a path for smaller pairs, confirmation that storage can be the paired resource, and clear terms if the load exits.",
+      "quote_ids": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Smaller proximate pairs lack a path",
+      "stance": "mixed",
+      "description": "He notes that loads of 50 MW to 200 MW served by nearby generation have no coordinated study and asks FERC to ask MISO about it.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Lenders need clear exit terms",
+      "stance": "mixed",
+      "description": "He says generator lenders need to know what happens to interconnection service if a paired load defaults or exits, and that predictable load obligations make the pair easier to finance.",
+      "quote_ids": [
+        4,
+        7
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "MISO filing moves toward financeable terms",
+      "stance": "support",
+      "description": "He sees the filing as a step toward terms lenders can underwrite and asks FERC to keep its defined timelines.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:existing-generator-protection",
+      "name": "Protect existing generators' service",
+      "stance": "mixed",
+      "description": "He asks FERC to confirm that deferral of service, interim service and curtailment terms do not reduce existing generators' interconnection service or shift new upgrade costs onto them.",
+      "quote_ids": [
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261120-5248",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-11-20",
+  "source_text": "sources/filings/text/20261120-5248_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "proximate",
+      "study"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

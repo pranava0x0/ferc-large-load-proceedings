@@ -1,0 +1,353 @@
+--- PAGE 1 ---
+1 
+ 
+Before the 
+FEDERAL ENERGY REGULATORY COMMISSION 
+Washington, DC 20426 
+ 
+In the Matter of 
+) 
+) 
+ 
+Petition of the North American Electric 
+Reliability Corporation for Approval of 
+Revisions to the NERC Rules of Procedure 
+Regarding Computational Load and Request for 
+Expedited Action 
+) 
+) 
+) 
+) 
+) 
+) 
+Docket No. RR27-1-000 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+COMMENTS OF EDGECONNEX, INC. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Sean A. Lev 
+Katie Mellinger 
+HWG LLP 
+1919 M Street NW 
+Eighth Floor 
+Washington, DC 20036 
+slev@hwglaw.com 
+(202) 730-1349 
+ 
+ 
+Counsel for EdgeConneX, Inc. 
+ 
+November 20, 2026
+--- PAGE 2 ---
+2 
+ 
+I. 
+Introduction and Summary 
+ 
+EdgeConneX, Inc. (“ECX”) appreciates the opportunity to intervene and comment in the 
+Federal Energy Regulatory Commission’s (“FERC” or “Commission”) proceeding concerning 
+the North American Electric Reliability Corporation’s (“NERC”) Petition and Request for 
+Expedited Action to approve revisions to NERC’s Rules of Procedure (“ROP”) concerning 
+Computational Loads.1   
+ 
+ECX is a Virginia-headquartered data center developer and provider that offers custom-
+built solutions for a broad range of clients, including hyperscale cloud providers, Super 
+Intelligence firms, and content delivery network providers, in more than twenty countries.2  ECX 
+operates data centers in twenty-six United States cities and plans to expand U.S. operations in the 
+coming years.  ECX supports efforts aimed at promoting Bulk Power System (“BPS”) reliability 
+but respectfully urges the Commission to ensure that revisions to NERC’s ROP account for the 
+distinct roles and capabilities of the full range of stakeholders operating within the computational 
+loads ecosystem and encompass entities best positioned to fulfill future reliability obligations.   
+ 
+Under the Federal Power Act, the Commission may approve a rule proposed by NERC 
+only if the rule is just, reasonable, not unduly discriminatory or preferential, in the public 
+interest, and consistent with Electric Reliability Organization (“ERO”) certification criteria.3  
+ 
+1  See generally Petition of the North American Electric Reliability Corporation for Approval 
+of Revisions to the NERC Rules of Procedure to Establish Computational Load Owner and 
+Computational Load Operator Registration Criteria, Docket No. RR27-1-000 (Oct. 21, 
+2026) (“NERC Petition”). 
+2  About EdgeConneX, EDGECONNEX, https://www.edgeconnex.com/company/about-
+edgeconnex/ (last visited Nov. 20, 2026).  
+3  16 U.S.C. § 824o(f).  ERO certification criteria can be found within Section 215(c) of the 
+Federal Power Act and include independence from BPS users, owners, and operators and 
+balanced decision making that affords transparency, reasonable notice, opportunity for public 
+comment, and due process.  16 U.S.C. § 824o(c).
+--- PAGE 3 ---
+3 
+ 
+Applying that standard, the Commission has appropriately declined to approve past NERC 
+proposals when it has identified gaps in NERC’s analysis that create uncertainty about how 
+certain NERC reliability requirements will be performed following a change.4  
+ 
+The same analysis applies here.  The Commission should reject NERC’s proposed ROP 
+revisions because, among other fundamental flaws, they fail to create a certain and predictable 
+regulatory regime; threaten to impose obligations on entities that do not control the relevant 
+functions and information; and rely on the availability of NERC mechanisms that are unlikely to 
+apply in many situations. 
+II. 
+NERC’s Proposed ROP Revisions Are Arbitrary and Do Not Provide the 
+Certainty and Predictability that the Commission’s Precedents Require.   
+ 
+NERC requests that the Commission approve revisions to Appendix 2, Appendix 5A, and 
+Appendix 5B of the ROP that create “Computational Load Owner” (“CLO”) and “Computational 
+Load Operator” (“CLOP”) functional entities.5  NERC proposes to define a CLO as an “entity 
+that owns and maintains a Computational Load Site,” and a CLOP as “an entity that operates a 
+Computational Load Site.”6  However, as ECX and other stakeholders warned in comments to 
+ 
+4   See Order on Electric Reliability Organization Risk Based Registration Initiative and 
+Requiring Compliance Filing, 150 FERC ¶ 61,213 ¶¶ 37–38 (2015) (“2015 FERC Reliability 
+Order”). 
+5  See NERC, Definitions Used in the Rules of Procedure, Appendix 2 to the Rules of 
+Procedure (proposed Aug. 2026) (“NERC Proposed Appendix 2”); NERC, Appendix 5A 
+Organization Registration and Certification Manual, (proposed Aug. 2026) (“NERC 
+Proposed Appendix 5A”); NERC, Appendix 5B: Statement of Compliance Registry Criteria 
+Revision 9 (proposed Aug. 2026) (“NERC Proposed Appendix 5B”).  
+6  NERC Proposed Appendix 2 at 7.  NERC proposes to define “Computational Load Site” as 
+“one or more buildings, structures, or installations at a single location that (1) [p]rimarily 
+contains information technology infrastructure used for: creating, executing, and delivering 
+software applications and services; [super] intelligence training, deployment, and delivery; 
+cryptocurrency mining; or other computational activities at a data center; and (2) is supplied 
+through electrical equipment that is connected to the BPS.” Id.
+--- PAGE 4 ---
+4 
+ 
+NERC,7 it is unclear whether these definitions apply to colocated tenants that operate 
+information technology at Computational Load Sites.  This ambiguity creates enormous 
+regulatory uncertainty and renders NERC’s proposal unreasonable and unlawful because 
+colocated tenants often exclusively possess the capability or information necessary to comply 
+with NERC’s proposed standards. 8   
+ 
+For instance, NERC’s proposed standard CLO-001-1 anticipates CLOs providing studies 
+and modeling data as requested by Transmission Owners and Distribution Providers.9  Many 
+potential CLO registrants, such as ECX, however, do not own or operate any servers that hold or 
+manage computational data.  Rather, that equipment is owned and controlled by the tenants at its 
+sites, so, depending on the nature of the data requested, ECX may not possess the information 
+necessary to respond to such requests or create forecasts based on tenants’ actual future 
+ 
+7  NERC, Comments Submitted on Proposed Revisions to the NERC Rules of Procedure (2026), 
+https://www.nerc.com/globalassets/who-we-are/rules-of-procedure/proposed/comments-on-
+computational-loads-rop---sept.pdf (“Comments on NERC Revisions”) (See comments of 
+ECX, Data Center Coalition, Electric Reliability Council of Texas, Inc. (“ERCOT”), Google, 
+Microsoft). 
+8  Id.  
+9  See NERC, CLO-001-1 – Computational Load Interconnection, Studies, & Modeling Data, 
+Requirement R8, at 6–7 (2026) (“NERC Proposed Standard CLO-001-1”) (“Each Planning 
+Coordinator and each of its Transmission Planners shall jointly develop steady-state, 
+dynamics, and short circuit modeling data requirements and reporting procedures for 
+Computational Load Sites. . . .” The data must include “[p]arameters, settings, and 
+capabilities related to cessation, tripping, Ride-through, and post-Disturbance recovery; [t]he 
+amount or percentage of information technology infrastructure; and [t]he expected use(s) or 
+behavior(s) of the information technology infrastructure.”  See also id. Requirement R9, at 7 
+(“Each Computational Load Owner shall provide steady-state, dynamics, and short circuit 
+modeling data for Computational Load Sites to its Transmission Planner(s) and Planning 
+Coordinator(s) according to the data requirements and reporting procedures developed by its 
+Planning Coordinator and Transmission Planner in Requirement R8. . . .”).  See generally id. 
+Requirements R4, R5, R10, & R 11, Measures M5, M9 –11, at 5–9.
+--- PAGE 5 ---
+5 
+ 
+behavior.10  Beyond that, under its lease agreements with its tenants, ECX is subject to strict 
+confidentiality agreements that would in many cases prevent it from sharing any information it 
+does have as to future usage.  Thus, even though ECX may be regulated as a CLO under NERC’s 
+proposal, to the extent that Transmission Owners and Distribution Providers require forecasts of 
+actual future behavior, it cannot meet the requirements of NERC’s standards.     
+ 
+The same mismatch between NERC’s proposed definitions and the actual responsibilities 
+of regulated parties is present under proposed CLO-002-1, which would require CLOs and 
+CLOPs to provide data and information relevant to real-time monitoring and assessment11 and 
+CLOPs to comply with Operating Instructions that Transmission Operators, Balancing 
+Authorities, or Reliability Coordinators issue.12  In particular, in a colocated tenant scenario, 
+ECX cannot provide the required information at the individual tenant level because tenants 
+generally possess their own specific data and maintain the exclusive authority to release such 
+data.  Moreover, even where prospective registrants have access to tenant information relevant to 
+CLO-001-1 or CLO-002-1, lease agreements, including those between ECX and its tenants, are 
+again subject to strict confidentiality requirements that often prevent information sharing.   
+ 
+10  ECX can and does currently provide such studies and models based on public load 
+forecasting information (e.g., IEEE publishes data and load sets demonstrating their 
+understanding of how SI performs) that utilities to date have accepted.  See Mohamad 
+Nassereddine, Multi-Scale Hourly Electrical Load Dataset for AI-Driven Data Centers: 
+Active and Reactive Power from CPU/GPU to Facility Level, IEEE DATAPORT (Nov. 4, 
+2026), https://ieee-dataport.org/documents/multi-scale-hourly-electrical-load-dataset-ai-
+driven-data-centers-active-and-reactive.  
+11  See NERC, CLO-002-1 – Computational Load Operational Data and Communications, 
+Requirements R4–7, Measures M4–7, at 6–7 (2026) (“NERC Proposed Standard CLO-002-
+1”).  
+12  See id., Requirement R8 at 7 (“Each Computational Load Operator shall comply with each 
+Operating Instruction issued by its Transmission Operator(s), Balancing Authority, or 
+Reliability Coordinator unless such action cannot be physically implemented or it would 
+violate safety, equipment, regulatory, or statutory requirements.”).
+--- PAGE 6 ---
+6 
+ 
+ 
+NERC claims to recognize that “entities may have differing organizational structures and 
+business relationships” and suggests that the reference to an entity that “owns and maintains” a 
+site clarifies which entity should be a CLO for purposes of its definition because the CLO “is 
+intended to be the entity that plays a more active role in ownership.”13  But that supposed 
+clarification does nothing at all to address circumstances where a tenant, not an owner, has 
+access to the information and operations relevant to NERC standards.  It thus does not 
+adequately address the problem ECX and others have recognized. 
+ 
+In these and other ways, NERC’s proposed ROP revisions, coupled with the proposed 
+Reliability Standards, could establish an unworkable system that holds registrants responsible for 
+complying with requirements they lack the authority or operational capability to meet.  The 
+proposals at issue here thus fail to provide the certainty and predictability that the Commission 
+has properly mandated when reviewing prior NERC proposals.14  Beyond that, it would be 
+contrary to the public interest and sound policy to impose obligations on some entities that do not 
+possess the ability to meet them while not imposing similar obligations on those that do. 
+III. 
+NERC Has Not Adequately Explained or Justified its Treatment of Colocated 
+Tenants Under the Proposed ROP Revisions.  
+ 
+Under Section 215(f) of the Federal Power Act, NERC must provide an explanation of 
+the “basis” and “purpose” of its proposed rule.15  While NERC has provided an explanation 
+supporting its overall goal of registering Computational Load entities, NERC has not provided an 
+ 
+13  NERC Petition at 28.  
+14   2015 FERC Reliability Order ¶ 37 (“While NERC provides a considerable amount of 
+information and analysis regarding the proposed elimination of the load-serving entity 
+function, we nonetheless find that NERC's analysis is incomplete . . . . Upon elimination of 
+the load-serving entity as a registered function, it is unclear whether and how some entities 
+will continue to provide information or who will assume their obligations.”) 
+15  16 U.S.C. § 824o(f).
+--- PAGE 7 ---
+7 
+ 
+adequately reasoned justification for its decision not to explicitly address colocated tenants 
+within its criteria.  Indeed, if anything, its explanation confirms that its proposal flunks the 
+certainty and predictability requirements the Commission has imposed in similar cases.16 
+ 
+In particular, NERC itself contemplates that, far from providing clear guidance that can 
+be readily applied, its definitions will merely set the stage for a series of case-by-case, ad hoc 
+decisions by Regional Entities based on criteria that are not set out in the proposed ROP 
+revisions.  In response to commenters’ concerns regarding tenant control of data and operational 
+capability, “NERC acknowledge[d] that the business structures and relationships within 
+computational loads are varied or multi-layered and that compliance responsibilities should fall 
+on those who have the authority or capability to carry them out,” but it then declined to adjust its 
+proposed registration framework.17    
+ 
+NERC did not then provide a clear proposal to address the reality that NERC 
+acknowledged – that tenants often control necessary information and functions.  Instead, it 
+proposes that the Commission give it a blank check to allow the Regional Entities to address 
+these serious concerns later in individual cases.18  According to NERC, its rules provide various 
+mechanisms for addressing these issues down the road, and “Regional Entities during the 
+registration process will assist candidate Computational Load Owners on the appropriate 
+registration structure for their particular circumstance so that the entities on the NERC 
+Compliance Registry are those that will be responsible for the applicable NERC Reliability 
+ 
+16  See 2015 FERC Reliability Order ¶¶ 37–38 (declining to approve NERC’s proposed 
+revisions to its ROP to eliminate the load-serving entity function because “gaps in NERC’s 
+analysis” left uncertainty about how certain reliability tasks would be performed). 
+17  NERC, Consideration of Comments: Rules of Procedure (ROP) Revisions to Appendices 2, 
+5A, and 5B (Computational Load Owner and Computational Load Operator), at 6 (2026).  
+18  Id. at 5.
+--- PAGE 8 ---
+8 
+ 
+Standards requirements.”19  On its face, NERC’s statement confirms that its proposals do not 
+meet the Commission’s established standards because they are “vague, potentially unenforceable 
+and may lack safeguards to produce consistent results.”20  The Commission should reject these 
+proposals on that basis. 
+ 
+Even beyond that, NERC’s proposals are flawed because the mechanisms it cited as ways 
+to address these issues even on an ad hoc basis will often be inapplicable and/or unworkable.  
+For instance, the Joint Registration Organization (“JRO”) mechanism21 that NERC identified 
+allows an entity to enter a written agreement with one or more other entities that would otherwise 
+be required to register with NERC, under which one entity agrees to register as a “Lead Entity” 
+to act on behalf of those other entities for one or more function types.22  If, as appears to be the 
+case, colocated tenants are not required to register under NERC’s proposal, then this mechanism 
+would not apply.  Similarly, Coordinated Functional Registrations (“CFR”)23, under which 
+entities may enter a written agreement to allocate registration and compliance responsibilities for 
+one or more Reliability Standard(s) and/or one or more requirements/sub-requirements within 
+Reliability Standards to a “Lead Entity,” appear not to offer relief because this mechanism would 
+require tenants to independently register with NERC, which tenants may be unwilling to do 
+ 
+19   Id. at 3–5.   
+20  Transmission Planning Reliability Standards, Order No. 762, 139 FERC ¶ 61,060 ¶ 12 
+(2012) (emphasis added).  See also 2015 FERC Reliability Order ¶ 38 (“NERC provides a 
+general assessment that load-serving entity functions will continue to be performed by the 
+de-registered entities, or others, pursuant to tariffs, interconnection agreements, or similar 
+provisions.  We find this general explanation to be inadequate.”). 
+21  See NERC, Rules of Procedure, at 44, 52–53 §§ 501(1.1)(b), 507 (2023).  
+22  Through the JRO, the Lead Entity would be responsible for all compliance, including 
+reporting requirements, for the function types covered by the JRO for itself and on behalf of 
+the other participating entities.  Id.  
+23  See id. at 44, 53–55 §§ 501(1.1)(c), 508.
+--- PAGE 9 ---
+9 
+ 
+absent a regulatory obligation.24  It could also be challenging for CLOs or CLOPs to secure 
+tenants’ agreement to assume some registration and compliance responsibilities.   
+ 
+Likewise, NERC has noted that Appendix 5B to NERC’s ROP enables an entity that is a 
+candidate for registration to avoid having to register or comply with approved NERC Reliability 
+Standards and/or associated Requirements, if the entity explicitly transfers its responsibilities for 
+compliance, including reporting, by written agreement to another entity.25  This other entity 
+would register with NERC under the appropriate functional registry category and take on 
+responsibility for the assigned compliance requirements.  Again, in the event tenants do not fall 
+within NERC’s proposed functional entity definitions, such mechanism would necessarily rely 
+upon tenants to (1) voluntarily sign agreements under which the CLO “explicitly transfers” to 
+them its responsibilities for compliance and (2) register and become subject to NERC authority.  
+Absent a regulatory requirement, tenants have little incentive to take on such obligations.  
+NERC’s proposals are thus not merely uncertain and unlikely to lead to consistent application, 
+but they are also unlikely even to apply in many circumstances.   
+IV. 
+CONCLUSION 
+ 
+The Commission should reject NERC’s proposed ROP revisions because they are unclear 
+and could establish an unreasonable regulatory framework that imposes obligations on entities 
+incapable of fulfilling them, while excluding entities that may be singularly capable of doing so.  
+ 
+24  Each party to a CFR must meet the function criteria and be registered, and a Lead Entity will 
+be identified to take full responsibility for complying with the particular Reliability Standards 
+and/or Requirements/sub-Requirements identified within the written agreement.  Id.  
+25  NERC Proposed Appendix 5B at 5 n.6 (“Exclusion: An entity will not be registered based on 
+these criteria if responsibilities for compliance with approved NERC Reliability Standards or 
+associated Requirements including reporting have been transferred by written agreement to 
+another entity that has registered for the appropriate function for the transferred 
+responsibilities, including bilateral agreements and Sections 501, 507, and 508 of the NERC 
+Rules of Procedure.”).
+--- PAGE 10 ---
+10 
+ 
+Moreover, NERC has failed to adequately justify its approach, particularly given its reliance on 
+existing ROP registration mechanisms that could result in unpredictable and inconsistent 
+application of NERC’s proposed reliability standards, if they can be employed at all.  
+Respectfully submitted, 
+ 
+ 
+ 
+ 
+ 
+ 
+Sean A. Lev 
+Katie Mellinger 
+HWG LLP 
+1919 M Street, NW 
+Eighth Floor 
+Washington, DC 20036 
+slev@hwglaw.com 
+(202) 730-1349 
+ 
+ 
+November 20, 2026  
+ 
+ 
+ 
+Counsel for EdgeConneX, Inc.

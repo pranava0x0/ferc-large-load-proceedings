@@ -1,0 +1,103 @@
+{
+  "accession": "20261109-5054",
+  "filer": "Jacquelyn Omosunbo Omotalade",
+  "org_type": "individual",
+  "target": "NERC's petition to register computational load entities",
+  "overall_summary": "A Pennsylvania resident supports the registry and the 50 MW, 100 kV thresholds. She asks FERC to clarify how sites with onsite generation are treated, to make registration data usable by state processes, and to allow reasonable compliance lead time without retroactive burdens.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support the petition's core objective.",
+      "concern": "Supports the registry as a planning tool.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Grid planners cannot manage what they cannot see, and the rapid, software-driven load behavior NERC describes is a real planning problem.",
+      "concern": "Load visibility is needed for planning.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "I ask the Commission to direct clarification that coverage turns on the physical interconnection itself: a campus with onsite primary generation that nonetheless interconnects at 100 kV or above should be registered, while a facility with no Bulk Power System connection should not be swept in by ambiguity.",
+      "concern": "Asks FERC to clarify that registration follows the physical grid connection, including for sites with onsite generation.",
+      "bins": [
+        "topic:co-located-generation"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "I ask the Commission to consider how the registry can support - without duplicating or preempting - state-level visibility into large computational loads, including appropriate public access to non-sensitive registration information.",
+      "concern": "Wants registry data to serve state siting and tariff decisions.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "text": "Registration should carry a reasonable compliance lead time, should not apply retroactive burdens to operating facilities, and should stay coordinated with the reliability standards under development in Docket No. RD26-7-000 so that registered entities face a stable, coherent set of expectations.",
+      "concern": "Wants lead time, no retroactivity and alignment with the standards docket.",
+      "bins": [
+        "topic:implementation-timeline"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Registry is needed and should serve states",
+      "stance": "support",
+      "description": "The filer says planners cannot manage load they cannot see and backs the registry. She asks that non-sensitive registration data support state-level visibility without preempting state processes.",
+      "quote_ids": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "key": "topic:co-located-generation",
+      "name": "Clarify onsite generation sites by interconnection",
+      "stance": "mixed",
+      "description": "The filer asks FERC to direct that coverage follows the physical interconnection at 100 kV or above, so onsite generation does not exempt a connected campus and an unconnected site is not swept in.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:implementation-timeline",
+      "name": "Allow lead time and no retroactivity",
+      "stance": "mixed",
+      "description": "The filer asks for reasonable compliance lead time, no retroactive burdens on operating facilities, and coordination with the reliability standards under development.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261109-5054",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-11-09",
+  "source_text": "sources/filings/text/20261109-5054_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry"
+    ],
+    "rg": []
+  }
+}

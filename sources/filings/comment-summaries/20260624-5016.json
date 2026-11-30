@@ -1,0 +1,79 @@
+{
+  "accession": "20260624-5016",
+  "filer": "Debra Ann Ostroski",
+  "org_type": "individual",
+  "target": "FERC's June 18 show cause order to MISO",
+  "overall_summary": "A Wisconsin resident submits emails with American Transmission Company showing it would not say whether reconductoring could replace a $350 million greenfield line. She says incumbents and developers in MISO avoid cheaper grid-enhancing options.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I formally asked ATC to evaluate upgrading their existing infrastructure (such as reconductoring) as a cheaper, ratepayer-protective alternative to Viridon's $350 million greenfield transmission line.",
+      "concern": "She asked the incumbent to study a cheaper upgrade instead of a new line.",
+      "bins": [
+        "pr:cost",
+        "rg:miso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "This correspondence serves as documented evidence that incumbent utilities and developers in the MISO footprint are actively avoiding the evaluation of cost-effective Grid-Enhancing Technologies and existing line upgrades in favor of more expensive new-build projects.",
+      "concern": "Incumbents in MISO avoid cheaper grid-enhancing and upgrade options.",
+      "bins": [
+        "rg:miso",
+        "topic:grid-enhancing-technologies"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Cheaper upgrades protect ratepayers",
+      "stance": "support",
+      "description": "The filer asked the incumbent utility to evaluate reconductoring as a ratepayer-protective alternative to a $350 million new line.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "MISO incumbents avoid cheaper alternatives",
+      "stance": "oppose",
+      "description": "The filer says utilities and developers in MISO refuse to evaluate existing line upgrades in favor of costlier new builds.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:grid-enhancing-technologies",
+      "name": "Evaluate grid-enhancing technologies first",
+      "stance": "support",
+      "description": "The filer wants cost-effective grid-enhancing technologies and existing line upgrades evaluated before new-build projects.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260624-5016",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-06-24",
+  "source_text": "sources/text/abeyance/filing-20260624-5016.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

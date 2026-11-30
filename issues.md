@@ -7,6 +7,20 @@ Format: date · area · description · root cause (code/test/data/source) · sta
 
 ## Open
 
+- **2026-11-29 · data · three comparison bullets for SPP stated a figure their quote did not carry.** The
+  bullet for the PALS deposit named a $2,000 fee, the cost bullet named $500,000 and the nearby-generation
+  bullet named 5 MW, while each quote held only part of that. The page test passed because it checks that the
+  quote is on the page, not that the bullet's number is in the quote. Root cause: test gap. Fixed: the bullets
+  and one quote are corrected, and `tests/response-analysis.test.mjs` now requires every dollar, MW and percent
+  figure in a bullet or parameter to be in its quote. Durations are exempt because filings spell them out.
+- **2026-11-29 · data · two comments have no page numbers.** Anthony Salisbury's two ISO-NE comments
+  (20261123-5193, 20261125-5185) were lodged as plain text, so the reader shows one unnumbered page and their
+  18 quotes link to the text without a page. Source-side; not a gap to close.
+- **2026-11-29 · data · stance in the comment analysis is toward what the filer answered, which is not always
+  the reform.** Constellation opposes the PJM owners' clarification request and its bin on eligibility reads
+  "support" for looser terms. The page says whose stance it is and names the target beside each filer; a
+  reviewer should still read these 36 before the "not yet reviewed" label comes off. Open.
+
 - **2026-11-11 · test/data · the quote sweep never reached the "Where things stand" track cards, so five
   quotes shipped checked by nothing.** `tools/verify-quotes.mjs` sweeps timeline bodies, briefing questions,
   docket prose and the Overview summary, but not `tracks[].status.line` — the card that restates the same
@@ -830,6 +844,15 @@ Format: date · area · description · root cause (code/test/data/source) · sta
   20250423-5217 (ACEG, co-location) timed out twice. **Root cause:** source-side (restricted) and environment (timeout).
   **Status:** Open for 20250423-5217 (retry); the five restricted files are a known structural gap, do not re-fetch.
 
+### 2026-11-29 · record tier · a 4,906-page petition ingested whole
+- **Area:** `tools/ingest-record-tier.py`. **What:** NERC's RD27-3 petition produced 8.7 MB of page text and a 17 MB reader, nearly all of it exhibits. **Root cause:** code bug; ingest had no way to keep a filing's argument and leave its exhibits to eLibrary. **Status:** Fixed; `BODY_PAGES` caps the petition at 66 pages and the reader states the range.
+
+### 2026-11-29 · readers · position quote checked against the cover letter
+- **Area:** `tools/build-filing-readers.mjs`, `tools/build-record-data.mjs`, `docs/js/app.js`. **What:** EdgeConneX's quote is on p. 3 of the filing's second file; the build checked it against the one-page cover letter and the app would have linked there. **Root cause:** code bug; a position's reading was always the first file of its accession. **Status:** Fixed with an optional `quote_slug`, validated to be a reading of the same accession.
+
+### 2026-11-29 · tests · ER27-484 notice no longer a known gap
+- **Area:** `tests/procedural.test.mjs`. **What:** the board test listed ER27-484 as unverifiable because its notice (20261113-3088) was not committed. It is now in the record tier, so the test checks 28 dockets and allows one exception (EL26-68). **Root cause:** test bug (stale exception list). **Status:** Fixed.
+
 ### 2026-11-21 · record tier · tariff sheets ingested as readings
 - **Area:** `tools/ingest-record-tier.py`. **What:** SPP's clean and redline tariff sheets (`Clean8548-….pdf`, `Marked8551-….pdf`) were kept as readings. **Root cause:** code bug; `\bclean\b` does not match before a digit. **Status:** Fixed in the Nov 21 refresh commit; the filter now uses letter lookarounds.
 
@@ -847,3 +870,18 @@ Format: date · area · description · root cause (code/test/data/source) · sta
   protest as "mixed" (it asks FERC to reject or accept and suspend) and the consumer advocates' protest as
   "against" (it protests specific provisions, not the whole filing). A read stance now sets the side, and
   `build-record-data` stops when tenets.json disagrees with one. Status: Fixed.
+- **2026-11-28 · Reading queue · extension motions counted as replies** (code). `PROCEDURE` in
+  `tools/curation-queue.mjs` ended its match at the first period, so "Motion of … et al. for Extension of Time"
+  and "… Operator Inc. for Extension …" were queued as positions to read. Fixed with an abbreviation allowance and
+  four regression titles. Status: Fixed.
+- **2026-11-28 · Filing matrix · NYISO row still said comments were due Dec 7** (data). The Nov 18 errata notice
+  moved ER27-517 to Dec 14 and the timeline said so; the matrix gist did not. CAISO's row likewise gave Dec 7 for a
+  filing whose live docket (ER27-532) carries Dec 16. Both corrected. Status: Fixed.
+- **2026-11-28 · EL26-68 · SPP's Nov 20 response is not public** (source). Cited in a Nov 24 motion as served on
+  the parties; absent from the sheet on Nov 28. Status: Open, recheck next sweep.
+
+
+- **2026-11-29 · record tier · Cheyenne Light's Nov 24 expansion agreement (20261124-5257) did not download.**
+  eLibrary lists four files and `fetch-filing-originals` captured none, twice. Likely filed privileged or as
+  tariff XML only. Root cause: source side, not confirmed. Status: Open; check the file list in a browser before
+  retrying.

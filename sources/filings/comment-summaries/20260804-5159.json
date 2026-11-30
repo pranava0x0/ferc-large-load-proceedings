@@ -1,0 +1,123 @@
+{
+  "accession": "20260804-5159",
+  "filer": "Constellation Energy Generation",
+  "org_type": "generator_ipp",
+  "target": "the PJM Transmission Owners' request for clarification of the large load show cause order",
+  "overall_summary": "Constellation asks FERC to deny the PJM transmission owners' request to define proximate and co-located loads by the Point of Change in Ownership. It also asks that eligibility terms not be so strict that they block large loads or delay interconnection.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Commission should not grant this clarification with respect to Co-Located Loads, as it has already ruled twice that the Point of Interconnection and not the Point of Change in Ownership is the appropriate point.",
+      "concern": "FERC already settled that the Point of Interconnection is the reference point for co-located load.",
+      "bins": [
+        "pr:colo",
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "This request for clarification is a thinly-veiled collateral attack on the Commission’s previous rulings in Docket Numbers ER26- 1088-000 and ER26-1479-000.",
+      "concern": "The request relitigates earlier rulings.",
+      "bins": [
+        "pr:colo",
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "the Commission should clarify that any eligibility requirements PJM and the Transmission Owners propose in their initial filings must not be so prescriptive as to improperly disqualify large loads, foreclosing any benefits that help avoid unnecessary transmission upgrades and reduce strain on the grid.",
+      "concern": "Eligibility rules should not disqualify large loads that avoid upgrades.",
+      "bins": [
+        "pr:proximate",
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "clear direction from the Commission is necessary to ensure that PJM and Transmission Owners propose terms and conditions that facilitate, rather than frustrate, large load interconnections.",
+      "concern": "FERC should direct terms that speed large load interconnection.",
+      "bins": [
+        "pr:study",
+        "rg:pjm"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:colo",
+      "name": "Keep Point of Interconnection for co-location",
+      "stance": "oppose",
+      "description": "Constellation says FERC has twice ruled the Point of Interconnection is the right point and the owners' request is a collateral attack.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Eligibility rules must not exclude large loads",
+      "stance": "support",
+      "description": "Constellation asks FERC to clarify that proximate-load eligibility terms cannot be so prescriptive that they disqualify loads.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Direct terms that speed interconnection",
+      "stance": "support",
+      "description": "Constellation wants clear FERC direction so PJM and owners propose terms that encourage new transmission services and speedy interconnection.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Request relitigates settled rulings",
+      "stance": "oppose",
+      "description": "Constellation says the clarification request collaterally attacks prior orders.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM owners' proposals risk frustrating interconnection",
+      "stance": "oppose",
+      "description": "Constellation says PJM and its transmission owners have proposed provisions that restrict or discourage new services for large loads.",
+      "quote_ids": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260804-5159",
+  "proceeding": "sc-pjm",
+  "docket": "EL26-67-000",
+  "filed": "2026-08-04",
+  "source_text": "sources/text/abeyance/filing-20260804-5159.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "proximate",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

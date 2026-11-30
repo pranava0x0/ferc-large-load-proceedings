@@ -1,0 +1,67 @@
+{
+  "accession": "20260715-5011",
+  "filer": "Relentless Energy Systems LLC",
+  "org_type": "other",
+  "target": "the Commission's show cause orders on large load interconnection",
+  "overall_summary": "The company submits technical evidence and circuit simulations for a passive device it calls Geometric Phase Isolation. It says the device offloads reactive power at the load and adds interconnection capacity without new rights-of-way.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "This submission details Geometric Phase Isolation (GPI), a passive five‑dimensional LCFVR parallel resonant manifold engineered to physically offload magnetizing VARs at the Point of Load.",
+      "concern": "It presents a passive device that offloads reactive power at the load.",
+      "bins": [
+        "topic:grid-enhancing-technologies"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "By preventing upstream VAR propagation and its associated thermal transit constraints, the GPI manifold materially increases available interconnection capacity without requiring new transmission rights‑of‑way.",
+      "concern": "The device would raise interconnection capacity without new transmission corridors.",
+      "bins": [
+        "topic:grid-enhancing-technologies",
+        "pr:study"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:grid-enhancing-technologies",
+      "name": "Passive hardware offloads reactive power",
+      "stance": "support",
+      "description": "The filer offers its device as a grid-enhancing technology that offloads magnetizing VARs at the point of load.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Add interconnection capacity without new lines",
+      "stance": "support",
+      "description": "The filer says its device raises available interconnection capacity for large loads without new rights-of-way.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-11-29",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "filing-20260715-5011",
+  "proceeding": "sc-multi",
+  "docket": "EL26-67-000",
+  "filed": "2026-07-15",
+  "source_text": "sources/text/abeyance/filing-20260715-5011.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}
