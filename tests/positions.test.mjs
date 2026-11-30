@@ -95,3 +95,13 @@ test("procedure means the motion itself, not a party's answer about it", async (
     "Request for Rehearing of Order Granting Abeyance", "Motion to Protest and for Extension of Time"]) assert.ok(!proc(t), t);
   assert.ok(proc("Motion for Abeyance of Southwest Power Pool, Inc."));
 });
+
+test("a filing read without a stance still shows what it says on its Filings row", () => {
+  const docs = record.groups.flatMap((g) => g.docs);
+  // SPP's CHILL deficiency response has no full reading; its read position is what the row shows.
+  const spp = docs.find((d) => d.accession === "20261119-5176");
+  assert.ok(spp && !spp.summary && spp.position && spp.position.quote, "SPP's deficiency response shows its read summary and quote");
+  assert.equal(spp.stance, undefined, "an operator's own filing carries no stance");
+  const noted = docs.filter((d) => d.position && !d.stance && !d.summary);
+  assert.ok(noted.length >= 5, `only ${noted.length} unstanced filings show a read summary in place of "Not yet read"`);
+});

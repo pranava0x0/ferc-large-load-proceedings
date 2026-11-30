@@ -880,3 +880,8 @@ Format: date · area · description · root cause (code/test/data/source) · sta
 - **2026-11-28 · EL26-68 · SPP's Nov 20 response is not public** (source). Cited in a Nov 24 motion as served on
   the parties; absent from the sheet on Nov 28. Status: Open, recheck next sweep.
 
+
+- **2026-11-29 · record tier · Cheyenne Light's Nov 24 expansion agreement (20261124-5257) did not download.**
+  eLibrary lists four files and `fetch-filing-originals` captured none, twice. Likely filed privileged or as
+  tariff XML only. Root cause: source side, not confirmed. Status: Open; check the file list in a browser before
+  retrying.

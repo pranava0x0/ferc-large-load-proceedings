@@ -12184,6 +12184,27 @@
   ]
  },
  {
+  "accession": "20261124-3091",
+  "dockets": [
+   "ER26-3552-001"
+  ],
+  "filed": "2026-11-24",
+  "filer": "SECRETARY OF THE COMMISSION - FERC",
+  "description": "Combined Notice of Filings #1, November 24, 2026: This notice contains information concerning multiple filings received by FERC.",
+  "title": "Combined Notice of Filings #1, November 24, 2026: This notice contains information concerning multiple filings received by FERC",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-3091",
+  "files": [
+   {
+    "label": "CNF112426.docx",
+    "bytes": 34294,
+    "sha256": "752ded6d3eca6a31bc92133b1410ba63f45e0f45573bf8af1a86db5b6c2d055a",
+    "text": "sources/filings/text/20261124-3091_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
   "accession": "20261124-5062",
   "dockets": [
    "ER27-484-000"
@@ -12446,6 +12467,27 @@
     "bytes": 53625,
     "sha256": "64f551e87187da5c7bd08cd37517b6c6c92849fd8e9f1e28242e5f59382464f2",
     "text": "sources/filings/text/20261125-3002_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261125-3046",
+  "dockets": [
+   "ER27-634-000"
+  ],
+  "filed": "2026-11-25",
+  "filer": "SECRETARY OF THE COMMISSION - FERC",
+  "description": "Combined Notice of Filings #1, November 25, 2026: This notice contains information concerning multiple filings received by FERC.",
+  "title": "Combined Notice of Filings #1, November 25, 2026: This notice contains information concerning multiple filings received by FERC",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261125-3046",
+  "files": [
+   {
+    "label": "CNF112526.docx",
+    "bytes": 34173,
+    "sha256": "d4042e997545fe906de45a46da0d8cd562dac913a8051430f2d7adcfb0e935ae",
+    "text": "sources/filings/text/20261125-3046_001.txt",
     "pages": null
    }
   ]

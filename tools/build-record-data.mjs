@@ -80,6 +80,16 @@ export function build() {
     positions.set(acc, { speaker: v.speaker, title: v.title, text: v.text, stance: v.stance, locator: v.locator, ...(v.quote ? { quote: v.quote, pg: v.quote_page, ...(v.quote_slug ? { slug: v.quote_slug } : {}) } : {}),
       target: v.target || (v.slugs.some((x) => /^(?:order-|e-\d)/.test(x)) ? "FERC’s order" : "the proposal") });
   }
+  // A filing read for this site without a stance (an owner's own tariff filing, a procedural motion) still shows
+  // what it says on its Filings row, when exactly one direct position describes it.
+  const notes = new Map(), noteCount = new Map();
+  for (const v of readJSON("sources", "filings", "perspectives.json")) {
+    const acc = /accession_number=([\d-]+)/.exec(v.url || "")?.[1];
+    if (!acc || v.kind !== "party" || v.relation !== "direct" || (v.stance && v.stance !== "procedural")) continue;
+    noteCount.set(acc, (noteCount.get(acc) || 0) + 1);
+    notes.set(acc, { speaker: v.speaker, title: v.title, text: v.text, locator: v.locator, ...(v.quote ? { quote: v.quote, pg: v.quote_page, ...(v.quote_slug ? { slug: v.quote_slug } : {}) } : {}) });
+  }
+  for (const [acc, n] of noteCount) if (n > 1 || positions.has(acc)) notes.delete(acc);
   const SC = { "EL26-67": "sc-pjm", "EL26-68": "sc-spp", "EL26-69": "sc-nyiso", "EL26-70": "sc-miso", "EL26-71": "sc-caiso", "EL26-72": "sc-isone" };
   const byId = new Map(proceedings.map((g) => [g.id, { ...g, docs: [] }]));
   const groupOf = (c) => {
@@ -115,6 +125,7 @@ export function build() {
       // protest) states the side itself. Anything else stays unlabeled rather than guessed.
       // A read position (quote-checked) sets the label; a hand-set side must agree with it.
       ...(positions.has(c.accession) ? { position: positions.get(c.accession), stance: stanceText(positions.get(c.accession)), side: sideOf(positions.get(c.accession), cur) } : {}),
+      ...(!positions.has(c.accession) && notes.has(c.accession) ? { position: notes.get(c.accession) } : {}),
       ...(positions.has(c.accession) ? {} : cur.side ? { side: cur.side } : titleSide(c.title) ? { side: titleSide(c.title), sideFrom: "title" } : titleStance(c.title) ? { stance: titleStance(c.title) } : {}),
       ...(cur.pdfUrl || dm.source_url ? { pdfUrl: cur.pdfUrl || dm.source_url } : {}),
       url: c.url || null,
