@@ -36,6 +36,7 @@ function bumpBlock(code, after, opener, from, to, label, edits) {
   if (start < 0) throw Error(`${label}: block "${opener.trim()}" not found`);
   const indent = opener.match(/^\n?( *)/)[1];
   const end = code.indexOf("\n" + indent + "}", start + opener.length);
+  if (end < 0) throw Error(`${label}: no closing brace for "${opener.trim()}"`);
   const body = code.slice(start, end);
   const needle = `asOf: "${from}"`;
   const at = body.indexOf(needle);
@@ -72,7 +73,8 @@ export function bump(code, to, tracks = null) {
   // Prose that names the old date: a person decides whether each sentence is still true. Source notes
   // and labels record when something was read, which stays true, so they are left out; so is a line
   // with no word that marks a state ("not", "still", "pending"...), since a dated event stays true.
-  const re = new RegExp(`\\b(${short(from)}|${long(from).replace(/, \d{4}$/, "")})\\b`, "g");
+  // No `g` flag: a global regex carries lastIndex from one line's .test() into the next and skips matches.
+  const re = new RegExp(`\\b(${short(from)}|${long(from).replace(/, \d{4}$/, "")})\\b`);
   const review = out.split("\n").map((l, i) => [i + 1, l]).filter(([, l]) => re.test(l) && STATE.test(l) && !/^\s*(\/\/|note:|label:|url:|date:|title:)/.test(l)).map(([n, l]) => { const i = l.search(re); return `${n}: …${l.slice(Math.max(0, i - 70), i + 70).trim()}…`; });
   load(out); // the result must still evaluate
   return { from, to, edits, review, code: out };
@@ -80,12 +82,14 @@ export function bump(code, to, tracks = null) {
 
 if (fileURLToPath(import.meta.url) === resolve(process.argv[1] || "")) {
   const args = process.argv.slice(2);
-  const opt = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] : null);
+  const opt = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] ?? "" : null);
   const to = opt("--to");
-  if (!to) { console.error("Usage: node tools/bump-asof.mjs --to YYYY-MM-DD [--tracks a,b] [--write]"); process.exit(2); }
+  const tracksArg = opt("--tracks");
+  if (!to || tracksArg === "" || tracksArg?.startsWith("--")) { console.error("Usage: node tools/bump-asof.mjs --to YYYY-MM-DD [--tracks a,b] [--write]"); process.exit(2); }
   const file = join(ROOT, "docs", "js", "data.js");
   let r;
-  try { r = bump(readFileSync(file, "utf8"), to, opt("--tracks")?.split(",").filter(Boolean) ?? null); }
+  if (tracksArg !== null && !tracksArg.split(",").some(Boolean)) { console.error("bump-asof: --tracks names no track"); process.exit(2); }
+  try { r = bump(readFileSync(file, "utf8"), to, tracksArg?.split(",").filter(Boolean) ?? null); }
   catch (e) { console.error("bump-asof: " + e.message); process.exit(1); }
   for (const e of r.edits) console.log("  " + e);
   console.log(`\n${r.review.length} line(s) still name ${short(r.from)}; restate each that is no longer true:`);

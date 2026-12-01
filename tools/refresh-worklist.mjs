@@ -56,7 +56,7 @@ if (fileURLToPath(import.meta.url) === resolve(process.argv[1] || "")) {
   const args = process.argv.slice(2);
   const dir = args.find((a) => !a.startsWith("--") && args[args.indexOf(a) - 1] !== "--since");
   const since = args.includes("--since") ? args[args.indexOf("--since") + 1] : null;
-  if (!dir || !existsSync(dir) || (since && !/^\d{4}-\d\d-\d\d$/.test(since))) { console.error("Usage: node tools/refresh-worklist.mjs SHEETS_DIR [--since YYYY-MM-DD] [--json]"); process.exit(2); }
+  if (!dir || !existsSync(dir) || (args.includes("--since") && !/^\d{4}-\d\d-\d\d$/.test(since || ""))) { console.error("Usage: node tools/refresh-worklist.mjs SHEETS_DIR [--since YYYY-MM-DD] [--json]"); process.exit(2); }
   const sheets = readdirSync(dir).filter((f) => f.endsWith(".json") && !f.includes("new-rows") && !f.includes("candidate")).map((f) => JSON.parse(readFileSync(join(dir, f), "utf8"))).filter((s) => s.docket);
   if (!sheets.length) { console.error("refresh-worklist: no sheet files in " + dir + "; nothing was checked"); process.exit(1); }
   const known = new Set([...listOf(readJSON("sources", "filings", "record-tier.json")).map((r) => r.accession), ...listOf(readJSON("docs", "reading", "catalog.json")).map((c) => c.accession)]);

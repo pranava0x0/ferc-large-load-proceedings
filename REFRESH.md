@@ -19,7 +19,8 @@ Each mechanical step has a script; the sections below explain the judgment calls
    `python3 tools/ingest-record-tier.py SHEETS_DIR DIR`. A filing whose every file is privileged goes in
    `sources/filings/not-public.json` so the worklist stops listing it.
 4. `node tools/update-coverage.mjs SHEETS_DIR --note "..." --write`: moves `refresh-coverage.json`'s `asOf` and
-   row floors to the sweep. Skipping this leaves the next sweep starting from the old date.
+   row floors to the sweep. Skipping this leaves the next sweep starting from the old date. It refuses a sweep
+   that missed any docket; for a re-sweep of a few dockets, `--partial` raises their floors and leaves `asOf`.
 5. Positions: `node tools/curation-queue.mjs` lists unread replies; `node tools/position-packet.mjs ACC ...`
    prints each one's relief request, conclusion and opening with pages (about 900 words where whole filings ran
    3,000). Give a reading agent the packets, and let it open the full text only when a stance is unclear.

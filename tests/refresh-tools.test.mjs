@@ -64,7 +64,11 @@ test("bump-asof: moves every stamp on the real data.js and leaves unnamed tracks
   assert.ok(after.meta.summary.some((p) => p.startsWith("Where it stands on January 2, 2099")));
   assert.equal(after.tracks[named].status.asOf, to);
   for (const [id, t] of Object.entries(before.tracks)) if (id !== named) assert.equal(after.tracks[id].status?.asOf, t.status?.asOf, id + " was not named and must keep its date");
-  for (const k of ["filings", "commentDates"]) if (before.procedural[k].asOf === before.meta.newsCapture) assert.equal(after.procedural[k].asOf, to);
+  for (const k of ["filings", "commentDates"]) {
+    const expect = before.procedural[k].asOf === before.meta.newsCapture ? to : before.procedural[k].asOf;
+    assert.equal(after.procedural[k].asOf, expect, `procedural.${k}.asOf`);
+  }
+  assert.ok(r.edits.some((e) => e.startsWith("procedural.")), "the procedural stamps were examined");
   // Only the stamps changed: the bump is not a general find-and-replace.
   const changed = code.split("\n").filter((l, i) => l !== r.code.split("\n")[i]).length;
   assert.ok(changed <= 3 + 2 + 1, `${changed} lines changed`);
@@ -125,4 +129,38 @@ test("preflight --node-path: finds Playwright through NODE_PATH and fails on a p
     assert.equal(ok.status, 0);
     assert.equal(ok.stdout.trim(), dir);
   } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test("bump-asof: the review list reports back-to-back lines that both name the old date", () => {
+  const code = readFileSync(join(ROOT, "docs", "js", "data.js"), "utf8");
+  const [, m, d] = load(code).meta.newsCapture.split("-").map(Number);
+  const short = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][m - 1] + " " + d;
+  const extra = `\nwindow.__a = "${short} still pending";\nwindow.__b = "${short} not yet ruled";\n`;
+  const r = bump(code + extra, "2099-01-02");
+  const n = (code + extra).split("\n").length;
+  assert.ok(r.review.some((l) => l.startsWith(n - 2 + ":")) && r.review.some((l) => l.startsWith(n - 1 + ":")), r.review.slice(-3).join("\n"));
+});
+
+test("CLIs: a flag missing its operand is a usage error, never a normal run", () => {
+  const dir = tmp();
+  try {
+    writeFileSync(join(dir, "X.json"), JSON.stringify(sheet("ER27-454-000", [])));
+    const run = (tool, args) => spawnSync(process.execPath, [join(ROOT, "tools", tool), ...args], { encoding: "utf8" });
+    assert.equal(run("refresh-worklist.mjs", [dir, "--since"]).status, 2);
+    assert.equal(run("update-coverage.mjs", [dir, "--note"]).status, 2);
+    assert.equal(run("bump-asof.mjs", ["--to", "2099-01-02", "--tracks"]).status, 2);
+    assert.equal(run("bump-asof.mjs", ["--to", "2099-01-02", "--tracks", ","]).status, 2);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test("update-coverage: a sweep of some dockets keeps asOf unless --partial, which moves only the floors", () => {
+  const cov = () => ({ asOf: "2026-11-28", dockets: [{ docket: "ER27-454-000", totalRows: 28, rowsRead: 28 }, { docket: "AD26-7-000", totalRows: 151, rowsRead: 151 }] });
+  assert.throws(() => applySweep(cov(), [sheet("ER27-454-000", [], { total: 30 })]), /not in this sweep/);
+  const c = cov();
+  applySweep(c, [sheet("ER27-454-000", [], { total: 30 })], null, { partial: true });
+  assert.equal(c.asOf, "2026-11-28");
+  assert.equal(c.dockets[0].totalRows, 30);
+  const bad = cov();
+  assert.throws(() => applySweep(bad, [sheet("ER27-454-000", [], { total: 30 }), sheet("AD26-7-000", [], { total: 100 })]), /below the recorded/);
+  assert.equal(bad.dockets[0].totalRows, 28, "a refused sweep changes nothing");
 });
