@@ -780,3 +780,12 @@ Main loop: PR text, triage and fixes, one CLI test, browser check of the markers
 cleanup (13 local and 26 remote branches whose work is on main). One agent was enough: the earlier review
 covered the hand edits, this one covered tooling and UI code, and their findings did not overlap.
 
+
+### 2026-11-30 · Nov 30 refresh and docs slim
+
+| Agent | Model | Task | Tokens | Tool uses | Outcome |
+|---|---|---|---|---|---|
+| general-purpose | Claude Sonnet 5.5 | Read 14 Nov 24 to 30 filings into positions | 236,756 | 28 | 14 positions, all quote checks passed; one stance changed on review (Dominion to "opposes in part") |
+
+Main loop (Claude Opus 5.5): sync, sweep and ingest of Nov 24 to 30, the LARS deficiency letter and the deemed
+rehearing denial in data.js, the Svolgere comment summary, CLAUDE.md and AGENTS.md slimmed from 83 KB to 21 KB.

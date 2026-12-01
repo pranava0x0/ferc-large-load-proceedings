@@ -1,0 +1,123 @@
+{
+  "accession": "20261130-5070",
+  "filer": "Svolgere Group",
+  "org_type": "other",
+  "target": "PJM's Nov 16 operating requirements for large computational loads (ER27-522)",
+  "overall_summary": "A Denver government affairs firm supports enforceable operating requirements for large computational loads where a reliability need is identified. It asks that the PJM Manuals state the criteria, test conditions and evidence for compliance, that customers stay free to pick their own equipment, that any facility-specific requirement name its trigger and performance level, that remote disconnection procedures say who may issue commands, and that the annual report cover recurring implementation problems.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support enforceable operating requirements for large computational loads where they address an identified reliability need.",
+      "concern": "Operating requirements are welcome where they answer a reliability need.",
+      "bins": [
+        "rg:pjm",
+        "topic:operating-requirements"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "All applicable manuals should specify the applicable criteria, under what test conditions, what information would satisfy that requirement, and who would evaluate it.",
+      "concern": "The Manuals should spell out criteria, test conditions, evidence and the evaluator.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Customers should be free to select alternate methods of achieving these objectives. Thus the requirements should not unduly favor any particular type of equipment or manufacturer.",
+      "concern": "Requirements should stay neutral on equipment and manufacturer.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "I believe all such supplemental requirements should state which facilities and associated condition(s) would trigger each requirement, and what degree of performance would be necessary.",
+      "concern": "Facility-specific requirements should name their trigger and the performance needed.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "text": "The implementing procedures should define who would be allowed to remotely disconnect a facility, what type of controls would be required, and what information would need to be available to and from the facility.",
+      "concern": "Remote disconnection rules should say who may act and what controls and data are required.",
+      "bins": [
+        "topic:remote-disconnection"
+      ],
+      "page": 1
+    },
+    {
+      "id": 6,
+      "text": "Within the scope of that report, I recommend aggregate information about recurring implementation issues that materially affect access to service.",
+      "concern": "The annual report should track recurring implementation problems.",
+      "bins": [
+        "topic:public-reporting"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:pjm",
+      "name": "Supports PJM's operating requirements",
+      "stance": "support",
+      "description": "It supports enforceable operating requirements for large computational loads in PJM where they meet an identified reliability need.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:operating-requirements",
+      "name": "Clear, equipment-neutral criteria",
+      "stance": "mixed",
+      "description": "It backs the requirements and asks that the Manuals and any facility-specific additions state criteria, test conditions, triggers and evidence, and leave customers free to choose equipment.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "topic:remote-disconnection",
+      "name": "Define who can disconnect",
+      "stance": "mixed",
+      "description": "It asks the procedures for remote disconnection, controls and data to name who may issue commands and what controls and information are required.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:public-reporting",
+      "name": "Report implementation problems",
+      "stance": "support",
+      "description": "It asks that the annual report from March 15, 2028 include aggregate information on recurring implementation problems and delayed compliance determinations.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-11-30",
+    "method": "main loop, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261130-5070",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-11-30",
+  "source_text": "sources/filings/text/20261130-5070_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": [
+      "pjm"
+    ]
+  }
+}
