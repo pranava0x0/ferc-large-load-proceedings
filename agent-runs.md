@@ -800,3 +800,12 @@ Follow-up in the same session (refresh tooling and the Jeffries timeline):
 
 Main loop built the six tools and their tests. The mining agent was worth it: it read 11 transcripts the main loop
 would otherwise have paged through.
+
+Review rounds before merge (same session):
+
+| Agent | Model | Task | Tokens | Tool uses | Outcome |
+|---|---|---|---|---|---|
+| general-purpose | Claude Sonnet 5.5 | Adversarial review of the refresh tools, two rounds | 236,901 | 14 | Round 1: six findings, all reproduced; round 2: one left (stderr-only failure in refresh-status) |
+| Codex (GitHub) | n/a | Three review rounds | n/a | n/a | Two findings in round 1, one in round 2, none in round 3; all fixed |
+
+Codex and the Claude reviewer overlapped on one finding (partial sweep moving asOf); each found things the other missed.
