@@ -1376,6 +1376,18 @@ window.FERC_DATA = (function () {
       url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-3007", published: "2026-11-30", captured: "2026-11-30",
       note: "Read against the original; FERC eLibrary accession 20261130-3007, 197 FERC ¶ 62,113, signed by Secretary Debbie-Anne A. Reese. The rehearing requests of the Sep 29 backstop order (196 FERC ¶ 61,245) may be deemed denied because FERC did not act within 30 days; they will be addressed in a future order, and FERC may modify or set aside the Sep 29 order.",
     },
+    heinrich1119: {
+      label: "“Heinrich: Senate Passage of Landmark Bipartisan Permitting Deal Will Lower Electricity Bills, Hold Data Centers Accountable …”", short: "Sen. Heinrich release", org: "U.S. Senate Committee on Energy and Natural Resources (Democrats)", tier: "secondary",
+      url: "https://www.energy.senate.gov/press/dem/heinrich-senate-passage-of-landmark-bipartisan-permitting-deal-will-lower-electricity-bills-hold-data-centers-accountable-create-over-one-hundred-thousand-jobs-reduce-carbon-emissions/",
+      published: "2026-11-19", captured: "2026-11-30",
+      note: "Read on the page. The release gives no vote tally and no bill number, and does not mention FERC or interconnection. Its $55 billion figure is a Grid Strategies estimate the release cites. The House must still pass the bill.",
+    },
+    nypost1130: {
+      label: "“NYC data-center protesters spend two hours begging to get arrested outside Hakeem Jeffries’ office”", short: "New York Post", org: "New York Post (via Yahoo News)", tier: "secondary",
+      url: "https://www.yahoo.com/news/politics/articles/nyc-data-center-protesters-spend-225206002.html",
+      published: "2026-11-30", captured: "2026-11-30",
+      note: "Read on the page (Kevin Sheehan, Ryan King and David Propper). Source of the Jeffries quote and the Nov 19 Senate passage date. The NYPD gave no arrest count. Span in sources/news-evidence.json.",
+    },
     elibrary1130: {
       label: "FERC eLibrary docket sheets, read Nov 30", short: "FERC docket sheets", org: "FERC eLibrary",
       tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-454&sub_docket=000",
@@ -2138,6 +2150,12 @@ window.FERC_DATA = (function () {
       src: ["spp1118", "spp1119lshl", "spp1119pals", "cnf1119", "cnf1120"],
     },
     {
+      date: "Nov 19, 2026", iso: "2026-11-19b", kind: "milestone", track: "context",
+      title: "The Senate passes a permitting bill that would make data centers pay their grid costs",
+      body: "The Senate passes the Bipartisan American Affordability and Jobs Act (BAAJA), introduced in September by Senators Heinrich, Whitehouse, Capito and Lee. It speeds permitting for energy projects and would make data centers pay for the grid costs they add; Heinrich’s office cites a Grid Strategies estimate of about $55 billion toward transmission over ten years, roughly $35 billion more than under current policy. The bill works outside the FERC dockets tracked here, and the House must still pass it.",
+      src: ["heinrich1119", "nypost1130"],
+    },
+    {
       date: "Nov 20, 2026", iso: "2026-11-20", kind: "milestone", track: "context",
       title: "Data center groups contest NERC’s authority to register them",
       body: "Comments on NERC’s registry petition split by who would be registered. PJM, the public power groups (APPA, LPPC and TAPS) and industrial customers (ELCON) support it; PJM asks that NERC’s registry and the planning registries grid operators are building share information, and ELCON asks that factories with incidental computing stay out. QTS, a data center developer, supports registration and asks for clearer definitions of a site, its owner and its operator. The Data Center Coalition argues a retail customer is not a user of the bulk power system: “the Commission should find that NERC’s proposed registration criteria exceed the bounds of FPA Section 215 and remand them to NERC”. EdgeConneX asks FERC to reject the criteria as unclear, and the Electricity Customer Alliance asks FERC to deny expedited treatment and examine whether end-use customers can be registered at all.",
@@ -2206,6 +2224,12 @@ window.FERC_DATA = (function () {
       body: "FERC did not act within 30 days on the rehearing requests of its Sep 29 backstop order, so a notice from the Secretary says they may be deemed denied by operation of law (ER26-3380-001 and EL26-108-001). The notice says FERC will address them in a future order and may modify or set aside the Sep 29 order.",
       doc: "pjm-backstop-rehearing/rec-20261130-3007",
       src: ["rehden1130", "backstop0929", "jcareh1029", "toreh1029"],
+    },
+    {
+      date: "Nov 30, 2026", iso: "2026-11-30d", kind: "milestone", track: "context",
+      title: "Jeffries says most House Democrats have concerns about the Senate permitting bill",
+      body: "As about 50 protesters outside his Brooklyn office urged him to block BAAJA, House Democratic Leader Hakeem Jeffries said “the overwhelming majority of House Democrats have real concerns with the legislation that could potentially be before us tomorrow.” Police took more than 15 people into custody, by the New York Post’s count. The House had not voted by Nov 30.",
+      src: ["nypost1130"],
     },
     {
       date: "Dec 4, 2026", iso: "2026-12-04", kind: "deadline", track: "sc6",
