@@ -164,3 +164,22 @@ test("update-coverage: a sweep of some dockets keeps asOf unless --partial, whic
   assert.throws(() => applySweep(bad, [sheet("ER27-454-000", [], { total: 30 }), sheet("AD26-7-000", [], { total: 100 })]), /below the recorded/);
   assert.equal(bad.dockets[0].totalRows, 28, "a refused sweep changes nothing");
 });
+
+test("refresh-status: a section whose tool fails, prints only to stderr or prints nothing reads couldn't check", () => {
+  const dir = tmp();
+  try {
+    for (const d of ["tools", "sources/filings", "docs/js"]) mkdirSync(join(dir, d), { recursive: true });
+    writeFileSync(join(dir, "tools", "refresh-status.mjs"), readFileSync(join(ROOT, "tools", "refresh-status.mjs")));
+    writeFileSync(join(dir, "tools", "check-staleness.mjs"), 'console.error("nothing to check"); process.exit(1);');
+    writeFileSync(join(dir, "tools", "curation-queue.mjs"), "");
+    writeFileSync(join(dir, "sources", "filings", "refresh-coverage.json"), JSON.stringify({ asOf: "2026-11-30", dockets: [] }));
+    writeFileSync(join(dir, "docs", "js", "data.js"), 'newsCapture: "2026-11-30"');
+    writeFileSync(join(dir, "REFRESH.md"), "| 2099-01-01 | later |\n");
+    const r = spawnSync(process.execPath, [join(dir, "tools", "refresh-status.mjs")], { cwd: dir, encoding: "utf8" });
+    assert.match(r.stdout, /couldn't check: tools\/check-staleness\.mjs exited 1: nothing to check/);
+    assert.match(r.stdout, /couldn't check: tools\/curation-queue\.mjs printed nothing/);
+    assert.match(r.stdout, /Comment summaries[^\n]*\n {2}couldn't check: tools\/filing-comments\.mjs exited 1/);
+    assert.doesNotMatch(r.stdout, /\n {2}\n/, "no blank section lines");
+    assert.match(r.stdout, /2099-01-01: later/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
