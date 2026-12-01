@@ -30,6 +30,9 @@ export function applySweep(coverage, sheets, note = null, { partial = false } = 
   const missed = coverage.dockets.map((d) => d.docket).filter((d) => !swept.has(d));
   if (missed.length && !partial) throw Error(`${missed.length} docket(s) not in this sweep (${missed.slice(0, 5).join(", ")}${missed.length > 5 ? ", ..." : ""}); pass --partial to update their floors without moving asOf`);
   if (!partial && through[0] < coverage.asOf) throw Error(`sweep ends ${through[0]}, before the recorded asOf ${coverage.asOf}`);
+  // A sweep that starts after asOf leaves the days between unread, so it cannot move asOf past them.
+  const late = sheets.filter((s) => !s.since || s.since > coverage.asOf).map((s) => `${s.docket} (since ${s.since ?? "unknown"})`);
+  if (late.length && !partial) throw Error(`sweep starts after the recorded asOf ${coverage.asOf}, leaving a gap: ${late.slice(0, 5).join(", ")}`);
   for (const s of sheets) { const d = byDocket.get(s.docket); if (s.total < d.totalRows) throw Error(`${s.docket}: sheet reports ${s.total} rows, below the recorded ${d.totalRows}`); }
   const changes = [];
   for (const s of sheets) {

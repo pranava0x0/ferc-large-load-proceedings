@@ -862,6 +862,7 @@ Format: date · area · description · root cause (code/test/data/source) · sta
 - **Flags missing their operand ran a normal pass** (code, silent success). `--since` last ran an unfiltered worklist; `--tracks` last bumped every current track, and `--tracks ","` bumped none while moving `newsCapture`. `--note` last dropped the note. All are usage errors now, with tests.
 - **`refresh-status` printed blank lines when a subprocess failed, and read "today" in UTC** (code, found by the Claude reviewer). It said Dec 1 on the evening of Nov 30. Fixed: a failed or silent subprocess reads "couldn't check", and the date is local.
 - **`refresh-status` still printed a blank line when a tool failed with output only on stderr** (code, found by the Claude reviewer in round 2; `check-staleness` does this when data.js has nothing to check). Fixed: a non-zero exit reads "couldn't check" with the tool's last line; a test stubs all three failure shapes and fails on the round 1 code.
+- **`update-coverage` moved `asOf` across a gap when every sheet started after it** (code, found by Codex in round 2). A ledger at Nov 28 accepted sheets read from Nov 29. Fixed: each sheet's `since` must be on or before `asOf` (a sheet without one is refused); tests cover both.
 - **`bump-asof` sliced to the end of the file when a block had no closing brace** (code, latent). It throws now.
 - **The `bump-asof` test skipped its procedural check when the stamps were not current** (test). It asserts both cases now.
 

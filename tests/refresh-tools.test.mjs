@@ -15,7 +15,7 @@ import { applySweep } from "../tools/update-coverage.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const tmp = () => mkdtempSync(join(realpathSync(tmpdir()), "ferc-refresh-"));
-const sheet = (docket, records, extra = {}) => ({ docket, status: "checked", through: "2026-11-30", total: records.length, records, ...extra });
+const sheet = (docket, records, extra = {}) => ({ docket, status: "checked", since: "2026-11-24", through: "2026-11-30", total: records.length, records, ...extra });
 const row = (acc, desc, filed = "2026-11-30") => ({ acc, filed, org: "Org", desc });
 
 test("refresh-worklist: new rows, documents to fetch, doc-less, known, not-public and incomplete sheets", () => {
@@ -118,6 +118,8 @@ test("update-coverage: moves asOf and the row floors, and refuses a lower count,
   assert.throws(() => applySweep(cov(), [sheet("ER27-999-000", [], { total: 5 })]), /no coverage entry/);
   assert.throws(() => applySweep(cov(), [{ docket: "ER27-454-000", status: "incomplete" }]), /incomplete/);
   assert.throws(() => applySweep(cov(), []), /nothing was checked/);
+  assert.throws(() => applySweep(cov(), [sheet("ER27-454-000", [], { total: 55, since: "2026-11-29" })]), /leaving a gap/);
+  assert.throws(() => applySweep(cov(), [sheet("ER27-454-000", [], { total: 55, since: undefined })]), /leaving a gap/);
 });
 
 test("preflight --node-path: finds Playwright through NODE_PATH and fails on a path without it", () => {
