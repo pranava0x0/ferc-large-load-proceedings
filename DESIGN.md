@@ -2,7 +2,7 @@
 
 > Base file for every project in this folder with a UI. Project-specific `design.md` files extend this with palette, motif, and content rules. When project conflicts with base, project wins.
 >
-> Companion files: [CLAUDE.md](CLAUDE.md) is the engineering principles; [AGENTS.md](AGENTS.md) is the agent workflow.
+> Companion file: [AGENTS.md](AGENTS.md) holds the engineering principles and this project's rules.
 
 ---
 
@@ -313,7 +313,7 @@ Every word that ships — headings, labels, microcopy, empty states, tooltips, g
 - **Cut the warm-up.** If the first sentence only clears its throat, delete it and open on the point.
 - **Read it aloud.** If you wouldn't say it to a colleague, rewrite it.
 
-The test mirrors the code rule ([CLAUDE.md](CLAUDE.md) → "AI has no taste"): *would a careful human writer have written this line?* If it reads like it was generated to fill space, cut it or rewrite it.
+The test mirrors the code rule ([AGENTS.md](AGENTS.md) and WRITING.md): *would a careful human writer have written this line?* If it reads like it was generated to fill space, cut it or rewrite it.
 
 ### 11.2 SEO & social metadata
 

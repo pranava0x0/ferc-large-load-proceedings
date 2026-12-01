@@ -780,3 +780,32 @@ Main loop: PR text, triage and fixes, one CLI test, browser check of the markers
 cleanup (13 local and 26 remote branches whose work is on main). One agent was enough: the earlier review
 covered the hand edits, this one covered tooling and UI code, and their findings did not overlap.
 
+
+### 2026-11-30 · Nov 30 refresh and docs slim
+
+| Agent | Model | Task | Tokens | Tool uses | Outcome |
+|---|---|---|---|---|---|
+| general-purpose | Claude Sonnet 5.5 | Read 14 Nov 24 to 30 filings into positions | 236,756 | 28 | 14 positions, all quote checks passed; one stance changed on review (Dominion to "opposes in part") |
+
+Main loop (Claude Opus 5.5): sync, sweep and ingest of Nov 24 to 30, the LARS deficiency letter and the deemed
+rehearing denial in data.js, the Svolgere comment summary, CLAUDE.md and AGENTS.md slimmed from 83 KB to 21 KB.
+
+Follow-up in the same session (refresh tooling and the Jeffries timeline):
+
+| Agent | Model | Task | Tokens | Tool uses | Outcome |
+|---|---|---|---|---|---|
+| general-purpose | Claude Sonnet 5.5 | Mine past sessions, commits and PRs for repeated refresh steps | 154,768 | 18 | Six of its proposals built; a per-project refresh skill dropped (AGENTS.md says use REFRESH.md) |
+| web-fetch | default | Read the Jeffries and BAAJA coverage | 66,017 | n/a | Two usable sources; Fox's vote and threshold details left out as unconfirmed |
+| web-fetch | default | Read the Senate Energy Democrats release | 26,731 | n/a | Primary source for the Nov 19 passage |
+
+Main loop built the six tools and their tests. The mining agent was worth it: it read 11 transcripts the main loop
+would otherwise have paged through.
+
+Review rounds before merge (same session):
+
+| Agent | Model | Task | Tokens | Tool uses | Outcome |
+|---|---|---|---|---|---|
+| general-purpose | Claude Sonnet 5.5 | Adversarial review of the refresh tools, two rounds | 236,901 | 14 | Round 1: six findings, all reproduced; round 2: one left (stderr-only failure in refresh-status) |
+| Codex (GitHub) | n/a | Three review rounds | n/a | n/a | Two findings in round 1, one in round 2, none in round 3; all fixed |
+
+Codex and the Claude reviewer overlapped on one finding (partial sweep moving asOf); each found things the other missed.

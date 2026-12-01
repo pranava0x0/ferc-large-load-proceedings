@@ -1,0 +1,6 @@
+{
+  "note": "Accessions whose every file is privileged or otherwise not public, so refresh-worklist stops listing them to fetch. Add one only after checking its eLibrary file list.",
+  "accessions": {
+    "20261124-5257": { "docket": "ER27-634-000", "reason": "three files, each marked Privileged (CUI-PRIV-HC) on the file list", "checked": "2026-11-30" }
+  }
+}

@@ -1,0 +1,458 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA  
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+PJM Interconnection, L.L.C.  
+ 
+ 
+: 
+ 
+Docket No. ER26-3515-002 
+ 
+COMMENTS OF 
+THE PJM INDUSTRIAL CUSTOMER COALITION ON 
+PJM’S COMPLIANCE FILING ON ESTABLISHING A LARGE LOAD REGISTRY 
+ 
+The PJM Industrial Customer Coalition (“PJMICC” or “Coalition”) respectfully submits 
+these Comments on the Thirty-Day Compliance Filing (“Compliance Filing”) submitted by PJM 
+Interconnection, L.L.C. (“PJM”), on November 9, 2026, in the above-referenced docket.1 PJM 
+submitted the Compliance Filing in response to the Federal Energy Regulatory Commission’s 
+(“FERC” or “Commission”) October 9, 2026, Order accepting in part and rejecting in part PJM’s 
+proposal to establish Interim Resource Adequacy Service (“IRAS”) and a Large Load Registry 
+(“October 9 Order” or “Order”).2 PJMICC is authorized to state that the Industrial Energy 
+Consumers of America (“IECA”) supports these Comments.3 
+PJMICC is a coalition of energy-intensive industrial and institutional electricity customers 
+in the PJM region. As energy-intensive retail customers, many PJMICC members are Large Loads 
+whose site-level operational and commercial information will be submitted to PJM’s Large Load 
+Registry (“Registry”), typically by their Load Serving Entity (“LSE”) or Electric Distributor rather 
+than by the customers themselves. PJMICC’s members are therefore directly and substantially 
+affected by how the Registry provisions in the Compliance Filing protect that sensitive information 
+ 
+1 PJM Interconnection, L.L.C., Thirty-Day Compliance Filing to the Commission’s October 9, 2026 Order on PJM’s 
+Large Load Definition and Large Load Registry, Docket No. ER26-3515-002 (Nov. 9, 2026) (“Compliance Filing”). 
+2 PJM Interconnection, L.L.C., Order Accepting Tariff Revisions in Part and Rejecting Tariff Revisions in Part, 197 
+FERC ¶ 61,019 (Oct. 9, 2026) (“October 9 Order”). 
+3 IECA filed out-of-time Comments in this docket, which the Commission accepted in its October 9 Order. October 
+9 Order at P 10. However, IECA did not intervene or seek party status in this proceeding and does not seek such 
+status here.
+--- PAGE 2 ---
+2 
+ 
+ 
+ 
+as required by the Commission’s October 9 Order. To that end, PJMICC offers the following 
+Comments for Commission consideration.  
+I. 
+BACKGROUND 
+On August 13, 2026, PJM filed proposed revisions to its Open Access Transmission Tariff 
+(“OATT”) and the Reliability Assurance Agreement Among Load Serving Entities (“RAA”) to 
+establish, among other things, a definition of Large Load, a Large Load Registry, and the IRAS 
+framework (“August 13 Filing”). PJMICC and other entities made various filings in response to 
+the August 13 Filing. On October 9, 2026, the Commission accepted the Large Load definition 
+and the Large Load Registry, effective October 12, 2026, rejected the remainder of PJM’s 
+proposal, and directed PJM to submit a compliance filing within 30 days.4 On November 9, 2026, 
+PJM submitted its Compliance Filing in Docket No. ER26-3515-002.5 Also on November 9, 2026, 
+PJMICC, along with the Steel Producers, filed a Request for Clarification or, in the Alternative, 
+Rehearing of the October 9 Order, which remains pending as of the filing of these Comments.6 
+II. 
+INTRODUCTION & OVERVIEW 
+PJMICC appreciates PJM’s timely Compliance Filing and supports PJM’s removal of the 
+IRAS and Bring Your Own New Capacity (“BYONC”) provisions as the October 9 Order directed. 
+PJMICC respectfully submits, however, that the filed language requires certain clarifications to 
+ensure that it operates as PJM represented and as the Commission anticipated. The Order accepted 
+the Large Load Registry on the premise that PJM would “follow its existing, Commission-
+approved rules” for confidential information and would make “only aggregate data publicly 
+ 
+4 October 9 Order at PP 1-2, 13. A fuller procedural history through October 9, 2026, may be found in the October 9 
+Order. 
+5 Compliance Filing at 1-2. 
+6 Request for Clarification or, in the Alternative, Rehearing of the PJM Industrial Customer Coalition and Steel 
+Producers, Docket No. ER26-3515-000 (Nov. 9, 2026) (“Clarification/Rehearing Request”). As represented in that 
+filing, IECA supported the Clarification/Rehearing Request.
+--- PAGE 3 ---
+3 
+ 
+ 
+ 
+available.”7 In accepting the Registry, the Commission also relied on PJM’s representations that 
+the Registry “is expected to collect information that may be confidential or commercially sensitive, 
+or that may implicate infrastructure security concerns,” that PJM therefore must permit access to 
+“as small a universe of entities as possible,” and that the Registry will be available “only to entities 
+that already have access to this sort of information.”8 PJM’s filed RAA and OATT language does 
+not yet show how those existing rules and representations will apply to Large Load customer data, 
+which is a different set of data than is typically addressed by the PJM Operating Agreement 
+(“OA”), and is designed for submission to the Registry by an LSE or Electric Distributor rather 
+than by the Large Load customer itself.  
+These Comments address only whether PJM’s Compliance Filing implements the October 
+9 Order and the representations on which the Order relied.9 In these Comments, PJMICC does not 
+ask the Commission to revisit its acceptance of the Large Load definition or the Large Load 
+Registry, nor does it ask the Commission to adopt a different set of rules. PJMICC’s broader 
+positions are presented in its pending Clarification/Rehearing Request and are not reargued here. 
+PJMICC’s recommendations can be summarized as follows: 
+ First, Large Load customers need access to the confidentiality designation process. 
+The OA allows an entity that supplies information to designate it as confidential, but most 
+Large Load customers do not supply their own data. 
+ Second, Registry access should be segmented, consistent with the Operating 
+Agreement approach to generator and transmission owner data. PJM should confirm 
+that each recipient, including each LSE, may access only the Registry data relevant to its 
+own operations, and that the filed list of types of recipients who may access the information 
+is exhaustive. 
+ Third, PJM should confirm how its confidentiality rules and the Commission’s 
+Critical Energy/Electric Infrastructure Information (“CEII”) regulations apply to 
+operational data. Registry fields such as delivery points, telemetry specifications, EMS 
+ 
+7 October 9 Order at P 49; see also id. at P 42. 
+8 Id. at PP 42, 49 (describing PJM’s representations regarding confidentiality and access). 
+9 See Clarification/Rehearing Request. PJMICC’s earlier request for customer notice and correction procedures is 
+referenced in the October 9 Order at P 38.
+--- PAGE 4 ---
+4 
+ 
+ 
+ 
+B1/B2/B3 names, and backup generation implicate infrastructure security, making it 
+critical that such information be appropriately categorized and protected. 
+ Fourth, public postings should be truly aggregate, and any additional data elements 
+required through the PJM Manuals should be tied to the Order’s purposes. PJM 
+should not post zone/area data that would identify an individual Large Load, and any 
+aggregated data that is posted should be limited to the planning and operational purposes 
+of the Registry. 
+ Finally, PJM should confirm that the remaining Registry data elements serve only 
+operational and planning purposes (not IRAS implementation) and will protect retail 
+pricing terms. The contracts element of the Registry should be satisfied by either a 
+contract with pricing terms redacted or a summary of its operational terms. 
+ 
+Each of these points is set forth in greater detail below.  
+III. 
+COMMENTS 
+A compliance filing must be consistent with, and limited to implementing, the directives 
+of the underlying order.10 The October 9 Order directed PJM to file the OATT and RAA provisions 
+for the Large Load Registry, “removing the language regarding the proposed IRAS and BYONC 
+frameworks,” and expected PJM to “remove the previously identified items that are part of the 
+IRAS package.”11 The Order accepted the Registry because it will provide information “necessary 
+to address the operational impacts of Large Loads” and visibility into Large Loads “separate and 
+apart from implementation of PJM’s proposed IRAS framework,” and it relied on PJM’s 
+commitment to follow its existing, Commission-approved confidentiality rules, which PJM 
+identified as OA section 18.17.12 Because the Order found those existing rules, together with 
+PJM’s commitment to post only aggregate data, adequate to safeguard Registry information, 
+ 
+10 “FERC precedent generally confines the scope of modifications in compliance filings to the Commission’s particular 
+directives.” E. Tex. Elec. Coop., Inc. v. FERC, 218 F.3d 750, 753-54 (D.C. Cir. 2000) (citing Entergy Power Mktg. 
+Corp., 75 FERC ¶ 61,282 at 61,903 (1996); Southern Co. Servs., 63 FERC ¶ 61,217 at 62,595-96 (1993)). 
+11 October 9 Order at PP 48, 50. 
+12 Id. at PP 33, 48-50; see also id. at P 42 (explaining PJM “plans to adhere to its existing rules for disseminating 
+confidential information, as set forth in the Operating Agreement”).
+--- PAGE 5 ---
+5 
+ 
+ 
+ 
+PJM’s Compliance Filing should show that the filed RAA and OATT language conforms to those 
+rules and that commitment.13 
+The Order found PJM’s proposal to make Registry information available “subject to 
+appropriate confidentiality and data protection safeguards” just and reasonable on the basis of 
+PJM’s existing rules and PJM’s representations regarding how those rules would apply.14 Each 
+clarification requested below is tied to a specific representation by PJM or a specific finding in the 
+October 9 Order. Where the filed language is silent or ambiguous about how those rules and 
+representations apply to Large Load customer data, PJMICC respectfully requests that the 
+Commission direct PJM to confirm their application, whether in a further compliance filing, an 
+informational filing, or PJM Manual provisions developed through the stakeholder process. 
+PJMICC identifies five such issues below and respectfully requests that the Commission consider 
+and address each. 
+A. 
+PJM’s Filed Text Applies Confidentiality Protections Only to Information 
+Designated by the Entity Supplying It, Leaving Large Load Customers 
+Without Access to the Confidentiality Designation Process of PJM Operating 
+Agreement Section 18.17. 
+The OA gives PJM Members the right to designate their information as confidential and to 
+prevent its disclosure.15 RAA Schedule 11, section B(1)(d), as filed, provides that, “[t]o the extent 
+such documents, data, or other information provided to the Office of the Interconnection has been 
+ 
+13 Id. at P 49 (finding that “PJM’s existing confidentiality rules and commitment to make only aggregate data 
+publicly available will adequately safeguard confidential information”). 
+14 Id. at PP 34, 49. 
+15 See generally OA § 18.17.1. Subsection (a) states, “No Member shall have a right hereunder to receive or review 
+any documents, data or other information of another Member, including documents, data or other information provided 
+to the Office of the Interconnection, to the extent such documents, data or information have been designated as 
+confidential pursuant to the procedures adopted by the Office of the Interconnection and/or the Market 
+Monitoring Unit or to the extent that they have been designated as confidential by such other Member; provided, 
+however, a Member may receive and review any composite documents, data and other information that may be 
+developed based on such confidential documents, data or information if the composite does not disclose any individual 
+Member’s confidential data or information.” Id. (emphasis added).
+--- PAGE 6 ---
+6 
+ 
+ 
+ 
+designated as confidential by an entity bound by the Operating Agreement, Electric Distributor, or 
+other entity supplying the information,” PJM “shall maintain the confidentiality of the information 
+. . . consistent with its obligations under Operating Agreement, section 18.17.”16 However, most 
+retail Large Load customers are not PJM Members or OA signatories, and their data will be 
+submitted by their LSE or Electric Distributor, not by the retail customer itself. As a result, the 
+protection depends on a designation that the customer whose data is at stake has no means under 
+the filed text to make. 
+PJM represented, and the Commission accepted, that Registry information would be 
+protected under PJM’s “existing rules for disseminating confidential information, as set forth in 
+the Operating Agreement.”17 Those rules allow information to be designated as confidential not 
+only by the supplying Member, but also “pursuant to the procedures adopted by the Office of the 
+Interconnection.”18 PJMICC recognizes that an LSE or Electric Distributor may designate 
+customer information as confidential when it submits that information. However, nothing in the 
+filed text requires it to do so, and the customer has no opportunity to request designation. To give 
+effect to PJM’s representation that its existing rules will protect Registry information, PJMICC 
+respectfully requests that the Commission direct PJM to confirm that customer-specific Registry 
+information will be treated with confidential designation under PJM’s own procedures when 
+submitted, or, alternatively, to describe how a Large Load customer may request that its 
+information be designated as confidential. 
+The filed text also provides that PJM “may consult with the Large Load,” but does not 
+require it to do so.19 Because entities serving existing Large Loads must submit Registry 
+ 
+16 Compliance Filing, Attachment B, RAA, Schedule 11, section B(1)(d), at 59. 
+17 October 9 Filing at PP 42, 49. 
+18 OA § 18.17.1(a); see supra note 15. 
+19 Compliance Filing, Attachment B, RAA, Schedule 11, section B(1)(c), at 58.
+--- PAGE 7 ---
+7 
+ 
+ 
+ 
+information by March 1, 2027,20 PJMICC respectfully requests that PJM confirm, before that date, 
+how a Large Load customer will be informed that its information is being submitted and that the 
+Large Load customer will be given an opportunity to request a confidentiality designation. 
+B. 
+PJM Has Not Provided Specific Direction on Segmenting Registry Data, 
+Making It Unclear Whether LSEs See Only Their Own Data or All Data from 
+All LSEs. 
+The Order accepted Registry access for Authorized Commissions, Transmission Owners, 
+Electric Distributors, LSEs, the Independent Market Monitor (“IMM”), the Commission, and other 
+entities, relying on existing OA rules,21 and noting PJM’s commitment to limit access to “as small 
+a universe of entities as possible.”22 Under those existing rules, PJM shares confidential generator 
+data with a Transmission Owner only for generators modeled within that Transmission Owner’s 
+energy management system or identified in its restoration plan, and only with transmission 
+function employees.23 Thus, segmentation of data (essentially on a need-to-know basis) is a critical 
+component of the handling of sensitive information per the OA. 
+While the Compliance Filing generally refers to the OA, the Compliance Filing lacks 
+express language providing for equivalent segmentation for Registry data—leaving Large Load 
+customers to guess at how their data will be treated. Similar to Transmission Owners’ access to 
+generator data under the OA, LSEs and other entities should be able to access only the data relevant 
+to their own operations. Without segmentation, competitive LSEs could access the load, location, 
+and supplier data of customers served by rival LSEs. That result is not only inconsistent with the 
+existing confidentiality rules on which the Order relied, but it would also be anticompetitive, 
+turning a reliability tool into a marketing resource. 
+ 
+20 Id., section B(2)(a), at 58-59.  
+21 October 9 Order at P 49. 
+22 Id. at P 42. 
+23 See OA § 18.17.7(a), (c)-(d).
+--- PAGE 8 ---
+8 
+ 
+ 
+ 
+PJMICC therefore respectfully requests that the Commission direct PJM to confirm how it 
+will implement its “small universe” commitment for Large Load data, consistent with the need-to-
+know approach its existing rules already apply to generator data: (i) an LSE may access Registry 
+data only for the Large Loads it serves; (ii) a Transmission Owner or Electric Distributor may 
+access data only for Large Loads located on or directly affecting its system; (iii) each other 
+recipient receives only the data needed for its planning or operational responsibilities; and (iv) 
+Registry data will be made available only to personnel performing planning or operational 
+functions and not to personnel engaged in marketing or sales, an approach analogous to the 
+separation of functions reflected in OA section 18.17.7 and the Commission’s Standards of 
+Conduct, 18 C.F.R. Part 358. This segmentation is critical for infrastructure security and for the 
+effective functioning of competitive markets.24 
+C. 
+PJM Should Confirm How Its Existing Confidentiality Rules and the 
+Commission’s CEII Regulations Apply to Operational Data in the Registry. 
+PJM acknowledged that the Registry may “implicate infrastructure security concerns.”25 
+The Registry will contain site-level data such as location, delivery point/point(s) of 
+interconnection, peak load quantity and ramp schedule, telemetry specifications, backup 
+generation including fuel type and relevant permitting limitations, and EMS B1/B2/B3 names.26 
+The Commission accepted the Registry in reliance on PJM’s representation that it would 
+protect such information under its existing confidentiality rules. PJMICC therefore respectfully 
+ 
+24Additionally, the October 9 Order accepted access for listed entities “and other entities,” which PJM described as 
+“other entities pursuant to the Operating Agreement,” and noted that the Registry would be available “only to entities 
+that already have access to this sort of information and consistent with existing confidentiality rules.” August 13 Filing 
+at 28; October 9 Order at PP 34, 49. PJM’s filed language lists six categories of recipients and omits “other entities.” 
+Compliance Filing, Attachment B, RAA, Schedule 11, section B(1)(d), at 59. PJMICC respectfully requests that PJM 
+confirm whether the enumerated categories are intended to be exhaustive, and, if not, identify any other entities that 
+may receive Registry data under the Operating Agreement. 
+25 October 9 Order at P 42. 
+26 Compliance Filing, Attachment B, RAA, Schedule 11, section B(1)(a), at 58-59.
+--- PAGE 9 ---
+9 
+ 
+ 
+ 
+requests that the Commission direct PJM to describe how those existing rules, including the 
+handling of restrictions the OA applies to energy management system data, will apply to Registry 
+fields identifying delivery points, telemetry specifications, EMS B1/B2/B3 names, and backup 
+generation, and how PJM will handle any such information it submits to the Commission 
+consistent with the Commission’s CEII regulations at 18 C.F.R. § 388.113.27 
+D. 
+PJM’s Aggregate-Posting Provision Should Ensure That Only Aggregate Data 
+Will Be Made Public, and Any Additional Data Elements Required Through 
+the PJM Manuals Should Be Tied to the Order’s Stated Purposes. 
+The Order found the Registry’s safeguards adequate in part because of PJM’s 
+“commitment to make only aggregate data publicly available.”28 The proposed RAA language in 
+Schedule 11, section B(1)(e) requires aggregation by Electric Distributor zone/area “where 
+possible and in a manner consistent with existing confidentiality protections in the PJM Governing 
+Agreements.”29 Where a zone/area contains only one or a few Large Loads, however, a posted 
+figure could reveal customer-specific data, which would not be consistent with PJM’s aggregate-
+only commitment. To give full effect to that commitment, PJMICC respectfully requests that the 
+Commission direct PJM to confirm that it will not publicly post zone/area data that would identify 
+an individual Large Load, for example by withholding or combining any zone/area figure that 
+reflects fewer than three Large Loads or is dominated by a single Large Load. 
+The Order found the Registry just and reasonable because it will provide PJM the 
+information necessary to address the operational impacts of Large Loads and to forecast load 
+growth and plan and manage the transmission system. The Commission also noted that industrial 
+customers will be included in the Registry only for informational purposes. RAA Schedule 11, 
+ 
+27 See OA § 18.17.6(b)-(c); 18 C.F.R. § 388.113; Compliance Filing, Attachment B, RAA, Schedule 11, section 
+B(1)(a), at 58-59. 
+28 October 9 Order at P 49. 
+29 Compliance Filing, Attachment B, RAA, Schedule 11, section B(1)(e), at 58.
+--- PAGE 10 ---
+10 
+ 
+ 
+ 
+section B(1)(a), as filed, also requires “[a]dditional details and contents as necessary, in accordance 
+with the PJM Manuals.”30 Consistent with the Order’s findings, PJMICC respectfully requests that 
+the Commission direct PJM to clarify that any such additional details and contents will be limited 
+to information necessary for those operational and planning purposes and will be developed 
+through the PJM stakeholder process. 
+E. 
+PJM Should Confirm That the Remaining Data Elements Serve Only 
+Operational and Planning Purposes and Should Explain How Retail Pricing 
+Terms Will Be Protected. 
+Paragraph 48 of the October 9 Order directs PJM to file the Registry provisions “removing 
+the language regarding the proposed IRAS and BYONC frameworks,” and paragraph 50 states the 
+Commission’s expectation that PJM will “remove the previously identified items that are part of 
+the IRAS package (such as the amount of BYONC brought by a particular Large Load).”31 
+PJMICC appreciates that PJM removed the BYONC and RBP Unforced Capacity (“RBP UCAP”) 
+data items but did not specify whether any other retained element, including “[c]ontracts or service 
+agreements between the Large Load and the LSE,” was included to implement IRAS. 
+These contracts and service agreements frequently include retail power supply rates and 
+pricing terms, which are highly sensitive competitive information; such information on rates and 
+pricing terms is not needed to forecast load or to plan and operate the transmission system. This is 
+particularly true for industrial customers, who, pursuant to the October 9 Order, “will only be 
+included in the Large Load Registry for informational purposes.”32 The Order found the Registry 
+just and reasonable because it will give PJM “the information necessary to address the operational 
+impacts of Large Loads on the PJM transmission system” and will enable PJM “to better forecast 
+ 
+30 Compliance Filing, Attachment B, RAA, Schedule 11, section B(1)(a), at 59; see also October 9 Order at PP 33, 
+48, 50. 
+31 October 9 Order at PP 48, 50. 
+32 Id. at P 50.
+--- PAGE 11 ---
+11 
+ 
+ 
+ 
+load growth and to plan and manage its transmission system.”33 Ordinary operational facts stated 
+in a supply contract (term, contracted MW, ramp, interruptibility, and in-service dates) can be 
+provided without the price. 
+Redaction also follows from PJM’s own representations, on which the Commission relied. 
+PJM informed the Commission that the Registry “is expected to collect information which may be 
+confidential, commercially sensitive, or may implicate infrastructure security concerns,” and that 
+it “must therefore only permit access to this registry to as small a universe of entities as possible,” 
+consistent with operational and planning needs.34 The Commission in turn accepted the access 
+provisions with the understanding that the Registry “will be available only to entities that already 
+have access to this sort of information and consistent with existing confidentiality rules.”35 
+PJMICC recognizes that, in jurisdictions where retail service is provided under cost-of-service 
+regulated tariffs, the incumbent utility serving a customer may already know that customer’s rate. 
+However, competing LSEs, and Transmission Owners and Electric Distributors in retail choice 
+jurisdictions, do not currently have access to an industrial customer’s negotiated retail supply price. 
+Making unredacted pricing available to those recipients would therefore extend beyond the 
+premise of the Commission’s decision. 
+Redaction of pricing also avoids unnecessary tension with the jurisdictional line the Order 
+drew. The Order reaffirmed that the Federal Power Act “leaves to the states alone, the regulation 
+of ‘any other sale’—most notably, any retail sale—of electricity,” and noted that, even where a 
+Large Load takes unbundled transmission service, “the rates for energy sales to such a customer 
+ 
+33 Id. at P 48. 
+34 PJM Interconnection, L.L.C., Motion for Leave to Answer and Answer of PJM Interconnection, L.L.C., Docket No. 
+ER26-3515-000 (Sep. 23, 2026), at 11. 
+35 October 9 Order at P 49.
+--- PAGE 12 ---
+12 
+ 
+ 
+ 
+would still be subject to state regulation.”36 PJMICC does not ask the Commission to revisit 
+whether the contracts element is within its authority. PJMICC asks only that the compliance tariff 
+not make retail prices, which no Commission-jurisdictional function requires, a mandatory 
+submission to a wholesale Registry. The filed text already treats retail arrangements as state 
+matters, directing Electric Distributors to share “applicable state or RERRA retail tariff or 
+contractual obligations,” not retail prices.37 
+Accordingly, PJMICC respectfully requests that the Commission direct PJM, in a further 
+compliance filing, an informational filing, or PJM Manual provisions developed through the 
+stakeholder process, to: (i) confirm that the remaining Registry data elements serve only 
+operational and planning purposes; (ii) clarify that the contracts element in RAA Schedule 11, 
+section B(1)(a) is satisfied by submitting a contract with price and other commercial pricing terms 
+redacted, or by a summary of its operational terms; and (iii) confirm that any pricing information 
+PJM does receive will be treated as confidential under its existing rules and excluded from any 
+data shared under section B(1)(d) or posted under section B(1)(e). 
+ 
+ 
+ 
+ 
+36 Id. at P 78 & n.175 (citing 16 U.S.C. §§ 824(b), 824e(d)). 
+37 Compliance Filing, Attachment B, OATT, Attachment DD-4, § III, at 24. “RERRA” is a defined term referring to 
+“Relevant Electric Retail Regulatory Authority.”
+--- PAGE 13 ---
+13 
+ 
+ 
+ 
+IV. 
+CONCLUSION 
+For the reasons above, the PJM Industrial Customer Coalition respectfully requests that the 
+Commission direct PJM to confirm, in a further compliance filing, an informational filing, or PJM 
+Manual provisions developed through the stakeholder process, how its existing confidentiality 
+rules, its commitment to limit access to as small a universe of entities as possible, and its aggregate-
+only commitment, each of which the Commission relied on in the October 9 Order, apply to Large 
+Load Registry data, as described herein. These Comments are without prejudice to the positions 
+PJMICC, along with the Steel Producers, has presented in its pending Request for Clarification or, 
+in the Alternative, Rehearing. 
+Respectfully submitted, 
+By: 
+/s/ Susan E. Bruce 
+ 
+ 
+ 
+Susan E. Bruce 
+Kenneth R. Stark 
+Matthew L. Garber 
+McNees Wallace & Nurick LLC  
+100 Pine Street 
+Harrisburg, PA  17101 
+Tel:  717-232-8000 
+E-mail: sbruce@mcneeslaw.com 
+ 
+ kstark@mcneeslaw.com 
+ 
+ mgarber@mcneeslaw.com 
+ 
+Counsel to the PJM Industrial Customer Coalition 
+ 
+Dated: November 30, 2026
+--- PAGE 14 ---
+CERTIFICATE OF SERVICE 
+ 
+I hereby certify that I have this day served, via first-class mail, electronic transmission, or 
+hand-delivery, the foregoing upon each person designated on the official service list compiled by 
+the Secretary in this proceeding. 
+ 
+Dated this 30th day of November, 2026. 
+ 
+/s/ Susan E. Bruce 
+ 
+ 
+ 
+Susan E. Bruce 
+McNees Wallace & Nurick LLC  
+100 Pine Street 
+Harrisburg, PA  17101 
+Tel:  717-232-8000 
+E-mail: sbruce@mcneeslaw.com
