@@ -318,3 +318,15 @@ Recommended next steps, in order:
 - **Won't fix (2026-11-21): banning "unlock" and "comprehensive" in comment summaries.** About 30 summaries use
   them, nearly all in the commenter's own sense ("a comprehensive final rule", "unlock 76 GW"). The register
   lint in validate-summaries keeps its narrower list.
+
+- **fetch-filing-originals reports a phantom failed file** (low). On 20261124-5257 it listed four files where
+  eLibrary's file list has three, and reported the fourth as "no PDF, DOCX or text file captured". Find which row
+  it reads as a file (likely the Document Info or Generate PDF control) and skip it.
+
+- **Archive struck When-to-run rows** (medium). REFRESH.md is about 64 KB and every refresh reads it in parts;
+  about 25 struck-through rows in the When-to-run table are history. A `tools/roll-when-to-run.mjs` could move
+  rows older than the coverage `asOf` into a history file. (Session-history review, 2026-11-30.)
+- **Draft the refresh PR body from the run** (low). PRs 29, 33, 44, 48 and 50 share one skeleton (sheets swept,
+  new accessions, positions, checks). A script could fill it from the worklist, the diff stat and the refresh log.
+- **Position packets on pleading paper** (low). `position-packet.mjs` keeps line numbers from numbered-line PDFs
+  (Tesla, 20261130-5296) and splits their paragraphs poorly; strip the margin numbers when most lines start with one.

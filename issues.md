@@ -855,6 +855,17 @@ Format: date · area · description · root cause (code/test/data/source) · sta
 - **Theme chip counts ignored a typed query** (code, found by Codex). With "google" typed, the cost chip read 74 and showed one document. Fixed: `applyTheme` recounts every chip against the query; checked in a browser that each chip's number equals what it shows.
 
 
+## 2026-11-30 (PR 50 review round 1: refresh tooling)
+- **`refresh.sh --sweep` never printed the worklist when the sweep found filings** (code, found by Codex). The reconciler exits 1 when rows need review, and `set -eu` stopped the script before the worklist ran. Fixed: the reconciler's status is read (2 is an error), the worklist always prints, and the run then stops for review. Checked with stub tools for exits 0, 1 and 2.
+- **`update-coverage` moved the global `asOf` on a sweep of some dockets** (code, found by Codex and the Claude reviewer). The next sweep would have skipped the unswept dockets' window. Fixed: it refuses a sweep that missed a docket; `--partial` raises floors and leaves `asOf`. Counts are checked before anything changes.
+- **`bump-asof` could skip a review line** (code). A `g`-flag regex carried `lastIndex` from one line's `.test()` into the next. Fixed; a test has two back-to-back lines.
+- **Flags missing their operand ran a normal pass** (code, silent success). `--since` last ran an unfiltered worklist; `--tracks` last bumped every current track, and `--tracks ","` bumped none while moving `newsCapture`. `--note` last dropped the note. All are usage errors now, with tests.
+- **`refresh-status` printed blank lines when a subprocess failed, and read "today" in UTC** (code, found by the Claude reviewer). It said Dec 1 on the evening of Nov 30. Fixed: a failed or silent subprocess reads "couldn't check", and the date is local.
+- **`refresh-status` still printed a blank line when a tool failed with output only on stderr** (code, found by the Claude reviewer in round 2; `check-staleness` does this when data.js has nothing to check). Fixed: a non-zero exit reads "couldn't check" with the tool's last line; a test stubs all three failure shapes and fails on the round 1 code.
+- **`update-coverage` moved `asOf` across a gap when every sheet started after it** (code, found by Codex in round 2). A ledger at Nov 28 accepted sheets read from Nov 29. Fixed: each sheet's `since` must be on or before `asOf` (a sheet without one is refused); tests cover both.
+- **`bump-asof` sliced to the end of the file when a block had no closing brace** (code, latent). It throws now.
+- **The `bump-asof` test skipped its procedural check when the stamps were not current** (test). It asserts both cases now.
+
 ## 2026-11-18 · Record tier · six substantive filings have no public text
 - **Area:** docket record. **What:** of 502 substantive filings in the 71 swept dockets, 496 were captured and 486 entered the
   record tier (10 unrelated filings in the swept ER27-499..535 range excluded). Five are filed privileged or restricted on
@@ -903,3 +914,19 @@ Format: date · area · description · root cause (code/test/data/source) · sta
   eLibrary lists four files and `fetch-filing-originals` captured none, twice. Likely filed privileged or as
   tariff XML only. Root cause: source side, not confirmed. Status: Open; check the file list in a browser before
   retrying.
+  2026-11-30: third try, same result. The capture's file list now explains three of the four: Attachments A, B
+  and C (expansion agreements for Meadowlark, Equality and Frontier) are marked `CUI-PRIV-HC` and come back
+  "restricted or disabled". The fourth entry has no label and failed with "no PDF, DOCX or text file captured";
+  it is probably the transmittal or the tariff record. Root cause: source side (privileged filing). Still Open
+  for the fourth file only.
+  2026-11-30 (later): the file list in Chrome shows three files, A to C, each 2.3 MB and "Privileged". There is
+  no fourth file; the failed fourth row is an artifact of how `fetch-filing-originals` reads the list. Nothing in
+  the filing is public. Root cause: source side. Status: Fixed (closed as privileged); the fetcher's phantom row is
+  a minor tooling quirk, logged in backlog.md.
+- **2026-11-30 · tools/refresh.sh · the run stops at `validate-documents --strict` before quotes and tests** (code).
+  `--strict` fails on any catalog document without a deep reading, and the catalog has outgrown the readings
+  (546 gaps against 203 readings; 842 catalog rows at the parent commit, so this predates the Nov 30 data). With
+  `run` exiting on the first failure, `verify-quotes` and the test suite never run inside `refresh.sh`; this
+  session ran them by hand (all passed). Root cause: the gate's coverage half no longer matches how the catalog is
+  used. Fixed: refresh.sh runs `validate-documents` without `--strict`, so reading errors still fail the run and
+  the gap count is reported on its last line; `--coverage` still lists the gaps. Status: Fixed.

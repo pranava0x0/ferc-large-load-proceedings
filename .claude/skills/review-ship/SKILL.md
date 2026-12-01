@@ -54,7 +54,7 @@ scope). Hunt the failure modes that actually bite this codebase:
 - **Hardcoded values in display copy** where the rest of the surface is data-driven. One typed date
   outlived the fact it described and kept asserting it above a table that had already been corrected.
   If a page derives every other instance of a value, the literal one is the one that rots.
-- **CLAUDE.md conventions**: no em-dashes / "X, not Y" / range dashes in *displayed* copy; ≥44px touch
+- **AGENTS.md conventions**: no em-dashes / "X, not Y" / range dashes in *displayed* copy; ≥44px touch
   targets under `@media (pointer: coarse)`; `[hidden]{display:none}` alongside any `display:` rule on a
   `hidden`-toggled element; derived values labeled derived; never manufacture certainty.
 
@@ -82,7 +82,7 @@ by quoting the offending line.
   (code/test/data/source) · status`. Move to the Fixed section with the fix + verification.
 - **`backlog.md`** — anything deferred with its rationale (e.g. windowing below the DOM-budget threshold;
   a per-RTO filing matrix that needs eLibrary polling). Never let a deferral read as "not needed."
-- Promote a genuinely universal lesson to the base `CLAUDE.md` only if it isn't project-specific.
+- Promote a genuinely universal lesson to the base `AGENTS.md` (coding-best-practices) only if it isn't project-specific.
 
 ## 5 — Commit, push, PR
 

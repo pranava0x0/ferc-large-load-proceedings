@@ -437,7 +437,7 @@ def main() -> int:
     # --check exists to prove the committed text still matches its source. When the transient download
     # directory has been cleaned, every document takes the "no source" branch and is counted as
     # unchanged, so the command reported "12 unchanged" and exited 0 having compared nothing at all.
-    # That is the failure mode CLAUDE.md names directly: a check that passes over an empty set is
+    # That is the failure mode LEARNINGS.md names directly: a check that passes over an empty set is
     # indistinguishable from one that passed. Verifying nothing is now an error, not a pass.
     if args.check and not compared:
         log.error("--check verified 0 of %d document(s): no source files found in %s. "

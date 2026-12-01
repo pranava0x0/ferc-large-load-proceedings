@@ -1,4 +1,4 @@
-/* Regression guards for the silent-success class in the CLI tools (CLAUDE.md, 2026-08-23): a run that
+/* Regression guards for the silent-success class in the CLI tools (LEARNINGS.md, 2026-08-23): a run that
  * finds nothing to check, or is missing an operand, must exit non-zero instead of printing a clean
  * tally. Each case copies the tool into a throwaway tree under the OS temp dir (the tools resolve their
  * inputs relative to their own location), so nothing in the repo is read or written.

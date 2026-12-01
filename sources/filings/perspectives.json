@@ -2592,5 +2592,257 @@
     "quote": "BlackFlare, Inc. supports approval of NERC’s proposed Computational Load Owner (CLO) and Computational Load Operator (CLOP) functions and the registration framework",
     "quote_page": 1,
     "target": "NERC’s registry petition"
+  },
+  {
+    "slugs": [
+      "filing-er27-522-pjm-ride-through",
+      "rec-20261130-5070"
+    ],
+    "theme": "Reliability standards",
+    "title": "Svolgere Group backs ride-through rules if customers can choose how to comply",
+    "speaker": "Svolgere Group",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Svolgere Group supports enforceable operating requirements for large computational loads where they address an identified reliability need. It asks that the PJM Manuals state the criteria, test conditions and who evaluates compliance, and that customers may choose alternate methods to meet them. It asks that supplemental requirements and any significant modification name the affected facilities and give a time frame to comply. It recommends that the annual report summarize recurring implementation issues and delayed compliance determinations, with confidential facility information protected.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5070",
+    "locator": "PDF pp. 1–2",
+    "stance": "supports with changes",
+    "quote": "Customers should be free to select alternate methods of achieving these objectives.",
+    "quote_page": 1,
+    "target": "PJM’s ride-through filing"
+  },
+  {
+    "slugs": [
+      "compliance-er26-3515-pjm",
+      "rec-20261130-5311"
+    ],
+    "theme": "Registry access",
+    "title": "Industrial customers ask PJM to protect Registry data submitted by their suppliers",
+    "speaker": "PJM Industrial Customer Coalition",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJMICC supports PJM’s removal of the IRAS and BYONC provisions as the October 9 Order directed, and does not ask FERC to revisit the Large Load definition or the Registry. It asks FERC to direct PJM to confirm how a Large Load customer can request confidential treatment of data its LSE or Electric Distributor submits, and that each Registry recipient sees only the data relevant to its own operations. It also asks that public postings withhold or combine any zone/area figure reflecting fewer than three Large Loads, and that the contracts element be met with pricing terms redacted.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5311",
+    "locator": "PDF pp. 3–12",
+    "stance": "supports with changes",
+    "quote": "To give effect to PJM’s representation that its existing rules will protect Registry information, PJMICC respectfully requests that the Commission direct PJM to confirm that customer-specific Registry information will be treated with confidential designation under PJM’s own procedures when submitted, or, alternatively, to describe how a Large Load customer may request that its information be designated as confidential.",
+    "quote_page": 6,
+    "target": "PJM’s Registry compliance filing"
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5220"
+    ],
+    "theme": "Who pays",
+    "title": "Old Dominion asks PJM to spare distributors duplicate reports and protect load data",
+    "speaker": "Old Dominion Electric Cooperative",
+    "kind": "party",
+    "relation": "direct",
+    "text": "ODEC supports PJM’s resource adequacy efforts and says it will not relitigate points the September 29 Order accepted. It asks PJM to spare Electric Distributors duplicate reporting between the RBP Large Load report and the Large Load Registry, and to let them designate the reported information as confidential. It asks PJM to clarify that a zone/area’s share of the Final RB Target MW can be revised or allocated to third parties during the fixed 15-year term, and that charges can go to any entity meeting the LSE definition. It also asks that LSEs get notice of excess collateral.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5220",
+    "locator": "PDF pp. 2–7",
+    "stance": "supports with changes",
+    "quote": "Electric Distributors should be able to designate such information as confidential, so that Electric Distributors are able to abide by confidentiality protection while still complying with the RBP reporting obligations.",
+    "quote_page": 4,
+    "target": "PJM’s revised RBP proposal"
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5266"
+    ],
+    "theme": "Offsets",
+    "title": "Calibrant says PJM’s rule for behind-the-meter capacity discriminates against it",
+    "speaker": "Calibrant Energy",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Calibrant develops behind-the-meter generation and storage and protests PJM’s evidence rules for Qualifying RBP Offset UCAP MW. It says behind-the-meter resources must show a Curtailment Service Provider commitment starting in the 2028/2029 Delivery Year, while other resources have until the 2032/2033 Delivery Year. It asks FERC to require PJM to let them show eligibility through bilateral contracts with load under Section 18.2(c)(i), and offers a short revision to that section. Failing that, it asks FERC to reject or sever the provision.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5266",
+    "locator": "PDF pp. 1–14",
+    "stance": "opposes in part",
+    "quote": "PJM’s proposal unduly discriminates against behind-the-meter (BTM) resources by subjecting them to arbitrary and unworkable restrictions not applicable to front-of-the-meter (FTM) resources in order to support provision of Qualifying RBP Offset UCAP MW.",
+    "quote_page": 1,
+    "target": "PJM’s revised RBP proposal"
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5287"
+    ],
+    "theme": "Offsets",
+    "title": "AGent asks PJM to fix tariff wording that could bar former demand-response sites",
+    "speaker": "AiGent, Inc. (AGent Energy)",
+    "kind": "party",
+    "relation": "direct",
+    "text": "AGent supports PJM’s RBP revisions and the Qualifying RBP Offset UCAP MW mechanism. It says three tariff provisions use the phrase \"or earlier Delivery Year,\" which read literally would disqualify any end-use location that supported a capacity commitment in an earlier year, contrary to PJM’s transmittal letter. It asks FERC to accept the filing on condition that PJM file a compliance filing removing \"or earlier,\" or else to clarify that the provisions are to be read consistently with PJM’s stated intent.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5287",
+    "locator": "PDF pp. 2–7",
+    "stance": "supports with changes",
+    "quote": "Accordingly, AGent respectfully requests that the Commission accept the RBP Filing, subject to the condition that PJM submit a compliance filing to address the ambiguity between the proposed Tariff language and the RBP Filing transmittal letter that AGent has identified and described herein.",
+    "quote_page": 6,
+    "target": "PJM’s revised RBP proposal"
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5319"
+    ],
+    "theme": "Who pays",
+    "title": "Vistra says backstop costs should fall on the LSEs that are short",
+    "speaker": "Vistra Corp.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Vistra generally supports the revised RBP as a stopgap but protests two points. It says the backstop cost allocation, which uses each LSE’s peak load when a state sets no method, does not assign costs to the net-short LSEs that caused the shortfall. It says LSEs should not pay RBP exit fees when a Transmission Owner’s decision to exit forces them out, unless PJM exports the associated RBP capacity to their new market. It asks FERC to accept the rest, keep the auction on track for March 1, 2027, and resolve allocation and exit fees by paper hearing or compliance filing.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5319",
+    "locator": "PDF pp. 1–9",
+    "stance": "opposes in part",
+    "quote": "First, the Commission should issue an order accepting all aspects of this RBP proposal other than the cost allocation and exit fee provisions, neither of which has been shown to be just and reasonable.",
+    "quote_page": 9,
+    "target": "PJM’s revised RBP proposal"
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5343"
+    ],
+    "theme": "Who pays",
+    "title": "Ohio’s consumer counsel asks FERC to reject PJM’s revised backstop procurement",
+    "speaker": "Office of the Ohio Consumers’ Counsel",
+    "kind": "state",
+    "relation": "direct",
+    "text": "OCC supports targeted backstop procurement but says PJM’s revised filing does not protect non-data center consumers from paying for capacity they did not cause. It says PJM improves how it identifies the cost causers without requiring that they be charged, and that a load growth snapshot would fix zone allocations for 15 years. It asks FERC to reject the filing, or set it for evidentiary or settlement proceedings with the Independent Market Monitor’s proposal as the starting point. It also protests the pay-as-bid design, the $555/MW-day cap and the low shortage penalty to preserve its rehearing request.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5343",
+    "locator": "PDF pp. 2–9",
+    "stance": "asks FERC to reject",
+    "quote": "FERC should reject PJM’s revised RBP proposal in this case.",
+    "quote_page": 9,
+    "target": "PJM’s revised RBP proposal"
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5349"
+    ],
+    "theme": "Offsets",
+    "title": "Dominion backs the backstop and asks to cap offsets at each zone’s shortfall share",
+    "speaker": "Dominion Energy Services, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Dominion Energy Services, for Dominion Energy Virginia, generally supports the revised RBP but says measuring offsets against Large Load growth can produce free riding and over-procurement. In its worked example, PJM over-procures 3,708 MW. It asks FERC to have PJM net offsets against each zone’s share of the Initial RBP Target, delete language added to Section 18.2(c) that conflicts with the self-supply path, and treat reported Large Load data as confidential.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5349",
+    "locator": "PDF pp. 3–19",
+    "stance": "opposes in part",
+    "quote": "Dominion Energy respectfully requests the Commission accept the RBP Revision Filing subject to PJM submitting a compliance filing to adjust the allocation methodology related to the RBP Target and RBP Offset UCAP MW.",
+    "quote_page": 3,
+    "target": "PJM’s revised RBP proposal"
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5367"
+    ],
+    "theme": "Who pays",
+    "title": "Industrial customers ask PJM to show retail billing detail for backstop costs",
+    "speaker": "PJM Industrial Customer Coalition",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJMICC supports PJM’s efforts to spur new capacity and asks FERC to accept the revised proposal with three modifications. PJM should confirm that normal load growth is not counted as incremental Large Load, create a separate RBP billing line item that identifies each large load customer by interconnection point, and require public-utility Electric Distributors to file their Reliability Backstop Obligation methodologies in Attachment M-2s or with the state commission. It says states need this information to allocate costs at retail on a cost-causation basis.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5367",
+    "locator": "PDF pp. 3–8",
+    "stance": "supports with changes",
+    "quote": "A retail customer experiencing normal load growth should not be captured by the proposed RBP, which was triggered by new Large Loads seeking energization before adequate resources are available to serve them.",
+    "quote_page": 4,
+    "target": "PJM’s revised RBP proposal"
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5380"
+    ],
+    "theme": "Who pays",
+    "title": "AMP asks PJM to clarify who reports Large Load growth and for which zones",
+    "speaker": "American Municipal Power",
+    "kind": "party",
+    "relation": "direct",
+    "text": "AMP says PJM’s revised cost allocation may properly assign charges to zones with Large Load growth, but that section 18.3A is unclear. It asks PJM to confirm that a joint municipal agency like AMP, as an Electric Distributor, may report on behalf of its members, and that Transmission Owners that report load forecasts cannot override other Electric Distributors’ data. It says the filing does not explain how reported growth is attributed to specific zone/areas, of which PJM lists 160, and asks FERC not to approve it without a clearer process.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5380",
+    "locator": "PDF pp. 3–10",
+    "stance": "opposes in part",
+    "quote": "Thus, PJM should clarify that a joint municipal agency like AMP that is an Electric Distributor is eligible to report Large Load forecast information under section 18.3A.",
+    "quote_page": 8,
+    "target": "PJM’s revised RBP proposal"
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5378"
+    ],
+    "theme": "Credit support",
+    "title": "Constellation calls RBP collateral too large and asks for settlement talks",
+    "speaker": "Constellation Energy Generation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Constellation protests PJM’s October 29 proposal, refiled November 9, and notes its continued opposition to features FERC already accepted. It says the revised LSE collateral of about $686,000 per MW would total about $4.7 billion on a 6.8 GW procurement, and asks FERC to sever collateral and set settlement proceedings. It asks FERC to condition acceptance on LSEs paying exit-related RBP charges only for load they agreed to serve and only for that period. It also asks that energy-only resources that gain new capacity rights be eligible as Qualifying RBP Offset UCAP MW.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5378",
+    "locator": "PDF pp. 4–16",
+    "stance": "opposes in part",
+    "quote": "Given the importance of this issue to the success of RBP and the more forgiving timeline, we ask that the Commission sever the LSE collateral issue from the rest of PJM’s filing and establish settlement proceedings to resolve the issue expeditiously.",
+    "quote_page": 7,
+    "target": "PJM’s revised RBP proposal"
+  },
+  {
+    "slugs": [
+      "filing-er27-330-pjm-rbp-amendments",
+      "rec-20261130-5296"
+    ],
+    "theme": "Peak shaving",
+    "title": "Tesla, Sunrun and Everyday Electric ask FERC not to decide peak shaving measurement here",
+    "speaker": "Tesla, Sunrun and Everyday Electric",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The joint intervenors do not protest section 18.1(d), which would keep MW used to reduce the Initial RBP Target through the Peak Shaving Adjustment committed for five years. They say PJM opened only that commitment. The Customer Baseline Load measurement, which truncates measured performance at zero net load at the retail meter and so omits exports from injection-capable resources, was not opened. They ask FERC to find that the commitment does not freeze the current methodology, to decline to decide measurement in this docket, and to accept the filing without prejudice to a future section 205 filing or section 206 complaint.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5296",
+    "locator": "PDF pp. 5–12",
+    "stance": "supports with changes",
+    "quote": "Joint Intervenors do not collaterally attack Manual 19 in this docket.",
+    "quote_page": 9,
+    "target": "PJM’s October 29 RBP filing"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261104-5209"
+    ],
+    "theme": "Review timetable",
+    "title": "PJM opposes fast-track processing of Exelon’s capacity market complaint",
+    "speaker": "PJM Interconnection",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJM asks FERC to deny Exelon’s request for fast-track processing of a complaint that would replace the three-year forward procurement period with a prompt auction. It says fast track suits straightforward tariff disputes, and that a refund effective date, including the January 1, 2027 date Exelon requested, preserves any remedy. It asks for a four-week extension of its answer deadline, to December 21, 2026, and says it now expects to post planning parameters for the 2030/2031 Base Residual Auction on or before March 1, 2027. The preliminary answer contests only fast-track processing.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261104-5209",
+    "locator": "PDF pp. 1–11",
+    "stance": "procedural",
+    "quote": "The Commission should therefore deny Exelon’s request for fast-track processing.",
+    "quote_page": 4,
+    "target": "Exelon’s request for fast-track processing"
+  },
+  {
+    "slugs": [
+      "rec-20261021-5204",
+      "rec-20261102-5143"
+    ],
+    "theme": "Registry scope",
+    "title": "Persistence Analytics asks for clear evidence rules on registering load owners and operators",
+    "speaker": "Persistence Analytics Group LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Persistence Analytics Group comments on NERC’s October 21 petition to register Computational Load Owners and Operators and does not ask NERC to expand the proposed thresholds. It recommends guidance on the documents that identify the responsible owner and operator, on applying the site definition to campuses with divided responsibility, and on when a registrant should update its registration after a material change. It also asks that registration evidence be kept distinct from evidence of standards compliance, and that information requests avoid duplicating existing registration records.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261102-5143",
+    "locator": "PDF pp. 1–2",
+    "stance": "supports with changes",
+    "quote": "In implementing those categories, NERC and the Regional Entities should provide clear guidance on the information used to determine which entity owns and maintains a qualifying computational-load site and which entity operates it.",
+    "quote_page": 1,
+    "target": "NERC’s registration criteria"
   }
 ]

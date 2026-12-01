@@ -12598,5 +12598,304 @@
     "pages": 12
    }
   ]
+ },
+ {
+  "accession": "20261130-3007",
+  "dockets": [
+   "ER26-3380-001"
+  ],
+  "filed": "2026-11-30",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Notice of Denial of Rehearing by Operation of Law and Providing for Further Consideration re PJM Interconnection, L.L.C. under ER26-3380 et al.",
+  "title": "Notice of Denial of Rehearing by Operation of Law and Providing for Further Consideration re PJM Interconnection, L.L.C",
+  "kind": "rehearing request",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-3007",
+  "files": [
+   {
+    "label": "ER26-3380-001.docx",
+    "bytes": 45209,
+    "sha256": "156598f9f2f46101354d84d592ee7d4997ad02385ee0a08d1c4a308cb2ddaa63",
+    "text": "sources/filings/text/20261130-3007_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261130-3027",
+  "dockets": [
+   "ER27-25-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "OFFICE OF ENERGY MARKET REGULATION",
+  "description": "Letter informing Midcontinent Independent System Operator, Inc. that the 10/02/2026 filing is deficient and requesting additional information to be filed within 60 days to assist in processing its revisions to its Open Access Transmission, etc., ER27-25.",
+  "title": "Letter informing Midcontinent Independent System Operator, Inc. that the 10/02/2026 filing is deficient and requesting additional information to be filed…",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-3027",
+  "files": [
+   {
+    "label": "Deficiency letter_ER27-25-000.docx",
+    "bytes": 85845,
+    "sha256": "6a8e934d771dcc9eeabbe10e0fcf4ff03d949dd6160e2f0b4a5fe34160f5d7fb",
+    "text": "sources/filings/text/20261130-3027_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5070",
+  "dockets": [
+   "ER27-522-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "Svolgere Group",
+  "description": "Comments of Svolgere Group in support of Operational Requirements for Large Computational Loads under ER27-522.",
+  "title": "Comments of Svolgere Group in support of Operational Requirements for Large Computational Loads",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5070",
+  "files": [
+   {
+    "label": "PJM-ER27-522-000-Svolgere-comment-2026-11-30.pdf",
+    "bytes": 79625,
+    "sha256": "2a488a9ec4fb59e7ae53a7815c69f3f2120867787dc5f45db3975a8e19fc0d7c",
+    "text": "sources/filings/text/20261130-5070_001.txt",
+    "pages": 2
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5220",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "Old Dominion Electric Cooperative",
+  "description": "Comments of Old Dominion Electric Cooperative on PJM Interconnection, L.L.C.’s 11/09/2026 tariff filing under ER27-454.",
+  "title": "Comments of Old Dominion Electric Cooperative on PJM Interconnection, L.L.C.’s 11/09/2026 tariff filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5220",
+  "files": [
+   {
+    "label": "ER27-454 ODEC RBP Comments.pdf",
+    "bytes": 195797,
+    "sha256": "754ba05715bca34e2cb1b51b5638ab4a72b432172461fc0c449fba1f3c1fd926",
+    "text": "sources/filings/text/20261130-5220_001.txt",
+    "pages": 8
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5266",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "Calibrant Energy",
+  "description": "Motion to Intervene and Protest of Calibrant Energy re PJM Interconnection, L.L.C.’s 11/09/2026 tariff filing under ER27-454.",
+  "title": "Motion to Intervene and Protest of Calibrant Energy re PJM Interconnection, L.L.C.’s 11/09/2026 tariff filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5266",
+  "files": [
+   {
+    "label": "Protest of Calibrant Energy; ER27-454.pdf",
+    "bytes": 241295,
+    "sha256": "cd63081c4d629d5d7b666eade8db1e3dc7355982b3bfced65e9a8e4929ee2562",
+    "text": "sources/filings/text/20261130-5266_001.txt",
+    "pages": 16
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5287",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "AiGent, Inc.",
+  "description": "Comments of AiGent, Inc. d/b/a AGent Energy in response to the 11/09/2026 filing of PJM Interconnection, L.L.C. under ER27-454.",
+  "title": "Comments of AiGent, Inc. d/b/a AGent Energy in response to the 11/09/2026 filing of PJM Interconnection, L.L.C",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5287",
+  "files": [
+   {
+    "label": "Comments of AiGent, Inc.pdf",
+    "bytes": 29201,
+    "sha256": "ee3cec738225a347ad2736e806f6a39f557804d3dad50b6cdf1c0e2c4a54bc9b",
+    "text": "sources/filings/text/20261130-5287_001.txt",
+    "pages": 8
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5296",
+  "dockets": [
+   "EL26-108-000",
+   "ER26-3380-000",
+   "ER27-330-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "Tesla, Inc.Sunrun Inc.Renew Home VPP, LLC ,",
+  "description": "Motion to Intervene and Comments of Tesla, Inc., et al. on PJM Interconnection, L.L.C.’s 10/29/2026 revised filing under ER27-330 et al.",
+  "title": "Motion to Intervene and Comments of Tesla, Inc., et al. on PJM Interconnection, L.L.C.’s 10/29/2026 revised filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5296",
+  "files": [
+   {
+    "label": "ER27-330-001_Tesla-Sunrun-EverydayElectric_Motion-to-Intervene-and-Comments_20261130.pdf",
+    "bytes": 230859,
+    "sha256": "5af4040099b5cd46de3c8c44b4a64b695c70903f37e76b25f0026d32a73318a9",
+    "text": "sources/filings/text/20261130-5296_001.txt",
+    "pages": 12
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5311",
+  "dockets": [
+   "ER26-3515-002"
+  ],
+  "filed": "2026-11-30",
+  "filer": "PJM Industrial Customer Coalition",
+  "description": "Comments of PJM Industrial Customer Coalition on the Thirty-Day Compliance Filing filed by PJM Interconnection, L.L.C. under ER26-3515.",
+  "title": "Comments of PJM Industrial Customer Coalition on the Thirty-Day Compliance Filing filed by PJM Interconnection, L.L.C",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5311",
+  "files": [
+   {
+    "label": "PJMICC Comments on PJM Compliance - Large Load Registry - ER26-3515.pdf",
+    "bytes": 487101,
+    "sha256": "f134a9b6598d8ff339fad8e027737e5979c3c7d806b79779683cbc1c42feb8a1",
+    "text": "sources/filings/text/20261130-5311_001.txt",
+    "pages": 14
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5319",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "Vistra Corp.",
+  "description": "Limited Protest of Vistra Corp. re PJM Interconnection, L.L.C.’s proposed revisions to Reliability Backstop Procurement Mechanism under ER27-454.",
+  "title": "Limited Protest of Vistra Corp. re PJM Interconnection, L.L.C.’s proposed revisions to Reliability Backstop Procurement Mechanism",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5319",
+  "files": [
+   {
+    "label": "Limited Protest of Vistra Corp. - ER27-454-000.pdf",
+    "bytes": 235589,
+    "sha256": "b742635e2a6f3c0141f9bcb6b018a0648195fe7d3e59e9e4ebc6f7857c10445e",
+    "text": "sources/filings/text/20261130-5319_001.txt",
+    "pages": 11
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5343",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "Office of the Ohio Consumers' Counsel",
+  "description": "Protest and Request for Rejection of Filing or in the Alternative for Evidentiary Hearings and/or Settlement Proceedings of the Office of the Ohio Consumers’ Counsel under ER27-454.",
+  "title": "Protest and Request for Rejection of Filing or in the Alternative for Evidentiary Hearings and/or Settlement Proceedings of the Office of the Ohio…",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5343",
+  "files": [
+   {
+    "label": "OCC Protest ER27-454.pdf",
+    "bytes": 35655,
+    "sha256": "25f42ead00cab9d13068ca102474200b7c3c50cf519fa16d66a0c40672018566",
+    "text": "sources/filings/text/20261130-5343_001.txt",
+    "pages": 11
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5349",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "Dominion Energy Services, Inc.",
+  "description": "Partial Protest and Comments of Dominion Energy Services, Inc. et al. re the PJM Interconnection, L.L.C.’s 11/09/2026 tariff filing under ER27-454.",
+  "title": "Partial Protest and Comments of Dominion Energy Services, Inc. et al. re the PJM Interconnection, L.L.C.’s 11/09/2026 tariff filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5349",
+  "files": [
+   {
+    "label": "Dominion RBP Comments_FINAL 11-30-2026.pdf",
+    "bytes": 393704,
+    "sha256": "61bf048fea0542c6c88f0240346e1016778884f7fd4ccc9a0ff02ddfea588622",
+    "text": "sources/filings/text/20261130-5349_001.txt",
+    "pages": 20
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5367",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "PJM Industrial Customer Coalition",
+  "description": "Comments of PJM Industrial Customer Coalition on PJM Interconnection, L.L.C.'s Proposed Amendments to the Reliability Backstop Procurement under ER27-454.",
+  "title": "Comments of PJM Industrial Customer Coalition on PJM Interconnection, L.L.C.'s Proposed Amendments to the Reliability Backstop Procurement",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5367",
+  "files": [
+   {
+    "label": "PJMICC Comments on Revised RBP Proposal ER27-454 Final.pdf",
+    "bytes": 67667,
+    "sha256": "9c35e0dbac925a18eb7860f6cbe0a6fd9475a26504dbb5a1b434afd7c5fc0a5e",
+    "text": "sources/filings/text/20261130-5367_001.txt",
+    "pages": 9
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5378",
+  "dockets": [
+   "EL26-108-000",
+   "ER27-330-000",
+   "ER27-330-001",
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "Constellation Energy Generation, LLC",
+  "description": "Protest of Constellation Energy Generation, LLC to PJM Interconnection, L.L.C.’s 10/29/2026 revised filing and 11/09/2026 filing under ER27-330 et al.",
+  "title": "Protest of Constellation Energy Generation, LLC to PJM Interconnection, L.L.C.’s 10/29/2026 revised filing and 11/09/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5378",
+  "files": [
+   {
+    "label": "PJM RBP 2.0_Constellation Protest 11.30.26.pdf",
+    "bytes": 258528,
+    "sha256": "72abf0d9a676e48ab22b8c6c04481f65950b91f9b33929acfe0fbba335832d43",
+    "text": "sources/filings/text/20261130-5378_001.txt",
+    "pages": 17
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5380",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "American Municipal Power, Inc.",
+  "description": "Protest of American Municipal Power, Inc. to PJM Interconnection, L.L.C.’s 11/09/2026 tariff filing under ER27-454.",
+  "title": "Protest of American Municipal Power, Inc. to PJM Interconnection, L.L.C.’s 11/09/2026 tariff filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5380",
+  "files": [
+   {
+    "label": "AMP_Protest_ER27-454.pdf",
+    "bytes": 810419,
+    "sha256": "f5e9d36ab185317524710dc932daf793e6d506cf359a523370401a87b6b36b0f",
+    "text": "sources/filings/text/20261130-5380_001.txt",
+    "pages": 16
+   }
+  ]
  }
 ]
