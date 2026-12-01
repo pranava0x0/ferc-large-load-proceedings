@@ -168,7 +168,7 @@ for (const d of [...D.dockets, D.colocation].filter(Boolean)) {
   //     An earlier version checked against the union of all twelve abeyance texts, reasoning that the
   //     suspension clause is templated across the six. It is, but the other three displayed quotes are
   //     not, and a union check cannot tell a docket quoting its own order from a docket quoting someone
-  //     else's: MISO's "noting AMP's answer…" sentence passed against SPP's entry. Same trap CLAUDE.md
+  //     else's: MISO's "noting AMP's answer…" sentence passed against SPP's entry. Same trap LEARNINGS.md
   //     records from the LaCerte episode, since carries() proves presence, not identity.
   //     EXACT containment, not carries(): carries() falls back to a 60-char longest-common-substring,
   //     and two FERC orders from the same day share far more than 60 characters of boilerplate, so the
