@@ -12,7 +12,14 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const sh = (cmd, args) => spawnSync(cmd, args, { cwd: ROOT, encoding: "utf8" });
 const last = (s, n = 1) => s.trim().split("\n").slice(-n).join("\n");
 // A subprocess that could not start or printed nothing is "couldn't check", never an empty line.
-const tool = (args) => { const r = sh("node", args); const text = (r.stdout || "") + (r.stderr || ""); if (r.error || !text.trim()) throw Error(`${args[0]} ${r.error ? r.error.message : "printed nothing (exit " + r.status + ")"}`); return r; };
+const tool = (args, stream = "stdout") => {
+  const r = sh("node", args);
+  if (r.error) throw Error(`${args[0]}: ${r.error.message}`);
+  if (r.status !== 0) throw Error(`${args[0]} exited ${r.status}: ${last(r.stderr || r.stdout || "no output")}`);
+  const text = stream === "either" ? r.stderr || r.stdout : r.stdout;
+  if (!(text || "").trim()) throw Error(`${args[0]} printed nothing`);
+  return text;
+};
 const days = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
 
 /** Upcoming rows of REFRESH.md's When-to-run table: not struck through, first cell a date on or after today.
@@ -53,12 +60,12 @@ if (fileURLToPath(import.meta.url) === resolve(process.argv[1] || "")) {
       `next sweep: sh tools/refresh.sh --sweep, then node tools/refresh-worklist.mjs <sheets dir>`];
   });
   section("Staleness (tools/check-staleness.mjs)", () => {
-    const r = tool(["tools/check-staleness.mjs"]);
-    const flags = r.stdout.split("\n").filter((l) => /^\s*•/.test(l)).map((l) => l.trim().slice(0, 160));
-    return [...flags, last(r.stdout)];
+    const out = tool(["tools/check-staleness.mjs"]);
+    const flags = out.split("\n").filter((l) => /^\s*•/.test(l)).map((l) => l.trim().slice(0, 160));
+    return [...flags, last(out)];
   });
-  section("Reading queue (tools/curation-queue.mjs)", () => [last(tool(["tools/curation-queue.mjs"]).stdout)]);
-  section("Comment summaries (tools/filing-comments.mjs worklist)", () => { const r = tool(["tools/filing-comments.mjs", "worklist"]); return [last(r.stderr || r.stdout)]; });
+  section("Reading queue (tools/curation-queue.mjs)", () => [last(tool(["tools/curation-queue.mjs"]))]);
+  section("Comment summaries (tools/filing-comments.mjs worklist)", () => [last(tool(["tools/filing-comments.mjs", "worklist"], "either"))]);
   section("Next dated steps (REFRESH.md, When to run)", () => upcoming(readFileSync(join(ROOT, "REFRESH.md"), "utf8"), today).map((r) => `${r.cell}: ${r.text.slice(0, 150)}`));
   console.log(out.join("\n"));
 }
