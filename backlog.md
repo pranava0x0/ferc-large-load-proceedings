@@ -318,3 +318,7 @@ Recommended next steps, in order:
 - **Won't fix (2026-11-21): banning "unlock" and "comprehensive" in comment summaries.** About 30 summaries use
   them, nearly all in the commenter's own sense ("a comprehensive final rule", "unlock 76 GW"). The register
   lint in validate-summaries keeps its narrower list.
+
+- **fetch-filing-originals reports a phantom failed file** (low). On 20261124-5257 it listed four files where
+  eLibrary's file list has three, and reported the fourth as "no PDF, DOCX or text file captured". Find which row
+  it reads as a file (likely the Document Info or Generate PDF control) and skip it.
