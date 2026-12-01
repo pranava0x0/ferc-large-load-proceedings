@@ -6,6 +6,30 @@ The design behind it is `news-tracks-plan.md` Part 4; this file is the runbook.
 **The site is static and baked.** There is no runtime fetching, no RSS, no cron. Freshness comes from
 running this loop and committing the result. That is deliberate (plan Part 7).
 
+## Quick path (scripts, added 2026-11-30)
+
+Each mechanical step has a script; the sections below explain the judgment calls between them.
+
+1. `node tools/refresh-status.mjs`: git state, environment, coverage date, staleness, the reading queue, the
+   comment worklist and the next dated rows of the table below, in one report.
+2. `sh tools/refresh.sh --sweep`: finds Playwright with `tools/preflight.sh` (no `NODE_PATH` to type), sweeps
+   every baseline sheet, reconciles, and prints `tools/refresh-worklist.mjs`'s list: new rows, documents to fetch,
+   doc-less rows, and any sheet that did not read completely, with the re-sweep command.
+3. `node tools/fetch-filing-originals.mjs --out DIR ACC ...` with the worklist's accessions, then
+   `python3 tools/ingest-record-tier.py SHEETS_DIR DIR`. A filing whose every file is privileged goes in
+   `sources/filings/not-public.json` so the worklist stops listing it.
+4. `node tools/update-coverage.mjs SHEETS_DIR --note "..." --write`: moves `refresh-coverage.json`'s `asOf` and
+   row floors to the sweep. Skipping this leaves the next sweep starting from the old date.
+5. Positions: `node tools/curation-queue.mjs` lists unread replies; `node tools/position-packet.mjs ACC ...`
+   prints each one's relief request, conclusion and opening with pages (about 900 words where whole filings ran
+   3,000). Give a reading agent the packets, and let it open the full text only when a stance is unclear.
+6. `node tools/bump-asof.mjs --to YYYY-MM-DD --tracks sc6,e2,context` (dry run first, then `--write`): moves
+   `newsCapture`, the "Where it stands" lead, the procedural stamps and the named tracks, then lists the lines
+   that still say the old date with a state word ("not", "still", "pending") for you to restate. Name only
+   the tracks you re-read.
+7. `node tools/filing-comments.mjs corpus`, then `worklist`; write any missing summary, `fix`, `build`.
+8. `sh tools/refresh.sh`: rebuild, validate, verify quotes, test.
+
 ## When to run
 
 Driven by real dates, not a calendar interval:
