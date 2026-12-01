@@ -96,7 +96,7 @@ export function validate(file) {
   else if (!expectedBucket)
     errs.push(`accession not found in the comments manifest, so org_type "${s.org_type}" is unverifiable`);
   // This repo is public, so a committed absolute path leaks the author's home directory and machine
-  // layout into history. Paths are stored repo-relative (CLAUDE.md, Supply-chain hardening).
+  // layout into history. Paths are stored repo-relative (SECURITY.md in coding-best-practices: no machine-local paths).
   if (typeof s.source_text === "string" && (s.source_text.startsWith("/") || /^[A-Za-z]:[\\/]/.test(s.source_text)))
     errs.push(`source_text is a machine-local absolute path (store it repo-relative): ${s.source_text}`);
 
