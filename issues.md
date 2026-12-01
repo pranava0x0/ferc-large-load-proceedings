@@ -903,3 +903,15 @@ Format: date · area · description · root cause (code/test/data/source) · sta
   eLibrary lists four files and `fetch-filing-originals` captured none, twice. Likely filed privileged or as
   tariff XML only. Root cause: source side, not confirmed. Status: Open; check the file list in a browser before
   retrying.
+  2026-11-30: third try, same result. The capture's file list now explains three of the four: Attachments A, B
+  and C (expansion agreements for Meadowlark, Equality and Frontier) are marked `CUI-PRIV-HC` and come back
+  "restricted or disabled". The fourth entry has no label and failed with "no PDF, DOCX or text file captured";
+  it is probably the transmittal or the tariff record. Root cause: source side (privileged filing). Still Open
+  for the fourth file only.
+- **2026-11-30 · tools/refresh.sh · the run stops at `validate-documents --strict` before quotes and tests** (code).
+  `--strict` fails on any catalog document without a deep reading, and the catalog has outgrown the readings
+  (546 gaps against 203 readings; 842 catalog rows at the parent commit, so this predates the Nov 30 data). With
+  `run` exiting on the first failure, `verify-quotes` and the test suite never run inside `refresh.sh`; this
+  session ran them by hand (all passed). Root cause: the gate's coverage half no longer matches how the catalog is
+  used. Status: Open. Options: drop the coverage half from `--strict` in refresh.sh (keep the 0-errors half), or
+  restrict the gap list to a curated set.
