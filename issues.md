@@ -855,6 +855,15 @@ Format: date · area · description · root cause (code/test/data/source) · sta
 - **Theme chip counts ignored a typed query** (code, found by Codex). With "google" typed, the cost chip read 74 and showed one document. Fixed: `applyTheme` recounts every chip against the query; checked in a browser that each chip's number equals what it shows.
 
 
+## 2026-11-30 (PR 50 review round 1: refresh tooling)
+- **`refresh.sh --sweep` never printed the worklist when the sweep found filings** (code, found by Codex). The reconciler exits 1 when rows need review, and `set -eu` stopped the script before the worklist ran. Fixed: the reconciler's status is read (2 is an error), the worklist always prints, and the run then stops for review. Checked with stub tools for exits 0, 1 and 2.
+- **`update-coverage` moved the global `asOf` on a sweep of some dockets** (code, found by Codex and the Claude reviewer). The next sweep would have skipped the unswept dockets' window. Fixed: it refuses a sweep that missed a docket; `--partial` raises floors and leaves `asOf`. Counts are checked before anything changes.
+- **`bump-asof` could skip a review line** (code). A `g`-flag regex carried `lastIndex` from one line's `.test()` into the next. Fixed; a test has two back-to-back lines.
+- **Flags missing their operand ran a normal pass** (code, silent success). `--since` last ran an unfiltered worklist; `--tracks` last bumped every current track, and `--tracks ","` bumped none while moving `newsCapture`. `--note` last dropped the note. All are usage errors now, with tests.
+- **`refresh-status` printed blank lines when a subprocess failed, and read "today" in UTC** (code, found by the Claude reviewer). It said Dec 1 on the evening of Nov 30. Fixed: a failed or silent subprocess reads "couldn't check", and the date is local.
+- **`bump-asof` sliced to the end of the file when a block had no closing brace** (code, latent). It throws now.
+- **The `bump-asof` test skipped its procedural check when the stamps were not current** (test). It asserts both cases now.
+
 ## 2026-11-18 · Record tier · six substantive filings have no public text
 - **Area:** docket record. **What:** of 502 substantive filings in the 71 swept dockets, 496 were captured and 486 entered the
   record tier (10 unrelated filings in the swept ER27-499..535 range excluded). Five are filed privileged or restricted on
