@@ -203,6 +203,7 @@ on `main` is what is live, so **merging to `main` is the release** and needs the
 ## Commands
 
 ```bash
+node tools/refresh-status.mjs  # start here: git, environment, coverage, staleness, queues, next dates
 sh tools/refresh.sh            # rebuild every generated file from sources/, validate, test (offline)
 sh tools/refresh.sh --check    # verify generated files are current, write nothing
 node tools/check-staleness.mjs # first thing on any refresh: what is overdue
