@@ -809,3 +809,12 @@ Review rounds before merge (same session):
 | Codex (GitHub) | n/a | Three review rounds | n/a | n/a | Two findings in round 1, one in round 2, none in round 3; all fixed |
 
 Codex and the Claude reviewer overlapped on one finding (partial sweep moving asOf); each found things the other missed.
+
+### 2026-12-03 · Dec 3 refresh
+
+No subagents. Main loop (Claude Opus 5.5): eLibrary sweep (four passes against an outage), ingest of 24 documents,
+three positions, two comment summaries, the PJM Board's Nov 25 auction reply and the advocates' letter read from
+PJM's PDFs, the Dec 1 comment-date rulings on the board (with two new tested outcomes), date bump to Dec 3. Web
+search (standard and extended) found the two PJM letters; its summary of the Board reply was wrong and the PDF was
+used instead.
+

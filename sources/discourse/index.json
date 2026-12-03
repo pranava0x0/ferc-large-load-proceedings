@@ -6873,6 +6873,85 @@
    ],
    "date": null,
    "themes": []
+  },
+  {
+   "id": "filed-8610380fc0",
+   "kind": "filed",
+   "who": "Southwest Power Pool",
+   "title": "SPP accepts Dec 21 for comments and opposes Jan 15",
+   "text": "SPP does not oppose the Data Center Coalition’s request to move comments on its three filings to Dec 21, which would match the EL26-68 date. It opposes the clean energy groups’ Jan 15, 2027 date as too close to its February effective dates, offers Jan 4 as an outer limit, and asks FERC to rule on all the requests by Dec 4.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261201-5305",
+   "locator": "PDF pp. 1–6",
+   "docs": [
+    {
+     "slug": "rec-20261118-5252",
+     "group": "spp-large-load"
+    },
+    {
+     "slug": "rec-20261201-5305",
+     "group": "sc-spp"
+    }
+   ],
+   "groups": [
+    "spp-large-load",
+    "sc-spp"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-b0b38b2f43",
+   "kind": "filed",
+   "who": "Midwest TDUs (Southern Minnesota Municipal Power Agency and WPPI Energy)",
+   "title": "Midwest TDUs say LARS cost duties have no enforcement yet",
+   "text": "Responding to MISO’s second answer, the Midwest TDUs say MISO attributed to them arguments they never made. They repeat that nothing in the tariff language proposed here makes a LARS customer’s responsibility for upgrade costs enforceable, and ask FERC to grant their earlier request to condition acceptance on MISO’s later cost-allocation filing.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5440",
+   "locator": "PDF pp. 1–3",
+   "docs": [
+    {
+     "slug": "filing-er27-25-miso-lars",
+     "group": "miso-lars"
+    },
+    {
+     "slug": "rec-20261130-5440",
+     "group": "miso-lars"
+    }
+   ],
+   "groups": [
+    "miso-lars",
+    "sc-miso"
+   ],
+   "date": null,
+   "themes": [
+    "cost"
+   ]
+  },
+  {
+   "id": "filed-6d48bd1587",
+   "kind": "filed",
+   "who": "Persistence Analytics Group LLC",
+   "title": "Persistence Analytics asks for a traceable record behind HILL cost exposure",
+   "text": "Persistence Analytics asks FERC to consider whether SPP’s HILL revisions document enough: the comparison of alternatives to conventional upgrades, which operating obligations add cost, and the difference between a published upgrade estimate and what a customer actually owes. It asks for reassessment when a project materially changes, and takes no position on individual projects or the EL26-68 rate issues.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261202-5032",
+   "locator": "Attachment pp. 1–3",
+   "docs": [
+    {
+     "slug": "rec-20261118-5252",
+     "group": "spp-large-load"
+    },
+    {
+     "slug": "rec-20261202-5032",
+     "group": "spp-large-load"
+    }
+   ],
+   "groups": [
+    "spp-large-load",
+    "sc-spp"
+   ],
+   "date": null,
+   "themes": [
+    "cost"
+   ]
   }
  ]
 }

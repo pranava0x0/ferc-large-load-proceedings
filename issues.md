@@ -873,6 +873,12 @@ Format: date · area · description · root cause (code/test/data/source) · sta
   20250423-5217 (ACEG, co-location) timed out twice. **Root cause:** source-side (restricted) and environment (timeout).
   **Status:** Open for 20250423-5217 (retry); the five restricted files are a known structural gap, do not re-fetch.
 
+### 2026-12-03 · UAT · 37 reader-depth goals fail on main too
+- **Area:** `tools/uat-playwright.mjs` against the built site. **What:** at all three viewports, reader goals c, d, e, m, n, q, r, v, w, x and y report "no path reached the target" (steps such as "open MISO LARS", "jump 'By reform'", "Latest in the record: Valley Electric" are not found), and the Timeline tab flags a `title` attribute on the `lars1130` source chip as containing undefined/NaN. The identical 37 failures occur on `origin/main` (46dd5630), so this refresh did not cause them. **Root cause:** not diagnosed; most likely test bug (goal step selectors pinned to copy and structure that later refreshes changed). The `title` hit needs a look: the label text has no such word, so the attribute is probably built from a field that is missing. **Status:** Open.
+
+### 2026-12-03 · retrieval · eLibrary 503 on eleven sheets and sixteen documents
+- **Area:** `tools/sweep-show-cause.mjs`, `tools/fetch-filing-originals.mjs`. **What:** eleven sheets and sixteen file pages timed out or returned "HTTP Error 503" through four attempts over about two hours; 59 sheets and 24 documents read normally. **Root cause:** source-side outage. **Status:** Open until the next sweep re-reads them; the list is in `SOURCES.elibrary1203` and REFRESH.md.
+
 ### 2026-11-29 · record tier · a 4,906-page petition ingested whole
 - **Area:** `tools/ingest-record-tier.py`. **What:** NERC's RD27-3 petition produced 8.7 MB of page text and a 17 MB reader, nearly all of it exhibits. **Root cause:** code bug; ingest had no way to keep a filing's argument and leave its exhibits to eLibrary. **Status:** Fixed; `BODY_PAGES` caps the petition at 66 pages and the reader states the range.
 
