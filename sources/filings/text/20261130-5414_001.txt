@@ -1,0 +1,739 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+PJM Interconnection, L.L.C. 
+) 
+Docket No. ER27-454-000 
+ 
+MOTION TO INTERVENE AND COMMENTS  
+OF MICROSOFT CORPORATION 
+ 
+ 
+Microsoft Corporation (“Microsoft”) respectfully submits this Motion to Intervene and 
+Comments1 in response to PJM Interconnection, L.L.C.’s (“PJM”) November 9, 2026 filing in the 
+above-captioned docket.2 PJM proposes revisions to its Open Access Transmission Tariff (“Tariff”) 
+to address issues identified in the Commission’s September 29, 2026 order accepting PJM’s initial 
+Reliability Backstop Procurement (“RBP”) proposal, subject to refund and further proceedings.3 
+The RBP is a targeted, one-time procurement intended to address resource adequacy challenges in 
+the PJM Region, including the capacity needs associated with rapid Large Load growth.4  
+Microsoft commends PJM’s efforts to address ongoing resource adequacy challenges in 
+the region, and supports the objective of the RBP and the proposed implementation schedule. 
+Microsoft also agrees that Large Load customers should bear costs attributable to their load 
+consistent with cost causation principles.5 While these comments preserve the fundamental 
+features of PJM’s RBP proposal, Microsoft addresses herein limited aspects of the proposed cost 
+ 
+1 Microsoft submits this filing pursuant to Rules 212 and 214 of the Rules of Practice and Procedure of the Federal 
+Energy Regulatory Commission (“FERC” or the “Commission”). 18 C.F.R. §§ 385.212 and 385.214.   
+2 PJM Interconnection, L.L.C., Docket No. ER27-454-000, Proposed Amendments to the Reliability Backstop 
+Procurement, Request for Waiver of Tariff Attachment DD, sections 16.2 and 16.3 (Nov. 9, 2026) (“November 2026 
+Filing”).   
+3 PJM Interconnection, L.L.C., 196 FERC ¶ 61,245 (2026) (“September 2026 Order”).  
+4 November 2026 Filing at 3. Capitalized terms not otherwise defined herein shall have the meaning set forth in the 
+Tariff, Reliability Assurance Agreement, or the November 2026 Filing.    
+5 Indeed, Microsoft was an original signatory of the Ratepayer Protection Pledge. See Ratepayer Protection Pledge, 
+The White House (Mar. 4, 2026), https://www.whitehouse.gov/releases/2026/03/ratepayer-protection-pledge/.
+--- PAGE 2 ---
+2 
+ 
+allocation framework to help ensure that cost responsibility reflects each load’s contribution, that 
+the Qualifying RBP Offset UCAP MW6 is appropriately credited, and that the data and calculations 
+underlying the resulting Final RBP Target and allocations are transparent such that they can be 
+reviewed by states, Relevant Electric Retail Regulatory Authorities (“RERRAs”), and/or Large 
+Load customers.    
+I. 
+OVERVIEW AND EXECUTIVE SUMMARY  
+Microsoft’s datacenters support the digital economy and critical services that depend on a 
+reliable and resilient electric grid. As set out in Microsoft’s Community-First AI Infrastructure 
+Investment Principles,7 Microsoft recognizes that continued growth in cloud computing and 
+artificial intelligence requires significant investment in electric infrastructure, and it is investing in 
+the power sector and working with utilities, regulators, grid operators, and other stakeholders to 
+support that growth responsibly. Microsoft pays for the electricity it consumes, and its share of the 
+infrastructure needed to serve its facilities. For example, Microsoft has entered into a 20-year 
+power purchase agreement with Constellation Energy for the Crane Clean Energy Center, which 
+is expected to deliver more than 800 megawatts (“MW”) of new carbon-free capacity and energy 
+to the PJM grid.8 Microsoft supports transparent cost calculations and allocations that ensure other 
+customers and local communities do not bear Microsoft’s share of those costs.  
+ 
+6 “Qualifying RBP Offset UCAP MW” refers to “unforced capacity that: (i) pursuant to Tariff, Attachment DD, section 
+18.2, has not received [a Reliability Pricing Model (“RPM”)] commitment or been committed in an FRR Plan for the 
+2028/2029 or earlier Delivery Year as of the commencement of the Reliability Backstop Procurement (except for 
+capacity that is first committed in the Third Incremental Auction associated with the 2027/2028 Delivery Year), (ii) is 
+supplied by eligible Capacity Resources in accordance with Tariff, Attachment DD, section 18.2(b), and (iii) is 
+supported by evidence, in accordance with Tariff, Attachment DD, section 18.2(c).” Proposed Tariff, Definitions – O 
+– P – Q. See also Tariff, Attachment DD, section 18.2; November 2026 Filing at 45-50.      
+7 See Brad Smith, Building Community-First AI Infrastructure, MICROSOFT ON THE ISSUES (Jan. 13, 2026), 
+https://blogs.microsoft.com/on-the-issues/2026/01/13/community-first-ai-infrastructure/.   
+8 Carbon-Free Power to the Grid, CONSTELLATION, 
+https://www.constellationenergy.com/news/2024/Constellation-to-Launch-Crane-Clean-Energy-Center-Restoring-
+Jobs-and-Carbon-Free-Power-to-The-Grid.htm (Sept. 20, 2024).
+--- PAGE 3 ---
+3 
+ 
+Consistent with those commitments, Microsoft supports the objectives of PJM’s RBP and 
+the proposed implementation schedule. Microsoft agrees that Large Load customers should bear 
+costs attributable to the load driving the need for procurement. These comments seek focused 
+implementation refinements and clarifications to help ensure that PJM’s proposed framework 
+accurately identifies the load driving the procurement, appropriately accounts for Qualifying RBP 
+Offset UCAP MW arranged outside the RBP procurement, and provides sufficient transparency to 
+review the resulting Final RBP Target and allocations. The requested measures address how the 
+proposed framework should operate and preserve its fundamental features, including the one-time 
+procurement, its basic cost responsibility framework, and the proposed schedule.   
+First, RBP cost responsibility should reflect the incremental Large Load growth that drives 
+the procurement need.9 Microsoft appreciates PJM’s proposed replacement of Load Adjustments 
+with Electric Distributor reports of incremental Large Load growth. However, the accuracy of that 
+approach depends on the underlying information and consistent application of the reporting rules. 
+Information submitted to PJM concerning a Large Load customer should identify whether the 
+applicable Electric Distributor coordinated with the Large Load customer to validate the accuracy 
+and completeness of the information, including material assumptions and operating characteristics 
+relevant to PJM’s planning and reliability functions. If any discrepancies remain unresolved when 
+the information is submitted, the Electric Distributor should identify them to PJM. PJM should 
+also clarify whether summer peak demand is measured on a coincident or noncoincident basis, 
+including the applicable measurement interval, and ensure that a consistent methodology is applied 
+to the 2026 baseline and 2028/2029 forecast.  
+ 
+9 See infra Section II.A.
+--- PAGE 4 ---
+4 
+ 
+Where a Large Load’s 2026 summer peak was lower than its contracted demand for 2026, 
+PJM should use the contracted demand as that Large Load’s 2026 baseline, so that load already 
+under contract in 2026 is not treated as new growth driving the RBP.10 PJM should also clarify 
+how the 2026 baseline applies when a site’s load crosses the 50 MW Large Load threshold after 
+that year.11 These measures would improve the accuracy and consistency of reported load growth 
+while preserving Electric Distributors’ reporting responsibilities and deadlines.  
+Second, the RBP should appropriately account for Qualifying RBP Offset UCAP MW 
+arranged outside of the RBP procurement.12 Microsoft supports PJM’s qualifying offset 
+mechanism, but requests a defined process for Electric Distributors to submit complete supporting 
+information and cure deficiencies in time for verified offsets to inform the Final RBP Target.13 
+PJM should also record each verified Qualifying RBP Offset UCAP MW and the specific Large 
+Load it supports in the Large Load Registry.14 Preserving that link would provide relevant 
+information to states, RERRAs, Electric Distributors, and Load Serving Entities (“LSEs”) when 
+allocating RBP cost responsibility, while respecting state and RERRA authority over downstream 
+cost allocation.  
+Separately, PJM should explain whether and how capacity procured in connection with 
+existing electric service agreements (“ESAs”) with Electric Distributors to serve reported 
+incremental Large Load – including capacity already committed through the RPM – is eligible as 
+ 
+10 See infra Section II.A.1.    
+11 See infra Section II.A.2.    
+12 See infra Section II.B.    
+13 See infra Section II.B.1.    
+14 See infra Section II.B.2. As discussed below, the Commission recently accepted PJM’s proposal to establish a Large 
+Load Registry to track existing and new Large Loads across the PJM Region. Specifically, on October 9, 2026, the 
+Commission accepted PJM’s definition for “Large Load” and the Large Load Registry, while rejecting PJM’s 
+companion Interim Resource Adequacy Service and Bring Your Own New Capacity proposals. See PJM 
+Interconnection, L.L.C., 197 FERC ¶ 61,019 (2026) (“October 2026 Order”).
+--- PAGE 5 ---
+5 
+ 
+Qualifying RBP Offset UCAP MW, and, if not, how PJM otherwise accounts for it in the 
+procurement target and zonal allocations. Where the customer substantiates that capacity was 
+procured to serve the load and the associated capacity rights are available to the LSE for the 
+relevant delivery year, PJM should recognize that capacity in determining the remaining RBP 
+procurement need, so the Large Load customer is not assigned costs for capacity needs already 
+addressed by that supply.15  
+Third, the Initial and Final RBP Targets and associated allocation process should be 
+transparent and reviewable.16 PJM should disclose the material inputs and calculations underlying 
+the procurement targets, verified Qualifying RBP Offset UCAP MW, and zonal allocations, subject 
+to appropriate confidentiality and data protections.17 Affected customers and Electric Distributors 
+should have a defined opportunity to identify factual or calculation errors and obtain correction of 
+substantiated errors before the relevant determinations become final.18  
+Together, these focused measures would support timely implementation of the RBP using 
+accurate information, appropriate recognition of Qualifying RBP Offset UCAP MW, and 
+transparent allocations that reflect cost responsibility. They refine the proposed implementation 
+framework while preserving the RBP’s fundamental features.   
+II. 
+COMMENTS  
+Microsoft generally supports PJM’s RBP proposal and appreciates PJM’s efforts to avoid 
+protracted litigation that would otherwise sow confusion among market participants at a time when 
+a clear, transparent, and fair process for procuring capacity to serve Large Load customers is 
+ 
+15 See infra Section II.B.3.    
+16 See infra Section II.C.    
+17 See infra Section II.C.1.    
+18 See infra Section II.C.2.
+--- PAGE 6 ---
+6 
+ 
+critical. Microsoft does not ask the Commission to devise a new RBP that differs from what PJM 
+has proposed and does not ask that the Commission impose a different rate design.19 Rather, these 
+comments address how specific elements of PJM’s proposed framework—load reporting, 
+Qualifying RBP Offset UCAP MW, Final RBP Target MW and associated cost allocation, and 
+review of the resulting determinations—should operate to implement the proposal accurately and 
+transparently. Microsoft asks that the Commission consider these comments in evaluating PJM’s 
+November 2026 Filing and, as appropriate, provide PJM an opportunity to respond and propose 
+any refinements through the applicable filing process.   
+A. RBP Cost Responsibility Should Reflect the Load that Drives the Need for 
+Procurement 
+ 
+In the September 2026 Order, the Commission reaffirmed that the cost causation principle 
+requires rates to reflect, to some degree, the costs actually caused by the customers who must pay 
+them, with costs allocated in a manner at least roughly commensurate with the benefits received.20 
+The Commission further found that PJM’s initial reliance on Load Adjustments to measure Large 
+Load growth for purposes of allocating RBP costs among Electric Distributor zone/areas might 
+not reasonably capture forecasted or actual Large Load growth, creating a risk that RBP costs 
+would not be roughly commensurate with the benefits received.21 In response, PJM’s November 
+2026 Filing proposes replacing Load Adjustments with Electric Distributor reports of incremental 
+Large Load growth to calculate the Initial RBP Target and allocate RBP costs among Electric 
+ 
+19 Federal Power Act section 205 places the Commission in “an essentially passive and reactive role” in which it 
+evaluates the “confined proposal” before it. See NRG Power Mktg., LLC v. FERC, 862 F.3d 108, 115 (D.C. Cir. 2017) 
+(citations omitted); Hecate Energy LLC v. FERC, 126 F.4th 660, 667 (D.C. Cir. 2025) (citations omitted). The 
+Commission may accept or reject that proposal and may suggest minor modifications with the utility’s consent, but it 
+may not impose modifications that result in an entirely different rate design. NRG Power Mktg., 862 F.3d at 113-16; 
+Hecate Energy, 126 F.4th at 666-67.  
+20 See September 2026 Order, 196 FERC ¶ 61,245, at P 150.     
+21 See id. at PP 154-55.
+--- PAGE 7 ---
+7 
+ 
+Distributor zone/areas.22 PJM explains that this approach will allocate “RBP costs to the Electric 
+Distributor zone/areas with the reported new load that is driving the need for the procurement.”23 
+Microsoft appreciates PJM’s proposed revisions, which largely respond to the 
+Commission’s concerns and more directly connect RBP cost responsibility to the Large Load 
+growth driving the need for procurement. To support accurate implementation of this reporting 
+framework, however, Microsoft requests: (i) that PJM require Electric Distributors to identify 
+whether they coordinated with affected Large Load customers to validate the accuracy and 
+completeness of site-specific information reported to PJM, including material assumptions and 
+operating characteristics relevant to PJM’s planning and reliability functions, and to identify any 
+unresolved discrepancies and (ii) clarification about how PJM will calculate incremental Large 
+Load growth. These focused refinements and clarifications would help Electric Distributors and 
+affected customers apply the proposed reporting requirements consistently, and would provide 
+PJM with accurate information for identifying the load driving the procurement need and 
+allocation of RBP costs, thereby supporting implementation of PJM’s proposal consistent with the 
+Commission’s cost causation principles.  
+1. PJM Should Require Electric Distributors to Identify Customer 
+Coordination and Unresolved Discrepancies in Large Load Reports  
+ 
+PJM proposes to require each Electric Distributor outside a Fixed Resource Requirement 
+(“FRR”) Service Area to report, “no later than seven days prior to the commencement of the RBP,” 
+its aggregate incremental peak Large Load growth between the 2026 actual summer peak and the 
+expected summer peak for the 2028/2029 Delivery Year.24 Specifically, for each Large Load, the 
+ 
+22 See November 2026 Filing at 7-11; Proposed Tariff, Attachment DD, §§ 18.1(a), 18.3A.  
+23 November 2026 Filing at 7 (citing September 2026 Order, 196 FERC ¶ 61,245, at P 159).     
+24 Id. at 8; Proposed Tariff, Attachment DD, § 18.3A. PJM uses “commencement of the RBP” in describing the trigger 
+for the reporting deadline. PJM should clarify whether “commencement” means the opening of the RBP offer
+--- PAGE 8 ---
+8 
+ 
+reported quantity reflects the difference between its actual summer peak load in 2026 and its 
+expected summer peak load for the 2028/2029 Delivery Year. The Electric Distributor must also 
+identify Large Loads “supported by an electric service obligation, construction commitment, or 
+equivalent agreement.”25 If its reported values differ from the information provided for PJM’s load 
+forecast, the Electric Distributor must explain the deviation.26 
+Because these site-specific values will inform the Initial and Final RBP Targets and the 
+ultimate allocation of RBP costs, Microsoft requests that PJM require that information submitted 
+by an Electric Distributor identify whether the Electric Distributor coordinated with the affected 
+Large Load customer to validate the information’s accuracy and completeness, including material 
+assumptions relevant to PJM’s planning and reliability functions. The Electric Distributor may 
+have access to the distribution and metering information needed to prepare the report, but the 
+customer would have relevant factual information about its expected load, construction schedule, 
+or service arrangements that could help identify an error or outdated assumption. The Electric 
+Distributor should identify any unresolved discrepancies to PJM. This reporting would give PJM 
+useful context about the information underlying the Initial and Final RBP Targets, while supporting 
+a more complete and accurate account of the incremental load growth that the proposed targets are 
+intended to track.  
+As a targeted refinement to the proposed reporting process set forth in Proposed Tariff, 
+Attachment DD, section 18.3A, PJM should require each Electric Distributor’s report to state 
+whether the Electric Distributor coordinated with the affected Large Load customer to validate 
+ 
+submission window and specify the reporting deadline accordingly. See November 2026 Filing at 8; Proposed Tariff, 
+Attachment DD, § 18.3A. See also Tariff, Attachment DD, § 18.4 (referring to the open and close of the offer 
+submission window). 
+25 November 2026 Filing at 9; Proposed Tariff, Attachment DD, § 18.3A. 
+26 November 2026 Filing at 9-10; Proposed Tariff, Attachment DD, § 18.3A.
+--- PAGE 9 ---
+9 
+ 
+site-specific values and related assumptions. If the Electric Distributor coordinated with the 
+customer, the report should summarize any material factual discrepancy the customer identified 
+and include or summarize any supporting information provided. The Electric Distributor could 
+attest that it provided such a review opportunity and accurately reported the customer’s response; 
+it need not certify that the customer agrees with the reported values, and the absence of 
+coordination or a customer’s response should not be treated as agreement.  
+Microsoft proposes that this review would be a limited factual check, not a customer veto. 
+An unresolved disagreement would not prevent the Electric Distributor from submitting its report 
+by the applicable deadline, and PJM would not have to arbitrate the dispute. The report could 
+identify the disputed value and provide the customer’s explanation for PJM to consider in 
+developing the Initial RBP Target. PJM should establish a reporting schedule that allows time for 
+Electric Distributors to coordinate with Large Load customers, while preserving the Electric 
+Distributor’s ability to meet the reporting deadline.     
+Microsoft therefore respectfully requests that PJM require Electric Distributors to identify 
+whether they coordinated with affected Large Load customers regarding their site-specific 
+information, and to report any unresolved discrepancy, as described above, to support accurate 
+implementation of PJM’s proposed reporting framework. Microsoft further requests that the 
+Commission consider these suggested reporting requirements in evaluating the November 2026 
+Filing, and that it provide PJM an opportunity to respond and propose any necessary revisions 
+through the applicable filing process.
+--- PAGE 10 ---
+10 
+ 
+2. PJM Should Clarify How It Calculates Incremental Large Load Growth 
+When a Site Crosses the 50 MW Threshold After the 2026 Baseline Year 
+ 
+The Commission recently accepted PJM’s definition of “Large Load” as an end-use 
+customer’s load with a cumulative peak of 50 MW or greater at a single electrical site.27 As 
+discussed above, PJM proposes to measure incremental Large Load growth against a 2026 actual 
+summer peak baseline.28  
+The November 2026 Filing does not expressly address how to calculate incremental Large 
+Load growth for a site whose actual metered 2026 summer peak was below 50 MW—and therefore 
+would not have met the accepted definition of Large Load based on its 2026 load—but whose 
+expected 2028/2029 summer peak is 50 MW or greater. For example, if a site’s actual 2026 summer 
+peak was 30 MW and its expected 2028/2029 summer peak is 70 MW, it is unclear whether the 
+Electric Distributor should report 40 MW of incremental load, using the site’s 2026 actual load as 
+the baseline, or 70 MW, because the site did not meet the Large Load definition in 2026.  
+Microsoft respectfully requests that PJM clarify that, for a site that first meets the Large 
+Load definition in 2028/2029, the 2026 baseline includes the site’s actual load even though that 
+load was below the 50 MW threshold, such that the Electric Distributor in the example above 
+should report 40 MW of incremental load. This clarification would measure the site’s incremental 
+load growth against its actual 2026 summer peak, without treating load already served in the 
+baseline year as new growth.  
+ 
+27 See October 2026 Order, 197 FERC ¶ 61,019, at P 27. Specifically, the Commission accepted the definition of 
+“Large Load” as “end-use customer(s) load that has a cumulative peak load of 50 [MW] or greater at a single electrical 
+site behind one or more points of interconnection, where for configurations involving multiple affiliated load facilities 
+or multiple points of interconnection with affiliated load facilities behind them, all affiliated load facilities within a 
+one-mile radius will be considered a single electrical site as further described in the PJM Manuals.” RAA, Definitions 
+(Large Load). 
+28 See November 2026 Filing at 7-9; Proposed Tariff, Attachment DD, § 18.3A.
+--- PAGE 11 ---
+11 
+ 
+PJM should also clarify whether the summer peak measurements are coincident or 
+noncoincident and ensure a consistent methodology is applied to both the 2026 baseline and the 
+2028/2029 Delivery Year forecast. PJM should further clarify that, where a Large Load’s 2026 
+summer peak was lower than its contracted demand for 2026 under the electric service agreement 
+or similar agreement supporting it, the 2026 contracted demand serves as that Large Load’s 2026 
+baseline. Load already under contract in 2026 is properly part of the 2026/2027 starting point for 
+the “snapshot” of load growth the Commission described,29 and a lag between contracted and 
+actual demand during ramp-up should not turn that load into incremental growth driving the RBP.   
+Such clarifications, which should be set forth in the Tariff or applicable implementation 
+Manuals, will ensure that Electric Distributors apply the reporting requirement consistently. 
+B. The RBP Should Account Appropriately for Capacity Arranged Outside the 
+Procurement   
+ 
+In the November 2026 Filing, PJM proposed revisions to the previously-accepted 
+procurement procedures, including by giving suppliers time to cure deficiencies in sell offers after 
+the procurement window closes.30 The revised proposal also makes it important to clarify how 
+capacity procured outside the RBP is reflected in the procurement target and resulting cost 
+allocations. Microsoft therefore requests that PJM adopt the following targeted refinements and 
+clarifications in implementing its revised proposal: (i) provide Electric Distributors with a defined 
+opportunity to identify and substantiate Qualifying RBP Offset UCAP MW, with a process for 
+curing deficiencies; (ii) link each verified Qualifying RBP Offset UCAP MW to the specific Large 
+ 
+29 See September 2026 Order, 196 FERC ¶ 61,245, at P 154 (“As a general matter, allocating RBP costs to Electric 
+Distributor zone/areas based on a ‘snapshot’ of load growth between 2026/2027 and 2028/2029, adjusted down by 
+qualifying offset capacity, may be just and reasonable, because it reasonably assigns costs to those responsible for the 
+near-term capacity shortfall.  Thus, such zone/areas benefit from procurement of new resources to fill this urgent 
+gap.”).    
+30 See November 2026 Filing at 43-45.
+--- PAGE 12 ---
+12 
+ 
+Load it supports in the Large Load Registry; and (iii) explain how the Initial RBP Target and zonal 
+allocations account for capacity already procured to serve the reported incremental Large Load, 
+including capacity associated with existing ESAs with Electric Distributors that does not qualify 
+as Qualifying RBP Offset UCAP MW. These focused refinements and clarifications would support 
+accurate implementation of the RBP’s Qualifying RBP Offset UCAP MW provisions and clarify 
+the treatment of existing capacity arrangements.      
+1. Eligible Entities Should Have a Defined Opportunity to Complete and 
+Cure Qualifying Offset Submissions 
+ 
+PJM appropriately recognizes that the Initial RBP Target should be reduced to account for 
+qualifying new capacity procured outside of the RBP construct (“Qualifying RBP Offset UCAP 
+MW”).31 The offset mechanism permits an Electric Distributor or other eligible entity, such as a 
+Large Load or LSE,32 to report Qualifying RBP Offset UCAP MW “that is the subject of a bilateral 
+agreement with a Large Load, up to the capacity obligations of the Large Load,”33 so that the RBP 
+does not procure capacity that is already being provided to address the same resource adequacy 
+need.34 PJM explains that the mechanism is intended to recognize new, incremental capacity 
+directly associated with the underlying Large Load and to reduce the Final RBP Target only by 
+capacity that satisfies the applicable eligibility and documentation requirements.35 The 
+Commission stated that allocating RBP costs based on forecasted load growth, adjusted downward 
+ 
+31 Id. at 45. 
+32 See Proposed Tariff, Attachment DD, § 18.2(c) (permitting Electric Distributors, LSEs, interconnecting customers, 
+Large Loads, Transmission Owners, or other entities to report Qualifying RBP Offset UCAP MW to PJM during the 
+bid submission window). 
+33 See id. 
+34 November 2026 Filing at 45-46; Proposed Tariff, Attachment DD, §§ 18.2(c), 18.2(e). 
+35 Id.
+--- PAGE 13 ---
+13 
+ 
+by qualifying offset capacity, may be just and reasonable, while separately expressing concerns 
+about other aspects of PJM’s initial RBP target calculation proposal.36 
+Microsoft supports PJM’s use of Qualifying RBP Offset UCAP MW to account for new 
+capacity procured outside the RBP to serve a Large Load. As a threshold matter, however, 
+Microsoft requests that PJM clarify that reported offsets are not limited to Qualifying RBP Offset 
+UCAP MW “that is the subject of a bilateral agreement with a Large Load” as set forth in the first 
+sentence of proposed Tariff, Attachment DD, section 18.2(c). The “supporting materials” that an 
+Electric Distributor or other eligible entity may submit with its report of Qualifying RBP Offset 
+UCAP MW listed in that section contemplate other arrangements, including certain self-supply 
+generation and commitments involving a Curtailment Service Provider or DER Aggregator. PJM 
+should clarify that an Electric Distributor or other eligible entity may report Qualifying RBP Offset 
+UCAP MW supported by any of the listed forms of evidence, subject to the applicable Large Load 
+capacity obligation and the other eligibility requirements.  
+Separately, to support accurate implementation of this offset mechanism, PJM should give 
+Electric Distributors a defined opportunity to coordinate submissions with other entities eligible 
+to submit Qualifying RBP Offset UCAP MW, submit complete offset information, and cure any 
+identified deficiencies before the bid submission window closes. Under the proposed Tariff, PJM 
+calculates the Final RBP Target by subtracting verified Qualifying RBP Offset UCAP MW from 
+the Initial RBP Target after the bid submission window closes.37 Yet the proposed Tariff would 
+require Electric Distributors and other eligible entities to submit Qualifying RBP Offset UCAP 
+MW information and supporting evidence during the bid submission window without establishing 
+ 
+36 September 2026 Order, 196 FERC ¶ 61,245, at P 154.  
+37 Proposed Tariff, Attachment DD, § 18.1(b).
+--- PAGE 14 ---
+14 
+ 
+a process to coordinate submissions among eligible entities, an early submission deadline, a 
+process for PJM to identify deficiencies, or a defined opportunity to cure them.38 Consequently, 
+offset information may not be complete and verified until the close of the window, when PJM must 
+calculate the Final RBP Target and the zonal allocation of the procurement obligation.  
+Providing Electric Distributors and other eligible entities with a defined opportunity to cure 
+offset deficiencies would be consistent with the approach PJM proposes for RBP Sell Offers. 
+Specifically, PJM proposes to permit an RBP Seller to cure identified deficiencies within five 
+calendar days after PJM provides notice, even if that period extends beyond the close of the bid 
+submission window.39 A comparable process for qualifying offsets would be appropriate. As PJM 
+explains, Qualifying RBP Offset UCAP MW must represent genuine new and incremental capacity 
+that is directly tied to the relevant Large Load;40 these criteria necessarily require sufficient 
+supporting information for PJM to verify the submission. A defined process would help ensure that 
+otherwise qualifying capacity is not excluded because documentation is incomplete or a 
+correctable deficiency is identified too late in the procurement process.  
+Microsoft therefore asks that PJM establish a defined process for Electric Distributors and 
+other eligible entities to submit and cure qualifying offset information. First, Electric Distributors 
+should report preliminary Qualifying RBP Offset UCAP MW, together with available supporting 
+evidence, with the Electric Distributor report due no later than seven days prior to the 
+commencement of the RBP. PJM should also provide other eligible entities an opportunity to 
+identify anticipated Qualifying RBP Offset UCAP MW before the bid submission window opens 
+and establish a process to reconcile submissions with Electric Distributors associated with the same 
+ 
+38 Id., § 18.2(c). 
+39 See November 2026 Filing at 43-45; Proposed Tariff, Attachment DD, § 18.5(f)(i). 
+40 November 2026 Filing at 48–50.
+--- PAGE 15 ---
+15 
+ 
+Large Load to prevent duplication or omission. That preliminary information would give PJM and 
+market participants early visibility into the offsets expected to reduce the procurement need.  
+Second, PJM should establish an early deadline during the bid submission window for 
+Electric Distributors and other eligible entities to submit complete Qualifying RBP Offset UCAP 
+MW information and supporting evidence. PJM should promptly notify an Electric Distributor or 
+other eligible entity(ies) of any identified deficiency and provide a short, defined period to cure it, 
+modeled on the five-calendar-day cure period proposed for RBP Sell Offers. Completing this 
+process during the first two weeks of the bid submission window would allow PJM to calculate 
+the Final RBP Target using timely reported, verified Qualifying RBP Offset UCAP MW after the 
+window closes.  
+This approach is consistent with PJM’s proposed offset framework and its cure process for 
+RBP Sell Offers. It would also preserve the procurement schedule while ensuring that the 
+Qualifying RBP Offset UCAP MW PJM has determined should reduce the procurement target is 
+accurately reflected before PJM finalizes the quantity of capacity to procure.  
+2. PJM Should Link Verified Qualifying RBP Offset UCAP MW to the 
+Specific Large Loads They Support in the Large Load Registry  
+ 
+As discussed above, Qualifying RBP Offset UCAP MW reduce the Final RBP Target by 
+recognizing qualifying new capacity arranged outside the RBP to serve a Large Load. The costs of 
+capacity PJM procures to meet the Final RBP Target will be allocated among LSEs within each 
+Electric Distributor’s zone/areas, using state- and/or RERRA-determined allocations when they 
+are reported to PJM by the Electric Distributor.41 States and RERRAs retain authority over how 
+those costs are ultimately recovered from retail customers.42 Preserving the link between each 
+ 
+41 See id. at 13-15.  
+42 See id. at 13.
+--- PAGE 16 ---
+16 
+ 
+verified Qualifying RBP Offset UCAP MW and the Large Load it supports would provide relevant 
+information for those allocation decisions.   
+Separately, in the October 2026 Order, the Commission accepted PJM’s proposal to 
+establish a Large Load Registry.43 The Commission found that the Large Load Registry would 
+provide PJM visibility into Large Loads across the region, help it forecast load growth, and plan 
+and manage the transmission system.44 The Commission also accepted access to the Large Load 
+Registry for specified entities, including, as relevant here, Authorized Commissions, Electric 
+Distributors, and LSEs, subject to confidentiality and data protection safeguards.45  
+ 
+PJM explains in the November 2026 Filing that the information Electric Distributors would 
+be required to report under proposed section 18.3A “will initially be reported separately from the 
+Large Load Registry,” but that “to the extent appropriate, certain information submitted through 
+this process may ultimately be incorporated into the Large Load Registry.”46 Microsoft respectfully 
+requests that PJM include in the Large Load Registry information about each verified Qualifying 
+RBP Offset UCAP MW and the specific large load that it supports. That link would give the state 
+and/or RERRA, Electric Distributors, and LSEs information they can use when allocating RBP 
+cost responsibility.  
+As discussed, the RBP offset mechanism is intended to prevent PJM from procuring 
+capacity already provided to address a Large Load customer’s needs to the extent that the load has 
+already arranged for qualifying new capacity through a bilateral agreement. Recording the 
+Qualifying RBP Offset UCAP MW against the load it serves would help decisionmakers account 
+ 
+43 October 2026 Order, 197 FERC ¶ 61,019, at PP 48-51.    
+44 Id. at P 48.   
+45 Id. at P 49.   
+46 November 2026 Filing at 11.
+--- PAGE 17 ---
+17 
+ 
+for that supply when assessing the load’s net capacity and assigning costs. This supports both cost 
+causation and recognition of capacity the customer has arranged to serve its load. Microsoft’s 
+request also respects the proposed division of responsibility between PJM and the states/RERRAs 
+for allocating RBP costs. PJM assigns RBP charges at the wholesale level, while states/RERRAs 
+determine how those charges are allocated among LSEs and, ultimately, retail customers.47 
+Preserving the load-to-offset link in the Large Load Registry would simply provide relevant factual 
+information for those decisions; it would not ask PJM to determine retail rates.  
+3. PJM Should Explain How Existing ESAs and Associated Capacity 
+Arrangements Affect RBP Cost Responsibility  
+As previously discussed, PJM proposes to allocate RBP cost responsibility among zones 
+based on reported incremental Large Load growth supported by an electric service obligation, 
+construction commitment, or equivalent agreement.48 In the November 2026 Filing, PJM describes 
+Qualifying RBP Offset UCAP MW as qualifying new capacity procured outside the RBP construct 
+and identifies eligible resource categories.49 PJM further explains that certain resource types 
+(Planned Demand Resources and Planned DER Capacity Aggregation Resources) used as offsets 
+must “represent genuinely incremental capacity additions rather than the repackaging of existing 
+demand-side capability that has already contributed to PJM’s resource adequacy requirements.”50 
+But PJM does not clearly explain whether capacity associated with existing ESAs with Electric 
+Distributors that is already committed through RPM is eligible as Qualifying RBP Offset UCAP 
+MW, or, if not, how that capacity is otherwise treated in the procurement target and zonal 
+ 
+47 Id. at 13-14.  
+48 Id. at 9; Proposed Tariff, Attachment DD, §§ 18.3(a), 18.3A.  
+49 November 2026 Filing at 46-49 (“As the Commission previously accepted, the universe of resources eligible to 
+qualify as Qualifying RBP Offset UCAP MW includes new generation, Energy Storage Resources, Planned Demand 
+Resources, and Planned DER Capacity Aggregation Resources.”).  
+50 Id. at 48.
+--- PAGE 18 ---
+18 
+ 
+allocation. PJM states that the Initial RBP Target calculation accounts for capacity that cleared the 
+2028/2029 Base Residual Auction.51 But that region-wide calculation does not establish how 
+existing capacity arrangements are reflected in the allocation of costs among zones. PJM should 
+explain how these provisions work together to ensure that cost responsibility reflects the load’s 
+contribution to the need for additional procurement. The question, therefore, is whether capacity 
+procured to serve reported incremental load is excluded from the Qualifying RBP Offset UCAP 
+MW calculation and, if so, whether PJM nevertheless recognizes that capacity in determining the 
+additional procurement need and allocating its costs to that Large Load.  
+Several parties raised a related concern in response to PJM’s initial RBP proposal, arguing 
+that failing to account for existing contracts could disrupt commercial arrangements or result in 
+double payments.52 PJM responded that contracting an existing generator to new load does not add 
+regional capacity because that generator is no longer available to serve existing load.53 The 
+Commission summarized the parties’ arguments and PJM’s response, but declined to address them 
+after finding that PJM’s proposed cost allocation method might be unjust and unreasonable and 
+directing further proceedings.54 The Commission therefore did not resolve how existing 
+contractual arrangements should affect RBP cost responsibility. PJM’s response in the prior docket 
+addresses whether an existing generator contract adds capacity to the region, but leaves unresolved 
+how existing ESAs with associated capacity arrangements should affect the allocation of 
+procurement costs.  
+ 
+51 Id. at 53; Proposed Tariff, Attachment DD, §§ 18.1(a), 18.3(a).  
+52 See September 2026 Order, 196 FERC ¶ 61,245, at P 131 (summarizing comments submitted by Amazon Energy 
+LLC (“Amazon”), FirstEnergy Service Company (“FirstEnergy”), and Talen Energy Corporation (“Talen”)).   
+53 See id. (summarizing PJM’s response to the comments submitted by Amazon, FirstEnergy, and Talen).   
+54 See id. at PP 131, 157.
+--- PAGE 19 ---
+19 
+ 
+Microsoft requests that PJM clarify whether and how capacity already procured in 
+connection with existing ESAs with Electric Distributors to serve reported incremental load is 
+recognized in the affected zone/area’s allocation. Where a customer can substantiate that capacity 
+has been procured under or in connection with an existing ESA to support that incremental load, 
+and the associated capacity rights are available to the LSE serving the load for the relevant Delivery 
+Year, PJM should explain how the allocation framework accounts for that arrangement. This 
+clarification would distinguish a contractual arrangement alone from a documented capacity 
+commitment supporting the reported load. PJM should account for such documented capacity to 
+serve reported incremental load when determining the remaining need for RBP procurement so 
+that the load is not assigned RBP costs for capacity needs already addressed by that procurement. 
+If PJM does not make that adjustment, it should explain how the allocation nevertheless accounts 
+for that supply and reasonably reflects the Large Load’s contribution to the need for RBP 
+procurement.  
+C. The RBP Allocation Process Should Be Transparent and Reviewable  
+ 
+1. PJM Should Disclose the Material Inputs and Calculations Used to 
+Determine the Procurement Target, Qualifying RBP Offset UCAP MW, 
+Zonal Shares, and Final Allocations  
+ 
+The proposed Tariff makes the procurement target and zonal allocations depend on several 
+related calculations, including the updated capacity shortfall, reported incremental Large Load, 
+verified Qualifying RBP Offset UCAP MW, and applicable opt-outs.55 To support accurate and 
+consistent implementation of these calculations, Microsoft requests that PJM disclose sufficient 
+information to trace those inputs through the calculation of the Initial and Final RBP Targets and 
+each zone/area’s assigned share. This should include the applicable capacity accreditation factors, 
+ 
+55 Proposed Tariff, Attachment DD, §§ 18.1(a)-(b), 18.2(d)-(e), 18.3(a)(i)-(ii), 18.3A.
+--- PAGE 20 ---
+20 
+ 
+verified offset quantities, and adjustments used to calculate each zone/area’s allocation. Such 
+transparency is particularly important because the assigned zonal share will remain constant 
+through the fixed, 15-year term.56 
+Although the proposed Tariff requires PJM to post procurement dates and notification of 
+finalized commitments, those disclosures do not themselves explain the underlying target and 
+allocation calculations.57 PJM should provide aggregate calculation summaries and allow affected 
+customers and Electric Distributors access to the supporting information relevant to their loads and 
+allocations, subject to appropriate confidentiality protections.58    
+2. Affected Customers and Electric Distributors Should Have a Defined 
+Opportunity to Identify and Resolve Material Errors Before Allocations 
+Are Finalized  
+ 
+Microsoft also requests that PJM provide a defined opportunity for affected customers and 
+Electric Distributors to identify material factual or calculation errors before PJM finalizes the 
+procurement target and zonal allocations. This review would complement the customer review of 
+Electric Distributor reports and the opportunity to cure Qualifying RBP Offset UCAP MW 
+submissions discussed above59 by allowing affected parties to assess how PJM incorporates the 
+resulting information into its calculations. 
+PJM should establish a limited review period within the procurement schedule that 
+provides affected customers and Electric Distributors access to the relevant inputs and calculations 
+before the procurement target and zonal allocations become final. PJM should require supporting 
+documentation for asserted errors and explain how timely submissions will be evaluated and 
+ 
+56 Id., § 18.3(a)(ii).  
+57 Id., §§ 18.4, 18.5(f). 
+58 October 2026 Order, 197 FERC ¶ 61,019, at P 49.   
+59 See supra Sections II.A.1 and .2.
+--- PAGE 21 ---
+21 
+ 
+substantiated errors corrected before those determinations are finalized. The proposed Tariff 
+provides for a four-week offer submission window followed by a clearing and selection process 
+concluding six weeks after that window closes.60 PJM should explain where this review would 
+occur within that schedule, allowing sufficient time for review and correction before the relevant 
+determinations become final. The review should address the accuracy of PJM’s application of the 
+proposed methodology while preserving state and RERRA authority over downstream cost 
+allocation.  
+III. 
+MOTION TO INTERVENE  
+Microsoft is a worldwide technology company that constructs, owns, and operates more 
+than 400 datacenters in 70 regions across North America and five other continents. Microsoft’s 
+datacenters deliver world-class data security and privacy, enabling the applications, capabilities, 
+and services that support the rapidly evolving digital economy. Many of Microsoft’s customers 
+require that their data be stored and processed in the United States, so it is critical that Microsoft 
+be positioned to expand operations to continuously meet its obligations to its customers. Microsoft 
+operates 24/7 to support critical infrastructure and services for first responders and emergency 
+services; financial institutions; food supply chains; and government operations essential for public 
+health, transportation, and national security. Indeed, the services that Microsoft provides are 
+integral to the U.S. economy—Microsoft Azure is used by 95% of Fortune 500 companies and 
+deployment of generative AI could potentially realize $3.8 trillion in productivity savings by 2038. 
+Because datacenters require a reliable and resilient supply of electricity, Microsoft’s ability to 
+receive reliable, sustainable, and cost-effective electric supply from the grid for its datacenters is 
+paramount. 
+ 
+60 November 2026 Filing at 62; Proposed Tariff, Attachment DD, § 18.4.
+--- PAGE 22 ---
+22 
+ 
+For these reasons, Microsoft has a significant interest in, and will be affected by the 
+outcome of, this proceeding. Therefore, Microsoft has a direct and substantial interest in the 
+outcome of this proceeding that cannot be adequately represented by any other party. Thus, 
+Microsoft’s intervention is necessary, appropriate, and in the public interest.  
+IV. 
+COMMUNICATIONS 
+Microsoft requests that all communications, correspondence, documents, and other 
+materials related to this proceeding be addressed to the following persons:61 
+Jeffery Riles  
+Senior Director of Energy Markets, Americas    
+Microsoft Corporation  
+One Microsoft Way  
+Redmond, WA 98052  
+Email: jeffriles@microsoft.com  
+Tel: (425) 882-8080 
+ 
+John Greene  
+Senior Program Manager,  
+Energy Regulatory Affairs  
+Microsoft Corporation 
+901 K St NW,  
+Washington, DC 20001  
+Email: john.greene@microsoft.com  
+Tel: (603) 620-0654 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Jane E. Rueger  
+Jessica M. Lynch 
+Ashurst Perkins Coie US LLP  
+700 13th Street, NW, Suite 800  
+Washington, DC 20005-3960  
+Tel: (202) 661-5834  
+Tel: (202) 654-1790   
+jane.rueger@ashurstperkins.com 
+jessica.lynch@ashurstperkins.com  
+ 
+ 
+ 
+61 To the extent necessary, Microsoft requests a waiver of Commission Rule 203(b)(3), 18 C.F.R. § 385.203(b)(3) to 
+permit more than two persons to be listed in the official service list for this proceeding.
+--- PAGE 23 ---
+23 
+ 
+V. 
+CONCLUSION  
+For the foregoing reasons, Microsoft respectfully requests that the Commission: (i) grant 
+its Motion to Intervene in this proceeding and (ii) consider these comments in evaluating PJM’s 
+filing and, as appropriate, provide PJM an opportunity to respond and propose the targeted 
+refinements and clarifications described above.  
+ 
+Respectfully submitted,  
+ 
+ 
+/s/ Jane E. Rueger    
+Jeffery Riles  
+Senior Director of Energy Markets, Americas    
+Microsoft Corporation  
+One Microsoft Way  
+Redmond, WA 98052  
+Email: jeffriles@microsoft.com  
+Tel: (425) 882-8080 
+ 
+John Greene  
+Senior Program Manager,  
+Energy Regulatory Affairs  
+Microsoft Corporation 
+901 K St NW,  
+Washington, DC 20001  
+Email: john.greene@microsoft.com  
+Tel: (603) 620-0654 
+ 
+Dated: November 30, 2026 
+Jane E. Rueger  
+Jessica M. Lynch 
+Ashurst Perkins Coie US LLP  
+700 13th Street, NW, Suite 800  
+Washington, DC 20005-3960  
+Tel: (202) 661-5834  
+Tel: (202) 654-1790   
+jane.rueger@ashurstperkins.com 
+jessica.lynch@ashurstperkins.com  
+ 
+Counsel for Microsoft Corporation
+--- PAGE 24 ---
+24 
+ 
+CERTIFICATE OF SERVICE 
+ 
+ 
+In accordance with 18 C.F.R. § 385.2010, I hereby certify that I have, on this 30th day of 
+November 2026, caused a copy of the foregoing Motion to Intervene and Comments of Microsoft 
+Corporation to be served on each person designated on the official service list compiled by the 
+Secretary of FERC in Docket No. ER27-454-000.   
+ 
+ 
+/s/ Jessica M. Lynch 
+ 
+Jessica M. Lynch 
+Ashurst Perkins Coie US LLP  
+700 13th Street, NW, Suite 800 
+Washington, DC 20005-3960  
+Tel: (202) 654-1790 
+jessica.lynch@ashurstperkins.com   
+ 
+Counsel for Microsoft Corporation
