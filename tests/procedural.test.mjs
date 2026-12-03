@@ -133,12 +133,12 @@ test("comment-date board: rows are complete, sourced and unique", () => {
     assert.ok(!!r.docket !== !!(r.dockets && r.dockets.length), `${id}: one docket or a non-empty set, never both`);
     assert.ok(isISO(r.noticed.date), `${id}: noticed date`);
     if (r.moved) {
-      assert.ok(["granted", "errata"].includes(r.moved.how), `${id}: moved.how`);
+      assert.ok(["granted", "set", "errata"].includes(r.moved.how), `${id}: moved.how`);
       assert.ok(isISO(r.moved.date) && isISO(r.moved.to) && r.moved.to !== r.noticed.date, `${id}: a move changes the date`);
     }
-    const ids = [r.noticed.src, ...(r.dockets || []).map((d) => d.src), r.moved && r.moved.src, ...(r.asks || []).flatMap((a) => [a.src, ...(a.backed || []).map((b) => b.src)])].filter(Boolean);
+    const ids = [r.noticed.src, ...(r.dockets || []).map((d) => d.src), r.moved && r.moved.src, ...(r.asks || []).flatMap((a) => [a.src, a.ruling && a.ruling.src, ...(a.backed || []).map((b) => b.src)])].filter(Boolean);
     for (const s of ids) { assert.ok(D.SOURCES[s], `${id}: source ${s} resolves`); srcs++; }
-    const links = [r.doc, r.moved && r.moved.doc, ...(r.asks || []).flatMap((a) => [a.doc, ...(a.backed || []).map((b) => b.doc)])].filter(Boolean);
+    const links = [r.doc, r.moved && r.moved.doc, ...(r.asks || []).flatMap((a) => [a.doc, a.ruling && a.ruling.doc, ...(a.backed || []).map((b) => b.doc)])].filter(Boolean);
     for (const l of links) { assert.ok(recordDocs.has(l), `${id}: ${l} is in the reading room`); docs++; }
   }
   const all = boardDockets().map((x) => x.docket);
@@ -185,6 +185,15 @@ test("comment-date board: moves and requests say what their documents say", () =
       if (a.rulingBy) assert.ok(t.includes(longDate(a.rulingBy)), `${id}: ${a.by} asks for a ruling by ${a.rulingBy}`);
       if (a.outcome === "granted") {
         assert.ok(r.moved && r.moved.how === "granted" && r.moved.to === a.to, `${id}: a granted request is the date FERC set`);
+      } else if (a.outcome === "denied") {
+        // FERC's notice refused the request: it is committed, names the docket and says so, and the date stands.
+        const n = a.ruling && textOf(a.ruling.doc.split("rec-")[1]);
+        assert.ok(n && /\bdenied\b/i.test(flat(n)) && flat(n).includes(r.docket), `${id}: the denial notice is committed and says denied`);
+        assert.ok(!r.moved, `${id}: a denied request leaves the noticed date`);
+      } else if (a.outcome && a.outcome.startsWith("FERC set ")) {
+        // FERC picked its own date: the row moved, to neither this request's date nor the noticed one.
+        assert.ok(r.moved && r.moved.how === "set" && r.moved.to !== a.to, `${id}: FERC set its own date`);
+        assert.ok(a.outcome === "FERC set " + new Date(r.moved.to + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }), `${id}: outcome names the date FERC set`);
       } else if (a.outcome) {
         // A request FERC's notice did not follow: the date shown must be the noticed one, not the ask.
         assert.match(a.outcome, /^not adopted: the notice set /, `${id}: outcome "${a.outcome}"`);
