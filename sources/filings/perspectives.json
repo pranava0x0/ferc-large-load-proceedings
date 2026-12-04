@@ -2844,5 +2844,419 @@
     "quote": "In implementing those categories, NERC and the Regional Entities should provide clear guidance on the information used to determine which entity owns and maintains a qualifying computational-load site and which entity operates it.",
     "quote_page": 1,
     "target": "NERC’s registration criteria"
+  },
+  {
+    "slugs": [
+      "rec-20261118-5252",
+      "rec-20261201-5305"
+    ],
+    "theme": "Review timetable",
+    "title": "SPP accepts Dec 21 for comments and opposes Jan 15",
+    "speaker": "Southwest Power Pool",
+    "kind": "party",
+    "relation": "direct",
+    "text": "SPP does not oppose the Data Center Coalition’s request to move comments on its three filings to Dec 21, which would match the EL26-68 date. It opposes the clean energy groups’ Jan 15, 2027 date as too close to its February effective dates, offers Jan 4 as an outer limit, and asks FERC to rule on all the requests by Dec 4.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261201-5305",
+    "locator": "PDF pp. 1–6",
+    "stance": "procedural",
+    "quote": "SPP opposes the Clean Energy Advocates’ request to extend the deadlines to January 15, 2027.",
+    "target": "the requests for more time to comment",
+    "quote_page": 1
+  },
+  {
+    "slugs": [
+      "filing-er27-25-miso-lars",
+      "rec-20261130-5440"
+    ],
+    "theme": "Cost recovery",
+    "title": "Midwest TDUs say LARS cost duties have no enforcement yet",
+    "speaker": "Midwest TDUs (Southern Minnesota Municipal Power Agency and WPPI Energy)",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Responding to MISO’s second answer, the Midwest TDUs say MISO attributed to them arguments they never made. They repeat that nothing in the tariff language proposed here makes a LARS customer’s responsibility for upgrade costs enforceable, and ask FERC to grant their earlier request to condition acceptance on MISO’s later cost-allocation filing.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5440",
+    "locator": "PDF pp. 1–3",
+    "stance": "supports with changes",
+    "quote": "None of MISO’s filings identifies how the obligation that a LARS Associated Transmission Customer remain responsible for certain upgrade costs can be enforced",
+    "target": "LARS",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "rec-20261118-5252",
+      "rec-20261202-5032"
+    ],
+    "theme": "Public reporting",
+    "title": "Persistence Analytics asks for a traceable record behind HILL cost exposure",
+    "speaker": "Persistence Analytics Group LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Persistence Analytics asks FERC to consider whether SPP’s HILL revisions document enough: the comparison of alternatives to conventional upgrades, which operating obligations add cost, and the difference between a published upgrade estimate and what a customer actually owes. It asks for reassessment when a project materially changes, and takes no position on individual projects or the EL26-68 rate issues.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261202-5032",
+    "locator": "Attachment pp. 1–3",
+    "quote": "A published project cost is not necessarily an enforceable customer obligation.",
+    "target": "SPP’s HILL filing",
+    "quote_slug": "rec-20261202-5032-2",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5401"
+    ],
+    "theme": "Offsets",
+    "title": "Distributed Energy Coalition asks FERC to drop the offset location requirement",
+    "speaker": "Distributed Energy Coalition (Advanced Energy United, CEBA and SEIA)",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The coalition says PJM’s new rule that demand response and distributed resources name end-use customer locations during the bid window is commercially unworkable and unsupported by the September 29 Order. It asks FERC to direct PJM to modify or reject the requirement and to give guidance on verifying that offset capacity is new.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5401",
+    "locator": "PDF pp. 2–3, 10–11",
+    "stance": "opposes in part",
+    "quote": "the location requirement is commercially unworkable, is unsupported by the Commission’s findings in the September 29 Order",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 3
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5402"
+    ],
+    "theme": "Exit charges",
+    "title": "FirstEnergy Transmission Cos. ask FERC to say exit redress does not bind owners",
+    "speaker": "FirstEnergy Transmission Companies",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The companies do not oppose PJM’s revised exit provision, which keeps load-serving entities responsible for RBP charges, because its redress language only restates rights any party already has. They ask FERC to say that accepting it does not make exiting transmission owners liable for RBP charges.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5402",
+    "locator": "PDF pp. 1–4",
+    "stance": "supports with changes",
+    "quote": "the Commission should clarify in acting on the November 9 Filing that acceptance of the redress language does not reflect any determination",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 4
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5406"
+    ],
+    "theme": "Who pays",
+    "title": "RESA asks FERC to make PJM allocate RBP costs to large-load suppliers by sub-account",
+    "speaker": "The Retail Energy Supply Association",
+    "kind": "party",
+    "relation": "direct",
+    "text": "RESA backs charging the load-serving entities that serve large loads, but objects that PJM’s fallback spreads RBP costs across all load in a zone when a distributor files no report. It asks for sub-account allocation to the suppliers serving large loads and for stronger collateral protection.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5406",
+    "locator": "PDF pp. 5–7, 10",
+    "stance": "opposes in part",
+    "quote": "In sum, PJM’s proposal, even as amended at the suggestion of the Commission, remains unjust and unreasonable.",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 10
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5408"
+    ],
+    "theme": "Forecast risk",
+    "title": "PPL Electric asks PJM to retract its enforcement referral threat on forecasts",
+    "speaker": "PPL Electric Utilities Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PPL objects to PJM’s statement that it may refer Electric Distributors to FERC enforcement over forecast explanations it finds insufficient, saying this discourages honest forecast revisions. It also protests charging suppliers with no large loads when a zone reports nothing, and asks for clarity on tariff section 18.3A.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5408",
+    "locator": "PDF pp. 2–4, 8, 11–12",
+    "stance": "opposes in part",
+    "quote": "PPL Electric respectfully requests that PJM either retract or clarify this statement in the record of this proceeding",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5413"
+    ],
+    "theme": "Credit support",
+    "title": "Exelon asks FERC to let utilities call customer collateral and to scale credit by rating",
+    "speaker": "Exelon Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Exelon supports PJM’s RBP construct but says the collateral rules fall short. It asks that distributors or default-service suppliers be able to call collateral a large customer has posted when that customer fails its RBP obligation, and that requirements vary with credit quality, both on compliance.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5413",
+    "locator": "PDF pp. 1–2, 4–6, 11",
+    "stance": "supports with changes",
+    "quote": "require PJM to clarify that the EDC and/or LSE may call on collateral posted to PJM by customers to buy down the total RBP obligation in the Zone",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 11
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5414"
+    ],
+    "theme": "Allocation data",
+    "title": "Microsoft asks PJM to tighten load-growth reporting and credit offsets transparently",
+    "speaker": "Microsoft Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Microsoft backs the RBP’s goals and schedule and agrees large loads should bear their own costs. It asks for consistent baseline rules for reported load growth, a defined process to verify offsets and credit capacity already procured for a load, and disclosure of the inputs behind targets and allocations.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5414",
+    "locator": "PDF pp. 1–5, 23",
+    "stance": "supports with changes",
+    "quote": "Microsoft commends PJM’s efforts to address ongoing resource adequacy challenges in the region, and supports the objective of the RBP and the proposed implementation schedule.",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 1
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5416"
+    ],
+    "theme": "Offsets",
+    "title": "Amazon asks FERC to protect pre-2026 capacity contracts and update allocations over time",
+    "speaker": "Amazon Energy LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Amazon supports the RBP’s objective but says the revision leaves three problems. It asks FERC to protect capacity contracts signed before January 16, 2026, to update zonal allocations annually as load actually arrives, and to give RBP resources an accelerated interconnection path.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5416",
+    "locator": "PDF pp. 2–5",
+    "stance": "supports with changes",
+    "quote": "Customers that relied on PJM’s existing framework should not have the value of those agreements nullified by eligibility criteria adopted after the fact.",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5420"
+    ],
+    "theme": "Allocation data",
+    "title": "Joint Consumer Advocates still ask FERC to reject the RBP",
+    "speaker": "Joint Consumer Advocates",
+    "kind": "state",
+    "relation": "direct",
+    "text": "The six consumer advocates say the revised RBP remains unlawful and should be rejected, citing market power, a high average price and 15-year terms. If FERC keeps it, they call PJM’s switch to updated large-load forecasts and distributor reports an improvement FERC should adopt.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5420",
+    "locator": "PDF pp. 2–4, 14",
+    "stance": "asks FERC to reject",
+    "quote": "we continue to assert that they are unjust and unreasonable, and justify RBP’s rejection",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5423"
+    ],
+    "theme": "Peak shaving",
+    "title": "Virginia’s energy officer asks FERC to count battery injections in peak shaving",
+    "speaker": "Chief Energy Officer for the Governor of Virginia",
+    "kind": "state",
+    "relation": "direct",
+    "text": "Virginia supports keeping Peak Shaving Adjustments as a way for state programs to cut RBP obligations. It says PJM’s metering stops at zero net load and so ignores power batteries export at peak, and asks FERC to direct PJM to count the full peak reduction, including injections.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5423",
+    "locator": "PDF pp. 1–5",
+    "stance": "supports with changes",
+    "quote": "PSA measurement should count the full reduction in zonal peak delivered by participating resources",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 4
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5434"
+    ],
+    "theme": "Who pays",
+    "title": "FirstEnergy asks FERC to tie procurement to contracted load and cut LSE collateral",
+    "speaker": "FirstEnergy Service Company",
+    "kind": "party",
+    "relation": "direct",
+    "text": "FirstEnergy supports a backstop focused on data center load but says the revision still misallocates costs and requires excessive LSE collateral. It asks FERC to direct PJM to procure for load that has contracted to pay, to base targets on secured pass-through agreements, and to disclose any forecast haircuts.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5434",
+    "locator": "PDF pp. 1–3, 23",
+    "stance": "opposes in part",
+    "quote": "FirstEnergy asks the Commission to direct the following changes to PJM’s RBP proposal",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5436"
+    ],
+    "theme": "Credit support",
+    "title": "East Kentucky Power asks FERC to reject unrevised parts of PJM’s RBP update",
+    "speaker": "East Kentucky Power Cooperative, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "EKPC says the update still leaves load-serving entities unable to know their cost exposure, risking cost shifts and defaults, and gives Electric Distributors too large a role. It offers tariff revisions and asks FERC to have PJM develop voluntary assumption of RBP obligations and tri-party credit support.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5436",
+    "locator": "PDF pp. 1–2",
+    "stance": "opposes in part",
+    "quote": "However, aspects of the RBP, even as modified by PJM’s latest proposal, continue to fail to meet the Commission’s just and reasonable standard.",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5439"
+    ],
+    "theme": "Peak shaving",
+    "title": "Tesla, Sunrun and Everyday Electric ask FERC to accept without ruling on PSA metering",
+    "speaker": "Tesla, Inc., Sunrun, Inc., and Renew Home VPP, LLC d/b/a Everyday Electric",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The distributed-energy companies do not protest the Peak Shaving Adjustment opt-out and say metering reform belongs in a later section 205 filing or a section 206 complaint. They ask FERC to confirm the opt-out needs a five-year commitment, and to accept the filing without prejudice to that later change.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5439",
+    "locator": "PDF pp. 1, 4–5, 11–12",
+    "stance": "supports with changes",
+    "quote": "do not protest proposed Attachment DD, section 18.1(d), and do not ask the Commission",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 5
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5442"
+    ],
+    "theme": "Who pays",
+    "title": "The Independent Market Monitor asks FERC to reject PJM’s RBP revisions",
+    "speaker": "Monitoring Analytics, LLC, acting as the Independent Market Monitor for PJM",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The Market Monitor says the revisions leave the RBP’s basic flaws in place. It argues PJM would run auctions on overstated load forecasts, shift data center costs to all customers, and charge load-serving entities for load they do not control, and asks FERC to reject the filing.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5442",
+    "locator": "PDF pp. 1–3",
+    "stance": "asks FERC to reject",
+    "quote": "The November 9th Filing has not been supported as just and reasonable, and it should be rejected.",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 1
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5447"
+    ],
+    "theme": "Who pays",
+    "title": "OPSI backs PJM’s cost allocation changes and urges FERC to approve the filing",
+    "speaker": "Organization of PJM States, Inc.",
+    "kind": "state",
+    "relation": "direct",
+    "text": "OPSI, speaking for thirteen member commissions, supports PJM’s switch to incremental large-load growth reported by Electric Distributors as a better match to cost causation. It urges FERC to approve the filing so long-term capacity commitments from new resources can proceed.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5447",
+    "locator": "PDF pp. 1–6",
+    "stance": "supports",
+    "quote": "OPSI’s comments specifically focus on the cost allocation component and support those changes in the RBP amendments.",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 1
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5450"
+    ],
+    "theme": "Credit support",
+    "title": "NOVEC asks FERC to reject the RBP and cut its nearly $900 million collateral requirement",
+    "speaker": "Northern Virginia Electric Cooperative, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "NOVEC says the revised RBP still violates cost causation and loads a few suppliers with excessive collateral. It asks FERC to reject it or, failing that, to cut collateral to a risk-based amount, adopt the stakeholder voluntary subscription model, and let distributors choose which large loads they report.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5450",
+    "locator": "PDF pp. 1–3, 39",
+    "stance": "asks FERC to reject",
+    "quote": "For the reasons set forth herein, the Commission should reject the RBP as unjust and unreasonable.",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5456"
+    ],
+    "theme": "Allocation data",
+    "title": "SMECO asks FERC to curb the Electric Distributor’s role in RBP cost allocation",
+    "speaker": "Southern Maryland Electric Cooperative, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "SMECO says section 18.3A makes the Electric Distributor, which is a different entity from the load-serving entity and holds little of the data, the engine of cost allocation on about three weeks’ notice. It also objects to credit set on gross payments and to default allocation to all load, and asks for modifications on compliance.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5456",
+    "locator": "PDF pp. 1–4, 8",
+    "stance": "opposes in part",
+    "quote": "Section 18.3A converts the Electric Distributor into the engine of RBP cost allocation, although it is not the LSE, does not hold the relevant data",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5458"
+    ],
+    "theme": "Exit charges",
+    "title": "AEP, AES Ohio and Duke ask FERC to fix the exit and collateral terms",
+    "speaker": "American Electric Power Service Corporation, AES Ohio, Duke Energy Kentucky, Inc., and Duke Energy Ohio, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The utilities support making withdrawing load-serving entities liable for RBP charges but object to the redress sentence, which they say revives transmission owner exit liability. They also say collateral rules ignore default-service suppliers, and ask FERC to require changes or reject the proposal.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5458",
+    "locator": "PDF pp. 1–3",
+    "stance": "opposes in part",
+    "quote": "Absent the modifications requested herein, the Amended RBP Proposal should be rejected.",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5463"
+    ],
+    "theme": "Offsets",
+    "title": "Talen asks FERC to credit pre-2026 supply contracts in each zone’s RBP allocation",
+    "speaker": "Talen Energy Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Talen says PJM’s revision still disrupts contracts signed before the January 16, 2026 Statement of Principles. It asks FERC to clarify section 18.3(a) so a zone’s share of the Initial RBP Target falls by the contracted large-load amount under a pre-existing power purchase agreement.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5463",
+    "locator": "PDF pp. 1–4, 8",
+    "stance": "supports with changes",
+    "quote": "the Commission should clarify the proposed Tariff revisions at Attachment DD, section 18.3(a)",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 1
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261130-5464"
+    ],
+    "theme": "Offsets",
+    "title": "Voltus asks FERC to remove the customer-location requirement for demand response offsets",
+    "speaker": "Voltus, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Voltus protests one issue: requiring demand response and DER aggregations to report customer locations by March 2027 to count as offsets. It calls the rule unduly discriminatory and likely to cause over-procurement, and proposes other evidence of project certainty.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5464",
+    "locator": "PDF pp. 3–4, 28–29",
+    "stance": "opposes in part",
+    "quote": "Voltus asserts that this element of the tariff is unjust and unreasonable and unduly discriminatory",
+    "target": "PJM’s revised RBP proposal",
+    "quote_page": 3
+  },
+  {
+    "slugs": [
+      "rec-20261119-5227",
+      "rec-20261202-5035"
+    ],
+    "theme": "Cost recovery",
+    "title": "Persistence Analytics asks for a traceable record behind SPP’s upgrade cost limit",
+    "speaker": "Persistence Analytics Group LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Persistence Analytics takes no position on the size of SPP’s $500,000 per MW and $25 million limits. It asks FERC to check whether the filing shows which upgrade costs qualify and how they divide between Base Plan funding and the requesting customer, and to have SPP clarify when financial security is due, reduced and drawn.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261202-5035",
+    "locator": "Attachment pp. 1–3",
+    "quote": "A cost threshold is not, by itself, a determination of the facilities required or the amount ultimately payable.",
+    "target": "SPP’s Load Safe Harbor Limit filing",
+    "quote_slug": "rec-20261202-5035-2",
+    "quote_page": 1
   }
 ]

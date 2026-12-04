@@ -1,0 +1,39 @@
+{
+ "slug": "pjm-20261118-consumer-advocates-letter-postpone-bra",
+ "summary": "Eight consumer advocate offices from seven PJM states ask the PJM Board on November 18, 2026 to direct PJM to seek FERC approval to postpone the December 9 to 15 capacity auction for 2029/2030, following the Independent Market Monitor's recommendation.",
+ "ask": "Postpone the 2029/2030 auction until forecast data center load is removed and procured separately, and reply in writing by November 23.",
+ "points": [
+  {
+   "point": "The advocates ask the Board to have PJM seek FERC approval to postpone the auction.",
+   "quote": "direct PJM Interconnection, L.L.C. to seek Federal Energy Regulatory Commission (FERC) authorization to postpone the December 9-15, 2026 RPM capacity auction for the 2029/2030 Delivery Year",
+   "pg": 1
+  },
+  {
+   "point": "They cite the market monitor's warning of added data-center capacity costs.",
+   "quote": "could impose an additional $5 - $10 billion in data-center related capacity costs on other consumers",
+   "pg": 1
+  },
+  {
+   "point": "They say a postponement would keep the price collar FERC accepted for this auction.",
+   "quote": "FERC’s grant of the extension of the price collar would apply to the 2029/2030 Delivery Year regardless of when the auction is run",
+   "pg": 3
+  },
+  {
+   "point": "They ask for a written reply by November 23.",
+   "quote": "we request a written response from the Board no later than November 23, 2026",
+   "pg": 3
+  }
+ ],
+ "throughLine": {
+  "relation": "context",
+  "anchors": [
+   "e-7-adequacy-report"
+  ],
+  "text": "Sent to the PJM Board, not filed at FERC. It ties the capacity auction to the resource adequacy concerns behind the E-7 order."
+ },
+ "themes": [
+  "adequacy",
+  "registry",
+  "cost"
+ ]
+}

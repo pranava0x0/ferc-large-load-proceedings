@@ -1,0 +1,868 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+PJM Interconnection, L.L.C. 
+ 
+Proposed Amendments to the Reliability 
+Backstop Procurement in ER26-3380 
+ 
+Errata to Correct Metadata 
+ 
+Proposed Amendments to the Reliability 
+Backstop Procurement; Request for Waiver of 
+Tariff Attachment DD, Sections 16.2 and 16.3 
+ 
+ 
+ 
+Docket No. ER27-330-000 
+ 
+ 
+Docket No. ER27-330-001 
+ 
+Docket No. ER27-454-000 
+ 
+ 
+LIMITED PROTEST OF VOLTUS, INC. 
+Pursuant to Rule 211 of the Federal Energy Regulatory Commission’s (“FERC’s” or 
+“Commission’s”) Rules of Practice and Procedure,1 and the Commission’s Combined Notice of 
+Filings #1 of November 2 and November 10, 2026, setting a comment date of November 30, 
+2026, Voltus, Inc., (“Voltus”) respectfully submits this Limited Protest to the October 29, 2026, 
+compliance filing of PJM Interconnection, L.L.C., (“PJM”).2 
+ 
+2 Initial Brief of PJM Interconnection, L.L.C., Docket No. EL26-4-000 (Sept. 14, 2026). Ordering Paragraph (B) of 
+the July 29 Order provides that reply briefs are due 30 days from the date for submission of initial briefs. 
+1 18 C.F.R. § 385.211. 
+1
+--- PAGE 2 ---
+TABLE OF CONTENTS 
+I. INTRODUCTION......................................................................................................................3 
+II. ISSUE STATEMENT............................................................................................................... 4 
+III. TARIFF LANGUAGE SUBJECT TO PROTEST.............................................................................6 
+IV. ARGUMENT..........................................................................................................................................7 
+A. PJM’s Proposed Verification Schedule Is Commercially Unworkable for DR/DER Aggregations 
+and Is Therefore Unduly Discriminatory Given Workable Alternatives Exist........................................7 
+1. The location of a utility-scale project is determined very early in development; the composite 
+locations of an aggregation are finalized closer to COD.................................................................. 8 
+2. The absence of complete location information at the time of QRBPO submission does not 
+render the project speculative; other project development milestones will have been achieved......9 
+3. Evidentiary alternatives to the proposed locations requirement can provide PJM confidence in 
+future resource delivery sufficient to support RBP procurement target adjustment.......................10 
+4. Because workable alternatives exist to allow an aggregator to communicate project certainty to 
+PJM in March, the proposed locations requirement is unduly discriminatory................................11 
+B. The Locations Requirement Increases RBP Costs and Cost-Shifting Risk Without Improving 
+Assurance of Delivery............................................................................................................................13 
+1. Avoidable procurement is costly and buys no additional reliability........................................... 13 
+2. Avoidable procurement compounds the cost-causation risk the Commission identified in the 
+September 29 Order........................................................................................................................ 14 
+3. The requirement discriminates between similarly situated large loads based on resource type.15 
+C. The Procedural History of the Subject Tariff Amendment Reinforces a Finding of Undue 
+Discrimination....................................................................................................................................... 15 
+1. PJM introduced the “sites-and-contract” requirement as a coupled precondition on RBP Sell 
+Offers...............................................................................................................................................16 
+2. PJM distinguished RBP “gating criteria” from the requirements on target-decrementing 
+bilaterals, with the two sets of requirements each appropriate to their respective functions..........16 
+3. The distinction in RBP vs. QRBPO eligibility requirements carried through into PJM’s original 
+RBP filing, expressed for DR/DER resources as a higher “floor” on resource readiness for RBP 
+offers............................................................................................................................................... 17 
+4. A locations requirement was explicitly attached to QRBPO only during manual drafting, then 
+formalized per the tariff redline which is the subject of this protest...............................................19 
+D. PJM Has Not Met Its Burden of Proving this Tariff Element as Just and Reasonable.....................21 
+1. PJM’s primary explanation for the locations requirement is reasonable on its face but 
+unconvincing given the basic nature of aggregated resources........................................................21 
+2. PJM notes the distinction between RBP and QRBPO criteria for DR/DER resources as striking 
+an appropriate balance, but the distinction is illusory.....................................................................22 
+3. PJM further relies on a Commission holding from the September 29 Order that is at best 
+tenuously applicable........................................................................................................................23 
+4. That centralized generation and storage QRBPO Resources will report their planned siting does 
+not render the DR/DER locations requirement equitable............................................................... 25 
+V. SUGGESTED TARIFF REDLINES....................................................................................................26 
+VI. REQUESTED RELIEF.......................................................................................................................28 
+2
+--- PAGE 3 ---
+VII. CONCLUSION...................................................................................................................................28 
+ 
+I.​
+INTRODUCTION 
+Voltus is a distributed energy resource (“DER”) aggregator operating in all nine North 
+American wholesale electricity markets. Within PJM,Voltus aggregates the flexible attributes of 
+retail load to offer capacity, energy, and ancillary services products, and has delivered accredited 
+capacity since Delivery Year 2022/23. Voltus has extensive experience transacting 
+PJM-accredited capacity bilaterally and is in formal partnership with Google LLC (“Google”) to 
+bring online over a gigawatt of new, distributed capacity, including demand response (“DR”), 
+over the next five years. Voltus’s commercial experience developing demand-side capacity 
+resources and driving investment toward grid flexibility closely inform these comments. 
+Voltus enters this Limited Protest3 on a single issue: the unsuitable evidentiary standard 
+PJM proposes to require in order for bilateral procured Planned Demand Resources and Planned 
+DER Capacity Aggregation Resources to decrement the Reliability Backstop Procurement 
+(“RBP”) procurement target. Voltus asserts that this element of the tariff is unjust and 
+unreasonable and unduly discriminatory because it broadly limits the participation of demand 
+side capacity products and because it has the potential to cause substantial RBP 
+overprocurement, leading to unjust cost allocation and increased risk of cost shifting to 
+residential and other ratepayers. 
+The Ratepayer Protection Pledge commits certain new large loads, including those 
+driving the near-term capacity gap which RBP is intended to fill, to build, bring, or buy their own 
+3 Voltus notes at the outset that PJM has made several affirmative choices over the course of RBP tariff design to 
+accommodate distributed resources, most recently the refiling’s inclusion of reactivated “dormant” DR 
+capacity. Proposed Tariff, Attachment DD § 18.5(c)(i). Voltus sincerely appreciates the PJM team’s 
+responsiveness and collaboration toward crafting rules that enable these resource types. This protest is 
+offered constructively, to support a shared goal of bringing large volumes of distributed capacity to the grid 
+as soon as possible to support reliability, affordability, and operational flexibility. 
+3
+--- PAGE 4 ---
+capacity.4 There is no need for PJM to centrally procure capacity on behalf of load that, in 
+adherence to the Pledge, has already contracted its own; the Qualified RBP Offset (“QRBPO”) is 
+the mechanism that recognizes this dynamic and effectuates the substitution by reducing the RBP 
+procurement target by the volume of equivalent, privately contracted capacity, including 
+PJM-accredited DR/DER Unforced Capacity (“UCAP”). But PJM's proposed QRBPO approval 
+process unintentionally denies DR/DER UCAP, meaning PJM will procure RBP Resources to 
+meet a need that has already been met. That surplus increases pooled risk, potential for stranded 
+costs, and the magnitude of the RBP Charges to which the Commission’s cost allocation 
+concerns—as highlighted in its September 29 Order—would apply. Given a larger volume of 
+central costs to allocate effectively at both the PJM and state level, it is more likely that some 
+subset of locked-in costs do not reach the target load and are instead subsidized by other 
+ratepayers.   
+II.​
+ISSUE STATEMENT 
+At issue in this protest is a single design choice disallowing DR/DER aggregations5 from 
+providing a service they are technically capable of providing; namely, accredited new capacity 
+that decrements the RBP target. In order for PJM to consider a DR/DER aggregation toward 
+QRBPO, the supplier must report by March 2027 the retail customer locations that will comprise 
+the final aggregated resource,6 even if the commercial operation date (“COD”) is several years 
+hence. 
+6 Proposed Tariff, Attachment DD §§ 18.2(b)(vi), 18.5(c)(ii), 18.5(d)(i). 
+5 The term “DR/DER aggregation” as used in this protest refers generally to the aggregations of distributed capacity 
+(whether backed by assets and devices—solar and storage, managed electric vehicle charging, smart 
+thermostats—or reflecting simply willingness to curtail energy usage). The term refers specifically to two 
+tariff-defined market products: (Planned) Demand Resources and (Planned) DER Capacity Aggregation 
+Resources, which are the demand-side PJM-accredited capacity resources contemplated under 
+RBP/QRBPO. 
+4Ratepayer Protection Pledge, The White House (Mar. 4, 2026), 
+https://www.whitehouse.gov/releases/2026/03/ratepayer-protection-pledge/. 
+4
+--- PAGE 5 ---
+A DR/DER aggregation is, by definition, comprised of many individual locations 
+distributed across a relevant portion of the network. An aggregator first develops the 
+infrastructure to manage and coordinate hundreds or thousands of sites—technology platform, 
+integration with markets and grid operators, supply chain development—and then, in the period 
+leading up to the delivery year, signs with retail energy customers willing to supply the 
+underlying capabilities in exchange for market revenues. Retail customers are highly unlikely to 
+agree to such arrangements years in advance, because supporting wholesale grid services is not 
+the primary business of any retail customer. As a consequence, an aggregator with the 
+infrastructure and operational ability to ramp a distributed power plant (“DPP”) over several 
+years cannot reasonably know all of the incremental locations that will agree to supply 
+capabilities toward that future ramp, but this does not logically imply any doubt that the 
+necessary supply exists in the market.  
+Once those locations are known, Voltus fully agrees they must be reported to PJM; both 
+Voltus and PJM need to ensure that the sites are providing additive system capacity rather than 
+already accounted for in existing DR/DER capacity resources. It is the March deadline for 
+providing them, as explained more fully in Section III.A infra, which is incompatible with the 
+commercial development of DR/DER aggregations, to which Voltus objects. 
+Voltus proposes that informational submissions more appropriate to the stage of the 
+development can provide better assurance that  contracted capacity is developing appropriately to 
+back up its committed COD.   
+5
+--- PAGE 6 ---
+III.​
+TARIFF LANGUAGE SUBJECT TO PROTEST 
+Within the proposed tariff, the objection communicated in this Protest pertains to the 
+following redline to 18.2(b) (underlining indicates the redline proposed by PJM in its October 29 
+/ November 97 refiling):  
+A resource eligible to supply Qualifying RBP Offset UCAP MW 
+must . . . be: [any of the categories of generation or storage 
+resource described in (i)-(v)]; or (vi) Planned Demand Resource or 
+Planned DER Capacity Aggregation Resources, as described in the 
+RAA, Schedule 6 and Schedule 6.2, and must meet the 
+requirements of being eligible to be an RBP Resource as set forth 
+in Tariff, Attachment DD, section 18.5(c) and 18.5(d), except that 
+the associated participation contract(s) are not required to be 
+eligible for the offset. 
+The cross-referenced sections are unchanged. Section 18.5(c) reads, in relevant part: 
+To qualify as a Demand Resource that supplies RBP UCAP MW 
+eligible to be offered into the Reliability Backstop Procurement, a 
+Demand Resource must . . . (ii) Identify, as part of its RBP Sell 
+Offer, for the full length of the fixed term, the location(s) and 
+associated participation contract(s). 
+Section 18.5(d)(i) exactly mirrors the language of 18.5(c)(ii), applying the same requirement to 
+DER Capacity Aggregation Resources. 
+​
+On plain reading, the redline requires that aggregators identify the locations—physical 
+addresses—that will support the full contracted QRBPO volume at the time of submission of the 
+QRBPO application. This deadline will be March 2027 under the requested RBP schedule, more 
+than five years ahead of the COD deadline for QRBPO resources. In this protest, “locations 
+requirement” refers to this expectation in the tariff that PJM will attain all underlying locations in 
+early 2027, regardless of COD, rather than closer to the effective delivery year at the stage of 
+project development at which a distributed power plant’s composite locations would ordinarily 
+be known. 
+7 PJM resubmitted a “substantively identical” copy of its October 29 refiling on November 9 to correct certain 
+procedural points.  
+6
+--- PAGE 7 ---
+IV.​
+ARGUMENT 
+A.​ PJM’s Proposed Verification Schedule Is Commercially Unworkable for DR/DER 
+Aggregations and Is Therefore Unduly Discriminatory Given Workable Alternatives 
+Exist.  
+FERC Orders Nos. 719 and 2222 established the participation of DER, including demand 
+response, in organized wholesale markets.8 In particular, Order No. 2222 stated an explicit goal 
+of “allow[ing] distributed energy resources to provide all services that they are technically 
+capable of providing through aggregation.”9 The Order further explained that “barriers to the 
+participation of new technologies, such as many types of distributed energy resources, in the 
+RTO/ISO markets can emerge when the rules governing participation in those markets are 
+designed for traditional resources and in effect limit the services that emerging technologies can 
+provide.”10  
+The Commission has recently applied the same principle in PJM. In Voltus, Inc. and 
+Mission:data Coalition v. PJM11, FERC found that PJM's interval-meter requirement for ELRP 
+"unreasonably limit[s] the participation of third-party CSPs in the ELRP, which reduces 
+competition that directly affects wholesale rates." In reaching that finding, FERC relied on Order 
+No. 719's conclusion that aggregating small retail customers "expands the amount of resources 
+available to the market, increases competition, helps reduce prices to consumers and enhances 
+reliability." The objective of bringing in the broadest range of resources also appears in the 
+policy direction for the RBP. The White House/Governors' Principles call for 15-year price 
+certainty for "new capacity resources" and do not limit the technology. Virginia's Chief Energy 
+Officer wrote to PJM in May 2026 that the RBP should remain "truly tech neutral," with 
+11 196 FERC ¶ 61,074 (2026). 
+10 Order No. 2222 at P 2 (quoting NOPR, 158 FERC ¶ 61,121 at P 2). 
+9 Order No. 2222 at P 130. 
+8 Wholesale Competition in Regions with Organized Electric Markets, Order No. 719, FERC Stats. & Regs. ¶ 31,281 
+(2008); Participation of Distributed Energy Resource Aggregations in Markets Operated by Regional Transmission 
+Organizations and Independent System Operators, Order No. 2222, 172 FERC ¶ 61,247 (2020) (“Order No. 2222”).  
+7
+--- PAGE 8 ---
+demand-side and distributed resources able to "compete on equal footing with traditional 
+generation," and that bid requirements for these resources should follow a consistent standard of 
+"credible development plans, demonstrated delivery pathways, and appropriate financial 
+assurances" rather than "total commercial lock-in right at the bid stage."12  
+These established precedents, combined with FERC’s general mandate to avoid undue 
+discrimination, suggests that market design must consider differences in technology types where 
+applicable to ensure equitable market access. Here, a site identification requirement in March 
+2027 logical for utility-scale projects is incongruous with the nature of aggregated resource 
+development. 
+1.​ The location of a utility-scale project is determined very early in development; the 
+composite locations of an aggregation are finalized closer to COD. 
+The commercial development of DR/DER aggregations is necessarily dissimilar to the 
+commercial development of centralized generation and storage with which planners are familiar. 
+Distributed power plant development milestones take a different order and have differing 
+prerequisites. Parameters that a generation/storage developer knows years in advance of 
+COD—in particular any time after project submission for interconnection study—may be 
+inaccessible to an aggregator with the same forward commitment. 
+Physical address of the planned resource is one such parameter. The siting of a 
+utility-scale generator or storage facility is a core aspect of early planning, and any project 
+currently under study in PJM’s interconnection queue (Transition Cycle 2, Cycle 1) will have 
+already submitted project location information to PJM. Utility-scale projects require permits and 
+site control, the acquisition of which takes significant time and is commenced well in advance of 
+the start of construction. By contrast, in the development of a new DR/DER aggregation built of 
+12 Letter from Josephus Allmond, Chief Energy Officer, Commonwealth of Virginia, to Asim Haque at 1-2, May 17, 
+2026. 
+8
+--- PAGE 9 ---
+hundreds or thousands of underlying distributed assets, finding the retail customers who are 
+interested in joining the aggregation is the process of construction; installing new 
+behind-the-meter (“BTM”) assets at these sites (homes, businesses, industrial facilities, public 
+buildings) is putting steel in the ground. As with utility-scale projects, construction of a DR/DER 
+aggregation is completed shortly before the resource is in service.  
+BTM assets such as batteries have relatively short utility interconnection timelines; other 
+distributed assets like controllable HVAC have no interconnection need. Thus individual DER 
+can be installed and operationalized in weeks to months, and DPPs may be stood up in months 
+where utility-scale projects take years. The corollary is that the developer of a planned DPP will 
+not know the constituent locations years in advance of the committed COD. This is 
+straightforward to see from the perspective of the retail customer. Once a homeowner or business 
+agrees to install a distributed asset or respond to curtailment requests, they are likely to seek 
+market entry at the next available opportunity to begin to realize revenues. Aggregators do not 
+“reserve” for future use distributed capabilities already negotiated.  
+2.​ The absence of complete location information at the time of QRBPO submission 
+does not render the project speculative; other project development milestones will 
+have been achieved. 
+​
+If the developer of a proposed power plant seeks QRBPO before even determining its 
+expected physical location, or proposes to repower a deactivated generator without identifying 
+the generator to repower, PJM would be extremely justified in heavily discounting its 
+expectation of on-time capacity delivery and compliance with “newness” requirements. For the 
+reasons given in the prior subsection, the same logic does not apply to aggregations.    
+​
+By March 2027, as part of normal efforts toward performance of signed bilateral 
+contracts eligible for QRBPO submission, aggregators will have significant information on the 
+9
+--- PAGE 10 ---
+eventual composition of the committed MW and how the underlying capabilities will be acquired 
+and/or constructed. Aggregators will have fully developed any tranche of MW committed to 
+perform beginning in Delivery Year 2027/2028; successful development will provide evidence 
+that future construction schedules are accurate. Robust internal planning and analysis—already 
+necessary to support initially entering the bilateral agreement—will have further developed with 
+respect to future tranches, and partner agreements will provide clear line of sight into how those 
+respective portions of the commitment will be developed. In short, by QRBPO 
+submission—after contract execution has introduced project revenue certainty but months to 
+years prior to COD—aggregators will have accumulated a volume and specificity of information 
+on project composition that is appropriate to the stage of development and aligned with DR/DER 
+business models. 
+​
+By analogy, a new gas generation project for QRBPO submission may have permitting 
+plans in place, line of sight to gas pipeline capacity, and other documented progress toward 
+project development, but is unlikely to have, and is not being asked to provide, the identity of all 
+its fuel suppliers and associated volumes of those agreements. Retail customers are an 
+aggregation’s suppliers. 
+3.​ Evidentiary alternatives to the proposed locations requirement can provide PJM 
+confidence in future resource delivery sufficient to support RBP procurement 
+target adjustment.   
+In lieu of a list of complete and final locations that will support the QRBPO UCAP MW 
+quantity, aggregators can provide robust documentation to allow PJM to assess that resource 
+development is proceeding appropriately with sufficient operational scaffolding and buffer to 
+deliver the future commitment on time. For example, detailed pipeline data can support that 
+sufficient “latent” demand response—non-participating load—exists in the relevant zones in the 
+10
+--- PAGE 11 ---
+target customer classes to accommodate the segment of the future commitment the aggregator 
+intends to fulfill with DR capabilities, and historical conversion rates and other concrete market 
+data can evidence the aggregator’s ability to reliably acquire those MW in the years leading up to 
+COD. Documentation of signed partner agreements and detailed operational plans can provide 
+additional transparency to support that the commitment is well-founded and proceeding apace.  
+Based on past experience developing PJM capacity resources against forward 
+commitments and extensive preparation to deliver the current commitment, aggregators can 
+provide to PJM, appropriately redacted, documentation of data to afford PJM confidence in asset 
+delivery, similar to what is required to afford PJM confidence in the commercial buildout of new 
+generation facilities. Voltus asserts that a documentation package germane to DR/DER business 
+models and communicating progress toward timely resource development is the appropriate 
+evidentiary requirement. Review of such a package should resolve most uncertainty as to 
+whether the DR/DER capacity will ultimately manifest. 
+4.​ Because workable alternatives exist to allow an aggregator to communicate 
+project certainty to PJM in March, the proposed locations requirement is unduly 
+discriminatory. 
+Due to the basic nature of DR/DER aggregations and the schedule of their commercial 
+development, PJM’s proposed locations verification schedule, with the apparent requirement to 
+report final physical addresses for every MW within the commitment years ahead of COD, 
+functionally requires DR/DER resources to be at a later stage of commercial development than 
+generation/storage projects at the time of QRBPO submission. This difference is discriminatory 
+because similarly situated projects, at similar stages of development, are afforded different levels 
+of access to the QRBPO incentive pathway. The discrimination is undue since alternative 
+11
+--- PAGE 12 ---
+information and documentation can provide the level of assurance of project certainty that PJM 
+seeks.  
+In particular, PJM has suggested in stakeholder proceedings that knowing the component 
+locations is necessary to support an expectation that the DR/DER resource will show up on time. 
+To the extent this concern over delay is part of the rationale for the locations requirement, the 
+reasoning is discriminatory. That PJM knows the final location and other planning information 
+for a given utility-scale project does not guarantee the project will be built on time; indeed, 
+delays in large-scale projects are routine. The proposed tariff explicitly contemplates such delay 
+for RBP Resources and incorporates a limited remedy: RBP shortfall charges of 20% the 
+commitment price.13 However, after three years of delayed COD, the supplier is completely 
+relieved of the RBP obligation. This tariff design indicates PJM acknowledges the significant risk 
+of project development delay, so much so that a developer is “excused” after three years of 
+shortfall charges14—amounting to a clawback of just five percent of expected RBP revenues15. 
+No similar penalty regime is included for QRBPO Resources.  
+Thus, while PJM will know the location of a proposed generation/storage QRBPO 
+Resource at the time of QRBPO submission, that location, as noted above, does not guarantee 
+on-time COD, nor do penalties “discipline” COD as they do for direct RBP Resources. Requiring 
+component locations of a proposed DR/DER QRBPO Resource at the time of QRBPO 
+submission is unduly discriminatory not only because it demands an effectively later stage of 
+development, as discussed above, but also because it appears to ask for a level of assurance 
+against delay that is not asked of centralized generation and storage that is similarly situated.  
+15 Consider a resource committed at a fixed RBP UCAP MW from Delivery Year 2031/2032 until the fixed RBP 
+commitment end-date, Delivery Year 2042/43, implying twelve years of expected revenues. If the resource 
+fails to materialize by Delivery Year 2034/2035, total charges will by (20%*3)/12 = 5% of expected 
+revenue over the course of the twelve-year term.  
+14 Id. at § 18.6(e). 
+13 Proposed Tariff, Attachment DD, section 18.6(d). 
+12
+--- PAGE 13 ---
+B.​ The Locations Requirement Increases RBP Costs and Cost-Shifting Risk Without 
+Improving Assurance of Delivery. 
+1.​ Avoidable procurement is costly and buys no additional reliability.  
+The RBP depends on bilateral supply to reduce its own size. PJM decrements the RBP 
+target by the UCAP MW that qualify as QRBPO "prevents double procurement of the capacity 
+shortfall."16 For a large load that has contracted DR/DER capacity, QRBPO is the mechanism by 
+which that contract reduces the target. The locations requirement will keep DR/DER 
+aggregations from qualifying as QRBPO, so the RBP target stays higher by the amount of 
+contracted capacity that PJM does not recognize. As PJM stated in its September 9 Answer in 
+Docket No. ER26-3380: 
+Bilateral arrangements remain the preferred approach to meeting 
+the resource adequacy shortfall. Establishing less stringent terms 
+for Qualifying RBP Offset UCAP MW encourages parties to 
+voluntarily enter into bilateral arrangements and, thus, decrement 
+the RBP procurement target and reduce the quantity of UCAP MW 
+that would otherwise be subject to the more interventionist RBP 
+framework.  
+With a goal to accelerate rather than limit bilateral contracting ahead of the RBP, the 
+answer is to apply an equitable but technologically-aware approach to verification, with criteria 
+appropriate to the nature of commercial development. 
+That difference is not small. The RBP commits PJM to resources for up to fifteen years, 
+with a maximum willingness to pay equal to a MW-weighted average of $555/MW-day. At that 
+ceiling, each MW procured represents roughly $3 million of commitments over the term, and 
+each 100 MW of avoidable procurement represents roughly $300 million.17 
+17 Calculated based on: $555/MW-day × 365 days × 15 Delivery Years ≈ $3.04 million per MW, or about $304 
+million per 100 MW. The figure is an upper bound, because $555/MW-day is a MW-weighted average cap 
+and commitment terms vary.  
+16 PJM Interconnection, L.L.C., Transmittal Letter, Docket No. ER26-3380-000, at 37 (July 31, 2026) (decreasing 
+the Initial RBP Target by only the capacity that meets the requirements of Qualifying RBP Offset UCAP 
+MW "prevents double procurement of the capacity shortfall and avoids situations where load could 
+effectively pay twice for capacity"); see also id. at 29  
+13
+--- PAGE 14 ---
+The additional cost buys no additional reliability. UCAP normalizes for Effective Load 
+Carrying Capability, so a MW of QRBPO UCAP MW from a DR/DER aggregation has the same 
+expected effect on loss-of-load expectation as a MW from any other resource type. PJM's 
+concern that the resource will manifest on time can be met with the documentation described in 
+Section IV.A.3, which does not depend on final addresses years before COD. DR/DER 
+aggregations are also among the resources best placed to deliver capacity in the near term, as 
+shown in Section IV.A.1. A requirement that excludes them therefore leaves PJM procuring more 
+capacity, at longer commitments and with greater allocation risk, to obtain the same assurance of 
+delivery. Because ratepayers carry the cost of that precaution without receiving a reliability 
+benefit, the requirement is unjust and unreasonable, in addition to being unduly discriminatory. 
+2.​ Avoidable procurement compounds the cost-causation risk the Commission 
+identified in the September 29 Order. 
+In the September 29 Order, FERC found that PJM's proposed allocation of RBP costs 
+may be unjust and unreasonable because it is inconsistent with the cost causation principle. As 
+proposed, PJM would divide RBP costs among zones according to their Large Load Additions 
+but would not count growth already in the load forecast, so zones with that already-assimilated 
+growth would pay less than their share and other zones would pay for a reliability need they did 
+not cause. Costs allocated to zones are passed through LSEs and assigned to retail customers 
+under state processes.18 Where those processes do not assign costs to the large load that caused 
+them, including where Attachment DD, Section 18.3(b)(iii) defaults the allocation to all of an 
+LSE's retail customers, the exposure falls on residential and other ratepayers. Every MW of 
+18 Proposed Tariff, Attachment DD, § 18.3(a), (b)(iii); see 196 FERC ¶ 61,245, at 39-40 (describing zone/area 
+allocation).  
+14
+--- PAGE 15 ---
+avoidable procurement adds to the costs that this allocation must assign correctly, over the full 
+fifteen-year term. 
+3.​ The requirement discriminates between similarly situated large loads based on 
+resource type. 
+A verification schedule designed to utility-scale development timelines but commercially 
+unworkable for aggregations unduly discriminates not only between resource types but also 
+between similarly situated Large Loads, on cost allocation grounds. If one large load funds an 
+uprate of an existing gas plant, and another contracts with distributed energy resources to bring 
+accredited capacity while also advancing its sustainability goals or state policy objectives, the 
+former will easily achieve RBP cost avoidance while the latter will not. Large loads preferring 
+the flexibility of bilateral contracting over PJM-managed procurement, with its concomitant 
+uncertainties as to price, volume, and cost allocation, may nonetheless be limited in opting out of 
+RBP according to the resource type of a proposed QRBPO UCAP MW. This is unnecessary and 
+unduly discriminatory because, as shown above, a marginal MW of UCAP has the same 
+expected effect on loss-of-load expectation regardless of resource type. 
+C.​ The Procedural History of the Subject Tariff Amendment Reinforces a Finding of 
+Undue Discrimination. 
+This section is offered not as a criticism of PJM’s process but rather as context with 
+bearing on the validity of the locations requirement. While PJM may have always intended the 
+verification schedule and submission of locations as now expressly written in the proposed tariff, 
+the language change has been experienced by the industry as a significant change in 
+requirements. Since the change is restrictive rather than permissive, it interrupts commercial 
+expectations and arrests the progress of private market contracting. While PJM is at liberty to 
+make any changes it sees fit in this updated Section 205 filing, the process of tariff development 
+15
+--- PAGE 16 ---
+may have bearing on FERC’s tariff assessment. Because the change targets a particular resource 
+class and did not respond to any deficiency identified by FERC (and in fact, as discussed in 
+Section IV.D below, may conflict with one of FERC’s directives), Voltus asserts that the 
+“procedural history” of the contested requirement discussed in this section has resulted in an 
+unjust and unreasonable late-stage change in market expectations, with unduly discriminatory 
+impact. 
+1.​ PJM introduced the “sites-and-contract” requirement as a coupled precondition 
+on RBP Sell Offers.  
+The commercial workability of the locations requirement has been a tracked and 
+advocated issue for aggregators over several months of Critical Issue Fast Path (“CIFP”) and 
+associated stakeholder process, but the issue has primarily come up in the context of 
+requirements for RBP Sell Offers, not Qualified RBP Offsets. An early version of PJM’s RBP 
+proposal stated that “[a]ggregators who bid DR or DER into the Reliability Backstop 
+Procurement will be required to show the identified sites and associated contracts for 
+participation for the length of term of their bid” (emphasis added).19 During the CIFP, Voltus and 
+others consistently advocated against this “sites and contracts” requirement, seeking to open a 
+commercially workable pathway for DR/DER to offer into RBP on par with generation and 
+storage.20 Note also that this advocacy was premised on the understanding that “sites and 
+contracts” was a coupled and largely coincident requirement.   
+2.​ PJM distinguished RBP “gating criteria” from the requirements on 
+target-decrementing bilaterals, with the two sets of requirements each appropriate 
+to their respective functions. 
+20 See, e.g., [link to Voltus presentation and stage 4 proposal]. 
+19 PJM Interconnection, L.L.C., Critical Issue Fast Path - Reliability Backstop Procurement: PJM Proposal at 6 
+(posted Apr. 17, 2026), 
+https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20260417/20260417-item-05---pj
+m-reliability-backstop-procurement-proposal---paper.pdf.  
+16
+--- PAGE 17 ---
+PJM established early on that the evaluation criteria for bilateral-based decrements to the 
+RBP target would be distinctly different from the gating criteria for RBP offers. In particular, for 
+RBP offsets across resource types, “[t]he net-new UCAP evaluation [would] match the Bring 
+Your Own New Capacity (‘BYONC’) definition”21: the definition and evaluation of  RBP offset 
+was expected to follow BYONC rules under the Connect-and-Manage (now Interim Resource 
+Adequacy Service, or “IRAS”) framework.  
+At this point in the stakeholder process, the “BYONC verification” design component of 
+PJM’s proposal provided that “Large Load must provide proof of BYONC (contract, etc.) to 
+EDC. . . . Final verification that the Large Load met BYONC criteria will be made by April 15 
+before the start of the effective DY.”22 Two points are notable: (1) verification hinged on the 
+BYONC agreement itself, not independent evidence of the underlying supply, and (2) 
+verification schedule followed the “effective” delivery year—the first year for which that tranche 
+of new capacity was expected online. Ten weeks prior to the start of each delivery year, PJM 
+would make a final determination as to whether the Large Load had supplied eligible BYONC, 
+and at what quantity. 
+3.​ The distinction in RBP vs. QRBPO eligibility requirements carried through into 
+PJM’s original RBP filing, expressed for DR/DER resources as a higher “floor” 
+on resource readiness for RBP offers.   
+PJM’s original RBP filing in Docket No. ER26-3380 removed the reference to BYONC 
+(sensible given uncertainty as to progress of the separate IRAS filing in which BYONC was 
+defined) but plainly effectuated the difference in evidentiary standards for RBP offers versus 
+22PJM Interconnection, L.L.C., Connect and Mange PJM Package at slide 15 (May 27, 2026), 
+https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20260527/20260527-item-04---c
+onnect-and-manage-pjm-package---pjm-presentation.pdf.  
+21 PJM Interconnection, L.L.C., Critical Issue Fast Path - Reliability Backstop Procurement: PJM Proposal at 7 
+(posted June 10, 2026), 
+https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20260610/20260610-item-04a---
+pjm-reliability-backstop-procurement-paper.pdf.  
+17
+--- PAGE 18 ---
+QRBPO. To substantiate an RBP Sell Offer, a Demand Resource would have to “[i]dentify . . . 
+for the full length of the fixed term, the location(s) and associated participation contract(s).” 
+Neither “locations,” nor their documentation—i.e., “participation contracts”—were directly 
+referenced in the Section 18.2, the QRBPO tariff section, nor was there cross-reference to the 
+RBP offer requirements in Sections 18.5(c)-(d). Corroborating the expectation that QRBPO 
+verification for DR/DER aggregations required neither associated end-user participation 
+contracts nor locations, PJM Sr. Manager of Market Design Danielle Croop’s affidavit delineated 
+the following evidentiary scaffolding: 
+PJM has proposed more stringent requirements on Demand 
+Resources and DER Aggregation Resources eligible to qualify as 
+RBP Resources relative to the requirements on such resources for 
+purposes Qualifying RBP Offset UCAP MW. Specifically, to 
+qualify as RBP Resources, Demand Resources and DER 
+Aggregation Resources need to have contracts for the RBP term 
+(i.e., up to 15 years) with the identified sites that are offering as 
+RBP Resources. 
+(emphasis added). This explanation clarified that “contracts . . . with the identified sites that are 
+offering as RBP Resources” was the singular distinguishing requirement; this coincidence of 
+“sites and contracts” as one rather than two criteria was further supported by the transmittal 
+letter’s declaration that “Demand Resources and DER Aggregators without identified sites and a 
+15-year agreement in place will not be permitted to participate in the RBP.” In essence, proposed 
+DR/DER RBP supply needs to be almost at full project readiness as proven by formal 
+agreements with the underlying retail customer “suppliers.” 
+PJM tied the distinction in required project readiness and certainty to the additional 
+benefits RBP Resources receive, with “Qualifying RBP Offset UCAP MW . . .  deliberately 
+designed to be more inclusive than the resources that qualify to sell RBP UCAP MW.” FERC’s 
+September 29 Order described PJM’s rationale as follows:  
+18
+--- PAGE 19 ---
+[B]ecause RBP Resources have longer-term commitments and 
+price certainty—as compared to resources that provide offset 
+capacity—PJM proposes more restrictive criteria for RBP 
+Resources to limit them to those resources that have demonstrated 
+a high likelihood of success in reaching commercial operation in 
+the near term and remaining available throughout the commitment 
+period.   
+Thus the additional RBP Offer criteria are about increasing the demonstrated likelihood of 
+success; any QRBPO evaluation criteria that demand substantially the same evidence of 
+likelihood of success represent a departure from the original description of RBP/QRBPO design.   
+Voltus comments in ER26-3380 advocated against the sites-and-contracts requirement for 
+RBP offers but did not raise the issue with respect to QRBPO eligibility, confident that PJM’s 
+tariff proposal did not require ex ante sites-and-contracts reporting in this case.23 Given the 
+expectation of a QRBPO deadline in early October and the urgency expressed by FERC, political 
+actors, and the PJM Board of Managers, private suppliers and large loads proceeded to pursue 
+bilateral contracts grounded in best expectations of PJM’s intended design choices.  
+While FERC’s September 29 Order partially rejected PJM’s filing, none of FERC’s 
+objections, nor indeed anything in the record, challenged QRBPO verification requirements. 
+4.​ A locations requirement was explicitly attached to QRBPO only during manual 
+drafting, then formalized per the tariff redline which is the subject of this protest.   
+​
+Following the tariff filing, a series of “Post CIFP” workshops in August and September 
+discussed RBP/QRBPO implementation and developed draft Attachment F to Manual 18. 
+However, it was not until a proposed manual revision posted September 17, updated September 
+23, and presented September 24 that PJM specified that signed bilateral contracts providing 
+evidence of DR/DER QRBPO under proposed Tariff, Attachment DD, Section 18.2(c)(i) would 
+need to include “planned locations identified.” Also on September 24, PJM and/or its consultant 
+23 [smth about how it is possible PJM intended for locations to be identified for qrbpo without executed contracts, as 
+they are currently proposing, but there was nothing in the qrbpo requirements to so suggest.] 
+19
+--- PAGE 20 ---
+Charles River Associates (“CRA”) published on pjmbackstop.com draft forms and templates for 
+RBP offers and offsets. On inspection, the “DR/DER Offset Plan Detail Template” included an 
+entry table asking for precise physical addresses for all underlying assets.  
+For Voltus, these late September implementation updates were the first indications that 
+PJM would seek locations for offsets at the time of QRBPO submission, in apparent 
+contradiction with the previously filed tariff’s implicit delineation of “location(s) and associated 
+participation contract(s)” as the exclusive requirement of RBP offers, not offsets. Finally, in 
+proposed tariff redlines posted October 15 and presented October 22, PJM brought the locations 
+requirement from the Manual into the tariff itself as a “clarification update,” explaining that 
+“Offset Submissions from Demand Resources or DER must meet same requirements as DR 
+eligibility as RBP Resource, without submitted contracts.” The associated redlines were 
+submitted as part of the RBP refiling on October 29. 
+Following PJM’s delineation of the QRBPO verification schedule in Manual 18 and, 
+subsequently, tariff redlines, Voltus and other flexibility providers raised to PJM practical 
+commercial concerns with the proposed timeline, including via coalition letter to PJM staff. PJM 
+did not address these concerns prior to tariff refiling. 
+Thus it appears PJM discovered through Manual drafting a tariff ambiguity that did not 
+capture its intended QRBPO verification process and determined it necessary to resolve that 
+ambiguity in the tariff itself under a rule of reasonableness. But for industry stakeholders, this 
+clarification shifted expected requirements on what had been understood as a settled issue. The 
+final tariff redlines (and preceding updates to Manual 18) adjusted evidentiary standards for the 
+demand-side resource classes only, and did so well after the point at which large load buyers and 
+new capacity suppliers would have been expected to have executed or at least significantly 
+20
+--- PAGE 21 ---
+negotiated any bilateral arrangement in order to meet the QRBPO submission deadline. The 
+discriminatory impact of this procedural history supports a finding that the locations requirement 
+“clarification” is unjust and unreasonable.  
+D.​ PJM Has Not Met Its Burden of Proving this Tariff Element as Just and Reasonable. 
+1.​ PJM’s primary explanation for the locations requirement is reasonable on its face 
+but unconvincing given the basic nature of aggregated resources.  
+PJM provides the following explanation of its proposed redline to section 18.2(b)(vi), 
+explaining that the newly incorporated requirement to identify locations. . .  
+provide[s] reasonable assurances that Planned Demand Resources 
+and Planned DER Capacity Aggregation Resources used to reduce 
+the Initial RBP Target represent genuinely incremental capacity 
+additions rather than the repackaging of existing demand-side 
+capability that has already contributed to PJM’s resource adequacy 
+requirements. Because the purpose of the Qualifying RBP Offset 
+UCAP MW mechanism is to recognize new capacity that mitigates 
+the reliability needs otherwise addressed through the RBP 
+construct, it is appropriate to require evidence demonstrating that 
+the specific end-use customer locations represent new capability . . 
+.  
+The necessity that QRBPO UCAP MW arrive as genuinely incremental capacity rather than a 
+repackaging of existing capability is not remotely in contention,24 nor is the need for “reasonable 
+assurances,” ex ante, that the capacity will so qualify. Voltus will work closely with PJM to 
+provide those assurances as discussed in Sections IV.A.2-3 supra. However, if the “purpose” of 
+the mechanism is to “recognize new capacity,” it must avoid unworkable tests based on evidence 
+inapplicable to the stage of DR/DER project development that will line up with the QRBPO 
+approval deadline.      
+24 In earlier FERC comments Voltus explored at length what it should mean for capacity to be “new” for the 
+purposes of resource adequacy, and recommended tests for when a DR site should be considered 
+“deactivated” and thus eligible for reactivation as new capacity that were less inclusive than what PJM 
+adopted.  
+21
+--- PAGE 22 ---
+​
+PJM next reiterates that the requirement to “identify the specific locations that will 
+support the offset . . . is necessary to verify that the claimed MW quantity . . . represents 
+incremental capacity that did not previously contribute to PJM's resource adequacy needs.” 
+Voltus disagrees with this assertion: the expected and prudent development of DR/DER 
+aggregated resources does not require a knowledge of all specific locations years ahead of the 
+forward commitment, for all the reasons covered in Section IV.A.1 above. If specific locations of 
+a Demand Resource or DER Capacity Aggregation Resource are known, with confidence, years 
+ahead, they are likely to represent existing customers already under contract, thus inapplicable to 
+QRBPO; if a new customer commits informally to far future participation, the aggregator would 
+have to significantly discount its expectation of participation when the relevant delivery year 
+arrives. Voltus avers that the inability to provide final specific locations in March 2027 would 
+provide at best minimal information on ability to deliver eligible resources at the committed 
+volumes and schedule. PJM should seek higher-quality signals, such as aggregator’s past 
+experience developing similar resources, data on available non-participating load, operational 
+plans, BTM asset fleet development schedules, and the like, toward a more flexible verification 
+of QRBPO commitments.   
+2.​ PJM notes the distinction between RBP and QRBPO criteria for DR/DER 
+resources as striking an appropriate balance, but the distinction is illusory.  
+​
+PJM suggests that despite the locations requirement on QRBPO submissions, the 
+requirements are significantly lighter than for RBP Sell Offers: 
+PJM does not require [Planned Demand Resources and Planned 
+DER Capacity Aggregation Resources] to provide all of the 
+documentation necessary to qualify as an RBP Resource. 
+Specifically, the submission of the specific end-use customer 
+contracts that would otherwise be required for participation as an 
+RBP Resource would not be required. This tailored approach 
+appropriately balances the need to ensure that offset MW represent 
+22
+--- PAGE 23 ---
+genuine new capacity against the recognition that Qualifying RBP 
+Offset UCAP MW are not themselves seeking RBP commitments 
+or compensation. As a result, the proposal provides sufficient 
+assurance that any MW used to reduce the Final RBP Target 
+reflects real and incremental capacity additions while avoiding 
+unnecessarily burdensome qualification requirements.  
+Voltus fully endorses the divergent goals that PJM seeks to balance but does not believe the 
+approach hits the mark. The locations requirement is burdensome for the reasons explained in 
+Section IV.A.1, and unduly burdensome because locations do not provide the valuable assurance 
+of appropriate project progress as opposed to full project readiness that PJM seeks, as discussed 
+in the previous subsection. In fact, the requirement to provide known specific locations collapses 
+into the nearly identical requirement to provide “specific end-use customer contracts.” If an 
+aggregator knows with any degree of confidence that a given location will definitely contribute 
+to a given aggregation, that reliance will be based on a formal agreement with the customer. Said 
+otherwise, at the point the aggregator has confirmed all the composite locations toward a forward 
+commitment, the finalized participation agreements will be completed or in process, and any 
+PJM requirement to provide those agreements is a relatively trivial add-on to the locations 
+requirement. (The assessment may change if PJM is in fact seeking expected or indicative 
+locations, though this is not what the filing seems to suggest. This possibility is discussed in 
+Section V infra.) 
+3.​ PJM further relies on a Commission holding from the September 29 Order that is 
+at best tenuously applicable. 
+​
+PJM’s October 29 transmittal letter offered the following analysis on the basis of a 
+Commission holding in the prior order. 
+The Commission expressly recognized concerns that Demand 
+Resources and DER Aggregation Resources may face challenges 
+in identifying customer locations sufficiently far in advance in the 
+context of qualifying as an RBP Resource, but nonetheless found it 
+23
+--- PAGE 24 ---
+reasonable to require identification of the specific locations 
+supporting 
+such 
+resources.126 
+Requiring 
+location-specific 
+information in the offset context is likewise appropriate . . .25 
+___________________________________ 
+ 
+126 September 29 Order, 196 FERC ¶ 61,245 at P 50. 
+127 Tariff, Attachment DD, section 18.2(c). 
+This Protest has repeatedly explained, in PJM’s own words, PJM’s intent to apply different 
+evidentiary standards to QRBPO submissions versus RBP Sell Offers. That the Commission 
+found appropriate a locations requirement in the context of an RBP offer is not direct support 
+that the same approach would be appropriate to QRBPO verification.  
+Indeed, PJM’s analysis subtly but consequentially misrepresents the Commission’s 
+holding; the cited paragraph does not quite state that it is appropriate to require identified 
+locations for RBP offers despite the challenges of so doing: 
+50.​
+We acknowledge AEU’s concern that few Demand 
+Resources and DER Aggregation Resources can lock in their 
+customers for 15 years, as PJM’s proposal  would require for them 
+to qualify as RBP Resources.  We find, however, that PJM’s 
+proposal is nonetheless reasonable.  As PJM explains, in return for 
+the revenue certainty that participating in the RBP auction will 
+provide, it is reasonable to expect these resources to be available 
+during the entire RBP commitment period.   
+Like any other 
+resource type, Demand Resources and DER Aggregation 
+Resources that cannot commit themselves through the 2042/2043 
+delivery year are not eligible to participate in the RBP as RBP 
+Resources, but—as is the case today—they continue to have the 
+opportunity to participate in PJM’s routine RPM Auctions. [. . .]  
+September 29 Order at P 50. The Commission here finds that although it is difficult to lock in 
+end-use customers for the fifteen years of the RBP commitment, providing PJM that guarantee of 
+resource commitment for fifteen years is a reasonable trade for PJM’s guarantee of fixed 
+revenues over the same fifteen-year period.  
+This holding hinges on the fact that RBP demands a fifteen-year commitment and 
+provides fifteen years of revenue certainty. The Commission does not speak to the 
+25 October 29 Transmittal Letter at p. 49. 
+24
+--- PAGE 25 ---
+reasonableness of requiring identified locations or indeed participation agreements of any given 
+length in the absence of a fifteen-year capacity commitment and price guarantee. The bilateral 
+arrangements backing QRBPO may run to as little as five years, and the same underlying sites 
+need not fulfill the commitment for the full five years but may be replaced by other qualifying 
+new sites.26 Thus the Commission’s holding on the reasonableness of RBP requirements given 
+the strictness of the long-term commitment and the benefit of long term revenues does not 
+support PJM’s conclusion that “[r]equiring location-specific information in the offset context is 
+likewise appropriate.”   
+4.​ That centralized generation and storage QRBPO Resources will report their 
+planned siting does not render the DR/DER locations requirement equitable. 
+PJM further justifies the locations requirement as “consistent with the comparable 
+identification requirements applicable to generation resources proposed as Qualifying RBP 
+Offset UCAP MW.”27 Any formal consistency, however, disappears on inspection. Substantively, 
+a requirement to provide hundreds or thousands of locations underlying a resource that by design 
+can be flexibly developed, without interconnection delays, is not consistent with the requirement 
+to report the single physical address of a generation or storage project which would have to 
+significantly alter its development plan if the planned site were to change. As the Commission 
+has stated, “barriers to the participation of . . . distributed energy resources . . . can emerge when 
+the rules governing participation in [RTO/ISO] markets are designed for traditional resources and 
+in effect limit the services that emerging technologies can provide.” The “same” rule applied 
+across resource classes may not result in parity in practice. 
+27 October 29 Transmittal Letter at p. 49. 
+26 This qualified ability to replace with other new sites is explicit in the IRAS tariff filing in Docket No. ER26-3515, 
+proposed Tariff, attachment DD-4, section VIII(e), and has been communicated by PJM as applicable in the 
+context of QRBPO Resources as well.  
+25
+--- PAGE 26 ---
+V.​
+SUGGESTED TARIFF REDLINES 
+The tariff solution in this section reflects the understanding, from informal conversations 
+with PJM, that the QRBPO locations requirement may be intended as more of a 'reasonable 
+expectations' requirement to provide locations or potential locations at the point of submission. 
+In particular, PJM could be willing to accept a list of expected locations, rather than a fixed, final 
+list of participating sites matching the MW commitment. However, the tariff language 
+incorporated by reference in 18.2(b)(vi) requires the aggregator to "[i]dentify, . . . for the full 
+length of the fixed term, the location(s)," implying a comprehensive list covering the full five 
+years. Voltus suggests language to clarify the more flexible intent, in line with the suggestions in 
+Section IV.A.2-3. 
+In reaching this recommendation, Voltus considered in detail a range of options for 
+amending the tariff, and whether amendment is needed at all. Because the filed language is what 
+aggregators and PJM will be held to, Voltus finds that the clarification belongs in the tariff itself. 
+Among the redlines Voltus assessed were (1) the option to remove or narrow the 18.2(b)(vi) 
+cross-reference to 18.5 and leave the documentation standard to the manuals, as PJM does for 
+utility-scale generation and storage QRBPO submissions, and separately, (2) a minimal redline to 
+18.5(c)(ii) and 18.5(d)(i) to accept expected locations in place of identified locations. 
+Voltus recommends a third approach, which narrows the 18.2(b)(vi) cross-reference to 
+18.5(c)(i) and adds expected locations and/or delivery arrangements as the information to be 
+identified. This approach departs less from PJM's filing than would removing the 
+cross-reference, and it keeps in the tariff the type of information PJM expects, so aggregators and 
+PJM share a verifiable standard before submissions are made. It also avoids two problems with 
+amending 18.5 directly. First, 18.5(c) and 18.5(d) both incorporate 18.5(a), which requires that 
+the resource "[i]s not supplying Qualifying RBP Offset UCAP MW," creating a contradiction 
+26
+--- PAGE 27 ---
+when incorporated by reference into 18.2(b)(vi); narrowing the cross-reference to just 18.5(c)(i) 
+resolves the inconsistency. Second, redlining 18.5(c)(ii) and 18.5(d)(i) changes the requirements 
+for RBP offers as well as for QRBPO verification, and the issue we are asking PJM to resolve 
+sits only on the QRBPO side. A variant that restates the criteria inline in 18.2(b)(vi) in place of 
+the cross-reference has the same effect—an alternative drafting of the same solution. 
+Voltus suggests the following preferred redline. (PJM's tariff language as refiled is the 
+starting point. Strike-through and underlining indicate Voltus’s suggested changes.)  
+18.2(b)​
+Resources Eligible to Supply Qualifying RBP 
+Offset UCAP MW 
+A resource eligible to supply Qualifying RBP Offset UCAP MW 
+must . . . be: [any of the categories of generation or storage 
+resource described in (i)-(v)]; or (vi) Planned Demand Resource or 
+Planned DER Capacity Aggregation Resources, as described in the 
+RAA, Schedule 6 and Schedule 6.2, and must meet the 
+requirements of being eligible to be an RBP Resource as set forth 
+in Tariff, Attachment DD, section 18.5(c)(i), with expected 
+locations and/or delivery arrangements identified and 18.5(d), 
+except that the associated participation contract(s) are not required 
+to be eligible for the offset. 
+Voltus recommends this redline as a relatively minimal change that expands what 
+documentation aggregators may provide, while keeping the types of information expected and 
+not eliminating the request for specific locations. It retains the identity between the eligible 
+composition of a DR/DER aggregation for RBP and QRBPO purposes, but otherwise keeps the 
+tariff language for QRBPO verification separate from the language for RBP offer requirements, 
+consistent with that separation for generation and storage resources. Voltus suggests it 
+"appropriately balances the need to ensure that offset MW represent genuine new capacity 
+against the recognition that Qualifying RBP Offset UCAP MW are not themselves seeking RBP 
+commitments or compensation," while aligning PJM's verification approach for DR/DER 
+resources with their commercial development timelines.  
+27
+--- PAGE 28 ---
+VI.​
+REQUESTED RELIEF 
+Voltus first asks that PJM consider the nature of DR/DER commercial development as 
+described in this Protest and the impact of those factual features on the justness and 
+reasonableness of the proposed tariff. Given the administrative overhead and procedural delay 
+associated with submitting an amended tariff filing, Voltus seeks a more straightforward next 
+step and asks that PJM, in Answer, indicate to the Commission a recognition of the merits of this 
+(and related) Protests and a willingness to amend the tariff as recommended in Section V supra.   
+Voltus respectfully requests that FERC support the general solution of this Limited 
+Protest and either accept the tariff as so amended or reject the version as currently filed in part, 
+finding the relevant provision severable and directing PJM to file minor amendments in line with 
+the recommendations in Section V supra.  
+VII.​
+CONCLUSION 
+The RBP framework incentivizes new capacity development via two main pathways: (1) 
+cleared RBP offers provide the revenue certainty and COD commitments that drive steel in the 
+ground, whether utility-scale or distributed; (2) privately executed bilateral contracts secure the 
+forward pricing to enable construction of the utility-scale project or distributed aggregation. In 
+order for these bilaterals to match Delivery Years 2027/2028 and 2028/2029 Large Load growth 
+and relieve those loads of RBP cost exposure (via reduced PJM cost allocation to the host zone), 
+the bilaterals must be recognized by PJM to support an offset to the RBP procurement target.  
+PJM’s proposed tariff requirements limit aggregators’ access to both incentive pathways. 
+RBP offers for Planned Demand Resources and Planned DER Capacity Aggregation Resources 
+must include executed 15-year contracts with all underlying locations; this requirement 
+subsumes the identified locations requirement and is unworkable for the same reasons identified 
+28
+--- PAGE 29 ---
+above. Voltus does not protest the requirement on the RBP side given the Commission’s explicit 
+acceptance of the same.  
+But PJM’s tariff refiling has imposed functionally the same barrier28 to the QRBPO 
+incentive pathway as well. The locations verification schedule effectively limits the participation 
+of DR/DER to new capacity deliverable starting with the 2027/2028 Delivery Year, as this is the 
+segment for which participating customers will have been identified by March 2027.  
+By technically opening both pathways to distributed demand-side resource participation 
+while severely limiting access in practice, the tariff evinces discriminatory treatment toward 
+DR/DER asset classes that does not reflect the actual ability of these resource types to provide 
+the relevant grid service—new capacity—that the RBP/QRBPO framework is designed to 
+procure. The contradictory result is that the distributed capacity the tariff itself suggests is 
+eligible and viable is disincentivized compared to more traditional resources, contravening the 
+directives of Order Nos. 719 and 2222 and the intent of the instant filing.  
+The region demands new capacity, as soon as possible. The tariff as proposed bars 
+distributed resources from delivering ratepayers the desired outcomes of the RBP framework. 
+Distributed resources offer near-term capacity and direct-to-ratepayer savings and revenues; the 
+load flexibility unlocked by widespread DER investment implies improved grid utilization, 
+avoided infrastructure, and a grid capable of accommodating cost-effective renewables without 
+inefficient generation curtailment. By a simple tariff change, PJM can facilitate these benefits 
+while avoiding an unjust, unreasonable, and unduly discriminatory result.   
+28 While the additional requirement for executed contracts in RBP offers is technically more restrictive, in practice, 
+an aggregator confident in its participating locations will have signed agreements with those retail 
+customers.  
+29

@@ -1,0 +1,96 @@
+{
+  "accession": "20261202-5035",
+  "filer": "Persistence Analytics Group LLC",
+  "org_type": "other",
+  "target": "SPP's Load Safe Harbor Limit on upgrade costs (ER27-577)",
+  "overall_summary": "Persistence Analytics takes no position on whether SPP's $500,000 per MW and $25 million limits are the right size. It asks FERC to check whether the filing gives a traceable record of which upgrade costs qualify and how they are split between Base Plan funding and the requesting customer, and to clarify when financial security is due, reduced and drawn.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "A cost threshold is not, by itself, a determination of the facilities required or the amount ultimately payable.",
+      "concern": "The limit alone does not say what a customer will owe.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "PAG recommends that SPP provide affected Transmission Customers with a dated allocation record identifying the study version, requested jurisdictional service in MW, relevant delivery point, individual upgrades, cost estimate basis and exclusions, and the allocation between Base Plan funding and direct assignment.",
+      "concern": "Each customer should get a dated record of how its upgrade costs were split.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "PAG requests clarification of the point at which security becomes due, the calculation and reconciliation of the secured amount, the schedule for reductions, the circumstances for drawing security and the treatment of cancellation, delay, default and remaining revenue requirements.",
+      "concern": "The financial security rules need dates, amounts and triggers spelled out.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "It should not automatically reopen settled obligations or override existing contractual rights.",
+      "concern": "Restudy after a material change should leave settled obligations alone.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Make the cost split traceable",
+      "stance": "mixed",
+      "description": "Takes no position on the size of the limits. Asks for a dated record showing which upgrade costs qualify and how they divide between Base Plan funding and direct assignment.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Spell out the security terms",
+      "stance": "neutral",
+      "description": "Asks SPP to clarify when financial security becomes due, how it is reduced as facilities depreciate, and when it can be drawn.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Limit reassessment to material changes",
+      "stance": "neutral",
+      "description": "Asks for proportionate reassessment when a request materially changes, without reopening settled obligations.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-03",
+    "method": "main session, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261202-5035-2",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-577-000",
+  "filed": "2026-12-02",
+  "source_text": "sources/filings/text/20261202-5035_002.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": []
+  }
+}

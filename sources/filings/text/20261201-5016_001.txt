@@ -1,0 +1,351 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+PJM Interconnection, L.L.C. 
+) 
+) 
+) 
+ 
+Docket No. ER26-3515-002 
+PROTEST OF THE INDEPENDENT MARKET MONITOR FOR PJM 
+Pursuant to Rule 211 of the Commission’s Rules and Regulations1 Monitoring 
+Analytics, LLC, acting in its capacity as the Independent Market Monitor (“Market Monitor”) 
+for PJM Interconnection, L.L.C. (“PJM”),2 submits this protest to the compliance filing 
+submitted by PJM Interconnection, L.L.C. (“PJM”) on November 9, 2026 (“Compliance 
+Filing”). In the Compliance Filing, PJM proposes (at 2) to (i) include the Commission-
+accepted definition of ‘Large Load’ and OATT, Attachment DD-4, § II(a), III(b), and RAA 
+Schedule 11 revisions in sections (B)(1), B(2)(a), and B(2)(b); (ii) include “the Commission 
+accepted regarding the meaning of the term ‘Party’ as used in the language relating to the 
+Large Load Registry in the RAA; and (iii) ”update[] the information that must be provided 
+for inclusion in the Large Load Registry to remove previously identified items that are part 
+of the [rejected] IRAS package.” PJM submitted the filing in response to the order issued 
+October 9, 2026 (“October 9th Order”), rejecting most of PJM’s proposed Interim Resource 
+Adequacy Service (“IRAS”), but accepting PJM’s proposed Large Load Registry.3  The 
+ 
+1 
+18 CFR § 385.211 (2026). 
+2 
+Capitalized terms used herein and not otherwise defined have the meaning used in the PJM Open 
+Access Transmission Tariff (“OATT”), the PJM Operating Agreement (“OA”) or the PJM Reliability 
+Assurance Agreement (“RAA”). 
+3  
+PJM Interconnection, L.L.C., 197 FERC ¶ 61,019 at P 32 (“we direct PJM to submit a compliance filing, 
+within 30 days of the date of this order, with OATT and RAA revisions that include only the 
+definition of Large Load and do not include the definition of or references to New Large Load”).
+--- PAGE 2 ---
+- 2 - 
+Compliance Filing provides rules intended to include the approved Large Load Registry in 
+the PJM Market Rules. 
+The October 9th Order accepted PJM's proposed Large Load Registry as a mechanism, 
+independent of the rejected Interim Resource Adequacy Service (“IRAS”) and Bring Your 
+Own New Capacity (“BYONC”) framework, to provide PJM and relevant stakeholders with 
+information and visibility concerning Large Loads connecting to the PJM transmission 
+system.4 The Commission also addressed the entities expected to provide registry 
+information, the availability of registry information subject to appropriate confidentiality 
+protections, and the need to remove references to the rejected IRAS and BYONC proposals.5  
+PJM’s Compliance Filing makes several changes directed by the Commission, 
+including removal of the BYONC and Reliability Backstop Procurement (“RBP”) UCAP 
+fields. The Compliance Filing nevertheless leaves important questions concerning the 
+allocation of reporting responsibilities, the reliability of the information collected, the 
+administration of the registry, and the transparency of the information made available to 
+stakeholders. These issues matter because the registry is intended to provide an accurate and 
+useful account of Large Loads throughout the PJM region. A registry that depends on 
+incomplete or outdated information, lacks sufficiently clear responsibility for supplying and 
+correcting that information, or does not provide meaningful visibility into the magnitude and 
+development of Large Loads will not fully accomplish its purpose. Approval of the 
+Compliance Filing should be conditional on PJM making defined revisions that will complete 
+the Large Load Registry and ensure that it serves its purpose. 
+ 
+4  
+October 9th Order at P 48. 
+5  
+October 9th Order at PP 48–50.
+--- PAGE 3 ---
+- 3 - 
+I. PROTEST 
+A. PJM Should Clearly Establish the Responsibility for Reporting Large Load 
+Information. 
+The October 9th Order addresses (at P 50) the responsibility of Load Serving Entities 
+(“LSEs”) and Electric Distributors in supplying information for the Large Load Registry. The 
+Commission relied on PJM's clarification that the LSE serving a Large Load is obligated to 
+provide the required information, while an Electric Distributor may provide information that 
+the LSE does not have readily available.6 More clarification is needed. 
+There appears to be some confusion in the terminology applied to the entities that are 
+ultimately responsible for serving load in PJM. The definitions of Transmission Owner (TO), 
+Electric Distributor (ED), and Load Serving Entity (LSE) do not necessarily identify three 
+distinct entities, and the Commission should not assume that assigning cost or reporting 
+responsibility to LSEs will produce a clear allocation of either. In PJM, every Electric 
+Distributor is also a Load Serving Entity, and a single entity may meet the definition of TO, 
+ED and LSE. A single entity in PJM is frequently the TO, ED, and LSE for a particular Large 
+Load. To date, no LSE in PJM that is not also an ED has enrolled to provide service to a data 
+center. Thus, in the circumstances most relevant to this filing, the ED and LSE roles are not 
+merely overlapping in theory, the ED and the LSE are the same entity. A tariff provision that 
+refers generally to an “entity bound by the Operating Agreement” or assigns responsibilities 
+separately to an LSE and an ED without specifying how those responsibilities apply when 
+the roles are held by the same entity, risks obscuring rather than resolving accountability. 
+The only circumstance in which there are LSEs that are not the zonal ED occurs in 
+restructured states where there are competitive LSEs, competing with EDs to serve retail 
+load. 
+ 
+6  
+October 9th Order at P 50.
+--- PAGE 4 ---
+- 4 - 
+PJM’s proposed approach may leave uncertain whether the utility must submit a 
+single coordinated report, whether separate submissions are expected in its different 
+capacities, and which entity is responsible for obtaining, verifying, and updating information 
+that may be held across its distribution, retail service, and transmission functions. 
+Conversely, where a separate LSE is involved, the tariff must identify when that LSE is 
+responsible for information and when the ED must supplement it.  
+The Commission and PJM therefore must establish reporting responsibilities based on 
+the actual functions performed and the information within each entity's possession or control, 
+rather than rely on overlapping defined terms to imply an allocation of responsibility. The 
+ED/LSE serving or contractually committed to serve the Large Load should have clear 
+primary responsibility for ensuring that a complete and current submission is made, while 
+the Transmission Owner should be expressly responsible for supplying relevant 
+supplemental information within its possession or control. Without that clarity, PJM cannot 
+ensure that required information will be submitted, that gaps will be filled, or that 
+responsibility for correcting inaccurate and outdated registry information will be assigned. 
+The ED/LSE generally has the direct commercial and contractual relationship with the 
+customer and is therefore positioned to obtain information concerning the customer's 
+expected load, development schedule, service arrangements, and anticipated changes in 
+demand. The Compliance Filing does not clearly create an express hierarchy of reporting 
+responsibility across ED/LSE and TOs. Schedule 11.B.1(a) to the RAA requires each entity 
+bound by the Operating Agreement to submit, or cause to be submitted, the listed 
+information concerning each Large Load served by that entity. Section B.1(b) acknowledges 
+that PJM may obtain registry information from EDs. This language does not clearly establish 
+that the ED/LSE serving or contractually committed to serve the Large Load is the primary 
+reporting entity, or that the TO should be required to provide all additional, relevant 
+information within its control. Careful definition of responsibility to provide information 
+would fulfill the Commission's contemplated participation by multiple entities and avoid 
+uncertainty about which entity is accountable for ensuring that a complete submission is
+--- PAGE 5 ---
+- 5 - 
+made. The tariff should also clarify that an entity cannot avoid its reporting obligation merely 
+because another entity may possess some of the required information. The ED/LSE should 
+remain responsible for coordinating the submission and identifying information it cannot 
+reasonably obtain, while PJM should have authority to seek that information from any or all 
+of the ED, if separate, Transmission Owner, or other appropriate source. 
+B. PJM’s Discretionary Review Authority Does Not Establish a Sufficiently 
+Defined Process for Ensuring the Accuracy and Completeness of Registry 
+Information. 
+The usefulness of the Large Load Registry depends on the accuracy and completeness 
+of the information submitted. The registry will be used to provide PJM and stakeholders with 
+visibility into the magnitude, location, ownership and development of Large Loads 
+throughout the PJM region. The registry should also include information about bilateral 
+contract prices for capacity, any installed backup generation and plans to install backup 
+generation. Only backup generation’s capacity MW, fuel type, and permit emission limits 
+were included in the proposed registry. The historical hourly MWh generated by the backup 
+generation to support the data center activities should also be part of the registry.  Inaccurate 
+or incomplete information could materially impair PJM’s planning and reliability 
+assessments and undermine the ability of stakeholders to evaluate the effects of large load 
+growth. Schedule 11.B.1(c) to the RAA provides that PJM may review submitted information, 
+coordinate with Transmission Owners and Electric Distributors concerning its validity, 
+request additional information as PJM deems necessary, and consult with the Large Load. 
+This provision gives PJM discretion to undertake review, but it does not establish a 
+sufficiently definite process for ensuring that material information is accurate, complete, and 
+corrected when errors are identified. The provision does not expressly require the submitting 
+entity to undertake reasonable inquiry before submitting information, certify the accuracy of 
+the information to the best of its knowledge, or correct material errors and omissions after 
+submission. The Commission should clarify the compliance filing and, independently, 
+require appropriate safeguards under Section 205 of the Federal Power Act to ensure that the
+--- PAGE 6 ---
+- 6 - 
+registry is just and reasonable and capable of serving its stated informational purpose. The 
+tariff should require each entity responsible for submitting registry information to conduct a 
+reasonable inquiry based on information within its possession or control and, following that 
+inquiry, to submit information that is accurate and complete to the best of its knowledge. The 
+submitting entity should be required to correct errors and omissions promptly after 
+discovery. PJM should be required to maintain a process to identify inconsistencies, request 
+supporting information, coordinate with the relevant ED/LSE and TO, and document 
+corrections or revisions to registry records. PJM’s review authority should not be understood 
+as a substitute for the reporting entity’s responsibility to provide accurate information. Nor 
+should the registry process permit material information to remain uncorrected merely 
+because PJM has discretion to request additional information. A clear allocation of 
+responsibility between the reporting entities and PJM is necessary to ensure that the registry 
+is maintained as a reliable source of information rather than simply a repository of unverified 
+submissions.  
+The Market Monitor recommends that the Commission require PJM to clarify the 
+responsibilities of submitting entities and PJM for reviewing, verifying, and correcting 
+registry information. The Commission should also direct PJM to establish procedures 
+addressing the identification and resolution of material discrepancies, the documentation of 
+material revisions, and the correction of information found to be inaccurate or incomplete. 
+C. The Requirement to Update Registry Information Should Include Objective 
+and Enforceable Timing Standards. 
+The Compliance Filing requires PJM to maintain the registry and update it 
+periodically. Section B.2(b) further requires each entity serving, or contractually committed 
+to serve, a Large Load entering service on or after June 1, 2027, to provide the required 
+information before the Large Load’s in service date and to promptly inform PJM of changes 
+to the information required under section B.1. The provision also addresses changes in the 
+entity serving the Large Load or the acquisition of contractual rights to serve a registered 
+Large Load. These provisions establish an updating obligation, but the use of the terms
+--- PAGE 7 ---
+- 7 - 
+“periodically” and “promptly” does not provide an objective standard for when material 
+changes must be reported or when PJM must incorporate those changes into the registry. The 
+distinction is consequential. Large Load projects may change materially during development. 
+Expected in service dates may be delayed, project size may increase or decrease, construction 
+may occur in phases, and the anticipated ramp of demand may differ from the original 
+forecast. A registry that is not updated within a defined period may materially misstate both 
+the current status and expected development of Large Loads. The Commission should 
+require PJM to establish objective deadlines for reporting changes and incorporating those 
+changes into the registry. For example, the tariff could require the responsible reporting 
+entity to notify PJM of a change within 15 calendar days after the entity learns of the change, 
+with PJM required to update the registry promptly after receiving sufficient information. The 
+tariff should also require defined periodic confirmation that existing registry information 
+remains current, including confirmation of the status of projects that have not yet entered 
+service. The existing requirement to submit information before a Large Load enters service is 
+an important safeguard, but it does not ensure that the information remains current during 
+the period between initial reporting and commercial operation. Nor does it address the need 
+to distinguish between a project that remains under development, a project that has been 
+delayed or materially downsized, and a project that has entered service. A periodic 
+confirmation requirement would provide a straightforward means of identifying stale project 
+information and would reduce the risk that PJM and stakeholders rely on outdated forecasts. 
+ The Commission should therefore require PJM to clarify the meaning of “promptly" 
+and “periodically” through objective reporting and registry maintenance standards. The 
+Market Monitor recommends a defined deadline for reporting material changes, periodic 
+confirmation of the continuing accuracy of registration information, and procedures for 
+identifying and updating records that are incomplete, outdated, or associated with projects 
+whose development status has materially changed.
+--- PAGE 8 ---
+- 8 - 
+D. The Large Load Registry Should Distinguish Existing Demand, Forecast 
+Demand, and Incremental Load Growth. 
+The Large Load Registry must provide information that allows PJM and stakeholders 
+to understand not only the amount of load associated with a Large Load, but also the extent 
+to which that load represents existing demand, forecast demand, and incremental growth. 
+The Compliance Filing requires information concerning the peak load quantity in MW and, 
+where applicable, a ramp schedule. It also requires the in service date for each increment of 
+a Large Load. These fields provide useful information, but they do not expressly require the 
+separate identification of existing peak demand, forecast peak demand, and the incremental 
+demand expected to result from each phase of a project. That distinction is important to the 
+registry's purpose. A single peak load figure may not disclose whether the reported quantity 
+represents existing operating demand, the ultimate expected demand of a project that has not 
+yet been fully developed, or an increase over an existing facility's demand. Similarly, an in 
+service date for each increment does not necessarily reveal the expected magnitude of each 
+increment or the extent to which the project's actual development has departed from its 
+original forecast. The Large Load Registry should therefore identify the existing peak 
+demand associated with a Large Load, the forecast peak demand and the period to which 
+that forecast relates, and the increases in demand expected from each phase or expansion. 
+The registry should also identify the anticipated in service date and ramp schedule for each 
+increment and, once available, the actual in service date and actual demand associated with 
+that increment. Where actual demand differs materially from the reported forecast, the record 
+should be updated to reflect the revised information. This information would allow PJM and 
+stakeholders to distinguish between the existing load of an operating facility and the 
+additional demand associated with expansion or new development. It would also permit 
+meaningful comparison of forecast and actual load growth over time. Without that 
+distinction, the registry may report a project's ultimate expected peak demand without 
+providing sufficient information to evaluate when that demand is expected to materialize or 
+how much incremental demand has actually entered service.
+--- PAGE 9 ---
+- 9 - 
+The Commission should require PJM to clarify that the registry will separately 
+identify demand, forecast demand, and incremental demand by project phase, together with 
+anticipated and actual in service information as it becomes available. 
+E. PJM Should Clarify the Scope and Periodicity of Public Aggregated Reporting 
+and Preserve the Access Contemplated by the Commission. 
+The October 9th Order found just and reasonable (at P 49) PJM’s proposal to make 
+registry information available to Authorized Commissions, Transmission Owners, Electric 
+Distributors, LSEs, the Market Monitor, the Commission, and other entities, subject to 
+appropriate confidentiality and data protection safeguards.7 The Commission also accepted 
+use of confidentiality protections and public aggregated information.8 The Compliance Filing 
+provides that PJM will post aggregate data from the Large Load Registry on its website, 
+aggregated by Electric Distributor zone or area where possible, consistent with the applicable 
+confidentiality requirements. The Market Monitor supports the use of aggregated public 
+reporting and recognizes the need to protect confidential customer and commercially 
+sensitive information. However, the tariff does not specify the categories of information that 
+PJM will include in its public reports or the frequency with which those reports will be 
+updated. The requirement to post aggregate data is meaningful only if the information is 
+sufficiently detailed and current to allow stakeholders to evaluate the magnitude, geographic 
+distribution, and development of Large Loads across the PJM region. PJM should clarify that 
+public aggregated reporting will include, subject to appropriate confidentiality protections, 
+the number of Large Loads, aggregate existing and forecast peak demand, expected 
+incremental demand, and the timing of anticipated load additions. Reporting should also 
+permit stakeholders to evaluate changes in aggregate demand over time. The Market Monitor 
+recommends that PJM publish these data on a regular schedule, such as quarterly, and 
+ 
+7  
+October 9th Order at P 49. 
+8  
+October 9th Order at P 49.
+--- PAGE 10 ---
+- 10 - 
+explain when aggregation at the Electric Distributor zone or area level is not possible because 
+of confidentiality concerns or other limitations. Where a particular level of geographic detail 
+cannot be disclosed, PJM should provide the greatest level of aggregation that preserves the 
+confidentiality protections accepted by the Commission. The Commission should also ensure 
+that the access provision in the compliance filing is not interpreted to narrow the access 
+contemplated in the October 9th Order (at P 49). The tariff identifies specific categories of 
+entities that may receive registry information subject to the applicable confidentiality 
+safeguards. The October 9th Order, however, refers not only to the listed entities but also to 
+“other entities.” The compliance filing should clarify that its enumeration of entities does not 
+foreclose access by other entities where such access is permitted under the Commission 
+approved confidentiality and data protection framework. This clarification would preserve 
+the scope of the Commission's determination without weakening the protections applicable 
+to confidential information. 
+II. CONCLUSION 
+The Market Monitor respectfully requests that the Commission afford due 
+consideration to this pleading as the Commission resolves the issues raised in this 
+proceeding. 
+ 
+Joseph E. Bowring 
+Independent Market Monitor for PJM 
+President 
+Monitoring Analytics, LLC 
+2621 Van Buren Avenue, Suite 160 
+Eagleville, Pennsylvania 19403 
+(610) 271‐8051 
+joseph.bowring@monitoringanalytics.com 
+ 
+Respectfully submitted, 
+ 
+Jeffrey W. Mayes 
+ 
+General Counsel 
+Monitoring Analytics, LLC 
+2621 Van Buren Avenue, Suite 160 
+Eagleville, Pennsylvania 19403 
+(610) 271‐8053 
+jeffrey.mayes@monitoringanalytics.com
+--- PAGE 11 ---
+- 11 - 
+Paul G. Scheidecker 
+Senior Analyst 
+Monitoring Analytics, LLC 
+2621 Van Buren Avenue, Suite 160 
+Eagleville, Pennsylvania 19403 
+(610) 271‐8050 
+paul.scheidecker@monitoringanalytics.com  
+Alexandra Salaneck 
+Senior Analyst 
+Monitoring Analytics, LLC 
+2621 Van Buren Avenue, Suite 160 
+Eagleville, Pennsylvania 19403 
+(610) 271‐8050 
+alexandra.salaneck@monitoringanalytics.com  
+ 
+Devendra R. Canchi 
+Senior Analyst 
+Monitoring Analytics, LLC 
+2621 Van Buren Avenue, Suite 160 
+Eagleville, Pennsylvania 19403 
+(610) 271‐8050 
+devendra.canchi@monitoringanalytics.com  
+ 
+ 
+Dated: November 30, 2026
+--- PAGE 12 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served the foregoing document upon each person 
+designated on the official service list compiled by the Secretary in this proceeding. 
+Dated at Eagleville, Pennsylvania, 
+this 30th day of November, 2026. 
+Jeffrey W. Mayes 
+General Counsel 
+Monitoring Analytics, LLC 
+2621 Van Buren Avenue, Suite 160 
+Eagleville, Pennsylvania 19403 
+(610)271‐8053 
+jeffrey.mayes@monitoringanalytics.com
