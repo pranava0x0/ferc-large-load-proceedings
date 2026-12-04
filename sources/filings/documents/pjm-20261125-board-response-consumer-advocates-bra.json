@@ -1,0 +1,38 @@
+{
+ "slug": "pjm-20261125-board-response-consumer-advocates-bra",
+ "summary": "PJM Board Chair Paula Conboy replies on November 25, 2026 that the Board will proceed with the 2029/2030 auction, citing the need for a FERC order, the auction's long-set date and reliability, and says PJM is considering delaying the May 2030/2031 auction to reform the market.",
+ "ask": "None; the Board declines the request.",
+ "points": [
+  {
+   "point": "The Board decides to proceed with the December auction.",
+   "quote": "believes that proceeding with the 2029/2030 BRA is the most appropriate course of action",
+   "pg": 1
+  },
+  {
+   "point": "The Board says removing demand to lower prices would harm reliability.",
+   "quote": "Committing a reduced quantity of capacity for use to serve load directly harms reliability",
+   "pg": 1
+  },
+  {
+   "point": "The Board says retail regulators are the ones to allocate wholesale costs to data centers.",
+   "quote": "Retail regulatory authorities are jurisdictionally situated to allocate wholesale costs to data centers.",
+   "pg": 1
+  },
+  {
+   "point": "PJM is considering delaying the May 2030/2031 auction to implement market reform.",
+   "quote": "PJM is considering delaying the May 2030/2031 BRA, with sufficient notice to the market, so as to implement market reform",
+   "pg": 2
+  }
+ ],
+ "throughLine": {
+  "relation": "context",
+  "anchors": [
+   "e-7-adequacy-report"
+  ],
+  "text": "The Board's reply to the advocates' letter, not filed at FERC. It weighs resource adequacy against data center capacity costs."
+ },
+ "themes": [
+  "adequacy",
+  "retail"
+ ]
+}

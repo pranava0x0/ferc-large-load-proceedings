@@ -771,11 +771,11 @@
   // when. The date shown is derived (cdDue), so a ruling is a data edit: add `moved`, set the ask's outcome.
   function cdDue(r) { return (r.moved && r.moved.to) || r.noticed.date; }
   function cdOpen(r) { return (r.asks || []).filter(function (a) { return !a.outcome; }); }
-  var CD_STATE = { pending: "Request pending", granted: "Moved by FERC", errata: "Corrected by FERC", noticed: "As noticed" };
+  var CD_STATE = { pending: "Request pending", granted: "Moved by FERC", set: "Moved by FERC", errata: "Corrected by FERC", noticed: "As noticed" };
   function cdState(r) { return cdOpen(r).length ? "pending" : r.moved ? r.moved.how : "noticed"; }
   function cdSrc(r) {
     var ids = [r.noticed.src].concat((r.dockets || []).map(function (d) { return d.src; }), r.moved ? [r.moved.src] : []);
-    (r.asks || []).forEach(function (a) { ids.push(a.src); (a.backed || []).forEach(function (b) { ids.push(b.src); }); });
+    (r.asks || []).forEach(function (a) { ids.push(a.src); if (a.ruling) ids.push(a.ruling.src); (a.backed || []).forEach(function (b) { ids.push(b.src); }); });
     return ids.filter(function (id, i) { return id && ids.indexOf(id) === i; });
   }
   function renderCommentDates() {
@@ -803,14 +803,14 @@
         return '<li class="cd-ask' + (a.outcome ? " ruled" : "") + '"><span class="cd-ask-when mono">' + esc(noYear(a.filed)) + "</span> <b>" + esc(a.by) + "</b> " +
           'asked for <span class="mono">' + esc(fmtISO(a.to)) + "</span>." +
           (a.outcome ? " " + esc(a.outcome.charAt(0).toUpperCase() + a.outcome.slice(1)) + "." : a.rulingBy ? " Ruling wanted by " + esc(noYear(a.rulingBy)) + "." : "") +
-          go(a.doc, "Read the motion") +
+          go(a.doc, "Read the motion") + (a.ruling ? go(a.ruling.doc, "Read the notice") : "") +
           (a.who ? '<span class="cd-sub">' + esc(a.who) + "</span>" : "") +
           (a.note ? '<span class="cd-sub">' + esc(a.note) + "</span>" : "") +
           (a.backed || []).map(function (b) { return '<span class="cd-sub"><b>' + esc(b.by) + "</b> supports it. " + esc(b.note || "") + go(b.doc, "Read the answer") + "</span>"; }).join("") + "</li>";
       }).join("");
       var ferc = '<span class="cd-chip cd-' + st + '">' + esc(CD_STATE[st]) + "</span>" +
         (r.moved ? '<span class="cd-sub">' + (r.moved.how === "errata" ? "An errata notice of " : "A notice of ") + esc(noYear(r.moved.date)) +
-          (r.moved.how === "errata" ? " corrects the date." : " grants the request.") + go(r.moved.doc, "Read the notice") + "</span>" : "") +
+          (r.moved.how === "errata" ? " corrects the date." : r.moved.how === "set" ? " sets a date between the requests." : " grants the request.") + go(r.moved.doc, "Read the notice") + "</span>" : "") +
         (cdOpen(r).length ? '<span class="cd-sub">No ruling as of ' + esc(noYear(B.asOf)) + ".</span>" : "");
       return '<tr role="row" class="cd-row' + (past ? " past" : "") + '" data-rto="' + esc(r.rto) + '">' +
         '<th role="rowheader" scope="row"><span class="cd-rto">' + esc(r.rto) + '</span><span class="cd-filer">' + esc(r.filer) + "</span>" + dk +

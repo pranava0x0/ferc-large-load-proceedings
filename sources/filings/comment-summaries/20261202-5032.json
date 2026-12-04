@@ -1,0 +1,105 @@
+{
+  "accession": "20261202-5032",
+  "filer": "Persistence Analytics Group LLC",
+  "org_type": "other",
+  "target": "SPP's High Impact Large Load transmission service filing (ER27-559)",
+  "overall_summary": "Persistence Analytics asks FERC to consider whether SPP's revisions document enough to support large capital commitments: how alternatives to conventional upgrades were compared, which operating obligations add cost, and what a customer actually owes. It asks for proportionate reassessment when a project materially changes.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "PAG supports a transparent comparison of feasible alternatives.",
+      "concern": "Studies should show how grid-enhancing technologies compared with conventional upgrades.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "A published project cost is not necessarily an enforceable customer obligation.",
+      "concern": "Published upgrade estimates should be separated from what a customer is actually assigned.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The mere description of generation as behind the meter should not substitute for assessment of actual electrical and operational dependencies.",
+      "concern": "On-site generation should be judged by its real electrical ties.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "Material changes in generation configuration, requested grid service, operating capability, study assumptions or cost estimates should trigger proportionate reassessment of the affected conclusions.",
+      "concern": "A changed project should be restudied only where the change matters.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "PAG’s objective is transparent and reliable infrastructure planning that protects existing customers against inappropriate cost shifting while enabling developers to assess reasonably foreseeable obligations.",
+      "concern": "The goal is protecting existing customers while letting developers see their obligations.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Document alternatives and revalidate on change",
+      "stance": "mixed",
+      "description": "Supports SPP's requirement to evaluate grid-enhancing technologies and asks that the comparison of alternatives be documented. Asks that material project changes trigger reassessment of only the affected conclusions.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Separate estimates from enforceable cost obligations",
+      "stance": "mixed",
+      "description": "Asks that published upgrade costs be distinguished from amounts actually assigned to a customer, so existing customers are protected from cost shifts and developers can see their obligations.",
+      "quote_ids": [
+        2,
+        5
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Judge on-site generation by real dependencies",
+      "stance": "neutral",
+      "description": "Asks that affected-system determinations rest on a project's actual electrical and operational dependencies rather than a behind-the-meter label.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-03",
+    "method": "main session, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261202-5032-2",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-559-000",
+  "filed": "2026-12-02",
+  "source_text": "sources/filings/text/20261202-5032_002.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

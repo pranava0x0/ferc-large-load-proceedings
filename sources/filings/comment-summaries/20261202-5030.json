@@ -1,0 +1,86 @@
+{
+  "accession": "20261202-5030",
+  "filer": "Bonnie and Dwayne Holleron",
+  "org_type": "individual",
+  "target": "PJM's and the PJM Transmission Owners' large-load filings (ER27-520, ER27-531)",
+  "overall_summary": "Two Champaign County, Ohio residents ask FERC to reassess transmission projects PJM approved before the large-load safeguards now proposed, using current demand forecasts and verified large-load commitments, and to cancel any project that current evidence cannot justify. They point to five Grid Growth Ventures projects that PJM told them will be allocated regionally, and attach that correspondence.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Whether previously approved but unconstructed transmission projects should be reassessed using updated electricity demand forecasts and verified large-load commitments.",
+      "concern": "Approved projects should be restudied with current forecasts.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Whether existing electricity customers are adequately protected from costs associated with anticipated data center demand that is reduced, delayed or never materializes.",
+      "concern": "Existing customers may pay for data center load that never arrives.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Whether binding financial commitments should be required from large-load developers before affected transmission projects proceed.",
+      "concern": "Developers should commit money before projects go ahead.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "We respectfully request that the Commission require reassessment of these projects and cancellation of any project that cannot be justified by current, verified evidence.",
+      "concern": "Projects that current evidence does not justify should be cancelled.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Reassess projects approved before the safeguards",
+      "stance": "mixed",
+      "description": "Asks that transmission projects approved before the proposed large-load rules be restudied with current forecasts and verified commitments, and cancelled if no longer justified.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Protect existing customers from unrealized load",
+      "stance": "mixed",
+      "description": "Asks whether existing customers are protected if data center demand is delayed or never arrives, and whether developers should make binding financial commitments first.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-03",
+    "method": "main session, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261202-5030",
+  "proceeding": "pjm-tos-large-load",
+  "docket": "ER27-520-000",
+  "filed": "2026-12-02",
+  "source_text": "sources/filings/text/20261202-5030_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

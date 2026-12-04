@@ -809,3 +809,22 @@ Review rounds before merge (same session):
 | Codex (GitHub) | n/a | Three review rounds | n/a | n/a | Two findings in round 1, one in round 2, none in round 3; all fixed |
 
 Codex and the Claude reviewer overlapped on one finding (partial sweep moving asOf); each found things the other missed.
+
+### 2026-12-03 · Dec 3 refresh
+
+No subagents. Main loop (Claude Opus 5.5): eLibrary sweep (four passes against an outage), ingest of 24 documents,
+three positions, two comment summaries, the PJM Board's Nov 25 auction reply and the advocates' letter read from
+PJM's PDFs, the Dec 1 comment-date rulings on the board (with two new tested outcomes), date bump to Dec 3. Web
+search (standard and extended) found the two PJM letters; its summary of the Board reply was wrong and the PDF was
+used instead.
+
+Second pass the same day (eLibrary back up), then review before merge:
+
+| Agent | Model | Task | Tokens | Tool uses | Outcome |
+|---|---|---|---|---|---|
+| general-purpose | Claude Sonnet 5.5 | Draft positions for 19 Nov 30 backstop filings from `position-packet` output | 156,764 | 21 | 19 drafts, quotes self-checked; two corrected on review (5420's stance framing and quote, 5439's speaker) |
+| general-purpose | Claude Sonnet 5.5 | Review the branch as a regulatory expert, a summary curator and a code reviewer | 180,562 | 49 | Eight findings, no critical; all eight fixed (unstyled `.cd-set` chip, Holleron summary drawn from the attachment, 5420 stance, Persistence stances, stale Dec 4 text, a looser denial test, the intervention regex, a rhetorical quote) |
+
+Main loop (Claude Opus 5.5): re-sweep, ingest, board and timeline edits, the Persistence Analytics position and
+summary, UX check of the comment-date board at desktop and 375 px.
+

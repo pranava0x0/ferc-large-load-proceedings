@@ -571,6 +571,27 @@
       "occasion": "Remarks reported by the New York Post, Nov 30, 2026",
       "evidence": "There are several different perspectives, but I think the overwhelming majority of House Democrats have real concerns with the legislation that could potentially be before us tomorrow",
       "captured_at": "2026-11-30"
+    },
+    "pjm-board-proceed-bra": {
+      "src": "pjmboard1125",
+      "speaker": "Paula Conboy, Chair, PJM Board of Managers",
+      "occasion": "Letter to the consumer advocate offices, November 25, 2026, p. 1",
+      "evidence": "The PJM Board has considered your request and believes that proceeding with the 2029/2030 BRA is the most appropriate course of action.",
+      "captured_at": "2026-12-03"
+    },
+    "pjm-board-retail-allocate": {
+      "src": "pjmboard1125",
+      "speaker": "Paula Conboy, Chair, PJM Board of Managers",
+      "occasion": "Letter to the consumer advocate offices, November 25, 2026, p. 1",
+      "evidence": "Retail regulatory authorities are jurisdictionally situated to allocate wholesale costs to data centers.",
+      "captured_at": "2026-12-03"
+    },
+    "jca-letter-remove-load": {
+      "src": "jcaletter1118",
+      "speaker": "Eight consumer advocate offices",
+      "occasion": "Letter to the PJM Board, November 18, 2026, pp. 2 to 3",
+      "evidence": "until data center loads, both real and speculative, can be removed from the load forecast and the Reliability Backstop Procurement proceeds.",
+      "captured_at": "2026-12-03"
     }
   }
 }
