@@ -29,7 +29,8 @@ export const ROUNDS = ["sc-pjm", "sc-miso", "sc-spp", "sc-caiso", "sc-isone", "s
   "nerc-computational-load"];
 const KINDS = new Set(["comments", "protest", "answer", "rehearing request", "brief", "motion"]);
 // Requests about the schedule carry no position on the reforms; the comment-date board holds them.
-const PROCEDURE = /extension|abeyance|shortened answer|comment period|comment deadline|denial of rehearing|errata|request the comm/i;
+// A bare motion to intervene ("Motion to Intervene [Out-of-Time] of X") carries none either.
+const PROCEDURE = /extension|abeyance|shortened answer|comment period|comment deadline|denial of rehearing|errata|request the comm|^motion to intervene(?: out-of-time)? of /i;
 
 const themes = readJSON("sources", "filings", "themes.json").themes;
 const PR = new Set(themes.filter((t) => t.reform).map((t) => t.key));
