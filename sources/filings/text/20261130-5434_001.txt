@@ -1,0 +1,691 @@
+--- PAGE 1 ---
+1 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+)
+PJM Interconnection, L.L.C.
+)
+                            Docket No. ER27-454-000
+)
+ 
+COMMENTS AND PROTEST OF 
+FIRSTENERGY SERVICE COMPANY 
+Pursuant to Rule 211 of the Rules of Practice and Procedure of the Federal Energy 
+Regulatory Commission (“Commission”),1 FirstEnergy Service Company (“FirstEnergy”)2 
+respectfully submits these comments and protest of the filing submitted by PJM Interconnection, 
+L.L.C. (“PJM”) on November 9, 2026, proposing amendments to the Reliability Backstop 
+Procurement (“RBP”) rules that the Commission accepted and suspended in its order issued on 
+September 29, 2026.3 
+ 
+1 18 C.F.R. § 385.211 (2025). 
+2 FirstEnergy submits these comments and protest on behalf of its franchised public utility and transmission-
+owning public utility affiliates Ohio Edison Company; The Cleveland Electric Illuminating Company; The 
+Toledo Edison Company; FirstEnergy Pennsylvania Electric Company; and the FirstEnergy Transmission 
+Owners (collectively, Jersey Central Power & Light Company; Monongahela Power Company; The 
+Potomac Edison Company; American Transmission Systems, Incorporated; Keystone Appalachian 
+Transmission Company; Mid-Atlantic Interstate Transmission, LLC; and Trans-Allegheny Interstate Line 
+Company).  FirstEnergy has separately submitted a timely motion to intervene in this proceeding pursuant 
+to Rule 214 of the Commission’s Rules of Practice and Procedure, 18 C.F.R. § 385.214 (2025). 
+3 PJM Interconnection, L.L.C., Proposed Amendments to the Reliability Backstop Procurement, Request 
+for Waiver of Tariff Attachment DD, Sections 16.2 and 16.3, Docket No. ER27-454-000 (Nov. 9, 2026) 
+(“November 9 Filing”); PJM Interconnection, L.L.C., 196 FERC ¶ 61,245 (2026) (“September 29 Order”).  
+PJM states that the November 9 Filing is substantively identical to the filing it submitted on October 29, 
+2026 in Docket No. ER27-330-000, that it merely updates the eTariff metadata to reflect a filing under 
+Section 205 of the Federal Power Act rather than a compliance filing, and that the comment deadline should 
+remain November 30, 2026.  November 9 Filing at 1-2.
+--- PAGE 2 ---
+2 
+I. 
+EXECUTIVE SUMMARY 
+FirstEnergy supports efforts to construct new generation and ensure resource adequacy in 
+PJM, and it supports a reliability backstop procurement focused on the capacity needed to support 
+new data center customers, consistent with the Statement of Principles signed by the White House 
+and various Governors of states in the PJM region.4  PJM’s first attempt suffered from a number 
+of flaws, which prompted the Commission to encourage PJM to swiftly submit a new 205 filing to 
+remedy those flaws.5  While the November 9 filing corrects some of the deficiencies in PJM’s 
+original filing, fundamental problems still remain.  In particular, PJM’s proposed procurement and 
+cost allocation rules still fail to hit the mark in terms of ensuring that it procures the necessary 
+capacity, and allocating the associated costs, to load-serving entities (“LSEs”) with new large loads 
+that have not self-procured new capacity or agreed to be curtailable.  Moreover, although PJM has 
+reduced somewhat the overall amount of collateral it proposes to impose on LSEs, the November 
+9 filing would still require LSEs to post excessive amounts of collateral that would tie up tens of 
+millions of dollars for obligations their Large Load customers should be required to secure.  There 
+is no more time to send PJM back to the drawing board for a third try.  The Commission can and 
+should direct PJM to fix these defects now, before the RBP commences on March 1, 2027. 
+FirstEnergy asks the Commission to direct the following changes to PJM’s RBP proposal, 
+each of which is within the authority PJM has consented to the Commission exercising: 
+1. Require PJM to procure the necessary capacity to serve the amounts Large Load has 
+agreed to pay for and allocate costs accordingly.  The Commission should require that 
+PJM procure sufficient capacity to meet the requirements Large Load has contracted for 
+No more and no less.  This should include large load that plans to come online prior to the 
+ 
+4  
+Statement of Principles Regarding PJM, National Energy Dominance Council (Jan. 16, 2026), 
+available at https://www.energy.gov/documents/statement-principles-regarding-pjm (“Statement of 
+Principles”).   
+ 
+5  
+September 29 Order at P 3.
+--- PAGE 3 ---
+3 
+June 1, 2032 date for RBP resources to come online.  This is the obvious and 
+straightforward directive contained in the Statement of Principles.   
+2. Require PJM to procure and allocate costs based on fully securitized “pass through” 
+agreements.  PJM’s procurement should be based on agreements by which the Large Load 
+has agreed to pay for such capacity, along with creditworthy collateral obligations.  An 
+electric service or construction agreement is not sufficient, as it only commits a customer 
+to pay for distribution and transmission service.  It does not commit that customer to pay 
+fifteen years of capacity charges.  The RBP should be based on Large Loads executing 
+contracts that actually assign them RBP costs. 
+3. Prohibit PJM from adjusting the procurement target based on hidden haircuts.    PJM 
+must disclose and justify any reductions it makes to utility load forecasts. In other words, 
+PJM may not cut contract-backed load, and should not threaten electric distribution 
+companies with enforcement referrals for reporting accurate, newly contracted load. 
+4. Prohibit PJM from imposing onerous LSE collateral requirements.  Where Large 
+Loads properly post collateral to secure their capacity obligations, a second, PJM-held 
+layer of collateral from LSEs secures nothing new.  These collateral requirements will load 
+millions of dollars of financial obligations on electric distribution company balance sheets, 
+undermining their ability to finance necessary capital improvements.  
+5. If collateral is required, let creditworthy load satisfy it.  Even if collateral is appropriate 
+under certain circumstances, utilities should be able to meet any collateral requirement by 
+showing that their allocated obligations are backed by creditworthy Large Load with 
+separate collateral required only if that load becomes impaired or insolvent. 
+ 
+Section 205 of the Federal Power Act (“FPA”) provides that the Commission can accept 
+PJM’s proposal only if PJM demonstrates that it is just and reasonable and not unduly 
+discriminatory or preferential.6  PJM bears the burden to demonstrate that its proposal meets these 
+requirements,7 and the Commission may accept the proposal only if there is sufficient evidence in 
+the record to show that PJM has carried that burden.8  Even a rate within the zone of reasonableness 
+may violate Section 205 if it is unduly discriminatory or preferential.9  PJM has expressly 
+ 
+6 16 U.S.C. § 824d(a)-(b). 
+7 Constellation Mystic Power, LLC v. FERC, 45 F.4th 1028, 1035 (D.C. Cir. 2022); NorthWestern Corp. v. 
+FERC, 884 F.3d 1176, 1182-83 (D.C. Cir. 2018) (“NorthWestern Corp.”); Calpine Corp. v. PJM 
+Interconnection, L.L.C., 163 FERC ¶ 61,236, at P 7 (2018). 
+8 NorthWestern Corp., 884 F.3d at 1182-84; City of Winnfield v. FERC, 744 F.2d 871, 876-77 (D.C. Cir. 
+1984). 
+9 Ala. Elec. Coop., Inc. v. FERC, 684 F.2d 20, 27 (D.C. Cir. 1982).
+--- PAGE 4 ---
+4 
+consented to the Commission’s exercise of its authority, consistent with NRG Power Marketing, 
+LLC v. FERC, to modify, reject, or sever discrete elements of the proposed tariff revisions while 
+accepting the remainder.10  The Commission therefore has ample authority to adopt the 
+modifications set forth above. 
+FirstEnergy also reserves its rights with respect to the provisions of the tariff records 
+attached to the November 9 Filing that are the subject of FirstEnergy’s pending request for 
+rehearing of the September 29 Order. 
+II. 
+BACKGROUND 
+On July 31, 2026, PJM filed in Docket No. ER26-3380-000 to establish the RBP, a one-
+time procurement of new capacity resources for terms of up to fifteen years.11  On August 21, 
+2026, FirstEnergy protested that filing.  FirstEnergy demonstrated that PJM did not follow the 
+Statement of Principles in determining how much capacity to procure or how to allocate costs.  
+Furthermore, FirstEnergy showed that PJM’s load-side collateral requirement of $1.5 million per 
+committed RBP MW was unsupported and unnecessary, and would require FirstEnergy’s affiliates 
+alone to post approximately $363.7 million for retail load PJM cannot ascertain. FirstEnergy also 
+explained that PJM’s cost allocation could assign costs to customers other than the new data 
+centers driving the need for the procurement.  And it further provided that PJM’s levelized pricing, 
+resource selection, supplier performance, and demand response gating provisions were deficient.12  
+ 
+10 November 9 Filing at 5 (citing NRG Power Mktg., LLC v. FERC, 862 F.3d 108, 114-15 (D.C. Cir. 2017)). 
+11 September 29 Order at PP 1, 15-16. 
+12 Protest of FirstEnergy Service Company, Docket No. ER26-3380-000, at 2-22, 8 n.24 (filed Aug. 21, 
+2026) (“FirstEnergy Protest”); see Statement of Principles.
+--- PAGE 5 ---
+5 
+FirstEnergy asked the Commission to reject PJM’s filing, institute an FPA Section 206 proceeding, 
+and establish settlement procedures.13 
+In the September 29 Order, the Commission accepted PJM’s proposed tariff and Reliability 
+Assurance Agreement (“RAA”) revisions for filing, suspended them for five months to become 
+effective February 28, 2027, subject to refund, and established paper hearing procedures limited 
+to three topics: cost allocation, transmission owner exit rules, and LSE collateral requirements.14  
+The Commission agreed with FirstEnergy that PJM had not supported its proposed LSE collateral 
+rate “with any quantitative measures, including an expected probability of default, a loss-given-
+default assumption, a historical LSE default experience, a liquidation or replacement period, or 
+any other quantitative measure,” and found that PJM’s LSE collateral requirement may be unjust 
+and unreasonable.15   
+On October 29, 2026, FirstEnergy timely requested rehearing of the September 29 Order.16  
+FirstEnergy demonstrated that the Commission erred in four respects.  First, the Commission 
+accepted PJM’s levelized, MW-weighted average-price framework without responding to 
+FirstEnergy’s showing that the framework lets sellers front-load contract prices.  Second, it found 
+PJM’s resource eligibility and selection rules just and reasonable without considering 
+FirstEnergy’s evidence on the reliability value of dispatchable resources.  Third, the Commission 
+approved PJM’s shortfall charges and seller collateral requirements without addressing the absence 
+of protection against supplier underperformance after commercial operation.  And lastly, it 
+ 
+13 FirstEnergy Protest at 6-7, 22. 
+14 September 29 Order at PP 1, 23-24 & Ordering Paras. (A)-(B). 
+15 Id. at PP 204-205. 
+16 Request for Rehearing of FirstEnergy Service Company, Docket Nos. ER26-3380-000 and EL26-108-
+000 (filed Oct. 29, 2026) (“FirstEnergy Rehearing Request”).
+--- PAGE 6 ---
+6 
+accepted PJM’s demand response gating criteria without resolving whether eligible demand 
+response must be backed by binding contractual commitments.17  FirstEnergy explained that 
+rehearing remained warranted, notwithstanding PJM’s planned new Section 205 filing, so that 
+those issues would be preserved and decided in the context of any new filing.18 
+  On October 29, 2026, PJM submitted revisions to the suspended RBP tariff records in 
+Docket No. ER27-330-000, and on November 9, 2026, PJM re-submitted those revisions in this 
+docket as an FPA Section 205 filing.19  PJM states that it does not discuss the portions of the RBP 
+rules it has not modified “given that the Commission accepted all of the proposed RBP rules in its 
+September 29 Order,” yet the tariff records attached to the November 9 Filing restate those 
+provisions in full and they are not in redline.20 
+III. 
+COMMENTS AND PROTEST 
+A.  
+PJM’s Revised “Lesser Of” Procurement Target Is Arbitrary and Should Be 
+ 
+Replaced With a Target Based on a Large Load Committed Contractual 
+ 
+Amount That it Has Agreed to Pay for RBP Capacity. 
+PJM now proposes that the Initial RBP Target be equal to the lesser of (1) the updated 
+UCAP quantity by which the 2028/2029 Base Residual Auction cleared short of the PJM Region 
+Reliability Requirement, recalculated using the 2027 Load Forecast and updated accreditation 
+factors, or (2) the UCAP equivalent of the aggregate Large Load growth reported by Electric 
+ 
+17 FirstEnergy Rehearing Request at 2-3, 6-17. 
+18 Id. at 3.  Following PJM’s October 13, 2026 motion, the Commission extended the paper hearing briefing 
+deadlines in Docket No. EL26-108-000 to January 11, 2027 for initial briefs and January 26, 2027 for reply 
+briefs.  Id. at 6 & nn.22-23. 
+19 November 9 Filing at 1-2. 
+20 Id. at 5 n.14; id., Attachments A-B.
+--- PAGE 7 ---
+7 
+Distributors under proposed tariff section 18.3A.21  PJM describes the second prong as “an 
+important safeguard” that prevents a zone/area from being assessed “a greater share of the capacity 
+shortfall than its expected Large Load growth.”22  That description does not withstand scrutiny.  
+The “lesser of” construct operates in only one direction: it can reduce the procurement below the 
+shortfall, but it can never increase the procurement above it. 
+PJM’s own witness confirms that the “safeguard” is largely illusory.  Ms. Croop testifies 
+that PJM’s 2026 Load Forecast “indicates approximately 9,000 MW of Large Load growth, while 
+the projected [RTO] shortfall for the 2028/2029 Base Residual Auction is approximately 6,800 
+MW,” and that PJM “believes this scenario”—Large Load growth falling below the shortfall—“is 
+unlikely.”23  In other words, PJM expects the shortfall prong to control, and it expects the RBP to 
+procure materially less capacity than the Large Load growth that PJM itself has forecast.  On PJM’s 
+own numbers, roughly 2,200 MW of forecasted Large Load growth would fall outside the 
+procurement and would remain dependent on the Reliability Pricing Model (“RPM”), which the 
+Commission found “has failed to keep pace with the unprecedented influx of Large Load into the 
+PJM Region in recent years.”24  PJM offers no explanation why it is just and reasonable to cap 
+procurement for new load that has agreed to pay for new capacity at a level PJM expects to be 
+lower than the requirements of that load. 
+ 
+21 Proposed Tariff, Attachment DD, section 18.1(a); November 9 Filing at 53-55; Affidavit of Danielle 
+Croop on Behalf of PJM Interconnection, L.L.C. (Attachment D to the November 9 Filing) ¶¶ 4, 10 (“Croop 
+Aff.”). 
+22 November 9 Filing at 54 (quoting Croop Aff. ¶ 6). 
+23 Croop Aff. ¶ 6. 
+24 September 29 Order at P 29.  The approximately 2,200 MW figure is the difference between the 
+approximately 9,000 MW of Large Load growth and the approximately 6,800 MW shortfall reported in 
+Croop Aff. ¶ 6.
+--- PAGE 8 ---
+8 
+The shortfall ceiling is also not a reliable measure of anything.  FirstEnergy disputes that 
+the approximately 6,800 MW shortfall is the correct measure of the resource adequacy need that 
+the RBP should address.  The correct approach is to size the procurement by reference to the Large 
+Load that has actually agreed to pay for capacity.  Electric Distributors are already required, under 
+PJM’s proposal, to report the quantity and identity of incremental Large Load in their 
+zones/areas.25  The Commission should direct PJM to modify its proposal so that the Initial RBP 
+Target equals the UCAP equivalent of the aggregate Large Load that Electric Distributors report 
+as subject to an executed RBP pass-through contract—that is, a contract between the Large Load 
+and its Electric Distributor or LSE under which the Large Load agrees to bear the RBP Charges 
+allocated on its behalf for the commitment term, supported by creditworthy collateral (an “RBP 
+Passthrough Contract”).  At minimum, the Commission should direct PJM to increase the Initial 
+RBP Target above the shortfall prong to the extent Electric Distributors report RBP Passthrough 
+Contract load that exceeds it. 
+The procurement should also capture all contracted Large Load that will be online by the 
+time RBP resources must be.  RBP resources are not required to achieve commercial operation 
+until June 1, 2032.  Any Large Load that, under its RBP Passthrough Contract, is scheduled to 
+come online before that date should therefore be included in the Initial RBP Target and in the 
+allocation of RBP costs.  The quantity included should follow the ramping schedule set out in that 
+contract, and should change only as that schedule provides.  PJM should not discount or exclude 
+contracted Large Load because its full demand will not materialize in the 2028/2029 Delivery 
+Year.  The capacity procured through the RBP will serve that load for fifteen years, and the 
+ 
+25 Proposed Tariff, Attachment DD, section 18.3A.
+--- PAGE 9 ---
+9 
+contract, not PJM’s forecasting judgment, is the best evidence of when and how quickly the load 
+will arrive. 
+This modification is fully consistent with the policy objectives that underlie the RBP.  The 
+Statement of Principles calls for the costs of new capacity procured through the backstop to be 
+allocated to LSEs with new data centers that have not self-procured capacity or agreed to be 
+curtailable,26 and the Ratepayer Protection Pledge reflects a commitment that new Large Loads 
+will “build, bring, or buy the new generation resources and electricity needed to satisfy their new 
+energy demands, paying the full cost of those resources.”27  A procurement sized to collateralized 
+RBP Passthrough Contracts procures capacity for precisely the loads that have agreed to buy it, 
+and only for those loads.  It also eliminates the risk—which PJM’s design leaves unaddressed—
+that the RBP will procure fifteen years of capacity for forecasted load that never contracted to pay 
+for it, leaving existing customers to absorb the stranded cost.28 
+PJM’s stated reasons for retaining the 2028/2029 shortfall do not justify the ceiling.  PJM 
+argues that shifting to a different delivery year would require PJM to “reevaluate and potentially 
+modify numerous aspects of the RBP construct.”29  But FirstEnergy’s proposal does not change 
+the delivery year, the commitment term, the eligibility rules, or the selection process.  It changes 
+only the metric used to determine how many megawatts to procure.  Nor would a target modestly 
+above the shortfall be inconsistent with the RBP’s design.  The Commission has already accepted 
+ 
+26 Statement of Principles, Bullet 3; September 29 Order at P 6; FirstEnergy Protest at 3. 
+27 September 29 Order at P 8. 
+28 See September 29 Order at P 102 & n.152 (noting concern that, absent a binding agreement for the Large 
+Load to cover its stranded costs, other customers in the affected zone will be assigned RBP costs); id. 
+(Concurring Statement of Commissioner See at P 2) (“Existing customers should not be left paying costs 
+attributable to new demand.”). 
+29 November 9 Filing at 55-56; Croop Aff. ¶¶ 7-8.
+--- PAGE 10 ---
+10 
+rules under which PJM may clear an offer that exceeds the remaining Final RBP Target and may 
+procure up to 20% more capacity “on paper” than ultimately materializes.30  A procurement that 
+tracks the Large Load that has committed to pay for new capacity is more closely tied to cost 
+causation, and more protective of existing customers, than one that tracks PJM’s latest estimate of 
+a regional shortfall. 
+B.  
+PJM’s Target and Cost Allocation Rest on Commitments That Are Not 
+ 
+Commitments to Pay for Capacity; the Commission Should Condition the 
+ 
+RBP on Large Loads Executing Collateralized RBP Pass-Through Contracts. 
+PJM’s revised cost allocation proposal responds to the Commission’s concern that Load 
+Adjustments may not “reasonably capture forecasted load growth or actual Large Load growth.”31  
+PJM now proposes that each Electric Distributor report “the quantity and identity of incremental 
+Large Load that is supported by an electric service obligation, construction commitment, or similar 
+agreement,” together with the difference between the 2026 actual summer peak and the expected 
+2028/2029 summer peak of that Large Load.32  PJM then allocates the Final RBP Target to 
+zones/areas in proportion to that reported Large Load growth, and fixes the allocation for the full 
+fifteen-year term.33 
+The commitments on which PJM relies, however, are in part based on “wires-side” 
+agreements.  An electric service agreement, a transmission service agreement, or a construction 
+commitment that reflects a customer’s agreement to take—and pay for—distribution or 
+ 
+30 September 29 Order at PP 52, 61; Proposed Tariff, Attachment DD, section 18.5(f)(ii). 
+31 September 29 Order at P 154; November 9 Filing at 7. 
+32 Proposed Tariff, Attachment DD, section 18.3A; November 9 Filing at 8-9; Croop Aff. ¶ 13 (Large Load 
+growth “will be submitted based on firm commitments, as supported by electric service obligation, 
+construction commitment, or equivalent agreements”). 
+33 Proposed Tariff, Attachment DD, section 18.3(a); November 9 Filing at 11-13.
+--- PAGE 11 ---
+11 
+transmission service and associated facilities.  It is not an agreement to pay for fifteen years of 
+capacity procured through a wholesale backstop auction.  PJM disclaims any authority over how 
+LSEs recover RBP Charges from retail customers.34  And where no RBP Obligation is reported, 
+PJM will allocate a zone’s/area’s RBP Charges “to all load in the zone/area using each LSE’s ratio 
+share of the Daily Unforced Capacity Obligation.”35  Under PJM’s design, therefore, a zone/area 
+can be assigned fifteen years of RBP Charges on the strength of a Large Load’s distribution service 
+agreement, even though that Large Load has never agreed to pay those charges and may later 
+reduce, delay, or cancel its project.  The costs then fall on LSEs and, ultimately, on existing retail 
+customers.  That is precisely the outcome that FirstEnergy warned against in its protest of PJM’s 
+original filing.36 
+The Commission should therefore condition the RBP on Large Loads executing RBP 
+Passthrough Contracts.  Specifically, the Commission should direct PJM to require Electric 
+Distributors to report under section 18.3A the quantity and identity of Large Load subject to an 
+executed RBP Passthrough Contract, and use that reported quantity both to set the Initial RBP 
+Target and to allocate the Final RBP Target among Electric Distributor zones/areas.  This approach 
+does not require PJM to regulate retail rates.  PJM already relies on Electric Distributors to report 
+the existence of electric service agreements.  FirstEnergy asks only that PJM rely on the contracts 
+that actually establish the Large Load’s responsibility for RBP costs.  The design is also consistent 
+with the federal-state division of responsibility the Commission emphasized in the September 29 
+Order, because it leaves to states and Relevant Electric Retail Regulatory Authorities (“RERRAs”) 
+ 
+34 November 9 Filing at 15-16. 
+35 Proposed Tariff, Attachment DD, section 18.3(b)(iii); November 9 Filing at 15. 
+36 FirstEnergy Protest at 11-14.
+--- PAGE 12 ---
+12 
+the retail tariffs and contract terms under which Large Loads accept RBP responsibility.37  
+FirstEnergy’s utility affiliates expect to pursue such contracts with their Large Load customers, on 
+terms appropriate to each customer and consistent with applicable state requirements, and 
+FirstEnergy will support state retail tariffs that facilitate them. 
+PJM’s schedule accommodates this condition.  Electric Distributors must report Large 
+Load data no later than seven days before the RBP commences, and PJM anticipates commencing 
+the RBP on March 1, 2027.38  PJM has proposed that section 18.3A become effective January 29, 
+2027 precisely so that Electric Distributors have time to “gather the requisite information, and 
+report it to PJM.”39  Requiring that the reported Large Load be supported by an executed RBP 
+Passthrough Contract fits within that framework and would not delay the procurement. 
+C. 
+ PJM Must Disclose, and Cannot Rely On, Undisclosed Adjustments 
+ 
+(“Haircuts”) to Electric Distributor Load Forecasts. 
+The first prong of PJM’s “lesser of” target is built on PJM’s own 2027 Load Forecast: the 
+Initial RBP Target is calculated using “the RTO Region Peak Load Forecast for the 2028/2029 
+Delivery Year from the 2027 Load Forecast.”40  That forecast is not simply the sum of the forecasts 
+that Electric Distributors submit.  The record shows that PJM adjusts those submissions, 
+sometimes substantially.  In its 2026 load forecast, PJM cut its peak demand forecasts for summer 
+2027 and summer 2028 by 4,000 MW and 4,400 MW, respectively, “citing tighter vetting of Load 
+ 
+37 September 29 Order at P 161; id. (Concurring Statement of Commissioner Rosner at P 3) (states and 
+retail authorities “must play an active role – particularly in establishing large-load retail tariffs, enforcing 
+collateral requirements”). 
+38 Proposed Tariff, Attachment DD, section 18.3A; November 9 Filing at 61-63. 
+39 November 9 Filing at 63. 
+40 Proposed Tariff, Attachment DD, section 18.1(a); Croop Aff. ¶ 10.
+--- PAGE 13 ---
+13 
+Adjustment requests.”41  The record also reflects that PJM removed one Electric Distributor’s Load 
+Adjustment entirely on the ground that PJM’s economic models would capture the load growth.42 
+PJM’s filing does not disclose whether, or by how much, it has reduced or will reduce the 
+Large Load forecasts submitted by any Electric Distributor—including FirstEnergy’s affiliates—
+in developing the 2027 Load Forecast that will set the shortfall prong.  That omission renders the 
+filing deficient.  If PJM reduces an Electric Distributor’s submitted Large Load, the shortfall prong 
+shrinks, the procurement shrinks, and contracted Large Load in that Electric Distributor’s 
+zone/area may be left without the capacity it has agreed to fund.  At the same time, the 
+zone’s/area’s share of the Final RBP Target will be fixed for fifteen years on the basis of the Large 
+Load that the Electric Distributor reports.  PJM cannot carry its burden under Section 205 by 
+relying on undisclosed forecast adjustments that directly determine the quantity of capacity 
+procured on behalf of LSEs and their customers. 
+The asymmetry in PJM’s proposal underscores the problem.  Proposed section 18.3A of 
+the PJM Tariff requires each Electric Distributor to “provide an explanation for any deviation” 
+between the Large Load it reports for the RBP and the values it previously provided for the load 
+forecast, and PJM warns that it “maintains the ability to refer Electric Distributors to the 
+Commission’s Office of Enforcement” if such deviations are not sufficiently explained.43  Yet PJM 
+imposes no corresponding obligation on itself to explain the adjustments it makes to Electric 
+Distributor submissions.  PJM acknowledges that “Large Load development is dynamic” and that 
+new Large Loads may emerge after forecast data are submitted.44  An Electric Distributor that 
+ 
+41 September 29 Order at P 5 n.8. 
+42 Id. at P 108. 
+43 Proposed Tariff, Attachment DD, section 18.3A; November 9 Filing at 9-10. 
+44 November 9 Filing at 9.
+--- PAGE 14 ---
+14 
+reports additional Large Load because customers have executed RBP Passthrough Contracts after 
+the forecast cycle should not face the threat of an enforcement referral for reporting accurate, 
+contract-supported information. 
+The Commission should therefore direct PJM to take three steps.  First, PJM should 
+publish, by Electric Distributor zone/area and in advance of the RBP, any adjustment it has made 
+to Electric Distributor-submitted Large Load in the forecast used to calculate the Initial RBP 
+Target, together with the basis for each adjustment.  Second, PJM should not apply any such 
+adjustment to Large Load that is supported by an executed RBP Passthrough Contract.  Third, PJM 
+should give Electric Distributors a reasonable opportunity to contest any adjustment before the 
+RBP commences.  The Commission should also clarify that a deviation attributable to newly 
+executed RBP Passthrough Contracts is a sufficient explanation under section 18.3A and does not 
+warrant referral to the Office of Enforcement. 
+ 
+D.  
+PJM’s Revised LSE Collateral Requirement Remains an Unnecessary,  
+ 
+ 
+Duplicative, and Discriminatory Second Layer of Collateral. 
+PJM continues to require each LSE allocated RBP Charges to post RBP Collateral—now 
+in the form of cash, a letter of credit, or a surety bond—no later than 45 days before each Delivery 
+Year, in an amount equal to the RBP Credit Rate multiplied by the LSE’s Allocated RBP Credit 
+MW.45  PJM has reduced the RBP Credit Rate from $1.5 million per MW to 40% of the discounted 
+total RBP payment obligation, which PJM illustrates at approximately $686,000 per MW—
+“equivalent to approximately 3.4 years of undiscounted RBP payments per MW”—and describes 
+ 
+45 Proposed Tariff, Attachment DD, section 18.8(b)(i)(B); Proposed Tariff, Part 1, Definitions – R-S, RBP 
+Collateral; November 9 Filing at 25-28.
+--- PAGE 15 ---
+15 
+it as the highest possible rate.46  The reduction is welcome, but it does not cure the fundamental 
+defect FirstEnergy identified: PJM has never shown that a separate, PJM-held layer of LSE 
+collateral is necessary at all.47 
+The magnitude of the requirement remains substantial.  Take, for illustration, the 
+approximately 116 MW of RBP obligations underlying FirstEnergy’s prior estimate for the 
+Potomac Edison area.  PJM’s original proposal would have required the LSEs serving that load to 
+post approximately $174 million.  PJM’s revised proposal would still require approximately $79.6 
+million, to be posted by approximately mid-April 2028, 45 days before the start of the 2028/2029 
+Delivery Year.48  Applying PJM’s own assumed cost of collateral of 4.93% per year, carrying that 
+amount would cost approximately $3.9 million per year,49 a cost that will ultimately be borne by 
+retail customers and that would be repeated in every zone/area allocated RBP Charges. 
+1. The RBP obligations will already be collateralized at retail. 
+PJM itself has told the Commission that “standard business practices for LSEs signing up 
+new Large Loads include requiring collateral.”50  FirstEnergy agrees, and that is the point.  
+FirstEnergy’s utility affiliates expect to seek RBP Passthrough Contracts under which the Large 
+Load agrees to bear the RBP Charges allocated on its behalf.  Depending on the customer’s credit 
+standing and applicable state requirements, those contracts may be supported by collateral or other 
+ 
+46 November 9 Filing at 23; Affidavit of Gwen Kelly on Behalf of PJM Interconnection, L.L.C. (Attachment 
+C to the November 9 Filing) ¶ 48 (“Kelly Aff.”). 
+47 FirstEnergy Protest at 7-9. 
+48 FirstEnergy Protest at 8 n.24 (estimating $174.2 million for the Potomac Edison territory at $1.5 million 
+per MW).  The revised figure equals approximately 116 MW multiplied by the approximately $686,000 per 
+MW illustrative RBP Credit Rate.  Kelly Aff. ¶ 48. 
+49 Kelly Aff. ¶ 35 (assumed cost-of-collateral rate of 4.93%, consisting of a 3.73% SOFR rate and a 1.20% 
+BBB bank facility spread).  The figure equals approximately $79.6 million multiplied by 4.93%. 
+50 September 29 Order at P 200 (citing PJM Answer at 88-92).
+--- PAGE 16 ---
+16 
+credit support that secures some or all of the Large Load’s RBP payment obligation.  To the extent 
+that retail credit support is in place, a second layer of PJM-held collateral secures exposure that is 
+already secured, in whole or in part.  It doubles the collateral attached to the same obligation. 
+PJM’s filing does not consider the retail collateral that Large Loads will provide.  Nor does 
+it consider the cost-recovery mechanisms available to regulated utilities, which FirstEnergy 
+showed are the reason purchasers under long-term Public Utility Regulatory Policies Act 
+contracts—the closest analogue to the RBP commitment—are generally subject to low or no 
+collateral requirements.51  Instead, PJM continues to apply a single, uniform credit rate to every 
+LSE, based on a portfolio-wide average credit rating of BBB, on the theory that the identity and 
+credit quality of LSEs “may change over the RBP commitment term.”52  That approach treats a 
+regulated utility whose RBP obligation is backed by a collateralized RBP Passthrough Contract 
+and by retail cost recovery exactly the same as an LSE with neither protection.  Imposing identical 
+terms on entities that are not similarly situated is no less discriminatory than treating similarly 
+situated entities differently.53 
+These defects carry through to PJM’s collateral optimization model.  That model never 
+recognizes the credit protection available to an LSE whose RBP obligation is partially or fully 
+secured through retail arrangements.  It applies uniform, portfolio-wide credit assumptions—a 
+single BBB-based probability of default and a single loss assumption—to every LSE, without 
+distinguishing among LSEs whose underlying retail credit protection differs materially.54  A rate 
+set at an average rating necessarily misprices risk.  Because default risk rises sharply as credit 
+ 
+51 FirstEnergy Protest at 7-9 & nn.23, 26; see September 29 Order at P 185. 
+52 Kelly Aff. ¶¶ 28-30; November 9 Filing at 19-20. 
+53 Ala. Elec. Coop., 684 F.2d at 27-28; FirstEnergy Protest at 8 & n.27. 
+54 Kelly Aff. ¶¶ 28-30, 38(b); November 9 Filing at 19-20.
+--- PAGE 17 ---
+17 
+quality declines, a single rate over-collateralizes LSEs with strong credit and retail security and 
+under-secures those without it.  And PJM’s Unreasonable Credit Risk provision can raise an 
+individual LSE’s requirement but never lower it, so the model offers no path to recognize stronger 
+protection. 
+The 40% result is also an artifact of the model’s structure rather than a measure of actual 
+risk.  PJM assumes that posting collateral reduces the probability that an LSE will default, and 
+then applies the same collateral a second time to reduce the loss after default.  Collateral reduces 
+the loss once a default occurs; it does not make the default less likely.  Holding PJM’s other inputs 
+constant, removing that probability-of-default adjustment moves the modeled cost-minimizing 
+collateral level from 40% toward zero.  PJM’s model also sizes exposure on the gross RBP 
+payment, including the resource’s ordinary RPM capacity payment.  Yet an allocated LSE funds 
+only its share of the contract-for-differences settlements through the RBP Charge, and PJM has 
+not identified any settlement path under which an LSE default produces a loss equal to the gross 
+payment.  Finally, the model treats collateral as costless to the LSE’s creditworthiness.  For an 
+LSE whose allocation is large relative to its balance sheet, a requirement of this magnitude can 
+impair liquidity, borrowing capacity, and credit standing, and thereby increase the very default risk 
+it is meant to reduce. 
+The Commission therefore should not only direct PJM to accept retail collateral, but also 
+require PJM to evaluate differences in credit protection and risk among LSEs.  Where an LSE 
+demonstrates that its RBP obligation is supported, in whole or in part, by retail collateral, 
+enforceable retail commitments, or regulated cost recovery that provides protection equivalent to 
+PJM-held collateral, PJM should recognize that protection and reduce the LSE’s RBP Collateral 
+requirement accordingly, up to the full amount of the obligation that is so secured.
+--- PAGE 18 ---
+18 
+2. 
+PJM’s requirement collateralizes capacity charges that no other LSE 
+must collateralize. 
+PJM’s revised approach “collateralizes the entire payment obligation to an RBP Resource,” 
+including both the RBP Charge, which is a contract for differences, and “the resource’s RPM 
+capacity payment.”55  PJM’s witness acknowledges that “the actual RBP Charges payable over the 
+commitment term may be substantially lower than the gross payment obligation calculated using 
+the RBP clearing price.”56  The RPM capacity component is a Locational Reliability Charge that 
+every LSE in PJM pays, and that no LSE is otherwise required to collateralize fifteen years in 
+advance.  PJM’s decision to exclude these obligations from Peak Market Activity avoids one form 
+of duplication,57 but it confirms that PJM is substituting a fifteen-year, cash-or-letter-of-credit 
+requirement for the ordinary credit treatment of RPM obligations—only for LSEs allocated RBP 
+Charges.  PJM has not explained why those LSEs should bear a materially more onerous credit 
+requirement for the same capacity charges that all other LSEs pay.58 
+ 
+55 November 9 Filing at 19, 30; Kelly Aff. ¶ 59. 
+56 Kelly Aff. ¶ 10. 
+57 November 9 Filing at 30-31; Proposed Tariff, Attachment DD, section 18.8. 
+58 PJM proposes that excess collateral be made available upon request by an applicable Load Serving Entity 
+only when total posted RBP Collateral is greater than the total remaining RBP payment obligations.  Under 
+that rule, an LSE that posts collateral equal to approximately 3.4 years of payments will receive no release 
+until the final years of the commitment term.  As the term runs, the collateral PJM holds will grow as a 
+share of the remaining obligation—for example, with five years remaining, collateral equal to 3.4 years of 
+payments would secure more than two-thirds of the remaining undiscounted obligation—far above the 40% 
+level PJM’s own analysis identifies as optimal.  FirstEnergy previously showed that PJM’s failure to specify 
+how quickly excess collateral must be returned fails to protect LSEs from over-collateralization.  The 
+Commission should require PJM to recalculate each LSE’s requirement at least annually so that it never 
+exceeds the applicable percentage of the remaining discounted obligation, and to release any excess 
+automatically and within a specified period.
+--- PAGE 19 ---
+19 
+3.  
+The second layer of collateral harms utilities’ ability to finance needed 
+investment. 
+Collateral is not free.  Every dollar of cash or letter-of-credit for capacity committed to 
+PJM is a dollar that an Electric Distributor or LSE cannot deploy to finance distribution and 
+transmission investment—including the very infrastructure needed to interconnect and serve the 
+new Large Loads that are driving the RBP.  Parties in Docket No. ER26-3380-000 showed that 
+financing the posting of RBP collateral “will materially raise rates,” and that the collateral 
+requirement itself may be the greatest threat to an LSE’s credit rating.59  PJM’s rejection of 
+unsecured credit rests on generalized observations about Market Participants’ use of unsecured 
+credit for Peak Market Activity and the possibility that liquidity may “evaporate” over fifteen 
+years.60  Those observations do not address the circumstances relevant to utilities whose RBP 
+obligations are backed by retail collateral and regulated cost recovery, and they do not justify 
+forcing such utilities to encumber their balance sheets for exposure that is already secured. 
+4. 
+PJM’s model ignores the exposure that remains with the utility when a Large 
+ 
+ 
+Load defaults. 
+ 
+PJM’s collateral model is also incomplete because it measures only one kind of loss: an 
+LSE default that is socialized across PJM’s membership.  It does not reflect the financial 
+consequences of imposing fifteen-year RBP obligations on regulated utilities.  If a Large Load 
+stops paying its utility but the utility keeps paying PJM, there is no LSE default and no socialized 
+wholesale loss.  Yet the utility may face years of unrecovered RBP Charges, with consequences 
+for its other retail customers or its shareholders.  That exposure is real, and it is distinct from the 
+LSE default risk that PJM’s proposal addresses. 
+ 
+59 September 29 Order at PP 188, 199. 
+60 November 9 Filing at 28-29.
+--- PAGE 20 ---
+20 
+PJM’s design can make that exposure worse.  Collateral that a Large Load posts with PJM 
+on an LSE’s behalf is held for PJM’s benefit, and PJM can draw on it only if the LSE itself defaults 
+to PJM.  A Large Load’s nonpayment to its utility is a retail or contract matter, and no filed RBP 
+provision treats it as a trigger to apply that collateral.  The utility therefore must keep paying PJM 
+and fund the shortfall itself, or default to PJM so that the collateral can be drawn.  The gap is most 
+acute for a utility that is the only LSE in its zone, where the fallback allocation returns the 
+obligation to the same utility, and for a utility serving as provider of last resort or default service, 
+which may be required to serve a Large Load whose RBP-related credit risk it did not choose to 
+take on. 
+PJM’s proposal is designed to protect PJM, not its member utilities or their customers.  The 
+Commission must evaluate whether PJM’s proposal is just and reasonable for all affected parties. 
+It should not accept a collateral design that secures PJM while leaving utilities and their retail 
+customers to absorb a Large Load’s default.  preserving PJM’s access to the security.  The 
+Commission should therefore find that PJM has not carried its burden to demonstrate that a 
+separate LSE collateral layer is just and reasonable.  It should direct PJM to eliminate that layer to 
+the extent an LSE’s allocated RBP obligations are secured through RBP Passthrough Contracts or 
+other retail credit support.  It should also direct PJM to evaluate differences in credit protection 
+and risk among LSEs, recognize partial or full retail collateral in determining each LSE’s 
+requirement, and reduce PJM-held collateral where equivalent protection is demonstrated.  At a 
+minimum, the Commission should adopt the alternative proposed by FirstEnergy herein.
+--- PAGE 21 ---
+21 
+E. 
+ If Any LSE Collateral Is Required, the Commission Should Permit Electric 
+Distributors and LSEs to Satisfy It by Demonstrating Creditworthy, 
+Collateralized Load, and  Require Separate Collateral Only Upon Impairment 
+or Insolvency of the Large Load. 
+If the Commission concludes that some form of LSE collateral requirement is necessary, it 
+should direct PJM to permit an Electric Distributor or LSE to demonstrate to PJM that its Allocated 
+RBP Credit MW are supported by Large Load subject to an executed RBP Passthrough Contract 
+and creditworthy collateral, and to treat such a demonstration as satisfying the RBP LSE credit 
+requirement for those MW.  No double collateral is needed.  PJM’s legitimate interest is in 
+assurance that RBP Charges will be paid.  A collateralized RBP Passthrough Contract with a 
+creditworthy Large Load, combined with the LSE’s own creditworthiness and regulated cost 
+recovery, provides that assurance without forcing the LSE to post a duplicative layer of cash or 
+letters of credit. 
+Separate LSE collateral should be required only if the supporting Large Load becomes 
+impaired—for example, upon a payment default, insolvency, or a lapse in the retail collateral 
+supporting its RBP Passthrough Contract—and then only after reasonable notice and an 
+opportunity to cure.  This targeted approach would tie the collateral requirement to actual credit 
+risk, rather than to a portfolio-wide assumption that every LSE presents the same risk.  It also 
+would be consistent with the Commission’s standard that credit requirements balance protection 
+against default with “adequate flexibility to manage their collateral requirements.”61  Alternatively, 
+the Commission should permit the Large Load itself to post or assign collateral for the benefit of 
+ 
+61 September 29 Order at P 205; PJM Interconnection, L.L.C., 186 FERC ¶ 61,055, at PP 27-29 (2024).
+--- PAGE 22 ---
+22 
+PJMSettlement in satisfaction of the responsible LSE’s requirement, avoiding unnecessary 
+intermediation and duplicative credit postings.62 
+F. 
+FirstEnergy Reserves Its Rights With Respect to the Tariff Provisions 
+Challenged on Rehearing. 
+The tariff records attached to the November 9 Filing restate in full provisions of 
+Attachment DD, section 18 that FirstEnergy has challenged in its pending request for rehearing of 
+the September 29 Order.  The MW-weighted average levelized cost framework and the $555/MW-
+day maximum willingness to pay permit sellers to front-load contract prices (section 18.5(e)-(f)).  
+The least-cost selection process does not account for the reliability value of firm, dispatchable 
+resources (section 18.5(f)(ii)).  The RBP shortfall charge and rescission provisions apply only until 
+a resource achieves commercial operation (section 18.6(c)-(e)).  The RBP Seller credit requirement 
+covers only three years of shortfall charges (section 18.8(a)).  And the demand response gating 
+criterion may be satisfied by an “[e]quipment procurement plan” rather than a binding commitment 
+(section 18.5(f)(i)(11)).63  PJM states that it does not discuss these provisions because the 
+Commission accepted them in the September 29 Order.64  PJM also proposes to extend the cure 
+period for deficient RBP Sell Offers beyond the close of the offer window.  Absent clarification 
+that demand response must be supported by binding commitments, that change would further relax 
+the gating criteria FirstEnergy has challenged.65 
+ 
+62 See September 29 Order at P 194 (summarizing proposal that Large Load customers be permitted to post 
+collateral for the responsible LSE). 
+63 Proposed Tariff, Attachment DD, sections 18.5(e)-(f), 18.6(c)-(e), 18.8(a); FirstEnergy Rehearing 
+Request at 6-17. 
+64 November 9 Filing at 5 n.14. 
+65 Id. at 43-45; Proposed Tariff, Attachment DD, section 18.5(f)(i).
+--- PAGE 23 ---
+23 
+FirstEnergy’s positions on these provisions are set forth in the FirstEnergy Rehearing 
+Request, which FirstEnergy incorporates by reference, and FirstEnergy will not repeat those 
+arguments in great detail here.  However, FirstEnergy expressly reserves all of its rights to 
+challenge PJM’s proposed tariff records, including through rehearing of any order in this 
+proceeding and judicial review under FPA Section 313.  Any Commission action accepting the 
+tariff records attached to the November 9 Filing should be without prejudice to, and expressly 
+subject to the outcome of, the FirstEnergy Rehearing Request and any resulting judicial review.  
+To the extent the Commission treats the tariff records attached to the November 9 Filing as 
+superseding the records accepted in the September 29 Order, FirstEnergy protests these provisions 
+for the reasons stated in the FirstEnergy Rehearing Request.   
+IV. 
+CONCLUSION 
+For the foregoing reasons, FirstEnergy respectfully requests that the Commission consider 
+these comments and protest and find that PJM has not carried its burden under FPA Section 205 
+to demonstrate that the November 9 Filing is just and reasonable.   
+ 
+ 
+ 
+Respectfully submitted, 
+ 
+/s/ Morgan E. Parke  
+/s/ Michael Kunselman 
+Morgan E. Parke 
+Michael Kunselman 
+Vice President, Associate General Counsel 
+Nicholas J. Cicale 
+FirstEnergy Service Company 
+Davis Wright Tremaine LLP 
+341 White Pond Drive 
+1301 K Street, NW 
+Akron, OH 44320 
+Suite 500 East 
+Tel: (330) 620-9585 
+Washington, DC 20005 
+mparke@firstenergycorp.com 
+Tel: (202) 973-4295 
+ 
+michaelkunselman@dwt.com 
+ 
+nicholascicale@dwt.com 
+ 
+ 
+Dated: November 30, 2026
+--- PAGE 24 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have caused the foregoing document to be served upon all the parties 
+listed on the official service list for the above-referenced proceedings, pursuant to the requirements 
+of Rule 2010 of the Commission's Rules of Practice and Procedure. 
+Dated at Washington, D.C. this 30th day of November, 2026. 
+/s/ Nicholas J. Cicale 
+Nicholas J. Cicale 
+Davis Wright Tremaine LLP 
+1301 K Street NW, Suite 500 East 
+Washington, D.C. 20005

@@ -12920,6 +12920,27 @@
   ]
  },
  {
+  "accession": "20261130-5402",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "FirstEnergy Service CompanyAmerican Transmission Systems, IncorporatedMid-Atlantic Interstate Transmission, LLC ,Trans-Allegheny Interstate Line Company ,Keystone Appalachian Transmission Company ,",
+  "description": "Comments of the FirstEnergy Transmission Companies on PJM Interconnection, L.L.C.’s 11/09/2026 tariff filing under ER27-454.",
+  "title": "Comments of the FirstEnergy Transmission Companies on PJM Interconnection, L.L.C.’s 11/09/2026 tariff filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5402",
+  "files": [
+   {
+    "label": "FirstEnergy Transmission Companies Comments_RBP Comments_11_30_26.pdf",
+    "bytes": 162258,
+    "sha256": "d405a166947e0d5013884adb8c145c3b562a8bf6d57c65ca4588bfaea89f0238",
+    "text": "sources/filings/text/20261130-5402_001.txt",
+    "pages": 6
+   }
+  ]
+ },
+ {
   "accession": "20261130-5406",
   "dockets": [
    "ER27-330-000",
@@ -12959,6 +12980,27 @@
     "sha256": "d99c800e8cdaeac7e659619c413e27e7e9c882d709757206efe40a449c0a0916",
     "text": "sources/filings/text/20261130-5408_001.txt",
     "pages": 13
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5413",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "Exelon Corporation",
+  "description": "Protest of Exelon Corporation in response to PJM Interconnection, L.L.C.’s proposed revisions to the PJM Open Access Transmission Tariff under ER27-454.",
+  "title": "Protest of Exelon Corporation in response to PJM Interconnection, L.L.C.’s proposed revisions to the PJM Open Access Transmission Tariff",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5413",
+  "files": [
+   {
+    "label": "Protest of Exelon Corporation.pdf",
+    "bytes": 295882,
+    "sha256": "8f8eb7e8671828ec1f70c783e222ba08343bdbef1033acfb4555925001c8bc10",
+    "text": "sources/filings/text/20261130-5413_001.txt",
+    "pages": 12
    }
   ]
  },
@@ -13043,6 +13085,71 @@
     "sha256": "9221e4c79e9f190ecb98f42c7dc9aa116c006389828e6e2d42c6885a6c12b0ce",
     "text": "sources/filings/text/20261130-5420_001.txt",
     "pages": 15
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5423",
+  "dockets": [
+   "EL26-108-000",
+   "ER26-3380-000",
+   "ER27-330-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "COMMONWEALTH OF VIRGINIA",
+  "description": "Comments of the Chief Energy Officer Josephus M. Allmond for the Governor of Virginia re PJM Interconnection, L.L.C.'s measures Peak Shaving Adjustments used to reduce load forecasts and Reliability Backstop Procurement under ER27-330 et al.",
+  "title": "Comments of the Chief Energy Officer Josephus M. Allmond for the Governor of Virginia re PJM Interconnection, L.L.C.'s measures Peak Shaving Adjustments…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5423",
+  "files": [
+   {
+    "label": "11.30.2026 FERC Docket No ER27-330-000 Peak Shaving Adjustments RBP Comments.pdf",
+    "bytes": 152934,
+    "sha256": "178cee89e70f51a551e3a8aa74a21cbd75f1298db0e2656d8d5702bfc6df0e03",
+    "text": "sources/filings/text/20261130-5423_001.txt",
+    "pages": 6
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5434",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "FirstEnergy Service Company",
+  "description": "Comments and Protest of FirstEnergy Service Company to PJM Interconnection, L.L.C.’s 11/09/2026 filing under ER27-454.",
+  "title": "Comments and Protest of FirstEnergy Service Company to PJM Interconnection, L.L.C.’s 11/09/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5434",
+  "files": [
+   {
+    "label": "FirstEnergy Service Company RBP Protest_ER27-454 11.30.2026.pdf",
+    "bytes": 381689,
+    "sha256": "8b2f06ebf3210ab5a6c5d610654c2b0db8bce2fe63c207105e1208ef830aab02",
+    "text": "sources/filings/text/20261130-5434_001.txt",
+    "pages": 24
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5436",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "East Kentucky Power Cooperative, Inc.",
+  "description": "Limited Protest of East Kentucky Power Cooperative, Inc. re certain elements of PJM Interconnection, L.L.C.’s 11/09/2026 tariff filing under ER27-454.",
+  "title": "Limited Protest of East Kentucky Power Cooperative, Inc. re certain elements of PJM Interconnection, L.L.C.’s 11/09/2026 tariff filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5436",
+  "files": [
+   {
+    "label": "EKPC - ER27-454 Protest of PJM Updated RBP Filing (final 2026-11-30).pdf",
+    "bytes": 1944000,
+    "sha256": "eee58ec866b2331618ce14f87768df24c96ba03b694f08664a7bf48fdf5d7541",
+    "text": "sources/filings/text/20261130-5436_001.txt",
+    "pages": 124
    }
   ]
  },
@@ -13134,6 +13241,34 @@
   ]
  },
  {
+  "accession": "20261130-5450",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "Northern Virginia Electric Cooperative, Inc.",
+  "description": "Protest of Northern Virginia Electric Cooperative, Inc. re PJM Interconnection, L.L.C.’s 11/09/2026 filing under ER27-454.",
+  "title": "Protest of Northern Virginia Electric Cooperative, Inc. re PJM Interconnection, L.L.C.’s 11/09/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5450",
+  "files": [
+   {
+    "label": "ER27-454 NOVEC Protest_Revised RBP Proposal.pdf",
+    "bytes": 220963,
+    "sha256": "916f36fc2094cc743eac0cd0ad50ff70d3ac531547af843896073115641d16bb",
+    "text": "sources/filings/text/20261130-5450_001.txt",
+    "pages": 41
+   },
+   {
+    "label": "Attachment A_Coscia_Affidavit_and_Exhibits.pdf",
+    "bytes": 322571,
+    "sha256": "f5ce7d535b8af074274b533541781a51bedbcb6133dcbe169bd13c53eb937020",
+    "text": "sources/filings/text/20261130-5450_002.txt",
+    "pages": 43
+   }
+  ]
+ },
+ {
   "accession": "20261130-5456",
   "dockets": [
    "ER27-454-000"
@@ -13151,6 +13286,94 @@
     "sha256": "d2096cf809a69c607b925bb32c2d73a8c13f882c5af4fea74851e4296bb1e8ee",
     "text": "sources/filings/text/20261130-5456_001.txt",
     "pages": 9
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5458",
+  "dockets": [
+   "ER27-330-000",
+   "ER27-330-001",
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "American Electric Power Service CorporationAES Ohio, a/k/a The Dayton Power and Light CompanyDuke Energy Ohio, Inc. and Duke Energy Kentucky, Inc. ,",
+  "description": "Limited Joint Protest of American Electric Power Service Corporation, et al. to PJM Interconnection, L.L.C.’s proposed revisions to the PJM Open Access Transmission Tariff under ER27-454 et al.",
+  "title": "Limited Joint Protest of American Electric Power Service Corporation, et al. to PJM Interconnection, L.L.C.’s proposed revisions to the PJM Open Access…",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5458",
+  "files": [
+   {
+    "label": "Joint Protest; Docket No. ER27-454 et al; 11.30.26.pdf",
+    "bytes": 144955,
+    "sha256": "2c3265826cf2a7618d340f02a8f5761593804863ad38f56a99cda326e6e8ed99",
+    "text": "sources/filings/text/20261130-5458_001.txt",
+    "pages": 26
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5463",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "Talen Energy Corporation",
+  "description": "Motion to Intervene and Request for Clarification of Talen Energy Corporation re one provision of PJM Interconnection, L.L.C.’s proposed update to the Reliability Backstop Procurement Rules under ER27-454.",
+  "title": "Motion to Intervene and Request for Clarification of Talen Energy Corporation re one provision of PJM Interconnection, L.L.C.’s proposed update to the…",
+  "kind": "rehearing request",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5463",
+  "files": [
+   {
+    "label": "Talen_Motion to Intervene and Request for Clarification_ER27-454.pdf",
+    "bytes": 222809,
+    "sha256": "cb75b16fcfbf4b80c2f8dc8e1709c428aa6fb5c6577a806fc8fed8f28b063f52",
+    "text": "sources/filings/text/20261130-5463_001.txt",
+    "pages": 9
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5464",
+  "dockets": [
+   "ER27-330-000",
+   "ER27-330-001",
+   "ER27-454-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "Voltus, Inc.",
+  "description": "Limited Protest of Voltus, Inc. to the 10/29/2026 compliance filing of PJM Interconnection, L.L.C. under ER27-454 et al.",
+  "title": "Limited Protest of Voltus, Inc. to the 10/29/2026 compliance filing of PJM Interconnection, L.L.C",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5464",
+  "files": [
+   {
+    "label": "Limited Protest of Voltus.pdf",
+    "bytes": 385538,
+    "sha256": "1465404e775ff05498b6c0ebc5d6cf75b6ac70494d2ed50810352d41098ad597",
+    "text": "sources/filings/text/20261130-5464_001.txt",
+    "pages": 29
+   }
+  ]
+ },
+ {
+  "accession": "20261201-3037",
+  "dockets": [
+   "EL26-71-000"
+  ],
+  "filed": "2026-12-01",
+  "filer": "SECRETARY OF THE COMMISSION, FERCCOMMISSIONERS AND IMMEDIATE STAFF (THE COMMISSION)",
+  "description": "Order Granting Rescission Request re California Independent System Operator Corporation et al. under EL26-71.",
+  "title": "Order Granting Rescission Request re California Independent System Operator Corporation et al",
+  "kind": "order",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261201-3037",
+  "files": [
+   {
+    "label": "EL26-71-000.docx",
+    "bytes": 56802,
+    "sha256": "15d6db47c8f97f863ff0c68cf6e29808b532a587da4181a61455fa42df5ada5c",
+    "text": "sources/filings/text/20261201-3037_001.txt",
+    "pages": null
    }
   ]
  },
@@ -13213,6 +13436,48 @@
     "bytes": 48392,
     "sha256": "4167502fef28fbca328b1c4e4496a9b53446b5499da0f42613927fa46e8ceda2",
     "text": "sources/filings/text/20261201-3092_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261201-3093",
+  "dockets": [
+   "ER27-577-000"
+  ],
+  "filed": "2026-12-01",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Notice of Extension of Time re Southwest Power Pool, Inc. under ER27-577.",
+  "title": "Notice of Extension of Time re Southwest Power Pool, Inc",
+  "kind": "notice",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261201-3093",
+  "files": [
+   {
+    "label": "ER27-577-000 EOT.docx",
+    "bytes": 48090,
+    "sha256": "0b992e11012b266b68a337fe8a13b75d52a7e0a83152d8194b84e4c774933057",
+    "text": "sources/filings/text/20261201-3093_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261201-3095",
+  "dockets": [
+   "ER27-578-000"
+  ],
+  "filed": "2026-12-01",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Notice of Extension of Time re Southwest Power Pool, Inc. under ER27-578.",
+  "title": "Notice of Extension of Time re Southwest Power Pool, Inc",
+  "kind": "notice",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261201-3095",
+  "files": [
+   {
+    "label": "ER27-578-000 EOT.docx",
+    "bytes": 51554,
+    "sha256": "3bdf3cbe932954d5549a90e3f6e71fe1f51c226d826bbb4b34fece7d83787906",
+    "text": "sources/filings/text/20261201-3095_001.txt",
     "pages": null
    }
   ]
@@ -13300,8 +13565,10 @@
    "ER27-499-000",
    "ER27-500-000",
    "ER27-501-000",
+   "ER27-512-000",
    "ER27-515-000",
    "ER27-523-000",
+   "ER27-528-000",
    "ER27-534-000"
   ],
   "filed": "2026-12-01",
@@ -13345,6 +13612,27 @@
   ]
  },
  {
+  "accession": "20261201-5321",
+  "dockets": [
+   "EL26-67-000"
+  ],
+  "filed": "2026-12-01",
+  "filer": "McGuireWoods LLP",
+  "description": "McGuireWoods LLP submits request to update the service list under ER10-1020 et al.",
+  "title": "McGuireWoods LLP submits request to update the service list",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261201-5321",
+  "files": [
+   {
+    "label": "Notice of Substitution of Counsel.pdf",
+    "bytes": 202059,
+    "sha256": "fea3e2bf26c28e673466c338eb8882fd497c345f06d0b4ac7b9ffd9be24a38c6",
+    "text": "sources/filings/text/20261201-5321_001.txt",
+    "pages": 4
+   }
+  ]
+ },
+ {
   "accession": "20261201-5323",
   "dockets": [
    "ER26-1479-002"
@@ -13362,6 +13650,34 @@
     "sha256": "3076ab1effeea398c3c2d70d285bd9c460ba024ce30a7da82bf7f277585f4b5d",
     "text": "sources/filings/text/20261201-5323_001.txt",
     "pages": 6
+   }
+  ]
+ },
+ {
+  "accession": "20261202-3080",
+  "dockets": [
+   "ER27-499-000",
+   "ER27-500-000",
+   "ER27-501-000",
+   "ER27-512-000",
+   "ER27-515-000",
+   "ER27-523-000",
+   "ER27-528-000",
+   "ER27-534-000"
+  ],
+  "filed": "2026-12-02",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Notice Shortening Answer Period re Citizens Sunrise Transmission LLC et al. under ER27-499 et al.",
+  "title": "Notice Shortening Answer Period re Citizens Sunrise Transmission LLC et al",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261202-3080",
+  "files": [
+   {
+    "label": "ER27-499-000 Shorten Answer Period.docx",
+    "bytes": 45968,
+    "sha256": "1f311076e33bdde19077cb3776250196bb3870dba1ee57e042751f5c9093b094",
+    "text": "sources/filings/text/20261202-3080_001.txt",
+    "pages": null
    }
   ]
  },
@@ -13423,6 +13739,62 @@
   ]
  },
  {
+  "accession": "20261202-5035",
+  "dockets": [
+   "ER27-577-000"
+  ],
+  "filed": "2026-12-02",
+  "filer": "PERSISTENCE ANALYTICS GROUP LLC",
+  "description": "Comments of Persistence Analytics Group LLC on Southwest Power Pool, Inc.’s 11/19/2026 tariff proposal to establish a Load Safe Harbor Limit for delivery point costs under ER27-577.",
+  "title": "Comments of Persistence Analytics Group LLC on Southwest Power Pool, Inc.’s 11/19/2026 tariff proposal to establish a Load Safe Harbor Limit for delivery…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261202-5035",
+  "files": [
+   {
+    "label": "PAG_ER27-577-000_Cover_Letter.pdf",
+    "bytes": 27602,
+    "sha256": "bce57c262c944881504455229a57abe78745dcd715935ea456ff75402c838aae",
+    "text": "sources/filings/text/20261202-5035_001.txt",
+    "pages": 1
+   },
+   {
+    "label": "PAG_ER27-577-000_Comments.pdf",
+    "bytes": 32031,
+    "sha256": "591a1460486171c25489d5535cb0ac819f1d492d84146ce7bbd9bd16c6f38fc3",
+    "text": "sources/filings/text/20261202-5035_002.txt",
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261202-5036",
+  "dockets": [
+   "EL26-68-000"
+  ],
+  "filed": "2026-12-02",
+  "filer": "PERSISTENCE ANALYTICS GROUP LLC",
+  "description": "Motion to Intervene Out-of-Time of Persistence Analytics Group LLC under EL26-68.",
+  "title": "Motion to Intervene Out-of-Time of Persistence Analytics Group LLC",
+  "kind": "motion",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261202-5036",
+  "files": [
+   {
+    "label": "PAG_EL26-68-000_Cover_Letter.pdf",
+    "bytes": 27574,
+    "sha256": "3a92a9836273f791d6156144c278f1ca17beeb3d9556dc0275d8da798fef64f7",
+    "text": "sources/filings/text/20261202-5036_001.txt",
+    "pages": 1
+   },
+   {
+    "label": "PAG_EL26-68-000_Motion_to_Intervene_Out_of_Time.pdf",
+    "bytes": 29742,
+    "sha256": "e58c111d51bbcfbc3163fad5084c11016d159e9d867c9200a21091a93e9d662c",
+    "text": "sources/filings/text/20261202-5036_002.txt",
+    "pages": 2
+   }
+  ]
+ },
+ {
   "accession": "20261202-5199",
   "dockets": [
    "EL26-108-000"
@@ -13440,6 +13812,27 @@
     "sha256": "3f5f685f9d88558c1bd5cc9ed13c2c356fc70c9ac41a372b54b41b650d45ece3",
     "text": "sources/filings/text/20261202-5199_001.txt",
     "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261202-5209",
+  "dockets": [
+   "ER27-529-000"
+  ],
+  "filed": "2026-12-02",
+  "filer": "New York Independent System Operator, Inc.",
+  "description": "Motion of New York Independent System Operator, Inc. for Extension of Time until 12/18/2026 to Submit Comments under ER27-529.",
+  "title": "Motion of New York Independent System Operator, Inc. for Extension of Time until 12/18/2026 to Submit Comments",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261202-5209",
+  "files": [
+   {
+    "label": "20261202_NYISORequestForExtension_ER27-529.pdf",
+    "bytes": 189051,
+    "sha256": "1bb2c1c107c167a250a869476008720963edf562ce767deb81d8c4cbe57df42f",
+    "text": "sources/filings/text/20261202-5209_001.txt",
+    "pages": 5
    }
   ]
  }

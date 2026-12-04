@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-03",
   "since": "2026-06-18",
   "scope": "All rows in the six show-cause dockets and their -001 subdockets; selected related tariff dockets, and from Nov 15 the related PJM, MISO and ISO-NE dockets listed below. One accession can appear on several sheets. Administrative notices, service changes, withdrawals and intervention-only rows are not counted as policy submissions. Related-docket comments without a local body are identified for follow-up. A captured document is not an endorsement of its contents.",
   "dockets": [
@@ -157,8 +157,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=EL26-71&sub_docket=000",
       "scope": "show cause",
       "status": "all rows reconciled",
-      "totalRows": 122,
-      "rowsRead": 122,
+      "totalRows": 124,
+      "rowsRead": 124,
       "classificationCounts": {
         "launch day": 2,
         "documentless": 81,
@@ -585,8 +585,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=EL25-49&sub_docket=002",
       "scope": "related",
       "status": "sheet listed in full; rows not individually reviewed",
-      "totalRows": 34,
-      "rowsRead": 34,
+      "totalRows": 35,
+      "rowsRead": 35,
       "classificationCounts": {
         "for review": 31,
         "procedural notice": 3
@@ -701,8 +701,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-330&sub_docket=001",
       "scope": "related",
       "status": "sheet listed in full; rows not individually reviewed",
-      "totalRows": 24,
-      "rowsRead": 24,
+      "totalRows": 26,
+      "rowsRead": 26,
       "classificationCounts": {
         "for review": 2,
         "documentless": 16,
@@ -795,8 +795,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-522&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 21,
-      "rowsRead": 21,
+      "totalRows": 31,
+      "rowsRead": 31,
       "classificationCounts": {
         "for review": 1,
         "documentless": 1
@@ -1022,8 +1022,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-512&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 7,
-      "rowsRead": 7,
+      "totalRows": 11,
+      "rowsRead": 11,
       "classificationCounts": {
         "for review": 2
       },
@@ -1111,8 +1111,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-528&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 6,
-      "rowsRead": 6,
+      "totalRows": 10,
+      "rowsRead": 10,
       "classificationCounts": {
         "for review": 1,
         "documentless": 1
@@ -1196,8 +1196,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-535&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 6,
-      "rowsRead": 6,
+      "totalRows": 8,
+      "rowsRead": 8,
       "classificationCounts": {
         "for review": 1
       },
@@ -5214,6 +5214,7 @@
     "Nov 17 originals: the transmittal letters of PJM (20261116-5340, -5309), MISO (-5323, -5326), CAISO (-5179) and NYISO (-5282) were downloaded from eLibrary and committed; their tariff sheets, testimony and attachments were downloaded but not committed. The California, New York and Citizens transmission-owner filings, CAISO’s ER27-532 resubmission, PJM’s withdrawal motion and NERC’s petition are known from eLibrary descriptions only. None of these new dockets’ sheets has been listed in full, FERC’s combined notice #1 for Nov 16 (20261116-3055) was read: comments on ER27-506, ER27-517, ER27-518, ER27-520 and the California owners’ dockets through ER27-515 are due Dec 7. The later notice covering PJM’s and MISO’s filings was not read.",
     "Nov 28 sweep of all 65 baseline sheets, rows filed Nov 15 to Nov 28: 124 new accessions, 100 of them interventions with no document. The 21 with a document about large loads were captured and added to the record tier; three service-list requests were not. Per-docket classification counts were not recomputed for the new rows. No applicant search was run this sweep, so a filing in a docket outside the baseline would not have been seen. SPP's Nov 20 response in EL26-68-000, which a Nov 24 motion cites as served on the parties, was not on the public sheet on Nov 28.",
     "Nov 30 sweep of all 70 baseline sheets, rows filed Nov 24 to Nov 30: 126 accessions in the window, 108 new, 93 of them interventions with no document. Fourteen documents were downloaded and read; Cheyenne Light's ER27-634 filing (20261124-5257) is privileged in full (sources/filings/not-public.json).",
-    "Dec 3 sweep: 59 of 70 sheets read; eleven timed out or returned HTTP 503 through four attempts"
+    "Dec 3 sweep: 59 of 70 sheets read; eleven timed out or returned HTTP 503 through four attempts",
+    "Dec 3 sweep, all 70 sheets (11 re-read after the eLibrary outage)"
   ]
 }

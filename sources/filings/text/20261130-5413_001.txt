@@ -1,0 +1,363 @@
+--- PAGE 1 ---
+1 
+ 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+ 
+ 
+PJM Interconnection, L.L.C.  
+ 
+ 
+) 
+) 
+) 
+ 
+ 
+Docket No. ER27-454-000 
+ 
+PROTEST OF EXELON CORPORATION  
+ 
+Pursuant to Rule 211 of the Rules of Practice and Procedure of the Federal Energy 
+Regulatory Commission (“FERC” or “Commission”),1 Exelon Corporation and its affiliates2 
+(collectively, “Exelon”) respectfully submit the following protest in response to PJM 
+Interconnection, L.L.C.’s (“PJM”) proposed revisions to the PJM Open Access Transmission 
+Tariff (“Tariff”) that update the Reliability Backstop Procurement (“RBP”) rules to address issues 
+identified in the Commission’s September 29, 2026 order issued in Docket Nos. ER26-3380-000 
+and EL26-108-000.3  
+On November 9, 2026, PJM submitted to the Commission a revised proposal to implement 
+modifications to the originally filed RBP framework to address issues identified in the September 
+29 Order, including rules to require Load Serving Entities (“LSEs”) responsible for RBP Charges4 
+to post an appropriate level of collateral.5 As discussed below, while Exelon supports timely 
+ 
+1 18 C.F.R. §§ 385.211 (2026). 
+2 Atlantic City Electric Company, Baltimore Gas and Electric Company, Commonwealth Edison Company, 
+Commonwealth Edison Company of Indiana, Inc., Delmarva Power and Light Company, PECO Energy Company, 
+and Potomac Electric Power Company. 
+3 PJM Interconnection, L.L.C., 196 FERC ¶ 61,245 (2026) (“September 29 Order”). 
+4 Capitalized terms not otherwise defined herein shall have the meaning set forth in the Tariff.  
+5 PJM Interconnection, L.L.C., Proposed Amendments to the Reliability Backstop Procurement, Request for Waiver 
+of Tariff Attachment DD, Sections 16.2 and 16.3, Docket No. ER27-454-000 (filed Nov. 9, 2026) (“November 9 
+Filing”). PJM originally filed is revised proposal on October 29, 2026 in Docket No. ER27-330-000. PJM 
+Interconnection, L.L.C., Proposed Amendments to the Reliability Backstop Procurement, Docket No. ER27-330-000
+--- PAGE 2 ---
+2 
+ 
+approval and implementation of PJM’s RBP construct generally, Exelon requests the Commission 
+require PJM to, on compliance, clarify or modify the proposal to ensure the justness and 
+reasonableness of the RBP collateral requirement in two ways:  
+1. to protect existing customers and make provision of collateral efficient across 
+jurisdictions, require PJM to clarify that EDC and or LSEs can call on collateral posted 
+to PJM by customers to buy down the total RBP obligation in the Zone in the event of 
+a customer’s failure to satisfy its RBP obligation, e.g., by abandoning its project, so 
+long as sufficient total collateral is maintained with PJM; and   
+ 
+2. require PJM to appropriately address variations in credit quality in RBP collateral 
+requirements by adjusting collateral requirements based on credit rating. 
+ 
+Requiring these changes should not delay approval of the RBP construct—they can be 
+made by PJM on compliance and would not need to be implemented until the first collateral is 
+required. Therefore, Exelon respectfully requests the Commission require PJM to make such 
+clarifications or modifications in a compliance filing, which will also enable RBP to move forward 
+expeditiously.  
+I. 
+COMMENTS 
+A. 
+Exelon Generally Supports PJM’s RBP Construct  
+Exelon appreciates PJM’s actions to address emergent resource adequacy issues in PJM.  
+Never has electricity been more important to the US economy, national security, and the nation as 
+ 
+(filed Oct. 29, 2026) (“October 29 Filing”). On November 12, 2026, PJM filed a motion to withdraw the October 29 
+Filing, stating: 
+ 
+[t]o correct PJM’s clerical error and facilitate the Commission’s review of PJM’s proposed updates 
+to the RBP rules, PJM re-submitted in Docket No. ER27-454-000 the same eTariff records proposed 
+in the October 29 Filing. . . . To be clear, the re-submittal was driven by the sole purpose of making 
+the ministerial revision to the metadata. Such refiling to correct the metadata does not in any way 
+affect the substance of the October 29 Filing. Accordingly, this docket is no longer necessary, as the 
+same Tariff revisions have been properly filed in Docket No. ER27-454-000.   
+ 
+PJM Interconnection, L.L.C., Motion to Withdraw Filing and Terminate Proceeding in Deference to New 
+Docket No. ER27-454-000, Docket No. ER27-330-000, at 2 (filed Nov. 12, 2026) (citations omitted).  
+Exelon, therefore, files this Protest in the instant docket.
+--- PAGE 3 ---
+3 
+ 
+it seeks to capitalize on strategic growth opportunities related to data center and artificial 
+intelligence demands, expanded manufacturing capacity, and electrification of end-use energy 
+applications that are increasingly becoming the practice and expectation of Exelon’s customers. 
+At the same time, as the Commission has recognized, recent years have seen generator retirements 
+and a changing resource mix, paired with growing load and insufficient pace of new generation 
+development. These factors have led to an elevated risk of electricity supply shortfalls, 
+undermining the very growth the US seeks to foster. Forecasted resource adequacy concerns are 
+especially acute in PJM, the region where Exelon’s utility operating companies provide electric 
+service to over 10 million customers across five states and the District of Columbia, and where the 
+last two Base Residual Auctions—for 2027/28 and 2028/29—each cleared more than 6 GW short 
+of the Reliability Requirement. It is imperative PJM aggressively take measures to address this 
+shortfall and shore up resource adequacy, including through the proposed RBP, to ensure 
+customers in the region have access to reliable and affordable electric service.  
+But addressing regional resource adequacy will require action beyond PJM’s proposed 
+RBP, and in large part beyond any regional power market improvements that could flow from such 
+changes. Rather, state and federal actions are likely required to address generation planning, siting, 
+permitting, supply chain, and financing challenges. These comments do not offer prescriptions to 
+address the need for increased entry of new supply; rather, Exelon notes that while the RBP 
+structure is an important piece of the near-term remedy to the region’s resource adequacy issues, 
+it should not be viewed as a complete solution to the threats to reliability and affordability in the 
+footprint that will need to be addressed separately, by a different set of stakeholders, and using 
+different tools.
+--- PAGE 4 ---
+4 
+ 
+B. 
+Exelon Opposes PJM’s Failure to Explicitly Permit EDCs/Regulated Default 
+Service LSEs to Call on Large Load Customer RBP Collateral When the 
+Customer Fails to Satisfy its RBP Obligation 
+While PJM’s collateral proposal is properly aimed at addressing the credit risk faced by 
+members in the case of a default by an LSE, its limitations make it unjust and unreasonable because 
+it fails to explicitly allow for efficiently addressing credit risk in the case of a large load customer 
+failing to satisfy its RBP obligation. Specifically, in that case, the Commission should require PJM 
+to allow EDCs or regulated default service provider LSEs to call on collateral that they, under state 
+authority, require customers to post with PJM to both meet PJM’s LSE collateral requirements and 
+protect existing customers.                                                                                                                                  
+PJM’s collateral construct currently contemplates PJM calling on collateral when an LSE 
+defaults. Considering the credit quality of most LSEs serving customers in PJM, the likelihood of 
+LSE default is somewhat low. It is more likely that a large load customer may fail to satisfy its 
+RBP obligation at some point during the term of the RBP, which would not trigger PJM’s right to 
+draw on the posted collateral. For example, a financially strong, investment-grade regulated 
+electric utility serving large-load customers under state provider-of-last-resort obligations is highly 
+likely to continue performing its obligations to PJM notwithstanding a large load customer failing 
+to satisfy its RBP obligation because the regulated utility acting as the LSE remains financially 
+capable of performing. PJM would then have no basis to draw on the posted collateral. In this 
+circumstance, the collateral structure fails to align the draw trigger with the event giving rise to 
+the underlying credit risk, a customer failing to satisfy its RBP obligation. To address this issue, 
+the EDC or regulated default service LSE under state authority could require a customer to post 
+collateral directly with PJM to satisfy the LSE collateral obligation that is drawable either upon 
+LSE default or upon proof of a large load customer failed to satisfy its RBP obligation. This
+--- PAGE 5 ---
+5 
+ 
+satisfies, respectively, PJM’s need for protection against LSE default and the need to protect other 
+customers within the Zone from an individual customer’s failure to satisfy its RBP obligation.6  
+PJM’s proposed structure fails to fully account for these protections. While the 
+Commission and PJM, as a result of federal jurisdictional limitations, is not permitted to require 
+end-use customers to post collateral, the Commission should require PJM to allow EDCs, LSEs, 
+and states to require such collateral be posted by the customer. That same collateral should be 
+available to be called upon in the event a customer fails to satisfy its RBP obligation, to insulate 
+other customers in the Zone from that customer’s costs. To facilitate this result, PJM could also 
+include a requirement that additional collateral be posted by LSEs (or their large load customers) 
+to cover the remaining RBP MW obligation after calling on the collateral of a customer that failed 
+to satisfy its RBP obligation, so that PJM’s total collateral requirements are always fulfilled, while 
+also protecting existing customers. If this is not provided by PJM, states will have no recourse but 
+to require customers to provide double the collateral necessary, on one hand to meet PJM’s LSE 
+requirement, and on the other to protect other end use customers, all from the same event of a 
+customer’s failure to satisfy its RBP obligation. This would be wholly inefficient and, as described 
+above, is easily solvable by arranging for PJM to permit states and LSEs to require, and then call 
+on a customer’s collateral posted with PJM, with that collateral used by PJM to offset the EDC 
+zonal RBP obligation.  
+ 
+6 This can be accomplished either by allowing the LSE to ask PJM to call on the collateral after providing proof of 
+customer default or, alternately, by allowing the collateral posted to name both PJM, the applicable LSE, and the 
+applicable EDC as beneficiaries. PJM would retain its existing draw rights, while the LSE/EDC could draw upon 
+defined customer default events, with the proceeds directed to PJM and applied as cash collateral supporting the LSE’s 
+remaining RBP obligation. This structure would not diminish PJM’s credit protection; rather, it would ensure that 
+customer-funded security is available after a customer default occurs.
+--- PAGE 6 ---
+6 
+ 
+C. 
+Exelon Opposes PJM’s Collateral Requirements Proposal, which Fails to 
+Differentiate Based on Entities’ Financial Profiles and Risk Characteristics 
+In its November 9 Filing, PJM proposed changes to the manner in which it intends to 
+calculate collateral requirements from LSEs in connection with RBP. Specifically, the 
+Commission found PJM did not adequately support the level of RBP Charges that PJM asserted 
+needed to be collateralized “with any quantitative measures, including an expected probability of 
+default, a loss-given-default assumption, a historical LSE default experience, a liquidation or 
+replacement period, and any other quantitative measure.”7 In response, PJM proposes to “establish, 
+using objective data, a revised uniform credit rate, based on quantitative analyses, for LSEs 
+allocated responsibility for RBP Charges to post collateral.”8 Specifically, PJM proposes to apply 
+an average credit rating approach to establishing RBP collateral requirements. This approach fails 
+to appropriately distinguish among LSEs with materially different financial profiles and risk 
+characteristics. This proposed approach is unjust and unreasonable because it shifts collateral costs 
+and credit risk from lower rated LSEs to strong, investment-grade LSEs and their customers, 
+requiring them to bear costs that are not commensurate with their own default risk. Accordingly, 
+PJM’s approach to establishing collateral obligations should be modified to risk-adjust the RBP 
+collateral requirement based on individual credit ratings. This approach is explained in more detail 
+below.  
+To make PJM’s collateral proposal just and reasonable, the Commission should require 
+PJM to risk-adjust the RBP collateral requirement recognizing the individual creditworthiness of 
+each LSE, with the amount of collateral determined based on objective, independent, and 
+quantitative measures of each LSE’s financial strength, including external credit ratings and 
+ 
+7 September 29 Order at P 205.  
+8 November 9 Filing, at 17 (citing proposed Tariff, Attachment DD, section 18.8(b)(i)(B)).
+--- PAGE 7 ---
+7 
+ 
+tangible net worth as described below. A risk-based RBP credit framework, in which financially 
+stronger LSEs are required to post less collateral, while those presenting greater risk are subject to 
+correspondingly higher collateral requirements, is the just and reasonable approach. Such an 
+approach would maintain PJM’s protection against RBP payment default while avoiding the unjust 
+result of treating highly rated, well-capitalized LSEs as presenting the same default risk as weaker 
+or below investment-grade entities.   
+FERC has already recognized the fundamental principle that not every market participant 
+presents the same level of credit risk through its existing Unsecured Credit Allowance (“UCA”) 
+framework applicable to Peak Market Activity (“PMA”).9 Under that framework, qualifying 
+market participants may satisfy a portion of their credit requirements through unsecured credit 
+rather than through cash, letters of credit, or surety bonds. Although PMA and RBP address 
+different forms of exposure, the central principal remains the same: collateral obligations should 
+reflect the financial strength and default risk of the individual entity responsible for the obligation.  
+PJM’s proposed average rating approach seeks to treat parties that present fundamentally 
+different credit risks as if they were the same. This distinction is particularly important where the 
+LSE is the regulated default service provider in a Zone, serving customers pursuant to a state-
+established provider-of-last-resort obligation. Unlike an unregulated competitive supplier that may 
+exit a market or otherwise cease serving load, a regulated default service provider has continuing 
+service obligations and operates within a regulatory framework that provides mechanisms through 
+which prudently incurred supply and reliability costs may be recovered from customers. These 
+characteristics materially reduce the risks that PJM’s RBP collateral requirement is intended to 
+address. A financially strong regulated default service provider with continuing service 
+ 
+9 See PJM Interconnection, L.L.C., 171 FERC ¶ 61,173 at P 39 (May 29, 2020).
+--- PAGE 8 ---
+8 
+ 
+obligations, substantial assets, and established regulatory cost-recovery mechanisms presents a 
+fundamentally different credit profile than a market participant that lacks such obligations or 
+financial support. The likelihood that such an LSE would abandon or fail to satisfy its RBP 
+obligations is substantially lower than the risk presented by a weaker counterparty. Requiring these 
+entities to fully collateralize long-term RBP obligations without meaningful recognition of their 
+financial strength renders them susceptible to significant liquidity, cash, and letter-of-credit costs 
+that are disproportionate to the risk being protected, and those costs would ultimately be borne by 
+customers. 
+PJM proposes to use a BBB credit rating as the benchmark for assessing default risk across 
+the entire portfolio of LSEs currently operating within PJM. PJM states that “[a] portfolio-level 
+approach is appropriate because potential losses resulting from LSE payment defaults may be 
+shared among non-defaulting LSEs, and the LSEs responsible for RBP payment obligations, as 
+well as their credit quality, may change over the RBP commitment term, which can extend for up 
+to 15 years.”10 The potential socialization of losses does not justify ignoring material differences 
+in LSE creditworthiness and requiring strong investment-grade LSEs to subsidize the default risk 
+of weaker participants. Changes in credit quality over the 15-year commitment period are better 
+addressed through ongoing credit monitoring and corresponding adjustments to collateral 
+requirements. As discussed above, when the LSE is a regulated electric utility with a state-law 
+obligation to serve customers, its risk of default is materially lower. 
+Exelon generally supports PJM’s use of a quantitative methodology to establish the RBP 
+collateral requirement. However, PJM’s uniform application of a portfolio-average credit rating 
+fails to recognize differences in individual LSE creditworthiness. The Commission should require 
+ 
+10 November 9 Filing, Affidavit of Gwen Kelly ¶ 28.
+--- PAGE 9 ---
+9 
+ 
+PJM to recognize differences in individual LSE creditworthiness and default risk when 
+determining the appropriate level of collateral for each LSE. Applying PJM’s own probability-of-
+default data assumptions by credit rating to its existing credit methodology in its November 9 
+Filing results in risk-based collateral percentages that more accurately reflect each LSE’s 
+creditworthiness and should be applied to the net present value of its total RBP payment obligation. 
+Using these same assumptions, Table 1 below identifies the collateral percentage for each 
+probability of default that would minimize the combined cost of posting collateral and expected 
+socialized default losses.  
+Table 1 
+Credit Rating 
+Probability of 
+Default11 
+Percentage Factor  
+A or Above 
+1.67% 
+0% 
+BBB 
+4.05% 
+40% 
+BB 
+13.98% 
+80% 
+B 
+26.08% 
+90% 
+CCC and Below 
+55.92% 
+95% 
+ 
+However, rather than calculating a separate collateral percentage for each credit rating, 
+Exelon recommends a simplified framework that stratifies LSEs into three credit-risk categories: 
+(1) A- or above, (2) BBB- through BBB+, and (3) below BBB- or unrated. The Adjusted 
+Percentage Factor column in Table 2 below shows this breakout. To address PJM’s concern 
+regarding potential changes in LSE creditworthiness over the 15-year RBP term, the Tariff could 
+incorporate a credit-rating downgrade provision. Upon a downgrade that places an LSE in a higher 
+ 
+11 PJM used historical default information published by S&P Global in its Default, Transition, and Recovery: 2025 
+Annual U.S. Corporate Default and Rating Transition Study, particularly Table 11 (Average 10-Year Corporate 
+Transition Rate (1981 2025)(%)), to inform that assumption.
+--- PAGE 10 ---
+10 
+ 
+collateral category, the LSE would be required to post additional collateral based on the applicable 
+Adjusted Percentage Factor. 
+Table 2 
+Credit Rating 
+Adjusted Percentage Factor 
+A- or Above 
+10% 
+BBB- to BBB+ 
+40% 
+Below Investment Grade and 
+Non-Rated 
+80% 
+ 
+For these reasons, the Commission should require PJM to modify its proposed RBP 
+collateral methodology to differentiate collateral requirements to reflect the individual 
+creditworthiness of each LSE. Such an approach would appropriately balance PJM’s legitimate 
+risk-management objectives with the need to avoid imposing unjust collateral requirements that 
+impose unreasonable costs on LSEs and their customers relative to the actual risk presented, 
+particularly regulated default service providers operating under ongoing service obligations and 
+established cost-recovery mechanisms.
+--- PAGE 11 ---
+11 
+ 
+II. 
+CONCLUSION 
+Exelon respectfully submits this protest for consideration by the Commission and requests 
+that the Commission, without delaying the RBP auction, require PJM to clarify that the EDC and/or 
+LSE may call on collateral posted to PJM by customers to buy down the total RBP obligation in 
+the Zone in the event of a customer default on its RBP obligation to an LSE, so long as sufficient 
+total collateral is maintained with PJM. The Commission should also require PJM to appropriately 
+address variations in credit rating in collateral requirements based on credit quality by adjusting 
+collateral requirements based on credit rating.  
+ 
+Respectfully submitted, 
+ 
+ 
+ 
+ 
+  
+/s/ Monica Ghattas 
+Monica Ghattas 
+Director, RTO Relations  
+Exelon Corporation  
+701 Ninth St. N.W.  
+Washington, DC 20001  
+202-738-7102 
+monica.ghattas@exeloncorp.com  
+ 
+ 
+/s/ Alejandro Bautista 
+Alejandro Bautista  
+Associate General Counsel  
+Exelon Corporation  
+2301 Market Street 
+Philadelphia, PA 19101 
+267-533-0120 
+alejandro.bautista@exeloncorp.com 
+ 
+ 
+On behalf of Exelon Corporation
+--- PAGE 12 ---
+CERTIFICATE OF SERVICE 
+ 
+I hereby certify that I have this day served the foregoing document upon each person 
+designated on the official service list compiled by the Secretary in this proceeding. 
+Dated at Chicago, IL this 30th day of November, 2026. 
+ 
+ 
+/s/ Geneva Kennedy  
+Geneva Kennedy  
+Exelon Corporation
