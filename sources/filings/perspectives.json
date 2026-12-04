@@ -2894,7 +2894,6 @@
     "text": "Persistence Analytics asks FERC to consider whether SPP’s HILL revisions document enough: the comparison of alternatives to conventional upgrades, which operating obligations add cost, and the difference between a published upgrade estimate and what a customer actually owes. It asks for reassessment when a project materially changes, and takes no position on individual projects or the EL26-68 rate issues.",
     "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261202-5032",
     "locator": "Attachment pp. 1–3",
-    "stance": "supports with changes",
     "quote": "A published project cost is not necessarily an enforceable customer obligation.",
     "target": "SPP’s HILL filing",
     "quote_slug": "rec-20261202-5032-2",
@@ -3032,17 +3031,17 @@
       "rec-20261130-5420"
     ],
     "theme": "Allocation data",
-    "title": "Joint Consumer Advocates back PJM’s forecast change if FERC keeps the RBP",
+    "title": "Joint Consumer Advocates still ask FERC to reject the RBP",
     "speaker": "Joint Consumer Advocates",
     "kind": "state",
     "relation": "direct",
-    "text": "The six consumer advocates still say the RBP is unlawful and should be rejected, citing market power, a high average price and 15-year terms. They call PJM’s switch to updated large-load forecasts and distributor reports an improvement that FERC should adopt if it does not reject the RBP.",
+    "text": "The six consumer advocates say the revised RBP remains unlawful and should be rejected, citing market power, a high average price and 15-year terms. If FERC keeps it, they call PJM’s switch to updated large-load forecasts and distributor reports an improvement FERC should adopt.",
     "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5420",
     "locator": "PDF pp. 2–4, 14",
-    "stance": "opposes in part",
-    "quote": "should the Commission not reject RBP, it should accept PJM’s proposal to use the most updated large load forecasts to inform the Initial RBP Target",
+    "stance": "asks FERC to reject",
+    "quote": "we continue to assert that they are unjust and unreasonable, and justify RBP’s rejection",
     "target": "PJM’s revised RBP proposal",
-    "quote_page": 14
+    "quote_page": 2
   },
   {
     "slugs": [
@@ -3076,7 +3075,7 @@
     "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5434",
     "locator": "PDF pp. 1–3, 23",
     "stance": "opposes in part",
-    "quote": "There is no more time to send PJM back to the drawing board for a third try.",
+    "quote": "FirstEnergy asks the Commission to direct the following changes to PJM’s RBP proposal",
     "target": "PJM’s revised RBP proposal",
     "quote_page": 2
   },
@@ -3255,7 +3254,6 @@
     "text": "Persistence Analytics takes no position on the size of SPP’s $500,000 per MW and $25 million limits. It asks FERC to check whether the filing shows which upgrade costs qualify and how they divide between Base Plan funding and the requesting customer, and to have SPP clarify when financial security is due, reduced and drawn.",
     "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261202-5035",
     "locator": "Attachment pp. 1–3",
-    "stance": "supports with changes",
     "quote": "A cost threshold is not, by itself, a determination of the facilities required or the amount ultimately payable.",
     "target": "SPP’s Load Safe Harbor Limit filing",
     "quote_slug": "rec-20261202-5035-2",

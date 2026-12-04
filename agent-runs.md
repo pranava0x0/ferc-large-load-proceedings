@@ -818,3 +818,13 @@ PJM's PDFs, the Dec 1 comment-date rulings on the board (with two new tested out
 search (standard and extended) found the two PJM letters; its summary of the Board reply was wrong and the PDF was
 used instead.
 
+Second pass the same day (eLibrary back up), then review before merge:
+
+| Agent | Model | Task | Tokens | Tool uses | Outcome |
+|---|---|---|---|---|---|
+| general-purpose | Claude Sonnet 5.5 | Draft positions for 19 Nov 30 backstop filings from `position-packet` output | 156,764 | 21 | 19 drafts, quotes self-checked; two corrected on review (5420's stance framing and quote, 5439's speaker) |
+| general-purpose | Claude Sonnet 5.5 | Review the branch as a regulatory expert, a summary curator and a code reviewer | 180,562 | 49 | Eight findings, no critical; all eight fixed (unstyled `.cd-set` chip, Holleron summary drawn from the attachment, 5420 stance, Persistence stances, stale Dec 4 text, a looser denial test, the intervention regex, a rhetorical quote) |
+
+Main loop (Claude Opus 5.5): re-sweep, ingest, board and timeline edits, the Persistence Analytics position and
+summary, UX check of the comment-date board at desktop and 375 px.
+

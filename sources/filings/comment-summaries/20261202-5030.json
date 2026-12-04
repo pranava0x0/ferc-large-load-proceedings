@@ -3,44 +3,62 @@
   "filer": "Bonnie and Dwayne Holleron",
   "org_type": "individual",
   "target": "PJM's and the PJM Transmission Owners' large-load filings (ER27-520, ER27-531)",
-  "overall_summary": "Two Champaign County, Ohio residents file their correspondence with PJM asking who will pay for five proposed 765 kV transmission projects in Ohio and why Ohio is seeking to assign one data center campus's transmission costs to its developer while those projects are allocated regionally.",
+  "overall_summary": "Two Champaign County, Ohio residents ask FERC to reassess transmission projects PJM approved before the large-load safeguards now proposed, using current demand forecasts and verified large-load commitments, and to cancel any project that current evidence cannot justify. They point to five Grid Growth Ventures projects that PJM told them will be allocated regionally, and attach that correspondence.",
   "quotes": [
     {
       "id": 1,
-      "text": "Who will ultimately pay for Grid Growth Ventures’ five proposed transmission projects?",
-      "concern": "Asks who pays for the Ohio 765 kV projects.",
+      "text": "Whether previously approved but unconstructed transmission projects should be reassessed using updated electricity demand forecasts and verified large-load commitments.",
+      "concern": "Approved projects should be restudied with current forecasts.",
       "bins": [
-        "pr:cost"
+        "pr:study"
       ],
-      "page": 3
+      "page": 1
     },
     {
       "id": 2,
-      "text": "What explains the different cost-allocation treatment between the Portsmouth proposal and Grid Growth’s projects?",
-      "concern": "Asks why one data center campus's costs go to its developer while other projects are spread regionally.",
+      "text": "Whether existing electricity customers are adequately protected from costs associated with anticipated data center demand that is reduced, delayed or never materializes.",
+      "concern": "Existing customers may pay for data center load that never arrives.",
       "bins": [
         "pr:cost"
       ],
-      "page": 3
+      "page": 1
     },
     {
       "id": 3,
-      "text": "Ohio residents deserve to know who benefits from these projects and who will be responsible for paying for them.",
-      "concern": "Residents should know who benefits and who pays.",
+      "text": "Whether binding financial commitments should be required from large-load developers before affected transmission projects proceed.",
+      "concern": "Developers should commit money before projects go ahead.",
       "bins": [
         "pr:cost"
       ],
-      "page": 3
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "We respectfully request that the Commission require reassessment of these projects and cancellation of any project that cannot be justified by current, verified evidence.",
+      "concern": "Projects that current evidence does not justify should be cancelled.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 1
     }
   ],
   "bins": [
     {
-      "key": "pr:cost",
-      "name": "Residents want to know who pays",
-      "stance": "neutral",
-      "description": "Asks who will pay for five proposed Ohio transmission projects, what share falls on Ohio customers, and why a data center campus's costs are assigned to its developer while these projects are allocated regionally.",
+      "key": "pr:study",
+      "name": "Reassess projects approved before the safeguards",
+      "stance": "mixed",
+      "description": "Asks that transmission projects approved before the proposed large-load rules be restudied with current forecasts and verified commitments, and cancelled if no longer justified.",
       "quote_ids": [
         1,
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Protect existing customers from unrealized load",
+      "stance": "mixed",
+      "description": "Asks whether existing customers are protected if data center demand is delayed or never arrives, and whether developers should make binding financial commitments first.",
+      "quote_ids": [
         2,
         3
       ]
@@ -52,14 +70,15 @@
     "method": "main session, body text only",
     "verified": false
   },
-  "slug": "rec-20261202-5030-2",
+  "slug": "rec-20261202-5030",
   "proceeding": "pjm-tos-large-load",
   "docket": "ER27-520-000",
   "filed": "2026-12-02",
-  "source_text": "sources/filings/text/20261202-5030_002.txt",
+  "source_text": "sources/filings/text/20261202-5030_001.txt",
   "lenses": {
     "pr": [
-      "cost"
+      "cost",
+      "study"
     ],
     "th": [],
     "rg": []
