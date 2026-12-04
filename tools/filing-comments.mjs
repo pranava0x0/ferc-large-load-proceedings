@@ -29,8 +29,12 @@ export const ROUNDS = ["sc-pjm", "sc-miso", "sc-spp", "sc-caiso", "sc-isone", "s
   "nerc-computational-load"];
 const KINDS = new Set(["comments", "protest", "answer", "rehearing request", "brief", "motion"]);
 // Requests about the schedule carry no position on the reforms; the comment-date board holds them.
-// A bare motion to intervene ("Motion to Intervene [Out-of-Time] of X") carries none either.
-const PROCEDURE = /extension|abeyance|shortened answer|comment period|comment deadline|denial of rehearing|errata|request the comm|^motion to intervene(?: out-of-time)? of /i;
+// A bare motion to intervene ("Motion to Intervene [Out-of-Time] of X") carries none either; one that
+// also protests, comments, answers or requests does.
+const PROCEDURE = /extension|abeyance|shortened answer|comment period|comment deadline|denial of rehearing|errata|request the comm|^motion to intervene(?: out-of-time)? of (?!.*\b(?:protest|comment|answer|request))/i;
+// Short letters whose own text carries the requests, where the longer attachment is only background.
+// Without this the body rule below would summarize the attachment.
+const OWN_TEXT = new Set(["20261202-5030"]); // Holleron letter; the attachment is PJM correspondence
 
 const themes = readJSON("sources", "filings", "themes.json").themes;
 const PR = new Set(themes.filter((t) => t.reform).map((t) => t.key));
@@ -59,7 +63,7 @@ export function buildCorpus() {
       const textOf = (c) => (c && /\.txt$/.test(c.file || "") ? c.file : c && existsSync(join(ROOT, "sources", "text", "abeyance", c.slug + ".txt")) ? "sources/text/abeyance/" + c.slug + ".txt" : null);
       const own = catalog.find((c) => c.slug === d.slug);
       const kids = catalog.filter((c) => c.parent === d.slug && textOf(c)).sort((a, b) => (b.tokens || 0) - (a.tokens || 0));
-      const body = own && (own.tokens || 0) < 600 && kids[0] && (kids[0].tokens || 0) > (own.tokens || 0) ? kids[0] : own;
+      const body = own && !OWN_TEXT.has(d.accession) && (own.tokens || 0) < 600 && kids[0] && (kids[0].tokens || 0) > (own.tokens || 0) ? kids[0] : own;
       const text = textOf(body);
       if (!text || !existsSync(join(ROOT, text))) throw Error("no page text for " + d.slug);
       seen.add(d.accession);

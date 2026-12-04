@@ -188,7 +188,10 @@ test("comment-date board: moves and requests say what their documents say", () =
       } else if (a.outcome === "denied") {
         // FERC's notice refused the request: it is committed, names the docket and says so, and the date stands.
         const n = a.ruling && textOf(a.ruling.doc.split("rec-")[1]);
-        assert.ok(n && /\bdenied\b/i.test(flat(n)) && flat(n).includes(r.docket), `${id}: the denial notice is committed and says denied`);
+        assert.ok(n && /\bmotion[^.]*\bis denied\b/i.test(flat(n)) && flat(n).includes(r.docket), `${id}: the denial notice is committed and denies a motion`);
+        const long = new Date(a.ruling.date + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+        assert.ok(flat(n).includes("(" + long + ")"), `${id}: the notice is dated ${long}, the ruling's date`);
+        assert.ok(flat(n).includes(new Date(a.to + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })), `${id}: the notice recites the date asked for`);
         assert.ok(!r.moved, `${id}: a denied request leaves the noticed date`);
       } else if (a.outcome && a.outcome.startsWith("FERC set ")) {
         // FERC picked its own date: the row moved, to neither this request's date nor the noticed one.
