@@ -2449,7 +2449,7 @@ window.FERC_DATA = (function () {
       src: ["cnf1117rd", "nercstd1117"],
     },
     {
-      date: "Dec 17, 2026", iso: "2026-12-17", kind: "deadline", track: "sc6",
+      date: "Dec 17, 2026", iso: "2026-12-17b", kind: "deadline", track: "sc6",
       title: "FERC’s December open meeting",
       body: "FERC’s YouTube channel has the December 2026 open meeting scheduled for Dec 17. No agenda was posted as of Dec 11. At the Nov 19 meeting Commissioner LaCerte said orders on the show cause filings would come “here very shortly”; once the answers are in, FERC can accept a filing, direct changes, set a hearing or impose its own §206 remedy.",
       src: ["fercmtg1217", "fercmtg1119", "e7"],

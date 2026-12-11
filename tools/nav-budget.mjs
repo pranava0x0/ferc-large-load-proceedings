@@ -92,6 +92,11 @@ try{
      const loc=p.locator(selector).first(),pt=await reach(loc);
      if(device==='desktop')await p.mouse.click(pt.x,pt.y);else await p.touchscreen.tap(pt.x,pt.y);
      actions.push(name);
+     // Let the app's own jump land before measuring. A slow runner otherwise reads the leaf mid-route and
+     // charges the app's free jump as finger scrolling (CI scored tablet pjm-june-order 1.53 against 1).
+     // A tap that opens another page destroys this context; that page's own load is the settle.
+     await p.evaluate(()=>new Promise(done=>{let last=-1,still=0,n=0;const tick=()=>{const y=scrollY;still=y===last?still+1:0;last=y;if(still>=3||++n>60)done();else requestAnimationFrame(tick);};requestAnimationFrame(tick);}))
+      .catch(async e=>{if(!/context was destroyed|navigat/i.test(e.message))throw e;await p.waitForLoadState();});
      if(value){assert.ok(await loc.evaluate(e=>e===document.activeElement),'typing target is not focused');await p.keyboard.insertText(value);entries++;}
     }
     const leaf=p.locator(target).first();await reach(leaf);
