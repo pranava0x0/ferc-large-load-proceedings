@@ -1,0 +1,99 @@
+{
+  "accession": "20261210-5244",
+  "filer": "Type 3 Inc.",
+  "org_type": "demand_flex",
+  "target": "CAISO's Large Loads Tariff Amendment (ER27-532)",
+  "overall_summary": "Type 3 supports CAISO's filing, including its written reliability numbers and Flexible Interim Load Interconnection. It asks FERC to accept the filing with three additions to section 25.7.2: a stated bound on curtailment, an expected end date for the interim service, and a provision that curtailability ends when the upgrades are complete.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Flexible Interim Load Interconnection is the correct instrument.",
+      "concern": "Supports interim, curtailable service.",
+      "bins": [
+        "pr:flex",
+        "rg:caiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "There is no required bound on how much curtailment the customer has agreed to accept.",
+      "concern": "The tariff sets no limit on curtailment.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "There is no required end date.",
+      "concern": "The tariff sets no end date for interim service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "We ask the Commission to accept the filing with three narrow additions to proposed Section 25.7.2.",
+      "concern": "Accept with three additions.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "Add to Section 25.7.2 a provision that the curtailability requirements under the agreement conclude on completion of the facilities identified under subparagraph (f).",
+      "concern": "Curtailability should end when upgrades finish.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Bound curtailment and set an end",
+      "stance": "mixed",
+      "description": "Supports interim curtailable service and asks that agreements state a curtailment bound, an expected end date and the end of curtailability.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "CAISO's large-load amendment",
+      "stance": "support",
+      "description": "Supports the filing, including its numeric reliability requirements and decision not to require bring-your-own generation.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261210-5244",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filed": "2026-12-10",
+  "source_text": "sources/filings/text/20261210-5244_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

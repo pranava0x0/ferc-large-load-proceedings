@@ -1,0 +1,59 @@
+{
+  "accession": "20261208-5030",
+  "filer": "Individual No Affiliation",
+  "org_type": "individual",
+  "target": "NYISO's proposed large-load integration revisions (ER27-529)",
+  "overall_summary": "A member of the public files a comment, out of time if need be, on NYISO's large-load integration proposal and the allocation of shared upgrade costs to existing customers. The text on file is the cover letter only and sets out no specific request.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Please accept the accompanying public comment concerning the proposed integration of large electrical loads and the potential allocation of shared grid upgrade costs to existing electricity customers.",
+      "concern": "The comment concerns who pays for shared upgrades when large loads connect.",
+      "bins": [
+        "pr:cost",
+        "rg:nyiso"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Existing customers and shared upgrade costs",
+      "stance": "neutral",
+      "description": "Raises the allocation of shared grid upgrade costs to existing customers as the subject of the comment. The cover letter on file states no position beyond that.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "rg:nyiso",
+      "name": "Comment on NYISO's large-load filing",
+      "stance": "neutral",
+      "description": "Addressed to NYISO's proposed revisions on integrating large loads, with no position stated in the text on file.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5030",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-529-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5030_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

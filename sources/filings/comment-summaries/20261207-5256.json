@@ -1,0 +1,99 @@
+{
+  "accession": "20261207-5256",
+  "filer": "New York State Public Service Commission",
+  "org_type": "state_commission",
+  "target": "LS Power Grid New York's large-load cost recovery agreement filing (ER27-518)",
+  "overall_summary": "The New York PSC intervenes and protests LS Power's proposed cost recovery agreement. It asks FERC to reject the filing as not shown to be just and reasonable, because large loads would not bear the cost of existing facilities, and recommends a technical conference.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the NYSPSC requests that the Commission reject the Tariff Filing as unjust and unreasonable",
+      "concern": "Asks FERC to reject the filing.",
+      "bins": [
+        "pr:cost",
+        "rg:nyiso"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "the Tariff Filing provides a cost recovery calculation that fails to allocate the costs of existing facilities, as well as the large load-driven upgrade costs, to the large loads.",
+      "concern": "Large loads would not pay for existing facilities they use.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "LS Power's proposed arrangement would provide opportunities for preferential treatment to large loads through free ridership for use of the existing system",
+      "concern": "The design invites free ridership and rate shopping.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "The NYSPSC recommends that a technical conference be convened",
+      "concern": "Recommends a technical conference to cure the deficiencies.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Existing facility costs left unallocated",
+      "stance": "oppose",
+      "description": "Argues the proposal limits recovery to upgrade costs and leaves out costs of existing facilities, inviting free ridership and cost shifting.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Convene a technical conference",
+      "stance": "neutral",
+      "description": "Recommends a technical conference on ambiguities, possible fixes and alternative tariff language.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "rg:nyiso",
+      "name": "Reject LS Power's New York filing",
+      "stance": "oppose",
+      "description": "Asks FERC to reject the filing as not shown to be just and reasonable.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5256-2",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-518-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5256_002.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

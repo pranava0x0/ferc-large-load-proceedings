@@ -1,0 +1,87 @@
+{
+  "accession": "20261208-5007",
+  "filer": "WATT Coalition and AMP Coalition",
+  "org_type": "clean_energy",
+  "target": "RTO and ISO responses to the show cause orders on advanced transmission technologies",
+  "overall_summary": "The WATT and AMP Coalitions move to intervene and find that most filings give too little detail to show their planning software can identify advanced transmission technologies or that results will be reported. They ask FERC to require more detail in tariffs and to require business practice manuals, study procedures and modeling software to be submitted with the filings.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "most filings do not provide enough detail to demonstrate that the RTO/ISOs and transmission owners are using planning software that can adequately identify applications of ATTs and that results will be transparently reported.",
+      "concern": "Most filings lack detail on modeling and reporting.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "the WATT and AMP Coalition note a gap between utilities' and system operators' intentions and the reported capabilities of their grid modeling software.",
+      "concern": "Intentions outrun modeling capability.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 7
+    },
+    {
+      "id": 3,
+      "text": "The timing of ATTs evaluation determines whether the full benefits of the technologies are accounted for.",
+      "concern": "Evaluate early, not after a conventional design.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 12
+    },
+    {
+      "id": 4,
+      "text": "The Commission should therefore require additional detail to be put into tariffs, as outlined in the Orders to Show Cause, and also require submission of business practice manuals, study procedures, modeling software, and operating practices alongside the transmittal letter.",
+      "concern": "Require tariff detail and the underlying manuals and software.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 14
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Filings lack ATT modeling detail",
+      "stance": "oppose",
+      "description": "Finds most filings do not show software that can identify advanced transmission technologies or early evaluation, though SPP goes furthest.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Require manuals and software with filings",
+      "stance": "support",
+      "description": "Asks FERC to require added tariff detail and submission of manuals, study procedures, modeling software and practices alongside transmittals.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5007",
+  "proceeding": "sc-pjm",
+  "docket": "EL26-67-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5007_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

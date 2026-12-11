@@ -1,0 +1,117 @@
+{
+  "accession": "20261210-5240",
+  "filer": "Crusoe Technologies LLC",
+  "org_type": "data_center",
+  "target": "SPP's Price Adaptive Load Service (ER27-578)",
+  "overall_summary": "Crusoe supports PALS as a voluntary service for flexible loads and asks FERC to accept it subject to targeted revisions. It wants a zero-withdrawal instruction clarified, the $25/MWh ceiling tested and reviewed annually, consolidated billing examples, and conversion to end PALS only for the converted portion.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "supports establishing PALS as an additional voluntary service option for flexible loads.",
+      "concern": "Supports PALS as a voluntary option.",
+      "bins": [
+        "pr:flex",
+        "rg:spp"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Clarify whether a zero-withdrawal instruction limits grid imports or separately metered load consumption",
+      "concern": "Say whether zero withdrawal covers on-site supply.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Require SPP to test the $25/MWh bid ceiling across a broader range of conditions and publish annual reviews of its effects on customer costs and participation.",
+      "concern": "Test the bid ceiling and publish annual reviews.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Require that SPP provide consolidated billing examples explaining which charges are subject to monthly caps",
+      "concern": "Provide consolidated billing examples.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "conversion ends PALS only for the converted portion",
+      "concern": "Conversion should not end PALS for the remainder.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Accept PALS with revisions",
+      "stance": "support",
+      "description": "Supports PALS and asks for bid ceiling testing, annual reviews and conversion terms that preserve service for unconverted load.",
+      "quote_ids": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Clarify zero-withdrawal for on-site supply",
+      "stance": "mixed",
+      "description": "Asks FERC to clarify whether a zero-withdrawal instruction limits grid imports or separately metered consumption.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Explain how charges apply together",
+      "stance": "neutral",
+      "description": "Asks for consolidated billing examples showing monthly caps and how added charges stack.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "SPP's PALS filing",
+      "stance": "support",
+      "description": "Supports the service with targeted revisions.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261210-5240",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-578-000",
+  "filed": "2026-12-10",
+  "source_text": "sources/filings/text/20261210-5240_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "spp"
+    ]
+  }
+}
