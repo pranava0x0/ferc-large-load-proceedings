@@ -2687,7 +2687,7 @@
   // element (a direct child of the panel, [selector, index among matches]) to the next pane's start;
   // anything before the first pane stays visible above the bar. Comments has its own bar already.
   var SUBTABS = {
-    // Overview runs from the Nov 16 highlights through each operator's status to the deadlines.
+    // Overview: the front page (lead, coming up, operators, news, commissioners), then reforms, then background.
     overview: [["overview", "Front page", ".front"],
       ["reforms", "By reform", ".xw"], ["background", "Background", "details.acc"]],
     dockets: [["june", "June 18 orders", "#reforms-h"], ["reforms", "Five reforms", "details.acc"], ["dockets", "Dockets", ".section-head", 1], ["follow", "File or follow", ".section-head", 2]],

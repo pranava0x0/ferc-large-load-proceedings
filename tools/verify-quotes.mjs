@@ -280,7 +280,17 @@ if (front) {
     if (q.acc) return loose(readdirSync(filingDir).filter((f) => f.startsWith(`${q.acc}_`)).map((f) => readFileSync(join(filingDir, f), "utf8")).join(" ¶ "));
     return "";
   };
-  for (const s of [front.lead, ...(front.stories || [])]) if (s?.quote) req(`front page "${s.head}"`, s.quote.q, own(s.quote));
+  // The caption prints "p. N", so the quote must sit on PDF page N (the "--- PAGE N ---" blocks the ingest writes).
+  const onPage = (q) => {
+    const raw = readdirSync(filingDir).filter((f) => f.startsWith(`${q.acc}_`)).map((f) => readFileSync(join(filingDir, f), "utf8")).join("\n");
+    const parts = raw.split(/^--- PAGE (\d+) ---$/m);
+    for (let i = 1; i < parts.length; i += 2) if (+parts[i] === q.pg) return loose(parts[i + 1]);
+    return "";
+  };
+  for (const s of [front.lead, ...(front.stories || [])]) if (s?.quote) {
+    req(`front page "${s.head}"`, s.quote.q, own(s.quote));
+    if (s.quote.acc && s.quote.pg) req(`front page "${s.head}" on p. ${s.quote.pg}`, s.quote.q, onPage(s.quote));
+  }
   for (const q of front.voices || []) req(`front page voice (${q.who})`, q.q, own(q));
 }
 
