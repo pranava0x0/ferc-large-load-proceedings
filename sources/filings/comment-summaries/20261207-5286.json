@@ -1,0 +1,97 @@
+{
+  "accession": "20261207-5286",
+  "filer": "Pacific Gas and Electric Company",
+  "org_type": "transmission_owner",
+  "target": "LS Power Grid California's and DesertLink's large-load tariff filings (ER27-528, ER27-534)",
+  "overall_summary": "PG&E is generally supportive of both filings and asks FERC to accept them but direct modifications. It says every CAISO-region tariff must include cost responsibility protections for broad reliability network upgrades, which neither filing appears to include.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "PG&E is generally supportive of those filings.",
+      "concern": "Generally supports both filings.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "PG&E agrees that individual PTOs may reasonably adopt different implementation details",
+      "concern": "Details such as deposits and security forms may differ by owner.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Fundamentally, however, all TO Tariffs within the CAISO region must include cost responsibility protections to address broad reliability network upgrades",
+      "concern": "Every owner tariff needs protection for reliability upgrades.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Notably, neither LS Power nor DesertLink appear to include cost responsibility protections for these reliability network upgrades in their proposed tariffs.",
+      "concern": "The two filings lack that protection.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Protect against reliability upgrade cost shifts",
+      "stance": "oppose",
+      "description": "Argues that costs of broad reliability upgrades are recovered region-wide through the Transmission Access Charge if a load does not materialize, so every owner tariff needs protections.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Owner differences in security are acceptable",
+      "stance": "support",
+      "description": "Accepts that owners may differ on application timelines, deposits and forms of security.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "Two CAISO owner filings",
+      "stance": "mixed",
+      "description": "Generally supportive, and asks FERC to accept the tariffs but direct modifications.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5286",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-528-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5286_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

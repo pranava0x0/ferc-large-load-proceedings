@@ -1,0 +1,96 @@
+{
+  "accession": "20261204-5242",
+  "filer": "Advanced Energy United",
+  "org_type": "clean_energy",
+  "target": "ISO-NE's large-load integration filing (ER27-484)",
+  "overall_summary": "Advanced Energy United supports FERC's effort and finds many positive elements in ISO-NE's filing, but calls it incomplete because the bring-your-own-new-capacity requirement is not yet developed. It asks FERC to issue a deficiency letter on that requirement and to allow ISO-NE to propose targeted refinements.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ISO-NE's filing contains many positive elements that are directly responsive to the Commission's directives",
+      "concern": "The filing has many positive elements.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "ISO-NE's filing is incomplete, and FERC should further develop the record through the issuance of a deficiency letter",
+      "concern": "The filing is incomplete and needs a deficiency letter.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "United supports this effort in concept, and looks forward to engaging with ISO-NE and stakeholders in its design and implementation.",
+      "concern": "Supports the capacity requirement in concept.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Without a more fulsome understanding of the interaction between the resource adequacy and transmission components of ISO-NE's approach to addressing large load additions, it is impossible to gauge the justness and reasonableness of ISO-NE's proposal as it stands today.",
+      "concern": "Capacity and transmission terms cannot be judged separately.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Issue a deficiency letter",
+      "stance": "oppose",
+      "description": "Asks FERC to issue a deficiency letter on the substantive capacity requirement before acting, noting limited large load growth in the region makes the delay modest.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Capacity requirement is unfinished",
+      "stance": "mixed",
+      "description": "Supports bring-your-own-new-capacity in concept but says its interaction with the transmission services must be understood to judge the filing.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "ISO-NE's large-load filing",
+      "stance": "mixed",
+      "description": "Finds many positive elements and an incomplete record.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5242",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5242_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

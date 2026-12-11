@@ -1,0 +1,281 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+Southwest Power Pool, Inc. 
+Docket No. ER27-578-000 
+ 
+ 
+COMMENTS OF CRUSOE TECHNOLOGIES LLC 
+Pursuant to the Federal Energy Regulatory Commission’s (Commission) November 20, 
+2026 Combined Notice of Filings #1, Crusoe Technologies LLC (Crusoe) respectfully submits 
+these comments in response to Southwest Power Pool, Inc.’s (SPP) Submission of Tariff 
+Revisions to Add the Price Adaptive Load Service (PALS) (SPP Filing), filed on November 19, 
+2026, in Docket No. ER27-578-000.1 
+SPP submitted the proposal under section 205 of the Federal Power Act in response to the 
+Commission’s Show Cause Order in Docket No. EL26-68-000.2 
+I. 
+SUMMARY OF COMMENTS 
+Crusoe appreciates SPP’s efforts to advance reliable large load development and supports 
+establishing PALS as an additional voluntary service option for flexible loads. Targeted revisions 
+are needed to accommodate generation-backed campuses, make settlement obligations 
+predictable, and permit phased service transitions. Crusoe respectfully requests that the 
+Commission: 
+• 
+Clarify whether a zero-withdrawal instruction limits grid imports or separately 
+metered load consumption and identify configurations and safeguards permitting 
+continued on-site supply. 
+ 
+1 Southwest Power Pool, Inc., Submission of Tariff Revisions to Add the Price Adaptive Load Service, Docket No. 
+ER27-578-000 (Nov. 19, 2026). 
+2 Southwest Power Pool, Inc., 195 FERC ¶ 61,213 (June 18, 2026) (Show Cause Order).
+--- PAGE 2 ---
+Docket No. ER27-578-000 
+2 
+ 
+• 
+Require SPP to test the $25/MWh bid ceiling across a broader range of conditions 
+and publish annual reviews of its effects on customer costs and participation. 
+• 
+Require that SPP provide consolidated billing examples explaining which charges 
+are subject to monthly caps and how additional transmission and market charges 
+apply together. 
+• 
+Revise the PALS service and operating agreements so that conversion ends PALS 
+only for the converted portion, and clarify renewal, nonuse, and implementation 
+rules for the remaining service. 
+II. 
+BACKGROUND AND INTEREST OF CRUSOE 
+Crusoe is a vertically integrated artificial intelligence (AI) infrastructure company that 
+builds, owns, and operates data centers optimized for AI and machine-learning workloads. 
+Crusoe’s energy-first approach combines development of computing infrastructure with sourcing 
+and development of energy and capacity, including natural gas, renewable power, and battery 
+storage. Properly structured generation-backed development can support reliability, reduce 
+burdens on other ratepayers, and accelerate deployment of AI infrastructure. 
+Crusoe has an interest in rules that accommodate phased development and configurations 
+combining on-site generation with flexible grid service. The usefulness of PALS for those 
+configurations depends on how withdrawal limits, metering, charges, and service transitions 
+operate together. Crusoe seeks clear operating obligations and predictable service arrangements 
+that maintain reliability and assign customers responsibility for applicable costs.
+--- PAGE 3 ---
+Docket No. ER27-578-000 
+3 
+ 
+III. 
+COMMENTS 
+A. 
+SPP Should Clarify How PALS Curtailment Applies to Load Served by On-
+Site Generation. 
+SPP proposes to accommodate separately metered PALS load, firm load, and generation 
+at the same delivery point.3 For customers taking both Network Integration Transmission Service 
+(NITS) and PALS at a delivery point with behind-the-meter generation, § 17.0 of the proposed 
+Price Adaptive Load Service Agreement (PALSA) (Attachment BG, Addendum 2) specifies how 
+the Network Load will be adjusted based on hourly output and inflows/outflows registered at the 
+PALS meter.4 Crusoe supports making PALS available to these configurations.  
+Proposed § 2.26 of Attachment AE establishes registration and operating requirements 
+for a PAL (Price Adaptive Load). It requires a PAL to make remote-disconnection capability 
+available to the transmission operator, maintain the capability to reduce withdrawals to zero 
+within one Dispatch Interval, and respond to curtailment instructions. 5  It also permits the local 
+transmission operator to disconnect the PAL at any time.6 Those requirements protect the grid. 
+For a PALS customer with on-site generation, however, the tariff should make clear whether a 
+zero-withdrawal instruction limits imports from the Transmission System or consumption 
+measured at the separately metered PAL. The distinction matters because on-site generation may 
+ 
+3 SPP Filing at 18. 
+4 Id. at 18–19; Proposed Tariff, Attachment BG, Addendum 2 § 17.0. 
+5 Proposed Tariff, Attachment AE § 2.26(2)(d), (4), (6). 
+6 Id. at § 2.26(6).
+--- PAGE 4 ---
+Docket No. ER27-578-000 
+4 
+ 
+eliminate grid imports while load consumption remains positive at another meter. SPP should 
+identify the meter and quantity used for dispatch compliance. Where approved on-site generation 
+can continue serving load without prohibited grid withdrawals, SPP should identify the 
+permissible configuration and any necessary metering, control, and operating-agreement 
+provisions, subject to applicable protection, isolation, interconnection, and reliability 
+requirements. 
+SPP should provide clear examples for scenarios including generation behind the firm-
+load meter, generation behind the PALS meter, and generation capable of serving both load 
+blocks. The examples should identify the meters used to measure grid imports, generation output, 
+firm load, and PALS load, and show how those readings and the prescribed Network Load 
+adjustments determine the customer’s charges. The examples should also identify who supplies 
+the meter readings, who calculates the settlement adjustments, and how the adjustments appear 
+on the bill. These examples should explain whether continued on-site supply is compatible with 
+the PAL dispatch measurement and identify any tariff or agreement revisions needed to make the 
+treatment clear. That operating question is distinct from the treatment of generation in 
+determining NITS charges – Crusoe does not seek a determination of those netting rules here. 
+SPP should also show how separately served, non-dispatchable auxiliary loads can coexist with a
+--- PAGE 5 ---
+Docket No. ER27-578-000 
+5 
+ 
+PAL during curtailment, given the prohibition on combining such loads with PAL telemetry, 
+settlement metering, or specified registration locations.7 
+SPP would nevertheless prohibit Conditional High Impact Large Load Service (CHILLS) 
+and PALS at the same delivery point.8 SPP should identify the operational or settlement concern 
+that requires this prohibition despite its acceptance of separately metered firm load and PALS.9 
+The Commission should require SPP to explain whether appropriate controls and separate 
+metering could address that concern without a categorical prohibition. For a campus developed 
+in stages, the ability to place different load blocks on different services can determine whether 
+PALS is a practical option. 
+B. 
+SPP Should Test the Bid Ceiling More Broadly and Establish Transparent 
+Review Criteria. 
+SPP proposes a $25/MWh ceiling on PAL Energy Bid Curves and states that PALs would 
+receive zero-withdrawal instructions when the locational marginal price at their Settlement 
+Location exceeds that amount.10 SPP explains that the ceiling limits congestion and redispatch 
+costs imposed on other customers by loads for which the system is not planned or expanded. Its 
+simulations compared caps from $20/MWh to $35/MWh using ten 200-MW PALs at historically 
+ 
+7 Proposed Tariff, Attachment AE § 2.26(3). 
+8 SPP Filing at 15. 
+9 Id. at 18. 
+10 Id. at 30.
+--- PAGE 6 ---
+Docket No. ER27-578-000 
+6 
+ 
+low-price locations over 42 days.11 The $25/MWh scenario produced a 60 percent Real-Time 
+PAL load factor and more limited price effects than higher caps.12 
+Those results provide a basis for evaluating the initial ceiling, but they do not establish 
+how the ceiling will perform across materially different locations and operating conditions. The 
+Commission should require SPP to supplement its testing in time to evaluate and, if warranted, 
+revise the initial ceiling before implementation. That testing should cover a broader range of 
+locations, congestion patterns, seasonal and stressed conditions, and aggregate PAL participation 
+levels. SPP should explain how the results justify the initial ceiling in light of both effects on 
+other customers and PAL utilization. The objective is a ceiling that protects other customers 
+without unnecessarily restricting a service intended for flexible load. 
+SPP already commits to reviewing the ceiling at least annually and considering 
+modifications, including a possible formula-based approach, as operating experience develops. 
+SPP supports its annual-review commitment by citing § 4.2.3.4.1 of its proposed Market 
+Protocols, while the filed tariff states the fixed ceiling.13 The Commission should require SPP to 
+include in the tariff a commitment to publish an annual review of the bid ceiling addressing PAL 
+utilization, effects on other customers’ prices, congestion, and make-whole costs. Separate from 
+the pre-implementation testing of the initial ceiling, each annual report should evaluate actual 
+operating experience and disclose the methods, assumptions, and results supporting SPP’s 
+decision to retain the ceiling or seek its modification. These reporting requirements should be 
+established before implementation, with annual reviews beginning after service commences. 
+ 
+11 Id. at 30, n.170.  
+12 Id. at 31. 
+13 Id. at 30 & n.169 (citing Revision Request 791, Proposed Market Protocols § 4.2.3.4.1).
+--- PAGE 7 ---
+Docket No. ER27-578-000 
+7 
+ 
+C. 
+SPP Should Explain How PALS Charges Apply Together and Which 
+Charges Are Subject to Monthly Caps. 
+A customer considering PALS needs to understand its total cost, not just its transmission 
+rate. Under SPP’s proposal, the monthly caps on specified transmission charges under Schedules 
+11 and 16 would not cap the customer’s entire bill. Energy, ancillary services, losses, and other 
+applicable charges would remain separate. A single operating event may also result in 
+unreserved-use charges under Part VIII of SPP’s Tariff and separate Uninstructed Load 
+Deviation charges and reliability unit commitment make-whole allocations under Attachment 
+AE.14 SPP should explain how these charges apply together and which charges remain payable 
+after a monthly transmission cap is reached. 
+The Commission should require SPP to provide representative billing examples for 
+normal operation, negative-price intervals, instructed curtailment, changes in withdrawal limits, 
+and departures from dispatch instructions. Each example should identify the applicable charges, 
+the quantities used to calculate them, any monthly cap, and the resulting total assessment. The 
+examples should also show which charges remain when grid withdrawals are zero. SPP should 
+provide a consolidated description and these worked examples before customers elect PALS so 
+they can evaluate the service’s combined financial obligations. Crusoe seeks clear disclosure, not 
+a new cap on the entire bill or a finding that concurrent transmission and market charges are 
+necessarily duplicative. 
+ 
+14 Proposed Tariff, Part VIII § 54.4; Attachment AE §§ 6.7.3, 8.6.7(A)(2)(i)–(k), 8.6.49.
+--- PAGE 8 ---
+Docket No. ER27-578-000 
+8 
+ 
+D. 
+PALS Should Accommodate Phased Development and Partial Service 
+Conversions. 
+The Commission should require SPP to revise the proposed PALSA and PALS Operating 
+Agreement in Attachment BG, Addenda 2 and 3, so that converting part of a load to another 
+transmission service does not automatically terminate PALS for the remainder. The service 
+agreement § 9.0 and operating agreement § 19.0 both provide for termination when other 
+transmission service is established for “all or a portion” of the PAL.15 That language could end 
+service to a phase that remains on PALS even though the framework permits PALS for only part 
+of a load and separately meters firm and PALS load.16 The Commission should require 
+amendments to both termination provisions stating that conversion ends PALS only for the 
+converted portion and does not terminate either agreement for the remaining portion. Continued 
+PALS for that balance should be subject to necessary studies and amendments to capacity, 
+metering, and operating arrangements.   
+Renewal and nonuse rules likewise affect phased development. SPP proposes terms of 
+one to ten years and permits termination after one year of nonuse.17 Because proposed Part VIII 
+§ 54.1 of SPP’s Tariff conditions continued PALS on SPP granting a renewed term, SPP should 
+identify the applicable renewal criteria and decide renewal requests sufficiently before expiration 
+to allow customers to pursue other service arrangements if necessary. It should also distinguish 
+customer-elected nonuse from nonuse during commissioning, extended outages, or periods when 
+ 
+15 Proposed Tariff, Attachment BG, Addendum 2 § 9.0, Addendum 3 § 19.0. 
+16 Proposed Tariff, Part I § 1, definitions of Price Adaptive Load and Price Adaptive Load Service; Attachment BG, 
+Addendum 2 § 17.0. 
+17 Proposed Tariff, Part VIII § 54.1; Attachment BG, Addendum 2 § 9.0.
+--- PAGE 9 ---
+Docket No. ER27-578-000 
+9 
+ 
+SPP’s dispatch does not permit withdrawals, and explain how the rule applies as campus phases 
+energize.  
+Finally, implementation and study timing should be coordinated. SPP targets the second 
+quarter of 2028 and states that existing agreements, reservations, and pending study requests will 
+remain unchanged.18 Yet the delivery-point assessment timetable permits explained delays, and 
+results generally expire after one year or sooner under the Host Transmission Owner’s 
+connection-study agreement.19 SPP should provide implementation milestones identifying when 
+applications and studies may proceed, market registration may be completed, and required 
+testing of customer metering, telemetry, and dispatch-response capability may occur. SPP should 
+explain whether completed studies must be repeated if implementation delays extend beyond 
+their validity period. Customers should know which steps remain before service can begin and 
+how delay affects completed work. 
+ 
+18 SPP Filing at 27, 42. 
+19 Proposed Tariff, Attachment BG §§ 3.2–3.3.
+--- PAGE 10 ---
+Docket No. ER27-578-000 
+10 
+ 
+IV. 
+CONCLUSION 
+For the foregoing reasons, Crusoe respectfully requests that the Commission accept the 
+establishment of PALS subject to the targeted agreement revisions and operating and billing 
+clarifications described above. The Commission should require SPP to distinguish grid imports 
+from the PAL quantity used for dispatch compliance, preserve PALS for any unconverted 
+portion of load in both agreements, and provide consolidated billing explanations before 
+customers elect service. SPP should complete broader testing to justify the initial bid ceiling 
+before implementation and establish a tariff commitment to published annual reviews based on 
+operating experience after service commences. These measures would preserve PALS as a 
+voluntary, non-firm option while allowing phased, generation-backed campuses to use it with 
+clear operating obligations and responsibility for applicable costs. 
+Respectfully submitted, 
+ 
+/s/ Michael Blackwell___________ 
+Michael Blackwell 
+Husch Blackwell LLP 
+1801 Pennsylvania Ave NW, Suite 1000 
+Washington, DC, 20006 
+Tel: (202) 378-2308 
+michael.blackwell@huschblackwell.com 
+ 
+ 
+Counsel to Crusoe Technologies LLC 
+ 
+Dated: December 10, 2026
+--- PAGE 11 ---
+Docket No. ER27-578-000 
+11 
+ 
+CERTIFICATE OF SERVICE 
+Pursuant to Rule 2010 of the Federal Energy Regulatory Commission’s Rules of Practice 
+and Procedure, 18 C.F.R. § 385.2010, I certify that I served the foregoing document upon each 
+person designated on the official service list compiled by the Secretary in this proceeding. 
+Dated at Washington, D.C., this 10th day of December 2026. 
+/s/ Emily Starobin 
+Husch Blackwell LLP 
+1801 Pennsylvania Ave. NW, Suite 1000 
+Washington, D.C., 20006 
+Tel: (202) 378-5784 
+emily.starobin@huschblackwell.com

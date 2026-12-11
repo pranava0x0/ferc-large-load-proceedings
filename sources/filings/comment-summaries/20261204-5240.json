@@ -1,0 +1,107 @@
+{
+  "accession": "20261204-5240",
+  "filer": "American Petroleum Institute",
+  "org_type": "oil_gas",
+  "target": "ISO-NE's large-load integration filing (ER27-484)",
+  "overall_summary": "API supports ISO-NE's evaluation of advanced transmission technologies and a faster pathway for generation serving co-located loads. It asks FERC to keep the Large Load definition focused on emerging computational loads and to make the bring-your-own-new-capacity framework fuel-neutral and not capture existing industrial customers.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "API supports several important elements of ISO-NE's Filing.",
+      "concern": "Supports parts of the filing.",
+      "bins": [
+        "rg:isone",
+        "pr:colo"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Policies designed to address one category of load should not automatically apply to another.",
+      "concern": "Computational load rules should not sweep in existing industry.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "the definition of Large Load is appropriately focused on the emerging computational loads that prompted the Commission's inquiry",
+      "concern": "Keep the Large Load definition narrow.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "framework remains fuel-neutral and does not inadvertently capture existing industrial customers",
+      "concern": "The capacity framework should be fuel-neutral and exclude existing industry.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:colo",
+      "name": "Support faster co-located generation pathway",
+      "stance": "support",
+      "description": "Supports ISO-NE's evaluation of advanced transmission technologies and a more efficient pathway for generation serving co-located and electrically proximate loads.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:large-load-definition",
+      "name": "Keep the Large Load definition narrow",
+      "stance": "mixed",
+      "description": "Asks FERC to focus the definition on emerging computational loads and protect existing industrial facilities from retroactive treatment.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Keep capacity rules fuel-neutral",
+      "stance": "mixed",
+      "description": "Asks that the forthcoming bring-your-own-new-capacity framework be fuel-neutral and not capture existing industrial customers.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "ISO-NE's large-load filing",
+      "stance": "mixed",
+      "description": "Supports elements and has concerns about the breadth of the framework.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5240",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5240_001.txt",
+  "lenses": {
+    "pr": [
+      "colo"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

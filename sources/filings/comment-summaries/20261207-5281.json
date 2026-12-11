@@ -1,0 +1,109 @@
+{
+  "accession": "20261207-5281",
+  "filer": "Ohio Blockchain Council, Inc.",
+  "org_type": "data_center",
+  "target": "PJM's ride-through and operational requirements for large computational loads (ER27-522)",
+  "overall_summary": "OBC supports reliable integration of large loads and does not oppose minimum ride-through requirements. It asks FERC to accept section 28.2.B on condition that the Tariff set notice, filing and transition rules for changes, to reject sections 28.2.C through 28.2.I without prejudice, and to clarify that curtailment is not a ride-through failure.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "OBC supports reliable integration of large loads and does not oppose minimum voltage and frequency ride-through requirements.",
+      "concern": "Does not oppose minimum ride-through rules.",
+      "bins": [
+        "pr:flex",
+        "rg:pjm"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The process for setting and changing them, however, should be stated in the Tariff.",
+      "concern": "The change process belongs in the Tariff.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "facilities that meet the requirements in effect at the time will have a reasonable period to comply with any later change;",
+      "concern": "Existing facilities need a transition period.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "OBC asks the Commission to do so and to reject sections 28.2.C through 28.2.I without prejudice to PJM filing specific requirements under section 205",
+      "concern": "Reject the undeveloped requirements without prejudice.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "OBC also asks the Commission to clarify that curtailment and other flexible-load responses are not ride-through failures",
+      "concern": "Curtailment should not count as a ride-through failure.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Accept ride-through with limits",
+      "stance": "mixed",
+      "description": "Does not oppose minimum ride-through and asks FERC to reject the undeveloped requirements and treat curtailment as compliant.",
+      "quote_ids": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Guardrails on changing requirements",
+      "stance": "mixed",
+      "description": "Asks that the Tariff require advance notice, filing of stricter changes and a compliance period for existing facilities.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM's operational requirements filing",
+      "stance": "mixed",
+      "description": "Conditional support that depends on those guardrails and on respecting manufacturer equipment ratings.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5281",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5281_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

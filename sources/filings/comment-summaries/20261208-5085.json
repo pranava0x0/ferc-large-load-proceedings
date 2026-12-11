@@ -1,0 +1,129 @@
+{
+  "accession": "20261208-5085",
+  "filer": "Sierra Club, Natural Resources Defense Council, Sustainable FERC Project, Fresh Energy, Clean Grid Alliance, Community Collaboration on Climate Change and Michigan Environmental Justice Coalition",
+  "org_type": "enviro",
+  "target": "MISO's ZGIA, LARS and Omnibus large-load filings (ER26-3552, ER27-25, ER27-526)",
+  "overall_summary": "The advocates move FERC to consolidate MISO's three accelerated large-load study filings and set paper hearing procedures, or in the alternative to condition acceptance. They argue the three studies use different system models and cannot be judged apart without worsening over-allocation and cost shifting.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "These filings are interrelated and must be reviewed together.",
+      "concern": "The three filings depend on one another.",
+      "bins": [
+        "pr:study",
+        "rg:miso"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "The fact that the study processes do not see each-other can result in over-allocation of transmission capability, as MISO concedes.",
+      "concern": "Separate studies can over-allocate capacity.",
+      "bins": [
+        "pr:study",
+        "th:adequacy"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "While MISO's Omnibus Filing partially addresses cost shifting, those cost-shifting solutions are neither comprehensive nor attached to upgrades identified as necessary in MTEP.",
+      "concern": "The cost shifting fixes are incomplete.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "The Commission should consolidate the ZGIA, LARS, and Omnibus filings and establish paper hearing procedures.",
+      "concern": "Consolidate and set paper hearing procedures.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "Consolidation allows the Commission to define that alignment rather than leave it to a future voluntary filing.",
+      "concern": "Do not leave reconciliation to a later MISO filing.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 8
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Three study processes must be reviewed together",
+      "stance": "oppose",
+      "description": "Argues the ZGIA, LARS and LLPR studies use different models and cannot see one another's requests.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Over-allocation of transmission capability",
+      "stance": "oppose",
+      "description": "Says siloed studies can over-allocate capability, which MISO concedes, and harm other projects and reliability.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Cost shifting fixes are incomplete",
+      "stance": "oppose",
+      "description": "Finds the Omnibus filing's cost shifting measures neither comprehensive nor tied to upgrades identified in MTEP.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Consolidate with paper hearing",
+      "stance": "support",
+      "description": "Moves to consolidate the filings and set paper hearing procedures, or condition acceptance, with an expedited schedule.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "MISO's accelerated large-load filings",
+      "stance": "oppose",
+      "description": "Opposes piecemeal acceptance of MISO's three filings.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5085",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5085_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

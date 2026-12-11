@@ -1,0 +1,95 @@
+{
+  "accession": "20261204-5033",
+  "filer": "North American Electric Reliability Corporation",
+  "org_type": "reliability",
+  "target": "NERC's computational load registry criteria petition (RR27-1)",
+  "overall_summary": "NERC moves for leave to answer comments by EdgeConneX, Electricity Customer Alliance, QTS and the Data Center Coalition. It maintains the registry criteria are within the Federal Power Act, supported by its registration framework and clear, and asks FERC to approve the revisions without directing more changes.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NERC respectfully requests that the Commission approve the proposed revisions to the NERC Rules of Procedure",
+      "concern": "Approve the registry criteria.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 22
+    },
+    {
+      "id": 2,
+      "text": "The NERC Registry Criteria Petition provides an accurate and complete record for the Commission's decision-making",
+      "concern": "The petition record is complete.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "NERC does not need to further revise the proposed registry criteria",
+      "concern": "No further revisions are needed.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 22
+    },
+    {
+      "id": 4,
+      "text": "NERC will continue to monitor computational total connected Load and connection voltage with respect to the aggregate risks",
+      "concern": "NERC will keep watching aggregate risk.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 22
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Registry criteria are within FPA authority",
+      "stance": "support",
+      "description": "Defends the registration criteria as within the Federal Power Act and asks FERC to approve the Rules of Procedure revisions.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Record complete, no added revisions",
+      "stance": "support",
+      "description": "Says the petition gives a complete record and the Commission need not direct additional revisions.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Monitor connected load and voltage",
+      "stance": "neutral",
+      "description": "Reserves the right to propose further registry criteria changes after monitoring aggregate risks.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5033",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5033_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "registry",
+      "retail"
+    ],
+    "rg": []
+  }
+}

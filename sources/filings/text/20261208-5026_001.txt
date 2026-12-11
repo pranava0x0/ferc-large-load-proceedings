@@ -1,0 +1,139 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA
+FEDERAL ENERGY REGULATORY COMMISSION
+North American Electric Reliability Corporation
+Docket No. RD27-3-000
+TECHNICAL COMMENTS ON PROPOSED COMPUTATIONAL LOAD
+RELIABILITY STANDARDS
+Seyed Mahmoud Sajjadi Mohammadabadi (Mahmoud Sajjadi), Ph.D.
+Submitted in an Individual Technical Capacity | December 7, 2026
+Disclaimer. These comments are submitted voluntarily, without compensation, in my individual technical
+capacity as a researcher. They rely on publicly available scientific research and personal technical expertise. They
+do not represent the views of, or constitute services performed on behalf of, any current or former employer,
+university, government, funding organization, or research collaborator.
+I. Interest of the Commenter
+I hold a Ph.D. in Computer Science and Engineering from the University of Nevada, Reno, along with graduate and
+undergraduate degrees in electrical engineering with a specialization in control systems. Between 2014 and 2022, I
+worked in industrial data center engineering, infrastructure design, and research and development. My engineering
+experience spans medium-voltage electrical distribution, uninterruptible power systems (UPS), standby generation,
+cooling infrastructure, building management systems, and data center infrastructure management (DCIM). My
+published research examines machine learning for data center and grid coordination as well as phasor measurement
+unit (PMU) event classification.
+II. Executive Summary
+Proposed Reliability Standards CLO-001-1, CLO-002-1, and CLO-003-1 offer a practical path to improve the
+engineering evidence available to transmission planners and system operators as large computational facilities
+connect to the bulk power system. I support Commission action to advance dedicated computational load
+standards. Three engineering issues merit attention through implementation guidance or NERC’s next-phase
+standards work plan due March 1, 2027:
+• CLO-001-1 (Interconnection Studies and Modeling Data): Supplement Requirements R8 through R11 with
+explicit documentation tiers separating engineering estimates, commissioning measurements, and observed
+operating performance across the facility power train.
+• CLO-002-1 (Operational Data and Operating Instructions): Add supplementary operational reporting
+guidance using a Signal-Lever-Proof hierarchy to distinguish modeled flexibility from capability verified in
+the field, without altering operating instruction obligations.
+• CLO-003-1 (Disturbance Monitoring and Protection Coordination): Supplement Requirements R1
+through R8 with measurement provenance documentation, defensive data governance, and clear criteria for
+electrical boundary measurements at multitenant sites.
+1
+--- PAGE 2 ---
+FERC Docket No. RD27-3-000
+Comments of S. M. Sajjadi Mohammadabadi, Ph.D.
+III. Technical Recommendations
+1. CLO-001-1: Operational Validation of Computational Load Models
+Large computational facilities combine interacting electrical, thermal, and computing subsystems. Treating such
+a site as a static or aggregate electricity demand omits protection thresholds, transfer sequences, and recovery
+dynamics that govern bulk power system behavior during grid disturbances.
+Equipment settings inside the facility electrical chain decide whether a grid disturbance triggers load disconnection
+and how demand returns afterward. Key parameters include UPS input voltage and frequency windows, battery
+and static transfer thresholds, generator start logic, and retransfer timing. Without documented assumptions for
+those mechanisms, planning models can miss staged load transfers or synchronized active power recovery after a
+fault.
+Building on the proposed modeling data and model verification requirements in CLO-001-1, particularly Re-
+quirements R8 through R11, implementation guidance should establish explicit documentation tiers for the
+evidence supporting computational load models. Model submissions should distinguish engineering estimates,
+controlled commissioning measurements, and observed operating performance under representative load profiles.
+Proprietary equipment configurations should be exchanged through authorized reliability channels rather than
+public filings. Consistent validation records let transmission planners assess model confidence without mandating
+identical internal facility designs.
+2. CLO-002-1: Evidence Tiers for Declared Operational Flexibility
+Computational load operators may declare operational flexibility through workload curtailment, GPU power
+capping, energy storage dispatch, or on-site generation. System operators can rely on those declarations in
+planning and operations only when documented evidence shows that the facility can deliver the stated response
+magnitude, latency, and duration under stressed grid conditions.
+Published evidence for automated data center flexibility remains predominantly simulated. In a recent systematic
+review of 43 primary studies on machine learning for renewable-powered data centers and AI workloads [1], my
+co-authors and I found that all 12 forecasting studies used open-loop trace evaluations. Among 31 operational
+decision studies, five reported field deployment, including four deployments in production data centers. Those
+counts describe the studies included in our review rather than total industry deployment, yet they show why
+simulation results should not be treated as equivalent to capability verified in the field.
+Our review introduced the Signal-Lever-Proof (SLP) taxonomy to separate measured inputs (signals), controllable
+facility mechanisms (levers), and the empirical evidence supporting reported outcomes (proof) [1]. Table 1
+outlines a simplified three-level adaptation of the proof dimension for regulatory reporting; this proposed grouping
+is a practical simplification rather than a claim that the original taxonomy contains only three levels.
+Table 1: Proposed three-level evidence classification for declared computational load flexibility under CLO-002-1.
+Evidence Level
+Supporting Basis
+Proposed Reliability Use
+Level 1
+Simulation or modeled workload response
+Exploratory planning; further validation needed
+Level 2
+Controlled commissioning or facility test
+Provisional qualification within tested conditions
+Level 3
+Measured operational performance
+Potential operational and planning reliance within vali-
+dated operating limits
+This evidence classification is proposed as supplementary implementation guidance for operational data reporting
+under CLO-002-1, particularly Requirements R1 through R7. It is not intended to modify or replace the operating
+instruction obligations established in Requirements R8 and R9.
+Our review also proposed a Grid-Regime Stress Test (GRST) for evaluating reported data center outcomes across
+five distinct grid regimes [1]. Applying GRST concepts to reliability compliance requires additional engineering
+December 7, 2026
+Page 2 of 3
+--- PAGE 3 ---
+FERC Docket No. RD27-3-000
+Comments of S. M. Sajjadi Mohammadabadi, Ph.D.
+validation, and NERC’s next-phase standards work plan is an appropriate forum to evaluate standardized test
+conditions.
+3. CLO-003-1: Measurement Provenance and Multitenant Compliance
+High-resolution disturbance monitoring supports event reconstruction, model calibration, and automated event
+analysis. Proposed CLO-003-1 already establishes recording, time synchronization, data retention, and exchange
+requirements through Requirements R1 through R8. I recommend supplementing those provisions with consis-
+tent measurement provenance documentation, including sensor identification, measurement quality indicators,
+processing history, and applicable data limitations, so qualified reviewers can distinguish original observations
+from derived quantities.
+Measurement provenance can also support the integrity of automated analytical pipelines that use synchrophasor
+and high-speed monitoring data. In co-authored research on PMU event classification [2], we demonstrated that
+compromised training data (specifically, deliberately crafted poisoned samples generated with a feature collision
+approach) can degrade the accuracy of classifiers trained on PMU data. Those findings motivate consideration
+of defensive data governance measures, including measurement provenance, secure data retention, integrity
+verification, authorized exchange, and procedures for identifying unreliable measurements. The effectiveness of
+those measures should be evaluated separately.
+Multitenant data centers may face practical constraints because facility owners do not always control tenant
+IT systems or hold access to proprietary workload information. Implementation guidance for CLO-002-1 and
+CLO-003-1 should clarify how electrical measurements taken at the facility boundary can support compliance
+without requiring unnecessary access to tenant workloads. Such measurements must satisfy the applicable
+measurement location, recording, accuracy, availability, and protection coordination requirements of the proposed
+standards. Supplemental facility monitoring should not replace required disturbance monitoring unless those
+technical requirements are satisfied.
+IV. Closing Recommendations
+These three recommendations address the quality, traceability, and verification of engineering evidence rather than
+prescribing uniform computing architectures or control algorithms. I respectfully request that the Commission
+consider incorporating model documentation tiers, supplementary Signal-Lever-Proof flexibility reporting, and
+disturbance measurement provenance into implementation guidance or directing NERC to evaluate them within
+its March 1, 2027 next-phase standards work plan.
+References
+[1] S. M. Sajjadi Mohammadabadi, A. Ghasemkhani, C. Eyüpo˘glu, and O. Karaku¸s, “Machine Learning for Renewable-
+Powered Data Centers and AI Workloads: Sustainability Evidence from Simulation to Field,” Sustainability, vol. 18, no.
+23, Art. 12320, Dec. 2026 (systematic review). https://doi.org/10.3390/su182312320
+[2] A. Ghasemkhani, R. Sanjeev Haridas, S. M. Sajjadi Mohammadabadi, and L. Yang, “Feature Collusion Attack on
+PMU Data-Driven Event Classification,” in Proc. IEEE PES Innovative Smart Grid Technologies Conference (ISGT),
+Washington, DC, Feb. 2024. https://doi.org/10.1109/ISGT59692.2024.10454151
+Respectfully submitted,
+Seyed Mahmoud Sajjadi Mohammadabadi (Mahmoud Sajjadi), Ph.D. | Individual Technical Capacity
+Email: mahmoud.sajjadi@gmail.com | LinkedIn: https://www.linkedin.com/in/mahmoudsajjadi/
+Google Scholar: https://scholar.google.com/citations?user=tkhCR5IAAAAJ&hl=en | WoS ResearcherID: IAQ-
+1823-2023
+December 7, 2026
+Page 3 of 3
