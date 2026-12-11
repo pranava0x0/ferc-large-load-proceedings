@@ -1,0 +1,2502 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+) 
+ISO New England Inc., et al. 
+) 
+) 
+ 
+Docket No. ER27-484-000 
+ 
+ 
+MOTION TO INTERVENE  
+AND PROTEST OF THE DATA CENTER COALITION
+--- PAGE 2 ---
+i 
+TABLE OF CONTENTS 
+I. 
+INTRODUCTION ...............................................................................................................2 
+II. 
+PROTEST ............................................................................................................................6 
+A. 
+ISO-NE’s Proposal To Deny Large Loads Comparable Access To 
+Transmission Service Is Unduly Discriminatory And Contrary To Open 
+Access ......................................................................................................................6 
+1. 
+ISO-NE Has Not Justified Limiting Large Loads’ Access To 
+Legacy Transmission Services .....................................................................9 
+2. 
+The BYONC Requirement Is Unduly Discriminatory And 
+Inconsistent With The Pro Forma OATT .................................................12 
+3. 
+Curtailing NFCDS And ICDS Based On Market Prices Is Unduly 
+Discriminatory And Inconsistent With The Pro Forma OATT ................17 
+B. 
+ISO-NE’s BYONC Requirement And Curtailment Framework Unlawfully 
+Intrude On State Authority Over Retail Service ....................................................21 
+1. 
+Imposing A Federal Capacity Procurement Obligation On Retail 
+Customers Is Inconsistent With The FPA’s Jurisdictional Limits .............22 
+2. 
+FERC Lacks Jurisdiction To Approve A Curtailment Framework 
+Based On The Retail Characteristics Of Customers ..................................25 
+C. 
+ISO-NE Has Not Demonstrated That Its Proposed BYONC Requirement 
+Is Just And Reasonable ..........................................................................................29 
+D. 
+Economic Curtailment Of NFCDS Will Distort Market Prices .............................33 
+E. 
+ISO-NE Has Not Demonstrated That Automatically Converting ICDS To 
+NFCDS Is Just And Reasonable ............................................................................36 
+F. 
+Charging The RNS Rate For Inferior Service Is Unjust And Unreasonable .........39 
+G. 
+Certain Aspects Of The Proposed Application Process Have Not Been 
+Shown To Be Just and Reasonable ........................................................................43 
+1. 
+The Filing Parties Have Not Supported Requiring Completion Of 
+A Transmission Owner Interconnecting Facilities Study Before A 
+Large Load May Enter The ISO-NE Study Process ..................................43 
+2. 
+The Commission Should Reject The Proposal To Require 
+Duplicative Security...................................................................................45 
+H. 
+ISO-NE’s Grandfathering Proposal Does Not Adequately Protect Existing 
+Commercial Arrangements ....................................................................................47 
+1. 
+ISO-NE Has Not Demonstrated That Its Proposal Will Avoid 
+Disrupting Existing Commercial Arrangements ........................................49 
+2. 
+The Commission Should Direct ISO-NE To Modify Its 
+Grandfathering Proposal ............................................................................53 
+a. 
+ISO-NE’s Proposal Should Apply Prospectively ..........................53 
+b. 
+Grandfathering Should Be Based On Objective 
+Benchmarks Of Project Maturity ...................................................54
+--- PAGE 3 ---
+ii 
+c. 
+Customers That Do Not Qualify For Grandfathering Should 
+Be Given A Reasonable Implementation Period To Comply 
+With New Operational Requirements ............................................56 
+d. 
+Exempt Demand Should Remain Exempt .....................................58 
+I. 
+The Cost Recovery Agreement Has Not Been Shown To Be Just And 
+Reasonable .............................................................................................................59 
+1. 
+The Terms Of The Proposed CRA Exceed The Commission’s 
+Jurisdiction .................................................................................................59 
+2. 
+The Terms And Conditions Of The CRA Have Not Been Shown 
+To Be Just And Reasonable .......................................................................64 
+a. 
+The ISO-NE Tariff And CRA Should Be Modified To 
+Avoid The Risk Of Duplicative Security .......................................64 
+b. 
+The CRA Should Not Be Used To Impose Operational, 
+Metering, And Similar Requirements ............................................67 
+c. 
+The Cost Recovery Charge Has Not Been Shown To Be 
+Just And Reasonable ......................................................................69 
+d. 
+Cost Recovery Charge Payments Should Reduce The Exit 
+Fee ..................................................................................................71 
+J. 
+ISO-NE Leaves Core Operational Terms Undefined ............................................72 
+1. 
+The Substance Of ISO-NE’s Operational Requirements Must Be 
+Subject To Commission Review ................................................................72 
+a. 
+The Rule Of Reason Requires That Core Operational 
+Requirements Be Included In The Tariff .......................................72 
+b. 
+Commission Oversight Is Necessary To Avoid A 
+Patchwork Of Technical Requirements .........................................75 
+2. 
+ISO-NE’s Proposal To Subject Large Load Transmission 
+Customers To More Severe Penalties For Reporting Violations 
+Than RNS Customers Is Unduly Discriminatory ......................................77 
+III. 
+MOTION TO INTERVENE ..............................................................................................78 
+IV. 
+CORRESPONDENCE AND COMMUNICATIONS .......................................................79 
+V. 
+CONCLUSION ..................................................................................................................80
+--- PAGE 4 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+) 
+ISO New England Inc., et al. 
+) 
+) 
+ 
+ Docket No. ER27-484-000
+MOTION TO INTERVENE  
+AND PROTEST OF THE DATA CENTER COALITION 
+ 
+Pursuant to Rules 211, 212 and 214 of the Rules of Practice and Procedure of the Federal 
+Energy Regulatory Commission (“FERC” or the “Commission”)1 and the Commission’s 
+November 13, 2026 Combined Notice of Filings #2,2 the Data Center Coalition (“DCC”)3 hereby 
+moves to intervene and submits this protest of the proposed revisions to the ISO New England Inc. 
+Transmission, Markets and Services Tariff (“Tariff”) filed by ISO New England Inc. (“ISO-NE”), 
+the New England Power Pool Participants Committee, the Participating Transmission Owners 
+Administrative Committee on behalf of the Participating Transmission Owners and certain 
+Participating Transmission Owners (“PTOs,” and,  together, the “Filing Parties”),4 related to the 
+integration of large loads onto the ISO-NE transmission system.5 
+ 
+1 18 C.F.R. §§ 385. 211, 385.212 and 385.214. 
+2 ISO New England Inc., et al., Docket Nos. ER27-484-000, et al., Combined Notice of Filings #2 (Nov. 13, 
+2026). 
+3 DCC is a membership organization of leading data center owners and operators.  Public testimony and 
+written comments submitted by DCC do not necessarily reflect the views of each individual DCC member.  A list of 
+current DCC members is accessible at https://www.datacentercoalition.org/members. 
+4 The ISO-NE PTOs include Central Maine Power Company, Connecticut Transmission Municipal Electric 
+Energy Cooperative, Eversource Energy Service Company on behalf of The Connecticut Light and Power Company, 
+Public Service Company of New Hampshire, and NSTAR Electric Company, Fitchburg Gas and Electric Light 
+Company, Green Mountain Power Corporation, The Narragansett Electric Company d/b/a Rhode Island Energy, New 
+England Power Company d/b/a National Grid, New Hampshire Transmission, LLC, The United Illuminating 
+Company, Unitil Energy Systems, Inc., Vermont Electric Cooperative, Inc., Vermont Transco LLC, and Versant 
+Power. 
+5 ISO New England Inc., Docket No. ER27-484-000, Revisions to ISO New England Inc. Transmission, 
+Markets and Services Tariff Related to the Integration of Large Loads to the Transmission System (Nov. 13, 2026) 
+(“Filing”).
+--- PAGE 5 ---
+2 
+I. 
+INTRODUCTION 
+In its June 18, 2026 order initiating this proceeding, the Commission set out to accomplish 
+several interrelated objectives.  First and foremost, the Commission recognized an urgent need for 
+clear and consistent tariff rules governing transmission service to large loads, so that such loads 
+are “able to connect to the transmission system in a timely, orderly, and non-discriminatory 
+manner.”6  Those rules, in turn, were intended to ensure the “timely, efficient, and reliable 
+integration of large and co-located loads onto the transmission system.”7  At the same time, the 
+Commission made clear that existing customers must be protected from the risk of cost shifting8 
+and that reliability must be safeguarded through study procedures and operational requirements 
+that reflect the characteristics of large loads.9  Finally, the Commission looked beyond 
+interconnection itself to the resource adequacy challenges presented by rapid load growth, 
+encouraging measures to increase the pace at which new generating capacity is added in the 
+region.10 
+DCC shares each of these objectives.  DCC and its members have been at the forefront of 
+efforts across the country to accommodate the growth of data centers and other large loads while 
+maintaining reliability and protecting retail customers.  DCC members have joined governors, 
+utilities, and other data center developers in support of the Ratepayer Protection Pledge.11  DCC 
+also has worked alongside state regulators to develop model retail tariffs and emergency load-
+ 
+6 ISO New England Inc., 195 FERC ¶ 61,215, at P 7 (2026) (“Show Cause Order”) (quoting Interconnection 
+of Large Loads to the Interstate Transmission Sys., 195 FERC ¶ 61,045, at P 2 (2026)). 
+7 Id. at P 2. 
+8 Id. at PP 3, 66. 
+9 Id. at P 118; id. (Comm’r Rosner, concurring at P 5). 
+10 Id. at PP 118-119. 
+11 Ratepayer Protection Pledge, THE WHITE HOUSE, Proclamation No. 11014, 91 Fed. Reg. 11439 (Mar. 4, 
+2026).  See also Show Cause Order at P 67.
+--- PAGE 6 ---
+3 
+reduction programs that facilitate the integration of new large loads while protecting retail 
+customers.12   
+DCC commends ISO-NE and the PTOs for the substantial effort reflected in the Filing.  
+Developing an entirely new framework governing the interconnection and provision of 
+transmission service to Large Loads is a difficult undertaking and the Filing Parties were asked to 
+do so on a compressed timeline.  As Commissioner Rosner observed, implementing reforms to 
+reliably integrate large loads onto the transmission system will “not be easy.”13  Many elements of 
+the Filing reflect a genuine effort to respond to the Commission’s directives, including the creation 
+of a defined application and study process and the posting of network upgrade cost information.14 
+Nevertheless, DCC is concerned that the framework outlined in the Filing would 
+undermine the very objectives that the Show Cause Order sought to advance.  Rather than 
+providing Large Loads with clear, timely, and non-discriminatory pathways to power, the Filing 
+would erect new barriers to entry for Large Loads, introduce significant new uncertainty about the 
+terms on which they may obtain service, and create confusion about how key elements of the 
+framework will be applied. 
+DCC’s most significant concerns stem from a premise that runs throughout the Filing: that 
+transmission customers serving Large Loads should no longer have access to transmission service 
+comparable to the transmission service that is available to serve every other load in New England.  
+The Show Cause Order did not direct ISO-NE to limit the access of Large Loads to Regional 
+Network Service (“RNS”) and other legacy transmission services.  To the contrary, the 
+ 
+12 See e.g., Letter to Ms. Paula Conboy and Mr. David Mills from VA SCC Chair, Kelsey Bagot and DCC 
+President & CEO, Josh Levi (June 30, 2026), https://www.pjm.com/-/media/DotCom/committees-groups/cifp-
+rbp/2026/20260630/20260630-written-comments---va-scc-and-data-center-coalition.pdf. 
+13 Show Cause Order (Comm’r Rosner, concurring at P 16). 
+14  See Filing, Transmittal Letter at 12-13, 34-35.
+--- PAGE 7 ---
+4 
+Commission recognized that RNS, Local Network Service, and Local Point-to-Point Service 
+“remain just and reasonable options” for Eligible Customers serving large loads, and it proposed 
+new transmission services to supplement those options for customers that are willing and able to 
+limit their withdrawals from the transmission system.15   
+Yet, if accepted, ISO-NE’s proposal would appear to deprive Eligible Customers serving 
+Large Loads of access to RNS and other legacy transmission services.  These customers would 
+instead be required to choose from a limited set of new contract demand services that include 
+restrictions and limitations that would not apply to any other class of transmission customers 
+within ISO-NE.  To obtain Firm Contract Demand Service (“FCDS”), Eligible Customers serving 
+Large Loads would be required to demonstrate that they have complied with a new “bring your 
+own new capacity” (“BYONC”) requirement by designating sufficient new capacity resources to 
+meet the requested amount of service.16   If a Large Load cannot meet this BYONC requirement—
+the terms and conditions of which have yet to be defined—the Eligible Customer providing it 
+service would be relegated to Non-Firm Contract Demand Service (“NFCDS”) or Interim Contract 
+Demand Service (“ICDS”) that would be curtailed whenever the Large Load’s applicable 
+locational marginal price (“LMP”) exceeds $250/MWh.17  And ISO-NE’s proposed tariff language 
+suggests that Eligible Customers with Large Loads meeting BYONC requirements would 
+nevertheless be limited to receiving a level of transmission service that is inferior to the service 
+RNS customers receive.  The net result of these proposals would be to deny transmission customers 
+serving Large Loads comparable access to transmission service and the ISO-NE markets based 
+ 
+15 Show Cause Order at P 102 (stating that RNS, Local Network Service, and firm and non-firm Local Point-
+to-Point Transmission Service “remain just and reasonable options for an Eligible Customer to take on behalf of a 
+flexible large load,” while preliminarily finding that “new transmission services should be available to reflect the 
+operational reality that large loads may use the transmission system to differing extents”). 
+16 Filing, Proposed Tariff § II.59.1.  See also id., Transmittal Letter at 13-14. 
+17 Id., Transmittal Letter at 12-13, 28-29.
+--- PAGE 8 ---
+5 
+solely on the characteristics of the retail customers they serve in a manner that is unduly 
+discriminatory and inconsistent with the open access principles of Order Nos. 888 and 890.18  
+The Filing also oversteps the jurisdictional lines drawn by the Federal Power Act (“FPA”), 
+which reserves to the states exclusive authority over retail sales of electricity.19  The BYONC 
+requirement would condition the availability of firm transmission service to serve particular retail 
+customers on those customers’ procurement of new capacity—the same defect that led the 
+Commission to reject the BYONC requirement that PJM Interconnection, L.L.C. (“PJM”) 
+proposed in connection with its Interim Resource Adequacy Service (“IRAS”) proposal.20  The 
+proposed Large Load Cost Recovery Agreement (“CRA”) goes further still, making the retail 
+customer a direct party to a Commission-jurisdictional agreement and binding it to a 40-year take-
+or-pay obligation, operational and curtailment requirements, and an Exit Fee.21  Specifying the 
+terms of retail service, however, “is a job for the States alone.”22  DCC fully supports protecting 
+other customers from cost shifting, but that goal can and must be achieved by placing obligations 
+ 
+18 Promoting Wholesale Competition Through Open Access Non-discriminatory Transmission Services by 
+Public Utilities; Recovery of Stranded Costs by Public Utilities and Transmitting Utilities, Order No. 888, 61 Fed. 
+Reg. 21,540 (May 10, 1996), FERC Stats. & Regs. ¶ 31,036 (1996) (“Order No. 888”), order on reh’g, Order No. 
+888-A, 62 Fed. Reg. 12,274 (Mar. 14, 1997), FERC Stats. & Regs. ¶ 31,048 (1997) (“Order No. 888-A”), order on 
+reh’g, Order No. 888-B, 81 FERC ¶ 61,248 (1997), order on reh’g, Order No. 888-C, 82 FERC ¶ 61,046 (1998), aff’d 
+in relevant part sub nom. Transmission Access Pol’y Study Grp. v. FERC, 225 F.3d 667 (D.C. Cir. 2000), aff’d sub 
+nom. New York v. FERC, 535 U.S. 1 (2002); Preventing Undue Discrimination and Preference in Transmission 
+Service, Order No. 890, 118 FERC ¶ 61,119 (2007) (“Order No. 890”), order on reh’g and clarification, Order No. 
+890-A, 121 FERC ¶ 61,297 (2007), order on reh’g, Order No. 890-B, 123 FERC ¶ 61,299 (2008) (“Order No. 890-
+B”), order on reh’g and clarification, Order No. 890-C, 126 FERC ¶ 61,228 (2009), order on clarification, Order No. 
+890-D, 129 FERC ¶ 61,126 (2009). 
+19 See 16 U.S.C. § 824(b)(1); FERC v. Elec. Power Supply Ass’n, 577 U.S. 260, 264-66 (2016) (“EPSA”) 
+(holding that the FPA “places beyond FERC’s power, and leaves to the States alone, the regulation of ‘any other 
+sale’—most notably, any retail sale—of electricity”). 
+20 PJM Interconnection, L.L.C., 197 FERC ¶ 61,019, at PP 15, 77 (2026) (“IRAS Order”). 
+21 Filing, Proposed Tariff, Att. V, Arts. 2.2, 8.9 & App. C-2. 
+22 Tri-State Generation & Transmission Ass’n, 193 FERC ¶ 61,070, at P 50 (2025) (“Tri-State”) (quoting 
+EPSA, 577 U.S. at 280).
+--- PAGE 9 ---
+6 
+on the Eligible Customer taking transmission service and leaving retail cost allocation to state 
+regulators. 
+The Filing raises several additional concerns, many of which stem from a common 
+problem: uncertainty about what will actually be required of Eligible Customers and the Large 
+Loads they serve.  Among other things, ISO-NE would leave the substance of its operational 
+requirements—including ride-through and ramp-rate requirements—to Operating Procedures that 
+have not yet been written and will not be filed with the Commission, while subjecting Large Load 
+Transmission Customers to harsher consequences for reporting lapses than other customers face.  
+Compounding that uncertainty, the grandfathering proposal would not adequately protect the 
+existing commercial arrangements the Commission directed ISO-NE to preserve, and the Filing 
+offers no reasonable implementation period for Eligible Customers and Large Loads to come into 
+compliance.   
+DCC remains committed to working with ISO-NE, the PTOs, the New England states, and 
+other stakeholders to develop a durable framework that integrates Large Loads reliably, protects 
+existing customers from inappropriate cost shifts, and supports the development of the new 
+generation the region needs.  But the framework outlined in the Filing is not that path.  For the 
+reasons explained below, DCC respectfully requests that the Commission reject the proposed 
+BYONC requirement and mandatory price-based curtailment mechanism, and direct ISO-NE and 
+the PTOs to make the additional modifications described herein. 
+II. 
+PROTEST 
+A. 
+ISO-NE’s Proposal To Deny Large Loads Comparable Access To 
+Transmission Service Is Unduly Discriminatory And Contrary To Open 
+Access 
+In response to the Show Cause Order, ISO-NE proposes to fundamentally restructure the 
+terms on which transmission customers serving Large Loads may access the New England
+--- PAGE 10 ---
+7 
+transmission system.  At the regional level, transmission service for Large Loads would be limited 
+to three new Large Load transmission services: FCDS, ICDS, and NFCDS (collectively, the 
+“Large Load Transmission Services”).23  Each of the PTOs also proposes to adopt corresponding 
+services over Local Facilities paralleling ISO-NE’s proposed contract demand services.24  With 
+the exception of certain grandfathered customers, transmission customers would appear to no 
+longer be permitted to use RNS or any other legacy transmission service to serve customers 
+meeting the definition of a Large Load within the ISO-NE region.25  FCDS would be available 
+only to a Large Load Eligible Customer that satisfies the BYONC requirements by demonstrating 
+that it will “[d]esignate, or cause to be designated, sufficient new capacity resources to meet the 
+requested amount of Firm Contract Demand Service for the Large Load.”26  Transmission 
+customers serving Large Loads that do not meet these BYONC requirements would be limited to 
+taking ICDS—a temporary non-firm service available until the BYONC requirements are satisfied 
+and any required network upgrades are constructed—or NFCDS.27  Both non-firm services would 
+be subject to “price-based re-dispatch” (i.e., curtailment) of the Large Load’s withdrawals 
+whenever the Large Load’s applicable LMP exceeds a static Large Load Re-Dispatch Price of 
+$250/MWh.28 
+ISO-NE must carry two related but distinct burdens to justify this proposal.  First, ISO-NE 
+must demonstrate that its proposal is just and reasonable and not unduly discriminatory or 
+preferential consistent with section 205 of the FPA.  Second, and in addition, ISO-NE must 
+ 
+23 Filing, Transmittal Letter at 27. 
+24 Id. at 75.  
+25 Id. at 27-32. 
+26 Id. at 85 (quoting Proposed Tariff § II.59.1).  See also id. at 27. 
+27 Id. at 27, 89. 
+28 Id. at 27, 31.  See also id., Testimony of Dennis Cakert on Behalf of ISO New England Inc. at 8-10 (“Cakert 
+Testimony”).
+--- PAGE 11 ---
+8 
+demonstrate that its proposal will result in the provision of transmission service that is consistent 
+with or superior to the pro forma open access transmission tariff (“OATT”) that the Commission 
+adopted in Order Nos. 888 and 890—a burden that the Commission has described as “‘difficult to 
+meet’” and “‘significant.’”29  ISO-NE’s proposal fails on both counts.   
+At its core, ISO-NE’s proposal suffers from the same flaw as the BYONC requirement that 
+the Commission recently rejected in PJM: it would systematically afford transmission customers 
+serving Large Loads less favorable access to transmission service—and, ultimately, to the ISO-
+NE markets—than other transmission customers in New England.  Transmission customers 
+serving Large Loads would lose access to RNS and other legacy transmission services and would 
+be limited to a more restrictive, inferior, set of transmission service products subject to conditions 
+that no other transmission customers are required to meet.  ISO-NE offers little more than 
+generalized assertions that Large Loads are unique to justify this disparate treatment.  But as the 
+Commission made clear in rejecting PJM’s IRAS proposal, generic references to the characteristics 
+of Large Loads are not sufficient to justify affording inferior treatment to these customers.30  
+At the same time, ISO-NE’s proposal to condition access to firm service on BYONC 
+requirements and to subject Large Loads to price-based redispatch abandons central tenets of the 
+Commission’s pro forma OATT.  Since Order No. 888, the Commission has ensured that all 
+customers have a comparable opportunity to obtain firm and non-firm transmission service 
+ 
+29 Xcel Energy Servs. v. FERC, 41 F.4th 548, 558 (D.C. Cir. 2022) (quoting Standardization of Small 
+Generator Interconnection Agreements & Procedures, Order No. 2006, 111 FERC ¶ 61,220, at P 547 (2005)).  See 
+also Order No. 890 at PP 109, 158 (acknowledging that regional transmission organizations (“RTO”) and independent 
+system operators (“ISO”) are subject to the consistent with or superior to standard for deviations from the pro forma 
+OATT). 
+30 IRAS Order at P 94 (“[W]e find that PJM’s generic references to these retail customer characteristics 
+without more detail are insufficient evidence to counter the current resource adequacy construct in PJM, i.e., that PJM 
+will procure sufficient capacity to serve all NITS load in the PJM Region.  Therefore, we find that, in its current filing, 
+PJM did not adequately support its proposal to treat Electric Distributors and LSEs differently based on the 
+characteristics of their retail customers.”).
+--- PAGE 12 ---
+9 
+necessary to meet their load-serving obligations by requiring transmission providers to grant 
+service based on the physical transmission capacity of the grid and prohibiting transmission 
+providers from withholding available transmission capacity.31  Under ISO-NE’s proposal, 
+however, transmission customers serving Large Loads could be denied service even when physical 
+capacity is available, effectively converting the OATT into a resource adequacy mechanism, which 
+the Commission has held it is not.32  
+DCC does not dispute that the rapid growth of Large Loads requires market reforms, and 
+DCC supports efforts to integrate Large Loads in a manner that does not undermine resource 
+adequacy.  But denying comparable access to transmission service and the ISO-NE markets to one 
+class of customers will not resolve these resource adequacy challenges.  It does not add a single 
+megawatt (“MW”) of capacity to the region.  It simply reallocates access to the existing grid and 
+markets away from transmission customers serving Large Loads and toward everyone else, based 
+on the identity of the retail customer being served rather than on available transmission capacity 
+or objective and non-discriminatory priority rules.  That is exactly the type of discrimination the 
+pro forma OATT was adopted to prevent. 
+1. 
+ISO-NE Has Not Justified Limiting Large Loads’ Access To Legacy 
+Transmission Services 
+Although ISO-NE does not expressly state that it is proposing to limit access to RNS and 
+other legacy transmission services for Eligible Customers serving Large Loads, that is the clear 
+implication of its Filing and proposed tariff language.33  RNS and other legacy transmission 
+ 
+31  See Order No. 888-A, 62 Fed. Reg. at 12,469 (pro forma OATT § 13.2), 12,472 (pro forma OATT §§ 
+15.1-15.2), 12,477 (pro forma OATT § 29.2); Order No. 890 at PP 2, 86. 
+32 Order No. 890-B at P 175.    
+33 Filing, Proposed Tariff § II.56 (stating that “[a] Large Load Eligible Customer may apply for the provision 
+of Firm Contract Demand Service and Non-Firm Contract Demand Service”); id. § II.J (stating that exempt demand 
+shall be treated as a Large Load if the customer’s demand increases by 50 MW or more and “shall transition to Firm 
+Contract Demand Service”); id., Transmittal Letter at 24 (indicating that demand that does not qualify for 
+grandfathering shall be treated as a Large Load and will be subject to the requirements of Part II.J. of the Tariff).
+--- PAGE 13 ---
+10 
+services have long been relied upon by load-serving entities within the ISO-NE region to serve 
+their load.  Going forward, however, Eligible Customers serving Large Loads within the ISO-NE 
+region would be required to select one of the three Large Load Transmission Services outlined in 
+the Filing and would appear to be denied access to RNS and other legacy transmission services.34   
+Importantly, nothing in the Show Cause Order requires ISO-NE to limit the availability of 
+RNS and other transmission services to Eligible Customers serving Large Loads.  The Show Cause 
+Order preliminarily found that the existing Tariff was unjust and unreasonable because it does not 
+“include transmission services that reflect Eligible Customers taking transmission service on 
+behalf of flexible large loads that are willing and able to limit their use of the transmission system 
+under certain conditions.”35  The Show Cause Order did not direct ISO-NE to replace existing 
+transmission service options for Large Loads with a more restrictive service framework.  To the 
+contrary, the Commission recognized that RNS and other existing transmission services “remain 
+just and reasonable options” for Eligible Customers taking transmission service on behalf of large 
+loads, but preliminarily found that the Tariff also should include “transmission services that reflect 
+the ability and willingness of flexible large loads to limit their use of the transmission system under 
+certain conditions.”36  The Commission explained that making these additional services available 
+could better align service with the way certain large loads use the transmission system, avoid 
+inefficient and costly transmission build-out, and timely interconnect flexible large loads.37 
+But rather than adding transmission service options that reflect the ability of certain loads 
+to limit their reliance on the grid, ISO-NE has used the Show Cause Order as an opportunity to 
+ 
+34 Id., Transmittal Letter at 27-33. 
+35 Show Cause Order at P 102.  
+36 Id. 
+37 See id.
+--- PAGE 14 ---
+11 
+limit Eligible Customers serving Large Loads to a more restrictive menu of transmission services.  
+Notably, ISO-NE does not provide any justification for its proposal to limit access to legacy 
+transmission services for Eligible Customers serving Large Loads, but merely takes it as a given 
+that it is appropriate to limit these customers to a set of restrictive transmission services that are 
+subject to terms and limitations that are not applied to Eligible Customers seeking transmission 
+service to serve other types of load.   
+ISO-NE’s proposal to limit the availability of legacy transmission services to Eligible 
+Customers serving Large Loads is unjust, unreasonable, unduly discriminatory and preferential, 
+and inconsistent with open access requirements.  The pro forma OATT requires that transmission 
+providers make network service and other core transmission service offerings available to any 
+Eligible Customer that applies, meets applicable technical requirements, and executes a service 
+agreement.38  The ISO-NE Tariff includes similar obligations.39  And the Commission has 
+recognized that Eligible Customers serving Large Loads should continue to have access to the 
+same network service available to other customers in other markets.40  Yet, ISO-NE proposes to 
+limit the access of Eligible Customers serving Large Loads to RNS and other legacy transmission 
+services without any justification or meaningful discussion.   
+The Commission should reject ISO-NE’s proposal and reaffirm the findings that it made 
+in the Show Cause Order.  Rather than limiting access to the legacy transmission services that are 
+available to other transmission customers, Eligible Customers serving Large Loads should be 
+ 
+38 See, e.g., Order No. 890-B, App. B § 29.1 (stating that the transmission provider will provide network 
+integration transmission service to “any Eligible Customer” that completes an application, completes applicable 
+technical arrangements, and executes a service agreement). 
+39 ISO-NE Tariff § II.12.1 (“Regional Network Service shall be available to each Eligible Customer.”). 
+40 PJM Interconnection, L.L.C., 193 FERC ¶ 61,217, at P 195 (2025) (“[W]e note that it continues to be just 
+and reasonable for an Eligible Customer taking transmission service on behalf of Co-Located Load to elect, as one of 
+the required transmission services from which the Eligible Customer must choose, to take NITS.”).
+--- PAGE 15 ---
+12 
+permitted to continue to reserve RNS and other legacy transmission services on a basis comparable 
+to other customers.  Although the new Large Load Transmission Services contemplated by the 
+Show Cause Order should be available to provide flexible Large Loads access to transmission 
+service products that reflect their ability to reduce their reliance on the grid, there is no justification 
+for denying Eligible Customers serving Large Loads access to the same transmission products as 
+other Eligible Customers.    
+2. 
+The BYONC Requirement Is Unduly Discriminatory And Inconsistent 
+With The Pro Forma OATT 
+Ultimately, ISO-NE’s decision to require Eligible Customers serving Large Loads that 
+need firm service to take FCDS has less to do with any determination that RNS is unsuitable for 
+Large Loads than with ensuring that every such customer is subject to the new BYONC 
+requirement.  Because FCDS is the only firm service available to a Large Load and is conditioned 
+on the designation of new capacity, limiting the availability of RNS is the mechanism through 
+which ISO-NE makes its BYONC requirement mandatory for any Large Load that requires firm 
+service.   
+ISO-NE’s proposal to provide Large Load Eligible Customers access to firm service on 
+less favorable terms than other customers is unduly discriminatory and preferential.  As the utility 
+proposing disparate treatment, ISO-NE has the burden of demonstrating that there are factual 
+differences between Large Load Eligible Customers and other customers that justify the specific 
+rates, terms, and conditions imposed by the utility.41  ISO-NE has failed to do so here.  
+ ISO-NE attempts to justify its proposal by arguing that a BYONC requirement is necessary 
+“[t]o address resource adequacy concerns associated with the rapid addition of large loads[.]”42  
+ 
+41 Pub. Serv. Co. of Ind. v. FERC, 575 F.2d 1204, 1212 (7th Cir. 1978) (stating that factual differences must 
+not only “justify some rate differences,” but “justify the specific rate differences permitted”).  
+42 Filing, Transmittal Letter at 89.
+--- PAGE 16 ---
+13 
+According to ISO-NE, Large Loads “create unique circumstances” that “require changes to the 
+Tariff to facilitate their integration while ensuring system reliability.”43  But ISO-NE’s general 
+references to the unique characteristics and challenges of Large Loads to justify providing these 
+customers with less favorable treatment are materially indistinguishable from the justification that 
+PJM offered—and the Commission rejected—when proposing a BYONC requirement in 
+connection with IRAS.44  In that case, PJM argued that large loads constitute “a separate category 
+of load” whose integration “poses specific challenges to transmission system operation given their 
+size, operational behavior, and unique potential to impact the transmission system.”45  The 
+Commission rejected those arguments, finding that PJM’s “generic references to these retail 
+customer characteristics without more detail are insufficient evidence” to justify treating 
+transmission customers serving large loads differently than transmission customers serving 
+“equivalent quantities of load growth.”46   
+Like the proposal rejected in the IRAS Order, ISO-NE’s proposal will result in less 
+favorable treatment for Eligible Customers serving Large Loads than Eligible Customers serving 
+other loads that have a comparable impact on resource adequacy.  Compare the position of two 
+transmission customers seeking firm service to meet 200 MW of new load: the first (“Customer 
+A”) is seeking to serve 200 MW of load growth from numerous small customers, none of which 
+individually meets the 50 MW threshold to qualify as a Large Load while the second customer 
+(“Customer B”) is seeking firm service to meet the needs of two 100 MW data centers.  The 
+resource adequacy impact of these requests is the same, as both requests will result in an 
+ 
+43 Id. at 83.   
+44  See IRAS Order at PP 14, 94. 
+45 Id. at P 84. 
+46 Id. at P 94.
+--- PAGE 17 ---
+14 
+incremental increase in the capacity needed to meet resource adequacy requirements within the 
+ISO-NE region.  Yet, Customer A would be able to obtain RNS for the full 200 MW without 
+complying with a BYONC requirement.  Customer B, however, must meet ISO-NE’s BYONC 
+requirement for the full 200 MW or accept non-firm service subject to price-based curtailment.47  
+Such arbitrary differences in treatment are precisely the type of distinctions that the Commission 
+found unsupported in the IRAS Order and are unduly discriminatory and preferential.48 
+ 
+The exclusions from ISO-NE’s proposed definition of Large Load make the point even 
+more clearly.  ISO-NE proposes to exclude entire categories of retail customers from the definition 
+of Large Load regardless of their size, including water treatment facilities, railroads, airports, and 
+“campus facilities that do not have an aggregate exceeding 50 MW of dedicated computational, 
+industrial or commercial process loads each 1 MW or greater, including but not limited to a 
+university campus without a major data center.”49  As a result, a transmission customer seeking 50 
+MW of service for a university or similar campus—even one hosting substantial computing and 
+IT equipment—could obtain firm RNS without designating any new capacity, so long as the 
+campus’s dedicated computational loads of 1 MW or greater do not exceed 50 MW in the 
+aggregate.  A transmission customer seeking 50 MW of service for a data center, in contrast, would 
+be required to meet ISO-NE’s BYONC requirements or accept non-firm service subject to price-
+based curtailment.  ISO-NE has not demonstrated why, between two customers requesting the 
+same amount of capacity, one customer would receive less favorable treatment based solely on the 
+characteristics of the retail customers that it serves.  
+ 
+47 As discussed in Section II.F, even if Customer B fulfilled BYONC requirements it would still receive an 
+inferior level of service to the RNS that Customer A receives.   
+48 IRAS Order at P 94.  See also id. at P 86 (summarizing arguments that the capacity of the system is 
+burdened in the same way by a single new large load and by many new smaller loads). 
+49 Filing, Transmittal Letter at 16 (quoting Proposed Tariff § I.2.2 (definition of Large Load)).  Notably, 
+computational loads below 1 MW are not counted toward this threshold at all.
+--- PAGE 18 ---
+15 
+ 
+This example lays bare that the disparate treatment that would result from ISO-NE’s 
+proposal cannot be justified by resource adequacy concerns.  Instead, ISO-NE’s proposal would 
+result in Eligible Customers receiving less favorable treatment based solely on the characteristics 
+of the retail customers that they serve.  While Eligible Customers serving other types of retail 
+customers would have access to firm service as a matter of course, including individual retail 
+customers of similar size to Large Loads, Eligible Customers serving data centers and other Large 
+Loads would be required to bring their own capacity or accept curtailable service.  ISO-NE has 
+not demonstrated that the characteristics of the retail customers served by an Eligible Customer 
+are a legitimate basis for denying comparable access to firm transmission service. 
+It is not just that customers seeking FCDS will be subject to a BYONC requirement that is 
+not applied to customers seeking RNS that makes ISO-NE’s proposal discriminatory.  ISO-NE’s 
+proposed tariff language suggests that these customers also will receive service that is inferior to 
+that provided to RNS customers.  Compare, for instance, proposed Section II.61.4 of the ISO-NE 
+Tariff, which addresses the curtailment of FCDS, with Section II.20.7, which governs curtailment 
+of RNS for system reliability.  While the language of these sections is similar, they differ in one 
+critical respect: Section II.20.7 requires that any curtailment of RNS be “not unduly discriminatory 
+relative to the Transmission Owners’ or Schedule 20 Service Provider’s use of the Transmission 
+System on behalf of their Native Load Customers,”50 while proposed Section II.61.4 measures 
+non-discrimination only “relative to the Large Load Transmission Customers’ use of the 
+Transmission System on behalf of its Large Loads.”51  The implication appears to be that while 
+RNS customers are guaranteed to receive comparable treatment to native load customers, FCDS 
+ 
+50 ISO-NE Tariff § II.20.7. 
+51 Filing, Proposed Tariff § II.61.4.
+--- PAGE 19 ---
+16 
+customers only would be protected against being treated worse than other customers taking FCDS 
+on behalf of Large Loads.  In that regard, Eligible Customers requesting FCDS would be required 
+not only to meet a BYONC requirement that is not applicable to other firm customers, but would 
+receive service that is inferior to the service provided to customers taking RNS.    
+Even if ISO-NE were able to demonstrate that Large Loads present unique resource 
+adequacy challenges, that would not justify the disparate treatment it has proposed.  To justify 
+subjecting customers to disparate treatment, ISO-NE must identify factual differences that are 
+“material to the inquiry at hand” that justify the specific differences in treatment being proposed.52  
+The relevant inquiry here is the terms on which a transmission customer may obtain access to firm 
+transmission service, and the Commission has long recognized that transmission service and 
+resource adequacy are distinct.  As the Commission has explained, “it is not the responsibility of 
+the transmission provider to ensure that the network customer has sufficient resources to meet its 
+load.”53  Consistent with that principle, the Commission has declined to require network customers 
+to obtain reserves or backup resources as a condition of transmission service.54  It also has made 
+clear that the pro forma OATT’s requirements for designating network resources “are not intended 
+to replace or replicate resource adequacy requirements, which impose distinct obligations on the 
+transmission provider and its customers.”55   
+  The distinction that the Commission has drawn between resource adequacy and 
+transmission service highlights another fundamental shortcoming of ISO-NE’s proposal: the 
+BYONC requirement is not consistent with or superior to the pro forma OATT.  The pro forma 
+ 
+52 N.Y. Indep. Sys. Operator, Inc., 162 FERC ¶ 61,124, at P 10 (2018).  See also Basin Elec. Power Coop., 
+188 FERC ¶ 61,132, at PP 95-96 (2024). 
+53 Order No. 890-B at P 175.    
+54 Id. at P 172. 
+55 Id. at P 175.
+--- PAGE 20 ---
+17 
+OATT ensures that all customers have a comparable opportunity to obtain the firm transmission 
+service necessary to meet their load-serving obligations by requiring transmission providers to 
+grant requests for service based on the physical transmission capacity of the grid and objective 
+priority rules.56  Where existing capacity is insufficient, the transmission provider must expand or 
+modify its system to provide the requested service.57  ISO-NE’s proposal severs that link.  Even 
+where there is ample transmission capacity, an Eligible Customer serving a Large Load would be 
+denied firm service unless it agrees to forgo serving its load with the region’s existing generation—
+a condition that no Eligible Customer serving any other type of retail customer must meet.  And 
+while the OATT was intended to expand the supply options available to transmission customers,58  
+the BYONC requirement would narrow them for one class of customers alone.  ISO-NE’s BYONC 
+requirement is inconsistent with the pro forma OATT and must be rejected.  
+3. 
+Curtailing NFCDS And ICDS Based On Market Prices Is Unduly 
+Discriminatory And Inconsistent With The Pro Forma OATT 
+ 
+ISO-NE’s proposal to curtail ICDS and NFCDS whenever prices exceed $250/MWh is 
+similarly unduly discriminatory and preferential.  Under proposed Section III.1.10.5A of the Tariff, 
+ISO-NE will send a dispatch instruction to re-dispatch all or a portion of a Large Load’s non-firm 
+service whenever the Large Load’s applicable LMP exceeds the Large Load Re-Dispatch Price of 
+$250/MWh.59  And because the Demand Bid price for these services “may not exceed the Large 
+Load Re-Dispatch Price,” a Large Load cannot continue to consume energy when prices exceed 
+ 
+56 Order No. 888, 61 Fed. Reg. at 21,540. 
+57 Order No. 890 at P 901 (explaining that the OATT requires the “transmission provider to expand or upgrade 
+its transmission system or, if it is more economical, plan to redispatch its resources to provide requested firm point-
+to-point service”).  
+58 Order No. 888, 61 Fed. Reg. at 21,547 (“Our goal is to facilitate the development of competitively priced 
+generation supply options, and to ensure that wholesale purchasers of electric energy can reach alternative power 
+suppliers and vice versa.”).  
+59 Filing, Transmittal Letter at 31-32.  See also id., Cakert Testimony at 9-10.
+--- PAGE 21 ---
+18 
+$250/MWh, even if the Large Load Transmission Customer is willing to pay prices in excess of 
+that level.60 
+No other non-firm transmission service in New England is curtailed based on price.  Under 
+the pro forma OATT and the ISO-NE Tariff, a customer taking non-firm service may use the 
+transmission system whenever transmission capacity is available and is subject to curtailment or 
+interruption only when capacity is needed for reliability or to accommodate a customer with a firm 
+or higher service priority.61  Yet under ISO-NE’s proposal a Large Load’s ability to take NFCDS 
+or ICDS is not based on whether transfer capability is available.  Rather, the availability of NFCDS 
+and ICDS is contingent on the Large Load’s applicable LMP not exceeding $250/MWh.62  
+Curtailing non-firm service to Eligible Customers serving Large Loads on economic 
+considerations alone—regardless of whether any transmission constraints exist and when other 
+non-firm service would be respected—is inconsistent with the OATT and unduly discriminatory.   
+ 
+ISO-NE attempts to justify this disparate treatment on the grounds that price-based re-
+dispatch will help address the transmission security and resource adequacy risks posed by Large 
+Loads.63  But the mechanism is not tied to either risk.  Re-dispatch would be triggered whenever 
+the Large Load’s applicable LMP exceeds $250/MWh, even if there is ample transmission capacity 
+and supply available to serve the load, and regardless of whether the Large Load is contributing to 
+any transmission constraint or the region is approaching a capacity scarcity condition.  Where 
+genuine transmission security or resource adequacy risks arise, ISO-NE’s Tariff already addresses 
+them through reliability-based redispatch and curtailment applied on a non-discriminatory basis—
+ 
+60 Id., Transmittal Letter at 32. 
+61 Pro forma OATT § 14.2.  See also ISO-NE Tariff, Schedule 21 – Local Service (Common) § I(2)(b). 
+62 Filing, Transmittal Letter at 31-32. 
+63 Id., Cakert Testimony at 9-14.
+--- PAGE 22 ---
+19 
+provisions that ISO-NE proposes to extend to Large Load Eligible Customers.64  The price-based 
+re-dispatch mechanism does something different: it curtails service to Large Loads in 
+circumstances in which no other customer would be curtailed and in which the system is fully 
+capable of serving them. 
+ 
+ISO-NE also contends that the mechanism will reduce “cost shifting in the energy markets 
+by re-dispatching large loads when the energy price is at a relatively high price for the region[.]”65   
+But ISO-NE’s statement assumes that Large Loads are driving prices up anytime that prices exceed 
+$250/MWh.  All loads contribute equally to demand and have an impact on price.  The 200 MW 
+of load growth from smaller customers discussed above would raise energy prices during tight 
+system conditions to the same extent as 200 MW of data center load, yet only the data center load 
+would be required to curtail.  Additionally, increases in price can be driven by other factors beyond 
+demand, such as transmission and generation outages.  Rather than preventing cost shifting, ISO-
+NE’s proposal merely functions to shut a particular class of customer—Large Loads—out of 
+participating in the wholesale markets whenever prices exceed a particular level. 
+ 
+In the case of a customer taking ICDS, the result of ISO-NE’s proposal may be to deprive 
+the Large Load of the ability to access generation capacity that it has designated to meet ISO-NE’s 
+proposed BYONC mandate.  Under ISO-NE’s proposal, a customer that has requested FCDS will 
+be provided with ICDS until two conditions are met: the capacity designated to fulfill the BYONC 
+requirement has commenced commercial operation and any Large Load Network Upgrades have 
+been placed in service.66  Thus, in practice, a customer that is taking ICDS during the period when 
+ 
+64 Id., Transmittal Letter at 41-42 (describing Proposed Tariff § II.61). 
+65 Id. at 31. 
+66 Id., Proposed Tariff § II.59.1 (“Interim Contract Demand Service shall be provided for the amount of 
+requested Firm Contract Demand Service until such sufficient capacity resources are designated and achieve 
+commercial operation”); id. § II.57.1.1 (“All identified Large Load Network Upgrades shall be in service before a 
+Large Load Transmission Customer can be provided Firm Contract Demand Service for a Large Load.”).
+--- PAGE 23 ---
+20 
+any Large Load Network Upgrades are being constructed may have already funded new capacity 
+that has entered commercial operation and is supplying the region, yet remain subject to price-
+based redispatch as if it had brought no capacity at all.  If, for example, a generator in the area 
+experiences a forced outage and LMPs rise above $250/MWh, ISO-NE would curtail the Large 
+Load even as the capacity it paid for continues to run.  The effect is to force offline the very 
+customer that financed the new capacity, effectively capturing and redirecting this capacity to meet 
+the needs of other customers across the region.  
+ 
+Ultimately, ISO-NE’s proposal would undermine the value of NFCDS and ICDS in a 
+manner that is inconsistent with the objectives of the Show Cause Order.  In the Show Cause Order, 
+the Commission found that the Tariff appeared unjust and unreasonable because it lacked 
+transmission services reflecting a customer’s willingness and ability to limit its withdrawals from 
+the transmission system “under certain conditions,” including through taking non-firm contract 
+demand service and interim contract demand service.67  The purpose of those services is to provide 
+large loads with a faster, more reliable pathway to energization by allowing them to use available 
+transmission capacity in exchange for accepting curtailment when that capacity is not available.68   
+ISO-NE’s Large Load Re-Dispatch Price mechanism undermines that objective.  Many 
+Large Loads will have difficulty planning their operations around a service that may be reduced 
+from one dispatch interval to the next based on movements in energy prices that are unrelated to 
+any constraint on the facilities serving it.  Data centers and other large loads that take non-firm 
+service can and do commit to curtail when the transmission system does not have capacity; they 
+ 
+67 Show Cause Order at P 3. 
+68 Id. at P 99; FERC, Cost Transparency and Customer Protection Initiatives in FERC’s June 2026 Show 
+Cause Orders for Large Load Interconnections (last visited Dec. 3, 2026), https://www.ferc.gov/cost-transparency-
+customer-protection (“The tailored show cause orders encourage each RTO/ISO to work with its transmission owners 
+and stakeholders to address the challenges to timely interconnect large loads”).
+--- PAGE 24 ---
+21 
+must, however, be able to anticipate when that will occur and plan their operations, backup 
+resources, and commercial commitments accordingly.  But when curtailment is tied to interval-to-
+interval energy price fluctuations—as opposed to the actual transmission capacity—it undermines 
+such predictability.   
+B. 
+ISO-NE’s BYONC Requirement And Curtailment Framework Unlawfully 
+Intrude On State Authority Over Retail Service 
+The FPA grants the Commission jurisdiction over transmission and wholesale sales of 
+electric energy in interstate commerce, but it “limits FERC’s regulatory reach, and . . . maintains 
+a zone of exclusive state jurisdiction” by reserving to the states authority over “any other sale”—
+most notably, any retail sale—of electricity.69  Although “the wholesale and retail markets in 
+electricity are inextricably linked,” the Commission may not adopt any rule or approve any tariff 
+provision that “specifies terms of sale at retail,” “no matter how direct, or dramatic” a proposal’s 
+impact on wholesale rates.70  Nor may FERC approve tariff provisions that “target” those matters 
+left for the states to regulate.71  And a utility may not accomplish indirectly through a Commission-
+jurisdictional tariff what the FPA forbids it to do directly.72 
+The Commission recently applied these principles to reject PJM’s IRAS proposal, which—
+like ISO-NE’s BYONC requirement—would have required load-serving entities serving new large 
+loads to obtain new capacity in an amount at least equal to the load’s peak demand or face 
+curtailment.73  The Commission found that the PJM proposal “appear[ed] to present an 
+ 
+69 16 U.S.C. § 824(b)(1); EPSA, 577 U.S. at 264-66. 
+70 EPSA, 577 U.S. at 265, 280. 
+71 Oneok, Inc. v. Learjet, Inc., 575 U.S. 373, 385 (2015). 
+72 See Hughes v. Talen Energy Mktg., LLC, 578 U.S. 150, 163 (2016).  See also EPSA, 577 U.S. at 288-89 
+(quoting N. Nat. Gas Co. v. State Corp. Comm’n of Kan., 372 U.S. 84 (1963)) (“The FPA ‘leaves no room either for 
+direct state regulation of the prices of interstate wholesales’ or for regulation that ‘would indirectly achieve the same 
+result.’”). 
+73 IRAS Order at PP 12, 14.
+--- PAGE 25 ---
+22 
+impermissible intrusion on retail rate regulation” because it placed obligations directly on new 
+large loads, which are, “for the most part, retail customers,” and dictated “which retail customers 
+taking retail service will be curtailed.”74  ISO-NE’s proposal to impose a BYONC requirement and 
+retail curtailment scheme on Large Loads suffers from the same jurisdictional defects as IRAS. 
+1. 
+Imposing A Federal Capacity Procurement Obligation On Retail 
+Customers Is Inconsistent With The FPA’s Jurisdictional Limits 
+Although ISO-NE has provided little detail regarding its proposed BYONC requirement in 
+this proceeding,75 it is nevertheless sufficiently clear that its BYONC requirement suffers the same 
+jurisdictional defect as PJM’s IRAS in that it imposes obligations on a subset of retail customers.  
+ISO-NE’s proposed tariff language states that, “[t]o receive the requested amount of Firm Contract 
+Demand Service for a Large Load, the Large Load Eligible Customer shall designate, or cause to 
+be designated, sufficient new capacity resources to meet the requested amount of Firm Contract 
+Demand Service for the Large Load.”76  ISO-NE is candid that the intent of its proposal is to 
+“requir[e] new Large Loads to ‘bring their own’ incremental new capacity” and that its proposed 
+tariff language provides “notice that Large Loads must bring their own new capacity.”77  Where 
+the BYONC requirement is not met, Large Loads, which ISO-NE proposes to define as particular 
+classes of retail customers, will be limited to transmission service that is subject to price-based 
+“redispatch, curtailment, interruption and load shedding” procedures.78  The result of ISO-NE’s 
+ 
+74 Id. at P 77. 
+75 Filing, Transmittal Letter at 85 (noting that “the ISO anticipates filing the detailed supporting rules 
+implementing these [BYONC] concepts with the Commission in 2027.”).  
+76 Id., Proposed Tariff § II.59.1; id., Transmittal Letter at 85. 
+77 Id., Transmittal Letter at 84.  See also ISO New England Inc., et al., Docket No. EL26-72-000, 
+Informational Report (July 20, 2026) (“ISO-NE anticipates including a statement in its filing to comply with the June 
+18 Order that will put Eligible Customers on notice that large loads must ‘bring your own new generation.’”). 
+78 Filing, Proposed Tariff, Schedule 21-Common, Part IV § 1.
+--- PAGE 26 ---
+23 
+proposal is to target a subset of retail customers by conditioning their ability to obtain firm 
+transmission service on those customers procuring new capacity.   
+Courts and the Commission have consistently found that proposals that seek to impose 
+FERC-jurisdictional obligations on retail customers are inconsistent with the jurisdictional lines 
+drawn by the FPA.  Indeed, in EPSA, the U.S. Supreme Court specifically identified a FERC-
+imposed requirement that retail customers obtain a certain amount of electricity as exceeding the 
+bounds of the FPA: 
+Suppose, to take a far-fetched example, that the Commission issued a regulation 
+compelling every consumer to buy a certain amount of electricity on the retail 
+market.  Such a rule would necessarily determine the load purchased on the 
+wholesale market too, and thus would alter wholesale prices.  But even given that 
+ineluctable consequence, the regulation would exceed FERC’s authority, as defined 
+in §824(b), because it specifies terms of sale at retail—which is a job for the States 
+alone.79 
+ 
+The Court went on to find that FERC’s Order No. 745 did not impose obligations on retail 
+customers because it expressly allowed states and relevant electric retail regulatory authorities to 
+opt out of FERC’s wholesale demand response program.80  Moreover, the Court in EPSA explained 
+that FERC’s “justifications for regulating demand response are all about, and only about, 
+improving the wholesale market.”81  Order No. 745 did not seek to regulate matters the states retain 
+jurisdiction over.  
+The same cannot be said for ISO-NE’s BYONC requirement.  Under ISO-NE’s proposal, 
+a subset of retail customers that ISO-NE has singled out—i.e., industrial or commercial loads with 
+more than 50 MW demand that are not airports, railroads, universities, or one of the handful of 
+other retail customer types ISO-NE has determined should be exempt—will, in practice, be forced 
+ 
+79 EPSA, 577 U.S. at 280. 
+80 Id. at 287. 
+81 Id. at 282.
+--- PAGE 27 ---
+24 
+to either obtain new capacity to meet their demand or face curtailment as a result of the non-firm 
+transmission service that ISO-NE will require Eligible Customers serving them to take.  The fact 
+that ISO-NE’s proposal will impose a capacity procurement obligation on a subset of retail 
+customers should leave little doubt that the proposal impermissibly targets retail customers in 
+violation of the jurisdictional limits of the FPA.  
+To the extent the FPA left any doubt that tariff provisions which impose procurement 
+mandates on retail customers were outside the bounds of FERC’s authority, Congress further 
+dispelled any such doubt in passing the Bipartisan American Affordability and Jobs Act of 2026 
+(“BAAJA”).82  BAAJA expressly provides that “a State may, with respect to retail electric service 
+to computational load owners and computational load operators … condition the provision of retail 
+electric service to a computational load site on the procurement, construction, or contracting by 
+the computational load owner or computational load operator for new generation resources 
+sufficient to serve the demand of the computational load site.”83  BAAJA further clarifies what 
+should have already been clear under the FPA: mandates that require retail customers to procure 
+new generation resources to cover their demand—as ISO-NE’s BYONC requirements would—
+infringe on matters of retail ratemaking Congress has left to the states. 
+ISO-NE’s attempt to characterize its BYONC requirement as a voluntary condition for 
+obtaining firm service that a Large Load may opt out of in favor of non-firm service is also 
+unpersuasive.84  There is nothing voluntary about a choice between complying with a federally 
+prescribed retail procurement mandate and accepting inferior, interruptible service.  Indeed, PJM’s 
+ 
+82 Bipartisan American Affordability and Jobs Act of 2026, H.R. 2347, 119th Congress § 229 (2026). 
+83 Id. § 229(c)(1)(D). 
+84 Filing, Transmittal Letter at 89 (“Importantly, the BYONC requirement is only a condition of Firm Contract 
+Demand Service.  Large Load Transmission Customers have the option to instead take Non-Firm Contract Demand 
+Service and not be subject to the BYONC requirement.”).
+--- PAGE 28 ---
+25 
+proposed new capacity obligation for IRAS provided the same “voluntary” option: an eligible 
+customer serving a new large load could either bring new capacity or accept that its load “may be 
+subject to load reduction requests.”85  The Commission nevertheless found that PJM’s proposed 
+tariff language requiring that certain customers meet BYONC requirements or face curtailment 
+appeared to impose requirements directly on retail customers in violation of the FPA.86   
+2. 
+FERC Lacks Jurisdiction To Approve A Curtailment Framework 
+Based On The Retail Characteristics Of Customers 
+ISO-NE’s Filing makes clear that the determination as to which customers will be targeted 
+for curtailment when prices hit the $250/MWh Large Load Re-Dispatch Price if they fail to meet 
+the BYONC requirement will turn on the retail characteristics of such customers.  For instance, 
+ISO-NE’s proposed tariff language specifies that economic curtailment will apply to Eligible 
+Customers taking NFCDS or ICDS on behalf of a Large Load, which is defined as a “commercial 
+or industrial customer” with a “gross peak demand of 50 MW or greater.”87  Additionally, ISO-
+NE’s economic curtailment requirements will expressly not apply to entire classes of retail 
+customers, including “emergency and municipal services resources such as hospitals, major 
+medical complexes and water treatment facilities,” “transportation and infrastructure resources …, 
+such as railroads and airports,” and certain college campuses.88  In short, ISO-NE is asking the 
+Commission to approve a tariff framework under which it will determine curtailment priority based 
+upon the class of retail customer at issue.   
+ 
+85 PJM Interconnection, L.L.C., Docket No. ER26-3515-000, Proposal of PJM Interconnection, L.L.C. to 
+Establish Interim Resource Adequacy Service and a Large Load Registry to Address System Reliability, Proposed 
+Reliability Assurance Agreement § 7.8 (Aug. 13, 2026). 
+86 IRAS Order at PP 15, 77. 
+87 Filing, Transmittal Letter at 16. 
+88 Id.
+--- PAGE 29 ---
+26 
+The FPA does not provide FERC with authority to impose this curtailment framework on 
+retail customers.89  While ISO-NE explains that its Large Load Cost Recovery Agreement “does 
+not dictate which retail customers will be served or curtailed,”90 it does not make the same claim 
+with respect to customers taking NFCDS or ICDS.  Nor could it.  ISO-NE’s proposed tariff 
+language states that it will “[s]end a Dispatch Instruction to redispatch all or a portion of the Large 
+Load’s Interim Contract Demand Service and/or Non-Firm Contract Demand Service based on the 
+Large Load’s applicable Locational Marginal Price and the Large Load Re-Dispatch Price.”91  This 
+proposed tariff language, if accepted, would allow ISO-NE to directly curtail retail customers that 
+do not meet BYONC requirements.   
+Courts have concluded that FERC’s approval of proposals requiring “the curtailment of 
+electrical transmission on native/retail consumers is unlawful, as it falls outside of the FPA’s 
+specific grant of authority to FERC.”92  On the other hand, courts have found that programs that 
+are carefully crafted to preserve the ability for states to regulate their retail customers—such as the 
+Commission’s wholesale demand response program that allowed states to prohibit retail customers 
+from offering demand response into wholesale markets—are consistent with the FPA’s 
+jurisdictional limits.93  ISO-NE’s proposal, however, includes no ability for states to determine 
+what retail customers will be subject to ISO-NE’s curtailment instructions.  Instead, it is ISO-NE 
+that has sole authority under its proposal to direct the curtailment of the subset of retail customers 
+that are encompassed in its definition of Large Load.  
+ 
+89 Oneok, Inc. v. Learjet, Inc., 575 U.S. 373, 385 (2015); IRAS Order at P 77. 
+90 Filing, Transmittal Letter at 72.  
+91 Id., Proposed Tariff § III.1.10.5A(c)(ii).  
+92 N. States Power Co. v. FERC, 176 F.3d 1090, 1093 (8th Cir. 1999).  See also Tri-State, 193 FERC ¶ 61,070, 
+at P 49 (rejecting large load tariff that “appear[s] to dictate certain terms and conditions for retail sales[.]”). 
+93 EPSA, 577 U.S. at 287.
+--- PAGE 30 ---
+27 
+The extent to which ISO-NE’s curtailment framework targets matters that the FPA has 
+reserved to the states should be clear from a cursory review of state laws and regulations governing 
+retail service in the ISO-NE states.  For instance, state laws, regulations, and commission orders 
+within the ISO-NE region recognize the authority of states to establish the relative curtailment 
+priority of retail customers,94 require electric utilities to implement curtailments in a manner that 
+complies with state law,95 establish interruptible service classes,96 determine eligibility for 
+participation in interruptible rate schedules,97 and establish credits and compensation for customers 
+that interrupt their service.98  ISO-NE’s curtailment framework seeks to override these established 
+state requirements and impermissibly tread into the realm of retail regulation that the FPA has 
+reserved to the states.  
+ISO-NE appears to recognize as much in its transmittal letter.  ISO-NE acknowledges that 
+under PJM’s IRAS proposal the “obligation the Commission found problematic was a mandatory 
+ 
+94 See, e.g., Conn. Gen. Stat. § 16a-12(a) (authorizing energy emergency measures including “programs, 
+controls, standards, priorities and quotas for the allocation, rationing, conservation, distribution and consumption of 
+available energy resources”).  See also Me. Rev. Stat. tit. 35-A, § 3144(1) (establishing priorities for service restoration 
+in an emergency); Mass. Gen. Laws ch. 25, § 4B (addressing the priority of service restoration or continuing 
+availability of service during declared emergencies). 
+95 See, e.g., Vt. Stat. Ann. tit. 30 § 231(b) (barring curtailment of service without commission approval); N.H. 
+Code Admin. R. En 304.03(j)(3) (“A utility shall interrupt or curtail electric service . . . [w]hen required by conditions 
+occurring in the interconnected transmission grid connected to its facilities, to effect temporary load reduction for the 
+common good . . . .”). 
+96 See, e.g., Conn. Agencies Regs. § 16-3-100(a)(4) (defining “[i]nterruptible customer” as “a commercial or 
+industrial customer who contracts with a utility company for utility service on an interruptible basis which usually 
+requires the availability of an alternate fuel”); Vt. P.U.C. Rule 4.901(A) (excluding from reportable outages “the 
+interruption of power to a customer in accordance with the terms of a special contract, approved by the Public Utility 
+Commission, where such contract explicitly envisions that such interruptions may occur”). 
+97 See, e.g., Me. Pub. Serv. Co., Re: Proposed Schedule Revisions to Rate C Requested for Effect on Less 
+Than Statutory Notice, 1993 WL 13812259 (Me. P.U.C. 1993) (limiting eligibility of interruptible service to customers 
+whose “monthly demand requirements during the months from November through March do not exceed 400 KW”); 
+Application of Conn. Light & Power Co. to Implement Time of Use, Interruptible or Load Response, & Seasonal 
+Rates, 2006 WL 3883857 (Conn. Dept. Pub. Util. Control, Dec. 21 2006) (energy independence statute “requires 
+CL&P to offer optional interruptible or demand response rates to customers with maximum demands of 350 kW or 
+greater[.]”). 
+98 See, e.g., In re Pub. Serv. Co. of N.H., 92 NH PUC 195 (June 15, 2007) (approving an increase in the 
+interruption credit from 50% to 100% of the New Hampshire real-time zonal price); In re Narragansett Elec. Co. 2005 
+Summer Load Curtailment Program, 2005 WL 3833644 (R.I. P.U.C., May 31, 2005) (approving a $0.50/kWh 
+curtailment credit and a $3.00 per enrolled kW monthly retainer).
+--- PAGE 31 ---
+28 
+tariff obligation, imposed on a class of retail customers, to curtail their service, which is a term of 
+the retail sale itself.”99  Yet ISO-NE’s proposed tariff language does exactly that: it “redispatch[es] 
+all or a portion of the Large Load’s Interim Contract Demand Service and/or Non-Firm Contract 
+Demand Service.”100  Importantly, ISO-NE is not proposing to send the Large Load Transmission 
+Customer a dispatch instruction that will allow it to then implement curtailment in the order of 
+priority established by its state or other relevant electric retail regulatory authority.  Rather, under 
+the proposed tariff language, the Large Load Transmission Customer appears to have no ability to 
+deviate from ISO-NE’s dispatch instructions; the dispatch instruction requires that the Large Load 
+be curtailed.101  The result is that Large Loads that do not meet BYONC requirements and that are 
+relegated to NFCDS or ICDS will be subject to mandatory curtailment instructions from ISO-NE 
+regardless of the curtailment priority set by their state or other relevant electric retail regulatory 
+authority.   
+The fact that ISO-NE’s BYONC requirement is nominally placed on the Large Load 
+Eligible Customer does not change this analysis.  The Commission has already rejected a similar 
+argument made by PJM that its IRAS proposal imposed obligations only on electric distributors 
+and load-serving entities taking service on behalf of a large load.102  Specifically, the Commission 
+found that PJM’s proposed tariff language required electric distributors and load-serving entities 
+to curtail new large loads and “therefore specifies the class of retail customers that should be 
+curtailed.”103  ISO-NE’s proposed tariff language similarly requires an eligible customer to 
+“designate, or cause to be designated, sufficient new capacity resources to meet the requested 
+ 
+99 Filing, Transmittal Letter at 73 (citing IRAS Order at PP 77, 81).   
+100 Id., Proposed Tariff § III.1.10.5A(c)(ii). 
+101 Id. 
+102 IRAS Order at P 81. 
+103 Id.
+--- PAGE 32 ---
+29 
+amount of Firm Contract Demand Service for the Large Load” or otherwise accept that the Large 
+Load it is taking service on behalf of will be subject to the ISO-NE-imposed curtailment directions 
+highlighted above.104  Indeed, if ISO-NE’s proposed tariff language did not allow it to curtail Large 
+Loads, it would have no basis to conclude that its proposal “requir[es] new Large Loads to ‘bring 
+their own’ incremental new capacity” since it would have no ability to impose the BYONC 
+requirement.105   
+DCC supports efforts to ensure that large loads facilitate the entry of new capacity into the 
+ISO-NE market.  But this goal must be pursued through mechanisms that respect the jurisdictional 
+lines drawn by Congress and reinforced by BAAJA.  ISO-NE’s proposed BYONC requirement 
+fails to respect the FPA’s jurisdictional lines by imposing a procurement obligation and curtailment 
+scheme on retail customers based on their retail characteristics.  Accordingly, the Commission 
+should reject ISO-NE’s proposed BYONC requirement.  
+C. 
+ISO-NE Has Not Demonstrated That Its Proposed BYONC Requirement Is 
+Just And Reasonable 
+ISO-NE’s proposed BYONC requirement has another, independent defect that requires 
+rejection.  ISO-NE has not described what the BYONC requirement actually requires in enough 
+detail for the Commission or the parties to evaluate it.  ISO-NE asks the Commission to make 
+“bring your own new capacity” a condition of FCDS.  But the requirement itself has not yet been 
+defined.  ISO-NE concedes the point.  It states that, “[a]s these are complex concepts, the Tariff 
+Revisions outline these provisions in broad terms, with the objective of giving large loads notice 
+ 
+104 Filing, Proposed Tariff § II.59.1.  
+105 Id., Transmittal Letter at 84.
+--- PAGE 33 ---
+30 
+of this structure.”106  It also says that “[t]he region will work together over the coming months to 
+expand on the concepts and will make a separate filing with the Commission next year.”107  
+“[B]road terms” overstates the level of detail that ISO-NE has provided.  The only 
+substantive statement of the BYONC obligation is new Section II.59.1 of the Tariff.  That provision 
+says only that the Large Load Eligible Customer “shall designate, or cause to be designated, 
+sufficient new capacity resources to meet the requested amount of Firm Contract Demand Service 
+for the Large Load.”108  The other tariff provisions that mention BYONC add nothing to the 
+definition.  They simply make FCDS contingent on meeting Section II.59.1, and they provide 
+ICDS until “sufficient capacity resources” are designated.109  The pro forma service agreement 
+does the same: it leaves a blank for a “[d]escription of designated capacity resource(s).”110  
+Nowhere does the Tariff say what “new” means, what counts as a “capacity resource,” or how 
+“sufficient” will be measured. 
+A placeholder requirement is the opposite of what the Show Cause Order intended.  In the 
+Show Cause Order, the Commission found that the existing Tariff appeared to be unjust and 
+unreasonable because it did not include “sufficiently clear and consistent provisions” regarding 
+the provision of transmission service to Eligible Customers serving Large Loads.111  Allowing 
+ISO-NE to impose a yet-to-be-defined BYONC condition on FCDS will only create additional 
+uncertainty about the rules governing the provision of transmission service to Large Load 
+customers.  Indeed, ISO-NE concedes that the requirements that have yet to be developed 
+ 
+106 Id. at 14. 
+107 Id. 
+108 Id., Proposed Tariff § II.59.1.  See also id., Transmittal Letter at 85. 
+109 Id. § II.57.1.2. 
+110 Id., Att. S, Part II. 
+111 Show Cause Order at P 47.
+--- PAGE 34 ---
+31 
+“include[], but [are] not limited to”: the “definition of ‘new’ in ‘new capacity;’” “accreditation of 
+designated resources;” “locational requirements;” “load forecast and Installed Capacity 
+Requirement;” and “Pay-for-Performance settlement.”112  There is nothing clear about a BYONC 
+requirement whose content has yet to be defined.  
+The Commission recently rejected PJM’s BYONC framework on a far more developed 
+record.  In that case, PJM did not merely propose to establish a BYONC requirement, but filed 
+proposed tariff language outlining the terms and conditions of its proposed requirement.  Yet, the 
+Commission rejected the BYONC requirement given the “lack of justification for many aspects of 
+IRAS and BYONC.”113  ISO-NE’s Filing contains even less detail than PJM’s IRAS filing; ISO-
+NE has not proposed any rule on accreditation or locational and deliverability requirements—the 
+two issues the Commission cited in the IRAS Order.114  It has simply put them on its to-do list for 
+2027.115 
+ISO-NE argues that acceptance of its Filing is necessary so that Large Load Transmission 
+Customers are “placed on notice of the BYONC requirement . . . as of November 14, 2026”116 and 
+that it plans to “engage with stakeholders in 2027 to develop a robust set of rules for BYONC 
+resources, prior to the implementation of the proposed Large Load transmission services in 
+2028.”117  The Commission should not countenance ISO-NE’s effort to end-run the notice 
+requirements of the FPA.  ISO-NE’s proposal to condition access to firm service on a BYONC 
+requirement that has yet to be defined is contrary to the requirement that public utilities file “full 
+ 
+112 Filing, Transmittal Letter at 85. 
+113 IRAS Order at P 14. 
+114 Id. at PP 103, 109.  
+115 Filing, Transmittal Letter at 85. 
+116 Id. at 89. 
+117 Id.
+--- PAGE 35 ---
+32 
+and complete rate schedules and tariffs . . . clearly and specifically setting forth” the rates, terms, 
+and conditions of service.118  And accepting an incomplete proposal would undermine the policies 
+that underlie the notice requirements of the FPA by increasing uncertainty and undermining 
+predictability.119  Ultimately, customers cannot price, finance, or contract for “new capacity” 
+without knowing what qualifies as “new,” how it will be accredited, whether it must be located in 
+a particular zone, or how much is required. 
+The uncertainty created by ISO-NE’s proposal will only be made worse by ISO-NE’s 
+proposed implementation timeline.  ISO-NE will begin accepting Large Load Transmission 
+Service Applications on June 1, 2027.120  Yet, ISO-NE only commits to finalize the BYONC 
+requirements “prior to the implementation of the proposed Large Load transmission services in 
+2028.”121  In practice, this means that an Eligible Customer may be forced to choose between (1) 
+requesting FCDS to meet its service obligations based on a BYONC requirement that is still under 
+development or (2) delaying its request for the transmission service needed to serve its customers.  
+Neither outcome is consistent with the Show Cause Order’s objective of establishing clear and 
+consistent rules that allow large loads to “connect to the transmission system in a timely, orderly, 
+and non-discriminatory manner.”122  
+ A tariff provision that fails to provide customers with adequate notice of applicable 
+requirements and obligations is unjust and unreasonable.123  As the Commission has recognized, 
+ 
+118 18 C.F.R. § 35.1(a).  See also Keyspan-Ravenswood, LLC v. FERC, 474 F.3d 804, 810 (D.C. Cir. 2007).    
+119 West Deptford Energy, LLC v. FERC, 766 F.3d 10, 12 (D.C. Cir. 2014) (recognizing that the filing 
+requirements of the FPA are intended to ensure “evenhandedness, fairness, stability, and predictability”). 
+120 Filing, Proposed Tariff § II.58; id., Transmittal Letter at 33. 
+121 Id., Transmittal Letter at 89. 
+122 Show Cause Order at P 7 (quoting Interconnection of Large Loads to the Interstate Transmission Sys., 
+195 FERC ¶ 61,045, at P 2 (2026)).  See also id. (Chairman Swett, concurring at P 1) (noting the need for reforms that 
+“ensure the timely and orderly interconnection of large loads to the transmission system”). 
+123 See, e.g., Dominion Energy Mktg., Inc. v. ISO New England Inc., 155 FERC ¶ 61,121, at P 17 (2016).
+--- PAGE 36 ---
+33 
+it has a duty to ensure that tariffs “clearly, completely, and unambiguously identify services, rates 
+and terms, and conditions” and it is the “responsibility of the applicant to demonstrate that its 
+proposed tariff achieves these objectives.”124  Because ISO-NE has failed to meet this standard, 
+the Commission should reject the proposed BYONC requirement as unjust and unreasonable. 
+D. 
+Economic Curtailment Of NFCDS Will Distort Market Prices 
+The Commission has recognized that “[a] well-functioning competitive wholesale electric 
+energy market should reflect current supply and demand conditions.”125  In an efficient market, 
+LMPs will reflect the marginal cost of serving demand, including “the value customers place on 
+electric power.”126  Prices that reflect marginal costs “provide a signal to consumers to reduce 
+consumption and a signal to suppliers to increase production or to offer new supplies to the 
+market,” and, in the long run, to “inform investment decisions.”127  On the other hand, offer caps 
+that “suppress LMPs below the marginal cost of production,” even “for only a few hours during 
+the year … could affect long-term price signals”128 and result in “inefficient resource selection.”129 
+The Commission has thus concluded that measures that “increase the likelihood of suppressing 
+prices below the marginal cost of production … run contrary to the Commission’s price formation 
+efforts.”130   
+ISO-NE’s Large Load Re-Dispatch Price runs directly counter to these principles.  By 
+ 
+124 Boston Edison Co., 98 FERC ¶ 61,292, at P 21 (2002). 
+125 Wholesale Competition in Regions with Organized Elec. Mkts., Order No. 719, 125 FERC ¶ 61,071, at P 
+16 (2008) (“Order No. 719”), order on reh’g, Order No. 719-A, 128 FERC ¶ 61,059, order on reh’g, Order No. 719-
+B, 129 FERC ¶ 61,252 (2009). 
+126 Id.  
+127 Offer Caps in Mkts. Operated by Reg’l Transmission Orgs. & Indep. Sys. Operators, Order No. 831, 157 
+FERC ¶ 61,115, at P 5 (2016) (“Order No. 831”), order on reh’g, Order No. 831-A, 161 FERC ¶ 61,156 (2017) 
+(“Order No. 831-A”). 
+128 Order No. 831 at PP 34, 38. 
+129 PJM Interconnection, L.L.C., 146 FERC ¶ 61,078, at P 40 (2014). 
+130 Order No. 831-A at P 11.
+--- PAGE 37 ---
+34 
+automatically removing Large Loads from the market whenever LMPs exceed $250/MWh and 
+capping the demand bid price for non-firm Large Loads at the same level, ISO-NE’s proposal 
+effectively mutes price signals by arbitrarily limiting demand once prices hit ISO-NE’s threshold 
+price.131  Curtailing Large Loads at a fixed price prevents LMPs from reaching the levels that 
+would reflect the true marginal cost of serving these loads and effectively reduces the revenues 
+that would otherwise attract the new supply needed to reliably serve load in the region.  ISO-NE 
+itself emphasizes that New England’s energy market is the channel “through which the vast 
+majority of generators’ revenue flows” and that high forward energy prices are a key factor 
+supporting investment in new resources.132  But ISO-NE’s proposal will systematically limit the 
+highest-priced intervals by curtailing Large Loads.  This cannot be reconciled with Commission 
+policy or ISO-NE’s own stated reliance on energy price signals to incentivize the entry of new 
+supply. 
+The Commission has also recognized that efficient pricing requires allowing demand to 
+bid at the price that it values not being curtailed.  For instance, the Commission has explained that 
+meaningfully increasing demand response bid caps allows “customers [to] express[] their 
+willingness to pay more than the market price cap to continue to receive power during an 
+emergency and hence perhaps avoid being curtailed,” which, in turn, allows market operators to 
+“maintain[] reliability … and allocat[e] energy during a shortage to those who value it most.”133  
+This approach recognizes that allowing loads to indicate to the market the relative value they place 
+on continuing to receive energy will result in more efficient markets than imposing a uniform 
+ 
+131 Filing, Transmittal Letter at 31-32. 
+132 Id. at 83 (“New England’s forward power market prices, which guide resources’ future energy revenue 
+expectations, are among the highest in the nation and remain elevated for coming years.”).  
+133 Order No. 719 at PP 218, 235.  See also Midcontinent Indep. Sys. Operator, Inc., 191 FERC ¶ 61,019, at 
+P 43 (2025).
+--- PAGE 38 ---
+35 
+market price limit.  ISO-NE’s arbitrary $250/MWh curtailment price disregards the relative value 
+Large Loads place on avoiding curtailment and will ultimately serve to undermine the efficient 
+operation of ISO-NE markets.  
+Even if price-based curtailment of non-firm service were appropriate—which, to be clear, 
+it is not regardless of the price level at which curtailment occurs—ISO-NE has not demonstrated 
+that $250/MWh is a just and reasonable curtailment price.  In the limited instances where the 
+Commission has set price thresholds, it has grounded them in record evidence regarding the costs 
+and conditions those thresholds are meant to reflect.134  For instance, in Order No. 831, the 
+Commission set the $2,000/MWh hard cap based on evidence of actual cost-based offers observed 
+during the Polar Vortex, specifically to “reduc[e] the likelihood of suppressing LMPs below the 
+marginal cost of production.”135  ISO-NE has offered no comparable record evidence to support 
+its $250/MWh curtailment price.  The fact that LMPs exceeded $250/MWh in approximately 1% 
+of hours from 2021 through 2025—as ISO-NE contends—says nothing about whether curtailing 
+non-firm Large Loads at that price is necessary to relieve transmission constraints.136  ISO-NE’s 
+analogy to the $250/MWh Replacement Reserves penalty factor fares no better.  A penalty factor 
+reflects the price at which the region will forgo procuring a particular reserve product; it is not a 
+measure of the value of serving load, and ISO-NE does not explain why the value the region 
+assigns to a voluntary reserve service should determine when retail customers’ transmission 
+service is curtailed.137  ISO-NE’s commitment to revisit the $250/MWh price in a 2027 stakeholder 
+ 
+134 See, e.g., Cal. Indep. Sys. Operator Corp., 114 FERC ¶ 61,026, at P 25 (2006) (approving real-time energy 
+bid cap based in part on evidence of natural gas spot prices in California). 
+135 Order No. 831-A at PP 7, 10-12; Order No. 831 at P 90. 
+136 Filing, Transmittal Letter at 31. 
+137 Id. at 31-32.
+--- PAGE 39 ---
+36 
+process only serves to further underscore that this price is at best a placeholder that is unsupported 
+by the record evidence that the FPA requires.138 
+Finally, ISO-NE defends its Large Load Re-Dispatch Price mechanism on the grounds that 
+“using a static price streamlines implementation and is manageable.”139  But the fact that it will 
+not be difficult for ISO-NE to implement a price cap says decidedly little about whether such cap 
+is just and reasonable.  Indeed, as Commissioner Rosner observed in the Show Cause Order, 
+implementing reforms to reliably integrate large loads onto the transmission system will in fact 
+“not be easy…”140  Accordingly, the Commission should direct ISO-NE to remove its Large Load 
+Re-Dispatch Price mechanism and associated redispatch provisions from its proposal and revise 
+the Tariff to allow NFCDS and ICDS customers to take non-firm transmission service when such 
+service is available—regardless of whether implementing such services will be easy.  
+E. 
+ISO-NE Has Not Demonstrated That Automatically Converting ICDS To 
+NFCDS Is Just And Reasonable 
+ICDS is a “temporary, non-firm transmission service provided to a Large Load 
+Transmission Customer requesting Firm Contract Demand Service” before completion of Large 
+Load Network Upgrades and designation of sufficient new capacity under the BYONC 
+requirement.141  ICDS, however, is “available for a term of no more than seven years, or the length 
+of time required to place the required Large Load Network Upgrades in-service, whichever is 
+longer.”142  Once this time frame has expired, a Large Load’s “Interim Contract Demand Service 
+will be permanently transitioned to Non-Firm Contract Demand Service.”143  The proposal does 
+ 
+138 Id. at 32. 
+139 Id. at 31. 
+140 Show Cause Order (Comm’r Rosner, concurring at P 16). 
+141 Filing, Transmittal Letter at 27. 
+142 Id. 
+143 Id. at 89.
+--- PAGE 40 ---
+37 
+not provide any extensions for delays that are beyond the customer’s control or grant ISO-NE 
+discretion to refrain from transitioning the service to NFCDS even where the delay is due to factors 
+that are no fault of the customer.  
+ISO-NE’s proposal to automatically convert ICDS to NFCDS is particularly harsh because 
+ICDS converts to FCDS only once sufficient capacity resources “are designated and achieve 
+commercial operation.”144  However, the only extension of the seven-year ICDS term is for “the 
+length of time required to place the required Large Load Network Upgrades in-service.”145  But 
+Large Load Network Upgrades do not include the Network Upgrades needed to interconnect the 
+generating resource that the customer designates to satisfy BYONC.146  As a result, a Large Load 
+Eligible Customer could designate qualifying new capacity, fund its interconnection, and pursue 
+it diligently and still permanently lose access to FCDS because the generator’s interconnection 
+studies or Network Upgrades are delayed.  In the same vein, a co-located or electrically proximate 
+generator may serve as a designated resource only if it completes ISO-NE’s Cluster Study process 
+to obtain Capacity Network Resource Interconnection Service (“CNRIS”) prior to the seven-year 
+deadline—which may not occur for reasons that are entirely beyond the customer’s control.147  Yet 
+the Filing fails to explain why customers in either of the above circumstances should be 
+automatically relegated to permanent non-firm service.   
+The required conversion is also not justified by any cost causation or reliability concerns.   
+The Filing provides ISO-NE with a range of tools to mitigate any potential reliability concerns 
+ 
+144 Id., Proposed Tariff § II.59.1. 
+145 Id. § II.57.1.2. 
+146 See ISO-NE Tariff, Schedule 22 § 1 (defining “Network Upgrades” as “the additions, modifications, and 
+upgrades to the New England Transmission System required at or beyond the Point of Interconnection to accommodate 
+the interconnection” of a Large Generating Facility); Filing, Proposed Tariff § I.2.2 (defining “Large Load Contingent 
+Facilities” as listing both “unbuilt . . . Network Upgrades, and Large Load Network Upgrades”). 
+147 See Filing, Transmittal Letter at 91-92.
+--- PAGE 41 ---
+38 
+during the period where a customer is taking ICDS.  Where a transmission constraint threatens 
+reliability, ISO-NE may reduce ICDS and NFCDS to relieve it.  ISO-NE can also reduce ICDS 
+and NFCDS for the purpose of “making necessary adjustments to, changes in, or repairs on the 
+Large Load Interconnecting Transmission Owners’ lines, substations and facilities,” where 
+continued service “would endanger persons or property,” and in response to “any adverse 
+condition(s) or disturbance(s).”148  During a system contingency, ISO-NE and the Large Load 
+Eligible Customer must carry out load-shedding procedures, “up to and including the capability to 
+coordinate the remote disconnection of the Large Load.”149  Every Large Load must also install 
+and maintain the control technologies and protection systems needed “to limit withdrawals from 
+the transmission system.”150 And ICDS customers must reduce service before the region enters a 
+Capacity Scarcity Condition (“CSC”).151  Allowing a customer to remain on ICDS while delays 
+outside of its control are resolved imposes no additional reliability risk on the system.   
+Transitioning ICDS customers to permanent non-firm service regardless of the reasons they 
+have not achieved the requirements necessary for FCDS serves only to penalize a customer for 
+delays it did not cause.  The Commission has generally declined to impose consequences on 
+faultless parties.152  This proposal, however, places the risk of study and construction delays on 
+the customer, even where those delays are entirely outside of the customer’s control.  The proposal 
+also undermines the incentive BYONC is meant to create because a Large Load is less likely to 
+ 
+148 Id., Proposed Tariff § II.61.4. 
+149 Id. § II.61.1. 
+150 Id. § II.63.2(d). 
+151 Id., Transmittal Letter at 48, 89. 
+152 See, e.g., Order No. 890 at P 1343 (waiving operational penalties where non-compliance results from 
+“factors or events that are truly beyond [the entity’s] control.”); Sw. Power Pool, Inc., 194 FERC ¶ 61,051, at P 45 
+(2026) (upholding on rehearing provision that “allows for an extension of the commercial operation date if the 
+transmission owner . . . is unable to bring certain required network upgrades in service due to delays in the construction 
+process[.]”).
+--- PAGE 42 ---
+39 
+invest in new capacity if it faces the risk that delays outside its control will permanently foreclose 
+its access to firm service despite it paying to add supply for the region. 
+The Commission should thus direct the Filing Parties to revise the Tariff so that ICDS will 
+not be permanently converted to NFCDS where the customer’s inability to satisfy the requirements 
+for FCDS results from circumstances beyond its control, including delays attributable to actions 
+of ISO-NE.  At a minimum, the Commission should require the Filing Parties to provide a 
+mechanism for extending the ICDS term in such circumstances.   
+F. 
+Charging The RNS Rate For Inferior Service Is Unjust And Unreasonable 
+The Filing proposes three new categories of transmission service: FCDS, ICDS, and 
+NFCDS, along with corresponding local services under the PTOs’ Schedule 21 Local Service 
+Schedules.  Together, these services would allow large loads willing to limit their withdrawals 
+from the grid to obtain service, both regional and local, that reflects their actual use of the system.  
+While the “firmness” of each of these services differs, the PTOs propose to set the rate for each of 
+these services equal to the RNS rate.153  As the PTOs explain, “the rates for FCDS, NFCDS, and 
+ICDS will be numerically identical to the RNS rate.”154 
+The PTOs have not demonstrated that charging for FCDS, NFCDS, and ICDS at the same 
+RNS rate is just and reasonable and not unduly discriminatory or preferential.  As an initial matter, 
+the PTOs have not demonstrated that it is just and reasonable to charge non-firm customers the 
+same rate as RNS customers.  As proposed, “all or a portion of a Large Load’s [ICDS] and 
+[NFCDS] will be re-dispatched when the Large Load’s applicable LMP exceeds a Large Load Re-
+ 
+153 Filing, Proposed Tariff, Schedule 9A (“Amount to be Paid = ((RNS Rate per kilowatt-year) x (Large Load 
+Transmission Customers Firm Contract Demand) x (1/12))”).  See also id. § II.62.1 (requiring payment of Firm 
+Contract Demand, Monthly Non-Firm Contract Demand, and/or Monthly Interim Contract Demand “times the 
+applicable rate as determined in accordance with Schedule 9A.”). 
+154 Id., Transmittal Letter at 75.
+--- PAGE 43 ---
+40 
+Dispatch Price of $250/MWh.”155  Large Load Transmission Customers taking non-firm service 
+are also “required to reduce their wholesale service taken on behalf of a non-firm Large Load prior 
+to the region entering a CSC.”156  The PTOs’ own Local Service Schedules also describe local 
+non-firm service as “provided on an as-available basis and . . . subject to redispatch, interruption, 
+curtailment, and load shedding.”157  RNS customers, by contrast, receive firm service that is not 
+subject to price-based re-dispatch.  In spite of this, under Schedule 9A, a customer taking NFCDS 
+or ICDS pays the exact same per-kilowatt rate as a customer taking RNS.  The result is that 
+customers willing to accept a lower-quality service in order to reduce their impact on the grid will 
+be required to pay the same rate as customers receiving the highest level of service. 
+The PTOs’ proposal is inconsistent with Commission precedent and cost causation 
+principles.  Although the Commission has allowed non-firm rates up to the firm rate in some 
+circumstances, “[i]n most cases, FERC expects that non-firm transmission rates will be priced 
+below the firm rate.”158  Indeed, the Commission has already rejected proposals by PJM 
+transmission owners to charge the same rate for non-firm contract demand service as they charge 
+customers for firm contract demand service.159  In rejecting the PJM transmission owners’ 
+proposal, the Commission explained that charging the same rate for non-firm service as firm 
+service “does not align the charges for transmission service with the benefits received.”160  The 
+Commission also found that charging the same rate for non-firm contract demand service as firm 
+service undermines the value of non-firm transmission service because charging less for non-firm 
+ 
+155 Id. at 31. 
+156 Id. at 89. 
+157 Id., Proposed Tariff, Schedule 21-ES (Part A); id., Schedule 21-Common, Part IV.1; id., Schedule 21-
+NHT § 25. 
+158 Transmission Access Pol’y Study Grp. v. FERC, 225 F.3d 667, 731 (D.C. Cir. 2000). 
+159 PJM Interconnection, L.L.C., 195 FERC ¶ 61,209, at PP 402-407 (2026). 
+160 Id. at P 404.
+--- PAGE 44 ---
+41 
+service incentivizes the use of such service and thereby helps avoid unnecessary network upgrade 
+costs.161 
+The PTOs’ proposal also violates longstanding cost causation principles.  Cost causation 
+principles require that rates “reflect to some degree the costs actually caused by the customer who 
+must pay them.”162  In the context of the rates for firm and non-firm contract demand service, the 
+Commission has said that charging the same rate for both services “is not consistent with cost 
+causation principles” because the rate for non-firm service fails to reflect that customers taking 
+non-firm contract demand service “are willing and able to limit their energy withdrawals from the 
+transmission system under certain conditions and take a transmission service that requires fewer 
+or less costly Network Upgrades to provide.”163  Yet despite ISO-NE’s acknowledgment that non-
+firm customers “are not subject to the network upgrades and capacity requirements associated with 
+Firm Contract Demand Service” and, as a result, “have less network upgrades” than FCDS 
+customers,164 the PTOs have proposed to apply the same rate for NFCDS and ICDS as they will 
+charge for FCDS. The PTOs have not demonstrated that these customers cause the same costs as 
+firm customers. 
+Charging NFCDS the same rate as FCDS, as the PTOs propose, removes any financial 
+incentive for a Large Load to accept non-firm service and the re-dispatch, curtailment, and 
+operational obligations that come with it.  This is inconsistent with the directives of the Show 
+Cause Order. In directing the creation of the new Large Load Transmission Services, the Show 
+Cause Order explained that “load flexibility can avoid inefficient and costly transmission system 
+ 
+161 Id. at P 403. 
+162 Midwest ISO Transmission Owners v. FERC, 373 F.3d 1361, 1368 (D.C. Cir. 2004). 
+163 PJM Interconnection, L.L.C., 195 FERC ¶ 61,209, at P 404 (2026). 
+164 Filing, Cakert Testimony at 11.
+--- PAGE 45 ---
+42 
+build-out” and “help timely interconnect flexible large loads.”165  ISO-NE’s testimony provided 
+the example of how re-dispatching a non-firm Large Load from 50 MW to 25 MW “resolves the 
+transmission constraint and negates the need for emergency actions” on a system that has not been 
+upgraded to serve that load on a firm basis.166  ISO-NE also describes NFCDS as a service a Large 
+Load will only elect if the benefits outweigh the burdens.167  But by eliminating any price 
+difference, the PTOs remove the incentive for customers to accept the downsides of NFCDS 
+thereby incentivizing customers to only elect FCDS and producing the very buildout the 
+Commission sought to avoid with the adoption of non-firm contract demand services. 
+In addition, the PTOs have not demonstrated that it is just and reasonable to charge for 
+FCDS at the same rate as RNS.  As noted above, while ISO-NE’s Tariff guarantees that RNS 
+customers will be curtailed in a manner consistent with native load, ISO-NE’s proposed tariff 
+language does not include an equal level of protection for customers taking FCDS who are 
+guaranteed only to be curtailed on a basis that is “not unduly discriminatory relative to the Large 
+Load Transmission Customers’ use of the Transmission System on behalf of its Large Loads.”168  
+Charging FCDS the same rate as RNS when FCDS is afforded less protection against curtailment 
+is unjust, unreasonable, and unduly discriminatory or preferential.  
+ 
+165 Show Cause Order at P 102. 
+166 Filing, Cakert Testimony at 12. 
+167 Id. at 9, 16. 
+168 Id., Proposed Tariff § II.61.4.
+--- PAGE 46 ---
+43 
+G. 
+Certain Aspects Of The Proposed Application Process Have Not Been Shown 
+To Be Just and Reasonable 
+1. 
+The Filing Parties Have Not Supported Requiring Completion Of A 
+Transmission Owner Interconnecting Facilities Study Before A Large 
+Load May Enter The ISO-NE Study Process 
+Under proposed Section II.58.2, a Large Load Transmission Service Application is not 
+complete, and the Large Load will not receive a Large Load Queue Position, unless it includes the 
+“Large Load Interconnecting Transmission Owner’s interconnecting facilities study report for the 
+Large Load.”169  The Filing provides almost no additional detail addressing this requirement.   The 
+only justification offered by the Filing Parties is a single sentence asserting that this requirement, 
+along with the application fee, study deposit, and non-duplication affidavit, is “designed to address 
+the Commission’s concern that the Tariff lacks provisions to deter speculative or duplicative 
+requests.”170  The Filing Parties offer no testimony supporting this requirement and have failed to 
+explain why this particular requirement is necessary where other application requirements also 
+address these same concerns. 
+The Commission recently rejected a similar proposal in PJM.  Under that proposal, the 
+PJM Transmission Owners asked the Commission to require that “transmission owner load 
+integration studies will be completed first and thereby inform what additional studies are 
+necessary.”171  The Commission declined, finding that “it is not clear from the record what these 
+studies entail, as these studies are not defined in either the Tariff or any of PJM’s manuals, or how 
+transmission owners will study the load.”172  Instead, the Commission directed PJM to “specify . . 
+ 
+169 Id. § II.58.2; id., Transmittal Letter at 34. 
+170 Id., Transmittal Letter at 34. 
+171 PJM Interconnection, L.L.C., 195 FERC ¶ 61,209, at P 374 (2026). 
+172 Id.
+--- PAGE 47 ---
+44 
+. how transmission owners shall participate in PJM’s study process” and “specify in detail the 
+related roles and responsibilities of PJM and the transmission owners in such studies.”173   
+The same deficiencies exist here.  ISO-NE does not provide any detail regarding the 
+underlying process being referenced.  DCC understands that utilities administer state-jurisdictional 
+processes related to the processing of individual requests for retail service.  But it is unclear 
+whether the requirement that is being proposed is intended to capture such studies or some other 
+study process administered by transmission owners related to the physical interconnection to the 
+transmission grid.  Customers should not be required to guess at what process they must navigate 
+in order to satisfy the requirements to request transmission service from ISO-NE.  
+Nor is it obvious that such a requirement would be equally applicable to all customers 
+requesting transmission service from ISO-NE.  For instance, it is unclear why an Eligible Customer 
+seeking transmission service to support service to a Large Load interconnecting to facilities owned 
+by a generation resource would be required to go through a transmission owner interconnection 
+facilities study prior to requesting transmission service from ISO-NE.  In that case, ISO-NE’s 
+proposal may have the effect of preventing the customer from requesting transmission service or 
+forcing the customer to navigate an unnecessary study process with a transmission owner simply 
+to satisfy the criteria necessary to enter the ISO-NE process.   
+There also is a related jurisdictional concern: if the transmission owners are administering 
+separate processes to interconnect to the transmission facilities operated by ISO-NE, then these 
+processes should be on file with the Commission.  The Show Cause Order preliminarily found that 
+the Tariff may be unjust and unreasonable precisely because it “does not contain provisions 
+addressing with sufficient clarity and consistency how ISO-NE and/or the Participating 
+ 
+173 Id.
+--- PAGE 48 ---
+45 
+Transmission Owners will study the provision of transmission service to Eligible Customers on 
+behalf of large loads.”174  If individual PTOs are administering study processes that will pre-date 
+the ISO-NE process, then the terms and conditions of that process should be memorialized in 
+accordance with the Show Cause Order and the FPA.175   
+In short, ISO-NE has not demonstrated that requiring an applicant to produce an 
+interconnecting facilities study report is just and reasonable.  If ISO-NE continues to believe that 
+such a requirement is necessary—which, given the other requirements imposed on Large Loads it 
+is not clear why it should be—then it should clearly identify the processes that customers must 
+complete prior to entering the ISO-NE queue, the relationship with the ISO-NE large load study 
+process, and why such a condition for requesting transmission service is appropriate.  Only then 
+will the Commission and parties to this proceeding have the information necessary to meaningfully 
+assess whether imposing such a condition is reasonable or whether it will merely serve as an 
+unnecessary barrier to customers securing transmission service.     
+2. 
+The Commission Should Reject The Proposal To Require Duplicative 
+Security 
+The current proposal would require security for the same Large Load Network Upgrades 
+to be posted twice—once by the Large Load Eligible Customer and again by the Large Load Entity.  
+First, upon completion of the Large Load Facilities Study, the Large Load Eligible Customer is 
+required to “provide a letter of credit or other reasonable form of security acceptable to the affected 
+ 
+174 Show Cause Order at P 49. 
+175 16 U.S.C. § 824d(c). See also Hecate Energy Greene Cnty. 3 LLC v. FERC, 72 F.4th 1307, 1309 (D.C. 
+Cir. 2023) (“Because the terms for connecting to the grid are ‘rules . . . affecting . . . such rates,’ they must be filed.”); 
+City of Cleveland v. FERC, 773 F.2d 1368, 1376 (D.C. Cir. 1985) (holding that section 205 of the FPA requires the 
+filing of “those practices that affect rates and services significantly, that are realistically susceptible of specification, 
+and that are not so generally understood in any contractual arrangement as to render recitation superfluous.”); Show 
+Cause Order at P 45 (finding that the study process for large loads “directly affects Commission-jurisdictional 
+transmission rates.”).
+--- PAGE 49 ---
+46 
+PTO(s) . . . equivalent to the costs of new facilities or upgrades.”176  Second, the CRA separately 
+requires the Large Load Entity to post Credit Support “[a]t least thirty (30) Calendar Days prior to 
+the commencement of the procurement, installation, or construction of a discrete portion of any 
+[Large Load Interconnecting Transmission Owner’s (“LLITO”)] Network Upgrades and Direct 
+Assignment Facilities.”177  Appendix A-2 of the CRA goes one step further, stating that the Large 
+Load Entity will be required to provide “100% Credit Support associated with LLITO’s Network 
+Upgrades, Exit Fee, and Cost Recovery Charge . . . [a]t least 30 Calendar days prior to 
+commencement of construction.”178  The Filing does not address the relationship between these 
+two requirements, whether security posted under Section II.60.6 will be credited against Credit 
+Support required under the CRA, or why security is needed prior to execution of the CRA. 
+Execution of the CRA is already a condition precedent to receiving any of the new 
+services,179 and the PTOs themselves argue that the CRA’s Credit Support provisions are sufficient 
+to ensure that the interconnecting transmission owner “is fully covered in the event of default or 
+insolvency by the Large Load Entity.”180  The Show Cause Order expressly recognized the 
+importance of avoiding “duplicative credit requirements and transaction costs.”181  Requiring the 
+Eligible Customer to secure the upgrades upon completion of the facilities study only to require 
+the Large Load Entity to post security covering the same upgrades is plainly duplicative and 
+unnecessary.   
+ 
+176 Filing, Proposed Tariff § II.60.6; id., Transmittal Letter at 40. 
+177 Id., Proposed CRA, Art. 10.6. 
+178 Id., App. A-2, Item No. 13.  Notably, the language of Item No. 13 conflicts with the language of Article 
+10.7 of the CRA, which contemplates that Credit Support covering the Exit Fee would be due following commercial 
+operation.  
+179 Id., Proposed Tariff § II.58.1(vi). 
+180 Id., Transmittal Letter at 60.  See also id. at 88 (Credit Support “ensures that sufficient security exists to 
+cover all these cost-shifting prevention mechanisms in the event of default or insolvency by the Large Load Entity.”). 
+181 Show Cause Order at P 79. See also Filing, Transmittal Letter at 62-63 (citing the Commission’s 
+recognition that Credit Support may be relied upon “to avoid creating duplicative credit support requirements”).
+--- PAGE 50 ---
+47 
+The Commission should direct the Filing Parties to remove the security requirement in 
+Section II.60.6 and instead rely on the security provision in the CRA.  Alternatively, there should 
+be clear language requiring the PTO to release security posted following the facilities study once 
+the Large Load Entity posts security under the CRA.   
+H. 
+ISO-NE’s Grandfathering Proposal Does Not Adequately Protect Existing 
+Commercial Arrangements 
+In the Show Cause Order, the Commission recognized that large loads “are actively 
+working with transmission owners and other relevant entities to interconnect to, and to take service 
+from, the transmission system,” that different large loads “are currently at different stages of that 
+process,” and that large loads and the Eligible Customers serving them “are negotiating, entering 
+into, and/or have executed various agreements related to interconnecting to the transmission 
+system and/or the provision of transmission service.”182  The Commission therefore made clear 
+that the proceeding “is not intended to disrupt existing commercial arrangements, but rather to 
+establish prospective reforms.”183  To that end, the Commission directed that any tariff revisions 
+“(a) propose a reasonable implementation period to ensure minimal disruption to such existing 
+commercial arrangements, and (b) allow a reasonable amount of time to finalize ongoing 
+agreements that are nearing completion as of the date such Tariff provisions are filed with the 
+Commission.”184  And the Commission required that any section 205 filing “provide a reasoned 
+explanation for how the proposal will avoid disrupting existing commercial arrangements and 
+clearly identify a reasonable effective date that accommodates such existing commercial 
+arrangements.”185 
+ 
+182 Show Cause Order at PP 5, 120. 
+183 Id. at P 5. 
+184 Id. 
+185 Id. at P 35.  See also id. at P 120 (directing briefing on how ISO-NE should protect existing commercial 
+arrangements).
+--- PAGE 51 ---
+48 
+ISO-NE’s proposal does not meet these directives. Under the preamble to proposed Part 
+II.J of the Tariff, a load that was in operation or that ISO-NE determines was a “Large Load 
+Sufficiently Under Construction,” prior to June 18, 2026 is treated as “exempt demand,” which 
+“shall not be treated as a Large Load and shall not be subject to Part II.J of the OATT.”186 To 
+qualify as Large Load Sufficiently Under Construction, a load must provide ISO-NE “sufficient 
+evidence that it received major permits necessary for construction of the project, achieved project 
+financing closing, ordered major equipment necessary for the construction of the project, and has 
+started construction activities on the project site.”187  Each condition must be satisfied.  As a result, 
+a project can obtain full protection from the new requirements only if it was either in operation or 
+had commenced construction by June 18, 2026—nearly five months before ISO-NE filed the tariff 
+provisions that would apply to it. 
+ISO-NE offers far more limited relief to projects that do not meet that test.  A Large Load 
+that is not in operation or Large Load Sufficiently Under Construction, but that has a system impact 
+study agreement with the applicable Large Load Interconnecting Transmission Owner prior to 
+June 1, 2027, “shall not be subject to the study requirements of Part II.J of the OATT, but shall be 
+subject to all other requirements of Part II.J of the OATT.”188  ISO-NE explains that this carve-out 
+“will obviate the need to restart study efforts . . . that are already in progress.”189  But the relief 
+ends there.  Such a project would be subject to the new operational requirements in proposed 
+Section II.63, including the ride-through, ramp-rate, and protection and control requirements.190  
+And because the carve-out extends only to the study requirements, the Transmittal Letter suggests 
+ 
+186 Filing, Proposed Tariff, Part II.J (preamble); id., Transmittal Letter at 24-25. 
+187 Id. § I.2.2 (definition of “Large Load Sufficiently Under Construction”). 
+188 Id., Transmittal Letter at 24; id., Proposed Tariff, Part II.J (preamble). 
+189 Id., Transmittal Letter at 24. 
+190 Id., Proposed Tariff § II.63.2(b)-(d); id., Transmittal Letter at 43-44.
+--- PAGE 52 ---
+49 
+that such a project also would remain subject to the BYONC requirement—even though it would 
+not be studied under Part II.J.191  
+ISO-NE also proposes that an existing load or a Large Load Sufficiently Under 
+Construction would become a Large Load when its gross peak demand increases by 50 MW or 
+more relative to exempt demand.192  When that occurs, transmission service for the exempt demand 
+transitions to FCDS and becomes subject to proposed Section II.63, while remaining exempt from 
+the Part II.J application and study process and from the BYONC requirement proposed in Section 
+II.59.1.193  And the increased demand above the exempt demand is subject to all Part II.J 
+requirements.194  Notably, ISO-NE expressly exempts from the BYONC requirement only 
+previously exempt demand that transitions to FCDS after crossing the 50 MW threshold.195 
+1. 
+ISO-NE Has Not Demonstrated That Its Proposal Will Avoid 
+Disrupting Existing Commercial Arrangements 
+ 
+ISO-NE has not provided the reasoned explanation the Commission required in the Show 
+Cause Order.196  By limiting full grandfathering to projects that have commenced operation or 
+construction, ISO-NE’s proposal ignores the significant disruption that would result from the 
+application of its proposed requirements to Large Load customers with projects under 
+development.  In practice, Large Load customers make significant investment decisions and enter 
+into material contracts well in advance of construction, including executing supply agreements, 
+ 
+191 Id., Transmittal Letter at 24-25, 86; id., Proposed Tariff § II.59.1.  See also id., Proposed Tariff § II.57.1.1 
+(providing that FCDS “shall be provided after meeting the requirements of Section II.59 of the OATT”). 
+192 Id., Transmittal Letter at 24.  
+193 Id.; id., Proposed Tariff, Part II.J (preamble). 
+194 Id., Proposed Tariff, Part II.J (preamble). 
+195 Id., Transmittal Letter at 24, 86; id., Proposed Tariff, Part II.J (preamble). 
+196 Show Cause Order at P 35.
+--- PAGE 53 ---
+50 
+executing retail service agreements, entering leases and financing commitments, completing 
+facility design, and ordering long-lead equipment long before site work begins.   
+ISO-NE’s proposal to apply new ride-through, ramp rate, and other operational 
+requirements to Large Loads that are actively developing their facilities, or when the demand of 
+an otherwise exempt facility increases by 50 MW or more, has the potential to be particularly 
+disruptive to project schedules and dramatically increase costs.  In practice, modifying a data center 
+to comply with new ride-through requirements, including redesigning the electrical system, 
+procuring uninterruptible power supplies (“UPS”), switchgears, and control equipment, making 
+facility modifications, and commissioning and testing of new controls has the potential to delay 
+the development of a data center by years.  For instance, the current lead time for procuring UPS 
+systems needed to comply with this requirement is approximately 18 months and will likely only 
+grow as the demand for such equipment increases.   
+Applying new ramp rate requirements to data centers has the potential to be equally 
+disruptive.  Complying with ramp limitations may require implementing new software limitations, 
+operational coordination, or constructing new storage or generation resources to smooth changes 
+in power at the point of interconnection.  In practice, engaging in engineering redesign, procuring 
+equipment, and installing new storage or generation capability can add as much as two to three 
+years to the project schedule.  The current lead time for battery storage equipment capable of 
+providing ramp smoothing alone is 24 months or more, not accounting for the time that would be 
+required to complete any project redesigns and install the additional storage and generation 
+capability.   
+The cost implications for a data center can be profound.  While the costs will vary based 
+on the mitigation strategies that are available at a particular facility and the requirements applied,
+--- PAGE 54 ---
+51 
+complying with ride-through and ramp rate requirements alone can increase the capital costs of a 
+data center by up to $1.2 million to $1.6 million per MW of capacity.  In other words, complying 
+with these requirements can add hundreds of millions or even billions of dollars in project costs 
+and extend project schedules for years.  
+Importantly, these are just examples of the type of disruption that can result from the 
+sudden application of new technical requirements to a project that is under development or under 
+operation.  The redesign, procurement, and installation of additional equipment necessary to 
+comply with other requirements, such as STATCOMs and synchronous condensers needed for 
+voltage and inertia support, can entail significant delays and costs as well.   
+DCC recognizes that the reliability of the grid must be preserved.  But the reality is that 
+complying with new operational requirements is not something that can happen overnight.  And 
+requiring customers that have engaged in material project design, ordered major equipment, and 
+made other significant investments to suddenly come into compliance with a new standard can 
+delay project development timelines by years and impose significant costs.  Likewise, a customer 
+with exempt demand that becomes subject to the operational requirements may be unable to 
+comply with applicable standards or require a transition period to allow the customer to make the 
+upgrades needed to bring their facility into compliance. 
+Yet, under ISO-NE’s proposal, a customer that has completed project design, ordered 
+major equipment, and obtained material permits would be offered no protection unless it has 
+commenced construction at its site.  ISO-NE does not explain why drawing the line at construction 
+is consistent with the Commission’s directives.  Indeed, the Show Cause Order itself identified 
+“meaningful milestones and/or financial commitments” as objective indicators of project
+--- PAGE 55 ---
+52 
+readiness.197  Nor has ISO-NE explained why exempt demand that has been operating without 
+incident should be suddenly subject to new operational requirements and other obligations due to 
+an increase in demand. 
+ISO-NE’s proposal to exempt projects that have executed a system impact study agreement 
+by June 1, 2027 does not remedy the problem.  That carve-out may ensure that customers are not 
+required to restart applicable study processes.  But it does nothing to avoid the far more significant 
+disruption that would result from suddenly subjecting customers that entered into material 
+commitments under the existing rules to new BYONC and operational requirements.  A customer 
+that has contracted for its energy supply, designed its electrical infrastructure, and ordered 
+equipment in reliance on the existing framework cannot change its supply strategy or retrofit its 
+facility on short notice.  Requiring that customer to designate sufficient new capacity resources to 
+obtain firm service, under rules ISO-NE has not yet developed, or to redesign its facility to meet 
+operational standards that ISO-NE has not yet specified, is precisely the type of disruption the 
+Commission directed ISO-NE to avoid.198 
+Even if construction were the right dividing line—and it is not—ISO-NE has not 
+demonstrated that its June 18, 2026 cutoff date is just and reasonable.  ISO-NE describes June 18, 
+2026 as “a historical date used as a marker” that “does not impose any obligations.”199  That may 
+be the date on which the Commission issued the Show Cause Order, but that fact does not make 
+the date inherently reasonable.  Although the Show Cause Order directed ISO-NE to report on how 
+it would ensure adequate generation to serve new large loads, it did not propose that transmission 
+ 
+197 Id. at PP 54, 57. 
+198 See Show Cause Order at P 5; Filing, Transmittal Letter at 85 (stating that ISO-NE anticipates filing the 
+detailed rules implementing the BYONC requirement in 2027); Filing, Transmittal Letter at 43-44 (stating that ramp-
+rate and ride-through requirements will be specified in ISO New England Operating Procedures and Planning 
+Procedures). 
+199 Filing, Transmittal Letter at 25.
+--- PAGE 56 ---
+53 
+customers serving large loads be required to bring their own new capacity as a condition of firm 
+service.  The obligations ISO-NE has now proposed—particularly the BYONC requirement—go 
+far beyond what the Show Cause Order envisioned, and ISO-NE did not signal its intent to propose 
+such a requirement until after June 18, 2026.200  
+Nor does ISO-NE draw any nexus between its proposed date and the objective of avoiding 
+disruption to existing commercial arrangements. A customer that commenced construction on June 
+19, 2026 will be no less harmed by the imposition of these requirements than a customer that 
+commenced construction on June 18, 2026.201  ISO-NE offers no explanation for why the former 
+should bear the full burden of the new requirements while the latter is fully exempt. 
+2. 
+The Commission Should Direct ISO-NE To Modify Its Grandfathering 
+Proposal  
+a. 
+ISO-NE’s Proposal Should Apply Prospectively 
+The Commission should not accept ISO-NE’s grandfathering proposal as filed.  Instead, 
+the Commission should direct ISO-NE to develop a grandfathering framework that is protective 
+of the settled expectations of Large Load customers and avoids disruptions to existing contractual 
+arrangements consistent with the objectives of the Show Cause Order.  
+ 
+The most straightforward way of achieving this result would be to apply the requirements 
+adopted in this proceeding prospectively.  ISO-NE has acknowledged that it has not seen 
+significant Large Load growth in the region to date.202  As a result, there does not appear to be any 
+ 
+200 See Show Cause Order at PP 32-33, 118-119; Filing, Transmittal Letter at 84-85, n.207 (quoting ISO-
+NE’s Informational Report stating that ISO-NE anticipated including in its filing a statement putting Eligible 
+Customers on notice that large loads must “bring your own new generation”). 
+201 Show Cause Order at P 5; Filing, Transmittal Letter at 24-25. 
+202 ISO New England Inc., Docket No. EL26-72-000, Informational Report at 2 (July 20, 2026) (“Over the 
+past decade, load in New England has been either flat or declining, and the region has generally been long on supply, 
+with a robust, largely uncongested transmission system that facilitates the delivery of supply to load.  Moreover, unlike 
+other regions of the country, New England has not yet encountered significant load growth attributable to the addition 
+of large loads, such as data centers.”) (internal citations omitted).
+--- PAGE 57 ---
+54 
+justification for applying the reforms adopted in this proceeding to the set of Large Loads that have 
+made investments in ISO-NE to date.  Instead, ISO-NE’s proposed Large Load requirements 
+should be applied prospectively to Eligible Customers that apply for and receive transmission 
+service to serve Large Loads through any study process that ultimately is adopted as part of this 
+proceeding.  Additionally, these requirements should be applied only to the portion of the 
+customer’s demand that is subject to a new request for transmission service.  Applying the 
+requirements adopted in this proceeding to Eligible Customers submitting requests for 
+transmission service to serve a Large Load would ensure that customers have notice of their 
+expected obligations when they enter the queue while avoiding disruption to those Large Load 
+customers that have made investments in the region.  It also would avoid tying grandfathering to 
+arbitrary dates that change the legal significance of actions that occurred prior to when these rules 
+were filed in a manner that is in tension with the notice requirements of the FPA and the rule 
+against retroactive ratemaking.203   
+b. 
+Grandfathering Should Be Based On Objective Benchmarks Of 
+Project Maturity 
+If ISO-NE is able to provide evidence demonstrating that certain requirements proposed in 
+this proceeding need to be applied to Large Loads that are under development or otherwise exempt 
+demand, then ISO-NE should adopt a grandfathering proposal that is based on objective evidence 
+demonstrating that a customer has made material commitments based on existing market rules.  
+This could include evidence that a customer has executed utility service agreements, entered a 
+supply agreement with a generation or storage resource, obtained a transmission service 
+agreement, executed an interconnection agreement, or procured major equipment.  Such a 
+ 
+203 PJM Power Providers Group v. FERC, 96 F.4th 390, 398 (3rd Cir. 2024) (“[R]etroactive rules alter the 
+past legal consequences of past actions”) (internal citations and quotations omitted).
+--- PAGE 58 ---
+55 
+framework would protect the reliance interests the Commission sought to preserve while still 
+applying the new Part II.J Tariff requirements prospectively.   
+ 
+The concept of using commercial arrangements to demonstrate project maturity is not 
+novel.  ISO-NE and other transmission providers regularly require customers seeking 
+interconnection service to demonstrate project maturity by providing evidence that they have 
+entered material contracts.204  Indeed, even ISO-NE’s proposed definition of “Large Load 
+Sufficiently Under Construction” seems to acknowledge that evidence of major permits, project 
+financing, and the procurement of equipment are reasonable benchmarks of project maturity that 
+warrant protection,205 only to then limit the definition based on whether a customer has 
+commenced construction.  
+ 
+ISO-NE also should be required to demonstrate that the date used to determine which 
+projects are grandfathered has been designed to reasonably preserve the settled expectations of 
+Large Load customers taking into account when customers actually received notice of the 
+requirements that have been proposed through this proceeding.  At a minimum, the date used for 
+grandfathering should be no earlier than any order approving ISO-NE’s proposal in this 
+proceeding.  
+ 
+Additionally, avoiding disruption to existing contracts and investments may mean that the 
+date used for grandfathering will need to vary based on the requirements at issue.  For instance, it 
+would be unjust and unreasonable to apply BYONC requirements to Eligible Customers and the 
+ 
+204 See, e.g., ISO-NE Tariff, Schedule 22 § 11.3.1.2 (requiring an interconnection customer to provide 
+evidence of one or more of the following project milestones, including execution of a contract for the supply or 
+transportation of fuel, execution of a contract for cooling water, execution of an engineering, procurement, or 
+construction contract, execution of a power purchase agreement, or application for major permits).  
+205 Filing, Proposed Tariff § I.2.2 (defining “Large Load Sufficiently Under Construction” as a load 
+determined by ISO-NE to have provided sufficient evidence that it “received major permits necessary for construction 
+of the project, achieved project financing closing, ordered major equipment necessary for the construction of the 
+project”).  See also id., Transmittal Letter at 22.
+--- PAGE 59 ---
+56 
+Large Loads that they serve who have made material commercial commitments prior to when any 
+rules are finalized and approved by the Commission.  Prior to the date when the Commission 
+approves any rules implementing a BYONC requirement through this proceeding, Eligible 
+Customers and the Large Loads that they serve will not have notice of the content of these rules 
+and will have no reasonable way to incorporate them into their existing development activities.  It 
+would be unreasonable and inconsistent with the objectives of the Show Cause Order to require 
+Eligible Customers and Large Loads to put their projects on hold for months or even a year before 
+these requirements are finalized, filed, and approved by the Commission.  
+ 
+The same logic applies to ride-through, ramp limits, and other operational requirements.  
+While ISO-NE’s filing references new operational requirements for Large Loads, ISO-NE has not 
+provided any detail about the actual substantive obligations that Large Loads will be required to 
+meet.  ISO-NE commits to “develop detailed requirements” in the future and to place these 
+requirements into various operating procedures.206  But the reality is that Large Loads have no way 
+of incorporating these requirements into the investment decisions that they are making today.  To 
+avoid disrupting these decisions and the development activities they support, any cut-off used for 
+grandfathering should consider when customers received actual notice of the requirements being 
+applied such that they reasonably could be incorporated into investment decisions without leading 
+to unnecessary project delays and cost increases.  
+c. 
+Customers That Do Not Qualify For Grandfathering Should Be 
+Given A Reasonable Implementation Period To Comply With 
+New Operational Requirements 
+ISO-NE also should afford Eligible Customers and Large Loads that do not qualify for 
+grandfathering a reasonable period to come into compliance with new operational requirements, 
+ 
+206 Id., Transmittal Letter at 43 & nn.84, 86.
+--- PAGE 60 ---
+57 
+including any ride-through, ramp rate, or other technical requirements.  The Show Cause Order 
+expressly directed that any tariff revisions “propose a reasonable implementation period to ensure 
+minimal disruption to such existing commercial arrangements.”207  Yet ISO-NE has not proposed 
+any implementation period.  Although ISO-NE will not begin providing the new Large Load 
+transmission services until June 1, 2028, that date was selected to give ISO-NE “sufficient time to 
+develop the necessary software,” not to provide customers time to comply with new technical 
+requirements.208  Section II.63 contains no transition, phase-in, or retrofit period.  Instead, if a 
+Large Load’s equipment fails to perform consistent with the Tariff, the customer will be deemed 
+to be in default and service “may be suspended immediately.”209  Nor can customers begin 
+preparing for many of these requirements today because ISO-NE has not yet specified them and 
+intends to develop them in Operating Procedures and Planning Procedures that have not yet been 
+written.210 
+To the extent that the Commission approves a grandfathering proposal through this 
+proceeding that would subject Large Loads that are under development to new operational 
+standards, there should be a process in place to provide relief to customers that may not be able to 
+comply with these standards without unreasonable delays and costs.  This should include providing 
+customers with the ability to obtain an exemption or extension of the compliance timeline upon a 
+demonstration that compliance would be infeasible, lead to undue delays, be cost prohibitive, or 
+cannot be achieved during the applicable timeline.  A similar approach has been taken in other 
+cases.  For example, when approving reliability standards for inverter-based resources, the 
+ 
+207 Show Cause Order at P 5.  See also id. at P 120. 
+208 Filing, Transmittal Letter at 23; id., Proposed Tariff, Part II.J (preamble); id. § II.58. 
+209 Id., Transmittal Letter at 44; id., Proposed Tariff § II.63.3. 
+210 Id., Transmittal Letter at 43-44 & nn.84-87.  See also infra Section II.J.1.
+--- PAGE 61 ---
+58 
+Commission directed NERC to determine whether to establish a process for allowing individual 
+resource owners to obtain exemptions from these requirements where existing hardware 
+limitations made compliance infeasible.211  Under the standards that were adopted, the owners of 
+inverter-based resources have the opportunity to obtain an exemption from ride-through 
+requirements if they had an executed interconnection agreement and were in-service by the 
+effective date of the standard or if they provide evidence of an equipment procurement contract 
+for equipment causing the limitation that was executed prior to the first day of the first month 
+following the effective date of the order approving the standard.212  FERC has offered similar relief 
+in other cases where there was evidence that compliance with new standards would disrupt existing 
+investments or was impracticable.213   
+d. 
+Exempt Demand Should Remain Exempt 
+Any grandfathering proposal also must recognize that a customer that qualifies for 
+grandfathering may not be able to immediately comply with the requirements adopted through this 
+proceeding if its facility is deemed a Large Load due to an increase in demand.  Currently, the 
+practical effect of ISO-NE’s proposal would be to subject an otherwise exempt facility to the 
+requirements of Section II.63, including the ride-through and other operational requirements, if a 
+customer’s load increases by 50 MW or more.214  For example, a 500 MW grandfathered facility 
+that adds 50 MW could be required to bring all 550 MW into compliance with proposed Section 
+ 
+211 Reliability Standards to Address Inverter-Based Resources, Order No. 901, 185 FERC ¶ 61,042, at P 193 
+(2023).  
+212 N. Am. Elec. Reliability Corp., Petition of the North American Electric Reliability Corporation for 
+Approval of Proposed Reliability Standard PRC-029-2, Docket No. RD26-10-000 (Aug. 28, 2026) (proposing 
+revisions to standard to establish exemption process); N. Am. Elec. Reliability Corp., Docket No. RD26-10-000, Letter 
+Order Approving Reliability Standard PRC-029-2 (Sept. 30, 2026).   
+213 Interconnection for Wind Energy, Order No. 661, 111 FERC ¶ 61,353, at PP 110-116 (2005), order on 
+reh’g, Order No. 661-A, 113 FERC ¶ 61,254, at P 23 & App. B (2005) (“Order No. 661-A”). 
+214 Filing, Transmittal Letter at 24.
+--- PAGE 62 ---
+59 
+II.63 ramp-rate, ride-through, protection, control, monitoring, and reporting requirements.  This 
+would include situations where the increment is electrically separable and the existing demand was 
+designed, procured, and contracted for under prior rules. 
+The Commission should direct ISO-NE to modify its rules such that exempt demand would 
+remain exempt even where there has been an increase in the demand of the project.  If a customer 
+that qualifies for grandfathering has been operating without incident, then there is no justification 
+for suddenly subjecting its demand to a host of new regulatory requirements.  Requiring a customer 
+to retrofit facilities that have been operating without adversely affecting reliability has the potential 
+to impose substantial costs and lead to service disruptions without any corresponding reliability 
+benefit and would discourage customers from efficiently expanding existing sites.  Thus, any 
+requirements should be applied prospectively only to the demand that is subject to a new 
+transmission service request.  At a minimum, if ISO-NE is able to demonstrate that extending the 
+proposed requirements to exempt demand as proposed is just and reasonable, then there should be 
+a process in place to allow these customers to obtain an exemption or an extension of the 
+compliance timeline upon a demonstration that compliance would be infeasible, cost prohibitive, 
+or cannot be achieved during the applicable timeline.  
+I. 
+The Cost Recovery Agreement Has Not Been Shown To Be Just And 
+Reasonable 
+1. 
+The Terms Of The Proposed CRA Exceed The Commission’s 
+Jurisdiction 
+In the Show Cause Order, the Commission preliminarily found that ISO-NE’s Tariff 
+“appears to be unjust and unreasonable because it lacks adequate mechanisms to mitigate the risk 
+of cost shifting among transmission customers.”215  The Commission was particularly concerned 
+ 
+215 Show Cause Order at PP 64, 74.
+--- PAGE 63 ---
+60 
+that “the apparent lack of a pro forma cost recovery agreement between ISO-NE, the relevant 
+transmission owner, and the Eligible Customer taking transmission service on behalf of large 
+loads” will not “ensure that Eligible Customers bear the risk and are ultimately responsible for 
+costs incurred to provide transmission service, including the cost of network upgrades.”216  The 
+concern was that network upgrade costs built to serve a large load are included in the transmission 
+owner’s revenue requirement.  If the load “operates at a lower demand than anticipated or fails to 
+materialize at all,” other transmission customers may end up paying for upgrades “that they neither 
+caused the need for nor benefit commensurately from.”217  To address that risk, the Commission 
+indicated that such an agreement should require “the Eligible Customer to make a minimum 
+contribution toward the transmission owner’s transmission revenue requirement.”218  That 
+minimum contribution should be based on the MW level of transmission service requested, 
+although the Commission recognized that “there may be other just and reasonable methods” for 
+setting it.219   
+In response, the PTOs propose a pro forma CRA as new Attachment V to the Tariff.220  
+The proposed CRA, however, departs from the Commission’s guidance in the Show Cause Order 
+and has not been shown to be just and reasonable.  As a starting point, the proposed CRA would 
+be among the LLITO, the Large Load Eligible Customer, and the Large Load Entity that owns the 
+Large Load Facility.221  ISO-NE is not a party.222  The PTOs justify this departure from the Show 
+Cause Order on the grounds that an agreement limited to the Eligible Customer, the PTO, and ISO-
+ 
+216 Id. at P 74. 
+217 Id. at P 76. 
+218 Id. at P 78. 
+219 Id. at P 80. 
+220 Filing, Transmittal Letter at 54.  See id., Proposed Tariff, Att. V (Large Load Cost Recovery Agreement). 
+221 Id., Transmittal Letter at 54, 56. 
+222 Id.
+--- PAGE 64 ---
+61 
+NE “is an insufficient guarantor of preventing the cost-shifting concerns raised by the 
+Commission.”223 
+DCC recognizes the importance of ensuring that the costs of network upgrades needed to 
+provide transmission service to Large Loads are not shifted to other customers.  However, the 
+terms and conditions of the CRA go beyond what is necessary to achieve the Commission’s 
+objective of addressing the risks of cost shifting and exceed the scope of the Commission’s 
+jurisdiction.  The proposal to require the Large Load Entity to enter the CRA intrudes on the states’ 
+authority to determine the allocation of transmission costs among retail customers.  As the 
+Commission has recognized, the task of determining how transmission costs are recovered from 
+individual retail customers is a matter within the exclusive jurisdiction of the states under the 
+FPA.224  Yet, the proposed tariff provisions and associated CRA would condition the ability of an 
+Eligible Customer to receive transmission service on the relevant retail customer agreeing to 
+assume the costs of transmission upgrades.  To the extent that the Eligible Customer’s payments 
+did not cover the full cost of the upgrades, the retail customer would be required to pay a Cost 
+Recovery Charge that would be credited against the relevant LLITO’s transmission revenue 
+requirements.   
+Although the Commission has authority to ensure that the costs of upgrades needed to serve 
+Large Loads are not shifted among transmission customers, this objective can be achieved by 
+requiring the transmission customers taking service on behalf of Large Loads to enter into the 
+CRA.  State regulators have adequate tools available to ensure that these costs are then allocated 
+to the appropriate retail customers.  Indeed, state regulators across the country have started 
+ 
+223 Id. at 54. 
+224 Show Cause Order at P 67.
+--- PAGE 65 ---
+62 
+requiring Large Load customers to enter into agreements under which they agree to backstop the 
+costs of any necessary transmission infrastructure if the project is abandoned or is not fully 
+developed.225  Rather than usurping the authority of the states, the Commission should seek to 
+support these efforts by ensuring that state regulators have “the information necessary to allow 
+them to understand which transmission costs are caused by which transmission customers, so that 
+they can sub-allocate these costs to the appropriate retail customers.”226   
+The PTOs assert that “[s]tates retain full authority to determine ‘how Commission-
+approved rates are collected among the relevant retail consumers.’”227  But it is difficult to 
+understand how this could be the case.  If a CRA represents a valid wholesale rate, a state 
+regulatory authority would not have any authority to exercise control over the agreement or 
+determine that the allocation of costs approved by FERC is unjust and unreasonable.228  While the 
+state may retain full authority to allocate other transmission costs incurred by utilities, it would not 
+have any authority to modify the allocation of costs covered by the CRA. 
+The terms of the CRA only magnify the jurisdictional concerns.  In Tri-State, the 
+Commission rejected a large load tariff that “condition[ed] Tri-State’s service to its Utility 
+Members on those Utility Members’ … Customers complying with certain terms and conditions 
+of retail service,” namely minimum load and energy requirements and monthly demand and energy 
+caps, holding that specifying retail terms “is a job for the States alone.”229  The CRA goes further: 
+rather than working through a retail contract, it makes the retail customer a direct party to a 
+ 
+225 See, e.g., Show Cause Order (Comm’r Rosner, concurring at P 8).  
+226 Id. at P 68. 
+227 Filing, Transmittal Letter at 68-69. 
+228 Nantahala Power & Light Co. v. Thornburg, 476 U.S. 953, 966 (1986) (“Once FERC sets [a wholesale 
+rate], a State may not conclude in setting retail rates that the FERC-approved wholesale rates are unreasonable.”). 
+229 Tri-State, 193 FERC ¶ 61,070 at PP 49-50 (quoting EPSA, 577 U.S. at 280).
+--- PAGE 66 ---
+63 
+Commission-jurisdictional agreement whose execution is a condition precedent to transmission 
+service.230  It then binds that customer to a 40-year term; a “take-or-pay obligation” for 100 percent 
+of the Cost Recovery Charge; operational and metering requirements; real-time obligations to keep 
+demand within the Contract Demand and to reduce or interrupt load on instruction; and an Exit 
+Fee on termination or cessation of operation.231  The CRA also folds the retail relationship into the 
+federal agreement: it treats failure to perform “an applicable retail special contract” as an Event of 
+Default.232  And unlike the exit fee the Commission distinguished in Tri-State, which “dealt only 
+with the terms of service between Tri-State and its Utility Members,” the CRA reaches the retail 
+customer directly.233 
+Nor are the obligations imposed on the retail customer limited to the payment of a Cost 
+Recovery Charge or termination payment.  To the contrary, the CRA includes numerous provisions 
+that are intended to exercise control over the retail customer’s operations, including provisions that 
+authorize the transmission owner to curtail the customer’s load and disconnect the retail customer’s 
+facility.234  As the Commission has recognized, it is the states—not FERC—that have the authority 
+to place obligations on retail customers and determine which retail customers will be curtailed 
+during emergency conditions.235 
+The PTOs cite the Commission’s decision in Commonwealth Edison Co. accepting a 
+Transmission Security Agreement as support for finding that the CRA is within the Commission’s 
+ 
+230 Filing, Proposed Tariff, Schedule 21-Common § III.3(a)(vi); id., Proposed CRA, Preamble. 
+231 Id., Proposed CRA, Arts. 2.2, 8.9, 10.9 & App. C-2. 
+232 Id., Recitals, Art. 16.1.1. 
+233 Tri-State, 193 FERC ¶ 61,070 at P 52. 
+234 Filing, Proposed CRA, Arts. 12.4.1-12.4.2. 
+235 IRAS Order at P 77 (“We find that several provisions of the proposed Tariff appear to place obligations 
+directly on Eligible New Large Loads, which are, for the most part, retail customers; that certain other provisions 
+appear to dictate which retail customers taking retail service will be curtailed; and that the proposed compensation 
+framework appears to establish a retail rate.”).
+--- PAGE 67 ---
+64 
+jurisdiction.236  Yet, the Commission’s order in that case explicitly recognized that it was “limited 
+to the facts and circumstances presented here” and that its decision was not intended to “prejudge 
+any generally applicable rates, terms, and conditions that may come before the Commission in the 
+future.”237  The PTOs also cite a series of orders accepting study agreements and other 
+arrangements between PTOs and individual retail customers.238  Yet, these orders either do not 
+constitute binding precedent239 or did not address the jurisdictional issues presented by the CRA.240 
+In short, the PTOs have not demonstrated that the proposed terms of the CRA are within 
+the jurisdiction of the Commission.  Rather than approving the CRA as filed, the Commission 
+should direct the PTOs to modify the proposed CRA to limit any requirements imposed thereunder 
+to the Eligible Customer that has applied for service under the Tariff.   
+2. 
+The Terms And Conditions Of The CRA Have Not Been Shown To Be 
+Just And Reasonable 
+a. 
+The ISO-NE Tariff And CRA Should Be Modified To Avoid The 
+Risk Of Duplicative Security 
+In the Show Cause Order, the Commission preliminarily found that a cost recovery 
+agreement should include credit support sufficient to secure the Eligible Customer’s obligations, 
+but it also found that “an Eligible Customer may include a credit support or other financial security 
+posted by a large load as part of a retail agreement to avoid creating duplicative credit support 
+requirements.”241  The Commission likewise directed briefing on whether an agreement between 
+a transmission owner and a large load entered into “voluntarily or pursuant to state law,” could 
+ 
+236 Filing, Transmittal Letter at 69 (citing Commw. Edison Co., 194 FERC ¶ 61,109 (2026)).  
+237 Commw. Edison Co., 194 FERC ¶ 61,109, at P 22 (2026). 
+238 Filing, Transmittal Letter at 69-70, nn.158, 162.  
+239 Encana Mktg. (USA) Inc. v. Rockies Express Pipeline LLC, 155 FERC ¶ 61,250, at P 26 (2016) 
+(“[D]elegated letter orders do not establish any binding precedent on the Commission.”). 
+240 See, e.g., Dayton Power & Light Co., 189 FERC ¶ 61,220, at PP 20-23 (2024).  
+241 Show Cause Order at P 80.
+--- PAGE 68 ---
+65 
+substitute for the Eligible Customer’s cost recovery agreement “[t]o reduce duplicative credit 
+requirements and transaction costs.”242  And it emphasized that its directives are “in no way 
+intended to preempt or interfere with the ability of states to implement ratepayer protection 
+measures . . . such as through state-jurisdictional large load tariffs.”243  As Commissioner See 
+explained, the Commission was “reducing unnecessary redundancy by allowing an Eligible 
+Customer to meet its financial security requirements by relying on credit support or other financial 
+security a large load customer may have posted under a retail agreement.”244 
+ISO-NE’s proposal currently does not include any measures that would address the 
+concerns outlined by the Commission.  Although ISO-NE’s Transmittal Letter quotes the 
+Commission’s concern about “duplicative credit support requirements,”245 the CRA requires the 
+Large Load Entity to post Credit Support directly with the transmission owner sufficient to cover 
+100 percent of the network upgrade costs, the Exit Fee, and the Cost Recovery Charge.246  The 
+form and amount of that security are left to be determined by each transmission owner.247  And 
+nothing in the CRA or the Tariff credits security already posted under a state-approved retail tariff 
+or special contract.  
+State retail tariffs increasingly are imposing obligations on Large Load customers to post 
+security to support the transmission costs that will be incurred by the applicable load-serving entity 
+in connection with providing retail service.248  Even where such a requirement does not exist within 
+ 
+242 Id. at P 79. 
+243 Id. at P 79, n.188.  See also id. at P 67 (expressing encouragement for state efforts “to reform retail tariffs 
+to address the potential for retail cost shifting as large loads come online”). 
+244 Id. (Comm’r See, concurring at P 9). 
+245 Filing, Transmittal Letter at 62-63 (quoting Show Cause Order at P 80). 
+246 Id., Proposed CRA, Arts. 10.6-10.8 & App. B, Milestone 13. 
+247 Id. App. D; id., Transmittal Letter at 60. 
+248 See, e.g., Show Cause Order (Comm’r Rosner, concurring at P 8).
+--- PAGE 69 ---
+66 
+the applicable retail tariff, the load-serving entity may insist on the customer posting security to 
+cover the costs of applicable transmission upgrades.  Absent language in the CRA or the ISO-NE 
+Tariff crediting a Large Load for such security, there is a risk that a customer asked to post security 
+under a state retail tariff may be asked to post security covering these same costs through the CRA.      
+If the Commission approves the proposal to require the Large Load—rather than the 
+Eligible Customer serving the Large Load—to enter into the CRA, then the terms of the agreement 
+should be revised to permit the Large Load Entity to satisfy the CRA requirement by demonstrating 
+that it has entered into a comparable agreement pursuant to state regulatory requirements, such as 
+a state-approved large load tariff, special contract, or electric service agreement that secures the 
+costs of the network upgrades required to serve it.  Alternatively, if the Commission determines, 
+consistent with DCC’s arguments, that the CRA must run between the transmission owner and the 
+Eligible Customer, the Commission should require ISO-NE and the PTOs to modify the Tariff and 
+the CRA to permit the Eligible Customer to satisfy its security obligations by demonstrating that 
+security has been posted by the applicable retail customer covering the costs of the transmission 
+facilities.   
+This modification would accomplish two objectives the Commission identified.  First, it 
+would accommodate state law.  Where a state commission has approved a large load tariff or 
+special contract that requires the retail customer to post security, that state-jurisdictional security 
+already protects against the risk that the load fails to materialize, and the Commission has made 
+clear that it does not intend to “preempt or interfere with” such state measures.249  Second, it would 
+avoid duplicative security requirements and the associated transaction costs, consistent with the 
+ 
+249 Id. at P 79, n.188.
+--- PAGE 70 ---
+67 
+Commission’s express direction.250  To ensure that wholesale customers remain protected, the 
+Tariff could require that the state-jurisdictional security be (i) sufficient in amount to cover the 
+obligations secured under the CRA, and (ii) available upon an Eligible Customer default.  These 
+conditions would address cost shifting concerns while eliminating the risk of redundant collateral 
+requirements. 
+b. 
+The CRA Should Not Be Used To Impose Operational, 
+Metering, And Similar Requirements 
+The PTOs describe the CRA as an agreement that “governs the construction of, cost 
+responsibility for, and crediting of revenues associated with Commission-jurisdictional 
+transmission facilities.”251  Yet much of the agreement has nothing to do with cost recovery. 
+Among other things, the CRA requires the Large Load Entity to pay for, install, and maintain 
+metering and telemetry equipment;252 to maintain “continuous and reliable operating 
+communications” and install a Remote Terminal Unit;253 to comply with operating instructions;254 
+to reduce and curtail load;255 and to accept emergency directives to “reduce or interrupt load” or 
+“disconnect the Large Load Facility.”256  These obligations are backed by the CRA’s default 
+provisions.  Failure to comply with “a lawful operating instruction issued by another Party or ISO-
+NE” is an Event of Default, and a demand exceedance permits the LLITO to exercise its remedies 
+immediately, including the payment of the Exit Fee, without any cure period.257  
+ 
+250 Id. at PP 79-80. 
+251 Filing, Transmittal Letter at 54. 
+252 Id., Proposed CRA, Arts. 6.1, 6.5. 
+253 Id., Arts. 7.1, 7.2. 
+254 Id., Art. 8.2. 
+255 Id., Arts. 8.6.2, 8.9. 
+256 Id., Art. 12.4. 
+257 Id., Arts. 16.1.2(iii), 16.1.4.
+--- PAGE 71 ---
+68 
+The PTOs do not justify placing these obligations in the CRA.  The Transmittal Letter 
+simply notes that the CRA “establishes a contractual obligation for the Large Load Entity to 
+comply 
+with 
+ISO-NE 
+operational 
+requirements”258 
+and 
+summarizes 
+the 
+metering, 
+communications, and operations articles in a single list.259  It does not explain why those 
+obligations belong in a cost recovery agreement, why they are necessary given the operational 
+requirements the Tariff revisions already impose, or how they relate to the cost-shifting concerns 
+the agreement is meant to address.  
+That explanation is missing because none is available.  The Tariff revisions already 
+establish operating arrangements for Large Load Transmission Customers, including requirements 
+governing metering, monitoring, communications, data transfer, and redispatch.260  The PTOs’ 
+local service schedules likewise require compliance with “telemetry, communications, metering, 
+protection systems, ride-through capability, ramp rate limitations, operating limitations, load 
+forecasting, and other requirements.”261  And the Commission specifically directed that ongoing 
+operational requirements be memorialized in “a transmission service agreement between ISO-NE 
+and the transmission customer.”262 
+The Commission should not allow the CRA to be used as a vehicle for imposing operational 
+requirements on retail customers.  Instead, any operational requirements should be reflected in the 
+Tariff and incorporated in the terms of the applicable transmission service agreement.  Because 
+the PTOs have not demonstrated that it is just and reasonable to impose these requirements through 
+ 
+258 Id., Transmittal Letter at 55. 
+259 Id. at 56-59. 
+260 Id., Proposed Tariff §§ II.61, II.63. 
+261 See, e.g., id., Schedule 21-CMP § IV.D. 
+262 Show Cause Order at P 63.
+--- PAGE 72 ---
+69 
+the CRA, the Commission should reject the CRA with guidance to the PTOs to limit the terms and 
+conditions of the agreement to the recovery of transmission costs.  
+c. 
+The Cost Recovery Charge Has Not Been Shown To Be Just And 
+Reasonable 
+In the Show Cause Order, the Commission explained that a cost recovery agreement is 
+necessary to “help ensure that the Eligible Customer is responsible for timely paying the costs of 
+large load-driven transmission . . . rather than having those costs paid by other transmission 
+customers that neither caused the need for nor benefit commensurately from those network 
+upgrades.”263  In other words, the purpose of a cost recovery agreement is to ensure that the 
+transmission customer makes a minimum contribution so that other customers are not left paying 
+for network upgrades if the large load fails to materialize as planned.264  Once the costs of the 
+applicable network upgrades and facilities have been recovered that purpose has been fully 
+satisfied.  Yet, the Cost Recovery Charge that ISO-NE has proposed is not so limited.   
+Under Appendix C-2 of the CRA, the Cost Recovery Charge is not calculated by reference 
+to the costs that remain unrecovered.  Instead, each year the LLITO calculates a revenue 
+requirement by multiplying the “[g]ross cost of LLITO’s Network Upgrades” by its annual 
+carrying charge factor, and the Large Load Entity must pay the amount, if any, by which that 
+revenue requirement exceeds the Eligible Customer’s payments for transmission service.265  The 
+Cost Recovery Charge is a “take-or-pay obligation” that is updated annually “over the term of this 
+Agreement,”266 and that term is a 40-year Initial Term that renews annually thereafter.267  Nothing 
+ 
+263 Id. at P 78. 
+264 Id. at P 80. 
+265 Filing, Proposed CRA, App. C-2. 
+266 Id. 
+267 Id, Art. 2.2.
+--- PAGE 73 ---
+70 
+in the CRA reduces the charge as the network upgrades depreciate or ends the obligation once the 
+Large Load Entity has fully compensated the transmission owner for the cost of the upgrades. 
+The result is that the Large Load Entity would continue to pay an annual charge calculated 
+on the original, gross cost of the network upgrades long after the transmission owner’s investment 
+in those facilities has been depreciated and, in many cases, long after it has been fully recovered.  
+Indeed, the FERC-approved depreciation rates for many categories of the PTOs’ transmission plant 
+reflect service lives well short of 40 years.268  And because the agreement renews annually after 
+the Initial Term, the Large Load Entity could be required to pay the Cost Recovery Charge in 
+perpetuity.  The Transmittal Letter offers no justification for this result.  Its only explanation for 
+the term of the agreement is a footnote stating that the agreement renews “in order to ensure 
+ongoing payments for Direct Assignment Facilities operation and maintenance charges, as well as 
+ongoing obligations and rights of all Parties.”269  That explanation has nothing to do with the 
+recovery of the costs of LLITO’s Network Upgrades. 
+DCC fully supports the objectives underlying the CRA.  But it is unreasonable to use an 
+agreement that is intended to protect against cost shifting to impose excess costs on Large Loads.  
+A charge that continues after the costs of the underlying facilities have been recovered does not 
+prevent cost shifting; it simply requires Large Loads to pay more than the cost of the facilities built 
+to serve them.  The Commission should direct the PTOs to revise the calculation of the Cost 
+Recovery Charge to ensure that the total recovery is limited to an amount reflecting the total cost 
+of the upgrades required for the customer.  
+ 
+268 See ISO-NE Tariff, Att. F, App. D (setting forth each PTO’s FERC-approved depreciation and 
+amortization rates). 
+269 Filing, Transmittal Letter at 57, n.108.
+--- PAGE 74 ---
+71 
+d. 
+Cost Recovery Charge Payments Should Reduce The Exit Fee 
+If the CRA is terminated or the Large Load Facility disconnects or ceases operation, the 
+Large Load Entity must pay an Exit Fee equal to “the Net Book Value of the LLITO’s Network 
+Upgrades plus any additional unrecovered costs associated with removal, retirement, 
+decommissioning, site restoration, or other termination-related costs.”270  Appendix C-2 defines 
+Net Book Value as “[t]he Net Book Value of LLITO’s Network Upgrades based on the general 
+ledger books and records of the LLITO.”271  The Exit Fee is payable “in addition to any other costs 
+associated with termination.”272 
+Notably, the CRA does not explicitly provide that payments made under the agreement 
+reduce the Exit Fee payable at termination.  Over the life of the agreement, the Large Load Entity 
+will pay a Cost Recovery Charge to cover the full revenue requirement associated with the 
+LLITO’s Network Upgrades, including the return of and on that investment.273  Those payments 
+are credited against the LLITO’s transmission revenue requirement,274 but nothing in Article 10.9 
+or Appendix C-2 states that they reduce the Net Book Value used to calculate the Exit Fee.  
+Because Net Book Value is defined by reference to the LLITO’s general ledger, the Exit Fee 
+calculation is untethered from the payments the Large Load Entity has actually made.  The 
+agreement’s general reconciliation provision requires only that the parties “use Reasonable Efforts 
+to prevent duplicate recovery.”275  That is not a substitute for a clear statement in the Exit Fee 
+formula itself. 
+ 
+270 Id., Proposed CRA, Art. 10.9. 
+271 Id., App. C-2. 
+272 Id., Art. 10.9. 
+273 Id., Art. 10.5 & App. C-2. 
+274 Id., Art. 10.4. 
+275 Id., Art. 10.10.
+--- PAGE 75 ---
+72 
+DCC expects that the Filing Parties’ intent is that any Exit Fee will be reduced to reflect 
+any payments made under the CRA.  However, it is not clear from the terms of the CRA alone.  A 
+customer evaluating whether to take service under this framework should have a clear 
+understanding of the relationship between the customer’s payment of the Cost Recovery Charge 
+and the Exit Fee payable under the agreement.  The Commission should direct the PTOs to revise 
+Article 10.9 and Appendix C-2 to state expressly that the Exit Fee is reduced by all amounts paid 
+by the customer under the CRA, including Cost Recovery Charge payments. 
+J. 
+ISO-NE Leaves Core Operational Terms Undefined 
+1. 
+The Substance Of ISO-NE’s Operational Requirements Must Be 
+Subject To Commission Review 
+a. 
+The Rule Of Reason Requires That Core Operational 
+Requirements Be Included In The Tariff 
+ISO-NE proposes to require Large Load Transmission Customers to comply (or cause the 
+Large Load Entity to comply) with ramp-rate requirements, ride-through requirements, 
+requirements respecting control technologies and protection systems, and detailed demand-
+forecast, telemetry, metering, communications, monitoring-equipment, and outage-reporting 
+requirements.276  However, ISO-NE does not propose any tariff provisions actually prescribing the 
+substantive requirements that these customers will be required to meet.  Instead, ISO-NE proposes 
+to leave these requirements to the ISO-NE Operating Procedures, which will be neither filed with 
+nor approved by the Commission. 
+Merely cross-referencing future Operating Procedures does not cure the deficiency 
+identified in the Show Cause Order.  The Commission found ISO-NE’s Tariff potentially unjust 
+and unreasonable or unduly discriminatory because it did not “specify ramp rate or ride-through 
+ 
+276 Id., Proposed Tariff § II.63.2(b)-(d); id., Transmittal Letter at 43-44 & nn.84-87.
+--- PAGE 76 ---
+73 
+requirements” or “specify requirements for necessary control technologies and/or protection 
+systems,”277 and identified the need for “pro forma provisions in transmission service agreements 
+to memorialize these terms.”278  Proposed Section II.63 states the obligation, but not its substance. 
+Cross-references to procedures that have not yet been written do not memorialize anything.  As a 
+result, a Large Load customer designing a facility today cannot determine what ramp limit or ride-
+through performance its equipment must meet, even though failure to meet those requirements 
+may result in immediate suspension of service.279 
+Section 205 of the FPA requires public utilities to file the rates, terms, and conditions of 
+service, including “classifications, practices, and regulations affecting such rates and charges.”280 
+Under the rule of reason, a practice must be included in the tariff if it “affect[s] rates and service 
+significantly,” is “realistically susceptible of specification,” and is “not so generally understood . 
+. . as to render recitation superfluous.”281  ISO-NE’s operating requirements meet each element. 
+Compliance is a condition of service, may require significant capital investment, and determines 
+whether a customer may continue to take service.282  Ramp limits and ride-through criteria are 
+numerical standards of the kind that must be stated in the tariff.283  And no standard ramp rate or 
+ride-through requirement for load exists that would render recitation superfluous.  The same is true 
+of the compliance procedures and data-submission standards that ISO-NE leaves to its Operating 
+ 
+277 Show Cause Order at P 62. 
+278 Id. at P 55. 
+279 Filing, Proposed Tariff § II.63.3. 
+280 16 U.S.C. § 824d(c). 
+281 City of Cleveland v. FERC, 773 F.2d 1368, 1376 (D.C. Cir. 1985). 
+282 See Sw. Power Pool, Inc., 169 FERC ¶ 61,048, at P 62 (2019) (finding that four-hour minimum-run-time 
+requirement significantly affects rates because it determined eligibility of resources to satisfy resource adequacy 
+requirements). 
+283 City & Cnty. of San Francisco v. FERC, 24 F.4th 652, 661 (D.C. Cir. 2022) (“Even if the 75 kW threshold 
+is a guidepost, however, that kind of numerical threshold is the type of requirement that the ‘rule of reason’ requires 
+be stated in the [t]ariff, as a numerical threshold is ‘realistically susceptible of specification.’”) (quoting Keyspan-
+Ravenswood, LLC v. FERC, 474 F.3d 804, 811 (D.C. Cir. 2007)).
+--- PAGE 77 ---
+74 
+Procedures.  The Commission has required measurement and verification protocols, metering 
+standards, and meter-submission deadlines to be included in the tariff where those requirements 
+determine how customers demonstrate compliance with tariff obligations.284 
+ISO-NE’s own Tariff confirms that these requirements are susceptible of specification.  For 
+example, ISO-NE’s pro forma Large Generator Interconnection Agreement requires non-
+synchronous generating facilities to configure their controls to ride through disturbances within 
+the North American Electric Reliability Corporation (“NERC”) Reliability Standard PRC-024-3 
+“no trip zone” and to return to pre-disturbance output “without artificial ramp rate limits,”285 and 
+includes a numerical low-voltage ride-through standard.286  In adopting that standard, the 
+Commission rejected ISO-NE’s request that ride-through be treated as “only a guideline.”287  ISO-
+NE offers no reason why Large Loads should receive materially less certainty regarding the 
+standards against which their compliance will be measured. 
+Accordingly, the Commission should require ISO-NE to place the substantive operational 
+requirements and compliance standards in the Tariff, including the applicable voltage and 
+frequency ranges and durations for ride through requirements and the ramp rate limits, 
+measurement reference, and intervals, along with metering and telemetry standards, compliance 
+procedures, and the specific triggers for remote disconnection.288 
+ 
+284 See Midwest Indep. Transmission Sys. Operator, Inc., 137 FERC ¶ 61,214, at P 79 (2011) (directing 
+measurement and verification protocols, including metering standards, to be included in the tariff); PJM 
+Interconnection, L.L.C., 182 FERC ¶ 61,143, at P 249 (2023) (finding tariff incomplete without meter-submission 
+deadline). 
+285 ISO-NE Tariff, Schedule 22, App. 11, Art. 9.7.3. 
+286 Id., App. G § A.i, Post-Transition Period LVRT Standard ¶ 1. 
+287 Order No. 661-A at P 34. 
+288 Show Cause Order at PP 55, 62-63.
+--- PAGE 78 ---
+75 
+b. 
+Commission Oversight Is Necessary To Avoid A Patchwork Of 
+Technical Requirements 
+Placing the substance of ISO-NE’s operational requirements in the Tariff is important for 
+another reason.  The Commission elected to proceed through individual show cause orders directed 
+to each of the six RTOs/ISOs, and those orders leave room for each market to tailor operational 
+requirements for large loads to its region.289  As a result, the framework that appears to be emerging 
+is one in which each RTO/ISO—and, in some cases, individual transmission owners—will adopt 
+its own ride-through, ramp-rate, and other technical requirements for large loads.  This proceeding 
+illustrates the point.  ISO-NE proposes to establish its own ramp-rate and ride-through 
+requirements in its Operating Procedures and Planning Procedures,290 while the PTOs’ local 
+service schedules separately require compliance with “telemetry, communications, metering, 
+protection systems, ride-through capability, ramp rate limitations, operating limitations, load 
+forecasting, and other requirements.”291  At the same time, NERC is working to establish 
+registration criteria and reliability standards for large computational loads. 
+This layered framework—under which a single Large Load may be subject to NERC 
+requirements, ISO-NE requirements, and PTO requirements, each of which may differ from the 
+requirements that apply in other regions—has the potential to lead to fragmentation that will make 
+compliance more difficult.  Large Load developers operating nationally rely on standardized 
+electrical architectures, equipment specifications, controls, procurement strategies, and vendor 
+support.  If materially different ride-through, post-fault recovery, ramp-rate, or modeling 
+requirements require different equipment or control configurations from region to region, or from 
+one transmission owner’s service territory to the next, equipment manufacturers will lack a 
+ 
+289 Id. (Chairman Swett, concurring at P 6). 
+290 Filing, Transmittal Letter at 43-44 & nn.84-87; id., Proposed Tariff § II.63.2(b)-(d). 
+291 Id., Proposed Tariff, Schedule 21-CMP § IV.D.
+--- PAGE 79 ---
+76 
+common set of standards to design for, and fragmentation becomes a procurement and compliance 
+problem.  Materially divergent requirements also may limit the availability of commercial 
+equipment and manufacturer-supported models capable of demonstrating compliance. And a 
+customer that designs and procures equipment to satisfy the standards applicable when its project 
+is developed could later be required to redesign or replace that equipment if ISO-NE or a PTO 
+adopts materially different requirements. 
+DCC recognizes that demonstrated regional reliability needs may warrant technical 
+requirements tailored to the New England system.  But materially different requirements should 
+be adopted only where they are justified by need.  Ideally, where NERC has adopted, or is in the 
+process of adopting, requirements applicable to large loads, ISO-NE and the PTOs would adopt 
+those requirements, and any incremental technical requirements would be justified by a 
+demonstrated regional reliability need.  Commission review is the mechanism for ensuring that 
+this occurs.  If the substance of these requirements is left to Operating Procedures and local 
+practices that are not filed with the Commission, neither the Commission nor customers will have 
+an opportunity to evaluate whether a region-specific requirement is necessary or whether it 
+unnecessarily diverges from NERC standards and the requirements that apply elsewhere. 
+Subjecting large loads to a patchwork of inconsistent operational requirements that the 
+Commission has no oversight over will undermine the goals the Commission’s show cause orders 
+sought to promote.  A developer may be forced to procure different equipment in different regions 
+even though the underlying reliability issue could be addressed with the same equipment in each 
+region.  This creates a situation in which not only is deployment of this critical reliability 
+equipment less efficient, but the lack of its uniform implementation results in large loads and grid 
+operators being less familiar with the equipment they rely on to address reliability needs.
+--- PAGE 80 ---
+77 
+Accordingly, in requiring ISO-NE to include its substantive operational requirements in 
+the Tariff, the Commission also should require ISO-NE to align those requirements with applicable 
+NERC standards.  Where ISO-NE or the PTOs propose technical requirements that differ from or 
+go beyond applicable NERC standards, the Commission should require them to identify the 
+regional reliability need supporting that difference, specify the applicable performance 
+requirement in the Tariff, and address whether the requirement can be implemented using 
+commercially available equipment and manufacturer-supported models. 
+2. 
+ISO-NE’s Proposal To Subject Large Load Transmission Customers 
+To More Severe Penalties For Reporting Violations Than RNS 
+Customers Is Unduly Discriminatory 
+As part of its Filing, ISO-NE proposes to require Large Load Transmission Customers to 
+respond “promptly and completely” to ISO-NE’s and the relevant PTO’s request for information, 
+including providing hourly demand consumption forecasts as required, conformance information 
+regarding protection systems, metering, monitoring equipment, ride-through limits, and ramp-rate 
+limits.292  ISO-NE states that these requirements are comparable to the same “customer obligations 
+and general network terms and conditions that currently apply to [RNS].”293 
+While the substance of the information provided may be similar, the consequences of 
+failing to timely provide such information are significantly more severe than the penalties imposed 
+on RNS customers.  For RNS customers, “[d]elinquency in responding by the Network Customer 
+will result in a fine as described in Section II.22.5,”294 under which ISO-NE may “assess a penalty 
+of $100 per day until such information is provided in its entirety.”295  For Large Load Transmission 
+Customers, however, ISO-NE has proposed to grant itself authority to suspend service “until the 
+ 
+292 Id., Proposed Tariff § II.63.2(f). 
+293 Id., Transmittal Letter at 43.  
+294 ISO-NE Tariff § II.22.2(c). 
+295 Id. § II.22.5.
+--- PAGE 81 ---
+78 
+information is provided or the issue is resolved.”296  In effect, ISO-NE copied the provision of the 
+existing Tariff relating to RNS, but changed the consequence from a fine to suspension of service. 
+Treating similarly situated customers differently “for no good reason” is unduly 
+discriminatory,297 and a utility seeking to justify different treatment must show differences that are 
+“material to the inquiry at hand.”298  ISO-NE has failed to provide any evidence demonstrating 
+that it is appropriate to apply different penalties to customers taking FCDS for a reporting violation 
+than those applied to customers taking RNS.  For that reason, DCC requests that the Commission 
+reject ISO-NE’s proposal as unduly discriminatory or require ISO-NE to revise the Tariff to ensure 
+that the consequences imposed on Large Load Transmission Customers for failing to report 
+information are no more severe than those imposed on Network Customers.  
+III. 
+MOTION TO INTERVENE 
+DCC respectfully moves to intervene in this proceeding. DCC is the membership 
+organization for the U.S. data center industry, representing leading data center owners and 
+operators that develop, operate, and maintain data center infrastructure and teams across the 
+country.  DCC members operate data centers that constitute significant loads within the ISO-NE 
+region and DCC has been an active stakeholder in regional efforts to ensure reliability, enable new 
+generation, and discipline load forecasts.  
+DCC’s member companies provide the essential digital infrastructure that underpins the 
+modern economy and supports critical public services, including cloud computing, artificial 
+intelligence, emergency response systems, and public safety operations.  From 2017 to 2023, the 
+data center industry contributed $3.5 trillion to U.S. GDP.  As the industry unlocks unprecedented 
+ 
+296 Filing, Proposed Tariff § II.63.3. 
+297 Consol. Edison Co. of N.Y., Inc. v. FERC, 45 F.4th at 265, 282 (D.C. Cir. 2022). 
+298 N.Y. Indep. Sys. Operator, Inc., 162 FERC ¶ 61,124, at P 10 (2018).
+--- PAGE 82 ---
+79 
+economic opportunities across the country and in the ISO-NE region, supporting affordability is a 
+foundational priority for DCC members and the communities they serve.  DCC advocates for grid 
+reforms that minimize unnecessary cost burdens, align with cost causation principles, facilitate 
+responsible load growth, support the development of new generation, and enhance grid resilience 
+system-wide without imposing undue costs on existing ratepayers.   
+For the above reasons, DCC has a substantial interest in the outcome of this proceeding 
+that cannot be represented adequately by any other participant to this proceeding.  DCC’s 
+intervention is in the public interest and its motion for leave to intervene in this proceeding should 
+be granted. 
+IV. 
+CORRESPONDENCE AND COMMUNICATIONS 
+DCC requests that the following names be placed on the official service list for this 
+proceeding by the Commission and that all correspondence and communications with respect to 
+this proceeding be addressed to the following:299 
+Morgan A. Sipple 
+Director, Energy Policy – FERC and RTOs 
+DATA CENTER COALITION 
+1250 H Street, NW 
+Washington, DC  20005 
+morgan@datacentercoalition.org  
+ 
+ 
+Stephen J. Hug 
+Ben N. Reiter 
+Corban A. Coffman 
+Christopher Hargett 
+AKIN GUMP STRAUSS HAUER & FELD LLP 
+2001 K Street, N.W. 
+Washington, D.C.  20006 
+Tel: (202) 887-4000 
+shug@akingump.com  
+breiter@akingump.com 
+ccoffman@akingump.com  
+chargett@akingump.com 
+  
+ 
+ 
+299 DCC respectfully requests waiver of Rule 203(b)(3) of the Commission’s regulations, 18 C.F.R. § 
+385.203(b)(3), in order to permit designation of more than two persons for service in this proceeding.
+--- PAGE 83 ---
+80 
+V. 
+CONCLUSION 
+For the reasons set out above, DCC respectfully requests that the Commission issue an 
+order consistent with this protest and grant DCC’s motion to intervene.  
+ 
+Respectfully submitted, 
+ 
+ 
+ 
+/s/ Stephen J. Hug 
+Morgan A. Sipple 
+Director, Energy Policy – FERC and RTOs 
+DATA CENTER COALITION 
+1250 H Street, NW 
+Washington, DC  20005 
+morgan@datacentercoalition.org  
+ 
+Data Center Coalition 
+Stephen J. Hug 
+Ben N. Reiter 
+Corban A. Coffman 
+Christopher Hargett 
+AKIN GUMP STRAUSS HAUER & FELD LLP 
+2001 K Street, N.W. 
+Washington, D.C.  20006 
+Tel: (202) 887-4000 
+shug@akingump.com 
+breiter@akingump.com 
+ccoffman@akingump.com 
+chargett@akingump.com  
+ 
+ 
+ 
+ 
+Dated: December 4, 2026 
+ 
+Counsel for the Data Center Coalition
+--- PAGE 84 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served a copy of the foregoing document on the persons 
+designated on the official service list compiled by the Secretary in this proceeding. 
+ 
+Dated at Washington, D.C., this 4th day of December 2026. 
+/s/ Stephen J. Hug 
+ 
+ 
+ 
+Stephen Hug

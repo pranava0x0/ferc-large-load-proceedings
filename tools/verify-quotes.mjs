@@ -247,7 +247,11 @@ for (const th of D.voiceThemes || []) {
 // 3b) Timeline event bodies (REQUIRED). These were swept by nothing until the 2026-07-28 news refresh,
 //     which is how a named speaker's quote could reach the rail unbacked. An event body may quote an
 //     order, a FERC/DOE text, or a captured news snippet, so check against the union of all three.
-const timelineCorpus = `${newsEvidenceText} ¶ ${wholeCorpus}`;
+// Committed video captions (sources/videos/text, tools/fetch-video-transcripts.py): a timeline body may quote
+// a commissioner at an open meeting, and that caption text is committed like any other source.
+const captionDir = join(ROOT, "sources", "videos", "text");
+const captionText = existsSync(captionDir) ? readdirSync(captionDir).filter((f) => f.endsWith(".txt")).map((f) => loose(read("sources", "videos", "text", f))).join(" ¶ ") : "";
+const timelineCorpus = `${newsEvidenceText} ¶ ${wholeCorpus} ¶ ${captionText}`;
 for (const e of D.timeline || []) {
   for (const q of proseQuotes(e.body || "")) req(`timeline "${e.title}"`, q, timelineCorpus);
 }
@@ -259,6 +263,21 @@ for (const [id, t] of Object.entries(D.tracks || {})) {
   for (const [field, text] of [["status", t.status?.line], ["what", t.what], ["whySeparate", t.whySeparate], ["next", t.next?.note]]) {
     for (const q of proseQuotes(text || "")) req(`track ${id} ${field}`, q, timelineCorpus);
   }
+}
+
+// 3d) Front-page quotes (REQUIRED). Each names its own source: a filing's accession (checked against that
+//     filing's committed page text in sources/filings/text) or a video id and timestamp (checked against the
+//     committed captions). A quote with neither, or whose source text is missing, fails.
+const front = D.meta?.front;
+if (front) {
+  const filingDir = join(ROOT, "sources", "filings", "text");
+  const own = (q) => {
+    if (q.video) { const f = join(ROOT, "sources", "videos", "text", `${q.video}.txt`); return existsSync(f) ? loose(readFileSync(f, "utf8")) : ""; }
+    if (q.acc) return loose(readdirSync(filingDir).filter((f) => f.startsWith(`${q.acc}_`)).map((f) => readFileSync(join(filingDir, f), "utf8")).join(" ¶ "));
+    return "";
+  };
+  for (const s of [front.lead, ...(front.stories || [])]) if (s?.quote) req(`front page "${s.head}"`, s.quote.q, own(s.quote));
+  for (const q of front.voices || []) req(`front page voice (${q.who})`, q.q, own(q));
 }
 
 // Section IV briefing quotes (REQUIRED) — templated across the six §206 orders, so check each against the

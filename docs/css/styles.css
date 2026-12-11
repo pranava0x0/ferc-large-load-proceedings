@@ -1510,7 +1510,7 @@ details.tl-item .srcs { padding: 0 0 10px 128px; }
 .masthead-sub { color: #d5e6e4; font-size: 14.5px; }
 .masthead-fresh .mh-next { background: var(--gold); color: var(--gold-ink); border-radius: 999px; padding: 4px 12px; font-weight: 600; }
 .masthead-fresh .mh-next .mono { color: var(--gold-ink); font-weight: 700; }
-.mh-lbl { text-transform: uppercase; font-size: 11px; letter-spacing: 0.06em; font-weight: 700; margin-right: 2px; }
+.mh-lbl { font-weight: 700; margin-right: 2px; }
 .mh-days { font-weight: 500; opacity: 0.85; }
 .masthead :focus-visible { outline-color: var(--gold); }
 .skip-link { background: var(--gold); color: var(--gold-ink); }
@@ -1553,7 +1553,7 @@ details.tl-item .srcs { padding: 0 0 10px 128px; }
   .xw-cat > summary .acc-chev { grid-row: 1; grid-column: 3; }
 }
 .xw-body { padding: 12px 14px 14px; }
-.xw-step { flex-wrap: wrap; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent-ink); margin: 0 0 6px; display: flex; align-items: center; gap: 6px; }
+.xw-step { flex-wrap: wrap; font-size: 12px; font-weight: 700; color: var(--accent-ink); margin: 0 0 6px; display: flex; align-items: center; gap: 6px; }
 .xw-n { width: 18px; height: 18px; border-radius: 50%; background: var(--accent-wash); color: var(--accent-ink); display: inline-flex; align-items: center; justify-content: center; font-size: 11px; }
 .xw-cite { font-weight: 500; text-transform: none; letter-spacing: 0; color: var(--text-muted); }
 .xw-doe { background: var(--bg); border-radius: 6px; padding: 10px 12px; margin-bottom: 12px; }
@@ -1672,3 +1672,60 @@ details.acc { margin-top: 6px; }
 .ca-sum::before, .ca-isum::before { content: "\25B8"; color: var(--accent); }
 details[open] > .ca-sum::before, details[open] > .ca-isum::before { content: "\25BE"; }
 @media (pointer: coarse) { .ca-sum, .ca-isum { min-height: 44px; } }
+
+/* ---------------------------------------------------------------- front page (2026-12-11)
+   A broadsheet front: lead story and the "Coming up" rail side by side on desktop, stacked on phones;
+   then the second stories, each operator, and the commissioners. Rules between stories, no cards. */
+.front { margin-top: 14px; }
+.front h2, .front h3 { font-family: var(--font-display); }
+.fp-top { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
+@media (min-width: 1024px) { .fp-top { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 32px; } .fp-rail { border-left: 1px solid var(--rule); padding-left: 24px; } }
+.fp-hl { font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
+.fp-hl a { color: var(--ink); text-decoration: none; }
+.fp-hl a:hover { color: var(--accent-ink); text-decoration: underline; text-decoration-thickness: 1px; }
+.fp-story.fp-lead .fp-hl { font-size: clamp(26px, 4.2vw, 40px); max-width: 26ch; }
+.fp-story .fp-hl { font-size: clamp(18px, 2vw, 21px); }
+.fp-deck { margin: 8px 0 0; font-size: 16px; color: var(--text-secondary); max-width: 68ch; }
+.fp-lead .fp-deck { font-size: clamp(16px, 1.6vw, 18px); }
+.fp-q { margin: 12px 0 0; }
+.fp-q blockquote { border-left: 3px solid var(--gold); padding: 0 0 0 12px; }
+.fp-q blockquote p { font-family: var(--font-display); font-size: 17px; line-height: 1.4; color: var(--ink); }
+.fp-lead .fp-q blockquote p { font-size: clamp(18px, 2vw, 22px); }
+.fp-q figcaption { margin-top: 4px; padding-left: 15px; font-size: 13px; color: var(--text-muted); }
+.fp-rail h2, .fp-ops h2, .fp-voices h2 { font-size: 20px; font-weight: 700; margin: 0 0 6px; }
+.fp-dates { list-style: none; }
+.fp-dates li { border-top: 1px solid var(--rule); }
+.fp-dates li:first-child { border-top: none; }
+.fp-dates a { display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 10px; padding: 8px 0; color: var(--ink); text-decoration: none; }
+.fp-dates a:hover .fd-t { text-decoration: underline; color: var(--accent-ink); }
+.fd-d { font-weight: 700; color: var(--deadline); }
+.fd-n { grid-column: 1; grid-row: 2; font-size: 12px; color: var(--text-muted); }
+.fd-t { grid-column: 2; grid-row: 1 / span 2; font-size: 14.5px; line-height: 1.35; }
+.fp-more { display: inline-block; margin-top: 6px; font-size: 14px; }
+.fp-stories { display: grid; grid-template-columns: minmax(0, 1fr); border-bottom: 1px solid var(--rule); }
+.fp-stories .fp-story { padding: 16px 0; border-top: 1px solid var(--rule); }
+.fp-stories .fp-story:first-of-type { border-top: none; }
+@media (min-width: 700px) {
+  .fp-stories { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; }
+  .fp-stories .fp-story:nth-of-type(2) { border-top: none; }
+}
+@media (min-width: 1024px) {
+  .fp-stories { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fp-stories .fp-story:nth-of-type(3) { border-top: none; }
+}
+.fp-ops, .fp-voices { padding: 18px 0; border-bottom: 1px solid var(--rule); }
+ul.ot { list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 24px; background: none; border: none; }
+@media (min-width: 640px) { ul.ot { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { ul.ot { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.oc { padding: 10px 0; border-top: 1px solid var(--rule); display: grid; gap: 3px; }
+.oc-head { display: flex; align-items: baseline; gap: 8px; }
+.oc-name { font-weight: 700; font-size: 16px; }
+.oc-next { font-size: 14px; margin: 0; }
+.oc-next .mono { font-weight: 700; color: var(--deadline); }
+.oc-next .ot-days { display: inline; }
+.oc-next.none { color: var(--text-muted); }
+.oc-go { font-size: 14px; justify-self: start; }
+.fp-vgrid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px 28px; }
+@media (min-width: 700px) { .fp-vgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .fp-vgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.fp-voice { margin-top: 10px; }
