@@ -1679,7 +1679,8 @@ details[open] > .ca-sum::before, details[open] > .ca-isum::before { content: "\2
 .front { margin-top: 14px; }
 .front h2, .front h3 { font-family: var(--font-display); }
 .fp-top { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
-@media (min-width: 1024px) { .fp-top { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 32px; } .fp-rail { border-left: 1px solid var(--rule); padding-left: 24px; } }
+@media (min-width: 700px) { .fp-top { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 24px; } .fp-rail { border-left: 1px solid var(--rule); padding-left: 18px; } }
+@media (min-width: 1024px) { .fp-top { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 32px; } .fp-rail { padding-left: 24px; } }
 .fp-hl { font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
 .fp-hl a { color: var(--ink); text-decoration: none; }
 .fp-hl a:hover { color: var(--accent-ink); text-decoration: underline; text-decoration-thickness: 1px; }
