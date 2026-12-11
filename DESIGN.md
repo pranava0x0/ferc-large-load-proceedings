@@ -29,7 +29,7 @@ what happens next and when, and where each grid operator stands. Everything else
 - **Headlines are news.** Subject, verb, object: "Microsoft protests PJM's ride-through rule", not "Ride-through
   developments".
 - **Displayed copy:** no em-dashes, no "X, not Y" constructions, ranges as "to", dates as "Dec 16".
-- **Implications come from someone on the record.** What a ruling or filing means is a quote from a party,
+- **Implications come from a named source.** What a ruling or filing means is a quote from a party,
   commissioner or the order, never the site's own forecast.
 
 ## 3. Interaction budget

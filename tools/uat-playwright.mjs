@@ -55,7 +55,7 @@ const VIEWPORTS = [
 const Q = (sel) => `document.querySelector(${JSON.stringify(sel)})`;
 const GOALS = [
   { id: "a", goal: "Where each operator stands (status of every show cause proceeding)", candidates: [
-    { steps: [], target: Q(".ot tbody tr") },
+    { steps: [], target: Q(".ot .oc") },
   ] },
   { id: "b", goal: "Next deadline", candidates: [
     { steps: [], target: `(()=>{const e=document.getElementById('masthead-fresh');return e&&!e.hidden?e:null})()` , note: "masthead chip" },
@@ -63,8 +63,7 @@ const GOALS = [
   ] },
   { id: "c", goal: "Filing matrix (procedural board, what has been filed)", candidates: [
     { steps: [{ label: "open 'The 60-day clock'", open: "__accWith('#fm-h')" }], target: Q("#fm-h") },
-    { steps: [{ label: "Coming up: 60-day clock link", click: Q('.now-next-card a[href="#overview/clock"]') }], target: Q("#fm-h"), note: "Coming up card links the clock" },
-    { steps: [{ label: "jump '60-day clock'", click: Q('#panel-overview .jump-btn[data-jump="#acc-clock"]') }], target: Q("#fm-h"), note: "jump row" },
+    { steps: [{ label: "Background subtab", click: Q("#st-overview-background") }, { label: "open the 60-day clock", open: Q("#acc-clock") }], target: Q("#fm-h"), note: "clock sits under Background" },
   ] },
   { id: "d", goal: "Commissioner June 18 statements", candidates: [
     { steps: [{ label: "tab Commissioners", click: Q("#tab-commissioners") }], target: Q(".commish-list .commish-rowcard") },
@@ -79,7 +78,7 @@ const GOALS = [
   { id: "f", goal: "EL26-67 order PDF link (Dockets tab)", candidates: [
     { steps: [{ label: "tab Dockets", click: Q("#tab-dockets") }, { label: "open the EL26-67 card", open: "__docket('EL26-67')" }],
       target: `(__docket('EL26-67')||document).querySelector('.order-link')` },
-    { steps: [{ label: "PJM row in the operator table", click: Q('.ot a[href="#dockets/EL26-67"]') }],
+    { steps: [{ label: "PJM row in the operator table", click: Q('.ot a.oc-name[href="#dockets/EL26-67"]') }],
       target: `(__docket('EL26-67')||document).querySelector('.order-link')`, note: "operator link opens the card" },
   ] },
   { id: "g", goal: "Comments by-issue policy map", candidates: [
@@ -115,10 +114,10 @@ const GOALS = [
       target: Q("#fd-order-er26-3515-pjm-large-load .pts li") },
   ] },
   { id: "o", goal: "What PJM filed Nov 16", candidates: [
-    { steps: [], target: Q('.filing-brief a[href^="#filings/pjm-large-load/"]') },
+    { steps: [], target: Q('.ot a.oc-go[href*="/filing-er27-531-pjm-large-loads"]') },
   ] },
   { id: "p", goal: "PJM’s Nov 16 filing with a page citation", candidates: [
-    { steps: [{ label: "PJM filing", click: Q('.filing-brief a[href^="#filings/pjm-large-load/"]') }],
+    { steps: [{ label: "PJM filing", click: Q('.ot a.oc-go[href*="/filing-er27-531-pjm-large-loads"]') }],
       target: Q("#fd-filing-er27-531-pjm-large-loads .pq-pg"), note: "spotlight link opens the document" },
     { steps: [{ label: "operator table: Read the filing", click: Q('.ot a[href$="/filing-er27-531-pjm-large-loads"]') }],
       target: Q("#fd-filing-er27-531-pjm-large-loads .pq-pg"), note: "operator row opens the document" },
@@ -126,16 +125,16 @@ const GOALS = [
   { id: "p2", goal: "ISO-NE’s Nov 13 filing with a page citation", candidates: [
     { steps: [{ label: "operator table: Read the filing", click: Q('.ot a[href$="/filing-er27-484-isone-large-loads"]') }],
       target: Q("#fd-filing-er27-484-isone-large-loads .pq-pg"), note: "operator row opens the document" },
-    { steps: [{ label: "jump 'Each operator'", click: Q('#panel-overview .jump-btn[data-jump="#ops-h"]') }, { label: "operator table: Read the filing", click: Q('.ot a[href$="/filing-er27-484-isone-large-loads"]') }],
+    { steps: [{ label: "operator table: Read the filing", click: Q('.ot a[href$="/filing-er27-484-isone-large-loads"]') }],
       target: Q("#fd-filing-er27-484-isone-large-loads .pq-pg"), note: "jump row, then the operator row" },
   ] },
   { id: "x", goal: "How PJM answered the June order on who pays (quote with page)", candidates: [
     { steps: [{ label: "open 'Who pays'", open: Q("#xw-cost") }], target: Q("#xw-cost .xw-ans .xw-q a") },
-    { steps: [{ label: "jump 'By reform'", click: Q('#panel-overview .jump-btn[data-jump="#xw-h"]') }, { label: "open 'Who pays'", open: Q("#xw-cost") }], target: Q("#xw-cost .xw-ans .xw-q a"), note: "jump row" },
+    { steps: [{ label: "By reform subtab", click: Q("#st-overview-reforms") }, { label: "open 'Who pays'", open: Q("#xw-cost") }], target: Q("#xw-cost .xw-ans .xw-q a"), note: "jump row" },
   ] },
   { id: "y", goal: "What DOE's ANOPR proposed on flexible service", candidates: [
     { steps: [{ label: "open 'Flexible service'", open: Q("#xw-flex") }], target: Q("#xw-flex .xw-doe li") },
-    { steps: [{ label: "jump 'By reform'", click: Q('#panel-overview .jump-btn[data-jump="#xw-h"]') }, { label: "open 'Flexible service'", open: Q("#xw-flex") }], target: Q("#xw-flex .xw-doe li"), note: "jump row" },
+    { steps: [{ label: "By reform subtab", click: Q("#st-overview-reforms") }, { label: "open 'Flexible service'", open: Q("#xw-flex") }], target: Q("#xw-flex .xw-doe li"), note: "jump row" },
     { steps: [{ label: "tab Orders", click: Q("#tab-dockets") }, { label: "open the five reforms", open: "__accWith('.cat-doe')" }], target: Q(".cat[open] .cat-doe li") },
   ] },
   { id: "r", goal: "How a filing connects to the June orders (the order directive it bears on)", candidates: [
