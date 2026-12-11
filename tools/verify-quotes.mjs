@@ -251,7 +251,11 @@ for (const th of D.voiceThemes || []) {
 // a commissioner at an open meeting, and that caption text is committed like any other source.
 const captionDir = join(ROOT, "sources", "videos", "text");
 const captionText = existsSync(captionDir) ? readdirSync(captionDir).filter((f) => f.endsWith(".txt")).map((f) => loose(read("sources", "videos", "text", f))).join(" ¶ ") : "";
-const timelineCorpus = `${newsEvidenceText} ¶ ${wholeCorpus} ¶ ${captionText}`;
+// Committed filing page text (sources/filings/text, tools/ingest-record-tier.py): a timeline body may quote a
+// protest or comment in the record, read against its original like everything else there.
+const filingTextDir = join(ROOT, "sources", "filings", "text");
+const filingText = existsSync(filingTextDir) ? readdirSync(filingTextDir).filter((f) => f.endsWith(".txt")).map((f) => loose(read("sources", "filings", "text", f))).join(" ¶ ") : "";
+const timelineCorpus = `${newsEvidenceText} ¶ ${wholeCorpus} ¶ ${captionText} ¶ ${filingText}`;
 for (const e of D.timeline || []) {
   for (const q of proseQuotes(e.body || "")) req(`timeline "${e.title}"`, q, timelineCorpus);
 }

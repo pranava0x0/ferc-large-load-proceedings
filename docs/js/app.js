@@ -530,7 +530,7 @@
   // A front-page quote: the words, who said them, and a link to the page or the second they were said.
   function fpCite(q) {
     var who = q.who ? (D.commissioners || []).filter(function (c) { return c.key === q.who; })[0] : null;
-    var name = who ? who.name.replace(/^(\S+)\s.*\s(\S+)$/, "$2") + (who.role === "Chairman" ? ", Chairman" : ", Commissioner") : (q.by || "");
+    var name = who ? (who.role === "Chairman" ? "Chairman " : "Commissioner ") + who.name.replace(/\s[A-Z]\.\s/, " ") : (q.by || "");
     var href = q.video ? "https://www.youtube.com/watch?v=" + q.video + "&t=" + atSecs(q.at) + "s" : q.href || "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=" + q.acc;
     var where = q.video ? (q.where || "video") + " " + q.at.replace(/^00:/, "") : (q.where || q.acc) + (q.pg ? ", p. " + q.pg : "");
     return '<figcaption>' + esc(name + (q.on ? ", " + q.on : "")) + ' · <a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' + esc(where) + "</a></figcaption>";
@@ -546,7 +546,7 @@
   function frontPage() {
     var F = D.meta.front, today = todayISO();
     var next = (D.timeline || []).filter(function (e) { return e.kind === "deadline" && /^\d{4}-\d{2}-\d{2}/.test(e.iso || "") && isoOf(e) >= today; })
-      .sort(function (a, b) { return a.iso < b.iso ? -1 : 1; }).slice(0, 6);
+      .sort(function (a, b) { return a.iso < b.iso ? -1 : 1; }).slice(0, 5);
     var dates = '<ol class="fp-dates">' + next.map(function (e) {
       var n = daysUntil(e.iso);
       return '<li><a href="#timeline/at/' + esc(isoOf(e)) + '"><span class="fd-d mono">' + esc(fmtISO(isoOf(e)).replace(/, \d{4}$/, "")) +
@@ -557,8 +557,8 @@
       '<div class="fp-top">' + fpStory(F.lead, true) +
       '<aside class="fp-rail" aria-labelledby="fp-next-h"><h2 id="fp-next-h">Coming up</h2>' + dates +
       '<a class="fp-more" href="#timeline">Every date</a></aside></div>' +
-      '<section class="fp-stories" aria-labelledby="fp-more-h"><h2 id="fp-more-h" class="sr-only">More news</h2>' + F.stories.map(function (s) { return fpStory(s); }).join("") + "</section>" +
       '<section class="fp-ops" aria-labelledby="ops-h"><h2 id="ops-h">Status by operator</h2>' + operatorTable() + "</section>" +
+      '<section class="fp-stories" aria-labelledby="fp-more-h"><h2 id="fp-more-h">More news</h2>' + F.stories.map(function (s) { return fpStory(s); }).join("") + "</section>" +
       (voices ? '<section class="fp-voices" aria-labelledby="fp-v-h"><h2 id="fp-v-h">From the dais</h2><div class="fp-vgrid">' + voices + '</div><a class="fp-more" href="#commissioners">Every appearance</a></section>' : "") +
       "</div>";
   }
