@@ -1,0 +1,114 @@
+{
+  "accession": "20261210-5267",
+  "filer": "ModsSys, LLC",
+  "org_type": "other",
+  "target": "CAISO's Large Load Tariff Amendment (ER27-532)",
+  "overall_summary": "ModsSys supports CAISO's goals and asks FERC to have CAISO say how verified, sustained cuts in a facility's underlying demand count in interconnection studies, planning and forecasts. It says such credit should not replace curtailment obligations, security or reliability requirements.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ModsSys supports CAISO's objectives of facilitating reliable large load interconnections, improving operational visibility, optimizing transmission infrastructure utilization, and protecting existing electricity customers from unnecessary costs.",
+      "concern": "Supports CAISO's aims.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Where supported by credible engineering analysis and measurement, reductions in cooling-related electrical demand and other underlying facility loads should be eligible for consideration in:",
+      "concern": "Verified efficiency cuts should count in interconnection and planning studies.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Recognition of sustained demand reduction should not replace or diminish applicable curtailment obligations, financial safeguards, operating limitations, or reliability requirements.",
+      "concern": "Efficiency credit must not weaken curtailment or security terms.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "Projected or unverified energy savings should not be treated as guaranteed reductions in infrastructure capacity requirements.",
+      "concern": "Only verified reductions should count.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "ModsSys respectfully requests that the Commission seek clarification from CAISO regarding:",
+      "concern": "Asks FERC to seek clarification from CAISO on four points.",
+      "bins": [
+        "topic:sustained-demand-reduction"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Credit verified demand reductions in studies",
+      "stance": "mixed",
+      "description": "Asks that independently verified, sustained reductions in facility demand be eligible for consideration in interconnection assessments and planning cases. Unverified savings should not count.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Efficiency complements curtailment",
+      "stance": "support",
+      "description": "Treats sustained demand reduction as an addition to flexible interim interconnection and curtailment, which stay in force.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:sustained-demand-reduction",
+      "name": "Clarify treatment of sustained reductions",
+      "stance": "mixed",
+      "description": "Asks FERC to seek clarification from CAISO on how verified efficiency gains fit sections 25.7.1 to 25.7.3.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "Supports CAISO's objectives",
+      "stance": "support",
+      "description": "Backs CAISO's stated goals for large-load interconnection while asking for added clarification.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261210-5267-2",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filed": "2026-12-10",
+  "source_text": "sources/filings/text/20261210-5267_002.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

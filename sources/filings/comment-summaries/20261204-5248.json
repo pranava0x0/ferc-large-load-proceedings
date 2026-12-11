@@ -1,0 +1,146 @@
+{
+  "accession": "20261204-5248",
+  "filer": "Vistra Corp.",
+  "org_type": "generator_ipp",
+  "target": "ISO-NE's large-load integration filing (ER27-484)",
+  "overall_summary": "Vistra protests the filing as unjust, unreasonable and unduly discriminatory, and asks FERC to reject it and lift the abeyance of the show cause proceeding. It objects to the bring-your-own-capacity eligibility rule, price-based curtailment, the capacity market exclusion, the single rate for all three services, the misoperation penalty, the study process and the omission of a co-location process.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Commission should reject ISO-NE's Filing and lift its abeyance of the ISO-NE show cause proceeding to move forward with the briefing established in the Show Cause Order.",
+      "concern": "Reject the filing and resume the show cause proceeding.",
+      "bins": [
+        "th:procedure",
+        "rg:isone"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "First, ISO-NE's proposal to restrict eligibility for Firm Contract Demand Service to customers that bring their own, new, capacity and its proposal to preclude Eligible Customers serving Large Loads from taking Regional Network Service violate the open access requirements of Order No. 888 and are unduly discriminatory.",
+      "concern": "The capacity eligibility rule violates open access.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Second, ISO-NE has not demonstrated that its proposal for energy price-based curtailment of transmission customers taking Non-Firm Contract Demand Service is just and reasonable and not unduly discriminatory or preferential.",
+      "concern": "Price-based curtailment is not justified.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Third, ISO-NE's proposal to exclude Large Loads taking non-firm service from its capacity market likewise inappropriately conflates transmission service and capacity service and will distort capacity market signals, risking capacity shortfalls.",
+      "concern": "Excluding non-firm loads from the capacity market distorts signals.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "Fifth, ISO-NE has not demonstrated that its proposed one-strike misoperation penalty is just and reasonable.",
+      "concern": "The one-strike penalty is unsupported.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 6,
+      "text": "Seventh, ISO-NE's proposal wholly omits a process for the addition of load co-located with an existing generator",
+      "concern": "No co-location process is offered.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:adequacy",
+      "name": "Capacity eligibility and exclusion are discriminatory",
+      "stance": "oppose",
+      "description": "Argues the bring-your-own-capacity condition and the capacity market exclusion violate open access and risk capacity shortfalls.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Price-based curtailment unsupported",
+      "stance": "oppose",
+      "description": "Says ISO-NE has not shown energy price-based curtailment of non-firm service is just and reasonable.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "One-strike misoperation penalty",
+      "stance": "oppose",
+      "description": "Says ISO-NE has not shown its one-strike penalty is just and reasonable.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Missing co-location process",
+      "stance": "oppose",
+      "description": "Says the filing does not establish a process for load co-located with an existing generator.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Reject and lift the abeyance",
+      "stance": "oppose",
+      "description": "Asks FERC to reject the filing and proceed with show cause briefing.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "ISO-NE's large-load filing",
+      "stance": "oppose",
+      "description": "Protests the filing as failing to remedy the show cause order's findings.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5248",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5248_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "flex"
+    ],
+    "th": [
+      "adequacy",
+      "credit",
+      "procedure"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

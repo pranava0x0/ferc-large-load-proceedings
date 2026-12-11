@@ -1,0 +1,89 @@
+{
+  "accession": "20261207-5121",
+  "filer": "Comity Inc.",
+  "org_type": "other",
+  "target": "the New York transmission owners' Large Load Security Agreement (ER27-529)",
+  "overall_summary": "Comity asks FERC to accept the Large Load Security Agreement subject to a compliance filing adding surety bonds from financially qualified insurers as an eligible form of security. It does not seek a lower security amount or any exemption.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Comity respectfully requests that the Commission accept the Large Load Security Agreement (filed as Attachment F) subject to a compliance filing that adds surety bonds issued by financially qualified insurers to the eligible forms of Security in § 1.22",
+      "concern": "Accept the agreement with a surety bond option added.",
+      "bins": [
+        "th:credit",
+        "rg:nyiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Comity does not seek a reduction in the required security or an exemption for any customer.",
+      "concern": "The request does not lower the security amount.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The most direct reason to add surety is NYISO's own proposal.",
+      "concern": "NYISO already accepts surety bonds for its deposits.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Attachment F should state objective financial-strength and authorization requirements for the issuing insurer",
+      "concern": "Set issuer standards and a bond form.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:credit",
+      "name": "Add surety bonds as eligible security",
+      "stance": "mixed",
+      "description": "Supports the agreement's aim and asks that qualifying surety bonds count toward the same security amount, with issuer standards and a bond form.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "rg:nyiso",
+      "name": "NY transmission owners' security terms",
+      "stance": "mixed",
+      "description": "Asks for acceptance with a compliance filing on eligible security forms.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5121",
+  "proceeding": "sc-nyiso",
+  "docket": "EL26-69-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5121_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

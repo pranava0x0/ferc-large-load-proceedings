@@ -15479,6 +15479,27 @@
   ]
  },
  {
+  "accession": "20261208-5087",
+  "dockets": [
+   "ER26-3552-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "EARTHJUSTICE",
+  "description": "Motion of Clean Energy Advocates and Community Organizations to Consolidate Proceedings and Establish Paper Hearing Procedures, or in the Alternative, to Condition Acceptance and Request for Shortened Answer Period and Expedited Action under ER26-3552.",
+  "title": "Motion of Clean Energy Advocates and Community Organizations to Consolidate Proceedings and Establish Paper Hearing Procedures, or in the Alternative, to…",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5087",
+  "files": [
+   {
+    "label": "MISO OSC Consolidation Motion_25_3552_526.pdf",
+    "bytes": 207065,
+    "sha256": "91d0670b19eb273deb67e6b4de9e097b250e6ba37006f1a4ee2f15a555007a38",
+    "text": "sources/filings/text/20261208-5087_001.txt",
+    "pages": 12
+   }
+  ]
+ },
+ {
   "accession": "20261208-5093",
   "dockets": [
    "EL26-72-000",
@@ -15577,6 +15598,28 @@
     "bytes": 208060,
     "sha256": "abf27e141524e96404ff59be2616b2a28b5cf6060d367bb05eeb3123dfa89ac8",
     "text": "sources/filings/text/20261208-5272_001.txt",
+    "pages": 25
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5273",
+  "dockets": [
+   "EL26-70-000",
+   "ER27-526-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "CTC Global Corporation",
+  "description": "Motion to Intervene, Comments, and Protest of CTC Global Corporation on the Midcontinent Independent System Operator, Inc.’s 11/16/2026 Large Load filing et al. under ER26-70 et al.",
+  "title": "Motion to Intervene, Comments, and Protest of CTC Global Corporation on the Midcontinent Independent System Operator, Inc.’s 11/16/2026 Large Load filing et al",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5273",
+  "files": [
+   {
+    "label": "MISO CTC Show Cause 12-8.pdf",
+    "bytes": 295783,
+    "sha256": "492a7aeecb0d624ffcf464cee1cee0c186e728cae8777dd2369f6bc47b2cdeb4",
+    "text": "sources/filings/text/20261208-5273_001.txt",
     "pages": 25
    }
   ]
@@ -15686,6 +15729,30 @@
     "sha256": "6bd39c353acb26807644dc69f1f440d7358f4a8b88fc2f1aff9ffca9bf53b709",
     "text": "sources/filings/text/20261209-5207_001.txt",
     "pages": 14
+   }
+  ]
+ },
+ {
+  "accession": "20261209-5222",
+  "dockets": [
+   "EL26-68-000",
+   "ER27-559-000",
+   "ER27-577-000",
+   "ER27-578-000"
+  ],
+  "filed": "2026-12-09",
+  "filer": "Plus Power",
+  "description": "Comments of Plus Power Services on Southwest Power Pool Inc.'s large load tariff revisions and Show Case response under EL26-68, et al.",
+  "title": "Comments of Plus Power Services on Southwest Power Pool Inc.'s large load tariff revisions and Show Case response",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261209-5222",
+  "files": [
+   {
+    "label": "Plus Power Services Comments on SPP Large Load Show Cause Response .pdf",
+    "bytes": 175116,
+    "sha256": "1c2e9508e9187a2439e580417d7d1d6118c4c82dd5fed30965d8223f3193b9c1",
+    "text": "sources/filings/text/20261209-5222_001.txt",
+    "pages": 6
    }
   ]
  },

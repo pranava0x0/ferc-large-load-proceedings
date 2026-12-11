@@ -1,0 +1,86 @@
+{
+  "accession": "20261203-5050",
+  "filer": "Base Power, Inc.",
+  "org_type": "generator_ipp",
+  "target": "MISO's large-load filings (ER27-526, ER27-527)",
+  "overall_summary": "Base Power moves to intervene and supports the effort to speed large load interconnection while protecting other customers. It asks the operator to study distribution-connected battery fleets as alternatives to network upgrades, model them at the nodes where they deliver relief, and credit the relief to a large load that funds them.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Base supports the Commission's effort",
+      "concern": "Supports the show cause effort and the region's proposals.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "First, MISO should evaluate existing and planned utility-grade battery fleets in large load transmission studies on equal footing with conventional network upgrades, alternative transmission technologies, and generation resources that obviate or defer the need for a network upgrade.",
+      "concern": "Study battery fleets on equal footing with network upgrades.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Third, when a large load funds utility-grade battery fleets, the resulting transmission relief and capacity value delivered by those fleets should be attributable to that large load, even if a third party operates them.",
+      "concern": "Relief from a load-funded fleet should be credited to that load.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Supports the filing's aims",
+      "stance": "support",
+      "description": "Supports the effort to speed large load interconnection while protecting other customers from cost shifting.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study battery fleets as alternatives",
+      "stance": "mixed",
+      "description": "Asks that existing and planned utility-grade battery fleets be evaluated in large load studies on equal footing with network upgrades and modeled at the nodes where they deliver relief.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Credit load-funded battery relief",
+      "stance": "mixed",
+      "description": "Asks that transmission relief from battery fleets a large load funds be attributable to that load, even if a third party operates them.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261203-5050",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-03",
+  "source_text": "sources/filings/text/20261203-5050_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "accession": "20261207-5253",
+  "filer": "Central Hudson Gas & Electric Corporation, Consolidated Edison Company of New York, Niagara Mohawk Power Corporation d/b/a National Grid, New York Power Authority, New York State Electric & Gas Corporation and Orange and Rockland Utilities",
+  "org_type": "transmission_owner",
+  "target": "LS Power Grid New York's large-load cost recovery filing (ER27-518)",
+  "overall_summary": "The New York transmission owners file a conditional protest. They object to socializing large-load upgrade costs under Rate Schedule 10 and to making load serving entities responsible for security. They ask FERC to reject the filing or condition acceptance, and to bar any requirement that a load serving entity guarantee a large load's obligations.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Absent such clarification, the Commission should reject the Filing or condition its acceptance on the modifications requested herein.",
+      "concern": "Reject or condition acceptance.",
+      "bins": [
+        "th:procedure",
+        "rg:nyiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "allocating the costs of upgrades needed to serve a Large Load on a socialized basis throughout the New York Control Area (\"NYCA\") based on a cost allocation methodology for NYISO-selected transmission projects, as LS Power Grid's Filing proposes, is",
+      "concern": "Socializing large-load upgrade costs is unjust.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "the schedule established by the Show Cause Order did not permit adequate coordination among the transmission owners",
+      "concern": "The schedule left no time to coordinate.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "make clear that no load serving entity may be required to enter into agreements with LS Power Grid to assume, guarantee, or secure a Large Load's financial responsibilities for Large Load-Driven Upgrades.",
+      "concern": "Load serving entities should not secure a large load's obligations.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 18
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Do not socialize large-load upgrade costs",
+      "stance": "oppose",
+      "description": "Argues the Rate Schedule 10 default would spread costs of upgrades driven by a large load across all load serving entities and conflicts with the show cause order.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Large load must be the securing party",
+      "stance": "oppose",
+      "description": "Asks FERC to make clear that no load serving entity may be required to assume, guarantee or secure a large load's financial responsibilities.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Reject or condition the filing",
+      "stance": "oppose",
+      "description": "Conditionally protests, asks for clarification, and otherwise rejection or conditions, citing the compressed schedule.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "rg:nyiso",
+      "name": "LS Power Grid's New York filing",
+      "stance": "oppose",
+      "description": "Conditional protest of two elements of the filing.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5253",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-518-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5253_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit",
+      "procedure"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

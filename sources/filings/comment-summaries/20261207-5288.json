@@ -1,0 +1,117 @@
+{
+  "accession": "20261207-5288",
+  "filer": "Constellation Energy Generation, LLC",
+  "org_type": "generator_ipp",
+  "target": "PJM's operational requirements for large computational loads (ER27-522)",
+  "overall_summary": "Constellation protests PJM's plan to leave operational requirements to the PJM Manuals. It asks FERC to reject the filing in part, without prejudice to refiling Tariff provisions that name each category of requirement and its key parameters, and to have PJM confirm that misoperation carries its NERC meaning.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Commission should reject the Operational Requirements Filing in part without prejudice to PJM refiling Tariff provisions that identify each category of operational requirement and its key parameters.",
+      "concern": "Reject in part and require Tariff detail.",
+      "bins": [
+        "pr:flex",
+        "rg:pjm"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The Manuals are no substitute for the Tariff.",
+      "concern": "Requirements affecting service belong in the Tariff.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "the proposed Tariff provisions lack sufficient detail to determine whether the operational requirements are just and reasonable.",
+      "concern": "The Tariff language is too thin to judge.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "the Commission should direct PJM to confirm that misoperation carries its NERC meaning",
+      "concern": "Misoperation should keep its NERC definition.",
+      "bins": [
+        "topic:misoperation-definition"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "failing to meet a Manual requirement is not, by itself, a misoperation that could lead to suspension or termination of service.",
+      "concern": "A Manual miss should not trigger suspension.",
+      "bins": [
+        "topic:misoperation-definition"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Operational requirements belong in the Tariff",
+      "stance": "oppose",
+      "description": "Opposes leaving ride-through, telemetry and related requirements to the Manuals and asks for rejection in part.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Manuals cannot replace the Tariff",
+      "stance": "oppose",
+      "description": "Argues the rule of reason requires a minimum level of specification in the Tariff and that the filing falls short of it.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:misoperation-definition",
+      "name": "Misoperation keeps its NERC meaning",
+      "stance": "mixed",
+      "description": "Asks FERC to direct PJM to confirm the NERC definition and that missing a Manual requirement alone is not a misoperation.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM's Manuals approach",
+      "stance": "oppose",
+      "description": "Protests PJM's approach as not filling the gap the show cause order found.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5288",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5288_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

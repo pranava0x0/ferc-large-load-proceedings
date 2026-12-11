@@ -1,0 +1,69 @@
+{
+  "accession": "20261204-5017",
+  "filer": "Oikonomia Architektur",
+  "org_type": "other",
+  "target": "data-center cost allocation to residential ratepayers, in a general submission to Congress and federal dockets",
+  "overall_summary": "A broad submission on cost burdens from AI data centers, filed in the PJM large-load docket. Its one request aimed at FERC is for tariff proceedings that ring-fence data-center loads over 25 MW so they self-fund incremental generation, substation and transmission capital before interconnection. Most of the document concerns securities, debt and congressional matters.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "It has shifted the electric-grid cost of private AI data centers onto residential ratepayers",
+      "concern": "Data center costs are falling on residential customers.",
+      "bins": [
+        "pr:cost",
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Requires FERC and state utility commissions to place all data-center loads (>25 MW) into isolated industrial tariff classes obligated to self-fund 100% of incremental generation, substation, and transmission capex prior to interconnection.",
+      "concern": "Put data centers in separate tariff classes that fund their own capital.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Ring-fence data-center costs",
+      "stance": "support",
+      "description": "Calls for tariff classes that make data-center loads over 25 MW self-fund incremental generation, substation and transmission capital before interconnection.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM capacity prices and residential bills",
+      "stance": "oppose",
+      "description": "Cites PJM's 2027/28 capacity auction result and higher residential rates as evidence that costs have shifted to households.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5017-2",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-531-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5017_002.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": [
+      "pjm"
+    ]
+  }
+}
