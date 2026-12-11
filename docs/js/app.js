@@ -549,7 +549,7 @@
       .sort(function (a, b) { return a.iso < b.iso ? -1 : 1; }).slice(0, 5);
     var dates = '<ol class="fp-dates">' + next.map(function (e) {
       var n = daysUntil(e.iso);
-      return '<li><a href="#timeline/at/' + esc(isoOf(e)) + '"><span class="fd-d mono">' + esc(fmtISO(isoOf(e)).replace(/, \d{4}$/, "")) +
+      return '<li><a href="#timeline/at/' + esc(e.iso) + '"><span class="fd-d mono">' + esc(fmtISO(isoOf(e)).replace(/, \d{4}$/, "")) +
         '</span><span class="fd-n">' + inDays(n) + '</span><span class="fd-t">' + esc(e.title) + "</span></a></li>";
     }).join("") + "</ol>";
     var voices = (F.voices || []).map(function (q) { return fpQuote(q, "fp-voice"); }).join("");
