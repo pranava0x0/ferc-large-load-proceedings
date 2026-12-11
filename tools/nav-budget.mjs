@@ -32,8 +32,11 @@ async function expose(loc){
    for(const f of [.5,.25,.75]){const x=l+(rr-l)*f,y=t+(bb-t)*.5;const a=document.elementFromPoint(x,y);if(a&&(a===el||el.contains(a)))return {x,y};}
    return null;
   };
-  let point=hit(),pixels=0,horizontal=0;
+  let point=hit(),pixels=0,horizontal=0,why='';
   if(!point){
+   // Say what kept the target off screen, so a regression on another machine explains itself.
+   {const r=el.getBoundingClientRect(),x=Math.min(w-1,Math.max(0,r.left+r.width/2)),y=Math.min(h-1,Math.max(0,r.top+6)),a=document.elementFromPoint(x,y);
+    why=el.className+' top '+Math.round(r.top)+'/'+Math.round(h)+' at y '+Math.round(scrollY)+(r.top>=0&&r.top<h&&a?' under '+a.tagName.toLowerCase()+(a.className?'.'+String(a.className).split(' ')[0]:''):'');}
    const scrolls=[document.scrollingElement];for(let e=el.parentElement;e;e=e.parentElement)if(e!==document.scrollingElement&&(e.scrollWidth>e.clientWidth||e.scrollHeight>e.clientHeight))scrolls.push(e);
    const before=scrolls.map(e=>[e.scrollTop,e.scrollLeft]);
    el.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
@@ -45,7 +48,7 @@ async function expose(loc){
    point=hit();
   }
   if(!point)throw Error('No unobscured pointer target: '+el.outerHTML.slice(0,140));
-  return {...point,scroll:pixels/h,horizontal};
+  return {...point,scroll:pixels/h,horizontal,why};
  });
 }
 // Hold the first issue response, then change selection. Late data or an error for the
@@ -87,7 +90,7 @@ try{
     const errors=[];p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.status()>=400)errors.push(r.url()+' '+r.status())});
     await p.goto(base);await p.locator('#panel-overview .front').waitFor();
     let scroll=0,horizontal=0,entries=0;const actions=[];
-    async function reach(loc){const pos=await expose(loc);scroll+=pos.scroll;horizontal+=pos.horizontal;return pos;}
+    const notes=[];async function reach(loc){const pos=await expose(loc);scroll+=pos.scroll;horizontal+=pos.horizontal;if(pos.why)notes.push(pos.why);return pos;}
     for(const [name,selector,value] of steps){
      const loc=p.locator(selector).first(),pt=await reach(loc);
      if(device==='desktop')await p.mouse.click(pt.x,pt.y);else await p.touchscreen.tap(pt.x,pt.y);
@@ -102,7 +105,7 @@ try{
     const leaf=p.locator(target).first();await reach(leaf);
     assert.match(await leaf.innerText(),new RegExp(pattern,'i'));assert.deepEqual(errors,[]);
     assert.ok(await p.evaluate(()=>innerWidth>0&&document.documentElement.scrollWidth<=innerWidth),'page scrolls sideways');
-    const r={device,id,q,clicks:steps.length,entries,horizontal,scroll:+scroll.toFixed(2),actions};
+    const r={device,id,q,clicks:steps.length,entries,horizontal,scroll:+scroll.toFixed(2),actions,notes};
     results.push({...r,cost:cost(r)});
    }catch(e){failures.push(device+' / '+id+': '+e.message.split('\n')[0]);results.push({device,id,q,cost:null,error:e.message.split('\n')[0]});}
    finally{await ctx.close();}
@@ -112,7 +115,7 @@ try{
 }finally{await browser.close();}
 const devices=['phone','tablet','desktop'],baseline=existsSync(baselineFile)?JSON.parse(readFileSync(baselineFile,'utf8')):{};
 const regressions=[];
-for(const r of results){const was=baseline[r.device]?.[r.id];if(r.cost!==null&&was!=null&&r.cost>=was+SLACK)regressions.push(r.device+' / '+r.id+': '+was+' -> '+r.cost);}
+for(const r of results){const was=baseline[r.device]?.[r.id];if(r.cost!==null&&was!=null&&r.cost>=was+SLACK)regressions.push(r.device+' / '+r.id+': '+was+' -> '+r.cost+(r.notes?.length?' ('+r.notes.join('; ')+')':''));}
 for(const r of results)if(r.cost!==null&&r.cost>MAX_COST)regressions.push(r.device+' / '+r.id+': '+r.cost+' is over the cap of '+MAX_COST);
 mkdirSync(out,{recursive:true});
 writeFileSync(join(out,'nav.json'),JSON.stringify(results,null,2)+'\n');
