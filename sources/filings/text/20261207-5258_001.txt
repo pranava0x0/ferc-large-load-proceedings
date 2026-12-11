@@ -1,0 +1,1493 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+PJM Interconnection, L.L.C. 
+) 
+Docket No. ER27-522-000 
+ 
+ 
+MOTION TO INTERVENE, COMMENTS, AND PROTEST  
+OF MICROSOFT CORPORATION 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+December 7, 2026
+--- PAGE 2 ---
+- i - 
+TABLE OF CONTENTS 
+ 
+I. 
+EXECUTIVE SUMMARY................................................................................................. 3 
+II. 
+COMMENTS AND PROTEST .......................................................................................... 8 
+A. 
+PJM’s Tariff Must Establish the Substantive Ride-Through and Other 
+Operational Requirements Applicable to Large Computational Loads, 
+Leaving Only Implementation Details to the Manuals ........................................... 8 
+1. 
+PJM Has Not Demonstrated that Its Proposed Allocation of Ride-
+Through and Other Operational Requirements Between the Tariff and 
+Manuals Satisfies the Rule of Reason ......................................................... 8 
+2. 
+The SPP Order Does Not Resolve the Rule of Reason Issues 
+Presented Here .......................................................................................... 12 
+3. 
+PJM’s Proposal Would Deprive Affected Customers of Important 
+Regulatory Protections and Undermine Commercial and Regulatory 
+Certainty .................................................................................................... 13 
+B. 
+PJM Must Adequately Demonstrate that Its Proposed Technical Requirements 
+and Regulatory Framework Are Just and Reasonable .......................................... 16 
+1. 
+Establishing a Reliability Need Is Not Sufficient to Satisfy PJM’s 
+Burden Under FPA Section 205 ................................................................ 17 
+2. 
+PJM Has Not Adequately Substantiated Its Proposed Technical 
+Requirements ............................................................................................ 19 
+3. 
+PJM’s Technical Justification Is Disconnected from the Regulatory 
+Framework for Which It Seeks Commission Approval ............................ 20 
+4. 
+PJM’s Evidentiary Showing Is Particularly Deficient with Respect to 
+the Other Operational Requirements ........................................................ 20 
+C. 
+PJM’s Proposed Framework Must Establish Clear Compliance Obligations 
+and Meaningful Limitations on Transmission Owner and Eligible Customer 
+Discretion .............................................................................................................. 22 
+1. 
+PJM Must Clarify the Mechanisms by Which Eligible Customers Are 
+Expected to Ensure Compliance by Large Computational Loads ............ 22 
+2. 
+PJM Must Establish Meaningful Limitations on the Authority of 
+Transmission Owners and Eligible Customers to Impose 
+Requirements Beyond PJM’s Minimum Standards .................................. 24 
+D. 
+PJM’s Proposed Framework Must Appropriately Account for Existing 
+Investments, Technical Feasibility, and Practical Implementation Constraints .... 26 
+1. 
+PJM Should Categorically Exclude Transitional Large Computational 
+Load Facilities from the Proposed Ride-Through and Other 
+Operational Requirements ........................................................................ 27
+--- PAGE 3 ---
+- ii - 
+2. 
+To the Extent Transitional Large Computational Load Facilities 
+Remain Subject to the Proposed Ride-Through and Other Operational 
+Requirements, PJM Must Provide Meaningful Opportunities for 
+Exemptions, Mitigation, and Alternative Compliance to Ensure that 
+Required Investments Are Reasonable and Commensurate with 
+Reliability Risks ........................................................................................ 31 
+3. 
+PJM Must Establish Reasonable and Practicable Compliance 
+Timelines ................................................................................................... 36 
+E. 
+PJM’s Proposed Framework Must Include Meaningful Safeguards Against 
+Future Changes to Substantive Compliance Obligations...................................... 39 
+III. 
+MOTION TO INTERVENE ............................................................................................. 42 
+IV. 
+COMMUNICATIONS ...................................................................................................... 43 
+V. 
+CONCLUSION ................................................................................................................. 43
+--- PAGE 4 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+PJM Interconnection, L.L.C. 
+) 
+Docket No. ER27-522-000 
+MOTION TO INTERVENE, COMMENTS, AND PROTEST  
+OF MICROSOFT CORPORATION 
+Microsoft Corporation (“Microsoft”) respectfully submits the present Motion to Intervene, 
+Comments, and Protest1 in response to PJM Interconnection, L.L.C.’s (“PJM”) November 16, 2026 
+filing in the above-captioned docket.2 The November 2026 Filing is one of several filings 
+submitted to address the Commission’s findings in its PJM-specific large load show cause 
+proceeding.3 Specifically, the November 2026 Filing responds to the Commission’s preliminary 
+finding that “PJM’s Tariff appears to be unjust and unreasonable because it lacks provisions 
+addressing ongoing operational requirements for transmission customers taking transmission 
+service on behalf of large loads.”4 PJM proposes in the November 2026 Filing to define a subset 
+of Large Loads as “Large Computational Loads”5 and to establish a framework for imposing 
+minimum voltage and frequency ride-through requirements (collectively referred to herein as 
+ 
+1 Microsoft submits this filing pursuant to Rules 211, 212 and 214 of the Rules of Practice and Procedure of the Federal 
+Energy Regulatory Commission (“FERC” or the “Commission”). 18 C.F.R. §§ 385.211, 385.212, and 385.214 (2026).   
+2 PJM Interconnection, L.L.C., Docket No. ER27-522-000, Proposal to Address Operational Requirements for Large 
+Computational Load and Establish an Annual Transmission Service Reporting Requirement (Nov. 16, 2026) 
+(“November 2026 Filing”).   
+3 PJM Interconnection, L.L.C., 195 FERC ¶ 61,211 (2026) (“Show Cause Order”) (directing PJM and the PJM 
+Transmission Owners to show cause why the PJM Open Access Transmission Tariff (“Tariff”) remains just and 
+reasonable and not unduly discriminatory or preferential, or, alternatively, to propose Tariff revisions addressing the 
+Commission’s preliminary findings concerning the integration of large loads).  
+4 Show Cause Order, 195 FERC ¶ 61,211, at P 64. See also November 2026 Filing, Transmittal Letter at 2.  
+5 November 2026 Filing, Transmittal Letter at 10-11; Proposed Tariff, Part I, Definitions L–M–N (Large 
+Computational Load) (proposing to define “Large Computational Load” as “Large Load containing 25 MW or greater 
+of maximum load served through power electronic conversion equipment.”).
+--- PAGE 5 ---
+- 2 - 
+“ride-through requirements”), as well as other operational requirements, on Eligible Customers 
+taking transmission service on behalf of such loads.6 
+Although Microsoft supports PJM’s efforts to address the reliability challenges associated 
+with the integration of Large Computational Loads, PJM’s proposal raises significant legal, 
+evidentiary, and substantive deficiencies that preclude its acceptance under section 205 of the 
+Federal Power Act (“FPA”). Specifically: (i) PJM’s proposal fails to comply with the 
+Commission’s “rule of reason” by leaving all substantive requirements to the PJM Manuals;7  
+(ii) PJM has not satisfied its evidentiary burden under FPA section 205 to show that its proposal 
+appropriately addresses the reliability concerns identified;8 and (iii) fundamental elements of the 
+proposed regulatory framework are unjust and unreasonable.9  
+To that end, Microsoft identifies herein certain elements of PJM’s proposal that must be 
+addressed in order to establish a just and reasonable framework. The framework must: (i) establish 
+clear compliance obligations and meaningful limitations on Transmission Owner and Eligible 
+Customer discretion;10 (ii) appropriately account for existing investments, technical feasibility, and 
+practical implementation constraints, including through categorical exclusions where warranted11 
+and, for facilities not otherwise excluded, meaningful opportunities for exemptions, mitigation, 
+ 
+6 All capitalized terms not otherwise defined herein shall have the meaning set forth in the Tariff, Reliability Assurance 
+Agreement, or the November 2026 Filing.    
+7 See infra Section II.A.     
+8 See infra Section II.B.     
+9 See infra Sections II.C-II.E.     
+10 See infra Section II.C.     
+11 See infra Section II.D.1.
+--- PAGE 6 ---
+- 3 - 
+and alternative compliance;12 (iii) establish reasonable and practicable implementation timelines;13 
+and (iv) provide meaningful safeguards against future changes to applicable requirements.14   
+Accordingly, for the reasons set forth herein, Microsoft respectfully requests that the 
+Commission reject the November 2026 Filing without prejudice, provide guidance regarding the 
+deficiencies that must be addressed in any subsequent filing, and encourage PJM to engage 
+expeditiously with affected stakeholders to develop a proposal that advances PJM’s reliability 
+objectives within a just and reasonable regulatory framework.15 Microsoft remains committed to 
+working constructively with PJM and other stakeholders to achieve these shared objectives.    
+I. 
+EXECUTIVE SUMMARY  
+Microsoft supports PJM’s efforts to maintain the reliability and security of the PJM 
+Transmission System and Bulk Electric System, and appreciates the importance of establishing 
+appropriate ride-through and other operational requirements for Large Computational Loads. 
+Microsoft also recognizes the need for quick action to address these reliability concerns. The  
+July 22, 2026 event, in which a relatively small system disturbance had significant consequences, 
+underscores the urgency of these efforts, particularly given the magnitude of Large Computational 
+Loads already on the PJM system and the substantial additional load forecasted to come online.16 
+ 
+12 See infra Section II.D.2.  
+13 See infra Section II.D.3.  
+14 See infra Section II.E.  
+15 See, e.g., Sw. Power Pool, Inc., 172 FERC ¶ 61,115, at PP 1, 18-19 (2020) (rejecting proposed tariff revisions 
+without prejudice and providing substantive guidance regarding issues to be addressed in a subsequent filing); Sw. 
+Power Pool, Inc., 173 FERC ¶ 61,267, at PP 4, 20 (2020) (accepting revised tariff proposal after finding that SPP had 
+addressed the Commission’s previously identified concerns); Midwest Indep. Transmission Sys. Operator, Inc., 119 
+FERC ¶ 61,311, at PP 2, 47, 139 (2007) (rejecting MISO proposal without prejudice, identifying deficiencies and 
+providing substantive guidance for resubmission, and encouraging further stakeholder review before refiling); Cal. 
+Indep. Sys. Operator Corp., 141 FERC ¶ 61,237, at PP 35–37 (2012).  
+16 See November 2026 Filing, Transmittal Letter at 6; Declaration of David Egan on Behalf of PJM Interconnection, 
+L.L.C. at ¶¶ 14-17, 24 (“Egan Declaration”); Declaration of Byoungkon Choi on Behalf of PJM Interconnection, 
+L.L.C., at ¶ 9 (“Choi Declaration”).
+--- PAGE 7 ---
+- 4 - 
+At the same time, such requirements and efforts must be appropriately tailored to address the 
+identified reliability risks and account for existing investments and commercial arrangements, 
+technical feasibility, and practical implementation constraints. 
+As the Commission recognized in announcing the Large Load Show Cause Proceedings,17 
+accelerating the integration of large loads into the electric grid is critical to supporting 
+technological innovation, maintaining U.S. leadership in artificial intelligence, and advancing 
+economic growth.18 Chairman Swett also expressly recognized the importance of providing 
+certainty to investors, protecting existing commercial arrangements, and facilitating opportunities 
+for technological advancement and economic expansion.19 The Commission further appreciated 
+the importance of not disrupting existing commercial arrangements while achieving these goals.20 
+Microsoft shares these objectives.    
+The development and timely energization of Large Computational Load facilities are 
+critical to U.S. economic competitiveness and national security. The regulatory framework 
+governing these facilities should enable their timely and orderly integration into the transmission 
+system, while maintaining system reliability and providing the commercial and regulatory 
+certainty necessary to support substantial, long-term capital investments. These objectives are not 
+ 
+17 On June 18, 2026, pursuant to section 206 of the Federal Power Act (“FPA”), the Commission issued separate orders 
+to show cause to PJM (Docket No. EL26-67), Southwest Power Pool, Inc. (Docket No. EL26-68), New York 
+Independent System Operator, Inc. (Docket No. EL26-69), Midcontinent Independent System Operator, Inc. (Docket 
+No. EL26-70), and their respective transmission owners, directing them to show cause why their existing tariffs remain 
+just and reasonable and not unduly discriminatory or preferential in light of the challenges associated with integrating 
+large loads, or to propose tariff revisions to address the concerns identified by the Commission (collectively, the “Large 
+Load Show Cause Proceedings”).  
+18 Press Release, Fed. Energy Regul. Comm’n, FERC Launches Aggressive Targeted Action to Speed Large Load 
+Integration (June 18, 2026), https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-
+large-load-integration (“Large Load News Release”).     
+19 Large Load News Release, Statement of Chairman Laura V. Swett (“We are setting the stage for a resilient, reliable, 
+and forward-thinking grid that empowers communities and safeguards consumers by transforming the way large 
+energy users access the grid. It also is critical that FERC provide certainty for investors by directing the markets to 
+protect existing deals and unlock opportunities for technological advancement and economic expansion.”).  
+20 See Show Cause Order, 195 FERC ¶ 61,211, at PP 5, 38.
+--- PAGE 8 ---
+- 5 - 
+mutually exclusive, and the Commission’s stated objectives in the Large Load Show Cause 
+Proceedings reflect that understanding.  
+Certain revisions to PJM’s proposed framework are necessary to appropriately balance the 
+objectives described above.  Moreover, PJM’s proposal creates considerable uncertainty regarding 
+the scope, nature, and potential evolution of customers’ compliance obligations, which could 
+impede investment in and the timely energization of these critical assets without commensurate 
+reliability benefits. For existing facilities with established commercial arrangements, compliance 
+could require significant, costly, and time-consuming modifications, particularly where facilities 
+were designed and constructed before these standards were established.21 
+Importantly, the regulatory framework governing ride-through requirements and other 
+operational requirements must be consistent with the Commission’s rule of reason.22 Microsoft 
+recognizes the importance of providing PJM with sufficient flexibility to address evolving system 
+conditions and reliability needs, and does not suggest that every technical or implementation detail 
+must be specified in the Tariff. However, PJM’s proposal leaves all of the “minimum voltage ride-
+through and frequency ride-through requirements with which Eligible Customers taking 
+transmission service on behalf of Large Computational Load must comply,” as well as other 
+operational performance requirements, to PJM’s Manuals.23 Substantive obligations that 
+significantly affect the terms and conditions of transmission service, including obligations that 
+may require substantial capital investments, must be established in the Tariff under the 
+Commission’s rule of reason.24 The Tariff must also establish meaningful limitations on the 
+ 
+21 See infra Section II.D.     
+22 See infra Section II.A.1.     
+23  November 2026 Filing, Proposed Tariff, Part III, § 28.2(B). See also id. at §§ 28.2(C) – (I) (leaving all requirements 
+associated with other operational performance requirements to PJM Manuals).   
+24 See infra Section II.A.1.
+--- PAGE 9 ---
+- 6 - 
+discretion afforded to PJM, Transmission Owners, and Eligible Customers. Doing so would 
+preserve important regulatory protections while providing the commercial and regulatory certainty 
+needed to support investment decisions.25 
+Moreover, while Microsoft recognizes the legitimate reliability concerns identified by 
+PJM, establishing the existence of a reliability need does not by itself demonstrate that the 
+particular regulatory framework that PJM has proposed is just and reasonable.26 PJM bears the 
+burden under FPA section 205 to adequately substantiate both its proposed requirements and the 
+regulatory framework through which those requirements would be established, implemented, and 
+subsequently modified. The distinction is particularly important with respect to PJM’s proposed 
+framework for other operational requirements, the substantive parameters of which remain to be 
+developed.    
+PJM’s filing also does not demonstrate (as is PJM’s burden under FPA section 205) that its 
+proposed regulatory framework would actually “mitigate threats to the reliability of the 
+Transmission System and Bulk Electric System.”27 In support of its proposal, PJM points to 
+elements of regulatory frameworks adopted or proposed in other regions.28 As the Commission has 
+recognized, each region faces distinct challenges associated with the integration of large loads.29 
+PJM’s reliance on approaches adopted or proposed elsewhere does not relieve PJM of its 
+independent burden under FPA section 205 to demonstrate that its proposed regulatory framework 
+is just and reasonable.  
+ 
+25 See infra Section II.C.2.     
+26 See infra Section II.B.     
+27 November 2026 Filing, Transmittal Letter at 3. 
+28 See, e.g., November 2026 Filing at 11, 14-15, 20-22; Egan Declaration at ¶¶ 20-21, 25; Choi Declaration at ¶ 8.    
+29 Large Load News Release, supra n.18.
+--- PAGE 10 ---
+- 7 - 
+ 
+Accordingly, Microsoft submits these Comments and Protest in support of PJM’s 
+underlying reliability objectives, but also to identify significant legal, evidentiary, and substantive 
+deficiencies in the proposed regulatory framework that preclude the Commission from finding the 
+proposed Tariff revisions just and reasonable. Specifically, any revised proposal should establish 
+substantive ride-through and operational performance requirements in the Tariff, clearly delineate 
+compliance obligations and responsibilities, appropriately accommodate existing investments, 
+establish meaningful and practicable compliance timelines, and provide meaningful safeguards 
+with respect to future changes to applicable requirements. Addressing these deficiencies would 
+facilitate the effective implementation of appropriate reliability requirements, while advancing the 
+Commission’s broader objectives of accelerating the integration of large loads, protecting existing 
+commercial arrangements, and providing the commercial and regulatory certainty necessary to 
+support continued investment in these critical assets.  
+Microsoft therefore respectfully requests that the Commission reject the November 2026 
+Filing without prejudice, provide guidance regarding the deficiencies that must be addressed in 
+any subsequent filing, and encourage PJM to engage expeditiously with affected stakeholders to 
+develop a revised proposal that advances PJM’s reliability objectives within a just and reasonable 
+framework. As previously stated, Microsoft remains committed to working constructively with 
+PJM and other stakeholders to achieve these shared objectives.
+--- PAGE 11 ---
+- 8 - 
+II. 
+COMMENTS AND PROTEST 
+A. 
+PJM’s Tariff Must Establish the Substantive Ride-Through and Other 
+Operational Requirements Applicable to Large Computational Loads, 
+Leaving Only Implementation Details to the Manuals    
+As discussed below, PJM has not adequately demonstrated that its proposed allocation of 
+ride-through and other operational requirements between the Tariff and Manuals satisfies the 
+Commission’s rule of reason.30 While Microsoft recognizes the importance of affording PJM 
+appropriate technical flexibility to respond to evolving system conditions and reliability needs, 
+that flexibility can be accommodated while establishing core substantive obligations and 
+meaningful limitations on discretion in the Tariff.31 The Commission’s acceptance of Southwest 
+Power Pool, Inc.’s (“SPP”) proposal does not resolve the rule of reason issues presented in PJM’s 
+November 2026 Filing.32 Moreover, PJM’s proposed regulatory framework would deprive affected 
+customers of important regulatory protections and undermine the commercial and regulatory 
+certainty necessary to make informed investments and operational decisions.33  
+1. 
+PJM Has Not Demonstrated that Its Proposed Allocation of Ride-
+Through and Other Operational Requirements Between the Tariff and 
+Manuals Satisfies the Rule of Reason  
+PJM’s proposal fails the Commission’s rule of reason, and should therefore be rejected 
+without prejudice to PJM refiling a revised proposal that includes the substantive operational 
+requirements in its Tariff rather than its Manuals. The Commission’s rule of reason—which is 
+rooted in the statutory filing requirements of FPA section 205(c) and the Commission’s 
+regulations34—requires that practices significantly affecting jurisdictional rates and services be 
+ 
+30 See infra Section II.A.1.   
+31 See infra Section II.A.1.   
+32 See infra Section II.A.2.   
+33 See infra Section II.A.3.   
+34 FPA section 205(c), 16 U.S.C. § 824d(c) (establishing the statutory obligation to file rates, charges, and practices 
+affecting those rates and charges); 18 C.F.R. § 35.1(a) (implementing the statutory filing obligation by requiring public
+--- PAGE 12 ---
+- 9 - 
+included in the filed tariff where those practices are reasonably susceptible of specification and are 
+not so generally understood as to render their inclusion superfluous.35 Provisions more 
+appropriately characterized as implementation details, however, may reside in non-tariff 
+documents.36 Whether a particular provision must be included in the filed tariff “requires 
+evaluation on a case-by-case basis, comparing what is in a tariff against what is in an unfiled 
+business practice manual.”37   
+Microsoft recognizes that certain technical implementation details associated with ride-
+through and other operational requirements may appropriately reside in PJM’s Manuals. However, 
+the technical nature of a requirement does not, in and of itself, establish that the requirement is 
+properly characterized as an implementation detail for purposes of the rule of reason.38 Rather, 
+consideration must be given to the nature and effect of the individual requirement.39 The U.S. 
+Court of Appeals for the D.C. Circuit (“D.C. Circuit”) has rejected the exclusion of technical 
+methodologies from a filed tariff where those methodologies have significant reliability 
+implications and are susceptible of specification.40 
+ 
+utilities to file full and complete tariffs that clearly and specifically identify applicable rates, practices, rules and 
+regulations).  
+35 Specifically, the rule of reason requires “that utilities must file ‘only those practices that affect rates and service 
+significantly, that are realistically susceptible of specification, and that are not so generally understood in any 
+contractual arrangement as to render recitation superfluous.’” Keyspan-Ravenswood, LLC v. FERC, 474 F.3d 804, 811 
+(D.C. Cir. 2007) (quoting City of Cleveland v. FERC, 773 F.2d 1368, 1376 (D.C. Cir. 1985)) (emphasis in original). 
+36 See, e.g., Cal. Indep. Sys. Operator Corp., 122 FERC ¶ 61,271, at P 16 (2008) (explaining that business practices 
+manuals appropriately may contain “implementation details, such as instructions, guidelines, examples and charts, 
+which guide internal operations and inform market participants of how the [public utility] conducts its operations 
+under the … tariff.”).  
+37 Cal. Indep. Sys. Operator Corp., 155 FERC ¶ 61,229, at P 43 (2016) (citing Cal. Indep. Sys. Operator Corp., 116 
+FERC ¶ 61,274, at P 1370 (2006), order on reh’g, 119 FERC ¶ 61,076, order on reh’g, 120 FERC ¶ 61,271 (2007)).  
+38 See, e.g., Sw. Power Pool, Inc., 169 FERC ¶ 61,048, at PP 61-62 (2019).  
+39 Id. 
+40 See Keyspan-Ravenswood, 474 F.3d at 811 (finding that NYISO’s methodology for translating installed capacity 
+into unforced capacity significantly affected NYISO’s compliance with certain Reliability Rules and that a certain 
+feature of the methodology was susceptible to specification because it was “to say the least, easily reduced to 
+writing.”).
+--- PAGE 13 ---
+- 10 - 
+While PJM proposes to establish certain substantive elements of the regulatory framework 
+governing ride-through and other operational requirements in its Tariff,41 the specific requirements 
+with which Eligible Customers taking transmission service on behalf of Large Computational 
+Loads must comply would be established in PJM’s Manuals.42 Such requirements may 
+significantly affect the terms and conditions of transmission service by necessitating substantial 
+capital investments, equipment modification, facility redesign, or changes to operating practices. 
+Microsoft submits that material technical performance and operational obligations, including those 
+associated with ride-through requirements, and ramp rates, should be established in the Tariff and 
+subject to Commission review, rather than established and modified without Commission 
+oversight through revisions to PJM’s Manuals.  
+While detailed technical implementation procedures, such as modeling methodologies, 
+testing protocols, and data formats, may appropriately reside in PJM’s Manuals, substantive 
+requirements establishing customers’ compliance obligations, including, for example, mandatory 
+performance thresholds, ramp-rate limits, and compliance timelines, should be included in the 
+Tariff. PJM’s proposal is not just and reasonable because it fails the Commission’s rule of reason 
+by excluding these material elements of the ride-through requirements from the Tariff.  
+Moreover, the specific, measurable ride-through performance requirements that PJM has 
+developed through its stakeholder process demonstrate that at least certain substantive elements of 
+ 
+41 For example, PJM proposes to identify the categories of operational requirements; the respective authority of PJM, 
+Transmission Owners, and Eligible Customers to establish requirements; certain limitations on the exercise of that 
+authority; and compliance timelines for Transitional Large Computational Load.  See November 2026 Filing at 21-22; 
+Proposed Tariff, Part III, section 28.2(B)-(I). The proposed Tariff provisions addressing other operational requirements 
+are particularly limited in scope, generally identifying categories of requirements to be developed in the Manuals 
+without specifying the substantive obligations associated with those requirements. See Proposed Tariff, Part III, section 
+28.2(C)-(I). 
+42 See November 2026 Filing, Transmittal Letter at 21-22; Proposed Tariff, Part III, section 28.2(B)-(I).
+--- PAGE 14 ---
+- 11 - 
+these requirements are readily susceptible of specification.43 The D.C. Circuit has expressly 
+recognized that numerical thresholds are susceptible of specification for purposes of the rule of 
+reason, even where those thresholds serve as guideposts rather than absolute limits.44 Given the 
+novel and evolving nature of these requirements, there is also little basis to conclude that they are 
+so generally understood as to render their inclusion in the Tariff superfluous.  
+With respect to the other operational requirements, the fact that PJM has yet to develop the 
+specific requirements45 does not establish that their substantive elements are properly characterized 
+as implementation details. Rather, neither the proposed Tariff language nor the record in this 
+proceeding provides sufficient information to ascertain the nature, scope, or extent of the 
+obligations that ultimately will be imposed on Eligible Customers, Transmission Owners, or PJM, 
+or the associated compliance burdens. Moreover, even once those requirements are developed and 
+incorporated into the PJM Manuals as proposed, affected customers will have no regulatory 
+certainty as to when, under what circumstances, or to what extent those requirements may 
+subsequently be modified. PJM’s proposal thus fails to satisfy the rule of reason while creating 
+substantial uncertainty regarding both initial and ongoing compliance obligations.    
+As stated, Microsoft recognizes the rapid growth of Large Computational Load in the PJM 
+Region and the need to afford PJM appropriate flexibility to respond to evolving technologies, 
+ 
+43 See, e.g., PJM, PJM Large Computational Load (LCL) Ride-Through Requirements: PJM Interconnection Proposal, 
+Planning 
+Committee, 
+at 
+slides 
+10-17, 
+https://www.pjm.com/-/media/DotCom/committees-
+groups/committees/pc/2026/20261006/20261006-item-07-b---1-lcl-ride-through-requirements-solution---
+presentation.pdf (Oct. 6, 2026) (“October 2026 PC Presentation”).   
+44 See City & Cty. of S.F. v. FERC, 24 F.4th 652, 661 (D.C. Cir. 2022) (“Even if the 75 kW threshold is a guidepost, 
+however, that kind of numerical threshold is the type of requirement that the ‘rule of reason’ requires be stated in the 
+Tariff, as a numerical threshold is “realistically susceptible of specification[.]’”) (quoting Keyspan-Ravenswood, 474 
+F.3d at 811). 
+45 See November 2026 Filing, Transmittal Letter at 3-4, 9-10, and 24; Choi Declaration at ¶ 10 (“Future revisions may 
+address ramp-rate limit and design-envelope requirements as reliability needs and system impacts become better 
+understood. PJM is not proposing specific requirements at this time because further analysis is needed to define 
+appropriate performance expectations, verify implementation feasibility, and assess potential impacts on existing and 
+planned facilities.”).
+--- PAGE 15 ---
+- 12 - 
+system conditions, and reliability needs.46 Such flexibility, however, can and should be 
+accommodated within a regulatory framework that establishes substantive obligations and 
+meaningful limitations on discretion in the Tariff while reserving appropriate implementation 
+details for the PJM Manuals.47 PJM’s proposal is not just and reasonable because it fails to satisfy 
+the rule of reason and, accordingly, the Commission should reject the November 2026 Filing 
+without prejudice and provide guidance regarding the allocation of substantive requirements 
+between the Tariff and PJM Manuals to be addressed in any subsequent filing.   
+2. 
+The SPP Order Does Not Resolve the Rule of Reason Issues Presented 
+Here  
+In support of its proposed allocation of ride-through requirements between the Tariff and 
+Manuals, PJM relies on the Commission’s acceptance of SPP’s approach for setting forth ride-
+through requirements for transmission customers providing service to Large Load in a “non-Tariff 
+document that was separately approved by SPP stakeholder working groups.”48 Although the 
+Commission accepted SPP’s proposed tariff provisions that reference ride-through requirements 
+set forth in a non-Tariff document, no party challenged the placement of those requirements under 
+the rule of reason, and the Commission did not expressly address that issue when it accepted SPP’s 
+filing.49  
+ 
+46 See November 2026 Filing, Choi Declaration at ¶ 9.    
+47 See, e.g., Cal. Indep. Sys. Operator Corp., 185 FERC ¶ 61,210, at PP 181-84 (2023) (recognizing CAISO’s need 
+for operational flexibility but finding that the rule of reason nevertheless requires its tariff to specify the considerations 
+governing the determination of technical parameters established in its business practice manuals).  
+48 See November 2026 Filing, Transmittal Letter at 21 (citing Sw. Power Pool, Inc., 194 FERC ¶ 61,031, at P 20 (2026) 
+(“SPP”)).    
+49 See SPP, 194 FERC ¶ 61,031, at PP 20, 61-63 (finding the ongoing reliability requirements just and reasonable, 
+without analyzing their placement outside the Tariff).
+--- PAGE 16 ---
+- 13 - 
+Moreover, as SPP explained in its transmittal letter, SPP’s ride-through requirements “were 
+approved through the SPP stakeholder process by the necessary working groups”50 on October 8, 
+2025, prior to SPP’s October 24, 2025 filing. Thus, the substantive requirements contemplated by 
+SPP’s proposed Tariff revisions were known to affected customers and the Commission at the time 
+of SPP’s filing. In contrast, PJM seeks Commission approval of a regulatory framework under 
+which substantive ride-through and other operational requirements would be established through 
+subsequent revisions to its Manuals. These differences warrant independent consideration of 
+whether PJM’s proposed regulatory framework satisfies the rule of reason.  
+In any event, regardless of the Commission’s acceptance of SPP’s proposal, PJM bears an 
+independent burden under FPA section 205 to demonstrate that its proposed regulatory framework 
+is just and reasonable. The Commission’s acceptance of SPP’s proposal does not relieve PJM of 
+that burden or resolve the rule of reason objections raised herein. 
+3. 
+PJM’s Proposal Would Deprive Affected Customers of Important 
+Regulatory Protections and Undermine Commercial and Regulatory 
+Certainty  
+Under PJM’s proposed regulatory framework, binding and potentially costly ride-through 
+and operational requirements would be established outside the filed Tariff, through a process over 
+which PJM retains ultimate discretion. As expressly recognized in Manual 34, PJM retains the 
+authority to revise its Manuals even absent stakeholder endorsement.51 Accordingly, although 
+affected Large Computational Loads may have opportunities to provide input on proposed Manual 
+ 
+50 See Southwest Power Pool, Inc., Submission of Tariff Revisions to Add the High Impact Large Load Processes and 
+High Impact Large Load Generation Assessment, Docket No. ER26-247-000, at 20, n.58. See also SPP, 194 FERC ¶ 
+61,031, at P 20.  
+51 PJM Manual 34 (PJM Stakeholder Process), section 11.15 (“It has been PJM’s practice to bring revisions to the 
+manuals through the stakeholder process for endorsement of revisions, but PJM retains the right and responsibility to 
+make changes to the manuals as necessary, should stakeholder endorsement not be attainable”) Rev. 22, Effective 
+Sept. 25, 2025.
+--- PAGE 17 ---
+- 14 - 
+revisions, they have no assurance that such input will be adequately considered or incorporated. 
+Stakeholder participation is not a substitute for the regulatory protections and due process 
+associated with Commission review and approval of substantive Tariff provisions.  
+Additionally, the Commission recently reaffirmed that it does not review or approve PJM’s 
+Manuals and has no statutory obligation to enforce their provisions.52 Commissioner Chang 
+recently raised concerns regarding reliance on Manual-based requirements in her concurrence in 
+PJM’s Order No. 2023 compliance proceeding, including the resulting uncertainty and 
+unpredictability for developers, difficulties in understanding and validating PJM’s determinations, 
+complications for the Commission’s own review, and the importance of stable, predictable, Tariff-
+based rules.53 These risks are even more pronounced in this proceeding, where PJM proposes to 
+leave all of the “minimum voltage ride-through and frequency ride-through requirements with 
+which Eligible Customers taking transmission service on behalf of Large Computational Load 
+must comply,” as well as all other operational requirements, to PJM’s Manuals.54 The PJM 
+proposal is therefore not just and reasonable. 
+Moreover, allowing PJM to materially alter substantive compliance obligations through 
+Manual revisions would deprive affected entities of the protections associated with Commission 
+review under FPA section 205, under which PJM bears the burden of demonstrating its proposed 
+revisions are just and reasonable. To the extent relief is available under FPA section 206, affected 
+ 
+52 See, e.g., RWE Clean Energy, LLC v. PJM Interconnection, L.L.C., 194 FERC ¶ 61,212, at P 38 (2026) (stating that 
+since “[t]he Commission does not review and approve PJM’s manuals, as they are not filed with the Commission,” 
+that it therefore has “no statutory obligation to enforce the terms” of PJM’s Manuals) (citing Urban Grid Solar 
+Projects, LLC v. PJM Interconnection, L.L.C., 189 FERC ¶ 61,208, at P 45; PJM Interconnection, L.L.C., 186 FERC 
+¶ 61,160, at P 77 (2024); Sunflower Elec. Power Corp. v. Kan. Mun. Energy Agency, 148 FERC ¶ 61,022, at P 35 n.65 
+(2014); N.Y. Indep. Sys. Operator, Inc. v. Astoria Energy LLC, 118 FERC ¶ 61,216 (2007); Keyspan-Ravenswood, LLC 
+v. FERC, 474 F.3d 804, 810 (D.C. Cir. 2007))). 
+53 See PJM Interconnection, L.L.C., 195 FERC ¶ 61,031 (2026), Chang at PP 2-5 (concurring).  
+54 November 2026 Filing, Proposed Tariff, Part III, § 28.2(B)-(I).
+--- PAGE 18 ---
+- 15 - 
+entities would instead bear the burden of affirmatively seeking such relief. PJM’s proposal thus 
+creates a potentially significant regulatory gap: Eligible Customers would be subject to binding 
+Manual-based compliance obligations, while implementation costs would ultimately be borne by 
+the owners of Large Computational Loads, without corresponding assurances that those owners 
+will have access to meaningful review of the substance, application, or subsequent modification 
+of those obligations. For this additional reason, the PJM proposal is not just and reasonable. 
+PJM’s proposal creates considerable uncertainty for affected customers regarding both the 
+initial development of substantive performance obligations and subsequent revisions to those 
+obligations. Future Manual revisions (which, as discussed above, PJM can impose without due 
+process and without Commission oversight) could necessitate significant additional capital 
+investments, equipment modifications, facility redesign, planned operational outages that could 
+disrupt critical services, or operational restrictions, potentially undermining investment decisions 
+made in reliance on existing requirements. As discussed further below,55 this uncertainty is 
+compounded by the authority PJM proposes to afford Eligible Customers and Transmission 
+Owners to establish and subsequently modify requirements that are more stringent than PJM’s 
+minimum requirements.56  
+PJM’s draft Manual revisions presented to stakeholders in September and October 2026 
+illustrate that these concerns are not merely theoretical.57 Although Microsoft recognizes that the 
+ 
+55 See infra Section II.C.2.  
+56 See November 2026 Filing, Proposed Tariff, Part III, section 28.2(B).   
+57 See PJM, PJM Draft of Ride-Through Tariff and Manual Revisions for Large Computational Loads, Manual 14B, 
+Attachment D-2: Minimum Voltage Ride-Through Requirements for Large Computation Loads, 
+https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2026/20261006/20261006-item-07-b---2-
+lcl-ride-through-requirements-proposed-language---redline.pdf (Sept. 14, 2026) (“Draft Attachment D-2”). See also 
+October 2026 PC Presentation at slide 9, https://www.pjm.com/-/media/DotCom/committees-
+groups/committees/pc/2026/20261006/20261006-item-07-b---1-lcl-ride-through-requirements-solution---
+presentation.pdf.
+--- PAGE 19 ---
+- 16 - 
+draft Manual language remains under development and is subject to revision by PJM,58 the 
+language currently contemplated by PJM is instructive. Specifically, notwithstanding the express 
+compliance deadline for Transitional Large Computational Loads established in proposed Tariff, 
+Part III, section 28.2(B), PJM’s draft Manual language purports to authorize PJM to accelerate 
+compliance to 90 days or less based on specified reliability considerations.59 Thus, the 
+contemplated Manual revisions would not merely supplement the Tariff with technical 
+implementation details but would effectively qualify an express protection afforded by the 
+proposed Tariff. This example further illustrates the uncertainty inherent in PJM’s proposed 
+regulatory framework and the difficulty affected customers may face in relying on even those 
+protections expressly established in the Tariff when making investment and operational decisions.  
+Establishing substantive ride-through and other operational requirements in the Tariff 
+would preserve important regulatory protections and provide the commercial and regulatory 
+certainty necessary to support long-term development and investment decisions, while preserving 
+PJM’s ability to address evolving reliability needs through appropriate Tariff and Manual 
+revisions.  
+B. 
+PJM Must Adequately Demonstrate that Its Proposed Technical 
+Requirements and Regulatory Framework Are Just and Reasonable  
+Although PJM has identified legitimate reliability concerns associated with the integration 
+of Large Computational Loads, it has not adequately demonstrated that its proposed response to 
+ 
+58 See Draft Attachment D-2 at page 1.   
+59 See Draft Attachment D-2 at Section D-2.2 (“Reliability-Driven Compliance. Notwithstanding the provisions above, 
+PJM may require an existing transmission customer taking transmission service for a [Large Computational Load] to 
+comply with these requirements on an accelerated basis where PJM determines that the facility is contributing to: 
+transient voltage instability; cascading loss of load; voltage collapse risk; or other reliability criteria violations. In such 
+cases, the facility shall achieve compliance within 90 days, unless PJM determines that a shorter period is necessary 
+to maintain Bulk Electric System reliability.”).
+--- PAGE 20 ---
+- 17 - 
+those concerns is just and reasonable.60 The November 2026 Filing not only fails to adequately 
+substantiate the proposed technical requirements but also fails to establish that its technical 
+justification supports the regulatory framework for which it seeks Commission approval.61 These 
+evidentiary deficiencies are particularly pronounced with respect to the other operational 
+requirements that PJM proposes to develop and implement.62 In short, PJM has failed to satisfy its 
+evidentiary burden under FPA section 205. Accordingly, Microsoft respectfully requests that the 
+Commission reject the November 2026 Filing without prejudice and provide guidance regarding 
+the evidentiary showing necessary to support any subsequent proposal.  
+1. 
+Establishing a Reliability Need Is Not Sufficient to Satisfy PJM’s 
+Burden Under FPA Section 205 
+In support of the Tariff provisions proposed in the November 2026 Filing, PJM identifies 
+three significant load transfer events, highlights the approximately 10 GW of existing 
+computational load in the PJM Region, and describes the potential adverse system impacts 
+associated with sudden, large-scale load disconnections.63 Microsoft recognizes that these are 
+significant reliability concerns, and supports the development of appropriate ride-through and 
+other operational requirements to address those concerns, subject to the concerns identified herein. 
+Microsoft further recognizes that PJM need not await additional reliability events before taking 
+proactive measures to mitigate identified reliability risks,64 and that the Commission itself 
+preliminarily found in the Show Cause Order that PJM’s Tariff appears to be unjust and 
+ 
+60 See infra Section II.B.1.   
+61 See infra Sections II.B.2 and II.B.3.   
+62 See infra Section II.B.4.    
+63 November 2026 Filing, Transmittal Letter at 5-6, 20-21; Egan Declaration at ¶¶ 23-26; Choi Declaration at ¶ 9.   
+64 Midcontinent Indep. Sys. Operator Inc., 194 FERC ¶ 61,050, at P 23 (2026) (recognizing that the Commission need 
+not require certainty regarding future resource adequacy shortfalls before accepting proactive measures intended to 
+address reliability needs).
+--- PAGE 21 ---
+- 18 - 
+unreasonable because it lacks provisions addressing ongoing operational requirements for 
+transmission customers serving large loads.65 Merely establishing the general need for such 
+requirements, however, is insufficient to demonstrate that the particular Tariff provisions proposed 
+to address that need are just and reasonable. To satisfy its burden under FPA section 205, PJM must 
+provide sufficient evidentiary support for the Commission to conclude that the particular 
+requirements and regulatory framework PJM proposes to address the identified reliability concerns 
+are just and reasonable.66  
+Indeed, the Commission’s recent order addressing PJM’s proposed Interim Resource 
+Adequacy Service (“IRAS”) framework illustrates that the identification of legitimate reliability 
+challenges associated with the rapid emergence of large loads does not relieve PJM of its obligation 
+under FPA section 205 to adequately substantiate its proposed regulatory response.67 In that 
+proceeding, notwithstanding its recognition of the resource adequacy challenges facing PJM, the 
+Commission found that PJM had not provided sufficiently detailed evidence to justify its proposed 
+differential treatment of transmission customers based on the characteristics of the retail loads they 
+serve.68 Similarly, here, PJM must do more than establish the existence of a reliability concern; it 
+must adequately demonstrate that its proposed response to that concern is just and reasonable. PJM 
+has failed to make that showing and, therefore, has not met its burden under FPA section 205.   
+ 
+65 Show Cause Order, 195 FERC ¶ 61,211, at P 64. See also November 2026 Filing at 2.  
+66 16 U.S.C. § 824d(e); see also Advanced Energy Mgmt. All. v. FERC, 860 F.3d 656, 661-62, 670-71 (D.C. Cir. 2017) 
+(explaining that, under FPA section 205, the filing utility bears the burden of demonstrating that its proposed changes 
+are just and reasonable); see also Cal. Pub. Utils. Comm’n v. FERC, 20 F.4th 795, 802–804 (D.C. Cir. 2021) (vacating 
+FERC approval where record did not establish the relationship between the proposed compensation adder and the 
+improvements it would purportedly facilitate).  
+67 PJM Interconnection, L.L.C., 197 FERC ¶ 61,019, at PP 94-95 (2026). 
+68 Id. at PP 94-95.
+--- PAGE 22 ---
+- 19 - 
+2. 
+PJM Has Not Adequately Substantiated Its Proposed Technical 
+Requirements  
+Although the November 2026 Filing establishes the need to address reliability risks 
+associated with unexpected load transfers, its explanation of the technical basis for the specific 
+requirements that it contemplates imposing is significantly more limited. For instance, Mr. Egan 
+principally addresses the need for voltage and frequency ride-through requirements and the basis 
+for identifying the population of loads subject to those requirements, rather than the technical 
+justification for particular performance parameters.69 Dr. Choi references Dominion’s analysis of 
+the July 22, 2026 event in support of the conclusion that the “current ride-through parameters” 
+likely would have mitigated a significant portion of the load transfers observed during that event.70  
+Neither the underlying Dominion analysis nor the specific ride-through parameters 
+referenced in Dr. Choi’s declaration, however, are set forth in the November 2026 Filing. Although 
+PJM includes references to materials presented during its stakeholder process,71 it does not 
+expressly identify which iteration of the proposed ride-through parameters underlies Dr. Choi’s 
+conclusions or provide a substantive explanation of the technical basis for those parameters. 
+Moreover, PJM acknowledges that the Manual language establishing the ride-through 
+requirements is under development.72 Consequently, the Commission and interested parties lack 
+sufficient information to independently evaluate the technical basis for the contemplated 
+requirements. PJM has therefore failed to demonstrate that the proposed requirements are just and 
+reasonable.   
+ 
+69 See generally Egan Declaration at ¶¶ 23-26.  
+70 See Choi Declaration at ¶ 9.  
+71 See November 2026 Filing, Transmittal Letter at 3, 5, 24. See also id. at 3 n.9.  
+72 Id.
+--- PAGE 23 ---
+- 20 - 
+3. 
+PJM’s Technical Justification Is Disconnected from the Regulatory 
+Framework for Which It Seeks Commission Approval  
+Even assuming that PJM has adequately substantiated the particular ride-through 
+parameters presented during its stakeholder process, the proposed Tariff revisions neither 
+incorporate those parameters nor require PJM to adopt them. Thus, the technical justification 
+offered by PJM does not necessarily substantiate the requirements that ultimately would be 
+imposed pursuant to the proposed Tariff. Nor does demonstrating the technical merits of particular 
+performance parameters establish, without further explanation, the reasonableness of the broader 
+regulatory framework pursuant to which those requirements would be established and 
+subsequently modified. Accordingly, the technical justification offered by PJM is insufficient to 
+demonstrate that its proposal is just and reasonable, particularly given the breadth of discretion 
+afforded under PJM’s framework, as discussed below.  
+4. 
+PJM’s Evidentiary Showing Is Particularly Deficient with Respect to the 
+Other Operational Requirements  
+PJM’s evidentiary showing is even more limited with respect to the other operational 
+requirements contemplated by the November 2026 Filing. Unlike the ride-through requirements, 
+for which PJM has developed proposed technical parameters through its stakeholder process, PJM 
+expressly acknowledges that it will not commence stakeholder engagement to develop the other 
+operational requirements and associated Manual language until early 2027.73 Nevertheless, PJM 
+seeks Commission approval of a regulatory framework that would render those to-be-developed 
+requirements mandatory, sight unseen. Although PJM identifies several categories of additional 
+operational requirements, its justification for the proposed Tariff revisions concerning those 
+reliability requirements relies principally on its discussion of ride-through requirements and the 
+ 
+73 See November 2026 Filing, Transmittal Letter at 3-4, 24.
+--- PAGE 24 ---
+- 21 - 
+Commission’s acceptance of operational requirements in other regions.74 PJM does not provide a 
+comparable explanation of the particular reliability concerns that each category of operational 
+requirements is intended to address or how the contemplated requirements would address those 
+concerns.  
+In fact, Dr. Choi’s declaration expressly acknowledges that further analysis is necessary to 
+“define appropriate performance expectations, verify implementation feasibility, and assess 
+potential impacts on existing and planned facilities.”75 While Microsoft recognizes that the 
+development of appropriate operational requirements may be an iterative process, the need for 
+further technical analysis does not relieve PJM of its statutory burden to substantiate the Tariff 
+revisions for which it presently seeks Commission approval.  
+Commission staff’s recent deficiency letter concerning Midcontinent Independent System 
+Operator, Inc.’s (“MISO”) proposed large load requirements provides a useful point of reference.76 
+In that proceeding, Commission staff requested additional information concerning the substantive 
+thresholds, eligibility criteria, and measurement methodologies associated with MISO’s proposed 
+telemetry provisions and ramp rate requirements.77 PJM’s filing, by contrast, provides little 
+information concerning the other operational requirements it seeks to develop and impose, much 
+less the technical justification for those requirements.  
+Accordingly, in light of the deficiencies in PJM’s evidentiary showing, Microsoft 
+respectfully requests that the Commission reject PJM’s proposal without prejudice and provide 
+ 
+74 See id. at 22.  
+75 See November 2026 Filing, Choi Declaration at ¶ 10.   
+76 On December 1, 2026, Commission staff issued a deficiency letter seeking additional information regarding 
+numerous substantive aspects of MISO’s proposal. See Midcontinent Independent System Operator, Inc., Deficiency 
+Letter, Docket No. ER26-3650-000 (Dec. 1, 2026) (“MISO Deficiency Letter”).  
+77 See MISO Deficiency Letter at 6, Questions 5 and 6.
+--- PAGE 25 ---
+- 22 - 
+guidance regarding the deficiencies that must be addressed in any subsequent filing to ensure that 
+the substantive requirements and associated regulatory framework are just and reasonable and 
+appropriately tailored to the identified reliability risks.  
+C. 
+PJM’s Proposed Framework Must Establish Clear Compliance Obligations 
+and Meaningful Limitations on Transmission Owner and Eligible Customer 
+Discretion  
+Consistent with the Commission’s direction in the Show Cause Order,78 PJM proposes to 
+impose compliance obligations on Eligible Customers taking transmission service on behalf of 
+Large Computational Loads.79 Microsoft does not take issue with the imposition of compliance 
+obligations on the entities taking jurisdictional transmission service. Rather, Microsoft is 
+concerned that PJM’s proposed framework neither adequately addresses the practical and 
+contractual mechanisms through which Eligible Customers are expected to ensure compliance, nor 
+establishes meaningful limitations on the discretion afforded to Transmission Owners and Eligible 
+Customers to impose requirements beyond PJM’s minimum standards. PJM’s failure to adequately 
+address either of these issues renders its proposed regulatory framework unjust and unreasonable.  
+1. 
+PJM Must Clarify the Mechanisms by Which Eligible Customers Are 
+Expected to Ensure Compliance by Large Computational Loads  
+Although PJM proposes to impose compliance obligations on Eligible Customers, the 
+equipment and operational practices necessary to achieve compliance may be owned or controlled 
+by separate entities. While PJM explains the jurisdictional basis for imposing these obligations on 
+ 
+78 Show Cause Order, 195 FERC ¶ 61,211, at P 47 (finding “The Commission has exclusive authority to ensure that 
+the process to study the provision of transmission service to Eligible Customers is just and reasonable and not unduly 
+discriminatory or preferential.  We therefore find that we have authority to ensure that tariffs include provisions that 
+clearly and consistently address the study process for the provision of transmission service to Eligible Customers on 
+behalf of large loads, including the unique impacts that providing transmission service to Eligible Customers on behalf 
+of large loads may have on the transmission system.”).   
+79 November 2026 Filing, Transmittal Letter at 17-18.
+--- PAGE 26 ---
+- 23 - 
+Eligible Customers,80 its filing is deficient because PJM does not address the practical and 
+contractual mechanisms through which compliance will be achieved. Specifically, PJM’s proposed 
+framework does not adequately delineate the respective roles and responsibilities of PJM, 
+Transmission Owners, Eligible Customers, and the owners and operators of Large Computational 
+Loads. This issue is particularly significant with respect to existing facilities, for which contractual 
+arrangements may not contemplate these newly established requirements or afford Eligible 
+Customers the authority necessary to ensure compliance.  
+Clarity regarding these roles and responsibilities is particularly important given the 
+potential consequences of noncompliance. As PJM expressly acknowledges: 
+[E]stablishing minimum ride-through requirements applicable to Eligible 
+Customers taking transmission service on behalf of Large Computational Loads 
+has the necessary effect of also establishing consequences for failure to comply 
+with such requirements, including, but not limited to, referrals to the Market 
+Monitoring Unit and the North American Electric Reliability Corporation and 
+its Regional Entities and action at or before the Commission.81  
+Notwithstanding these potentially significant consequences, PJM has not adequately explained 
+how compliance will be assessed, how responsibility for deficiencies will be determined, or how 
+instances of noncompliance will be addressed.  
+Accordingly, Microsoft respectfully requests that the Commission find that PJM’s proposal 
+is deficient because it fails to delineate the respective roles and responsibilities of the affected 
+entities, including the mechanisms through which Eligible Customers are expected to ensure and 
+demonstrate compliance, the processes for identifying deficiencies and implementing corrective 
+ 
+80 November 2026 Filing, Transmittal Letter at 17 (“Placing the onus on Eligible Customers to meet these requirements 
+when procuring transmission service on behalf of Large Computational Loads ensures that the proposed Tariff 
+language falls squarely within the Commission’s ‘exclusive jurisdiction over the rates, terms, and conditions of 
+interstate transmission service to Eligible Customers on behalf of large loads connecting to the transmission system, 
+and the practices directly affecting the provision of such interstate transmission of electricity.’”).    
+81 Id. at 16.
+--- PAGE 27 ---
+- 24 - 
+measures, and the manner in which instances of noncompliance will be addressed.82 Without a 
+clearly defined framework governing compliance and addressing noncompliance, PJM has not 
+demonstrated that its proposed compliance framework is just and reasonable.   
+2. 
+PJM Must Establish Meaningful Limitations on the Authority of 
+Transmission Owners and Eligible Customers to Impose Requirements 
+Beyond PJM’s Minimum Standards  
+PJM’s proposal affords Transmission Owners and Eligible Customers broad discretion to 
+establish and subsequently modify ride-through requirements that are more stringent than the 
+minimum requirements established by PJM.83 Although the proposed Tariff identifies general 
+reliability-related considerations upon which such requirements must be based and requires that 
+they be applied in a not unduly discriminatory manner, it does not establish sufficiently objective 
+criteria or procedural safeguards governing the exercise of that discretion. The absence of such 
+protections creates the potential for inconsistent, unnecessarily burdensome, or unduly 
+discriminatory requirements across the PJM Region, including among similarly situated Large 
+Computational Loads.  
+Of particular concern, proposed Tariff, Part III, section 28.2(B) expressly requires “[e]ach 
+Eligible Customer … [to] establish voltage ride-through and frequency ride-through requirements 
+ 
+82 The importance of establishing a clearly defined framework for addressing noncompliance is further underscored 
+by the questions raised in the Commission’s recent Deficiency Letter concerning MISO’s proposed large load 
+operational requirements. See, e.g., MISO Deficiency Letter at 3, Question 3 (requesting that MISO explain the factors 
+it will consider in determining whether measures to address noncompliance are appropriate and identify other potential 
+remediation actions).   
+83 November 2026 Filing, Transmittal Letter at 15 (“The proposed language sets a floor for disturbance ride-through 
+requirements while also leaving room for Transmission Owners or Eligible Customers to establish ride-through 
+requirements that are ‘no less stringent than the minimum requirements established by Transmission Provider in the 
+PJM Manuals[]’ where ‘the Transmission Owner determines that such requirements are necessary to maintain the 
+reliability, security, or operational performance of its transmission facilities or the Transmission System.’ Furthermore, 
+any ride-through requirements established by an Eligible Customer or Transmission Owner must “be based upon 
+reliability, planning, operational, stability, protection coordination, voltage performance, frequency performance, 
+restoration, balancing, reserve management or other reliability-related considerations and shall be applied in a not 
+unduly discriminatory manner to similarly situated Large Computational Load.’”) (citations omitted); Proposed Tariff, 
+Part III, section 28.2(B).
+--- PAGE 28 ---
+- 25 - 
+applicable to Eligible Customers taking transmission service on behalf of Large Computational 
+Load.”84 PJM thus proposes a framework under which an Eligible Customer may be responsible 
+for both establishing the applicable requirements and ensuring compliance with those 
+requirements. This dual role creates potentially conflicting incentives, particularly where the 
+Eligible Customer bears the regulatory risk of noncompliance, but the underlying Large 
+Computational Load bears the costs of achieving compliance with the requirements. In such 
+circumstances, an Eligible Customer may have an incentive to establish unnecessarily conservative 
+performance requirements to minimize its own compliance and enforcement exposure, irrespective 
+of whether the incremental investments necessary to satisfy those requirements are necessary to 
+maintain reliability.  
+Microsoft recognizes that site-specific conditions may warrant requirements beyond PJM’s 
+minimum standards, but that does not justify granting Transmission Owners and Eligible 
+Customers effectively unbounded discretion. At a minimum, PJM’s Tariff should establish 
+meaningful safeguards governing the exercise of that discretion, including:  
+• A demonstrated, documented reliability need for additional requirements;  
+• A requirement that additional standards be reasonably tailored and commensurate with 
+the reliability risks they are intended to address;  
+• Objective, transparent and non-discriminatory criteria for establishing and applying 
+additional requirements;  
+• Reasonable advance notice and compliance timelines; and  
+• Meaningful PJM oversight and a mechanism for affected entities to challenge 
+additional requirements and resolve disputes.  
+Accordingly, Microsoft respectfully requests that the Commission find that PJM’s proposal is 
+deficient because it fails to establish meaningful substantive and procedural limitations in its Tariff 
+ 
+84 November 2026 Filing, Proposed Tariff, Part III, Section 28.2(B).
+--- PAGE 29 ---
+- 26 - 
+to ensure that the discretion afforded to Transmission Owners and Eligible Customers is exercised 
+in a manner that appropriately addresses demonstrated reliability needs without imposing 
+unnecessary or disproportionate compliance burdens. Absent such safeguards, PJM has not 
+demonstrated that its proposed regulatory framework is just and reasonable.   
+D. 
+PJM’s Proposed Framework Must Appropriately Account for Existing 
+Investments, Technical Feasibility, and Practical Implementation Constraints  
+In pursuing its reliability objectives, PJM must appropriately account for existing 
+investment decisions, technical feasibility, and the practical constraints associated with 
+implementing new ride-through and other operational requirements. These considerations are 
+particularly important for Large Computational Loads that are already operational or for which 
+significant investments have been made or commercial arrangements entered into in reliance on 
+existing requirements. For these facilities, revisiting facility design and equipment and 
+procurement decisions may be prohibitively costly or, in some circumstances, technically or 
+physically infeasible due to space limitations, existing facility configurations, or other design 
+constraints. Moreover, for operational facilities, retrofitting existing equipment or incorporating 
+additional technologies to satisfy new ride-through or other operational requirements may 
+necessitate significant disruptions to ongoing operations and services provided to customers, 
+rendering retroactive compliance impracticable even where technically feasible.  
+As discussed below, PJM’s proposal fails to adequately account for these considerations 
+by neither categorically excluding such facilities from the proposed requirements nor providing 
+meaningful opportunities for exemptions, mitigation, and alternative compliance to ensure that 
+required investments are reasonable and commensurate with the reliability risks they are intended 
+to address. PJM’s proposal is further deficient in that it fails to establish reasonable and practicable 
+compliance timelines that reflect the realities of implementing these requirements.
+--- PAGE 30 ---
+- 27 - 
+1. 
+PJM Should Categorically Exclude Transitional Large Computational 
+Load Facilities from the Proposed Ride-Through and Other Operational 
+Requirements 
+As PJM acknowledges, the Commission expressly stated that the Show Cause proceeding 
+was not intended to disrupt commercial arrangements.85 Importantly, the Commission further 
+stated that the proceeding was intended “to establish prospective reforms.”86 Consistent with these 
+objectives, the Commission directed that any FPA section 205 filing submitted in response to the 
+Show Cause Order “should provide a reasoned explanation for how the proposal will avoid 
+disrupting existing commercial arrangements and clearly identify a reasonable effective date that 
+accommodates such existing commercial arrangements.”87 
+PJM nonetheless proposes to subject both existing and new Large Computational Loads to 
+its proposed ride-through and other operational requirements.88 Specifically, PJM’s proposed 
+definition of “Transitional Large Computational Loads” encompasses Large Computational Loads 
+that have: 
+• formally initiated or completed an interconnection study with the Transmission Owner, 
+• executed an interconnection agreement, service agreement, or other agreement 
+authorizing interconnection, 
+• commenced construction, or 
+• achieved commercial operation.89  
+For these facilities, PJM proposes to require compliance with the ride-through requirements by the 
+later of one year following the proposed effective date or one year following the facility’s 
+ 
+85 See November 2026 Filing, Transmittal Letter at 18-19 (citing Show Cause Order, 195 FERC ¶ 61,211, at P 38). 
+86 Show Cause Order, 195 FERC ¶ 61,211, at P 5 (emphasis added).   
+87 Id. at P 38.   
+88 November 2026 Filing, Transmittal Letter at 11, 18-21; Proposed Tariff, Part I, Definitions L–M–N (Large 
+Computational Load); Choi Declaration at ¶ 8.  
+89 November 2026 Filing, Transmittal Letter at 11; Proposed Tariff, Part I, Definitions L–M–N (Large Computational 
+Load).
+--- PAGE 31 ---
+- 28 - 
+commercial operation date.90 PJM expressly declines to exempt any existing facilities from the 
+proposed ride-through requirements, citing the approximately 10 GW of existing Large 
+Computational Load in the region and the demonstrated reliability impacts associated with recent 
+large load transfer events.91 With respect to the other proposed operational requirements, PJM does 
+not address whether or how it intends to accommodate Transitional Large Computational Loads.92 
+Nor do the proposed Tariff revisions expressly exclude such facilities from the application of those 
+requirements.  
+PJM’s proposal conflates providing additional time to comply with the newly proposed 
+requirements with avoiding disruption to existing commercial arrangements. The Commission’s 
+directive expressly contemplates both a reasoned explanation of how any proposed requirements 
+will avoid disruption to existing commercial arrangements and an effective date that 
+accommodates those arrangements. Providing additional time to comply does not, in and of itself, 
+address the potential disruption resulting from newly developed requirements on facilities that 
+have already undertaken concrete steps towards interconnection, development or operation. Such 
+facilities were designed to meet the requirements in effect at the time. Imposing new requirements 
+could necessitate costly redesigns of facilities under construction, replacement of equipment 
+already procured (e.g., transformers, switchgear, Uninterruptible Power Supply (“UPS”) systems, 
+cooling equipment), or operational outages to retrofit existing facilities.   
+For example, existing data centers were designed to protect IT equipment against voltage 
+disturbances consistent with the Information Technology Industry Council (“ITIC”) curve by 
+ 
+90 November 2026 Filing, Transmittal Letter at 11; Proposed Tariff, Part III, section 28.2(B).  
+91 November 2026 Filing, Transmittal Letter at 18, 20-21; Choi Declaration at ¶ 8.  
+92 See November 2026 Filing, Transmittal Letter at 22 (stating “PJM will work with stakeholders to develop the 
+particular requirements necessary to implement each of these [other operational requirements] provisions through 
+vetted Manual language, with due consideration for implementation dates, before these requirements can be of any 
+force and effect.”).
+--- PAGE 32 ---
+- 29 - 
+transferring to UPS systems or backup generation. At the time these facilities were designed, the 
+applicable service agreements did not require the loads to ride through such events. Moreover, 
+cooling equipment, drives, contactors, and chillers are generally outside the protection of the UPS 
+system. Enabling such equipment to ride through disturbances may require actual hardware 
+changes. Specifically, if installed hardware lacks the necessary ride-through capability, changes to 
+software or control settings alone may be insufficient. Compliance may require replacement or 
+supplemental equipment that the site lacks the land or building space to accommodate, prohibiting 
+such changes entirely. Even where a retrofit is feasible, installation and testing may require 
+operators to take redundant equipment serving critical customers out of service, leaving the facility 
+more vulnerable to an equipment failure during the work. If a planned outage is necessary, data 
+centers may also have to interrupt service they have committed to provide under existing 
+agreements. Extending the deadline leaves those physical constraints and contractual risks 
+unresolved.  
+Microsoft recognizes PJM’s concerns regarding the magnitude of existing Large 
+Computational Loads in the region and the potential reliability benefits of addressing the 
+operational performance of such facilities. PJM, however, has not adequately reconciled its 
+reliability objectives with the Commission’s express directive to avoid disrupting existing 
+commercial arrangements. In particular, PJM has not demonstrated that it has evaluated the 
+technical feasibility, costs, or commercial consequences of imposing the proposed requirements 
+on Transitional Large Computational Load facilities, or whether its reliability objectives could be 
+achieved through less disruptive measures. Moreover, prospective application of new technical
+--- PAGE 33 ---
+- 30 - 
+requirements would be consistent with approaches previously taken by the Commission and other 
+grid operators.93 
+Accordingly, Microsoft respectfully requests that the Commission find that PJM’s refusal 
+to categorically exclude Transitional Large Computational Load facilities from the application of 
+the proposed ride-through and other operational requirements renders its proposal not just and 
+reasonable. Such a categorical exclusion would appropriately recognize existing investments and 
+commercial commitments and would be consistent with the Commission’s stated objective of 
+establishing prospective reforms. Even if the Commission determines that the categorical 
+exclusion of these facilities from the proposed ride-through and other operational requirements is 
+not necessary to satisfy the just and reasonable standard, PJM’s proposal is nonetheless deficient 
+because it fails to provide meaningful protections to address technical feasibility, the 
+reasonableness of required investments, and practical implementation constraints, as discussed 
+below.  
+ 
+93 See, e.g., Interconnection for Wind Energy, Order No. 661, 111 FERC ¶ 61,353, at P 115 (2005) (finding immediate 
+or retroactive application of newly developed low voltage ride-through, SCADA, and power factor requirements 
+would be unfair and unreasonable); order on reh’g, Order No. 661-A, 113 FERC ¶ 61,254, Appendix B (expressly 
+exempting qualifying existing interconnected generating units from the newly developed low voltage ride-through 
+requirements for the remaining life of the existing generation equipment and requiring compliance upon replacement); 
+Reactive Power Requirements for Non-Synchronous Generation, Order No. 827, 155 FERC ¶ 61,277, at PP 59, 65 
+(2016) (limiting the applicability of newly established reactive power requirements to newly-interconnecting non-
+synchronous generators that had not yet executed a Facilities Study Agreement and preserving exemptions for existing 
+generators, including those undertaking upgrades requiring new interconnection requests, absent a study-based 
+determination that reactive power capability is necessary to ensure safety or reliability); ERCOT Nodal Operating 
+Guides §§ 2.6.4(1), 2.15(1) (exempting from newly established voltage and frequency ride-through requirements large 
+computational loads that were operational or had received written approval to energize on or before November 14, 
+2025, as well as certain other large computational loads that satisfied specified project development milestones).
+--- PAGE 34 ---
+- 31 - 
+2. 
+To the Extent Transitional Large Computational Load Facilities Remain 
+Subject to the Proposed Ride-Through and Other Operational 
+Requirements, PJM Must Provide Meaningful Opportunities for 
+Exemptions, Mitigation, and Alternative Compliance to Ensure that 
+Required Investments Are Reasonable and Commensurate with 
+Reliability Risks  
+a. 
+PJM’s proposal fails to establish meaningful opportunities for 
+exemptions, mitigation, and alternative compliance. 
+If the Commission declines to require PJM to categorically exclude Transitional Large 
+Computational Loads from the proposed ride-through and other operational requirements, then, at 
+a minimum, a just and reasonable regulatory framework must provide a transparent and non-
+discriminatory process through which Eligible Customers may seek exemptions, approval of 
+mitigation measures, or alternative means of compliance with respect to such facilities. The Tariff 
+should establish clear eligibility and evaluation criteria that account for technical feasibility, 
+existing equipment capabilities, site-specific operational characteristics, the costs and commercial 
+consequences of compliance, and the reliability risks presented by the facility. The Tariff should 
+also provide for consistent application of these criteria across the PJM Region.  
+Although PJM emphasizes the importance of retaining flexibility to develop and modify 
+operational requirements in response to evolving technologies and reliability needs,94 its proposed 
+regulatory framework does not afford corresponding flexibility to affected customers. Specifically, 
+PJM has not proposed Tariff provisions affording Eligible Customers meaningful opportunities to 
+demonstrate that compliance with particular requirements is technically infeasible, would 
+necessitate investments disproportionate to the reliability risks presented by the facility, or that 
+alternative measures could adequately address the identified reliability concerns. PJM’s failure to 
+do so renders its proposal unjust and unreasonable.  
+ 
+94 November 2026 Filing, Choi Declaration at ¶ 9.
+--- PAGE 35 ---
+- 32 - 
+b. 
+Eligibility for relief must account for technical feasibility and the 
+reasonableness of required investments.  
+As discussed in Section II.D.1, above, imposing newly developed requirements with 
+respect to Transitional Large Computational Loads could have significant financial, commercial, 
+and operational consequences. If such facilities are not categorically excluded from these 
+requirements, PJM must recognize that not all facilities present the same degree of reliability risk 
+and that the investments necessary to achieve compliance may vary considerably depending on 
+facility design, equipment capabilities, and operational characteristics. Such modifications may 
+range from adjustments to equipment settings and firmware updates to component retrofits or full 
+equipment investments. Required investments should be reasonable and commensurate with the 
+reliability risks they are intended to address. Where less costly or disruptive measures can 
+adequately address the identified reliability risks, more extensive investments should not be 
+required.  
+By way of example, even where the installation of battery storage could mitigate voltage 
+ride-through compliance challenges, the associated costs for an approximately 300 MW campus 
+could reach hundreds of millions of dollars, with implementation requiring approximately two 
+years. The magnitude of these potential investments and associated implementation timelines 
+underscores the need for a framework that accounts for the financial and practical challenges of 
+imposing newly developed requirements on existing facilities. 
+Such a risk-based approach is consistent with established industry practices concerning the 
+application of evolving standards to existing infrastructure. For example, although the National 
+Electrical Safety Code (“NESC”) is updated every five years, existing installations that comply 
+with prior editions of the NESC generally are not required to be modified solely to comply with
+--- PAGE 36 ---
+- 33 - 
+newly adopted standards, subject to specified exceptions.95 Similar considerations should inform 
+the application of PJM’s newly developed ride-through and other operational requirements to 
+existing Large Computational Loads and facilities under construction.  
+Consistent with these principles, eligibility for exemptions, mitigation measures, or 
+alternative means of compliance should account for demonstrated technical limitations and the 
+reasonableness of the investments necessary to achieve compliance. Exemptions should extend to 
+facilities that, prior to the effective date of the proposed ride-through and other operational 
+requirements, had initiated or completed interconnection studies, executed relevant agreements, 
+commenced construction, procured major equipment, or achieved commercial operation. In 
+evaluating exemption requests, PJM should allow customers to demonstrate that a specific piece 
+of equipment cannot satisfy a particular portion of the applicable ride-through curve without 
+physical replacement. Exemptions would only apply to the specific equipment and portion of the 
+ride-through curve for which such a limitation has been demonstrated. Facilities should remain 
+obligated to ride through events to the extent their existing equipment permits, and an exemption 
+should terminate upon replacement of the equipment to which it applies.  
+PJM’s failure to establish substantive criteria for relief that account for technical feasibility, 
+the reasonableness of required investments, and the reliability risks presented by individual 
+facilities renders its proposed regulatory framework unjust and unreasonable.  
+ 
+95 Institute of Electrical and Electronics Engineers (“IEEE”), 2023 National Electrical Safety Code, IEEE Std C2-
+2023, Rule 013.B.2 (2022) (providing that existing installations that comply with prior editions of the Code need not 
+be modified to comply with newly-established requirements, while preserving the administrative authority’s discretion 
+to require compliance for safety reasons).
+--- PAGE 37 ---
+- 34 - 
+c. 
+PJM’s proposal fails to establish procedural safeguards necessary 
+to make opportunities for relief meaningful.  
+PJM’s contemplated implementation framework appears to afford flexibility to PJM, 
+without also extending flexibility or safeguards to affected customers. As discussed in Section 
+II.A.3, above, although PJM’s draft Manual language remains under development and is subject 
+to revision, that language contemplates granting PJM discretion to accelerate compliance based on 
+specified reliability considerations.96 Yet PJM has not proposed corresponding Tariff provisions 
+affording Eligible Customers meaningful opportunities to demonstrate that compliance with 
+respect to a particular Large Computational Load is technically infeasible, would require 
+investments disproportionate to the reliability risks presented, or that alternative measures could 
+not adequately address those risks. While Microsoft recognizes that site-specific reliability 
+considerations may warrant more stringent requirements in certain circumstances, those 
+considerations should also inform determinations as to whether exemptions, mitigation measures, 
+or alternative means of compliance are appropriate.  
+In order to ensure that such opportunities are meaningful, the Tariff should establish a 
+defined window for submitting exemption requests, clear documentation requirements, and a 
+deadline for PJM to respond in writing. Facilities should not be deemed non-compliant or subject 
+to disconnection on the basis of the equipment limitations for which an exemption is sought while 
+a timely submitted exemption request remains pending. The Tariff should also establish a 
+mechanism for resolving disputes regarding exemption determinations and provide appropriate 
+protections for confidential equipment and facility information submitted in support of exemption 
+ 
+96 See supra Section II.A.3.
+--- PAGE 38 ---
+- 35 - 
+requests. PJM’s failure to establish such procedural safeguards renders its proposal unjust and 
+unreasonable.  
+d. 
+Existing facilities and investments can be accommodated without 
+compromising reliability.  
+PJM can accommodate existing investments while advancing its reliability objectives by 
+establishing a framework that accounts for the circumstances of existing facilities and the practical 
+constraints associated with achieving compliance.  
+For instance, SPP’s implementation framework provides mechanisms for evaluating site-
+specific circumstances and determining whether relief from otherwise applicable ride-through 
+requirements is warranted.97 MISO’s pending proposal differentiates the applicability of newly 
+developed operational requirements based on the status of project development, providing for full 
+or partial exemptions for qualifying large loads based on specified project milestones.98 In 
+addition, MISO’s proposed Tariff provides for consideration of cost of compliance in determining 
+whether to grant relief from ride-through requirements for certain transitioning facilities where 
+compliance would result in significant costs and an exemption would not adversely affect 
+reliability.99 NERC Reliability Standard PRC-029-1 provides for exemptions for certain ride-
+ 
+97 
+See, 
+e.g., 
+SPP, 
+HILL 
+Fault 
+Ride 
+Through 
+Requirements 
+Manual, 
+https://spp.org/documents/78198/spp%20hill%20fault%20ride%20through%20requirements%20manual%20v0.0.pd
+f, § 3.1 (limiting applicability of the new ride-through requirements to High Impact Large Loads (“HILLs”) meeting 
+specified criteria on or after January 15, 2026, and instead requiring HILLs that submitted interconnection requests to 
+Transmission Owners prior to that date to make reasonable efforts to maximize ride-through performance within the 
+capabilities and to document such efforts upon request); § 3.1 n.1 (permitting ride-through requirements to apply 
+solely to the power electronic portion of a HILL where the HILL Delivery Point Study (“HDPS”) demonstrates that 
+such an exemption will not adversely affect the reliability of the SPP grid); § 4.1, nn. 4, 5 & 7 (permitting equipment-
+specific exemptions for variable speed drives, subject to HDPS findings regarding reliability impacts and, where 
+applicable, alternative performance criteria); § 4.1 n.3 (allowing longer active power recovery times under weak grid 
+conditions, in consultation with SPP and the Transmission Owner, to ensure system reliability).  
+98 See MISO August 2026 Filing, Docket No. ER26-3650, Proposed Tariff § 37A.II.2(a)-(b)(i) (providing for full 
+exemptions for qualifying large load with a service commencement date on or before December 4, 2026, and partial 
+exemptions from ride-through and ramp requirements for qualifying large load based on specified transmission 
+planning approval or project submission deadlines).    
+99 See id. at § 37A.II.2(b)(ii) (authorizing MISO to waive ride-through requirements for certain transitioning large 
+loads where compliance would result in significant costs and an exemption would not adversely affect reliability). In
+--- PAGE 39 ---
+- 36 - 
+through requirements for legacy inverter-based resources based on documented hardware 
+limitations. ERCOT’s NOGRR 245 and 282 similarly include provisions addressing the 
+applicability of ride-through requirements at specified stages of development.  
+These approaches illustrate that providing meaningful protections for existing facilities and 
+investments need not come at the expense of system reliability. PJM’s failure to include any 
+protections for existing investments renders its proposal unjust and unreasonable.  
+3. 
+PJM Must Establish Reasonable and Practicable Compliance Timelines  
+Consistent with the Commission’s stated objectives of establishing prospective reforms 
+without disrupting existing commercial arrangements,100 a just and reasonable framework must 
+include reasonable and technically achievable compliance timelines. Such timelines must account 
+for the time necessary to conduct engineering assessments, redesign facilities, procure equipment, 
+and complete construction, testing and commissioning activities. PJM also must recognize that 
+retrofitting operational data centers may necessitate planned outages and phased implementation 
+to maintain continuity of operations.  
+Although PJM proposes a transition period for compliance with the ride-through 
+requirements with respect to Transitional Large Computational Loads, PJM has not adequately 
+demonstrated that the proposed compliance period is reasonable or technically achievable. 
+Moreover, PJM has not proposed comparable transition provisions with respect to the other 
+operational requirements, indicating instead that implementation dates will be considered as part 
+of the development of the applicable Manual language.101  
+ 
+the MISO Deficiency Letter, Commission staff specifically requested that MISO explain how it will determine whether 
+compliance with the proposed ride-through requirements would result in “significant costs.” See MISO Deficiency 
+Letter at 5, Question 4(a).  
+100 See Show Cause Order, 195 FERC ¶ 61,211, at PP 5, 38.  
+101 See November 2026 Filing, Transmittal Letter at 22.
+--- PAGE 40 ---
+- 37 - 
+a. 
+Compliance feasibility should be assessed on a site-specific basis.  
+If the Commission declines to categorically exclude Transitional Large Computational 
+Load facilities from ride-through and other operational requirements, the Commission should 
+require PJM, as a first step, to work with affected customers and other stakeholders to assess the 
+feasibility, cost, and operational and contractual impacts of compliance at each site before 
+establishing any compliance deadline for those facilities. Specifically, for each site, PJM should 
+work with affected customers to quantify the megawatts of load that can meet the proposed 
+requirements using equipment already installed, ordered, or specified in the facility design. For the 
+remaining load, PJM and affected customers should identify the megawatts in each of the 
+following four categories based on the most extensive modification needed to achieve compliance: 
+(i) changes to equipment settings, (ii) firmware changes, (iii) component retrofits, and (iv) full 
+equipment replacement. For each category, the assessment should identify the estimated 
+incremental cost, the lead time to complete and test the modifications, and the need for and 
+expected duration of any equipment outage, reduction in system redundancy, or interruption of 
+service to customers.  
+PJM and affected customers should separately quantify any megawatts for which 
+compliance is infeasible and identify the specific hardware limitation or land or building-space 
+constraint. For facilities that have yet to enter service, the assessment should address whether 
+redesign, changes to existing equipment orders, or additional testing would delay energization or 
+jeopardize an in-service date established under an executed interconnection agreement or service 
+agreement. For operating facilities, it should address whether the work would impair compliance 
+with existing contractual service commitments to customers.  
+PJM should use these findings to determine whether compliance is feasible at each site 
+and, where it is, to establish a timetable that accommodates existing commercial arrangements.
+--- PAGE 41 ---
+- 38 - 
+b. 
+Any compliance period should commence only after all applicable 
+requirements have been finalized.  
+To be just and reasonable, any compliance period should commence only after all 
+applicable requirements have been finalized, including the specific performance requirements 
+established in the Tariff, Manual 14B, and any additional Eligible Customer- or Transmission 
+Owner-specific requirements, and the methods by which compliance with those requirements must 
+be demonstrated. Until all applicable requirements have been finalized, affected facilities cannot 
+meaningfully assess their ability to comply, identify necessary modifications, or determine the time 
+and resources required to implement those modifications.  
+c. 
+Compliance timelines should reflect the practical constraints 
+associated with modifying existing facilities.  
+The magnitude of existing Large Computational Loads in the PJM Region further 
+underscores the need for reasonable and practicable timelines. Assuming that all of the 
+approximately 10 GW of existing Large Computational Load identified by PJM requires some 
+degree of modification, a twelve-month compliance period would necessitate modifications 
+affecting approximately 830 MW of load per month that would have to be retrofitted and verified. 
+This illustrative calculation highlights the scale of the undertaking, particularly given the 
+equipment procurement lead times, operational constraints, and outage risks discussed above.  
+For facilities for which compliance is determined to be feasible, rather than establishing a 
+uniform compliance deadline, PJM should establish a phased compliance framework that accounts 
+for the type and extent of modifications that would be required to achieve compliance. For 
+example, PJM could require Eligible Customers to ensure that the Large Computational Loads 
+they serve achieve the following milestones, measured from the date on which all applicable 
+requirements have been finalized:
+--- PAGE 42 ---
+- 39 - 
+• Within six months, assessment of each site/facility’s capabilities against the final ride-
+through curve; identification of whether compliance would require changes to 
+equipment settings, firmware changes, component retrofits, or full equipment 
+replacement; and reporting of the results to PJM; 
+• Within 12 months, completion of necessary settings and firmware changes; and  
+• Within 24-30 months, completion of necessary hardware modifications pursuant to a 
+corrective action plan.  PJM should grant an exemption from that deadline to any 
+facility that demonstrates that practical retrofit constraints, including equipment 
+procurement lead times, site limitations, or the availability of necessary outage 
+windows, prevent timely completion. 
+Accordingly, to the extent Transitional Large Computational Loads are subject to ride-
+through or other operational requirements, Microsoft requests that the Commission direct PJM to 
+establish reasonable and practicable compliance timelines in its Tariff, supported by engineering 
+analysis demonstrating the feasibility of compliance with the prescribed timeframes including 
+transition provisions for Transitional Large Computational Loads that apply to each of the other 
+operational requirements, not only the ride-through requirements. Absent such timelines, PJM has 
+not demonstrated that its proposed compliance framework is just and reasonable.    
+E. 
+PJM’s Proposed Framework Must Include Meaningful Safeguards Against 
+Future Changes to Substantive Compliance Obligations  
+As Dr. Choi explains, PJM anticipates that its initial ride-through requirements may not 
+adequately address future disturbances, evolving technologies, or different operating conditions, 
+and that the requirements “may need to evolve based on operating experiences and future event 
+analysis.”102 Dr. Choi identifies the ability to “adjust the voltage and frequency ride-through 
+parameters in a timely manner, without having to rely on a lengthy stakeholder process and 
+subsequent FERC approval,” as a reason for establishing those requirements outside of the 
+Tariff.103  
+ 
+102 November 2026 Filing, Choi Declaration at ¶ 9.  
+103 November 2026 Filing, Transmittal Letter at 17 (citing Show Cause Order, 195 FERC ¶ 61,211, at P 47).
+--- PAGE 43 ---
+- 40 - 
+While Microsoft recognizes the importance of affording PJM sufficient flexibility to 
+respond to emerging reliability concerns, that flexibility must be appropriately balanced against 
+the need for regulatory and commercial certainty for entities making significant, long-term capital 
+investments in Large Computational Loads. Subsequent changes to ride-through parameters may 
+fundamentally alter substantive compliance obligations, triggering equipment replacement, facility 
+redesign, modifications to control systems and/or changes to existing contractual arrangements. 
+Yet PJM’s proposed framework does not meaningfully distinguish between revisions to technical 
+implementation details and revisions that materially alter the nature, scope or cost of compliance 
+obligations.  
+The prospect of continually evolving operational requirements is particularly concerning 
+alongside PJM’s proposed Fast Energization framework,104 which requires significant financial 
+commitments and severely limits developers’ ability to modify their projects once an application 
+has been submitted.105 It is difficult to reconcile a framework that requires developers to commit 
+to facility design and development decisions early in the interconnection process with one that 
+affords PJM broad discretion to subsequently modify substantive operational requirements 
+applicable to those facilities. Permitting PJM to materially alter substantive compliance obligations 
+after such commitments have been made undermines the commercial certainty necessary to 
+ 
+104 See PJM Interconnection, L.L.C., Proposed Tariff Revisions for Large Loads and Additional Compliance with Co-
+Location Order and Request for Extended 60-Day Comment Period, Docket No. ER27-531-000 (filed Nov. 16, 2026) 
+(responding to other requirements of the Show Cause Order and proposing, among other things, revisions to Part VIII 
+of the PJM Tariff to create the new “Fast Energization Process,” which will study together New Service Requests, 
+including Generation Interconnection Requests, and requests from Eligible Customers seeking transmission service 
+on behalf of Eligible Load and Large Load in a single, 12-month process) (“PJM Show Cause Response”).  
+105 Under PJM’s proposed Fast Energization Process framework, applicants would be subject to heightened upfront 
+readiness requirements, including study and readiness deposits, as well as additional financial commitments at 
+designated decision points. The proposed framework also requires applicants to execute a Cost Recovery Agreement 
+with the applicable Transmission Owner before submitting an application and prohibits physical modifications to 
+proposed projects following application submission. A developer seeking to make such modifications would be 
+required to withdraw its application and reapply in a subsequent cycle. See generally PJM Show Cause Response at 
+22-33, 65.
+--- PAGE 44 ---
+- 41 - 
+support those investments, and risks materially slowing interconnection of Large Computational 
+Loads.  
+Moreover, as discussed above, permitting PJM to materially alter substantive compliance 
+obligations through Manual revisions deprives affected entities of the regulatory protections 
+associated with Commission review under FPA section 205.106  
+Accordingly, at a minimum, the Commission should require PJM to incorporate 
+meaningful safeguards into its Tariff governing future changes to ride-through and other 
+operational requirements, including, by way of example:  
+• A documented technical and reliability justification for proposed changes;  
+• An assessment of the incremental reliability benefits, technical feasibility and 
+compliance implications for affected facilities;  
+• Meaningful advance notice and opportunity for affected entities to review and comment 
+on proposed changes;  
+• Reasonable compliance timelines that account for equipment procurement, engineering 
+and construction lead times;  
+• Appropriate protections for existing investments, including transition provisions, 
+exemptions, and alternative compliance mechanisms;  
+• Clear limitations on the scope of changes that may be implemented through Manual 
+revisions without a subsequent FPA section 205 filing; and  
+• Narrowly tailored provisions for expedited action where demonstrated, urgent 
+reliability needs warrant departure from ordinary procedures.  
+Microsoft respectfully requests that the Commission direct PJM to incorporate meaningful 
+safeguards into its Tariff to ensure that future changes to substantive compliance obligations are 
+appropriately justified, subject to adequate regulatory oversight, and implemented in a manner that 
+appropriately balances reliability needs with regulatory and commercial certainty. Absent such 
+ 
+106 See supra Section II.A.3.
+--- PAGE 45 ---
+- 42 - 
+safeguards, PJM has not demonstrated that its proposed compliance framework is just and 
+reasonable.    
+III. 
+MOTION TO INTERVENE  
+Microsoft is a worldwide technology company that constructs, owns, and operates more 
+than 400 data centers in 70 regions across North America and five other continents. Microsoft’s 
+data centers deliver world-class data security and privacy, enabling the applications, capabilities, 
+and services that support the rapidly evolving digital economy. Many of Microsoft’s customers 
+require that their data be stored and processed in the United States, so it is critical that Microsoft 
+be positioned to expand operations to continuously meet its obligations to its customers. Microsoft 
+operates 24/7 to support critical infrastructure and service for first responders and emergency 
+services; financial institutions; food supply chains; and government operations essential for public 
+health, transportation, and national security. Indeed, the services that Microsoft provides are 
+integral to the U.S. economy—Microsoft Azure is used by 95% of Fortune 500 companies and 
+deployment of generative AI could potentially realize $3.8 trillion in productivity savings by 2038. 
+Because data centers require a reliable and resilient supply of electricity, Microsoft’s ability to 
+receive reliable, sustainable, and cost-effective electric supply from the grid for its data centers is 
+paramount. 
+Microsoft is actively engaged in the development and operation of data center facilities, 
+including within the PJM Region, where it has facilities in commercial operation, under 
+construction, and in various other stages of development across multiple states within PJM, 
+including Virginia, Ohio, Illinois, and Indiana. As both an owner and developer of data center 
+facilities, Microsoft has a direct and substantial interest in ensuring that the regulatory framework 
+governing Large Computational Loads appropriately accounts for existing investments and 
+commercial commitments while providing the commercial and regulatory certainty necessary to
+--- PAGE 46 ---
+- 43 - 
+support future investment and development decisions. For these reasons, Microsoft has a 
+significant interest in, and will be affected by the outcome of, this proceeding. Therefore, Microsoft 
+has a direct and substantial interest in the outcome of this proceeding that cannot be adequately 
+represented by any other party. Thus, Microsoft’s intervention is necessary, appropriate, and in the 
+public interest. 
+IV. 
+COMMUNICATIONS  
+Microsoft requests that all communications, correspondence, documents, and other 
+materials related to this proceeding be addressed to the following persons:107 
+Jeffery Riles  
+Senior Director of Energy Markets, Americas    
+Microsoft Corporation  
+One Microsoft Way  
+Redmond, WA 98052  
+Tel: (425) 882-8080 
+jeffriles@microsoft.com 
+ 
+John Greene  
+Senior Program Manager, Energy Regulatory Affairs  
+Microsoft Corporation 
+901 K Street, NW 
+Washington, DC 20001  
+Tel: (603) 620-0654 
+john.greene@microsoft.com 
+Jane E. Rueger  
+Ashurst Perkins Coie US LLP  
+700 13th Street, NW, Suite 800  
+Washington, DC 20005-3960  
+Tel: (202) 661-5834  
+jane.rueger@ashurstperkins.com 
+ 
+ 
+ 
+ 
+V. 
+CONCLUSION  
+Microsoft recognizes the significant reliability concerns identified by PJM and supports 
+the development of appropriate ride-through and other operational requirements to address those 
+concerns. As discussed herein, however, PJM’s proposal fails to establish a sufficiently defined 
+regulatory framework consistent with the rule of reason, fails to satisfy PJM’s evidentiary burden 
+ 
+107 To the extent necessary, Microsoft requests a waiver of Commission Rule 203(b)(3), 18 C.F.R. § 385.203(b)(3) to 
+permit more than two persons to be listed in the official service list for this proceeding.
+--- PAGE 47 ---
+- 44 - 
+under FPA section 205, and does not adequately address existing investments or provide sufficient 
+protections for affected customers. Among other things, any revised proposal should establish 
+substantive ride-through and operational performance requirements in the Tariff, clearly delineate 
+compliance obligations and responsibilities, appropriately accommodate existing investments, 
+establish meaningful and practicable compliance timelines, and provide meaningful safeguards 
+with respect to future changes to applicable requirements.  
+For the foregoing reasons, Microsoft respectfully requests that the Commission: (i) grant 
+its Motion to Intervene in this proceeding and (ii) reject the November 2026 Filing without 
+prejudice, provide guidance regarding the deficiencies that must be addressed in any subsequent 
+filing, and encourage PJM to engage expeditiously with affected stakeholders to develop a 
+proposal that advances PJM’s reliability objectives within a just and reasonable regulatory 
+framework.   
+ 
+ 
+ 
+Jeffery Riles  
+Senior Director of Energy Markets, Americas    
+Microsoft Corporation  
+One Microsoft Way  
+Redmond, WA 98052  
+Tel: (425) 882-8080 
+jeffriles@microsoft.com 
+ 
+John Greene  
+Senior Program Manager,  
+Energy Regulatory Affairs  
+Microsoft Corporation 
+901 K Street, NW 
+Washington, DC 20001  
+Tel: (603) 620-0654 
+john.greene@microsoft.com 
+Respectfully submitted, 
+ 
+/s/ Jane E. Rueger 
+ 
+ 
+Jane E. Rueger  
+Ashurst Perkins Coie US LLP  
+700 13th Street, NW, Suite 800  
+Washington, DC 20005-3960  
+Tel: (202) 661-5834  
+jane.rueger@ashurstperkins.com 
+ 
+Counsel for Microsoft Corporation 
+ 
+ 
+ 
+ 
+Dated: December 7, 2026
+--- PAGE 48 ---
+CERTIFICATE OF SERVICE 
+ 
+ 
+In accordance with 18 C.F.R. § 385.2010, I hereby certify that I have, on this 7th day of 
+December 2026, caused a copy of the foregoing Motion to Intervene, Comments, and Protest of 
+Microsoft Corporation to be served on each person designated on the official service list compiled 
+by the Secretary of FERC in Docket No. ER27-522-000.  
+  /s/ Jacob A. Neeley 
+ 
+ 
+Ashurst Perkins Coie US LLP  
+33 E Main Street, Suite 201  
+Madison, Wisconsin 53703-3095  
+Tel: 608.298.4028  
+jacob.neeley@ashurstperkins.com  
+ 
+Counsel for Microsoft Corporation

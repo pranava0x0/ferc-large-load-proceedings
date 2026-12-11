@@ -13835,5 +13835,2089 @@
     "pages": 5
    }
   ]
+ },
+ {
+  "accession": "20261203-3054",
+  "dockets": [
+   "ER27-529-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Notice Shortening Answer Period re New York Independent System Operator, Inc. et al. under ER27-529.",
+  "title": "Notice Shortening Answer Period re New York Independent System Operator, Inc. et al",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-3054",
+  "files": [
+   {
+    "label": "ER27-529-000 Shorten Answer.docx",
+    "bytes": 45495,
+    "sha256": "2d9ea04bcb74ec27ce4d825539fbd93416b7d7e9c86ea6bdef02e29628de4faa",
+    "text": "sources/filings/text/20261203-3054_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261203-5018",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "BASE POWER, INC",
+  "description": "Motion to Intervene and Comments of Base Power, Inc. on ISO New England Inc.'s 11/13/2026 Section 205 filing under ER27-484.",
+  "title": "Motion to Intervene and Comments of Base Power, Inc. on ISO New England Inc.'s 11/13/2026 Section 205 filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5018",
+  "files": [
+   {
+    "label": "ISO-NE Base - FERC Large Load Comments (2).pdf",
+    "bytes": 193049,
+    "sha256": "5deb5b8ba27d0f753762fb274f6e42229653d7fc1c798af1dd77000f2b3b3cec",
+    "text": "sources/filings/text/20261203-5018_001.txt",
+    "pages": 14
+   },
+   {
+    "label": "Exhibit A - Piq Study - Flexibility without Curtailment (Sept 2026).pdf",
+    "bytes": 17670421,
+    "sha256": "354ef17d0abb037deaa881f986b112d4a310a6e5d49447215c2656b26cc47711",
+    "text": "sources/filings/text/20261203-5018_002.txt",
+    "pages": 45
+   }
+  ]
+ },
+ {
+  "accession": "20261203-5034",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "Southern Maryland Electric Cooperative, Inc.",
+  "description": "Notice of Partial Withdrawal of the 11/30/2026 Limited Protest and Comments of Southern Maryland Electric Cooperative, Inc. re PJM Interconnection, L.L.C.’s 10/29/2026 filing under ER27-454.",
+  "title": "Notice of Partial Withdrawal of the 11/30/2026 Limited Protest and Comments of Southern Maryland Electric Cooperative, Inc. re PJM Interconnection, L.L.C.’s…",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5034",
+  "files": [
+   {
+    "label": "SMECO ER27-454 RBP Partial-Withdrawal (with Attachments A & B).pdf",
+    "bytes": 175860,
+    "sha256": "e062d59ff42eb587906ad4b661dc6d79c353151710edbc1ddf9a719a10ebb7a9",
+    "text": "sources/filings/text/20261203-5034_001.txt",
+    "pages": 13
+   }
+  ]
+ },
+ {
+  "accession": "20261203-5043",
+  "dockets": [
+   "ER27-559-000",
+   "ER27-578-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "BASE POWER, INC",
+  "description": "Motion to Intervene and Comments of Base Power, Inc. on the proposed revisions to the Open Access Transmission Tariff filed by Southwest Power Pool, Inc. on 11/18/2026 under ER27-559 et al.",
+  "title": "Motion to Intervene and Comments of Base Power, Inc. on the proposed revisions to the Open Access Transmission Tariff filed by Southwest Power Pool, Inc. on…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5043",
+  "files": [
+   {
+    "label": "Base - SPP FERC Large Load Comments (1).pdf",
+    "bytes": 175552,
+    "sha256": "f7d877b15146cfa04293fad78fb3e92d7171ab89c6fd2473c0eae12dc53cfa51",
+    "text": "sources/filings/text/20261203-5043_001.txt",
+    "pages": 12
+   },
+   {
+    "label": "Exhibit A - Piq Study - Flexibility without Curtailment (Sept 2026).pdf",
+    "bytes": 17670421,
+    "sha256": "354ef17d0abb037deaa881f986b112d4a310a6e5d49447215c2656b26cc47711",
+    "text": "sources/filings/text/20261203-5043_002.txt",
+    "pages": 45
+   }
+  ]
+ },
+ {
+  "accession": "20261203-5050",
+  "dockets": [
+   "ER27-526-000",
+   "ER27-527-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "BASE POWER, INC",
+  "description": "Motion to Intervene and Comments of Base Power, Inc. on the 11/16/2026 filings by the Midcontinent System Operator, Inc. under ER27-526, et al.",
+  "title": "Motion to Intervene and Comments of Base Power, Inc. on the 11/16/2026 filings by the Midcontinent System Operator, Inc",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5050",
+  "files": [
+   {
+    "label": "Base - MISO FERC Large Load Comments (2).pdf",
+    "bytes": 176740,
+    "sha256": "439a6c8346fafcd8546568bb56b8d419fb8da06bc7bdc582ce2bc9b204cb380d",
+    "text": "sources/filings/text/20261203-5050_001.txt",
+    "pages": 12
+   },
+   {
+    "label": "Exhibit A - Piq Study - Flexibility without Curtailment (Sept 2026).pdf",
+    "bytes": 17670421,
+    "sha256": "354ef17d0abb037deaa881f986b112d4a310a6e5d49447215c2656b26cc47711",
+    "text": "sources/filings/text/20261203-5050_002.txt",
+    "pages": 45
+   }
+  ]
+ },
+ {
+  "accession": "20261203-5061",
+  "dockets": [
+   "ER27-508-000",
+   "ER27-513-000",
+   "ER27-521-000",
+   "ER27-532-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "Base Power Company",
+  "description": "Motion to Intervene and Comments of Base Power Company to California Independent System Operator's 11/16/2026 Large Load Tariff Amendment under ER27-532 et al.",
+  "title": "Motion to Intervene and Comments of Base Power Company to California Independent System Operator's 11/16/2026 Large Load Tariff Amendment",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5061",
+  "files": [
+   {
+    "label": "Base - CAISO FERC Large Load Comments.pdf",
+    "bytes": 178078,
+    "sha256": "32a6bbcd4fd5d3fd6c652d6edb5faa8c84f9acd4c756874e842ee01712c013ed",
+    "text": "sources/filings/text/20261203-5061_001.txt",
+    "pages": 12
+   },
+   {
+    "label": "Exhibit A - Piq Study - Flexibility without Curtailment (Sept 2026).pdf",
+    "bytes": 17670421,
+    "sha256": "354ef17d0abb037deaa881f986b112d4a310a6e5d49447215c2656b26cc47711",
+    "text": "sources/filings/text/20261203-5061_002.txt",
+    "pages": 45
+   }
+  ]
+ },
+ {
+  "accession": "20261203-5115",
+  "dockets": [
+   "ER27-517-000",
+   "ER27-529-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "Base Power Company",
+  "description": "Motion to Intervene and Comments of Base Power, Inc. re New York Independent System Operator, Inc. 11/16/2026 tariff filing under ER27-517 et al.",
+  "title": "Motion to Intervene and Comments of Base Power, Inc. re New York Independent System Operator, Inc. 11/16/2026 tariff filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5115",
+  "files": [
+   {
+    "label": "Base - NYISO Large Load Comments (1).pdf",
+    "bytes": 186558,
+    "sha256": "02feb00793a69784fccee3a5d59122e87d52642cba8088a150d9ab2da71886cd",
+    "text": "sources/filings/text/20261203-5115_001.txt",
+    "pages": 13
+   },
+   {
+    "label": "Exhibit A - Piq Study - Flexibility without Curtailment (Sept 2026).pdf",
+    "bytes": 17670421,
+    "sha256": "354ef17d0abb037deaa881f986b112d4a310a6e5d49447215c2656b26cc47711",
+    "text": "sources/filings/text/20261203-5115_002.txt",
+    "pages": 45
+   }
+  ]
+ },
+ {
+  "accession": "20261203-5163",
+  "dockets": [
+   "ER27-532-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "Citizens Sunrise Transmission LLCCitizens Sycamore-Penasquitos Transmission LLCCitizens S-Line Transmission LLC ,",
+  "description": "Motion to Intervene of Citizens Sunrise Transmission LLC, Citizens Sycamore-Penasquitos Transmission LLC, and Citizens S-Line Transmission LLC under ER27-532.",
+  "title": "Motion to Intervene of Citizens Sunrise Transmission LLC, Citizens Sycamore-Penasquitos Transmission LLC, and Citizens S-Line Transmission LLC",
+  "kind": "motion",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5163",
+  "files": [
+   {
+    "label": "Sunrise Sycamore and S-Line Motion to Intervene in  ER27-532.pdf",
+    "bytes": 137595,
+    "sha256": "3b97b85918b624e7826714ca5f814057602adbcff653366f45b8248fe0973cec",
+    "text": "sources/filings/text/20261203-5163_001.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261203-5186",
+  "dockets": [
+   "ER27-521-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "Citizens Sunrise Transmission LLCCitizens Sycamore-Penasquitos Transmission LLC",
+  "description": "Motion to Intervene of Citizens Sunrise Transmission LLC and Citizens Sycamore-Penasquitos Transmission LLC, et al. under ER27-521.",
+  "title": "Motion to Intervene of Citizens Sunrise Transmission LLC and Citizens Sycamore-Penasquitos Transmission LLC, et al",
+  "kind": "motion",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5186",
+  "files": [
+   {
+    "label": "Sunrise and Sycamore Motion to Intervene in ER27-521.pdf",
+    "bytes": 133900,
+    "sha256": "df7266e6c75ee23442fc90cc93c14859b5577acd995decc2fa583cefd654e3d1",
+    "text": "sources/filings/text/20261203-5186_001.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261204-0001",
+  "dockets": [
+   "ER27-522-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "TECH4BIZ SOLUTIONS PRIVATE LIMITED",
+  "description": "Comments of Tech4Biz Solutions Private Limited in response to the Commission's Combined Notice of Filings #1 issued on 11/18/2026 under ER27-552.",
+  "title": "Comments of Tech4Biz Solutions Private Limited in response to the Commission's Combined Notice of Filings #1 issued on 11/18/2026",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-0001",
+  "files": [
+   {
+    "label": "DocBatch261204-0008.pdf",
+    "bytes": 1798282,
+    "sha256": "fb7ce1bf2a8fced030a960c5bfae0d36887974f20d5ceec7be31be00b3d4bd1b",
+    "text": "sources/filings/text/20261204-0001_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261204-3066",
+  "dockets": [
+   "ER27-499-000",
+   "ER27-500-000",
+   "ER27-501-000",
+   "ER27-515-000",
+   "ER27-528-000",
+   "ER27-534-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Notice Denying Extension of Time re Citizens Sunrise Transmission LLC et al. under ER27-499 et al.",
+  "title": "Notice Denying Extension of Time re Citizens Sunrise Transmission LLC et al",
+  "kind": "notice",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-3066",
+  "files": [
+   {
+    "label": "ER27-499-000 EOT.docx",
+    "bytes": 46655,
+    "sha256": "0aa34fbabdedf16e53d4348886d277500c09ea029602eed817404bdad1e6e242",
+    "text": "sources/filings/text/20261204-3066_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261204-3068",
+  "dockets": [
+   "ER27-512-000",
+   "ER27-523-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Notice Granting Extension of Time re DCR Transmission, L.L.C. et al. under ER27-512 et al.",
+  "title": "Notice Granting Extension of Time re DCR Transmission, L.L.C. et al",
+  "kind": "notice",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-3068",
+  "files": [
+   {
+    "label": "ER27-512-000 EOT.docx",
+    "bytes": 46281,
+    "sha256": "8b3bf7c2fdd5e06cf0cc60f675534c6cc62806927287b93ac43fbb58c6f4aa33",
+    "text": "sources/filings/text/20261204-3068_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5017",
+  "dockets": [
+   "ER27-531-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "Oikonomia Architektur",
+  "description": "Comments of Joseph William Iko o/b/o Oikonomia Architektur re Declaration of Constitutional Restoration & Large-Load Ratepayer Ring-Fence Audit under ER27-531.",
+  "title": "Comments of Joseph William Iko o/b/o Oikonomia Architektur re Declaration of Constitutional Restoration & Large-Load Ratepayer Ring-Fence Audit",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5017",
+  "files": [
+   {
+    "label": "Oikonomia_Congressional_and_Federal_Record_Transmittal_Letter_2026.pdf",
+    "bytes": 5183,
+    "sha256": "c86c8a7432acedb8892980f0183437cace1498055c907f0c108117727ca36d47",
+    "text": "sources/filings/text/20261204-5017_001.txt",
+    "pages": 1
+   },
+   {
+    "label": "Oikonomia_Declaration_of_Constitutional_Restoration_2026.pdf",
+    "bytes": 47320,
+    "sha256": "973c8ec79cb36d7e05a61cbce1a99bbc4452c26a7bf0c70be8e957c1bb9727e4",
+    "text": "sources/filings/text/20261204-5017_002.txt",
+    "pages": 10
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5023",
+  "dockets": [
+   "ER27-577-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "Svolgere Group",
+  "description": "Motion to Intervene and Comments of Svolgere Group LLC on Southwest Power Pool's proposed Load Safe Harbor Limit for delivery point costs under ER27-577.",
+  "title": "Motion to Intervene and Comments of Svolgere Group LLC on Southwest Power Pool's proposed Load Safe Harbor Limit for delivery point costs",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5023",
+  "files": [
+   {
+    "label": "Svolgere Group LLC - ER27-577-000 - Motion to Intervene and Comments Signed.pdf",
+    "bytes": 108734,
+    "sha256": "d7db8d2723cc457a1047c709d9c40fbaecf3050a9a086c0ef24915baa4ae03f3",
+    "text": "sources/filings/text/20261204-5023_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5033",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "North American Electric Reliability Corporation",
+  "description": "Motion for Leave to Answer and Answer of the North American Electric Reliability Corporation in response to the comments filed by EdgeConneX, Inc. et al. under RR27-1.",
+  "title": "Motion for Leave to Answer and Answer of the North American Electric Reliability Corporation in response to the comments filed by EdgeConneX, Inc. et al",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5033",
+  "files": [
+   {
+    "label": "NERC Answer RR27-1 ROP CLO CLOP Petition.pdf",
+    "bytes": 236657,
+    "sha256": "07ac9ea43c0bf90376fdb90d3e62a2a537363f35e57daa653b3e77d88344f32a",
+    "text": "sources/filings/text/20261204-5033_001.txt",
+    "pages": 24
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5066",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "Maine Office of the Public Advocate",
+  "description": "Partial Protest of Maine Office of the Public Advocate to ISO New England, Inc.’s 11/13/2026 filing under ER27-484.",
+  "title": "Partial Protest of Maine Office of the Public Advocate to ISO New England, Inc.’s 11/13/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5066",
+  "files": [
+   {
+    "label": "2026-12-04_Partial Protest of Maine OPA_ER27-484.pdf",
+    "bytes": 1799994,
+    "sha256": "df804ea9cd2a1523395774bbc2444ec6b00aa70dde9144a4b80dd16544f34e0b",
+    "text": "sources/filings/text/20261204-5066_001.txt",
+    "pages": 10
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5089",
+  "dockets": [
+   "EL26-72-000",
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "COMITY INC.",
+  "description": "Comments of Comity Inc. on ISO New England Inc.'s revisions related to the Integration of Large Loads to the Transmission System under ER27-484 et al.",
+  "title": "Comments of Comity Inc. on ISO New England Inc.'s revisions related to the Integration of Large Loads to the Transmission System",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5089",
+  "files": [
+   {
+    "label": "Comity_Comments_ISO-NE_Large_Load_Tariff_ER27-484-000.pdf",
+    "bytes": 234102,
+    "sha256": "0a2265ce312bcd5cf671b604f35d09d0f595a7a3196dd5b316327846e4e8fd8a",
+    "text": "sources/filings/text/20261204-5089_001.txt",
+    "pages": 9
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5152",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "Connecticut Municipal Electric Energy CooperativeMassachusetts Municipal Wholesale Electric CompanyNew Hampshire Electric Cooperative, Inc. ,Vermont Public Power Supply Authority ,",
+  "description": "Motion to Intervene of Connecticut Municipal Electric Energy Cooperative, et al. under ER27-484.",
+  "title": "Motion to Intervene of Connecticut Municipal Electric Energy Cooperative, et al",
+  "kind": "motion",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5152",
+  "files": [
+   {
+    "label": "ER27-484 Public Systems Motion to Intervene.pdf",
+    "bytes": 190212,
+    "sha256": "6b3e4bccbdf7b13847ad52f72c38d5fc6539fc6662a02052a853129ca4aba93f",
+    "text": "sources/filings/text/20261204-5152_001.txt",
+    "pages": 6
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5184",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "Edison Electric Institute",
+  "description": "Motion to Intervene and Comments of Edison Electric Institute in response to FERC's orders to show cause issued on 06/18/2026 under ER27-484.",
+  "title": "Motion to Intervene and Comments of Edison Electric Institute in response to FERC's orders to show cause issued on 06/18/2026",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5184",
+  "files": [
+   {
+    "label": "FINAL_Large_Load_Letter_and_Mot__to_Intervene_ER27-484-000.pdf",
+    "bytes": 164191,
+    "sha256": "82c6c495726b484f61836a1610c153cb8b4f7a8d081ef29d21344511da2e1549",
+    "text": "sources/filings/text/20261204-5184_001.txt",
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5193",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "New England States Committee on Electricity",
+  "description": "Comments of New England States Committee on Electricity in support of the 11/13/2026 filing by ISO New England, Inc., et al. under ER27-484.",
+  "title": "Comments of New England States Committee on Electricity in support of the 11/13/2026 filing by ISO New England, Inc., et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5193",
+  "files": [
+   {
+    "label": "NESCOE Comments ER27-484-000 12-4-26.pdf",
+    "bytes": 264141,
+    "sha256": "ae09853e484c87aec20ed57c8e2c5a6a12907b3ac99b9f63e861d942becb9c20",
+    "text": "sources/filings/text/20261204-5193_001.txt",
+    "pages": 8
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5228",
+  "dockets": [
+   "EL26-72-000",
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "Plus Power",
+  "description": "Comments of Plus Power Services on ISO New England’s Response to FERC 206 Large Load Show Cause Order and Proposed Large Load Tariff Changes under ER27-484 et al.",
+  "title": "Comments of Plus Power Services on ISO New England’s Response to FERC 206 Large Load Show Cause Order and Proposed Large Load Tariff Changes",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5228",
+  "files": [
+   {
+    "label": "Plus Power Services Comments in Response to ISONE Large Load Tariff Changes.pdf",
+    "bytes": 156534,
+    "sha256": "678700618ea52efc7305f9dcf8d34190b86025d9547f37feca5b09b9c1091620",
+    "text": "sources/filings/text/20261204-5228_001.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5233",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "Massachusetts Attorney GeneralConnecticut Office of Consumer CounselMaine Office of the Public Advocate ,Rhode Island Division of Public Utilities and Carriers ,New Hampshire Office of the Consumer Advocate ,",
+  "description": "Joint Partial Protest of Massachusetts Attorney General, et. al. in response to ISO New England Inc.'s et al. 11/13/2026 filing under ER27-484.",
+  "title": "Joint Partial Protest of Massachusetts Attorney General, et. al. in response to ISO New England Inc.'s et al. 11/13/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5233",
+  "files": [
+   {
+    "label": "FERC ER27-484 - Consumer Advocates' Protest.pdf",
+    "bytes": 1378787,
+    "sha256": "275b8e38cd52fc7ed84174aad8967954c2e49cbbb683ac712b60b28917186975",
+    "text": "sources/filings/text/20261204-5233_001.txt",
+    "pages": 30
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5234",
+  "dockets": [
+   "EL26-72-000",
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "Conservation Law FoundationEnvironmental Defense FundNatural Resources Defense Council ,Sierra Club ,Sustainable FERC Project ,",
+  "description": "Protest of Conservation Law Foundation et al. re revisions to ISO New England Inc.'s Transmission, Markets and Services Tariff related to the Integration of Large Loads to the Transmission System under ER27-484 et al.",
+  "title": "Protest of Conservation Law Foundation et al. re revisions to ISO New England Inc.'s Transmission, Markets and Services Tariff related to the Integration of…",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5234",
+  "files": [
+   {
+    "label": "Protest of Public Interest Organizations - ISONE Large Loads Show Cause - FINAL.pdf",
+    "bytes": 858486,
+    "sha256": "3beca47d158309af6e0dac1c5c562ad89b72dbd6760f2db04a35e1ee5cd16a07",
+    "text": "sources/filings/text/20261204-5234_001.txt",
+    "pages": 66
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5240",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "American Petroleum Institute",
+  "description": "Comments of American Petroleum Institute re ISO New England Inc.'s et al. revisions related to the Integration of Large Loads to the Transmission System under ER27-484.",
+  "title": "Comments of American Petroleum Institute re ISO New England Inc.'s et al. revisions related to the Integration of Large Loads to the Transmission System",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5240",
+  "files": [
+   {
+    "label": "API - FERC - ISO-NE - ER27-484 - Final.pdf",
+    "bytes": 253233,
+    "sha256": "be050201932f536b3edab00e7d2abd7837e01c77d837cbc4010005e0851edaab",
+    "text": "sources/filings/text/20261204-5240_001.txt",
+    "pages": 15
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5241",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "New England Power Pool Participants Committee",
+  "description": "Supplemental Comments of the New England Power Pool Participants Committee re ISO New England, Inc.’s 11/13/2026 filing under ER27-484.",
+  "title": "Supplemental Comments of the New England Power Pool Participants Committee re ISO New England, Inc.’s 11/13/2026 filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5241",
+  "files": [
+   {
+    "label": "NEPOOL Supplemental Comments in Response to ISO-NE Large Load Section 205 Filing.pdf",
+    "bytes": 124699,
+    "sha256": "e79d0e245f40ddee34b68d91dbdbec6c32baafb5ea7c123ef449b4602e73136d",
+    "text": "sources/filings/text/20261204-5241_001.txt",
+    "pages": 14
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5242",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "Advanced Energy United",
+  "description": "Comments of Advanced Energy United in response to ISO New England, Inc.'s et al. 11/13/2026 filing under ER27-484.",
+  "title": "Comments of Advanced Energy United in response to ISO New England, Inc.'s et al. 11/13/2026 filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5242",
+  "files": [
+   {
+    "label": "ER27-484 - United comments on ISO-NE Show Cause.pdf",
+    "bytes": 395719,
+    "sha256": "43f289c437ec858d31cd413b9709a2de4bb8e6fcf3917f5ddd11c192dd9ec965",
+    "text": "sources/filings/text/20261204-5242_001.txt",
+    "pages": 22
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5248",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "Vistra Corp.",
+  "description": "Protest of Vistra Corp. to ISO New England, Inc.’s 11/13/2026 filing under ER27-484.",
+  "title": "Protest of Vistra Corp. to ISO New England, Inc.’s 11/13/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5248",
+  "files": [
+   {
+    "label": "Vistra Protest (ER27-484).pdf",
+    "bytes": 293911,
+    "sha256": "63bb7ad09dbdf935a58dc413ca38057a991a1c370e8145b258aec8df04c85513",
+    "text": "sources/filings/text/20261204-5248_001.txt",
+    "pages": 31
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5255",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "Data Center Coalition",
+  "description": "Motion to Intervene and Protest of Data Center Coalition in response to ISO New England Inc.'s et al. 11/13/2026 filing under ER27-484.",
+  "title": "Motion to Intervene and Protest of Data Center Coalition in response to ISO New England Inc.'s et al. 11/13/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5255",
+  "files": [
+   {
+    "label": "DCC MTI and Protest.pdf",
+    "bytes": 745385,
+    "sha256": "30ba5e2a6607394df3d3723dc7f8dc6121f2f49cdee287d8ee2db17cfd075578",
+    "text": "sources/filings/text/20261204-5255_001.txt",
+    "pages": 84
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5264",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "Electric Power Supply AssociationNew England Power Generators Association, Inc.",
+  "description": "Joint Protest of the Electric Power Supply Association and the New England Power Generators Association, Inc. in opposition to the 11/13/2026 filing by ISO New England Inc., et al. under ER27-484.",
+  "title": "Joint Protest of the Electric Power Supply Association and the New England Power Generators Association, Inc. in opposition to the 11/13/2026 filing by ISO…",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5264",
+  "files": [
+   {
+    "label": "FINAL EPSA-NEPGA protest to ISO-NE large load filing.pdf",
+    "bytes": 528012,
+    "sha256": "96d886e52428c12f826d328086315c94e4817f156bae7efa0fce793b6f04f2af",
+    "text": "sources/filings/text/20261204-5264_001.txt",
+    "pages": 37
+   }
+  ]
+ },
+ {
+  "accession": "20261207-3045",
+  "dockets": [
+   "ER27-529-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Notice of Extension of Time re New York Independent System Operator, Inc. et al. under ER27-529.",
+  "title": "Notice of Extension of Time re New York Independent System Operator, Inc. et al",
+  "kind": "notice",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-3045",
+  "files": [
+   {
+    "label": "ER27-529-000 EOT.docx",
+    "bytes": 46231,
+    "sha256": "1400bf8bbc2e29af815ee1b26e5be8c13109ac9fd0a1f8b3b9af4d08921adab3",
+    "text": "sources/filings/text/20261207-3045_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5037",
+  "dockets": [
+   "ER27-526-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Svolgere Group LLC",
+  "description": "Comments of Svolgere Group LLC on Large Load Cost Recovery under ER27-526.",
+  "title": "Comments of Svolgere Group LLC on Large Load Cost Recovery",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5037",
+  "files": [
+   {
+    "label": "MISO ER27-526-000 - December 7 -Signed.pdf",
+    "bytes": 124993,
+    "sha256": "f206d81ac103f6cb8c237d9010f34c33e3460b8373cf84d371e3905578e04796",
+    "text": "sources/filings/text/20261207-5037_001.txt",
+    "pages": 4
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5043",
+  "dockets": [
+   "ER27-517-000",
+   "ER27-518-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "New York Power Authority",
+  "description": "New York Power Authority submits request to update the official service list under ER27-517, et al.",
+  "title": "New York Power Authority submits request to update the official service list",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5043",
+  "files": [
+   {
+    "label": "ER27-517_ER27-518_NYPA Request to Update Service Lists.pdf",
+    "bytes": 458820,
+    "sha256": "115118771e39000accb41663f3993f7e9d5dcda349905a0a0da6cdb4e7c9d113",
+    "text": "sources/filings/text/20261207-5043_001.txt",
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5053",
+  "dockets": [
+   "ER27-526-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Minnesota Power [Allete, Inc.]",
+  "description": "Motion to Intervene and Comments of Minnesota Power [ALLETE, Inc.] on the large-load framework proposed by the Midcontinent Independent System Operator, Inc. et al. under ER27-526.",
+  "title": "Motion to Intervene and Comments of Minnesota Power [ALLETE, Inc.] on the large-load framework proposed by the Midcontinent Independent System Operator,…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5053",
+  "files": [
+   {
+    "label": "FERC Intervene and Cmts FINAL.pdf",
+    "bytes": 172934,
+    "sha256": "3534980e39661dbde8776875d0ab10309aa35f273870eb6494f81709bf996871",
+    "text": "sources/filings/text/20261207-5053_001.txt",
+    "pages": 8
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5069",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Potomac Economics, Ltd.",
+  "description": "Motion to Intervene Out of Time and Comments of Potomac Economics, Ltd. in response to ISO New England, Inc.'s et al. proposed tariff revisions under ER27-484.",
+  "title": "Motion to Intervene Out of Time and Comments of Potomac Economics, Ltd. in response to ISO New England, Inc.'s et al. proposed tariff revisions",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5069",
+  "files": [
+   {
+    "label": "MMU Comments on Large Load Filing_12-7-2026_Final.pdf",
+    "bytes": 267299,
+    "sha256": "7309de9aeb2a7fd94e2e046c5fbf1d12815504de884a595e8e4c6f3c6a143f89",
+    "text": "sources/filings/text/20261207-5069_001.txt",
+    "pages": 13
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5121",
+  "dockets": [
+   "EL26-69-000",
+   "ER27-529-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "COMITY INC.",
+  "description": "Comments of Comity Inc. on the New York Transmission Owners' proposed Large Load Security Agreement under ER27-529 et al.",
+  "title": "Comments of Comity Inc. on the New York Transmission Owners' proposed Large Load Security Agreement",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5121",
+  "files": [
+   {
+    "label": "Comity_Comments_NYTO_ER27-529-000_Signed.pdf",
+    "bytes": 1313717,
+    "sha256": "0c581ae7d9cb05f158d2d541cdb5dfb8a79ddc2215f9ebf2d45358d94210267d",
+    "text": "sources/filings/text/20261207-5121_001.txt",
+    "pages": 8
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5135",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "North American Electric Reliability CorporationNortheast Power Coordinating CouncilReliabilityFirst Corporation ,SERC Reliability Corporation ,Western Electricity Coordinating Council ,Midwest Reliability Organization ,Texas Reliability Entity, Inc. ,",
+  "description": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. on the Regional Transmission Organization and Independent System Operator filings under ER27-484.",
+  "title": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. on the Regional Transmission Organization and Independent System…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5135",
+  "files": [
+   {
+    "label": "ISO-NE docket_Motion to Intervene and Comment Nov LL Tariff Filing.pdf",
+    "bytes": 166009,
+    "sha256": "34ff96954e58c4f8166d94535b9aefa95f600d4cb88515cbe7be98bfd419a923",
+    "text": "sources/filings/text/20261207-5135_001.txt",
+    "pages": 11
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5147",
+  "dockets": [
+   "ER27-526-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "North American Electric Reliability CorporationMidwest Reliability OrganizationNortheast Power Coordinating Council, Inc. ,ReliabilityFirst Corporation ,Texas Reliability Entity, Inc. ,Western Electricity Coordinating Council ,SERC Reliability Corporation ,",
+  "description": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. on Regional Transmission Organization and Independent System Operator Large Load Tariff Filings under ER27-526.",
+  "title": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. on Regional Transmission Organization and Independent System…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5147",
+  "files": [
+   {
+    "label": "MISO docket_Motion to Intervene and Comment Nov LL Tariff Filing.pdf",
+    "bytes": 166049,
+    "sha256": "c2a6e5ee4898489039e10d027d32bcde074a78076583480a3ed28933cb5ee5a7",
+    "text": "sources/filings/text/20261207-5147_001.txt",
+    "pages": 11
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5155",
+  "dockets": [
+   "EL26-72-000",
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "CTC Global Corporation",
+  "description": "Motion to Intervene, Protest and Comments of CTC Global Corporation re the 11/13/10206 filing by ISO New England, Inc. et al. under ER27-484 et al.",
+  "title": "Motion to Intervene, Protest and Comments of CTC Global Corporation re the 11/13/10206 filing by ISO New England, Inc. et al",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5155",
+  "files": [
+   {
+    "label": "ISO-NE CTC Show Cause Response 12-7.pdf",
+    "bytes": 272098,
+    "sha256": "be95b0197f3ee34e6873ce38dc4082170ebac14c23a83fe66507ca30bcaea94b",
+    "text": "sources/filings/text/20261207-5155_001.txt",
+    "pages": 24
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5159",
+  "dockets": [
+   "ER27-517-000",
+   "ER27-529-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "North American Electric Reliability CorporationMidwest Reliability OrganizationNortheast Power Coordinating Council, Inc. ,ReliabilityFirst Corporation ,SERC Reliability Corporation ,Texas Reliability Entity, Inc. ,Western Electricity Coordinating Council ,",
+  "description": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. on the New York Independent System Operator, Inc.’s 11/16/2026 filings under ER27-517, et al.",
+  "title": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. on the New York Independent System Operator, Inc.’s 11/16/2026…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5159",
+  "files": [
+   {
+    "label": "NYISO dockets_Motion to Intervene and Comment Nov LL Tariff Filing.pdf",
+    "bytes": 166202,
+    "sha256": "16e75069fc6b6fa2cb6fdcf3588034c00992bd43df4fc5d4a02003051427d136",
+    "text": "sources/filings/text/20261207-5159_001.txt",
+    "pages": 11
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5165",
+  "dockets": [
+   "ER27-522-000",
+   "ER27-531-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "North American Electric Reliability CorporationMidwest Reliability OrganizationNortheast Power Coordinating Council, Inc. ,ReliabilityFirst Corporation ,SERC Reliability Corporation ,Texas Reliability Entity, Inc. ,Western Electricity Coordinating Council ,",
+  "description": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. Regional Transmission Organization and Independent System Operator Large Load Tariff Filings under ER27-522, et al.",
+  "title": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. Regional Transmission Organization and Independent System…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5165",
+  "files": [
+   {
+    "label": "PJM dockets_Motion to Intervene and Comment Nov LL Tariff Filing.pdf",
+    "bytes": 166352,
+    "sha256": "d71fe0e21007c32afea0a3023d8cc6ec59c9b4ea4d9375680853156d5885a08d",
+    "text": "sources/filings/text/20261207-5165_001.txt",
+    "pages": 11
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5168",
+  "dockets": [
+   "EL26-69-000",
+   "ER27-517-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "CTC Global Corporation",
+  "description": "Motion to Intervene, Comments and Protest of CTC Global Corporation on New York Independent System Operator Inc’s 11/16/2026 tariff filing under ER27-517, et al.",
+  "title": "Motion to Intervene, Comments and Protest of CTC Global Corporation on New York Independent System Operator Inc’s 11/16/2026 tariff filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5168",
+  "files": [
+   {
+    "label": "NYISO CTC Show Cause Response 12-7.pdf",
+    "bytes": 290143,
+    "sha256": "b73eb188658aa6c6d902f9a8408ee1e5b1250593807f80e08c14005441ceaa05",
+    "text": "sources/filings/text/20261207-5168_001.txt",
+    "pages": 20
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5195",
+  "dockets": [
+   "EL26-68-000",
+   "ER27-484-000",
+   "ER27-499-000",
+   "ER27-500-000",
+   "ER27-501-000",
+   "ER27-508-000",
+   "ER27-512-000",
+   "ER27-513-000",
+   "ER27-515-000",
+   "ER27-517-000",
+   "ER27-520-000",
+   "ER27-521-000",
+   "ER27-522-000",
+   "ER27-523-000",
+   "ER27-526-000",
+   "ER27-527-000",
+   "ER27-528-000",
+   "ER27-529-000",
+   "ER27-530-000",
+   "ER27-531-000",
+   "ER27-532-000",
+   "ER27-533-000",
+   "ER27-534-000",
+   "ER27-535-000",
+   "ER27-559-000",
+   "ER27-577-000",
+   "ER27-578-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "NATIONAL ASSOCIATION OF MANUFACTURERS",
+  "description": "Motion to Intervene and Comments of the National Association of Manufacturers on PJM Interconnection, L.L.C.'s Large Load Integration Filings under ER27-520 et al.",
+  "title": "Motion to Intervene and Comments of the National Association of Manufacturers on PJM Interconnection, L.L.C.'s Large Load Integration Filings",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5195",
+  "files": [
+   {
+    "label": "Comments of the National Association of Manufacturers in the Large Load Proceedings.pdf",
+    "bytes": 688390,
+    "sha256": "453b4bb43ba074f6e4e60375f07ecb5064fac4b3b79527be29ce7b7e600b00cb",
+    "text": "sources/filings/text/20261207-5195_001.txt",
+    "pages": 44
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5196",
+  "dockets": [
+   "ER27-522-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Aiontracks, Inc",
+  "description": "Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing under ER27-522.",
+  "title": "Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5196",
+  "files": [
+   {
+    "label": "Exhibit A.pdf",
+    "bytes": 989763,
+    "sha256": "2beb7dd1bb30843e15baad9bfec5055a8659d163245ac92a4b8faa33785a51d5",
+    "text": "sources/filings/text/20261207-5196_002.txt",
+    "pages": 16
+   },
+   {
+    "label": "AIONTRACKS_Comments_ER27-522_FINAL.pdf",
+    "skipped": "failed"
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5201",
+  "dockets": [
+   "ER27-520-000",
+   "ER27-522-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Edison Electric Institute",
+  "description": "Motion to Intervene and Comments of Edison Electric Institute on PECO Energy Company et al.’s 11/16/2026 filings under ER27-520, et al.",
+  "title": "Motion to Intervene and Comments of Edison Electric Institute on PECO Energy Company et al.’s 11/16/2026 filings",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5201",
+  "files": [
+   {
+    "label": "FINAL_Large_Load_Letter_and_Mot__to_Intervene_120726_Various_Final.pdf",
+    "bytes": 168485,
+    "sha256": "274d8ca0366d65401b3594ac80c4cc5c8dd775055f0549425dc40748fa013ed3",
+    "text": "sources/filings/text/20261207-5201_001.txt",
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5204",
+  "dockets": [
+   "ER27-499-000",
+   "ER27-500-000",
+   "ER27-501-000",
+   "ER27-508-000",
+   "ER27-512-000",
+   "ER27-513-000",
+   "ER27-515-000",
+   "ER27-517-000",
+   "ER27-520-000",
+   "ER27-521-000",
+   "ER27-522-000",
+   "ER27-523-000",
+   "ER27-528-000",
+   "ER27-529-000",
+   "ER27-530-000",
+   "ER27-532-000",
+   "ER27-533-000",
+   "ER27-534-000",
+   "ER27-535-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Edison Electric Institute",
+  "description": "Motion to Intervene and Comments of Edison Electric Institute on the Large Load Interconnection filings under ER27-499 et al.",
+  "title": "Motion to Intervene and Comments of Edison Electric Institute on the Large Load Interconnection filings",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5204",
+  "files": [
+   {
+    "label": "FINAL_Large_Load_Letter_and_Mot__to_Intervene_120726_Various_Final.pdf",
+    "bytes": 168485,
+    "sha256": "274d8ca0366d65401b3594ac80c4cc5c8dd775055f0549425dc40748fa013ed3",
+    "text": "sources/filings/text/20261207-5204_001.txt",
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5208",
+  "dockets": [
+   "ER27-518-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "New York Independent System Operator, Inc.",
+  "description": "Motion to Intervene and Limited Protest of New York Independent System Operator, Inc. re LS Power Grid New York Corporation I's 11/16/2026 filing under ER27-518.",
+  "title": "Motion to Intervene and Limited Protest of New York Independent System Operator, Inc. re LS Power Grid New York Corporation I's 11/16/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5208",
+  "files": [
+   {
+    "label": "20261207_NYISOMtnPrtst_LSPwrLL_ER27-518.pdf",
+    "bytes": 271294,
+    "sha256": "8c34a2a3e4bb1994c6d6baf03a1ced251331cc459c9ec896ce27dfc1382fdadb",
+    "text": "sources/filings/text/20261207-5208_001.txt",
+    "pages": 18
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5215",
+  "dockets": [
+   "ER27-527-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Walmart Inc.",
+  "description": "Comments and Limited Protest of Walmart Inc. in response to the 11/16/2026 filing by Midcontinent Independent System Operator, Inc. under ER27-527.",
+  "title": "Comments and Limited Protest of Walmart Inc. in response to the 11/16/2026 filing by Midcontinent Independent System Operator, Inc",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5215",
+  "files": [
+   {
+    "label": "FERC comment to MISO EL27-527-000.pdf",
+    "bytes": 132889,
+    "sha256": "5f61cd006704ebed9a46ecb1f43b7155e5c4b8a9915d077c0c7c8e856d44080a",
+    "text": "sources/filings/text/20261207-5215_001.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5230",
+  "dockets": [
+   "ER27-499-000",
+   "ER27-500-000",
+   "ER27-501-000",
+   "ER27-508-000",
+   "ER27-512-000",
+   "ER27-513-000",
+   "ER27-515-000",
+   "ER27-517-000",
+   "ER27-520-000",
+   "ER27-521-000",
+   "ER27-522-000",
+   "ER27-523-000",
+   "ER27-528-000",
+   "ER27-529-000",
+   "ER27-530-000",
+   "ER27-532-000",
+   "ER27-533-000",
+   "ER27-534-000",
+   "ER27-535-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Edison Electric Institute",
+  "description": "Motion to Intervene and Comments of Edison Electric Institute on the New York Independent System Operator, Inc.’s 11/16/2026 filings under ER27-517, et al.",
+  "title": "Motion to Intervene and Comments of Edison Electric Institute on the New York Independent System Operator, Inc.’s 11/16/2026 filings",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5230",
+  "files": [
+   {
+    "label": "FINAL_Large_Load_Letter_and_Mot__to_Intervene_120726_Various_Final.pdf",
+    "bytes": 168485,
+    "sha256": "274d8ca0366d65401b3594ac80c4cc5c8dd775055f0549425dc40748fa013ed3",
+    "text": "sources/filings/text/20261207-5230_001.txt",
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5236",
+  "dockets": [
+   "ER27-522-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "ON Energy Storage, Inc.",
+  "description": "Motion to Intervene and Comments of ON Energy Storage, Inc. in support of the proposal of PJM Interconnection, L.L.C. to establish voltage et al. under ER27-522.",
+  "title": "Motion to Intervene and Comments of ON Energy Storage, Inc. in support of the proposal of PJM Interconnection, L.L.C. to establish voltage et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5236",
+  "files": [
+   {
+    "label": "ON energy Motion to Intervene and Comments - ER27-522-000_12072026.pdf",
+    "bytes": 252783,
+    "sha256": "86ee5858e93e3c13ce0b9e1e20079c724eae1da1635f81e48ee06ec65273236d",
+    "text": "sources/filings/text/20261207-5236_001.txt",
+    "pages": 21
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5245",
+  "dockets": [
+   "ER27-527-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Bloom Energy Corporation",
+  "description": "Limited Protest of Bloom Energy Corporation in response to Midcontinent Independent System Operator, Inc.’s 11/16/2026 filing under ER27-527.",
+  "title": "Limited Protest of Bloom Energy Corporation in response to Midcontinent Independent System Operator, Inc.’s 11/16/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5245",
+  "files": [
+   {
+    "label": "ER27-527 Bloom-MISO_Limited_Protest.pdf",
+    "bytes": 159230,
+    "sha256": "5c0c788aff94ce7cc98ecfbbe52a2db32154271007d8eaa342ba580cdbbe45d5",
+    "text": "sources/filings/text/20261207-5245_001.txt",
+    "pages": 6
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5253",
+  "dockets": [
+   "ER27-518-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Central Hudson Gas & Electric CorporationConsolidated Edison Company of New York, Inc.Niagara Mohawk Power Corporation d/b/a National Grid ,New York Power Authority ,New York State Electric & Gas Corporation ,Orange and Rockland Utilities, Inc. ,Long Island Power Authority ,Rochester Gas and Electric Corporation ,",
+  "description": "Conditional Protest of Central Hudson Gas & Electric Corporation, et al. to LS Power Grid New York Corporation I's 11/16/2026 filing under ER27-518.",
+  "title": "Conditional Protest of Central Hudson Gas & Electric Corporation, et al. to LS Power Grid New York Corporation I's 11/16/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5253",
+  "files": [
+   {
+    "label": "FINAL_NYTOs Protest in ER27-518.pdf",
+    "bytes": 250542,
+    "sha256": "03e9e244a7aea47d329e8038e961ff0633bf5604aa2ff45a57ea64311b20af13",
+    "text": "sources/filings/text/20261207-5253_001.txt",
+    "pages": 20
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5256",
+  "dockets": [
+   "ER27-518-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "New York State Public Service Commission",
+  "description": "Notice of Intervention and Protest of New York State Public Service Commission re LS Power Grid New York Corporation I’s 11/16/2026 filing under ER27-518.",
+  "title": "Notice of Intervention and Protest of New York State Public Service Commission re LS Power Grid New York Corporation I’s 11/16/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5256",
+  "files": [
+   {
+    "label": "ER27-518 Notice of Intervention and Protest of NYSPSC - Cover Letter.pdf",
+    "bytes": 234449,
+    "sha256": "d4e4af14e60a6f2ac8ec69f773d43272581a31a8bac0f6b1d2a0ab9452c8c74f",
+    "text": "sources/filings/text/20261207-5256_001.txt",
+    "pages": 1
+   },
+   {
+    "label": "ER27-518 Notice of Intervention and Protest of NYSPSC.pdf",
+    "bytes": 193136,
+    "sha256": "093a83c479a09e5856e2cbc3ce813f80aac4a0c034bcc62eafe73fde1756a458",
+    "text": "sources/filings/text/20261207-5256_002.txt",
+    "pages": 6
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5258",
+  "dockets": [
+   "ER27-522-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Microsoft Corporation",
+  "description": "Motion to Intervene, Comments, and Protest of Microsoft Corporation in response to PJM Interconnection, L.L.C.’s 11/16/2026 filing under ER27-522.",
+  "title": "Motion to Intervene, Comments, and Protest of Microsoft Corporation in response to PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5258",
+  "files": [
+   {
+    "label": "Microsoft Comments and Limited Protest (ER27-522).pdf",
+    "bytes": 546505,
+    "sha256": "c49bbbff4ffe92785217a8b50fbc948dd2baca764296e5c71a0c5ac7c035b52d",
+    "text": "sources/filings/text/20261207-5258_001.txt",
+    "pages": 48
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5262",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "American Public Power AssociationLarge Public Power CouncilTransmission Access Policy Study Group ,",
+  "description": "Limited Answer of American Public Power Association, Large Public Power Council, and Transmission Access Policy Study Group in support of the North American Electric Reliability Corporation’s Petition filed on 10/21/2026 under RR27-1.",
+  "title": "Limited Answer of American Public Power Association, Large Public Power Council, and Transmission Access Policy Study Group in support of the North American…",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5262",
+  "files": [
+   {
+    "label": "20261207 - RR27-1 - APPA-LPPC-TAPS Answer on Computational Load Registration.pdf",
+    "bytes": 190370,
+    "sha256": "3f68ede7eb1c6ed1248418be1939f1e1a6d8b988aac46088782bd09bf33fdf23",
+    "text": "sources/filings/text/20261207-5262_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5273",
+  "dockets": [
+   "ER27-522-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Data Center Coalition",
+  "description": "Motion to Intervene and Protest of the Data Center Coalition of PJM Interconnection, L.L.C.’s proposed operational requirements for Large Computational Loads under ER27-522.",
+  "title": "Motion to Intervene and Protest of the Data Center Coalition of PJM Interconnection, L.L.C.’s proposed operational requirements for Large Computational Loads",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5273",
+  "files": [
+   {
+    "label": "DCC MTI and Protest - PJM Operational Requirements.pdf",
+    "bytes": 430166,
+    "sha256": "061f6264d914e2b9a4ba4c174870f05c3c2d18229816144d55d75c492e518234",
+    "text": "sources/filings/text/20261207-5273_001.txt",
+    "pages": 37
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5281",
+  "dockets": [
+   "ER27-522-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Ohio Blockchain Council, Inc.",
+  "description": "Comments of Ohio Blockchain Council, Inc. on PJM Interconnection, L.L.C.’s 11/16/2026 filing under ER27-522.",
+  "title": "Comments of Ohio Blockchain Council, Inc. on PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5281",
+  "files": [
+   {
+    "label": "Ohio Blockchain Council Comments_ER27-522.pdf",
+    "bytes": 189166,
+    "sha256": "30a004daf3adcf0445982e5285ac229ad9a154c6013f287ee42ee825c926aee4",
+    "text": "sources/filings/text/20261207-5281_001.txt",
+    "pages": 9
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5286",
+  "dockets": [
+   "ER27-528-000",
+   "ER27-534-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Pacific Gas & Electric Company",
+  "description": "Comments of Pacific Gas and Electric Company on the large load proposals filed by LS Power Grid California, LLC, et al. under ER27-528, et al.",
+  "title": "Comments of Pacific Gas and Electric Company on the large load proposals filed by LS Power Grid California, LLC, et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5286",
+  "files": [
+   {
+    "label": "ER27-528 et al._PGE Comments on LS Power DesertLink Filings_12-7-26.pdf",
+    "bytes": 227821,
+    "sha256": "4d52cc30772eada575ccfa155e19877cdd3c9161242700423f05696a643ed979",
+    "text": "sources/filings/text/20261207-5286_001.txt",
+    "pages": 11
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5288",
+  "dockets": [
+   "ER27-522-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Constellation Energy Generation, LLC",
+  "description": "Limited Protest and Comments of Constellation Energy Generation, LLC in response to PJM Interconnection, L.L.C.’s 11/16/2026 filing under ER27-522.",
+  "title": "Limited Protest and Comments of Constellation Energy Generation, LLC in response to PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5288",
+  "files": [
+   {
+    "label": "Docket No. ER27-522_Constellation Limited Protest and Comments.pdf",
+    "bytes": 181770,
+    "sha256": "8cf30fd21de076be63536394f758842ec4e7bab485fcf0ef8ef84c66076da038",
+    "text": "sources/filings/text/20261207-5288_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5291",
+  "dockets": [
+   "ER27-528-000",
+   "ER27-534-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Southern California Edison Company",
+  "description": "Comments of Southern California Edison Company in response to the filings by LS Power Grid California, LLC et al. under ER27-528, et al.",
+  "title": "Comments of Southern California Edison Company in response to the filings by LS Power Grid California, LLC et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5291",
+  "files": [
+   {
+    "label": "FERC LL OSC SCE Comments- LSP and DesertLink.pdf",
+    "bytes": 202814,
+    "sha256": "ff8b12531d939448d8e6a2736b60ceef8053382aba158470bfe9d90e1abd932a",
+    "text": "sources/filings/text/20261207-5291_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261208-3037",
+  "dockets": [
+   "RD27-3-000",
+   "RR27-1-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Notice of Staff Attendance at North American Electric Reliability Corporation Virtual Technical Conference re North American Electric Reliability Corporation under RR27-1 et al.",
+  "title": "Notice of Staff Attendance at North American Electric Reliability Corporation Virtual Technical Conference re North American Electric Reliability Corporation",
+  "kind": "notice",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-3037",
+  "files": [
+   {
+    "label": "RR27-1-000.docx",
+    "bytes": 47371,
+    "sha256": "f7540eb80e957c7763106a128c497cd8b7d8dd32defc92c4d4ca73e9f17ba884",
+    "text": "sources/filings/text/20261208-3037_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5005",
+  "dockets": [
+   "ER27-520-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "Monitoring Analytics, LLC",
+  "description": "Comments of the Independent Market Monitor for PJM on the 11/16/2026 filing filed by PJM Interconnection, L.L.C. o/b/o Exelon Corporation, et al. under ER27-520.",
+  "title": "Comments of the Independent Market Monitor for PJM on the 11/16/2026 filing filed by PJM Interconnection, L.L.C. o/b/o Exelon Corporation, et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5005",
+  "files": [
+   {
+    "label": "2026-12-07 IMM Comments (ER27-520)-AS FILED.pdf",
+    "bytes": 186032,
+    "sha256": "077365a27432e5e1a9c1e406c5bb0d0e4cd430f46d0eae886093ea782aec3734",
+    "text": "sources/filings/text/20261208-5005_001.txt",
+    "pages": 11
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5007",
+  "dockets": [
+   "EL26-67-000",
+   "EL26-68-000",
+   "EL26-69-000",
+   "EL26-70-000",
+   "EL26-71-000",
+   "EL26-72-000",
+   "ER27-484-000",
+   "ER27-517-000",
+   "ER27-526-000",
+   "ER27-531-000",
+   "ER27-532-000",
+   "ER27-559-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "WATT CoalitionAMP Coalition",
+  "description": "Motion to Intervene and Comments of WATT Coalition, et al. on the responses to FERC's 08/18/2026 Orders to Show Cause under EL26-70 et al.",
+  "title": "Motion to Intervene and Comments of WATT Coalition, et al. on the responses to FERC's 08/18/2026 Orders to Show Cause",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5007",
+  "files": [
+   {
+    "label": "WATT-AMP Show Cause Order FILED.pdf",
+    "bytes": 14824250,
+    "sha256": "3fe8a2db90239ba50943b28373edfe857000da71de6d82543e78445f529b9ebf",
+    "text": "sources/filings/text/20261208-5007_001.txt",
+    "pages": 100
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5026",
+  "dockets": [
+   "RD27-3-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "Individual No Affiliation",
+  "description": "Technical Comments of Seyed Mahmoud Sajjadi Mohammadabadi, Ph.D., on the computational load model validation, operational flexibility evidence, and disturbance data provenance under RD27-3.",
+  "title": "Technical Comments of Seyed Mahmoud Sajjadi Mohammadabadi, Ph.D., on the computational load model validation, operational flexibility evidence, and…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5026",
+  "files": [
+   {
+    "label": "Sajjadi_Mahmoud_FERC_RD27-3-000_Comment.pdf",
+    "bytes": 80617,
+    "sha256": "6b9a4aac822aa0b402ca4fc6133f7b7c69f487e3e9f1e5b5537a58785603f633",
+    "text": "sources/filings/text/20261208-5026_001.txt",
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5029",
+  "dockets": [
+   "ER27-526-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "Walmart Inc.",
+  "description": "Comments of Walmart Inc. on the 11/16/2026 filings by the Midcontinent System Operator, Inc. et al. under ER27-526.",
+  "title": "Comments of Walmart Inc. on the 11/16/2026 filings by the Midcontinent System Operator, Inc. et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5029",
+  "files": [
+   {
+    "label": "FERC comment to MISO EL27-526_Walmart.pdf",
+    "bytes": 143879,
+    "sha256": "919e5d637923522f57afc36a9315bbad34f31257cbd7f5155ee4e73c4cc396be",
+    "text": "sources/filings/text/20261208-5029_001.txt",
+    "pages": 6
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5030",
+  "dockets": [
+   "ER27-529-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Kerri R. Paul on New York Independent System Operator, Inc.’s proposed integration of large loads, ratepayer protections, allocation of infrastructure costs, and financial accountability under ER27-529.",
+  "title": "Comments of Kerri R. Paul on New York Independent System Operator, Inc.’s proposed integration of large loads, ratepayer protections, allocation of…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5030",
+  "files": [
+   {
+    "label": "Dear_NYS_FERC_Cover_Letter_ER27-529.pdf",
+    "bytes": 1266683,
+    "sha256": "c3589c2ac934de7970434816a8aef84f616b5bee67c8fa5565838a80a3064928",
+    "text": "sources/filings/text/20261208-5030_001.txt",
+    "pages": 1
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5049",
+  "dockets": [
+   "ER27-559-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "North American Electric Reliability CorporationMidwest Reliability OrganizationNortheast Power Coordinating Council, Inc. ,ReliabilityFirst Corporation ,SERC Reliability Corporation ,Texas Reliability Entity, Inc. ,Western Electricity Coordinating Council ,",
+  "description": "Motion to Intervene and Comments of North American Electric Reliability Corporation et al. on Regional Transmission Organization et al. Large Load Tariff Filings under ER27-559.",
+  "title": "Motion to Intervene and Comments of North American Electric Reliability Corporation et al. on Regional Transmission Organization et al. Large Load Tariff…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5049",
+  "files": [
+   {
+    "label": "SPP docket_ER27-559_Motion to Intervene and Comment Nov LL Tariff Filing.pdf",
+    "bytes": 211848,
+    "sha256": "005e1f674c130b7ffe684bb9449dd8525d40a5110b8544836acac3417228ac2a",
+    "text": "sources/filings/text/20261208-5049_001.txt",
+    "pages": 11
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5072",
+  "dockets": [
+   "ER27-559-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Cebron E O'Bier, Jr. on the proposed revisions to the Open Access Transmission Tariff filed by Southwest Power Pool, Inc. on 11/18/2026 under ER27-559.",
+  "title": "Comments of Cebron E O'Bier, Jr. on the proposed revisions to the Open Access Transmission Tariff filed by Southwest Power Pool, Inc. on 11/18/2026",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5072",
+  "files": [
+   {
+    "label": "ER27-559 Comment OBier.pdf",
+    "bytes": 17956,
+    "sha256": "1215f807fa8cb564c071bf7f1cc0919444358fc58e16fb0eeb597dcd6fbaad16",
+    "text": "sources/filings/text/20261208-5072_001.txt",
+    "pages": 1
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5078",
+  "dockets": [
+   "ER27-578-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Cebron E. O'Bier, Jr. re Southwest Power Pool, Inc.'s Price Adaptive Load Service under ER27-578.",
+  "title": "Comments of Cebron E. O'Bier, Jr. re Southwest Power Pool, Inc.'s Price Adaptive Load Service",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5078",
+  "files": [
+   {
+    "label": "ER27-578 Comment OBier.pdf",
+    "bytes": 15576,
+    "sha256": "efb40c4b121a3c2dde5bec530828bb96242739d7be8baa027c92b7e372726f12",
+    "text": "sources/filings/text/20261208-5078_001.txt",
+    "pages": 1
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5079",
+  "dockets": [
+   "ER27-577-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Cebron E. O'Bier, Jr. on Southwest Power Pool, Inc.'s proposed Load Safe Harbor Limit for delivery point costs under ER27-577.",
+  "title": "Comments of Cebron E. O'Bier, Jr. on Southwest Power Pool, Inc.'s proposed Load Safe Harbor Limit for delivery point costs",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5079",
+  "files": [
+   {
+    "label": "ER27-577 Comment OBier.pdf",
+    "bytes": 16893,
+    "sha256": "0a8fcc32face50fe26d8f72b19a40c630882fde4d080ed97e98af0609224eac6",
+    "text": "sources/filings/text/20261208-5079_001.txt",
+    "pages": 1
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5081",
+  "dockets": [
+   "ER27-25-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "EARTHJUSTICE",
+  "description": "Motion of Clean Energy Advocates and Community Organizations to Consolidate Proceedings and Establish Paper Hearing Procedures, or in the Alterative to Condition Acceptance et al. under ER27-25.",
+  "title": "Motion of Clean Energy Advocates and Community Organizations to Consolidate Proceedings and Establish Paper Hearing Procedures, or in the Alterative to…",
+  "kind": "motion",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5081",
+  "files": [
+   {
+    "label": "MISO OSC Consolidation Motion_25_3552_526.pdf",
+    "bytes": 207065,
+    "sha256": "91d0670b19eb273deb67e6b4de9e097b250e6ba37006f1a4ee2f15a555007a38",
+    "text": "sources/filings/text/20261208-5081_001.txt",
+    "pages": 12
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5085",
+  "dockets": [
+   "ER27-526-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "EARTHJUSTICE",
+  "description": "Motion of Clean Energy Advocates and Community Organizations to Consolidate Proceedings and Establish Paper Hearing Proceedings, or in the Alternative, to Condition Acceptance and Request for Shortened Answer Period, et al. under ER27-526.",
+  "title": "Motion of Clean Energy Advocates and Community Organizations to Consolidate Proceedings and Establish Paper Hearing Proceedings, or in the Alternative, to…",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5085",
+  "files": [
+   {
+    "label": "MISO OSC Consolidation Motion_25_3552_526.pdf",
+    "bytes": 207065,
+    "sha256": "91d0670b19eb273deb67e6b4de9e097b250e6ba37006f1a4ee2f15a555007a38",
+    "text": "sources/filings/text/20261208-5085_001.txt",
+    "pages": 12
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5093",
+  "dockets": [
+   "EL26-72-000",
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "Sierra Club",
+  "description": "Comments of Sierra Club o/b/o 93 members in response to FERC's 06/18/2026 order to show cause under EL26-72 et al.",
+  "title": "Comments of Sierra Club o/b/o 93 members in response to FERC's 06/18/2026 order to show cause",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5093",
+  "files": [
+   {
+    "label": "ISONE Sierra Club Member and Supporter Letters.pdf",
+    "bytes": 4194850,
+    "sha256": "4a1a5e5d87f6a743ce3cedffbef736b8897c6b8c2de1c9737b10a3e6c785ea4a",
+    "text": "sources/filings/text/20261208-5093_001.txt",
+    "pages": 96
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5148",
+  "dockets": [
+   "ER27-499-000",
+   "ER27-500-000",
+   "ER27-501-000",
+   "ER27-508-000",
+   "ER27-512-000",
+   "ER27-513-000",
+   "ER27-515-000",
+   "ER27-521-000",
+   "ER27-523-000",
+   "ER27-528-000",
+   "ER27-530-000",
+   "ER27-532-000",
+   "ER27-533-000",
+   "ER27-534-000",
+   "ER27-535-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "California Department of Water Resources State Water Project",
+  "description": "The California Department of Water Resources State Water Project submits request to update the official service list under ER27-499, et. al.",
+  "title": "The California Department of Water Resources State Water Project submits request to update the official service list",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5148",
+  "files": [
+   {
+    "label": "DWR Request Update Service Lists OSC Dockets ER27-499 et al.pdf",
+    "bytes": 122112,
+    "sha256": "a57de46c8b3450caf02e5843e4fd9be6305aa39734ec4683e27d908e40dc18fa",
+    "text": "sources/filings/text/20261208-5148_001.txt",
+    "pages": 1
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5261",
+  "dockets": [
+   "ER27-522-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "Monitoring Analytics, LLC",
+  "description": "Comments of the Independent Market Monitor for PJM in response to PJM Interconnection, L.L.C.’s 11/16/2026 filing under ER27-522.",
+  "title": "Comments of the Independent Market Monitor for PJM in response to PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5261",
+  "files": [
+   {
+    "label": "IMM_Comments_Docket_No_ER27-522_20261208.pdf",
+    "bytes": 161455,
+    "sha256": "8bb5b7d3ea0581c04275d168a22a759607e6a8f45b6e76d330092aa9f11bbe1b",
+    "text": "sources/filings/text/20261208-5261_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261208-5272",
+  "dockets": [
+   "EL26-71-000",
+   "ER27-508-000",
+   "ER27-513-000",
+   "ER27-521-000",
+   "ER27-532-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "CTC Global Corporation",
+  "description": "Motion to Intervene, Comments, and Protest of CTC Global Corporation re California Independent System Operator Corporation's et al. 11/16/2026 et al. filings under EL26-71 et al.",
+  "title": "Motion to Intervene, Comments, and Protest of CTC Global Corporation re California Independent System Operator Corporation's et al. 11/16/2026 et al. filings",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5272",
+  "files": [
+   {
+    "label": "CAISO CTC Show Cause 12-8.pdf",
+    "bytes": 208060,
+    "sha256": "abf27e141524e96404ff59be2616b2a28b5cf6060d367bb05eeb3123dfa89ac8",
+    "text": "sources/filings/text/20261208-5272_001.txt",
+    "pages": 25
+   }
+  ]
+ },
+ {
+  "accession": "20261209-5021",
+  "dockets": [
+   "ER27-522-000"
+  ],
+  "filed": "2026-12-09",
+  "filer": "Loudoun Data Center Watch",
+  "description": "Comments of Loudoun Data Center Watch on public reporting of major transfers to backup power and PJM Interconnection, L.L.C.’s 11/16/2026 filing under ER27-522.",
+  "title": "Comments of Loudoun Data Center Watch on public reporting of major transfers to backup power and PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261209-5021",
+  "files": [
+   {
+    "label": "LDCW_FERC_Comment_ER27-522-000.pdf",
+    "bytes": 28815,
+    "sha256": "db6cf72b6e5fee03a71a0ccb175273e008724e85825f44734bd90063b31907a0",
+    "text": "sources/filings/text/20261209-5021_001.txt",
+    "pages": 1
+   }
+  ]
+ },
+ {
+  "accession": "20261209-5106",
+  "dockets": [
+   "EL26-67-000",
+   "ER27-531-000"
+  ],
+  "filed": "2026-12-09",
+  "filer": "CTC Global Corporation",
+  "description": "Motion to Intervene, Protest, and Comments of CTC Global Corporation on PJM Interconnection, L.L.C.’s 11/16/2026 filing under ER27-531, et. al.",
+  "title": "Motion to Intervene, Protest, and Comments of CTC Global Corporation on PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261209-5106",
+  "files": [
+   {
+    "label": "PJM CTC Show Cause Response 12-9.pdf",
+    "bytes": 295613,
+    "sha256": "cc3016a682b053592c6a3f53877a56109bef239adb8cb320ae6f6f7a3e429dc8",
+    "text": "sources/filings/text/20261209-5106_001.txt",
+    "pages": 23
+   }
+  ]
+ },
+ {
+  "accession": "20261209-5110",
+  "dockets": [
+   "ER27-522-000"
+  ],
+  "filed": "2026-12-09",
+  "filer": "UNION OF CONCERNED SCIENTISTS",
+  "description": "Comments of the Union of Concerned Scientists in support of PJM Interconnection, L.L.C.’s 11/16/2026 filing under ER27-522.",
+  "title": "Comments of the Union of Concerned Scientists in support of PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261209-5110",
+  "files": [
+   {
+    "label": "ER27-522 UCS Comments .pdf",
+    "bytes": 134156,
+    "sha256": "711cad1bc7a8a543585d6036d9813c1709372d1acc2d24e1a6cf9adba556adc4",
+    "text": "sources/filings/text/20261209-5110_001.txt",
+    "pages": 4
+   }
+  ]
+ },
+ {
+  "accession": "20261209-5178",
+  "dockets": [
+   "EL26-108-000",
+   "ER26-3380-000",
+   "ER26-3515-000"
+  ],
+  "filed": "2026-12-09",
+  "filer": "Maryland Office of People's Counsel",
+  "description": "Maryland Office of People's Counsel submits request to update the official service list under EL24-81, et. al.",
+  "title": "Maryland Office of People's Counsel submits request to update the official service list",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261209-5178",
+  "files": [
+   {
+    "label": "2026.12.09 - OPC Notice of Substitution of Counsel and Update to Official Service List.pdf",
+    "bytes": 158921,
+    "sha256": "d8473b857c372a8f3ed74f332ef53f636f0c740c81360ee45922311030edc9e1",
+    "text": "sources/filings/text/20261209-5178_001.txt",
+    "pages": 4
+   }
+  ]
+ },
+ {
+  "accession": "20261209-5207",
+  "dockets": [
+   "ER27-559-000"
+  ],
+  "filed": "2026-12-09",
+  "filer": "American Petroleum Institute",
+  "description": "Comments of American Petroleum Institute in response to Southwest Power Pool, Inc.’s 11/18/2026 filing under ER27-559.",
+  "title": "Comments of American Petroleum Institute in response to Southwest Power Pool, Inc.’s 11/18/2026 filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261209-5207",
+  "files": [
+   {
+    "label": "API - FERC - SPP - ER27-559 - Final.pdf",
+    "bytes": 224227,
+    "sha256": "6bd39c353acb26807644dc69f1f440d7358f4a8b88fc2f1aff9ffca9bf53b709",
+    "text": "sources/filings/text/20261209-5207_001.txt",
+    "pages": 14
+   }
+  ]
+ },
+ {
+  "accession": "20261210-3007",
+  "dockets": [
+   "ER26-3515-001"
+  ],
+  "filed": "2026-12-10",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Notice of Denial of Rehearing by Operation of Law and Providing for Further Consideration re PJM Interconnection, L.L.C. under ER26-3515.",
+  "title": "Notice of Denial of Rehearing by Operation of Law and Providing for Further Consideration re PJM Interconnection, L.L.C",
+  "kind": "rehearing request",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-3007",
+  "files": [
+   {
+    "label": "ER26-3515-001.docx",
+    "bytes": 44522,
+    "sha256": "b9ed06d0975d6e51c3e176593efb20da79cdcd59f24afad7e785d43ca55ec19c",
+    "text": "sources/filings/text/20261210-3007_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261210-4000",
+  "dockets": [
+   "EL27-11-000",
+   "ER26-3380-000",
+   "ER26-3515-000",
+   "ER27-330-000"
+  ],
+  "filed": "2026-12-10",
+  "filer": "THE OHIO MANUFACTURERS’ ASSOCIATION",
+  "description": "Comments of The Ohio Manufacturers' Association re enormous financial stakes regarding uncertain and/or overstated forecasts of data center power growth, and infrastructure decisions etc. under ER26-3380 et al.",
+  "title": "Comments of The Ohio Manufacturers' Association re enormous financial stakes regarding uncertain and/or overstated forecasts of data center power growth,…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-4000",
+  "files": [
+   {
+    "label": "OMA Letter to FERC - 11.11.26 (002) (002).pdf",
+    "bytes": 311862,
+    "sha256": "a5f0bf112cccd3656a80ba74411fe0afb26aa02678abdd18222e60780cbbe8ce",
+    "text": "sources/filings/text/20261210-4000_001.txt",
+    "pages": 2
+   }
+  ]
+ },
+ {
+  "accession": "20261210-5035",
+  "dockets": [
+   "ER27-578-000"
+  ],
+  "filed": "2026-12-10",
+  "filer": "Type 3 Inc.",
+  "description": "Comments of Type 3 Inc. on Southwest Power Pool, Inc.’s 11/19/2026 tariff filing under ER27-578.",
+  "title": "Comments of Type 3 Inc. on Southwest Power Pool, Inc.’s 11/19/2026 tariff filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5035",
+  "files": [
+   {
+    "label": "Type3_Comments_ER27-578-000.pdf",
+    "bytes": 49883,
+    "sha256": "e1711df92048c547c0d54bff168556f79fc8035d66d8a3e642724d10bc6f850c",
+    "text": "sources/filings/text/20261210-5035_001.txt",
+    "pages": 4
+   }
+  ]
+ },
+ {
+  "accession": "20261210-5056",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-12-10",
+  "filer": "Kentucky Attorney General",
+  "description": "Motion for Leave to Answer and Answer of the Attorney General of the Commonwealth of Kentucky to the comments and protest of PJM Interconnection, L.L.C.'s 11/09/2026 filing under ER27-454.",
+  "title": "Motion for Leave to Answer and Answer of the Attorney General of the Commonwealth of Kentucky to the comments and protest of PJM Interconnection, L.L.C.'s…",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5056",
+  "files": [
+   {
+    "label": "KY AG Motion for Leave to Answer.pdf",
+    "bytes": 142897,
+    "sha256": "a28d193aed7bc74e2fd669e14d16889b5a941077699a56bd9d02dbb8fb1b1758",
+    "text": "sources/filings/text/20261210-5056_001.txt",
+    "pages": 4
+   }
+  ]
+ },
+ {
+  "accession": "20261210-5062",
+  "dockets": [
+   "AD26-7-000",
+   "EL26-108-000",
+   "EL26-67-000",
+   "EL26-70-000"
+  ],
+  "filed": "2026-12-10",
+  "filer": "Illinois Municipal Electric Agency",
+  "description": "Illinois Municipal Electric Agency submits request to update the service list under AD26-7 et al.",
+  "title": "Illinois Municipal Electric Agency submits request to update the service list",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5062",
+  "files": [
+   {
+    "label": "IMEA_Request to Update Service List_Withdrawal_12-9-26.pdf",
+    "bytes": 152620,
+    "sha256": "9ab68ef626c5cac7ec2cad9188911ed00b2f96b70a304da63142ca4dff211cdd",
+    "text": "sources/filings/text/20261210-5062_001.txt",
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261210-5239",
+  "dockets": [
+   "ER27-577-000"
+  ],
+  "filed": "2026-12-10",
+  "filer": "Crusoe Technologies LLC",
+  "description": "Comments of Crusoe Technologies LLC on Southwest Power Pool, Inc.'s 11/19/2026 proposed tariff revisions to establish load safe harbor limit for delivery point costs under ER27-577.",
+  "title": "Comments of Crusoe Technologies LLC on Southwest Power Pool, Inc.'s 11/19/2026 proposed tariff revisions to establish load safe harbor limit for delivery…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5239",
+  "files": [
+   {
+    "label": "Crusoe - ER27-577-000 Comments.pdf",
+    "bytes": 209704,
+    "sha256": "452879cd2093277cb5feff708b20016b8f094c99db429435e9a5a7fabf9857d4",
+    "text": "sources/filings/text/20261210-5239_001.txt",
+    "pages": 12
+   }
+  ]
+ },
+ {
+  "accession": "20261210-5240",
+  "dockets": [
+   "ER27-578-000"
+  ],
+  "filed": "2026-12-10",
+  "filer": "Crusoe Technologies LLC",
+  "description": "Comments of Crusoe Technologies LLC on Southwest Power Pool, Inc.'s 11/19/2026 proposed tariff revisions to add the price adaptive load service under ER27-578.",
+  "title": "Comments of Crusoe Technologies LLC on Southwest Power Pool, Inc.'s 11/19/2026 proposed tariff revisions to add the price adaptive load service",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5240",
+  "files": [
+   {
+    "label": "Crusoe - ER27-578-000 Comments.pdf",
+    "bytes": 202706,
+    "sha256": "1dbd7baec0a6df63814ff8106268245f7b0331f1feb0b6c13e013158b372c37c",
+    "text": "sources/filings/text/20261210-5240_001.txt",
+    "pages": 11
+   }
+  ]
+ },
+ {
+  "accession": "20261210-5244",
+  "dockets": [
+   "ER27-532-000"
+  ],
+  "filed": "2026-12-10",
+  "filer": "Type 3 Inc.",
+  "description": "Comments of Type 3 Inc. re California Independent System Operator Corporation's 11/16/2026 filing under ER27-532.",
+  "title": "Comments of Type 3 Inc. re California Independent System Operator Corporation's 11/16/2026 filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5244",
+  "files": [
+   {
+    "label": "Type3_Comments_ER27-532-000.pdf",
+    "bytes": 63538,
+    "sha256": "57d00489716a018eec91545b779caf09578cd0ed45f59d4aaf620e71e8e68e4a",
+    "text": "sources/filings/text/20261210-5244_001.txt",
+    "pages": 6
+   }
+  ]
+ },
+ {
+  "accession": "20261210-5267",
+  "dockets": [
+   "ER27-532-000"
+  ],
+  "filed": "2026-12-10",
+  "filer": "MODSSYS, LLC",
+  "description": "Comments of ModsSys, LLC regarding sustained demand reduction in large load interconnection and transmission planning re the 11/16/2026 Large Load Tariff Amendment filing under ER27-532.",
+  "title": "Comments of ModsSys, LLC regarding sustained demand reduction in large load interconnection and transmission planning re the 11/16/2026 Large Load Tariff…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5267",
+  "files": [
+   {
+    "label": "ModsSys_FERC_Cover_Letter_ER27-532-000.pdf",
+    "bytes": 27435,
+    "sha256": "757dddba55225946ce03a86d3665bdf53b828eff9df4103994122255a2d536cc",
+    "text": "sources/filings/text/20261210-5267_001.txt",
+    "pages": 1
+   },
+   {
+    "label": "ModsSys_FERC_Comment_ER27-532-000.pdf",
+    "bytes": 34601,
+    "sha256": "c825925f9211440df577825a78f62a2986e48a00d1b35cecf8144ce488b24b9f",
+    "text": "sources/filings/text/20261210-5267_002.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261210-5297",
+  "dockets": [
+   "EL26-108-000",
+   "ER26-3380-000"
+  ],
+  "filed": "2026-12-10",
+  "filer": "Maryland Office of People’s CounselNew Jersey Division of Rate CounselOffice of the People’s Counsel for the District of Columbia ,",
+  "description": "Petition for Review filed in the United States Court of Appeals for the District of Columbia Circuit of the Maryland Office of People's Counsel, et al. re Order issued 9/29/2026, under ER26-3380, et al. (Case No. 26-1352).",
+  "title": "Petition for Review filed in the United States Court of Appeals for the District of Columbia Circuit of the Maryland Office of People's Counsel, et al. re…",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5297",
+  "files": [
+   {
+    "label": "ER26-3380 EL26-108 JCA DC Cir. Petition FERC Transmittal Ltr.pdf",
+    "bytes": 124566,
+    "sha256": "bf94299ba64dba6a4740274d762f558638bc426374dec620622d8364c1b27143",
+    "text": "sources/filings/text/20261210-5297_001.txt",
+    "pages": 2
+   },
+   {
+    "label": "Stamped Copy of Consumer Advocates DC Circuit Petition for Review.pdf",
+    "bytes": 3555314,
+    "sha256": "a7ae43d3468135dfa42abe4ea591ae3408390029bdd90d2083d076c868957ba8",
+    "text": "sources/filings/text/20261210-5297_002.txt",
+    "pages": 123
+   }
+  ]
  }
 ]

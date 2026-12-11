@@ -1,0 +1,2014 @@
+--- PAGE 1 ---
+Protest of Public Interest 
+Organizations  
+ 
+Re: Revisions to ISO New England Inc. Transmission, Markets and 
+Services Tariff Related to the Integration of Large Loads to the 
+Transmission System 
+ 
+ 
+Docket Nos. ER27-484-000, EL26-72
+--- PAGE 2 ---
+Contents 
+ 
+PROTEST OF PUBLIC INTEREST ORGANIZATIONS ............................................................. 1 
+I. 
+BACKGROUND .................................................................................................................... 3 
+A. The Potential Challenges of Load Growth in New England ............................................... 3 
+B. 
+ISO New England Proposal ................................................................................................ 5 
+C. 
+New England Transmission Owners Proposal .................................................................... 7 
+II. 
+ARGUMENT .......................................................................................................................... 9 
+A. ISO New England’s Proposed Protections Against Market Cost Shifts are Necessary to 
+Remedy Unjust and Unreasonable Rates. ................................................................................. 10 
+1. 
+The Commission Should Find that ISO New England’s Proposed Bring Your Own 
+New Capacity Requirement is Just and Reasonable and Remedies Cost Shift Concerns in 
+the Capacity Market. ............................................................................................................. 10 
+2. 
+The Commission Should Find that ISO New England’s Proposed Price-Based Dispatch 
+Mechanism for Non-Firm Large Loads is Just and Reasonable and Remedies Cost Shift 
+Concerns in the Energy Market. ........................................................................................... 13 
+B. 
+ISO New England and New England Transmission Owners’ Proposed Definition of Large 
+Loads Would Render Rates Unjust and Unreasonable. ............................................................ 18 
+3. 
+The Commission Should Instruct the ISO to Directly Define Computational Large 
+Loads. .................................................................................................................................... 18 
+4. 
+The Proposed 50 MW Threshold Allows Impermissible Cost Shifts; The Commission 
+Should Require Application of Protections to Data Centers Over 20 MW. .......................... 22 
+C. 
+New England Transmission Owners’ Proposed Cost Recovery Mechanism Would Render 
+Rates Unjust and Unreasonable by Failing to Hold Large Loads Responsible for All of Their 
+Incremental Transmission Costs. .............................................................................................. 25 
+1. 
+New England Transmission Owners’ Proposal Allows Significant Cost Shifts. .......... 26 
+2. 
+The Commission Should Preserve New England Transmission Owners’ Inclusion of 
+Large Loads on the Cost Recovery Agreement. ................................................................... 34 
+III. 
+CONCLUSION ................................................................................................................. 36
+--- PAGE 3 ---
+1 
+ 
+UNITED STATES OF AMERICA 
+BEFORE THE   
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+ISO New England, 
+ 
+ 
+ 
+) 
+Inc. 
+ 
+ 
+ 
+ 
+ 
+) 
+ 
+ 
+Docket No. ER27-484 
+ 
+ 
+ 
+ 
+ 
+ 
+) 
+ 
+ 
+ 
+        EL26-72 
+ 
+PROTEST OF PUBLIC INTEREST ORGANIZATIONS 
+Pursuant to Rule 211 of the Federal Energy Regulatory Commission’s (“FERC” or 
+“Commission”) Rules of Practice and Procedure,1 Conservation Law Foundation, Environmental 
+Defense Fund, Environmental League of Massachusetts, Natural Resources Defense Council, 
+Sierra Club, and Sustainable FERC Project, together Public Interest Organizations (“PIOs”), 
+submit this protest to the proposed tariff revisions that ISO New England, Inc. and New England 
+Transmission Owners2 filed with the Commission on Nov. 13, 2026,3 comprising each party’s 
+response to the Commission’s Order to Show Cause.4  
+The scale of projected costs to provide FERC-jurisdictional service to large loads, like 
+data centers, far exceeds the costs to accommodate average, incremental load growth from other 
+ratepayers.5 Amidst a nationwide affordability crisis and unprecedented-but-unstable forecasted 
+ 
+1 18 C.F.R. § 385.211.   
+2 The participating list of New England Transmission Owners includes: Central Maine Power Company 
+(“CMP”); Connecticut Transmission Municipal Electric Energy Cooperative (“CTMEEC”);Eversource 
+Energy Service Company (“Eversource”) on behalf of The Connecticut Light and Power Company, 
+Public Service Company of New Hampshire and NSTAR Electric Company; Fitchburg Gas and Electric 
+Light Company (“Fitchburg”); Green Mountain Power Corporation (“GMP”); The Narragansett Electric 
+Company d/b/a Rhode Island Energy (“RIE”); New England Power Company d/b/a National Grid 
+(“National Grid”); New Hampshire Transmission, LLC (“NHT”); The United Illuminating Company 
+(“UI”); Unitil Energy Systems, Inc. (“Unitil”); Vermont Electric Cooperative, Inc. (“VEC”);Vermont 
+Transco LLC (“VTransco”); and Versant Power (“Versant”). 
+3 Revisions to ISO New England Inc. Transmission, Markets and Services Tariff Related to the Integration 
+of Large Loads to the Transmission System, Docket No. ER27-484 (Nov. 13, 2026) (“Joint New England 
+Transmittal”). 
+4 195 FERC ¶ 61,215 (June 18, 2026) (“ISO-NE Show Cause Order”). 
+5 Id. at P 6.
+--- PAGE 4 ---
+2 
+ 
+load growth driven by data centers, just and reasonable electricity rates must ensure that the costs 
+associated with load growth caused by one industry are not foisted upon residential ratepayers 
+and other consumers. The joint proposal takes several important steps toward preventing such an 
+unjust and unreasonable outcome, including (a) directly including large loads on the Cost 
+Recovery Agreement, (b) requiring that large loads seeking firm transmission service bring their 
+own new capacity in order to prevent cost shifts in the capacity market, and (c) implementing 
+procedures to redispatch large loads taking flexible service under certain high price conditions in 
+order to prevent cost shifts in the energy market. However, ISO New England and Transmission 
+Owners’ proposed definition of a large load fails to be appropriately tailored to include all the 
+computational large load facilities that FERC should regulate to prevent significant cost shifts to 
+residential and other existing ratepayers. Similarly, New England Transmission Owners’ proposal 
+to allow large loads to credit their transmission service payments against their upgrade costs 
+directly permits significant cost shifts to existing load.  
+Public Interest Organizations note two particularly unique circumstances related to the 
+Commission’s consideration of the joint filing. First, though the proposed Tariff revisions were 
+filed before the Commission prior to the enactment of the Bipartisan American Affordability and 
+Jobs Act (“BAAJA”), the now-enacted BAAJA revises the Federal Power Act in several ways 
+that directly pertain to the subject of this proceeding. Second, the Commission has held its 
+section 206 proceeding also on the subject of this proceeding in abeyance.  In light of these 
+circumstances, we urge the Commission to proceed under its section 206 authority to implement 
+those portions of the Joint New England Transmittal that are just and reasonable, while 
+establishing a replacement rate encompassing computational loads over 20 MW and requiring
+--- PAGE 5 ---
+3 
+ 
+large loads to pay for both their network upgrades and transmission service as section 2107 of 
+BAAJA requires.  
+I. 
+BACKGROUND 
+A. The Potential Challenges of Load Growth in New England 
+While New England is often cited for having fewer hyperscale AI data centers compared 
+to other regions, this does not obviate the need for consumer guardrails. As a baseline, the Data 
+Center Coalition estimates that there are around 100 data centers already in New England.6 
+While most existing data centers in New England have been used for less energy-intense cloud 
+service purposes, there are increasingly proposals for data centers with denser computational 
+loads, including a proposed 274 MW facility in Westfield, Massachusetts and a proposed 350 
+MW facility in Bow, New Hampshire.7 Moreover, New England’s small overall footprint makes 
+comparisons to other, larger regions less useful. As Eversource Energy noted in June 2025, the 
+(unvetted) requests for data center connections they received “exceeds the peak load of Maine 
+and New Hampshire combined.”8 And while the early data center boom was dominated by 
+extremely large data centers useful for AI training, the future data center buildout may shift 
+towards smaller data centers closer to load that support AI inference, which facilitates end-use of 
+AI services.9 This shift could bring more large load growth to New England, as experts have 
+ 
+6 “Why New England doesn’t have large AI data centers, and what the region is doing to prepare for 
+them,” Miriam Wasser, WBUR (Oct. 26, 2026), https://www.wbur.org/news/2026/10/22/new-england-ai-
+data-centers-explainer. 
+7 Id. 
+8 “Limited Demand for Large-Scale Data Centers in New England,” Jon Lansom, RTO Insider (June 9, 
+2025), https://www.rtoinsider.com/107523-limited-demand-large-scale-data-centers-new-england/. 
+9 See Data Centre Trends Report 2026, Accenture at 11 (projecting that North America’s “edge” 
+computing market for inference services will grow 32% annually, and reach $2.2 billion by 2030), 
+https://www.accenture.com/content/dam/accenture/final/accenture-com/document-4/Data-Centre-Trends-
+2026-Soben-Part-of-Accenture.pdf#zoom=40.9 See Data Centre Trends Report 2026, Accenture at 11 
+(projecting that North America’s “edge” computing market for inference services will grow 32% annually,
+--- PAGE 6 ---
+4 
+ 
+generally agreed that these more moderate-sized large loads are more attractive in the region.10 
+The Commission further notes that data center saturation in other areas may also contribute to 
+driving data center development to New England.11 As evidenced by discussion at ISO New 
+England’s Consumer Liaison Group, this potential increase looms even as the smaller data 
+centers currently operational in New England, like the 30-MW data center in Lowell, are already 
+concerning ratepayers.12 
+As the Commission found in the Show Cause Order, ISO New England and the New 
+England Transmission Owners do not yet have the procedures in place to accommodate 
+computational load growth without also causing unjust and unreasonable cost shifts to 
+consumers.13 More specifically, the Commission directed ISO New England and the New 
+England Transmission Owners to either justify their existing tariff14 or explain the tariff changes 
+that would remedy the Commission’s concerns (preferably by submitting proposed Tariff 
+revisions under their respective Federal Power Act Section 205 filing rights).15 The Commission 
+then granted ISO New England and the New England Transmission Owners’ request for a 90-day 
+abeyance pending submittal of a section 205 filing to address the Commission’s preliminary 
+findings raised in the Show Cause Order.16 Now, ISO New England and New England 
+ 
+and reach $2.2 billion by 2030), https://www.accenture.com/content/dam/accenture/final/accenture-
+com/document-4/Data-Centre-Trends-2026-Soben-Part-of-Accenture.pdf#zoom=40. 
+10 See, e.g., “Limited Demand for Large-Scale Data Centers in New England,” Jon Lansom, RTO Insider 
+(June 9, 2025), https://www.rtoinsider.com/107523-limited-demand-large-scale-data-centers-new-
+england/. 
+11 New England Show Cause Order at P 8 (citing NESCOE, Data Centers and the Power System: A 
+Primer, at 4 (2024), https://nescoe.com/resource-center/data-centers-primer/). 
+12 “ISO-NE Consumer Liaison Group Talks Data Center Impacts,” Jon Lamson, RTO Insider (June 7, 
+2026), https://www.rtoinsider.com/133689-iso-ne-consumer-liaison-group-talks-data-center-impacts/.  
+13 New England Show Cause Order at PP 2-3. 
+14 Id. at P 32. 
+15 Id. at P 35. 
+16 ISO New Eng. Inc., 196 FERC ¶ 61,132 (2026).
+--- PAGE 7 ---
+5 
+ 
+Transmission Owners state that the Joint New England Transmittal constitutes their full proposed 
+remedy and ask that the Commission “terminate the proceeding related to the Show Cause Order 
+in full” if they approve the section 205 filing.17 
+B.  ISO New England Proposal 
+Pursuant to the Commission’s guidance on defining large loads,18 ISO New England, in 
+tandem with the New England Transmission Owners, proposes to define large loads as 
+commercial or industrial customers at a single site behind one or more points of delivery, with a 
+gross peak demand of 50 MW or greater, that interconnects to the transmission system at a 
+voltage of greater than 60 kV, plus certain exclusions.19 These exclusions include: “electrical 
+energy support resources such as storage resources (e.g., pumped storage and battery energy 
+storage systems); emergency and municipal services resources such as hospitals, major medical 
+complexes and water treatment facilities; transportation and infrastructure resources other than 
+dedicated electric vehicle charging facilities, such as railroads and airports; and campus facilities 
+that do not have an aggregate exceeding 50 MW of dedicated computational, industrial or 
+commercial process loads each 1 MW or greater, including but not limited to a university campus 
+without a major data center.”20 
+Pursuant to the Commission’s finding that the tariff lacked clear provisions for timely 
+study of large load transmission service requests,21 ISO New England proposes a new 
+application and study process for large loads.22 In addition to providing basic information 
+ 
+17 Joint New England Transmittal at 2. 
+18 ISO-NE Show Cause Order at P 56. 
+19 Joint New England Transmittal at 16 (proposed addition to Section I.2.2 of the OATT). 
+20 Id. 
+21 ISO-NE Show Cause Order at P 38. 
+22 Joint New England Transmittal at 33-34 (proposed new Section II.58.2 of the OATT).
+--- PAGE 8 ---
+6 
+ 
+regarding the requested service, large loads seeking to connect to the transmission system must 
+demonstrate site control, submit an affidavit that there are no duplicative applications, and pay an 
+initial non-refundable fee of $50,000 and a refundable study deposit of $150,000.23 However, 
+while ISO New England’s proposed study will identify the upgrades necessary for the large load 
+to interconnect, the New England Transmission Owners’ proposed Cost Recovery Agreement 
+(described in the next section) dictates the payment for those upgrades. 
+Pursuant to the Commission’s preliminarily finding that the Tariff was unjust and 
+unreasonable or unduly discriminatory or preferential because it does not clearly offer differing 
+transmission service options based on a customer’s willingness and ability to limit its withdrawal 
+from the transmission system,24 ISO New England proposes three new types of transmission 
+service,25 and refined a process for co-located large loads with generation.26 And pursuant to the 
+Commission’s concern that large loads may also cause cost shifts in its jurisdictional markets,27 
+ISO New England paired the different transmission service options with tailored market 
+requirements: resources taking firm service for large loads must bring their own new capacity 
+and completed network upgrades; and resources taking interim service (non-firm service for 
+large loads in the process of meeting the requirements for firm service) or non-firm service for 
+flexible large loads that agree to be redispatched when the locational marginal price exceed 
+$250/MWh.28 
+ 
+23 Joint New England Transmittal at 33-34 (proposed new Section II.58.2 of the OATT). 
+24 ISO-NE Show Cause Order at P 58. 
+25 Joint New England Transmittal at 26. 
+26 Id. at 48-52. 
+27 ISO-NE Show Cause Order at P 64. 
+28 Joint New England Transmittal at 12-13.
+--- PAGE 9 ---
+7 
+ 
+Finally, pursuant to the Commission’s direction to not disrupt existing commercial 
+arrangements,29 ISO New England proposed a staged transition period for each of its intended 
+new processes. Large loads already operating or deemed sufficiently under construction as of 
+June 2026 will be exempt from all of the proposed tariff provisions.30 Large loads that do not 
+meet the construction threshold but are still able to sign a system impact study agreement with 
+their local utility prior to June 2027 will be exempt from the large load study procedures, but will 
+still be subject to the proposed operational and Bring Your Own New Capacity requirements.31 
+ISO New England will also begin accepting large load applications in June 2027.32 In accordance 
+with the proposed study timeline and the time ISO New England states need to develop 
+necessary software, the new transmission service options will be available starting in June 
+2028.33  
+C. New England Transmission Owners Proposal 
+The New England Transmission Owners’ portion of the transmittal primarily covers the 
+proposed cost recovery provisions. NEPOOL opposed this proposal.34 Indeed, consumer 
+advocates successfully passed a motion to sever the Transmission Owners’ proposed cost 
+allocation mechanisms from the rest of the filing in this docket for the purposes of NEPOOL 
+voting. That procedural motion passed, and in the subsequent substantive vote, the Transmission 
+Owners’ proposal did not pass the Participants Committee’s majority requirement. 
+ 
+29 ISO-NE Show Cause Order at P 35. 
+30 Joint New England Transmittal at 26 (proposed preamble to new Part II.J of the OATT). 
+31 Id. 
+32 Id. at 33. 
+33 Id. at 23. 
+34 See Joint New England Transmittal at n.222.
+--- PAGE 10 ---
+8 
+ 
+The New England Transmission Owners’ proposal intends to respond to two key parts of 
+the Commission’s Show Cause Order. Pursuant to the Commission’s concern that large loads 
+might not fully materialize as planned and leave other ratepayers to deal with the stranded costs 
+associated with their requests,35 the proposal implements a Cost Recovery Agreement between 
+the Large Load Entity, Large Load Eligible Customer, and Large Load Interconnecting 
+Transmission Owner (“LLITO”) that includes security requirements and financial milestones for 
+constructions, as well as creating a contractual obligation to comply with ISO New England’s 
+proposed operational requirements.36 
+In response to the Commission’s concern that the current tariff allowed for the cost of 
+network upgrades caused by large loads to be shifted to existing ratepayers,37 the New England 
+Transmission Owners propose to hold large loads responsible for paying the costs of their 
+network upgrades that exceed the costs they would otherwise pay for transmission service. The 
+proposed tariff establishes this arrangement via the following formula, which subtracts the 
+transmission service payments from the revenue requirement associated with the large load’s 
+network upgrades: 
+Annual Cost Recovery Charge = 
+Large Load Revenue Requirement – Applicable Transmission Service Payments38 
+ 
+Finally, in response to the Commission’s concern regarding utilities’ potentially double charging 
+for incremental upgrades,39 the revenue requirement associated with large loads’ network 
+upgrades is not included in the broader transmission rate base.40 
+ 
+35 ISO-NE Show Cause Order at PP 74-76. 
+36 Joint New England Transmittal at 55. 
+37 ISO-NE Show Cause Order at P 77. 
+38 Joint New England Transmittal at 55. 
+39 ISO-NE Show Cause Order at P 81. 
+40 Joint New England Transmittal at 63.
+--- PAGE 11 ---
+9 
+ 
+II. 
+ARGUMENT 
+Under section 205 of the Federal Power Act, ISO New England and the New England 
+Transmission Owners bear the burden of demonstrating that their proposed tariff revisions are 
+just and reasonable.41 Merely “improv[ing] the status quo is not enough to demonstrate that [a 
+rate] is just and reasonable.”42 Moreover, this section 205 filing is intended to address the issues 
+identified in the Commission’s Show Cause Order,43 where the Commission preliminarily found 
+that ISO New England’s tariff was unjust and unreasonable in several respects.44 In this context, 
+ISO New England and the New England Transmission Owners also must show that the proposed 
+tariff revisions resolve the underlying issues identified in the Commission’s Show Cause Order.45 
+As explained below, ISO New England and the New England Transmission Owners fail 
+to demonstrate that their proposal is just and reasonable and resolves the Commission’s concerns. 
+Notably, unlike in a typical section 205 proceeding where the Commission is generally limited to 
+accepting or rejecting a proposed rate (in whole or in part), the procedural posture here provides 
+the Commission with authority to fix a just and reasonable replacement rate—either through (1) 
+taking action in the pending section 206 proceeding or (2) in the case of cost recovery 
+provisions, imposing modifications to which ISO New England and the New England 
+Transmission Owners have consented in advance.46 
+  
+PIOs’ Protest accordingly explains and supports the changes that the Commission should 
+direct under this authority, in order to efficiently render these elements of ISO New England’s 
+ 
+41 See Belmont Mun. Light Dep't v. FERC, 38 F.4th 173, 184 (D.C. Cir. 2022) (citing 16 U.S.C. 
+§ 824d(e)). 
+42 Sw. Power Pool, Inc., 182 FERC ¶ 61,100, at P 16 (2023) (Clement, Comm’r, concurring). 
+43 See, e.g., Joint New England Transmittal at 9–11. 
+44 See, e.g., ISO-NE Show Cause Order at P 3. 
+45 See ISO-NE Show Cause Order at P 35 (directing that any responsive section 205 filing “explain which 
+of the Commission’s above directives the[] filing addresses and how it resolves them”). 
+46 See Joint New England Transmittal at 13, 15.
+--- PAGE 12 ---
+10 
+ 
+tariff just and reasonable. ISO New England’s proposed protections against cost shifts in its 
+electricity and capacity markets—specifically, the Bring Your Own New Capacity requirement 
+for resources taking firm service and the Price-Based Redispatch for resources taking Interim 
+Contract Demand Service and Non-Firm Contract Demand Service—would resolve the 
+Commission’s concerns in this regard and help establish just and reasonable rates. However, ISO 
+New England and New England Transmission Owners’ proposed definition is not appropriately 
+tailored to computational loads over 20 MW, which would create cost shifts and unduly 
+discriminate against other loads, rendering rates unjust and unreasonable. Similarly, the New 
+England Transmission Owners’ proposed Cost Recovery Agreement does not charge large loads 
+for their full cost of network upgrades and transmission service, which is unjust and 
+unreasonable. 
+A. ISO New England’s Proposed Protections Against Market Cost Shifts are Necessary 
+to Remedy Unjust and Unreasonable Rates. 
+1. The Commission Should Find that ISO New England’s Proposed Bring Your Own 
+New Capacity Requirement is Just and Reasonable and Remedies Cost Shift 
+Concerns in the Capacity Market. 
+As discussed by ISO New England in both its July 20, 2026 Informational Report and the 
+Nov. 14, 2026 transmittal, the new “Bring Your Own New Capacity” (“BYONC”) requirement 
+for Firm Contract Demand Service is necessary to ensure resource adequacy for the ISO New 
+England grid. Although ISO New England must still design the details of its BYONC proposal in 
+2027, Public Interest Organizations support the BYONC provisions included in ISO New 
+England’s November 13, 2026 filing and urge the Commission to approve the relevant Tariff 
+revisions addressing this reform. 
+In its Show Cause Order, the Commission expressed concern regarding the potential 
+impacts of large loads on ISO New England’s resource adequacy. Specifically, the Commission
+--- PAGE 13 ---
+11 
+ 
+found that ISO New England needs “to ensure adequate generation to serve new large loads.”47 
+The Commission explained that rapid demand growth is straining resource adequacy in many 
+regions and that “the relative speed and concentration at which large loads are seeking to 
+interconnect appears to be outpacing the addition of new generation, which in turn heightens 
+reliability risks and drives up costs to ratepayers.”48 The Commission stated it is “concerned that 
+ISO-NE and load serving entities are unable to plan adequate generation to serve all load at the 
+pace such load seeks to connect.”49 Therefore, the Commission directed ISO New England to file 
+an informational report addressing resource adequacy to serve new large loads and 
+“encourage[d] new proposals to the extent necessary to address these concerns.”50 
+In the Informational Report, ISO New England explained that although large loads “have 
+yet to materialize in New England,” it must undertake reforms now to address the potential 
+impacts of large loads on resource adequacy.51 One action that ISO New England identified is 
+imposing a BYONC requirement on large loads seeking Firm Contract Demand Service.52 Such 
+a requirement will help ensure that “each large load’s expected usage is aligned with the 
+anticipated performance of the incremental new generation—effectively, to ensure that a large 
+load cannot adversely impact traditional load’s reliability during stressed conditions.”53 Under 
+ISO New England’s proposed BYONC requirement, established under the new section II.59.1 of 
+the Tariff, “to receive the requested amount of Firm Contract Demand Service for a Large Load, 
+the Large Load Eligible Customer shall designate, or cause to be designated, sufficient new 
+ 
+47 ISO-NE Show Cause Order at P 4. 
+48 Id. at P 118 (emphasis added). 
+49 Id.  
+50 Id. P 119. 
+51 Informational Report of ISO New England, Inc., Docket No. EL26-72-000, at 6 (filed Jul. 20, 2026) 
+(“ISO-NE Informational Report”); Joint New England Transmittal at 13-14, 84, 89. 
+52 ISO-NE Informational Report at 6; see also Joint New England Transmittal at 13-14, 84. 
+53 ISO-NE Informational Report at 7 (emphasis added).
+--- PAGE 14 ---
+12 
+ 
+capacity resources to meet the requested amount of Firm Contract Demand Service for the Large 
+Load.”54  
+ 
+In the Show Cause Order, the Commission explicitly requested that ISO New England 
+address resource adequacy in relation to large loads and encouraged ISO New England to 
+develop new proposals to the extent necessary to address this issue. ISO New England has 
+demonstrated that to ensure resource adequacy in the years ahead, a BYONC requirement is 
+necessary. Although ISO New England must still refine and further develop the details of its 
+BYONC proposal, such as what resources will qualify, the initial BYONC is consistent with the 
+Show Cause Order in that it represents a workable and reasonable solution to the resource 
+adequacy concerns identified by ISO New England.  
+ 
+Additionally, the BYONC requirement will help address affordability concerns raised by 
+the Commission regarding large loads. The Commission explained that “the records in these 
+proceedings illustrate a host of urgent challenges associated with providing the transmission 
+service needed to serve the ongoing influx of large loads while maintaining reliability and 
+affordability.”55 These affordability concerns were not just couched in terms of the effect on 
+transmission rates from large loads. For example, the Commission explicitly tied the specter of 
+higher rates resulting from large loads to a lack of sufficient new generation, explaining that the 
+speed and concentration at which new large loads seek to interconnect “appears to be outpacing 
+the addition of new generation, which in turn heightens reliability risks and drives up costs to 
+ratepayers.”56 Further, in his concurrence, Commissioner Rosner explained that “large loads are 
+rapidly driving the need for new transmission infrastructure and energy supply,” which “creates 
+ 
+54 Joint New England Transmittal at 84 (quoting proposed ISO-NE Transmission, Markets and Services 
+Tariff § II.59.1). 
+55 ISO-NE Show Cause Order at P 1. 
+56 ISO-NE Show Cause Order at P 118.
+--- PAGE 15 ---
+13 
+ 
+new challenges that, if unaddressed, could jeopardize the reliability and affordability of the grid 
+on which we all depend.”57 Similarly, Commissioner See stated that “affordability must be at the 
+forefront as we protect consumers from unnecessary costs in a time of rising demand” and 
+“welcome[d] bold proposals to keep affordability central.”58 In one estimate of the potential 
+costs, Grid Strategies found that assuming data center load growth of 40 GW in the next decade, 
+data centers could be responsible for an additional $136 billion in incremental generation costs.59 
+ 
+Although ISO New England’s main justification for proposing the new BYONC 
+requirement is to address resource adequacy concerns, its proposal will also help address general 
+affordability concerns raised by the Commission in the Show Cause Order, as well as 
+stakeholders in the development of ISO New England’s Tariff revisions. Specifically, 
+establishing a BYONC requirement will help limit upward pressure on wholesale electricity 
+price increases caused by large loads, thereby benefiting the region’s ratepayers. 
+2. The Commission Should Find that ISO New England’s Proposed Price-Based 
+Dispatch Mechanism for Non-Firm Large Loads is Just and Reasonable and 
+Remedies Cost Shift Concerns in the Energy Market. 
+ 
+ISO New England’s proposed price-based dispatch provisions for Interim Contract 
+Demand Service and Non-Firm Contract Demand Service are consistent with the Show Cause 
+Order. These provisions are also necessary to ensure the reliability and affordability of the ISO 
+New England grid in the event that large loads proliferate in the region. 
+ 
+In the Show Cause Order, the Commission directed ISO New England to either “(1) show 
+cause as to why the Tariff is just and reasonable and not unduly discriminatory or preferential 
+ 
+57 ISO-NE Show Cause Order (Rosner, Comm’r, concurring) at P 1. 
+58 ISO-NE Show Cause Order (See, Comm’r, concurring) at PP 6, 10. 
+59 “Grid Funding from Data Centers in the Bipartisan American Affordability and Jobs Act (BAAJA)” at 
+2, Michael Goggin, Zach Zimmerman, Rob Gramlich & Gretchen Kershaw (Grid Strategies, Nov. 2026), 
+https://gridstrategiesllc.com/wp-content/uploads/Grid-Funding-from-Data-Centers-in-BAAJA.pdf.
+--- PAGE 16 ---
+14 
+ 
+without provisions addressing . . . transmission services that reflect . . . flexible large loads that 
+are willing and able to limit their use of the transmission system under certain conditions,” or 
+“(2) explain what change to the Tariff would remedy the identified concerns.”60 The Commission 
+preliminarily found that ISO New England’s Tariff appears unjust and unreasonable “because it 
+does not include transmission services that reflect Eligible Customers taking transmission service 
+on behalf of flexible large loads that are willing and able to limit their use of the transmission 
+system under certain conditions.”61 The Commission explained that “new transmission services 
+should be available to reflect the operational reality that large loads may use the transmission 
+system to differing extents and certain large loads are willing and able to limit their use of the 
+transmission system under certain conditions.”62 It also noted that “Eligible Customers taking 
+transmission service on behalf of Eligible Load should be allowed to choose a transmission 
+service that aligns with their use of the transmission system and therefore aligns the charges for 
+service with the benefits received.”63 According to the Commission, large load flexibility, may 
+“lessen or potentially avoid the need for certain network upgrades,” “can avoid inefficient and 
+costly transmission system build-out,” and “could help timely interconnect flexible large 
+loads.”64 Finally, the Commission noted approvingly that several commenters on the Large Load 
+ANOPR had observed that “flexible large loads can quickly and verifiably adjust their 
+consumption in response to system conditions or price signals.”65 
+ 
+60 ISO-NE Show Cause Order at P 32. 
+61 Id. at P 102; see also Id. at P 91 (explaining that ISO-NE’s Tariff appears unjust and unreasonable 
+because it does not contain provisions addressing the situation where an Eligible Customer is willing and 
+able to limit its energy withdrawals from the transmission system under “certain conditions”); Id. at P 99 
+(same). 
+62 Id. at P 102. 
+63 ISO-NE Show Cause Order at P 102. 
+64 ISO-NE Show Cause Order at PP 58, 103. 
+65 ISO-NE Show Cause Order at P 101 (emphasis added).
+--- PAGE 17 ---
+15 
+ 
+In response to the Commission’s directive, ISO New England is proposing a price-based 
+re-dispatch mechanism, consistent with the non-firm flexibility of its proposed Interim Contract 
+Demand Service and Non-Firm Contract Demand Service, whereby, “all or a portion of … 
+Interim Contract Demand Service or Non-Firm Contract Demand Service will be re-dispatched 
+when the Large Load’s applicable locational marginal price (LMP) exceeds a Large Load Re-
+Dispatch Price of $250/MWh.”66, 67 In the Show Cause Order, the Commission did not mandate 
+that large load flexibility only occur under emergency conditions, but rather, that the Tariff 
+include provisions for flexible large loads that are willing and able to limit their use of the 
+transmission system under certain conditions. The Commission also opened the door for flexible 
+large loads adjusting their consumption in response to price signals. Here, a static re-dispatch 
+price “streamlines implementation and is manageable.”68 Moreover, consistent with the Show 
+Cause Order, large loads would only be re-dispatched under certain conditions, i.e., when energy 
+prices reach the relatively high re-dispatch price of $250/MWh, a threshold that “has occurred in 
+approximately only 1% of hours in New England” from 2021-2025.”69  
+Because customers requesting Interim Contract Demand Service or Non-Firm Contract 
+Demand Service are not subject to the network upgrades and capacity requirements associated 
+with Firm Contract Demand Service, the proposed price-based dispatch model will allow ISO to 
+address the transmission security and resource adequacy risks posed by non-firm and interim 
+ 
+66 Joint New England Transmittal at 31. 
+67 ISO-NE has committed to (1) reviewing the Large Load Re-Dispatch Price through the NEPOOL 
+stakeholder process beginning in 2027 and potentially proposing a revised price that can be implemented 
+for June 1, 2028 to FERC; and (2) exploring other price-based methodologies to support non-firm 
+transmission service. Id. at 32-33. However, the Public Interest Organizations believe that the Large Load 
+Re-Dispatch Price of $250/MWh included in the Tariff revisions is just and reasonable and currently do 
+not support revising this price or adopting a different price-based methodology. 
+68 Joint New England Transmittal at 31. 
+69 Joint New England Transmittal at 31-32.
+--- PAGE 18 ---
+16 
+ 
+service.70 As explained in the Cakert Testimony accompanying the Joint New England 
+Transmittal, customers selecting interim or non-firm contract demand service have elected to be 
+served in a manner that reflects their ability to limit the use of the transmission system under 
+certain conditions.71 Because “the transmission system does not have the network upgrades that 
+are needed to reliably serve” these customers under all conditions, these customers willingly elect 
+to curtail their service during certain conditions to avoid contributing to transmission security 
+risks that might occur.72 In other words, these customers voluntarily select a more limited service 
+that does not require the same level of network upgrades or capacity as for firm service.  
+Further, because ISO-NE’s Real-Time Hub LMP exceeded $250/MWh in only 1% of 
+intervals from January 2021 to February 2026, “a Large Load Transmission Customer receiving 
+Interim Contract Demand Service and/or Non-Firm Contract Demand Service on behalf of a 
+Large Load can expect to consume system energy in 99% of hours.”73 Thus, the Large Load re-
+dispatch price of $250/MWh “strikes a reasonable balance between cost shifting, affordability, 
+and the frequency of re-dispatch,” while also “addressing transmission security and resource 
+adequacy risk related to voluntary non-firm transmission services for those that are willing and 
+able to limit their energy withdrawals under certain conditions with the benefits of smaller 
+network upgrades and no BYONC requirement.”74 
+The $250/MWh re-dispatch price further addresses the Commission’s concerns regarding 
+affordability and cost shifting. As discussed in section II.A.1, cost shifting and affordability 
+concerns were central to the Commission’s Show Cause Order, and these concerns were not 
+ 
+70 Dennis Cakert, Testimony on Behalf of ISO New England Inc., Docket No. ER27-484-000, at 9:9-17 
+(filed Nov. 12, 2026) ("Cakert Testimony”). 
+71 Id. at 11:1-9 
+72 Id.  
+73 Id. at 16:19-22, 17:1. 
+74 Cakert Testimony at 17:2-7.
+--- PAGE 19 ---
+17 
+ 
+solely limited to the impacts of Large Loads on transmission rates but apply equally to the 
+impacts of large loads on wholesale electricity market prices. Likewise, in its filing, ISO New 
+England explained that it interprets the Show Cause Order and Commissioners’ concurrences “as 
+strongly emphasizing the need for the avoidance of cost shifting and affordability for consumers” 
+and that the Commissioners’ concurrences “emphasized the need for holistic approaches to 
+address cost shifting and affordability.”75 ISO New England concluded that the Show Cause 
+Order “establish[es] that cost shifting and affordability should be considered not only for 
+transmission services and Ancillary Services, but also in the energy and capacity markets.”76 
+Therefore, ISO New England designed the $250/MWh re-dispatch price mechanism, in part, to 
+address the Commission’s concerns regarding cost shifting.77 
+Just as the BYONC requirement will enhance affordability by helping limit the impacts 
+of firm large loads on wholesale electricity market prices, the $250/MWh re-dispatch price for 
+Large Load Transmission Customers receiving Interim Contract Demand Service or Non-Firm 
+Contract Demand Service on behalf of a Large Load will similarly “reduce[] cost shifting in the 
+energy markets” and help limit the impacts of these services on wholesale electricity market 
+prices.78 Indeed, if a key objective of the proposed BYONC requirement is to limit the effects of 
+firm large loads on wholesale energy and capacity prices, the same rationale supports applying a 
+mechanism comparable to the proposed $250/MWh re-dispatch price to non-firm large loads 
+receiving Interim Contract Demand Service or Non-Firm Contract Demand Service to mitigate 
+any resulting impacts on wholesale market prices. 
+ 
+75 Id. at 14:19-21, 15:3-4. 
+76 Id. at 15:5-7 
+77 Id. at 9:14-15; 10:15-16. 
+78 Joint New England Transmittal at 31.
+--- PAGE 20 ---
+18 
+ 
+B. ISO New England and New England Transmission Owners’ Proposed Definition of 
+Large Loads Would Render Rates Unjust and Unreasonable. 
+ISO New England and the New England Transmission Owner’s proposed definition is 
+both slightly more inclusive than the Commission’s preliminary suggestion (setting the voltage 
+threshold to 60 kV instead of 69 kV) and under-inclusive (with exclusions for certain non-
+computational large loads).79 While Public Interest Organizations support the general direction of 
+the proposal to further hone in on the computational large loads that are likely to cause impacts 
+on the transmission system, we protest two parts of the proposed definition. First, the exemption-
+based approach still subjects certain non-computational large loads to the revised Tariff 
+provisions without appropriate justification. Evidence demonstrating the unique grid impacts and 
+financial risks associated with computational loads demonstrates that computational large loads 
+are not similarly situated to other large loads, and to treat them as such may be unduly 
+discriminatory. Moreover, given BAAJA’s recent enactment, approving any action focused on 
+“large loads” generically rather than “computational loads” would at best be highly inefficient, 
+and at worst introduce regulatory inconsistencies. Second, the proposed 50 MW threshold would 
+permit cost shifts to residential and other existing ratepayers from mid-size data centers, resulting 
+in unjust and unreasonable transmission rates. As a result, the Commission should reject these 
+provisions. 
+1. The Commission Should Instruct the ISO to Directly Define Computational Large 
+Loads. 
+As noted in the large load ANOPR, “[a]lthough there are several drivers to [] demand 
+growth, such as home and vehicle electrification, increasing quantities of large commercial and 
+ 
+79 Joint New England Transmittal at 16, cf. ISO-NE Show Cause Order at P 56.
+--- PAGE 21 ---
+19 
+ 
+industrial load, most notably data centers, are connecting rapidly to the transmission system.”80 
+Since then, Congress has passed BAAJA, codifying the mandate to protect ratepayers from data 
+center costs by directly targeting “computational load site[s].”81 The law defines “computational 
+load site” as a site that “primarily contains information technology infrastructure used for: 
+creating, executing, and delivering software applications and services; artificial intelligence 
+training, deployment, and delivery; cryptocurrency mining; or other computational activities at a 
+data center.”82 Given this development and the rationales underlying such a definition, 
+computational loads should be the focus of ISO New England’s new processes. Although ISO 
+New England proposes certain municipal load and emergency service exceptions to the 
+definition of large load,83 the current definition is still over-inclusive, as it reaches traditional 
+commercial and industrial large load customers unless they fall under those narrow exceptions. 
+The Commission should therefore reject the current definition and require ISO New England to 
+limit its large load definition to computational large loads based on their unique set of grid 
+reliability and financial risks, rather than defining them based on the load size alone.84 This 
+approach would also comport with the Commission’s finding that a just and reasonable definition 
+of large load must account for “specific challenges to transmission system operation given their 
+ 
+80 Interconnection of Large Loads to the Interstate Transmission System, Advance Notice of Proposed 
+Rulemaking, Docket No. RM26-4-000, at P 1(Oct. 23, 2025) (“Large Load ANOPR”). 
+81 H.R. 2347, 119th Cong. § 2107(a)(2)(E) (2026) (enacted). NERC proposed the same definition in its 
+November 2026 petition to FERC. See NERC, Petition for Approval of Foundational Large Load 
+Reliability Standards (Nov. 16, 2026) at 25‒26, https://www.nerc.com/globalassets/who-we-are/legal--
+regulatory/filings--orders/nerc-filings-to-ferc/2026/petition-for-approval-of-foundational-large-load-
+standards signed.pdf.  
+82 Id.  
+83 Joint New England Transmittal at 16. 
+84 FERC could in the future revisit which of the processes established by the proposed Tariff revisions 
+might be justified and beneficial to apply to other types of large loads. However, as explained in this 
+subsection, the current record--and direction from Congress in BAAJA--supports focus on computational 
+loads.
+--- PAGE 22 ---
+20 
+ 
+size, operational behavior, and unique potential to impact the transmission system.”85 Further, 
+failing to do so may (1) result in undue discrimination against traditional commercial and 
+industrial customers who are more similarly situated to other customer classes than they are to 
+computational large load customers and (2) lead to regulatory inefficiency and a potential 
+conflict with federal law. 
+As the Commission noted, computational large loads—or data centers—impose both 
+uniquely intense load profiles and behavior with profound reliability impacts and uniquely 
+indeterminate demand ranges due to the market’s uncertainty, compared to other large 
+commercial and industrial customers.86  These two fundamental traits of computational large 
+loads increase costs associated with maintaining grid reliability and stranded cost risks, which 
+the proposed large load provisions seek to counter. Delineating the definition of large loads as 
+computational large loads will therefore ensure that this distinct customer class is treated 
+differently based on their unique operating characteristics and the regulatory objective of the 
+Commission’s large load show cause orders, not based on their load size alone. 
+First, with regard to reliability risks, as echoed in the Large Loads ANOPR and the Show 
+Cause Order, NERC has recognized that computational large loads have unique load profiles that 
+impose unique burdens on the bulk power system and issued an alert to transmission owners to 
+model computational loads separate from other industrial loads to better address those risks.87 In 
+particular, NERC found that these computational large loads “can cycle their consumption on 
+and off in less than a minute and can ramp from zero to hundreds of MW of power demand over 
+ 
+85 ISO-NE Show Cause Order at P 56. 
+86 ISO-NE Show Cause Order at P 6 (citing Secretary of Energy and NERC findings). 
+87 Large Load ANOPR at P 1; ISO-NE Show Cause Order at P 6; see Press Release, N. Am. Elec. 
+Reliability Corp., NERC Issues Level 3 Alert, Reliability Guideline Focused on Large Load Challenges 
+(May 4, 2026), https://www.nerc.com/newsroom/nerc-issues-level-3-alert-reliability-guideline-focused-
+on-large-load-challenges.
+--- PAGE 23 ---
+21 
+ 
+very short time frames”88 and behave substantially differently during grid-stress events “such as 
+fault-induced voltage disturbances, frequency excursions, oscillatory conditions, or system 
+separations” compared to “traditional bulk power system planner or operator expectations for 
+load response.”89 Given these characteristics, NERC proposed a definition of a “computational 
+load site” to FERC in a November 2026 filing, which followed the definition in BAAJA for the 
+purposes of ratepayer protection.90 This definition reflects a more tailored approach that accounts 
+for the unique reliability risks that these computational large loads impose on the grid and 
+excludes other traditional commercial and industrial large loads that do not impose such risks.  
+ISO New England should therefore adopt such a direct definition that captures the nature of the 
+reliability risks and costs that the Show Cause Order intends to address.91  
+ 
+88 NERC, Characteristics and Risks of Emerging Large Loads (July, 2025) at 14 and 6, 
+https://www.nerc.com/globalassets/who-we-are/standing-committees/rstc/whitepaper-characteristics-and-
+risks-of-emerging-large-loads.pdf. 
+89 NERC, Data Center Load Modeling Technical Conference (July 30, 2026) at 1, 
+https://www.nerc.com/globalassets/who-we-are/standing-
+committees/rstc/data center load modeling technical reference r3 clean.pdf; see also NERC, Industry 
+Recommendation: Large Load Interconnection, Study, Commissioning, and Operations (Sept. 9, 2025) at 
+1‒2, https://www.nerc.com/globalassets/programs/bpsa/alerts/2025/nerc-alert-level-2--large-loads.pdf. 
+90 See NERC, Petition for Approval of Foundational Large Load Reliability Standards (Nov. 16, 2026) at 
+25‒26, https://www.nerc.com/globalassets/who-we-are/legal--regulatory/filings--orders/nerc-filings-to-
+ferc/2026/petition-for-approval-of-foundational-large-load-standards signed.pdf; H.R. 2347, 119th Cong. 
+§ 2107(a)(2)(E) (2026) (enacted). 
+91 Computational large loads’ concentrated, continuous, and uncertain demands on the electric system 
+have also led state and local utility regulators to treat data centers as distinct from generic large-load 
+customers. For example, Ohio’s Public Utility Commission found that a distinct customer class for 
+computational large loads was warranted because serving such “unique, concentrated load” requires 
+utilities to “construct significant infrastructure, making data centers more risky customers.” Public 
+Utilities Commission of Ohio, Case No. 24-508-EL-ATA, Opinion and Order, at 77–78 (July 9, 2025), 
+https://dis.puc.state.oh.us/ViewImage.aspx?CMID=A1001001A25G09B43531I00509. In addition, that 
+“data centers can run at near capacity all day and every day and as such, they cannot shift their usage to 
+off-peak times to ease the strain on the grid during peak usage times” distinguishes them from “other high 
+intensive energy customers, like large manufacturers.” Id.; see also Chelan County Public Utility District, 
+Electric Rate Schedule 36, at 14 (eff. Feb. 1, 2024), https://www.chelanpud.org/docs/default-
+source/default-document-library/rate-schedule-36-data-centers-and-similar-loads.pdf (citing “high energy 
+use density, high load factor, need for more than routine alterations to the [utility facilities] in order to 
+maintain safety” in justifying a separate customer class for computational loads).
+--- PAGE 24 ---
+22 
+ 
+ 
+Second, computational large loads impose a greater and qualitatively distinct risk of 
+unfair cost shifts to other customers compared to traditional commercial and industrial large load 
+customers. As the Commission found, computational large loads are able to rapidly scale and 
+relocate operations in response to short-term economic signals, resulting in speculative 
+interconnection requests that inflate expected regional load growth by “modeling projects that do 
+not materialize, leading to double counting, inaccurate market signals, and unnecessarily high 
+prices for consumers.”92 Computational large loads also impose additional risks of cost-shifting 
+compared to other industrial large load customers because their industry as a whole is 
+particularly susceptible to an extremely wide range of demand forecasts based on uncertain 
+market conditions and technological changes.93 Both of these factors lead to a uniquely high risk 
+of stranded costs that may be shifted to non-cost causing customers, compared to traditional 
+industrial large loads.  As such, only those loads that impose these distinct investment risks 
+should be subject to ISO New England’s large load tariff proposal.  
+2. The Proposed 50 MW Threshold Allows Impermissible Cost Shifts; The 
+Commission Should Require Application of Protections to Data Centers Over 20 
+MW.  
+Though ISO New England and the Transmission Owners adopt the 50 MW threshold 
+included in the Commission’s draft definition,94 this threshold is too high to sufficiently prevent 
+cost shifts from data center loads. This cost shift risk is particularly significant in light of “the 
+characteristics of ISO-NE’s transmission system”95 that tend to encourage fewer hyperscale data 
+ 
+92 ISO-NE Show Cause Order at P 9; see also id. at P 54. 
+93 Louisa Eberle & Camille Kadoch, Building Resilient Foundations for Large Loads at 6 (Regulatory 
+Assistance Project, 2026), https://www.raponline.org/wp-content/uploads/2026/02/rap-eberle-kadoch-
+building-resilient-foundations-large-loads.pdf.  
+94 ISO-NE Show Cause Order at P 56. 
+95 Id.
+--- PAGE 25 ---
+23 
+ 
+centers, but are more conducive for smaller data centers. Permitting such cost shifts would render 
+the proposed tariff unjust and unreasonable. In addition to the risk of unjust cost shifting, 
+lowering the threshold to 20 MW is more grounded in the technical reality for what might 
+require network upgrades and would better align with the Commission’s broader regulation of 
+transmission and interconnection. 
+First, within the Commission’s own rules, a 20 MW threshold would be consistent with 
+the broader regulatory scheme for transmission upgrades. In Order No. 2003, the Commission 
+required a standard set of interconnection procedures for generating facilities greater than 20 
+MW.96 This threshold was based on the fact that generators of such a size are likely to have 
+significant impacts on the transmission system that are likely to require network upgrades. 
+Neither ISO New England nor the Commission has provided evidentiary support for departing 
+from the Commission’s reasoning in its broader transmission regulation by establishing a 
+megawatt threshold more than two times higher.97 This contrast raises a question of 
+discriminatory treatment between generators and large loads of the same size and transmission 
+system impacts, in addition to the cost shift and reliability concerns.  
+Second, analysis of early transmission buildout to accommodate data centers in other 
+regions demonstrates the cost shifts that would be permitted by a 50 MW threshold, as opposed 
+to a lower threshold like 20 MW. For example, in 2024, the approximately 750 MW of load 
+growth attributed to data centers 20-50 MW in size in PJM’s Regional Transmission Expansion 
+ 
+96 Standardization of Generator Interconnection Agreements & Procs., Order No. 2003, 104 FERC ¶ 
+61,103, at P 1 (2003), order on reh 'g, Order No. 2003-A, 106 FERC ¶ 61,220 (2004), order on reh 'g, 
+Order No. 2003-B, 109 FERC ¶ 61,287 (2004), order on reh 'g, Order No. 2003-C, 111 FERC ¶ 61,401 
+(2005), aff'd sub nom. NARUC v. FERC, 475 F.3d 1277 (D.C. Cir. 2007). 
+97 See FCC v. Fox Television Stations, Inc., 556 U.S. 502, 515 (2009) (agencies must acknowledge and 
+explain its change in position).
+--- PAGE 26 ---
+24 
+ 
+Process triggered nearly $125 million in network upgrades.98 This cost causation was relatively 
+proportional to the total magnitude of these smaller data centers—at 3.5% of the listed load 
+growth from data centers, they were responsible for 3% of the associated transmission costs.99 
+Excluding these data centers from the proposed new rules applicable to large loads allows these 
+costs to be shifted to residential and other existing ratepayers, and is therefore unjust and 
+unreasonable. 
+Third, even if the Commission does not uniformly require a 20 MW threshold across all 
+regions, it should consider the lower limit where computational load growth in a region may be 
+more likely to manifest in numerous smaller data centers, such as New England. As explained in 
+background section I.A, New England has thus far seen less uptake from hyperscale data centers, 
+but already has and is likely to continue to field requests for more mid-size data centers.100 This 
+sort of regional tailoring also mirrors ISO New England’s logic for lowering the kV threshold 
+from 69 to 60 kV. To adequately protect existing ratepayers in New England, the size limit for 
+large loads must be similarly tailored to this regional reality.  
+At the time these comments were submitted, FERC’s own webpage titled “Cost 
+Transparency and Customer Protection Initiatives in FERC's June 2026 Show Cause Orders for 
+Large Load Interconnections” noted that data centers are “often referred to as ‘large loads’ when 
+their maximum demand is at least 20 megawatts.”101 In order to remedy unjust and unreasonable 
+rates and follow through on its public-facing commitments to cost transparency and customer 
+ 
+98 Statistic based on further summing of cost data compiled by Union of Concerned Scientists, 
+https://www.ucs.org/sites/default/files/2025-
+09/PJM%20Data%20Center%20Issue%20Brief%20Appendix%20-%20Sep%202025.pdf.  
+99 Id. 
+100 Supra at 3-4. 
+101 Cost Transparency and Customer Protection Initiatives in FERC's June 2026 Show Cause Orders for 
+Large Load Interconnections, https://www.ferc.gov/cost-transparency-customer-protection.
+--- PAGE 27 ---
+25 
+ 
+protection, the Commission must ensure that computational large loads over 20 MW are 
+appropriately included in the proposed tariff revisions.  
+C. New England Transmission Owners’ Proposed Cost Recovery Mechanism Would 
+Render Rates Unjust and Unreasonable by Failing to Hold Large Loads Responsible 
+for All of Their Incremental Transmission Costs. 
+The Commission found that “ISO-NE’s Tariff appears to be unjust and unreasonable 
+because it lacks adequate mechanisms to mitigate the risk of cost shifting among transmission 
+customers, which may result in unjust and unreasonable rates for transmission service.”102 Cost 
+shifts among transmission customers is particularly concerning in New England: according to 
+Lawrence Berkeley National Lab, transmission costs between 2019 and 2025 were highest and 
+increased the most in ISO New England among all the RTOs.103 The vast majority of this 
+spending was devoted to piecemeal “asset renewal” projects,104 which in turn contributed to 
+increased retail prices in New England.105 Of course, transmission investments can lower rates 
+and offer robust benefits when proactively planned under processes like Order 1920, since these 
+larger regional lines can unlock grid resiliency and access to lower-cost energy resources. But in 
+the case of local, piecemeal upgrades needed to accommodate new, concentrated demand from 
+data centers, this rationale does not apply. And the magnitude of these upgrade costs is 
+potentially enormous: Grid Strategies recently estimated that assuming about 40 GW of data 
+center load growth over the next decade, data centers could be responsible for $35 billion in 
+ 
+102 ISO-NE Show Cause Order at P 64. 
+103 “Retail Electricity Price Trends and Drivers,” Wiser et al at 32 (July 2026), 
+https://emp.lbl.gov/sites/default/files/2026-
+07/Retail%20Price%20Trends 2026%20edition JulyUpdate.pdf.  
+104 “2025 State of the Markets,” FERC Staff Report at 20 (Figure 14) (March 2026) 
+https://www.ferc.gov/sites/default/files/2026-03/26 State-of-the-Market 0324 1430.pdf.  
+105 “Retail Electricity Price Trends and Drivers,” Wiser et al at 28 (July 2026), 
+https://emp.lbl.gov/sites/default/files/2026-
+07/Retail%20Price%20Trends 2026%20edition JulyUpdate.pdf.
+--- PAGE 28 ---
+26 
+ 
+embedded and $20 billion in incremental transmission costs.106 Similarly, a recent paper in 
+Nature Energy examining transmission investments in CAISO, ERCOT, MISO and PJM found 
+that $8.25 billion were attributed to data centers, though the data centers had only been allocated 
+$3.12 billion.22 
+All of these circumstances underscore that just and reasonable rates cannot permit the 
+transmission costs associated with serving computational large loads to be more broadly 
+socialized among residential and other existing ratepayers. But the New England Transmission 
+Owners’ proposed Cost Recovery Agreement falls short of this mandate. As explained in 
+Subsection 1, New England Transmission Owners allow significant cost shifts to other 
+consumers by allowing Large Load Customers to credit their payments toward transmission 
+service toward what they would otherwise owe to cover for the new network upgrades they 
+directly require. 
+While the formula in the cost recovery agreement is therefore unjust and unreasonable, 
+Public Interest Organizations urge the Commission to approve the Transmission Owners’ 
+inclusion of Large Load Entities as a party to the cost recovery agreement. As explained in 
+Subsection 2, the direct inclusion of the Large Load Entity is necessary to prevent cost shifts in 
+FERC jurisdictional rates. 
+1. New England Transmission Owners’ Proposal Allows Significant Cost Shifts. 
+New England Transmission Owners propose that Large Load Entities pay for a share of 
+their network upgrades through the Cost Recovery Charge.107 Specifically, the Cost Recovery 
+ 
+106 “Grid Funding from Data Centers in the Bipartisan American Affordability and Jobs Act (BAAJA),” 
+Goggin et al at 2 (Nov. 2026), https://gridstrategiesllc.com/wp-content/uploads/Grid-Funding-from-Data-
+Centers-in-BAAJA.pdf.  
+107 Joint New England Transmittal at 60; see also proposed new Article 10 and Appendix C-2 of the 
+LLCRA.
+--- PAGE 29 ---
+27 
+ 
+Charge is the cost (including an adjustment for maintenance) of network upgrades caused by the 
+large load (“Large Load Revenue Requirement”) minus the payments that Large Load Entity 
+already paid via the local utility (“Applicable Transmission Service Payments”).108  While the 
+New England Transmission Owners conclude that this means Large Load Entities will pay for 
+the “net impact of the upgrades on transmission rates,”109 in reality, it means that these Large 
+Load Entities do not pay for the full cost of the network upgrades they require to operate and the 
+share of regional transmission service that they rely on. Because all transmission costs must be 
+paid for by load one way or another, if Large Load Entities aren’t paying their full costs, some of 
+these costs are shifted to residential and other existing ratepayers. Public Interest Organizations 
+submit expert testimony from Ms. Myra Sinnott of Ivystellar Consulting that further elucidates 
+the cost shifts caused by the New England Transmission Owners’ proposal and illustrates that 
+just and reasonable transmission rates require at a minimum that Large Loads pay for the full 
+cost of network upgrades that they cause as a result of their outsized impact on the transmission 
+system, as well as for their use of the existing transmission system.110  
+Public Interest Organizations’ position that just and reasonable rates require this 
+disaggregated pricing is directly supported by the recently-enacted BAAJA. Specifically, BAAJA 
+section 2107 (a)(1)(B) states that “it is not just and reasonable within the meaning of sections 
+205 and 206 of the Federal 16 Power Act (16 U.S.C. 824d, 824e) for any public utility or 
+transmitting utility to maintain rates, terms, or conditions of service that, by their terms, charge 
+less than the embedded costs and incremental expansion costs to eligible computational load 
+customers seeking transmission service on behalf of computational load owners and 
+ 
+108 Id. 
+109 Id. 
+110 Attached as Exhibit 1 (“Sinnott Testimony”).
+--- PAGE 30 ---
+28 
+ 
+computational load operators.”111 It continues in section 2107(a)(1)(C) that costs incurred in 
+response to transmission service for computational loads should be “fully assigned” to those 
+customers in order “to minimize or avoid the cost burden on other customers.”112 This 
+congressional declaration that charging large loads anything less than the embedded and 
+incremental expansion costs would not be just and reasonable under sections 205 and 206 of the 
+Federal Power Act takes instant effect.113 Therefore, as applied to this filing, BAAJA requires at 
+a minimum charging large loads for their incremental transmission costs, of which network 
+upgrade costs are a clear portion, and their embedded costs, which ties to the applicable 
+transmission service rate. 
+But even if these BAAJA requirements did not take effect immediately, Ms. Sinnott’s 
+testimony independently establishes that charging large loads for at least their full network 
+upgrade costs and the applicable transmission service rate is required for just and reasonable 
+rates.  
+Several Commission principles are relevant to cost recovery for network upgrades needed 
+for computational large loads. Under the cost causation principle, costs are assigned to the party 
+whose actions caused the costs to be incurred.114 And under the beneficiary pays principle, costs 
+are allocated according to the benefits a party receives from a given investment or service, such 
+that costs are “roughly commensurate” with benefits.115  Commission transmission pricing 
+precedent also aims to prevent double charging/recovery for the same costs. For example, the 
+ 
+111 H.R. 2347, 119th Cong. § 2107(a)(1)(B) (2026) (enacted), 
+https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347eas.pdf.  
+112 Id. § 2107(a)(1)(C). 
+113 Cf. id. § 2107(a)(3)(A) (BAAJA giving the Commission 90 days to revise its 1994 Transmission 
+Pricing Policy Statement).  
+114 Sinnott Testimony at 5. 
+115 Id. at 5-6.
+--- PAGE 31 ---
+29 
+ 
+1994 Transmission Pricing Policy Statement, which the Commission issued in response to 
+competition concerns in the early days of restructuring and ensuring open access to the 
+transmission grid, prohibited transmission owners from double charging new entrants two cost 
+measures for the same facilities.116 The Commission explained that a transmission provider that 
+expands its system to serve a customer may charge the higher of the embedded-cost rate or the 
+incremental-cost rate, but not both.117 Colloquially, this became known as “higher of” pricing, 
+while the forbidden double-recovery became known as “and pricing.” 
+The New England Transmission Owners now functionally propose to use “higher of” 
+pricing to charge large loads only the higher of their incremental network upgrade costs or their 
+applicable transmission service costs.118 As Ms. Sinnott explains, “[t]he large load always pays 
+its transmission service charges; however it pays a Cost Recovery Charge only when the upgrade 
+revenue requirement exceeds those charges, and then only the difference. Its total payment for 
+transmission therefore equals whichever is greater: its embedded-cost service payments or the 
+revenue requirement of its upgrades.”119  
+However, such “higher of” pricing applied in the large load context means that “the large 
+load is treated as though its upgrades were the only part of the system it uses,”120 and crucially, 
+residential ratepayers and other existing load must subsidize the costs of the existing 
+transmission system.121 Ms. Sinnott demonstrates this cost shift through two illustrative 
+examples of a hypothetical 500 MW load, which would pay $75 million a year with a typical 
+ 
+116 Id. at 6-7 (citing Inquiry Concerning the Commission's Pricing Policy for Transmission Services 
+Provided by Public Utilities Under the Federal Power Act, Policy Statement, 59 Fed. Reg. 55,031 (Nov. 
+3, 1994), 69 FERC ¶ 61,086 (1994) (Transmission Pricing Policy Statement)). 
+117 Sinnott Testimony at 6.  
+118 Id. at 8.  
+119 Id. 
+120 Id. at 8-9. 
+121 Id. at 9-10, 15-16.
+--- PAGE 32 ---
+30 
+ 
+Regional Network Service rate.122 First, in Case A, where a 500 MW load required more modest 
+upgrades of $300 million total, the annual cost of paying off those upgrades would amount to a 
+Large Load Revenue Requirement of $45 million. Since the large load gets to credit its $75 
+million per year transmission service rate toward the smaller upgrade amount, the large load in 
+effect benefits from the $300 million of upgrades without paying for them. Second, in Case B, 
+where a 500 MW load requires more significant upgrades of $800 million total, the annual cost 
+would be a Large Load Revenue Requirement of $120 million. Since the large load’s annual 
+upgrade costs exceed its $75 million in transmission service payments, the large load would have 
+to pay an additional $45 million per year toward its upgrades. However, the entirety of the large 
+load’s service payment in this scenario would be needed to pay for its own network upgrades and 
+thus would contribute nothing toward the rest of the network on which the large load relies. 
+The most significant cost shifts associated with the New England Transmission Owners 
+proposed formula are easily avoidable by simply charging the large load customer for their 
+network upgrade costs and their transmission service, without any crediting. As Ms. Sinnott 
+explains, this method would be consistent with “disaggregated pricing.”123 Disaggregated pricing 
+“prices each component of the system once, under a single cost measure, rather than choosing 
+one measure for the whole service.”124 As applied in this context, the Cost Recovery Agreement 
+would price the network upgrades needed to accommodate the large load under one cost measure 
+(incremental), while the transmission service rate associated with existing transmission and non-
+network upgrades would be prices under another (embedded). 
+ 
+122 Id. at 9. 
+123 Id. at 7. 
+124 Id.
+--- PAGE 33 ---
+31 
+ 
+The disaggregated approach of charging computational loads for their network upgrades 
+and transmission service is consistent with all of the Commission’s cost allocation and 
+transmission pricing principles. As Ms. Sinnott explains, the justification for charging large loads 
+their full cost of network upgrades is rather straightforward under cost causation and beneficiary 
+pays principles.125 Regarding cost causation, “[t]he network upgrades identified in a large load's 
+interconnection studies would not be built but for that load.”126 Regarding beneficiary pays, 
+“[n]etwork upgrades built to serve a large load primarily benefit that load, and other customers 
+receive little or no benefit from them.”127 Thus, network upgrades for computational loads are a 
+circumstance in which “cost causation and beneficiary pays point to the same answer.”128 
+Notably, this “but for” causation test is how ISO New England and other regions justify 
+charging generators for the network upgrades identified in their interconnection studies,129 yet 
+compared to generators, large loads would receive more favorable treatment under Transmission 
+Owners’ proposal.130 The inequity would be as follows: generators pay the full capital cost of 
+their assigned upgrades, while large loads would get to credit their transmission service 
+payments to reduce their obligation.131 This is particularly discordant since accommodating a 
+new generator creates system benefits associated with increasing competition and shoring up 
+capacity for all loads in the region—benefits a large load does not provide.132 Compared to 
+ 
+125 Id. at 5-6. 
+126 Id. at 5. 
+127 Id. at 6. 
+128 Id. 
+129 Id. at 5. 
+130 Id. at 12-13. 
+131 Id. at 13. 
+132 Id. at 12.
+--- PAGE 34 ---
+32 
+ 
+Transmission Owners’ proposed crediting, the disaggregated pricing approach would at least 
+treat large loads comparably by charging them for their full network upgrade costs.133 
+Comparing the cost allocations proposed for new large loads to those used for diffuse, 
+ordinary load growth also supports disaggregated pricing over the crediting approach proposed 
+by New England Transmission Owners. As Ms. Sinnott explains, the Tariff “already applies 
+disaggregated pricing to network customers that request new service: they pay the network rate 
+and their upgrade costs. The LLCRA would give large loads, the customers whose upgrades are 
+likely to be the largest, a more favorable arrangement than other network customers receive 
+today.”134 Yet as the very premise for this proceeding demonstrates, large loads—and particularly 
+computational large loads, as Public Interest Organizations demonstrated above135—are unique 
+in the types of large upgrades they need to serve a single customer.136 
+Similarly, the 1994 Transmission Pricing Policy does not prohibit this approach.137 
+Indeed, the Commission specifically left the door open for disaggregated pricing in the policy 
+statement.138 While charging for network upgrades and transmission service might facially 
+appear similar to the double counting “and pricing” that the Commission rejected, context is 
+essential to determining what is and is not double counting.139 So long as the revenue 
+ 
+133 Moreover, while the fact that generators do not pay for transmission service may make this comparison 
+feel challenging, Ms. Sinnott explains that this difference actually serves to affirm the disaggregated 
+approach: “the large load’s service payments pay for something separate: use of the existing integrated 
+network” rather than the new upgrades. Id. at 13.  
+134 Id. at 13-14. 
+135 Supra § II.B.1. 
+136 See also Sinnott Testimony at 14 (explaining that “[a] single large load can require hundreds of 
+millions of dollars of upgrades,” as confirmed by transmission owners). 
+137 As noted above, Section 2107 of BAAJA directs the Commission to revise the 1994 Transmission 
+Pricing Policy Statement to explicitly require charging computational loads for both the embedded cost 
+and the incremental cost of transmission service. See H.R. 2347, 119th Cong. § 2107(a)(3) (2026) 
+(enacted). 
+138 Sinnott Testimony at 7 (citing Transmission Pricing Policy Statement, 59 Fed. Reg. at 55,037 n.34). 
+139 Sinnott Testimony at 14.
+--- PAGE 35 ---
+33 
+ 
+requirement associated with the network upgrades for the large load is not included in the rate 
+base forming the transmission service rate for the rest of the system, this approach does not 
+charge two different costs for the same facilities, but rather, two different costs for two different 
+sets of facilities.140 Moreover, the broader policy context is distinct. As Ms. Sinnott explains, 
+“[b]arring ‘and’ pricing kept utilities from charging competitors twice. A data center is not 
+competing with the transmission owner in any market. It is buying delivery service to consume 
+power.”141 
+In terms of more recent policies, charging large loads for the full costs of their network 
+upgrades and transmission service is consistent with both the Commission’s Show Cause Order 
+and the Ratepayer Protection Pledge. In addition to noting that large loads should be “ultimately 
+responsible for the costs incurred to provide transmission service, including the cost of network 
+upgrades,” the Commission preliminarily found that the Tariff “lacks adequate mechanisms to 
+mitigate the risk of cost shifting among transmission customers.”142 As Ms. Sinnott explains, the 
+proposed Cost Recovery Charge fails to hold large loads responsible for the cost of its upgrades 
+whenever ordinary service payments would exceed them, forcing residential ratepayers and other 
+existing load to subsidize these costs.143 Similarly, the Ratepayer Protection Pledge states that 
+data center developers “must pay for the full cost of the energy and infrastructure needed to build 
+and operate data centers.”144 But again, “[a] pricing design under which the large load’s existing-
+ 
+140 Id. 
+141 Sinnott Testimony at 11. 
+142 ISO-NE Show Cause Order at PP 74-75; see also Joint New England Transmittal at 54 (quoting the 
+same). 
+143 Sinnott Testimony at 15. 
+144 Proclamation No. 11014, Ratepayer Protection Pledge, 91 Fed. Reg. 11,439 (Mar. 9, 2026).
+--- PAGE 36 ---
+34 
+ 
+network payments are credited toward its new infrastructure falls short of paying for all new 
+delivery infrastructure.”145 
+Finally, in addition to the crediting issue, Ms. Sinnott identifies three other ways the 
+Transmission Owners’ proposal may understate the large load’s cost responsibility. First, the 
+revenue requirement calculation itself uses a formula rather than actual costs. This lack of a “true 
+up” to the actual revenue requirement of specific facilities, including later additions or 
+replacements, could result in cost responsibility issues.146 Second, the cost recovery scheme does 
+not account for rising service payments: “[a]s the RNS [Regional Network Service] rate rises, the 
+large load’s service payments rise, and the Cost Recovery Charge falls by the same amount. 
+Increases in the cost of the whole network, which all customers bear, reduce what the large load 
+pays for its own upgrades.”147 Third, the cost recovery scheme doesn’t account for upgrades 
+besides for local network upgrades that are driven by aggregate large load growth.148 
+Public Interest Organizations therefore request that the Commission require 
+computational large loads to pay for both their embedded transmission service costs and full 
+network upgrades. 
+2. The Commission Should Preserve New England Transmission Owners’ Inclusion of 
+Large Loads on the Cost Recovery Agreement.  
+Cost calculation protest aside, Public Interest Organizations do support New England 
+Transmission Owners’ proposal to directly bind the Large Load Entity (e.g. the data center 
+owner) as well as the Large Load Interconnecting Transmission Owner (“LLITO”) and the Large 
+ 
+145 Sinnott Testimony at 15-16. 
+146 Id. at 10. 
+147 Id. 
+148 Id.
+--- PAGE 37 ---
+35 
+ 
+Load Eligible Customer in the Cost Recovery Agreement.149  The proposed approach is both 
+practical and lawful. Practically, requiring the Large Load to be a signatory to the agreement puts 
+the cost obligation, credit support, and exit fee on the party that controls whether the load shows 
+up and causes the network upgrades. An agreement that does not directly bind the Large Load 
+Entity risks exposing other entities, such as the local utility and smaller ratepayers, to risk of 
+non-recovery.150 Such an approach would not be just and reasonable. Moreover, the recently 
+enacted ratepayer protection provisions in BAAJA require large load customers to pay the “full 
+cost of the transmission service they require.”151 Including the large load customer as a party to 
+the Cost Recovery Agreement helps achieve that goal. 
+The New England Transmission Owners’ proposed Cost Recovery Agreement 
+configuration is also consistent with the Federal Power Act’s approach to federalism. Section 
+205(c) reaches “all contracts which in any manner affect or relate to” jurisdictional rates, 
+regardless of the identity of the counterparty.152 An agreement that allocates the cost of 
+jurisdictional transmission facilities directly affects those rates. As the Commission itself has 
+explained, “[t]he costs of those upgrades to the transmission system (i.e., network upgrades) 
+necessary to provide transmission service to Eligible Customers on behalf of large loads are 
+inputs to jurisdictional transmission rates, and thus directly affect the Commission-jurisdictional 
+rates paid by transmission customers.”153 Nor does the proposed Cost Recovery Agreement 
+encroach on state authority by setting the terms and conditions of retail service. To the contrary, 
+the proposed Agreement leaves to the states everything the Federal Power Act reserves to them: 
+ 
+149 See Joint New England Transmittal at 54. 
+150 See Joint New England Transmittal at 61-63. 
+151 H.R. 2347, 119th Cong. § 2107(a)(1)(D) (2026) (enacted). 
+152 16 U.S.C. § 824d(c). 
+153 ISO-NE Show Cause Order at P 66.
+--- PAGE 38 ---
+36 
+ 
+retail rates and design; which entities may serve retail load; siting; and how FERC-approved 
+transmission costs are divided among retail classes. And, to the extent there is any doubt about 
+whether specific terms in the agreement encroach on state authority, the remedy is to ask for 
+clarification regarding those specific provisions, rather than disavow in its entirety the ability of 
+the New England Transmission Owners to require Large Load customers to sign pro forma 
+agreements. 
+III. 
+CONCLUSION 
+For the foregoing reasons, the Commission should reject the joint filing by ISO New 
+England and New England Transmission Owners and deny their request to terminate the section 
+206 proceeding. The proposed revisions are not uniformly just and reasonable because (a) the 
+definition of large loads is not appropriately tailored, and (b) the Cost Recovery Agreement fails 
+to ensure that large loads pay for their full costs of network upgrades and transmission service. 
+Rather than wait for ISO New England and New England Transmission Owners to attempt to 
+address these issues, which could result in another round of compliance filings, the Commission 
+should lift its abeyance in its section 206 proceeding and establish a replacement rate rectifying 
+these key issues, as well as implementing the Bring Your Own New Capacity requirement, Price-
+Based Dispatch Mechanism for Non-Firm Transmission Service, and accompanying study 
+processes and transmission service options submitted under ISO New England’s sole section 205 
+filing rights.  
+ 
+Signatures on Following Page
+--- PAGE 39 ---
+37 
+ 
+Date: December 4, 2026 
+ 
+ 
+ 
+Respectfully submitted, 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+/s/ Ada Statler  
+Ada Statler 
+Senior Associate Attorney, Clean Energy 
+Earthjustice  
+180 Steuart St. #194330  
+San Francisco, CA 94105 
+astatler@earthjustice.org 
+ 
+/s/ Jennifer Yun  
+Jennifer Yun 
+Senior Attorney, Clean Energy 
+Earthjustice  
+1250 I St. NW, 4th Floor 
+Washington, DC 20005 
+jyun@earthjustice.org  
+ 
+Counsel for Sierra Club 
+ 
+ 
+/s/ Phelps Turner 
+Phelps Turner 
+Senior Attorney 
+Environmental Defense Fund 
+257 Park Ave South 
+New York, NY 10010 
+pturner@edf.org  
+ 
+ 
+/s/ Erin Smith 
+Erin Smith 
+Energy and Grid Policy Director 
+Environmental League of Massachusetts 
+15 Court Square #1000 
+Boston, MA 02108 
+esmith@environmentalleague.org 
+ 
+/s/ Nick Krakoff  
+Nick Krakoff 
+Director of Clean Grid 
+Conservation Law Foundation 
+27 North Main Street 
+Concord, NH 
+nkrakoff@clf.org 
+ 
+s/ Casey A. Roberts 
+Casey A. Roberts 
+Director, RTO Advocacy 
+Sustainable FERC Project 
+Natural Resources Defense Council 
+1536 Wynkoop St. Suite 222 
+Denver, Colorado, 80202 
+(312) 847-6829 
+croberts@nrdc.org 
+ 
+ 
+/s/ Jackson Morris 
+Jackson Morris 
+Director, State Power Sector 
+Natural Resources Defense Council 
+40 West 20th St, 
+New York, NY 10011 
+jmorris@nrdc.org
+--- PAGE 40 ---
+CERTIFICATE OF SERVICE 
+ 
+I hereby certify that the foregoing has been served in accordance with 18 C.F.R. § 
+385.2010 upon each party designated on the official service list in this proceeding by email. 
+ 
+ 
+DATED: December 4, 2026  
+ 
+ 
+ 
+ 
+ 
+/s/ Ada Statler  
+Ada Statler 
+Senior Associate Attorney, Clean Energy 
+Earthjustice  
+180 Steuart St. #194330  
+San Francisco, CA 94105 
+astatler@earthjustice.org
+--- PAGE 41 ---
+ATTACHMENT EXHIBIT 1 
+ 
+ 
+Testimony of Myra Sinnott, Ivystellar Consulting 
+In Support of Protest of Public Interest Organizations
+--- PAGE 42 ---
+Exhibit 1 Contents 
+ 
+ISO-NE Large Load Cost Recovery – Expert Testimony ............................................................................. 1 
+I. Introduction and Qualifications ............................................................................................................. 1 
+II. Purpose and Summary of Testimony ................................................................................................... 2 
+III. ISO-NE's Proposed Cost Recovery Framework ................................................................................. 3 
+IV. Transmission Cost Allocation and Pricing Principles: ....................................................................... 5 
+A. 
+Cost Causation and Beneficiary Pays Principles ......................................................................... 5 
+B. "Higher of," "And," and Disaggregated Pricing ............................................................................... 6 
+V. ISO-NE's Use of "Higher Of" Pricing in This Context Shifts Costs .................................................... 8 
+VI. Large Loads Warrant Disaggregated Pricing .................................................................................... 11 
+A. Comparison to Generators .............................................................................................................. 11 
+B. Comparison to Ordinary Loads ...................................................................................................... 13 
+VII. Consistency with the Show Cause Order and the Ratepayer Protection Pledge ............................. 15 
+VIII. Recommendations and Conclusion ................................................................................................ 17 
+EXHIBIT MS-1 .......................................................................................................................................... 19 
+VERIFICATION......................................................................................................................................... 24
+--- PAGE 43 ---
+1 
+ 
+ISO-NE Large Load Cost Recovery – Expert Testimony 
+UNITED STATES OF AMERICA BEFORE THE FEDERAL ENERGY REGULATORY 
+COMMISSION 
+ISO New England Inc. — Docket No. ER27-484-000, ISO New England Inc., et al. — Docket No. EL26-
+72-000 
+PREPARED TESTIMONY OF MYRA SINNOTT ON BEHALF OF PUBLIC INTEREST 
+ORGANIZATIONS 
+December 4, 2026 
+I. Introduction and Qualifications 
+Q. Please state your name and business address. 
+A. My name is Myra Sinnott. I am the Founder and Principal of IvyStellar Consulting, located in 
+Nashville, Tennessee. 
+Q. On whose behalf are you testifying? 
+A. I am testifying on behalf of Public Interest Organizations, including: Sierra Club, represented by 
+Earthjustice; Conservation Law Foundation; Environmental Defense Fund; Environmental League of 
+Massachusetts; Natural Resources Defense Council; and the Sustainable FERC Project. 
+Q. Please describe your professional background. 
+A. IvyStellar Consulting advises clients on energy interconnection and transmission policy, including 
+FERC regulation, large load interconnection, transmission planning, and regulatory strategy. My clients 
+include developers, advocates, and large energy users navigating grid interconnection. One of my clients 
+is Americans for a Clean Energy Grid, where I serve as Regulatory Director and focus on advocating at 
+the Federal Energy Regulatory Commission (FERC) and the US Department of Energy (DOE) on the 
+build out of the high capacity transmission system as well as supporting the improvement of siting and 
+permitting of this infrastructure. Before founding IvyStellar, I served as Vice President of Interconnection 
+and Policy at Silicon Ranch, a utility-scale solar developer, and as Head of Interconnection at LightShift 
+Energy, where I also developed distribution-connected battery storage projects. Prior to that, I was an 
+analyst and interconnection policy subject matter expert in the Office of Energy Policy and Innovation at 
+FERC, where I worked on generator interconnection filings across the country, was a policy lead on 
+Order No. 845, and was the staff lead on Order No. 2023. That work gave me direct experience with how
+--- PAGE 44 ---
+2 
+ 
+interconnection study results and upgrade costs move through tariffs and into customer rates. Including 10 
+years consulting with the DOE and the US Department of Defense on energy efficiency and renewable 
+energy development, I have 20 years of experience in this field. I received a Master of Environmental 
+Management from the Yale School of the Environment and a Bachelor of Science in Wildlife and 
+Fisheries Conservation at the University of Massachusetts-Amherst. My résumé is attached as Exhibit 
+MS-1. 
+II. Purpose and Summary of Testimony 
+Q. What is the purpose of your testimony? 
+A. I evaluate whether the cost recovery provisions in the Section 205 filing by ISO New England Inc. 
+(ISO-NE) and the Participating Transmission Owners (PTOs) protect other transmission customers from 
+the costs of serving large loads, as the Commission's Show Cause Order requires. I focus on the Cost 
+Recovery Charge in the proposed Large Load Cost Recovery Agreement (LLCRA), Attachment V to the 
+ISO-NE Open Access Transmission Tariff (OATT). 
+Q. Please summarize your conclusions. 
+A. I reach four conclusions. 
+1. Because a large load’s payments for using the existing network are credited against the cost of its 
+own upgrades, the Cost Recovery Charge is "higher of" pricing in practice. A large load pays 
+either its transmission service charges associated with use of the existing transmission grid or the 
+revenue requirement of the network upgrades it causes, whichever is greater, but never both.  
+2. That design does not hold other customers harmless in any meaningful sense. PTOs state that it 
+keeps transmission rates from rising, but it functionally lets the large load claim access to the 
+existing transmission system and any new needs arising from cumulative system changes without 
+paying for these costs. Other customers effectively subsidize a portion of the large load's 
+upgrades. 
+3. The rationale for the Commission's 1994 "higher of" policy does not apply to large loads in an 
+RTO. That policy was designed to keep vertically integrated utilities from overcharging 
+competitors. Large loads are not competitors, ISO-NE has no native load, and the Commission 
+already permits forms of "and" pricing in RTO markets. 
+4. ISO-NE's proposal is also inconsistent with the cost causation and beneficiary pays principles. 
+The network upgrades at issue are identified in the large load's own system impact study, would 
+not be built but for that load, and primarily benefit that load. Yet whenever the large load's
+--- PAGE 45 ---
+3 
+ 
+service payments are credited against their cost, part of that cost is borne by other customers who 
+neither caused the upgrades nor benefit from them in proportion to what they pay. 
+ 
+ 
+ 
+ 
+5. The Commission should require disaggregated pricing. Large loads should pay the embedded-
+cost transmission rate for the existing network and, separately, the full revenue requirement of the 
+network upgrades they cause, without netting one against the other. 
+Q. Do you support other parts of the LLCRA? 
+A. Yes. The direct assignment of sole-use facilities, the Exit Fee equal to net book value, and credit 
+support posted by the large load itself are sound protections. My concern is limited to how the Cost 
+Recovery Charge is calculated. 
+III. ISO-NE's Proposed Cost Recovery Framework 
+Q. How would large loads take transmission service under the proposal? 
+A. Large loads would take one of three new services: Firm, Non-Firm, or Interim Contract Demand 
+Service (FCDS, NFCDS, ICDS), with local equivalents under Schedule 21. Under new Schedule 9A, the 
+regional rates for these services "will be numerically identical to the RNS rate," the Regional Network 
+Service rate that other network customers pay.1 In other words, the large load pays the same embedded-
+cost rate as every other customer for use of the network. 
+Q. How would large loads pay for the facilities built to serve them? 
+A. The LLCRA uses four mechanisms.2 
+• 
+Direct Assignment Facilities. Sole-use facilities, analogous to a generator's interconnection 
+customer interconnection facilities, are paid for by the large load on a reimbursable basis and 
+never enter transmission rates. 
+• 
+Cost Recovery Charge. This is the mechanism for network upgrades, discussed below. 
+ 
+1 ISO New England Inc. & Participating Transmission Owners Administrative Committee, Transmittal Letter, 
+Revisions Related to the Integration of Large Loads to the Transmission System, Docket No. ER27-484-000, at 75 
+(filed Nov. 13, 2026) (Transmittal). 
+2 Id. at 59.
+--- PAGE 46 ---
+4 
+ 
+• 
+Exit Fee. On early termination, the large load pays the net book value of the upgrades plus 
+decommissioning costs. 
+• 
+Credit Support. The large load posts security before and after commercial operation. 
+Q. How is the Cost Recovery Charge calculated? 
+A. The LLCRA sets the charge as follows:3 
+Annual Cost Recovery Charge = Large Load Revenue Requirement – Applicable Transmission Service 
+Payments 
+The Large Load Revenue Requirement is "the gross cost of LLITO's Network Upgrades multiplied by the 
+applicable Regional or Local Carrying Charge Factor." The LLITO is the Large Load Interconnecting 
+Transmission Owner, the transmission owner whose system the large load connects to and that builds and 
+owns the network upgrades. The Applicable Transmission Service Payments are the payments made for 
+the FCDS, NFCDS, or ICDS reserved for the large load. The charge applies only "when necessary," 
+meaning only when the upgrade revenue requirement exceeds the service payments.4 Cost Recovery 
+Charge payments are credited against the transmission owner's revenue requirement. 
+Q. What do the PTOs claim this accomplishes? 
+A. The PTOs state that the difference "is the net impact of the upgrades on transmission rates," and that 
+paying it "holds other transmission customers harmless from the rate impacts of LLITO's Network 
+Upgrades."5 They describe the large load's service payments as supporting "the costs of the entire 
+transmission network," so that, together with the Cost Recovery Charge, the upgrades "will result in no 
+increase in the transmission rates of other customers."6 
+Q. Do you agree with this characterization? 
+A.  As explained in the following sections, the PTOs' claim that the upgrades will result in no increase in 
+the transmission rates of other customers obscures the fact that the large load's ordinary transmission 
+service payments are credited against the cost of its own upgrades. Those payments would otherwise help 
+cover their per-megawatt cost of the existing network. The result is "higher of" pricing: other customers 
+see no rate increase, but they absorb part of the cost of serving the large load through rate relief they 
+never receive. That outcome departs from the cost causation and beneficiary pays principles, which call 
+ 
+3 Id. at 60. 
+4 Id. at 55, 60. 
+5 Id. at 60. 
+6 Id. at 55.
+--- PAGE 47 ---
+5 
+ 
+for the customer that causes and benefits from new facilities to pay for them. Holding rates flat is not the 
+same as preventing a cost shift. 
+ 
+IV. Transmission Cost Allocation and Pricing Principles:  
+A. Cost Causation and Beneficiary Pays Principles 
+Q. What is the cost causation principle? 
+A. Cost causation is a foundational principle of utility ratemaking stating that the rates charged for 
+electric service should reflect the costs of providing it.7 Courts require that "all approved rates reflect to 
+some degree the costs actually caused by the customer who must pay them."8 The Commission need not 
+allocate costs with exacting precision, but the costs a customer pays must reasonably track the costs it 
+causes.9 
+Applied to large loads, the principle is straightforward. The network upgrades identified in a large load's 
+interconnection studies would not be built but for that load. The large load causes those costs, and under 
+the cost causation principle it should pay them. The same "but for" test is the basis for ISO-NE's 
+assignment of generator network upgrade costs, discussed in Section VI. 
+Q. What is the beneficiary pays principle? 
+A. The beneficiary pays principle holds that the costs of transmission facilities should be allocated to 
+those who benefit from them, in rough proportion to those benefits. Courts treat it as an application of 
+cost causation: the Commission may not require customers to pay for facilities from which they derive no 
+benefits, or benefits "trivial in relation to the costs sought to be shifted" to them.10 In Order No. 1000, the 
+Commission adopted it as its first regional cost allocation principle, requiring that costs be allocated "in a 
+manner that is at least roughly commensurate with estimated benefits."11 Where benefits are hard to 
+quantify, the Commission may approve an allocation if it has "an articulable and plausible reason to 
+ 
+7 Old Dominion Elec. Coop. v. FERC, 898 F.3d 1254, 1255 (D.C. Cir. 2018); see also El Paso Elec. Co. v. FERC, 
+832 F.3d 495, 505 (5th Cir. 2016) (describing the principle as "foundational"). 
+8 K N Energy, Inc. v. FERC, 968 F.2d 1295, 1300 (D.C. Cir. 1992). 
+9 Old Dominion, 898 F.3d at 1260; see also Illinois Commerce Comm'n v. FERC, No. 11-3421, slip op. at 13 (7th 
+Cir. June 7, 2013) (where benefits cannot be precisely quantified, "if crude is all that is possible, it will have to 
+suffice"). 
+10 Illinois Commerce Comm'n v. FERC, 576 F.3d 470, 476 (7th Cir. 2009); see also id. ("To the extent that a utility 
+benefits from the costs of new facilities, it may be said to have 'caused' a part of those costs to be incurred . . . ."). 
+11 Transmission Planning and Cost Allocation by Transmission Owning and Operating Public Utilities, Order No. 
+1000, 136 FERC ¶ 61,051, at P 622 (2011).
+--- PAGE 48 ---
+6 
+ 
+believe that the benefits are at least roughly commensurate" with the costs allocated.12 Courts describe the 
+goal as ensuring that "burden is matched with benefit."13 
+The principle is often invoked to keep a single party from bearing the full cost of a project whose benefits 
+are diffuse.14 The same logic runs in the other direction. When the benefits of a facility are concentrated 
+in one customer, that customer should bear its cost. Network upgrades built to serve a large load primarily 
+benefit that load, and other customers receive little or no benefit from them. Where an upgrade does 
+provide broader system benefits, the system-wide benefit test discussed in Section VI can allocate that 
+share more widely. For large loads, cost causation and beneficiary pays point to the same answer: the 
+large load should pay the full cost of its network upgrades. 
+B. "Higher of," "And," and Disaggregated Pricing 
+Q. What are the two cost measures generally at issue in transmission pricing? 
+A. Embedded cost is the depreciated cost of the existing, integrated transmission system, plus operating 
+costs and a return, spread across all users. It is the basis of the RNS rate. Incremental cost is the cost of 
+expanding the system to serve a particular customer, such as the network upgrades identified for a large 
+load. Incremental cost can be higher or lower than embedded cost, depending on how expensive new 
+facilities are relative to the historical average.15 
+Q. What is "higher of" pricing? 
+A. Under the Commission's 1994 Transmission Pricing Policy Statement, a transmission provider that 
+expands its system to serve a customer may charge the higher of the embedded-cost rate or the 
+incremental-cost rate, but not both.16 The stated purposes were to hold native load customers harmless, 
+give third-party customers the lowest reasonable cost-based price, and prevent the provider from 
+extracting monopoly rents.17 
+Q. What is "and" pricing? 
+ 
+12 Illinois Commerce Comm'n, 576 F.3d at 477; see also Illinois Commerce Comm'n, No. 11-3421, slip op. at 13 
+(quoting same). 
+13 BNP Paribas Energy Trading GP v. FERC, No. 12-1242, slip op. at 9 (D.C. Cir. Feb. 21, 2014). 
+14 Id., slip op. at 7 ("The flip side of the principle is that the Commission generally may not single out a party for the 
+full cost of a project, or even most of it, when the benefits of the project are diffuse."). 
+15 Grid Strategies LLC, Federal Transmission Pricing, Vol. 1, at 12–14 (May 2026) (Grid Strategies Vol. 1). 
+16 Inquiry Concerning the Commission's Pricing Policy for Transmission Services Provided by Public Utilities 
+Under the Federal Power Act, Policy Statement, 59 Fed. Reg. 55,031 (Nov. 3, 1994), 69 FERC ¶ 61,086 (1994) 
+(Transmission Pricing Policy Statement). 
+17 Grid Strategies Vol. 1 at 14–16.
+--- PAGE 49 ---
+7 
+ 
+A. In the context of the 1994 Transmission Pricing Policy Statement, the Commission described "and" 
+pricing as charging a customer both the embedded cost and the incremental cost of the same service on 
+the same system. The issue traces to the earlier Pennsylvania Electric Company (Penelec) proceeding, in 
+which the Commission rejected an attempt to charge a generator both an embedded-cost rate and an 
+opportunity-cost rate because it would charge twice for the same transmission capacity.18 The 
+Transmission Pricing Policy Statement prohibits what it describes as "corporate 'and' pricing" because it 
+can make third parties pay more than the costs they cause and subsidize the provider's native load.19 
+Q. Has the Commission allowed "and" pricing in any setting? 
+A. Yes. In RTOs, the Commission has accepted forms of "and" pricing, such as a non-pancaked 
+embedded-cost access charge combined with an incremental charge for new facilities, and participant 
+funding of generator network upgrades in addition to the embedded rate.20 The Commission's reasoning is 
+that an independent RTO has no native load to favor, so the risk of undue discrimination is lower.21 
+Q. What is disaggregated pricing? 
+A. Disaggregated pricing prices each component of the system once, under a single cost measure, rather 
+than choosing one measure for the whole service. The Transmission Pricing Policy Statement itself 
+contemplated separate pricing for separate facilities, and the Commission has applied that idea since.22 In 
+2014, the Commission accepted a disaggregated rate structure for transmission service to a wind farm, in 
+which the interconnection customer paid the embedded rate for the portion of the planned generation that 
+could be served by the existing system, but the incremental cost for the portion that needed network 
+upgrades in order to be accommodated.23 
+ 
+18 Pennsylvania Electric Co., 58 FERC ¶ 61,278, at 61,874 (1992), order on reh'g, 60 FERC ¶ 61,034, at 61,122 
+(1992). 
+19 Transmission Pricing Policy Statement, 59 Fed. Reg. at 55,037; Grid Strategies Vol. 1 at 15–16, 19. 
+20 In practice, generators in RTO markets rarely pay the embedded rate themselves. They sell into the market at 
+nodal prices, and load-serving entities pay the rolled-in network service rate; a generator pays both its upgrade costs 
+and the embedded rate only when it takes point-to-point service, such as to export power across a seam. In exchange 
+for funding upgrades, RTO generators typically receive financial or deliverability rights, such as incremental 
+financial transmission rights or capacity interconnection rights. See generally Standardization of Generator 
+Interconnection Agreements and Procedures, Order No. 2003, 104 FERC ¶ 61,103 (2003). 
+21 Grid Strategies Vol. 1 at 18–22; Grid Strategies LLC, Federal Transmission Pricing, Vol. 2, at 36 (June 2026) 
+(Grid Strategies Vol. 2). 
+22 Transmission Pricing Policy Statement, 59 Fed. Reg. at 55,037 n.34; Pacific Gas & Electric Co., 178 FERC ¶ 
+61,068, at P 80 (2022). 
+23 NorthWestern Corp., 147 FERC ¶ 61,171, at P 53 (2014).
+--- PAGE 50 ---
+8 
+ 
+In applying this disaggregated pricing approach to large loads, the large load pays the standard network 
+rate for the portion of its demand the existing network can serve, and an incremental rate (the higher of 
+expansion cost or embedded cost) for the portion that requires upgrades. My recommendation follows this 
+approach, applied in ISO-NE through the RNS and local service rates plus the full revenue requirement of 
+the large load's upgrades. 
+Q. How does disaggregated pricing differ from the form of "and" pricing FERC has rejected? 
+A. FERC described unacceptable "and" pricing as charging two measures for the same facilities. 
+Disaggregated pricing charges one measure for each distinct set of facilities: embedded cost for facilities 
+that already exist, incremental cost for facilities that would not exist but for the large load. In this 
+construct, no facility is paid for twice. In Harvard Electricity Law Initiative’s words, these are "separate 
+charges for separate services."24 That is why disaggregated pricing avoids the double-charging concern 
+the Commission identified in Penelec while still assigning the large load its full cost responsibility. 
+Harvard Electricity Law Initiative therefore recommended that the Commission should clarify that the 
+“and” pricing prohibition never applied to large loads, and find that any rate below the network service 
+rate plus the full cost of the load’s network upgrades is unjust and unreasonable. Indeed, section 2107 of 
+the Bipartisan American Affordability and Jobs Act, which awaits signing into law at the time this 
+testimony was drafted, dictates this same outcome. 
+V. ISO-NE's Use of "Higher Of" Pricing in This Context Shifts Costs 
+Q. Why do you characterize the Cost Recovery Charge as "higher of" pricing? 
+A. The subtraction of the transmission service payments from the large load revenue requirements is the 
+concern. The large load always pays its transmission service charges; however it pays a Cost Recovery 
+Charge only when the upgrade revenue requirement exceeds those charges, and then only the difference. 
+Its total payment for transmission therefore equals whichever is greater: its embedded-cost service 
+payments or the revenue requirement of its upgrades. That is the definition of "higher of" pricing, applied 
+through a contract rather than a rate. 
+Q. What is the practical effect? 
+A. Every dollar the large load pays to use the existing network is credited toward the cost of its own 
+upgrades. The large load is treated as though its upgrades were the only part of the system it uses. But a 
+ 
+24 Id. at 14–16.
+--- PAGE 51 ---
+
+--- PAGE 52 ---
+10 
+ 
+in interconnection-style studies that are disproportionately triggered by large loads. In my Case A 
+example, other customers must make up for the $45 million per year the large load would have otherwise 
+paid . That is a cost shift, even if no one's rate goes up. Moreover, the illustrative example conservatively 
+assumes that the RNS rate is unaffected by the growth of large computational loads cumulatively for 
+simplicity’s sake, but in reality, this could lead to even greater cost shifts and potentially untraced upward 
+effects on rates. 
+Q. Does the LLCRA itself confirm that its standard is "no rate impact" rather than "no cost 
+shift"? 
+A. Yes. Appendix C-2 describes the Cost Recovery Charge as a make-whole payment "to eliminate the 
+rate impact of the LLRR on other transmission customers." It describes the take-or-pay obligation as one 
+under which the large load "bears 100% cost responsibility for the CRC," that is, for the residual charge, 
+not for the revenue requirement of its upgrades.25 
+Q. Are there other ways the formula may understate the large load's cost responsibility? 
+A. Yes, three. 
+• 
+A formula, not actual costs. Each January, Appendix C-2 resets the Large Load Revenue 
+Requirement by applying the transmission owner's current carrying charge factor to the gross cost 
+of the upgrades. It does not true up to the actual revenue requirement of the specific facilities, 
+including later capital additions or replacements. Only the non-firm service calculation is trued 
+up, and only to actual demand.26 
+• 
+Rising service payments. As the RNS rate rises, the large load's service payments rise, and the 
+Cost Recovery Charge falls by the same amount. Increases in the cost of the whole network, 
+which all customers bear, reduce what the large load pays for its own upgrades. Appendix C-2 
+resets both figures each January.27 
+• 
+Upgrades outside the LLCRA. Upgrades driven by aggregate large load growth and planned 
+through the regional process are not assigned to any large load and would be recovered from all 
+customers. 
+ 
+25 Proposed ISO-NE OATT, Attachment V, Large Load Cost Recovery Agreement, App. C-2, Docket No. ER27-
+484-000 (LLCRA). 
+26 Id. 
+27 Id.
+--- PAGE 53 ---
+11 
+ 
+VI. Large Loads Warrant Disaggregated Pricing 
+Q. Why shouldn't the Commission simply apply its existing "higher of" policy to large loads? 
+A. The "higher of" policy should not be applied because the reasons for that policy are not present in this 
+situation. The 1994 policy addressed a specific problem: vertically integrated utilities charging rival 
+generators and wholesale customers more than the cost of service, to protect their own generation and 
+native load. Barring "and" pricing kept utilities from charging competitors twice. A data center is not 
+competing with the transmission owner in any market. It is buying delivery service to consume power.28 
+And in ISO-NE, transmission service is administered by an independent RTO with no native load, the 
+setting where the Commission has already allowed forms of "and" pricing.29 This difference in context 
+has also been explained by the Harvard Electricity Law Initiative.30 
+Q. Has the Commission found a large load's rate unjust because it covered only the cost of 
+upgrades? 
+A. Yes. In Duke Energy Carolinas, the Commission found a rate unjust and unreasonable where a large 
+load would have paid only for its upgrades during the initial contract term.31 While ISO-NE's Cost 
+Recovery Charge is structured differently in terms of the timelines of recovery involved, it produces a 
+similar result whenever a large load's upgrade revenue requirement exceeds its service payments: in those 
+years, the large load's payments cover its upgrades and nothing more. 
+A. Comparison to Generators 
+Q. Are network upgrades to enable large load interconnection similar to network upgrades to 
+enable generator interconnection?  
+A. Network upgrades for large loads and for generators are similar in that neither large loads nor 
+generators can come online and be commercially operational without the network upgrades.  A 
+generator's deliverability upgrades let it reach load across the region, and a large load's upgrades let it 
+draw power from generation across the region. Both rely on the whole network, in opposite directions.  
+Q. How would large loads and generators pay for network upgrades under the current proposal? 
+ 
+28 ELI Comment at 14–16; see Tenneco Gas v. FERC, 969 F.2d 1187, 1196 (D.C. Cir. 1992). 
+29 Grid Strategies Vol. 1 at 18–21. 
+30 Comment of the Harvard Electricity Law Initiative, Docket No. RM26-4-000, at 12–16 (Apr. 15, 2026) (ELI 
+Comment). 
+31 Duke Energy Carolinas, LLC, 193 FERC ¶ 61,237, at PP 18–20 (2025); ELI Comment at 14–16.
+--- PAGE 54 ---
+12 
+ 
+A. In ISO-NE, load pays the embedded cost of the transmission network through RNS and local service 
+rates. Generators in an RTO generally pay no transmission service charges, except when they take point-
+to-point service. So a generator's deliverability rests on a network that load pays for, and the generator's 
+only contribution is the full cost of its own upgrades. A large load belongs to the customer class that 
+funds the network. Charging it the full cost of its upgrades plus the same network rate every other load 
+pays gives it the generator's upgrade treatment and the ordinary load's network obligation. Netting one 
+against the other gives it less than either. 
+Q. Do network upgrades for generators have different beneficiaries than network upgrades for 
+large loads? 
+A. A generator's upgrades add supply that serves load across the region, increasing competition, capacity, 
+and reliability for all customers. That broad benefit was a main reason the Commission adopted crediting 
+in Order No. 2003, and it is why ISO-NE allocates regionally any generator upgrade found to provide 
+system-wide reliability benefits. Upgrades built for a large load are identified in that load's own system 
+impact study as needed to serve it, so they mainly enable that load's own consumption.32  
+Q. How does ISO-NE treat generator network upgrades? 
+A. ISO-NE uses participant funding under Schedule 11 of its OATT, an independent entity variation from 
+the Order No. 2003 pro forma. For current interconnection projects (Category C), the generator pays its 
+share of any upgrade cost that "would not have been incurred but for the interconnection." It receives no 
+transmission service credits and no reimbursement.33 The exception is an upgrade that ISO-NE 
+determines "provides benefits to the system as a whole," which is allocated like a Reliability 
+Transmission Upgrade.34 In 2024, the Commission found that ongoing operation and maintenance costs 
+of generator network upgrades may no longer be assigned to interconnection customers; those costs now 
+flow into transmission rates.35 
+Q. How does that compare with the treatment of large loads under the LLCRA? 
+ 
+32 LLCRA, recitals (LLITO's Network Upgrades are those "needed to serve the Large Load Facility and address the 
+system and reliability impacts thereof"); id. art. 1 (defining LLITO's Network Upgrades as the upgrades "identified 
+in the Large Load System Impact Study for the Large Load Eligible Customer"). 
+33 ISO New England Inc., Transmission, Markets and Services Tariff, § II (ISO-NE OATT), Schedule 11 § 5; id. 
+Schedule 12 § B.1. 
+34 ISO-NE OATT, Schedule 11 § 5. 
+35 RENEW Northeast, Inc. v. ISO New England Inc., 189 FERC ¶ 61,216 (2024); ISO New England Inc., 191 FERC 
+¶ 61,100 (2025); ISO New England Inc., Docket No. ER25-1324-001 (July 17, 2025) (delegated letter order).
+--- PAGE 55 ---
+13 
+ 
+A. Large loads would receive more favorable treatment than generators. A generator pays the full capital 
+cost of its network upgrades with no offset. A large load would have its upgrade revenue requirement 
+reduced, dollar for dollar, by what it pays for transmission service, and in many cases would pay nothing 
+toward its upgrades beyond its ordinary service charges. This is despite the PTOs' statement that the 
+LLCRA's construction terms are modeled on the generator interconnection agreement and that network 
+upgrades for network service requests are allocated "in the same manner as generator upgrades under 
+Schedule 11."36 
+Q. The PTOs might respond that generators receive no credits because they pay no transmission 
+service charges, so there is nothing to credit. How do you respond? 
+A. This response supports my point. The large load's service payments pay for something separate: use of 
+the existing integrated network, the same service every other network customer buys at the same rate. 
+Using those payments to offset the cost of new facilities built for the large load treats one service as 
+payment for another. The consistent approach, and the one ISO-NE already applies to generators, is that 
+the customer who causes an upgrade pays for it in full. For large loads, that means paying for the 
+upgrades in addition to, not instead of, the service they take on the existing network. 
+B. Comparison to Ordinary Loads 
+Q. How does the ISO-NE Tariff treat upgrades needed to serve new load that a network customer 
+requests? 
+ 
+A. The same way it treats generator upgrades. The costs of new facilities required to interconnect new 
+Regional Network Load are "charged to the Network Customer in accordance with Commission policy 
+and Schedules 11 and 12."37 Upgrade costs identified in cluster studies of Regional Network Service 
+requests are allocated to the requesting customers "in a manner consistent with the means by which costs 
+for Generating Facility related upgrades are allocated."38 That network customer continues to pay the 
+Regional Network Service rate for its use of the system and receives no credit against those charges for 
+the upgrade costs it pays.  
+In other words, ISO-NE already applies disaggregated pricing to network customers that request new 
+service: they pay the network rate and their upgrade costs. The LLCRA would give large loads, the 
+ 
+36 Transmittal at 68. 
+37 ISO-NE OATT § II.18.2. 
+38 Id. § II.19.4(a)(i); id. Schedule 11 § 5.
+--- PAGE 56 ---
+14 
+ 
+customers whose upgrades are likely to be the largest, a more favorable arrangement than other network 
+customers receive today. 
+Q. The PTOs may argue that ordinary load growth, such as new housing or commercial 
+development, is paid for by all customers. How do you respond? 
+A. That is a different situation. A Network Customer is typically a distribution utility, municipal light 
+department, or cooperative, and its Regional Network Load is all of the load it designates for Regional 
+Network Service.39 Diffuse growth in that load, such as new homes and small businesses, is forecast in 
+aggregate and addressed through ISO-NE's regional system planning, with the resulting reliability 
+upgrades shared across customers. A large load is different. It arrives as a single, identified request, with 
+its own system impact study and its own set of upgrades. In that respect it resembles a network customer's 
+request to interconnect a new delivery point, which the Tariff already treats on a participant-funded basis, 
+rather than the diffuse growth that regional planning is designed to address. 
+ 
+Q. Does the size of these loads matter for the pricing question? 
+A. Yes. A single large load can require hundreds of millions of dollars of upgrades; the PTOs themselves 
+describe exposures that "could easily run to the hundreds of millions of dollars."40 Grid Strategies reports 
+more than 150 GW of projected U.S. summer peak growth from 2025 to 2030, about 130 GW of it tied to 
+large loads.41 At that scale, the gap between "higher of" and full cost responsibility is significant for other 
+customers. 
+Q. Why is disaggregated pricing preferable to "and" pricing or mandatory "higher of" pricing? 
+A. Mandatory "higher of" pricing would still let the large load pay only one measure and would not fix 
+the problem I describe. Conventional "and" pricing raises the double-recovery concern Grid Strategies 
+identifies.42 Disaggregated pricing assigns the large load its full cost responsibility, once for each facility, 
+using cost measures the Commission already accepts. 
+ 
+39 ISO New England Inc., Transmission, Markets and Services Tariff, § I.2.2 (defining "Network Customer" as "a 
+Transmission Customer receiving RNS or LNS" and "Regional Network Load" as "the load that a Network 
+Customer designates for Regional Network Service"). 
+40 Transmittal at 61. 
+41 Grid Strategies Vol. 2 at 7. 
+42 Grid Strategies Vol. 2 at 33–37.
+--- PAGE 57 ---
+15 
+ 
+VII. Consistency with the Show Cause Order and the Ratepayer Protection Pledge 
+Q. What did the Show Cause Order ask of ISO-NE on cost recovery? 
+A.  The Commission preliminarily found that the ISO-NE Tariff "lacks adequate mechanisms to mitigate 
+the risk of cost shifting among transmission customers," and called for a cost recovery agreement that 
+helps "ensure that Eligible Customers bear the risk and are ultimately responsible for costs incurred to 
+provide transmission service, including the cost of Network Upgrades," when they take service on behalf 
+of large loads.43 Commissioner Chang warned that agreements "untethered from any assessment of the 
+actual cost of providing transmission service induced by individual large loads" may not adequately 
+protect other customers.44 
+Q. Does the Cost Recovery Charge meet that standard? 
+A. Only partly. It ties the charge to the cost of the upgrades, which addresses Commissioner Chang's 
+concern about untethered contributions. But because it nets service payments against that cost, the 
+Eligible Customer and the large load it serves are not "ultimately responsible" for the cost of the large 
+load's upgrades whenever the ordinary service payments exceed them. In those cases, the upgrades are 
+effectively funded from payments that would otherwise pay for system-wide transmission the large load 
+also utilizes. 
+Q. What is the Ratepayer Protection Pledge, and how does it bear on this proceeding? 
+A. On March 4, 2026, the President issued a proclamation establishing the Ratepayer Protection Pledge, 
+which seven technology companies accepted that day.45 The proclamation states that data center 
+developers "must pay for the full cost of the energy and infrastructure needed to build and operate data 
+centers." Companies that accept the Pledge commit to "pay for all new power delivery infrastructure 
+upgrades to service their data centers," and to do so "whether they use the electricity or not."46 
+Commissioner LaCerte's concurrence in this proceeding stated his expectation that ISO-NE would design 
+proposals that "dovetail with the efforts on the retail side to implement the Ratepayer Protection Pledge, 
+protect customers, and ensure that large loads cover the costs" they cause.47 A pricing design under which 
+ 
+43 ISO New England Inc., 195 FERC ¶ 61,215, at PP 74–75 (2026) (Show Cause Order). 
+44 Id. at P 4 (Chang, Comm'r, concurring) (quoted in Transmittal at 62). 
+45 Proclamation No. 11014, Ratepayer Protection Pledge, 91 Fed. Reg. 11,439 (Mar. 9, 2026). 
+46 Id. at 11,439–40. 
+47 Show Cause Order (LaCerte, Comm'r, concurring).
+--- PAGE 58 ---
+16 
+ 
+the large load's existing-network payments are credited toward its new infrastructure falls short of paying 
+for all new delivery infrastructure. Disaggregated pricing delivers what the Pledge promises. 
+Q. Would disaggregated pricing interfere with state authority over retail rates? 
+A. No. The Cost Recovery Charge is already a transmission-level charge under a Commission-
+jurisdictional agreement. Changing how it is calculated stays within that framework. States remain free to 
+decide how large-load costs flow through retail tariffs, and federal rules that assign costs to large loads 
+make it easier for states to protect their customers.48 
+Q. How does your recommendation align with the Ratepayer Protection provisions of the 
+Bipartisan American Affordability and Jobs Act? 
+A. My recommendation aligns with these provisions directly. The Bipartisan American Affordability and 
+Jobs Act (BAAJA) passed the Senate on November 19, 2026, and the House on December 1, 2026, and is 
+awaiting the President's signature. Section 2107(a)(1)(A) states that "it is not just and reasonable within 
+the meaning of sections 205 and 206 of the Federal Power Act (16 U.S.C. 824d, 824e) for any public 
+utility or transmitting utility to maintain rates, terms, or conditions of service that, by their terms, charge 
+less than the embedded costs and incremental expansion costs to eligible computational load customers 
+seeking transmission service on behalf of computational load owners and computational load 
+operators."49 Section 2107(a)(1)(C) adds that the costs incurred to provide that service should be "fully 
+assigned" to those customers "to minimize or avoid the cost burden on other customers."50 
+That is the disaggregated pricing I recommend: the embedded-cost rate for the existing network plus the 
+incremental cost of the upgrades the large load causes. ISO-NE's Cost Recovery Charge charges the 
+higher of the two, which by its terms is less than both, so it would not meet the BAAJA standard for any 
+computational load, such as a data center, taking service under the LLCRA. Unlike BAAJA's direction to 
+the Commission to revise the 1994 Transmission Pricing Policy Statement within 90 days, this provision 
+speaks directly to what rates are just and reasonable. 
+BAAJA's "fully assigned" standard also reaches the other gaps I identified in Section V. For example, 
+fully assigning the costs of serving a large load means basing the Cost Recovery Charge on the actual 
+revenue requirement of the upgrades, trued up annually, rather than a formula applied to gross cost. 
+ 
+48 Grid Strategies Vol. 2 at 19, 27. 
+49 Bipartisan American Affordability and Jobs Act of 2026, H.R. 2347, 119th Cong. § 2107(a)(1)(A) (as passed by 
+the Senate, Nov. 19, 2026, and the House, Dec. 1, 2026) (BAAJA). 
+50 Id. § 2107(a)(1)(C).
+--- PAGE 59 ---
+17 
+ 
+Similarly, it means a charge that does not fall as RNS rates rise, which removing the netting would 
+accomplish.  
+VIII. Recommendations and Conclusion 
+Q. What do you recommend the Commission do? 
+A. I recommend the Commission accept the LLCRA framework but direct ISO-NE and the PTOs to make 
+the following changes on compliance. 
+1. Remove the netting. Set the annual Cost Recovery Charge equal to the full Large Load Revenue 
+Requirement, without subtracting the large load's transmission service payments. 
+2. Keep the embedded-rate charge, without double recovery. Continue to charge large loads the 
+Schedule 9A and local service rates for use of the existing network. No further adjustment is 
+needed to prevent double recovery: the upgrades are recovered through the transmission owner's 
+formula rate, reduced by Cost Recovery Charge payments,51 so crediting the full revenue 
+requirement removes them from the rates the large load pays. 
+3. Base the charge on actual costs. Require an annual true-up of the Large Load Revenue 
+Requirement to the actual revenue requirement of the upgrades, including return, depreciation, 
+taxes, operation and maintenance, and later capital additions, for the life of the facilities. 
+4. Keep the crediting. Continue to credit Cost Recovery Charge and Exit Fee payments against the 
+transmission owner's revenue requirement, so that there is not double recovery of these charges. 
+5. Require transparency. Require annual informational filings reporting, for each LLCRA, the 
+upgrade cost, the Large Load Revenue Requirement, transmission service payments, and Cost 
+Recovery Charge collected. 
+6. Address regional upgrades. Direct ISO-NE to explain how it will assign to large loads the costs 
+of regional transmission projects driven by large load growth. 
+Q. Please summarize your conclusion. 
+A. The LLCRA contains real protections, but its central pricing formula lets large loads count what they 
+pay for the existing network toward the cost of the new facilities built for them. That is "higher of" 
+pricing, and it leaves other customers absorbing part of the cost of serving large loads. Disaggregated 
+pricing would assign large loads their full cost responsibility without charging twice for any facility. It is 
+the approach most consistent with the Show Cause Order and the Ratepayer Protection Pledge. 
+ 
+51 LLCRA, Art. 10.4.
+--- PAGE 60 ---
+18 
+ 
+Q. Does this conclude your testimony? 
+A. Yes.
+--- PAGE 61 ---
+19 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+EXHIBIT MS-1 
+Resume of Myra Sinnott
+--- PAGE 62 ---
+20 
+ 
+MYRA SINNOTT 
+202-550-7846 | myrasinnott@ivystellarconsulting.com | Nashville, TN 
+ 
+EXECUTIVE PROFILE 
+ 
+Founder of IvyStellar Consulting, a strategic advisory ﬁrm focused on interconnection and 
+transmission strategy, regulatory and legislative policy, coalition building, operational 
+guidance, and market entry for developers, utilities, and energy stakeholders. Known for 
+bringing clarity to complex processes and strategic decision-making, strengthening cross-
+organizational alignment, and offering grounded, intuitive leadership. 
+ 
+ 
+PROFESSIONAL EXPERIENCE 
+IVYSTELLAR CONSULTING – Nashville, TN 
+Principal & Founder 
+October 2025 – Present 
+ 
+• Founded a strategic advisory practice specializing in generator interconnection, 
+transmission policy, and energy regulatory strategy across federal, state, and 
+RTO/ISO jurisdictions. 
+• Provide executive-level advisory on interconnection strategy, queue navigation, 
+affected systems, portfolio optimization, tariff interpretation, and long-term 
+development planning. 
+• Deliver federal & state regulatory and legislative monitoring, analysis, and strategic 
+guidance. 
+• Support developers, utilities, and hyperscalers with market entry assessments, 
+siting and transmission risk analysis, resource planning, and competitive 
+positioning. 
+• Facilitate coalition building and cross-sector collaboration. 
+• Provide operational strategy support, workﬂow design, org-structure advising, and 
+staff training around the interconnection process. 
+ 
+SILICON RANCH – Nashville, TN 
+Vice President, Interconnection and Policy 
+May 2024 – July 2025
+--- PAGE 63 ---
+21 
+ 
+• Directed a team of eight, overseeing all phases of the interconnection lifecycle—
+from site selection to commissioning. 
+• Led development and implementation of interconnection strategy across TVA, PJM, 
+MISO, SPP, WECC, and the broader Southeast. 
+• Optimized internal interconnection workﬂows, enhancing cross-functional 
+coordination and accelerating queue processing. 
+• Built and maintained a centralized interconnection tariff and cost database, 
+increasing company-wide data accessibility and decision-making efficiency. 
+• Negotiated with utilities to achieve more favorable and timely interconnection 
+outcomes for projects. 
+• Developed and delivered cross-regional staff training, breaking down silos and 
+elevating technical ﬂuency across the team. 
+• Served on the company’s operational leadership team to align interconnection with 
+broader project development challenges and goals. 
+• Provided strategic interconnection and transmission policy guidance to executive 
+leadership. 
+• Represented the company in engagement with renewable energy industry coalitions 
+and advocacy organizations 
+ 
+LIGHTSHIFT ENERGY – Arlington, VA 
+Head of Interconnection / Senior Project Development Manager 
+July 2022 – May 2024 
+ 
+• Led interconnection strategy across ISO-NE, PJM, MISO, WECC, and the Southeast. 
+• Provided project siting, risk analysis, and transmission guidance to support market 
+expansion. 
+• Oversaw interconnection application process and managed utility relationships. 
+• Served on advisory boards and working groups (e.g., Connecticut PURA, Renewable 
+Energy Vermont). 
+• Originated and developed stand-alone battery storage projects across the 
+Northeast and Midwest on both the transmission and distribution systems. 
+• Managed consultants and led internal training on interconnection. 
+ 
+FEDERAL ENERGY REGULATORY COMMISSION (FERC) – Washington, DC 
+Interconnection Policy Lead, Office of Energy Policy and Innovation (OEPI) 
+September 2016 – July 2022
+--- PAGE 64 ---
+22 
+ 
+• Directed staff-level development of Order No. 2023 (Generator Interconnection 
+Reforms NOPR) with 40+ staff. 
+• Lead contributor to Orders No. 845 and 1920 reform efforts. 
+• Served as Commission SME on affected systems coordination. 
+• Reviewed and authored Commission orders, compliance ﬁlings, and legal-policy 
+memos. 
+• Presented at 8+ national energy conferences and advised DOE research teams. 
+• Conducted analyses on hybrid resources, electriﬁcation, and electric vehicle to grid 
+issues. 
+• Managed cross-office policy teams and mentored junior staff. 
+• Led equity integration efforts within OEPI’s policy framework. 
+ 
+BOOZ ALLEN HAMILTON – Arlington, VA 
+Senior Consultant 
+March 2012 – September 2016 
+ 
+• Developed renewable energy strategies for DoD clients including the Marine Corps, 
+Navy and Air Force. 
+• Led technical and ﬁnancial analyses of solar PV projects, utility tariffs, and storage 
+opportunities. 
+• Authored winning microgrid feasibility grant proposals for NY communities. 
+• Created Excel tools for energy tracking and cost allocation. 
+• Conducted performance studies and policy research for federal energy initiatives. 
+ 
+ENERGETICS INC. – Washington, DC 
+Consultant (U.S. Department of Energy (DOE)) 
+October 2006 – March 2012 
+ 
+• Designed and launched DOE’s Save Energy Now and LEADER (Better Plants) 
+programs. 
+• Managed national recognition initiatives, saving over $189M in industrial energy 
+costs. 
+• Conducted energy efficiency research and supported development of ISO 50001 
+and SEP standards. 
+• Led analysis of energy intensity trends in heavy industry sectors. 
+• Directed teams of analysts and coordinated with National Labs and industry 
+stakeholders.
+--- PAGE 65 ---
+23 
+ 
+____________________________________________________________________________________ 
+ 
+EDUCATION 
+Masters of Environmental Management – Natural Resource Policy 
+Yale School of the Environment, New Haven, CT 
+ 
+Bachelor of Science – Wildlife and Fisheries Conservation 
+University of Massachusetts Amherst, Amherst, MA 
+____________________________________________________________________________________ 
+ 
+SELECT CONFERENCES & TRAININGS 
+GridTECH Connect | Infocast Interconnection and Transmission Summit | APPA National 
+Conference | CIGRE Grid of the Future Symposium 
+EUCI Interconnection Series | EPRI Electriﬁcation | NARUC Policy Summit 
+NeuroLeadership Institute: Growth Mindset & Communication Skills 
+Transmission Business School | C3E Symposium | Energy Storage Association Policy Forum 
+____________________________________________________________________________________ 
+ 
+INTERESTS 
+Music/DJing | Sailing | Hiking | Gardening | Cooking | Dog Training | Meditation
+--- PAGE 66 ---
+

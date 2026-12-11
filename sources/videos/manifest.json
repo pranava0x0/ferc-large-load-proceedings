@@ -235,5 +235,23 @@
   ],
   "confidence": "confirmed",
   "captured_at": "2026-11-09"
+ },
+ {
+  "id": "lC9v-RxvIpY",
+  "title": "FERC Commission Meeting | November 2026 Open Meeting",
+  "channel": "Federal Energy Regulatory Commission",
+  "date": "2026-11-19",
+  "uploaded": "2026-11-19",
+  "duration_s": 6162,
+  "event": "FERC November 2026 open meeting",
+  "speakers": [
+   "swett",
+   "rosner",
+   "see",
+   "chang",
+   "lacerte"
+  ],
+  "confidence": "likely",
+  "captured_at": "2026-12-11"
  }
 ]
