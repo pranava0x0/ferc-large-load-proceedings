@@ -1452,6 +1452,16 @@ window.FERC_DATA = (function () {
       url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5233", published: "2026-12-04", captured: "2026-12-11",
       note: "Read against the original. Protests the Large Load Cost Recovery Agreement and its cost allocation (p. 7).",
     },
+    ext1204: {
+      label: "FERC notice granting extension of time, ER27-512-000 and ER27-523-000", short: "FERC extension notice", org: "FERC", tier: "ferc",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-3068", published: "2026-12-04", captured: "2026-12-11",
+      note: "Read against the original. Moves comments on ER27-512 and ER27-523 to Dec 16.",
+    },
+    den1204: {
+      label: "FERC notice denying extension of time, ER27-499-000 et al.", short: "FERC denial notice", org: "FERC", tier: "ferc",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-3066", published: "2026-12-04", captured: "2026-12-11",
+      note: "Read against the original. Comments in six dockets stay due Dec 7.",
+    },
     ext529: {
       label: "FERC notice of extension of time, ER27-529-000", short: "FERC extension notice", org: "FERC", tier: "ferc",
       url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-3045", published: "2026-12-07", captured: "2026-12-11",
@@ -2402,8 +2412,8 @@ window.FERC_DATA = (function () {
     {
       date: "Dec 7, 2026", iso: "2026-12-07", kind: "milestone", track: "e2",
       title: "Comments close on PJM’s ride-through filing; Microsoft and the Data Center Coalition ask FERC to reject it",
-      body: "FERC’s Nov 16 and Nov 18 combined notices set 5 p.m. Eastern on Dec 7 for comments on CAISO’s first filing (ER27-506, which CAISO moved on Nov 18 to withdraw), LS Power Grid New York’s (ER27-518), the New York Transmission Owners’ (ER27-529), PJM’s ride-through filing (ER27-522), MISO’s GRITS filing (ER27-527) and the smaller California transmission owners’ filings. The date has since moved for the largest ones. Two Nov 18 errata notices put NYISO’s ER27-517 on Dec 14 and the PJM Transmission Owners’ ER27-520 on Jan 15, 2027. A Nov 25 notice put the PG&E, SCE and SDG&E filings on Dec 16, where CAISO’s refiled ER27-532 already sat. MISO asked on Nov 24 to move its own GRITS date to Jan 15, and FERC granted that on Dec 1. SCE, PG&E and SDG&E asked on Dec 1 to move the smaller California owners’ dates to Dec 16, and FERC set Dec 3 for answers to that motion. NYISO asked on Dec 2 to move the New York Transmission Owners’ date to Dec 18; on Dec 7 FERC extended it to Dec 14 instead. On PJM’s ride-through filing (ER27-522), Microsoft asked FERC to “reject the November 2026 Filing without prejudice” and the Data Center Coalition warned against standards met only by “halting construction of a data center for years at a cost of hundreds of millions or even billions of dollars.”",
-      src: ["msft1207", "dcc1207", "ext529", "cnf1116", "cnf1118", "errata1118", "ceg1119", "ext1125", "misoext1124", "misoext1201", "scemot1201", "shorten1202", "nyisoext1202"],
+      body: "FERC’s Nov 16 and Nov 18 combined notices set 5 p.m. Eastern on Dec 7 for comments on CAISO’s first filing (ER27-506, which CAISO moved on Nov 18 to withdraw), LS Power Grid New York’s (ER27-518), the New York Transmission Owners’ (ER27-529), PJM’s ride-through filing (ER27-522), MISO’s GRITS filing (ER27-527) and the smaller California transmission owners’ filings. The date has since moved for the largest ones. Two Nov 18 errata notices put NYISO’s ER27-517 on Dec 14 and the PJM Transmission Owners’ ER27-520 on Jan 15, 2027. A Nov 25 notice put the PG&E, SCE and SDG&E filings on Dec 16, where CAISO’s refiled ER27-532 already sat. MISO asked on Nov 24 to move its own GRITS date to Jan 15, and FERC granted that on Dec 1. SCE, PG&E and SDG&E asked on Dec 1 to move eight smaller California owners’ dates to Dec 16. On Dec 4 FERC granted that for DCR Transmission (ER27-512) and Viridon Path 15 (ER27-523) and denied it for the other six. NYISO asked on Dec 2 to move the New York Transmission Owners’ date to Dec 18; on Dec 7 FERC extended it to Dec 14 instead. On PJM’s ride-through filing (ER27-522), Microsoft asked FERC to “reject the November 2026 Filing without prejudice” and the Data Center Coalition warned against standards met only by “halting construction of a data center for years at a cost of hundreds of millions or even billions of dollars.”",
+      src: ["msft1207", "dcc1207", "ext529", "cnf1116", "cnf1118", "errata1118", "ceg1119", "ext1125", "misoext1124", "misoext1201", "scemot1201", "shorten1202", "nyisoext1202", "ext1204", "den1204"],
     },
     {
       date: "Dec 8, 2026", iso: "2026-12-08", kind: "milestone", track: "e2",
@@ -2679,7 +2689,7 @@ window.FERC_DATA = (function () {
       respondentList: ["AEP Oklahoma Transmission Company, Inc.", "AEP Southwestern Transmission Company, Inc.", "Deseret Generation & Transmission Co-operative, Inc.", "Empire District Electric Company", "Evergy Kansas Central, Inc.", "Evergy Kansas South, Inc.", "Evergy Metro, Inc.", "Evergy Missouri West, Inc.", "GridLiance High Plains LLC", "ITC Great Plains, LLC", "Mountrail-Williams Electric Cooperative", "NextEra Energy Transmission Southwest, LLC", "NorthWestern Energy Public Service Corporation", "Oklahoma Gas and Electric Company", "Prairie Wind Transmission, LLC", "Public Service Company of Oklahoma", "Southwestern Electric Power Company", "Southwestern Public Service Company", "Transource Missouri, LLC", "Transource Oklahoma, LLC", "Tri-State Generation and Transmission Association, Inc.", "Upper Missouri G. & T. Electric Cooperative, Inc."],
     },
     {
-      item: "E-10", rto: "CAISO", rtoFull: "California Independent System Operator Corp.", docket: "EL26-71-000", next: { iso: "2026-12-16", what: "Comments due on CAISO’s ER27-532 and on the SCE, PG&E and SDG&E filings. Comments on the smaller California transmission owners’ filings closed Dec 7." }, url: "e10", pdf: "orders/e-10-caiso-el26-71-000.pdf",
+      item: "E-10", rto: "CAISO", rtoFull: "California Independent System Operator Corp.", docket: "EL26-71-000", next: { iso: "2026-12-16", what: "Comments due on CAISO’s ER27-532 and on the SCE, PG&E, SDG&E, DCR Transmission and Viridon Path 15 filings. Comments on six smaller California owners’ filings closed Dec 7." }, url: "e10", pdf: "orders/e-10-caiso-el26-71-000.pdf",
       region: "California (+ WEIM footprint)", cite: "195 FERC ¶ 61,214", pages: 118,
       respondents: "CAISO + 24 Participating Transmission Owners",
       // The Aug 14, 2026 order that stopped this docket's clock. Text committed at
@@ -3921,16 +3931,24 @@ window.FERC_DATA = (function () {
         { rto: "CAISO", filer: "San Diego Gas & Electric", docket: "ER27-521", what: "Transmission owner tariff revisions",
           doc: "caiso-large-load/rec-20261116-5311", noticed: { date: "2026-12-07", src: "cnf1118" },
           moved: { date: "2026-11-25", to: "2026-12-16", how: "granted", src: "ext1125", doc: "caiso-large-load/rec-20261125-3002" }, asks: [{ by: "Constellation", to: "2026-12-16", filed: "2026-11-19", rulingBy: "2026-11-23", outcome: "granted", src: "ceg1119", doc: "caiso-large-load/rec-20261119-5279" }] },
-        { rto: "CAISO", filer: "Eight smaller California transmission owners", what: "Transmission owner tariff revisions",
+        { rto: "CAISO", filer: "Six smaller California transmission owners", what: "Transmission owner tariff revisions",
           dockets: [
             { docket: "ER27-499", filer: "Citizens Sunrise Transmission", src: "cnf1116" }, { docket: "ER27-500", filer: "Citizens Sycamore-Penasquitos Transmission", src: "cnf1116" },
-            { docket: "ER27-501", filer: "Citizens S-Line Transmission", src: "cnf1116" }, { docket: "ER27-512", filer: "DCR Transmission", src: "cnf1116" },
-            { docket: "ER27-515", filer: "SunZia Transmission", src: "cnf1116" }, { docket: "ER27-523", filer: "Viridon Path 15", src: "cnf1118" },
+            { docket: "ER27-501", filer: "Citizens S-Line Transmission", src: "cnf1116" }, { docket: "ER27-515", filer: "SunZia Transmission", src: "cnf1116" },
             { docket: "ER27-528", filer: "LS Power Grid California", src: "cnf1118" }, { docket: "ER27-534", filer: "DesertLink", src: "cnf1118" },
           ],
           noticed: { date: "2026-12-07", src: "cnf1116" },
           asks: [
-            { by: "SCE, PG&E and SDG&E", to: "2026-12-16", filed: "2026-12-01", rulingBy: "2026-12-03", src: "scemot1201", doc: "caiso-large-load/rec-20261201-5278", note: "To match the Dec 16 date on the three utilities’ own filings and CAISO’s. FERC set answers to the motion for Dec 3." },
+            { by: "SCE, PG&E and SDG&E", to: "2026-12-16", filed: "2026-12-01", rulingBy: "2026-12-03", outcome: "denied", ruling: { date: "2026-12-04", src: "den1204", doc: "caiso-large-load/rec-20261204-3066" }, src: "scemot1201", doc: "caiso-large-load/rec-20261201-5278" },
+          ] },
+        { rto: "CAISO", filer: "DCR Transmission and Viridon Path 15", what: "Transmission owner tariff revisions",
+          dockets: [
+            { docket: "ER27-512", filer: "DCR Transmission", src: "cnf1116" }, { docket: "ER27-523", filer: "Viridon Path 15", src: "cnf1118" },
+          ],
+          noticed: { date: "2026-12-07", src: "cnf1116" },
+          moved: { date: "2026-12-04", to: "2026-12-16", how: "granted", src: "ext1204", doc: "caiso-large-load/rec-20261204-3068" },
+          asks: [
+            { by: "SCE, PG&E and SDG&E", to: "2026-12-16", filed: "2026-12-01", rulingBy: "2026-12-03", outcome: "granted", ruling: { date: "2026-12-04", src: "ext1204", doc: "caiso-large-load/rec-20261204-3068" }, src: "scemot1201", doc: "caiso-large-load/rec-20261201-5278" },
           ] },
         { rto: "CAISO", filer: "Three smaller California transmission owners", what: "Transmission owner tariff revisions",
           dockets: [
@@ -3943,8 +3961,9 @@ window.FERC_DATA = (function () {
           moved: { date: "2026-11-18", to: "2026-12-14", how: "errata", src: "errata1118", doc: "nyiso-large-load/rec-20261118-3050" } },
         { rto: "NYISO", filer: "New York Transmission Owners", docket: "ER27-529", what: "Tariff revisions for integrating large loads",
           doc: "nyiso-large-load/rec-20261116-5335", noticed: { date: "2026-12-07", src: "cnf1118" },
+          moved: { date: "2026-12-07", to: "2026-12-14", how: "set", src: "ext529", doc: "nyiso-large-load/rec-20261207-3045" },
           asks: [
-            { by: "NYISO", to: "2026-12-18", filed: "2026-12-02", rulingBy: "2026-12-07", src: "nyisoext1202", doc: "nyiso-large-load/rec-20261202-5209", note: "NYISO says the New York Transmission Owners do not oppose." },
+            { by: "NYISO", to: "2026-12-18", filed: "2026-12-02", rulingBy: "2026-12-07", outcome: "FERC set Dec 14", src: "nyisoext1202", doc: "nyiso-large-load/rec-20261202-5209", note: "NYISO says the New York Transmission Owners do not oppose." },
           ] },
         { rto: "NYISO", filer: "LS Power Grid New York", docket: "ER27-518", what: "Cost recovery for upgrades driven by large loads",
           doc: "nyiso-large-load/rec-20261116-5286", noticed: { date: "2026-12-07", src: "cnf1116" } },
