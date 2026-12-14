@@ -1,0 +1,248 @@
+{
+  "accession": "20261204-5228",
+  "filer": "Plus Power",
+  "org_type": "clean_energy",
+  "target": "ISO New England's response to the show cause order and proposed large load tariff changes",
+  "overall_summary": "Plus Power, a battery storage developer, supports ISO-NE studying large loads with their supporting generation. It asks for paired study of battery charging and discharging, a duration limited service, transparent storage accreditation, transmission owner deadlines, a software readiness filing and keeping EL26-72 open.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Plus Power supports ISO New England’s (ISO-NE) proposal to study large loads and their supporting generation together and to let eligible generation meet a load’s redispatch instruction.",
+      "concern": "Supports joint study and generator redispatch.",
+      "bins": [
+        "pr:colo",
+        "pr:study",
+        "rg:isone"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The Commission should preserve those provisions but decline the ISO’s and the Participating Transmission Owners’ request to terminate the section 206 proceeding in full.",
+      "concern": "Do not terminate the whole proceeding.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "should not need a utility to sponsor its generator application.",
+      "concern": "Large load developers may apply directly.",
+      "bins": [
+        "topic:direct-application"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "the Commission should require ISO-NE to evaluate charging and discharging together",
+      "concern": "Study both battery modes at once.",
+      "bins": [
+        "pr:study",
+        "topic:paired-storage-study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "The proposed redispatch price tells a customer when price-based redispatch may begin, not how long an event may last or how soon the next one may start.",
+      "concern": "Redispatch events have no duration or frequency limit.",
+      "bins": [
+        "pr:flex",
+        "topic:duration-limited-service"
+      ],
+      "page": 2
+    },
+    {
+      "id": 6,
+      "text": "The Commission should require ISO-NE to develop an optional service with a stated notice period, maximum duration per economic redispatch event, and event-frequency or recovery limits.",
+      "concern": "Offer a duration defined service option.",
+      "bins": [
+        "pr:flex",
+        "topic:duration-limited-service"
+      ],
+      "page": 2
+    },
+    {
+      "id": 7,
+      "text": "Demonstrated capability by the generator, regardless of technology or fuel should be the standard",
+      "concern": "Accredit on demonstrated capability.",
+      "bins": [
+        "th:adequacy",
+        "topic:storage-accreditation"
+      ],
+      "page": 3
+    },
+    {
+      "id": 8,
+      "text": "The Commission should require ISO-NE to file a readiness assessment that distinguishes updates to existing software from functions that require replacement.",
+      "concern": "Require a software readiness assessment.",
+      "bins": [
+        "topic:software-readiness"
+      ],
+      "page": 3
+    },
+    {
+      "id": 9,
+      "text": "The first step in the process is the only one without a timeline.",
+      "concern": "Transmission owners have no report deadline.",
+      "bins": [
+        "pr:study",
+        "topic:owner-study-deadline"
+      ],
+      "page": 4
+    },
+    {
+      "id": 10,
+      "text": "owner should deliver the report within 45 days of receiving a complete request.",
+      "concern": "Set a 45 day report deadline.",
+      "bins": [
+        "pr:study",
+        "topic:owner-study-deadline"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:isone",
+      "name": "Preserve core ISO-NE study design",
+      "stance": "support",
+      "description": "Plus Power supports the joint study and redispatch provisions and asks for changes.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Let paired generation meet redispatch",
+      "stance": "support",
+      "description": "Plus Power supports letting eligible generation meet a load's redispatch instruction.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Faster, paired, time limited studies",
+      "stance": "mixed",
+      "description": "Plus Power asks for concurrent battery study and transmission owner deadlines.",
+      "quote_ids": [
+        1,
+        4,
+        9,
+        10
+      ]
+    },
+    {
+      "key": "topic:direct-application",
+      "name": "Keep direct developer applications",
+      "stance": "support",
+      "description": "Plus Power says an independent developer should not need utility sponsorship.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:paired-storage-study",
+      "name": "Study charging and discharging together",
+      "stance": "mixed",
+      "description": "Plus Power says sequential study would penalize storage.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Offer duration limited service",
+      "stance": "mixed",
+      "description": "Plus Power asks for notice, duration and frequency limits.",
+      "quote_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "key": "topic:duration-limited-service",
+      "name": "Define redispatch event limits",
+      "stance": "mixed",
+      "description": "Plus Power says the price trigger does not bound event length or frequency.",
+      "quote_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Accredit demonstrated storage capability",
+      "stance": "mixed",
+      "description": "Plus Power asks ISO-NE to disclose how it credits battery megawatts.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:storage-accreditation",
+      "name": "Disclose storage accreditation early",
+      "stance": "mixed",
+      "description": "Plus Power wants the method shown before customers commit to firm service.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:software-readiness",
+      "name": "Assess software before launch dates",
+      "stance": "support",
+      "description": "Plus Power asks for a filing on what must be built and tested.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "topic:owner-study-deadline",
+      "name": "Deadline for owner facilities study",
+      "stance": "mixed",
+      "description": "Plus Power asks for acknowledgment in three business days and a report in 45 days.",
+      "quote_ids": [
+        9,
+        10
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Keep EL26-72 open",
+      "stance": "oppose",
+      "description": "Plus Power opposes ending the section 206 proceeding in full.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5228",
+  "proceeding": "sc-isone",
+  "docket": "EL26-72-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5228_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

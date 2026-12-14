@@ -1,0 +1,213 @@
+{
+  "accession": "20261207-5236",
+  "filer": "ON Energy Storage, Inc.",
+  "org_type": "other",
+  "target": "PJM's ride-through requirements for large computational loads",
+  "overall_summary": "ON.energy supports PJM's ride-through requirements and asks FERC to accept them effective January 16, 2027. It asks FERC to encourage clearer transitional rules, a deadline for new facilities, facility-wide treatment of cooling load, model validation and recognition of integrated UPS equipment as part of the load.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ON.energy strongly supports the proposal and urges the Commission to accept the ride-through provisions effective January 16, 2027, as PJM requests.",
+      "concern": "Accept the ride-through provisions on the requested date.",
+      "bins": [
+        "rg:pjm",
+        "topic:ride-through-requirements"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "none requires the Commission to delay or condition acceptance of PJM’s proposal.",
+      "concern": "Its suggestions need not delay acceptance.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "This approach is overly permissive.",
+      "concern": "Transitional treatment is too generous.",
+      "bins": [
+        "topic:transitional-load-rules"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "PJM should therefore establish an objective outside energization deadline, after which a prospective facility must comply with the ride-through requirement upon energization.",
+      "concern": "Set an energization deadline for compliance.",
+      "bins": [
+        "topic:transitional-load-rules"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "PJM should specify a single grid-facing measurement point for the voltage, current, and active-power recovery requirements.",
+      "concern": "Use one grid-facing measurement point.",
+      "bins": [
+        "topic:measurement-point"
+      ],
+      "page": 9
+    },
+    {
+      "id": 6,
+      "text": "PJM should therefore state in Manual 14B that a series-connected, integrated, non-exporting UPS is part of the Large Computational Load",
+      "concern": "Treat integrated UPS equipment as part of the load.",
+      "bins": [
+        "topic:integrated-ups"
+      ],
+      "page": 11
+    },
+    {
+      "id": 7,
+      "text": "ride-through requirements should apply to the full facility, including cooling load, and any exclusion of cooling equipment should rest on demonstrated technical necessity and reliability analysis.",
+      "concern": "Apply ride-through to cooling load unless a need is shown.",
+      "bins": [
+        "topic:cooling-load-exception"
+      ],
+      "page": 12
+    },
+    {
+      "id": 8,
+      "text": "The final requirements should make that expectation explicit.",
+      "concern": "Require validated models and testing.",
+      "bins": [
+        "topic:model-validation"
+      ],
+      "page": 14
+    },
+    {
+      "id": 9,
+      "text": "A developer cannot order equipment against a requirement it cannot find, and a requirement that changes after procurement can strand a compliant design.",
+      "concern": "Owner requirements should be findable and stable.",
+      "bins": [
+        "topic:regulatory-certainty"
+      ],
+      "page": 17
+    },
+    {
+      "id": 10,
+      "text": "PJM should distinguish operational ramping from active-power recovery after a disturbance",
+      "concern": "Keep ramp limits from conflicting with recovery.",
+      "bins": [
+        "topic:ramp-rate-interaction"
+      ],
+      "page": 17
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:pjm",
+      "name": "Accept PJM's ride-through provisions",
+      "stance": "support",
+      "description": "ON.energy calls the proposal sound and asks for acceptance by the requested date.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:ride-through-requirements",
+      "name": "Require large loads to ride through",
+      "stance": "support",
+      "description": "ON.energy says the requirements address load transfers at their source and are technically manageable.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Accept without delay or conditions",
+      "stance": "support",
+      "description": "ON.energy says its clarifications can come in PJM's answer or a later filing.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:transitional-load-rules",
+      "name": "Tighten transitional facility treatment",
+      "stance": "mixed",
+      "description": "ON.energy says initiating a study should not give a later project a year without compliance.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "topic:measurement-point",
+      "name": "One measurement point at the grid",
+      "stance": "mixed",
+      "description": "ON.energy asks PJM to fix inconsistencies in where performance is measured.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:integrated-ups",
+      "name": "Integrated UPS is part of load",
+      "stance": "mixed",
+      "description": "ON.energy asks that series-connected, non-exporting UPS equipment not need substitution approval.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:cooling-load-exception",
+      "name": "Cooling load exception needs proof",
+      "stance": "oppose",
+      "description": "ON.energy says the draft exception for cooling load has no shown necessity and weakens recovery.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:model-validation",
+      "name": "Demonstrate compliance with tested models",
+      "stance": "mixed",
+      "description": "ON.energy asks for validated models, testing and checks after changes.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "topic:regulatory-certainty",
+      "name": "Publish stable, findable requirements",
+      "stance": "mixed",
+      "description": "ON.energy asks for documented, posted and consistently applied requirements with notice of changes.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "topic:ramp-rate-interaction",
+      "name": "Keep ramp limits separate from recovery",
+      "stance": "mixed",
+      "description": "ON.energy says a tight ramp limit could conflict with the recovery requirement.",
+      "quote_ids": [
+        10
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5236",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5236_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

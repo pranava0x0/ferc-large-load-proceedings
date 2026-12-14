@@ -1,0 +1,164 @@
+{
+  "accession": "20261204-5066",
+  "filer": "Maine Office of the Public Advocate",
+  "org_type": "consumer_advocate",
+  "target": "ISO New England's large load tariff filing",
+  "overall_summary": "The Maine Public Advocate files a partial protest saying ISO New England failed to address how large loads will raise wholesale energy prices for existing customers. It asks FERC to find that omission unjust and unreasonable and to direct a two-tier energy market with a separate clearing price for new large loads.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "clear that the interconnection of large loads will increase wholesale electricity prices to the detriment of existing end users.",
+      "concern": "Large loads will raise wholesale prices for existing users.",
+      "bins": [
+        "topic:wholesale-price-impacts",
+        "rg:isone"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The Maine OPA asks the Commission to direct ISO New England to amend its Market Rule 1 to incorporate such changes.",
+      "concern": "Direct changes to Market Rule 1.",
+      "bins": [
+        "topic:two-tier-energy-market",
+        "rg:isone"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "the addition of a new large load will almost certainly trigger a price increase for all customers within that market.",
+      "concern": "A new large load raises the price all customers pay.",
+      "bins": [
+        "topic:wholesale-price-impacts",
+        "pr:cost"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "neither of these provisions limit the ability of new large loads to purchase electricity from the ISO New England energy markets in the vast majority of hours of the year.",
+      "concern": "Curtailment at a price trigger and bring-your-own capacity do not limit most-hour purchases.",
+      "bins": [
+        "pr:flex",
+        "th:adequacy"
+      ],
+      "page": 7
+    },
+    {
+      "id": 5,
+      "text": "Indeed, these resource adequacy provision appear likely to encourage new large loads to meet their obligations with new peaking resources.",
+      "concern": "The capacity rules may push loads toward peaking units.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 7
+    },
+    {
+      "id": 6,
+      "text": "Traditional load would pay the clearing price established at this price.",
+      "concern": "Traditional load pays a price set without new large loads.",
+      "bins": [
+        "topic:two-tier-energy-market",
+        "pr:cost"
+      ],
+      "page": 8
+    },
+    {
+      "id": 7,
+      "text": "Under this approach, traditional loads would be held harmless from price impacts in the energy market resulting from new large loads.",
+      "concern": "Two-tier pricing holds existing customers harmless.",
+      "bins": [
+        "topic:two-tier-energy-market",
+        "pr:cost"
+      ],
+      "page": 8
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:wholesale-price-impacts",
+      "name": "Filing ignores energy price increases",
+      "stance": "oppose",
+      "description": "The advocate says large loads will raise wholesale energy prices for all customers and the filing does nothing about it.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "topic:two-tier-energy-market",
+      "name": "Price new large loads separately",
+      "stance": "oppose",
+      "description": "The advocate asks FERC to direct separate day-ahead and real-time clearing prices for traditional load and new large loads.",
+      "quote_ids": [
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Hold existing customers harmless",
+      "stance": "oppose",
+      "description": "The advocate says existing customers would pay more for energy unless new large loads are priced separately.",
+      "quote_ids": [
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Price trigger curtailment gives little relief",
+      "stance": "oppose",
+      "description": "The advocate says redispatch at the price trigger leaves large loads buying energy in most hours.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Capacity rules do not restrain prices",
+      "stance": "oppose",
+      "description": "The advocate says bring-your-own capacity helps adequacy but may favor new peaking units and does not stop price increases.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "New England energy prices at risk",
+      "stance": "oppose",
+      "description": "The advocate protests the Market Rule 1 side of ISO New England's filing.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5066",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5066_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

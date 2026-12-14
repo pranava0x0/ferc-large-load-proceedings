@@ -1,0 +1,171 @@
+{
+  "accession": "20261208-5085",
+  "filer": "Clean Energy Advocates and Community Organizations",
+  "org_type": "enviro",
+  "target": "MISO's zero injection interconnection, load addition resource study and large load review filings",
+  "overall_summary": "Five clean energy groups and two community organizations move to consolidate three MISO filings and set paper hearing procedures. They say the separate study processes do not see each other, which risks over-allocating transmission capability and shifting costs.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "These filings are interrelated and must be reviewed together.",
+      "concern": "The three filings have to be reviewed together.",
+      "bins": [
+        "th:procedure",
+        "rg:miso"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "The result is that requests moving through one accelerated process are invisible to the others until they reach a later MTEP base case.",
+      "concern": "Fast-track processes cannot see one another's requests.",
+      "bins": [
+        "pr:study",
+        "topic:overlapping-study-processes"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "This overallocation can materially harm DPP projects through a variety of operational limitations, create system reliability problems, and exacerbate cost-shifting.",
+      "concern": "Over-allocation harms queued generators, reliability and cost fairness.",
+      "bins": [
+        "pr:cost",
+        "topic:overlapping-study-processes"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "While MISO’s Omnibus Filing partially addresses cost shifting, those cost-shifting solutions are neither comprehensive nor attached to upgrades identified as necessary in MTEP.",
+      "concern": "Cost shift protections are incomplete.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "The proposed LLPR provisions do not say which approach governs when the load associated with a ZGIA resource is studied in LLPR.",
+      "concern": "The tariff does not say how co-located load is studied.",
+      "bins": [
+        "pr:colo",
+        "pr:study"
+      ],
+      "page": 6
+    },
+    {
+      "id": 6,
+      "text": "The Commission should consolidate the ZGIA, LARS, and Omnibus filings and establish paper hearing procedures.",
+      "concern": "Consolidate the filings and hold a paper hearing.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 6
+    },
+    {
+      "id": 7,
+      "text": "Once any of these filings take effect, the Commission could not reshape them, and any change under FPA Section 206 would operate only prospectively",
+      "concern": "Sequential approval would lock in flawed rules.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 8
+    },
+    {
+      "id": 8,
+      "text": "If they are not, and MISO declines the necessary modifications, the Commission should reject the affected provisions and establish replacement provisions under Section 206",
+      "concern": "Otherwise reject the affected provisions and replace them.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Consolidate the three MISO filings",
+      "stance": "oppose",
+      "description": "The groups ask for consolidation and a paper hearing, and for rejection of affected provisions if changes are not made.",
+      "quote_ids": [
+        1,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study processes use inconsistent models",
+      "stance": "oppose",
+      "description": "They say the three processes study the same system at different times without seeing each other.",
+      "quote_ids": [
+        2,
+        5
+      ]
+    },
+    {
+      "key": "topic:overlapping-study-processes",
+      "name": "Overlap risks over-allocating capability",
+      "stance": "oppose",
+      "description": "They say the gaps can harm queued generators, reliability and customers.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Cost shift fixes are incomplete",
+      "stance": "oppose",
+      "description": "They say the cost shifting solutions are not comprehensive and are not tied to planned upgrades.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Co-located load treatment is unclear",
+      "stance": "oppose",
+      "description": "They say the filing does not state how load paired with a zero injection resource is studied.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "Review MISO filings as one package",
+      "stance": "oppose",
+      "description": "They say MISO's large load filings are interdependent.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5085",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5085_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

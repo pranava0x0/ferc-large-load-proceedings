@@ -1,0 +1,393 @@
+{
+  "accession": "20261207-5195",
+  "filer": "National Association of Manufacturers",
+  "org_type": "trade_assoc",
+  "target": "Large load integration filings from all six RTO and ISO regions",
+  "overall_summary": "The National Association of Manufacturers files one set of comments across regions. It asks FERC to separate industrial from computational load, keep security and cost recovery proportionate, require technology evaluation and tariff level requirements, and keep EL26-68 open until SPP changes take effect.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The NAM supports the Commission’s core objectives: reliable integration of large loads, clear and timely study processes, and protection of existing customers from cost shifts.",
+      "concern": "Supports the core objectives.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "the Commission direct each region to establish an exemption from the Large Load criteria for qualifying industrial loads",
+      "concern": "Exempt qualifying industrial loads.",
+      "bins": [
+        "th:registry",
+        "topic:industrial-load-exemption"
+      ],
+      "page": 14
+    },
+    {
+      "id": 3,
+      "text": "NYISO’s approach is a better model.",
+      "concern": "Use NYISO's treatment of non-computational load.",
+      "bins": [
+        "th:registry",
+        "topic:industrial-load-exemption",
+        "rg:nyiso"
+      ],
+      "page": 14
+    },
+    {
+      "id": 4,
+      "text": "Each agreement should be limited to the incremental revenue requirement of upgrades actually caused by the Large Load, with true-ups to actual costs",
+      "concern": "Limit recovery to caused upgrades with true ups.",
+      "bins": [
+        "pr:cost",
+        "topic:no-over-recovery"
+      ],
+      "page": 16
+    },
+    {
+      "id": 5,
+      "text": "Security requirements should step down as load materializes and as upgrade costs are recovered.",
+      "concern": "Security should decline over time.",
+      "bins": [
+        "th:credit",
+        "topic:declining-security"
+      ],
+      "page": 17
+    },
+    {
+      "id": 6,
+      "text": "should be rejected since it would result in a Large Load potentially paying more than its fair share for network facilities.",
+      "concern": "Reject PG&E's partial refund terms.",
+      "bins": [
+        "pr:cost",
+        "rg:caiso"
+      ],
+      "page": 18
+    },
+    {
+      "id": 7,
+      "text": "The NAM supports this cost-based structure in principle: it ties the customer’s obligation to the actual cost of upgrades identified in SPP’s studies",
+      "concern": "Supports SPP's safe harbor limit in principle.",
+      "bins": [
+        "pr:cost",
+        "rg:spp"
+      ],
+      "page": 18
+    },
+    {
+      "id": 8,
+      "text": "supports PJM’s consent to severance of its ride-through provisions so they may take effect promptly.",
+      "concern": "Sever PJM ride-through so it takes effect.",
+      "bins": [
+        "rg:pjm"
+      ],
+      "page": 20
+    },
+    {
+      "id": 9,
+      "text": "Decline to accept ISO-NE’s BYONC condition as a binding requirement until the qualifying-resource rules, procedures, and costs are filed and accepted",
+      "concern": "Hold the ISO-NE new capacity condition.",
+      "bins": [
+        "th:adequacy",
+        "rg:isone"
+      ],
+      "page": 22
+    },
+    {
+      "id": 10,
+      "text": "New non-firm and interim services should be curtailed before existing firm load",
+      "concern": "Curtail new non-firm service before firm load.",
+      "bins": [
+        "pr:flex",
+        "th:adequacy"
+      ],
+      "page": 23
+    },
+    {
+      "id": 11,
+      "text": "Require every region to evaluate grid-enhancing technologies and other lower-cost alternatives in each Large Load study that identifies network upgrades, and to document why any such alternative was rejected.",
+      "concern": "Require technology evaluation and reasons.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 26
+    },
+    {
+      "id": 12,
+      "text": "Require that study timelines be enforceable, with tariff-based reporting of actual study performance",
+      "concern": "Make study timelines enforceable and reported.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 28
+    },
+    {
+      "id": 13,
+      "text": "A customer capable of operating flexibly on an enduring basis should not be required to convert automatically to a more costly firm product",
+      "concern": "Allow lasting non-firm service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 30
+    },
+    {
+      "id": 14,
+      "text": "Decline to accept MISO’s GRITS framework as final until MISO files the applicable GRITS rates",
+      "concern": "Wait for MISO's GRITS rates.",
+      "bins": [
+        "pr:flex",
+        "rg:miso"
+      ],
+      "page": 34
+    },
+    {
+      "id": 15,
+      "text": "formula-based cap tied to the marginal resource on SPP’s supply curve",
+      "concern": "Replace SPP's fixed bid cap with a formula.",
+      "bins": [
+        "pr:flex",
+        "rg:spp"
+      ],
+      "page": 35
+    },
+    {
+      "id": 16,
+      "text": "The NAM urges the Commission to require the inclusion of operational requirements in the tariff and that those requirements be cost-justified.",
+      "concern": "Put operating requirements in the tariff.",
+      "bins": [
+        "topic:requirements-in-tariff",
+        "th:procedure"
+      ],
+      "page": 36
+    },
+    {
+      "id": 17,
+      "text": "extend transition protection to projects that, as of June 18, 2026, had made substantial, documented financial commitments to a specific site",
+      "concern": "Protect projects with committed capital.",
+      "bins": [
+        "topic:transition-protection"
+      ],
+      "page": 39
+    },
+    {
+      "id": 18,
+      "text": "Oppose termination of Docket No. EL26-68-000 until the Commission has acted on SPP’s FPA section 205 filings and any required modifications are in effect.",
+      "concern": "Keep the SPP proceeding open for now.",
+      "bins": [
+        "th:procedure",
+        "rg:spp"
+      ],
+      "page": 42
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Separate industrial from computational load",
+      "stance": "mixed",
+      "description": "NAM asks for exemptions so manufacturers do not face rules built for data centers.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:industrial-load-exemption",
+      "name": "Exempt qualifying industrial loads",
+      "stance": "support",
+      "description": "NAM asks every region for a tariff based exemption or alternative compliance.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Cost causation without over-recovery",
+      "stance": "mixed",
+      "description": "NAM supports cost recovery agreements in principle and asks for limits and true ups.",
+      "quote_ids": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "topic:no-over-recovery",
+      "name": "Bar recovery of costs twice",
+      "stance": "support",
+      "description": "NAM wants payments limited to upgrades the load caused.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Security should be proportionate",
+      "stance": "mixed",
+      "description": "NAM asks that security fall as load energizes and costs are recovered.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:declining-security",
+      "name": "Step security down over time",
+      "stance": "support",
+      "description": "NAM says full capital or five year security should reduce.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Protect existing load's supply",
+      "stance": "mixed",
+      "description": "NAM asks for adequacy protections and objects to an undefined new capacity condition.",
+      "quote_ids": [
+        9,
+        10
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Enforceable studies with technology review",
+      "stance": "support",
+      "description": "NAM asks for reported timelines and documented technology evaluation.",
+      "quote_ids": [
+        11,
+        12
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Workable non-firm service options",
+      "stance": "mixed",
+      "description": "NAM supports interim and non-firm service and asks for defined triggers and fair rates.",
+      "quote_ids": [
+        10,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "Change SPP bid cap and term",
+      "stance": "mixed",
+      "description": "NAM supports the safe harbor structure and service option with changes.",
+      "quote_ids": [
+        7,
+        15,
+        18
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "Adopt PJM ride-through promptly",
+      "stance": "support",
+      "description": "NAM supports severing the ride-through provisions and asks for tariff criteria.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "GRITS needs filed rates",
+      "stance": "mixed",
+      "description": "NAM asks FERC to hold final acceptance until rates are filed.",
+      "quote_ids": [
+        14
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "New capacity condition not ready",
+      "stance": "oppose",
+      "description": "NAM opposes making the condition binding before resource rules are filed.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "rg:nyiso",
+      "name": "NYISO exemption is a model",
+      "stance": "support",
+      "description": "NAM holds up NYISO's treatment of non-computational load.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "Fix PG&E refund terms",
+      "stance": "oppose",
+      "description": "NAM objects to PG&E refunding 75 percent of realized revenue.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:requirements-in-tariff",
+      "name": "Put operating requirements in tariffs",
+      "stance": "support",
+      "description": "NAM objects to leaving obligations to business practice manuals.",
+      "quote_ids": [
+        16
+      ]
+    },
+    {
+      "key": "topic:transition-protection",
+      "name": "Wider protection for committed projects",
+      "stance": "mixed",
+      "description": "NAM says a construction cutoff does not reach far enough back.",
+      "quote_ids": [
+        17
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Condition acceptance on changes",
+      "stance": "mixed",
+      "description": "NAM asks FERC to condition acceptance and keep EL26-68 open.",
+      "quote_ids": [
+        1,
+        16,
+        18
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5195",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5195_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "credit",
+      "procedure",
+      "registry"
+    ],
+    "rg": [
+      "caiso",
+      "isone",
+      "miso",
+      "nyiso",
+      "pjm",
+      "spp"
+    ]
+  }
+}
