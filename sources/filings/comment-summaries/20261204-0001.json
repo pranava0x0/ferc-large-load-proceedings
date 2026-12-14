@@ -1,0 +1,143 @@
+{
+  "accession": "20261204-0001",
+  "filer": "Tech4biz Solutions Private Limited",
+  "org_type": "other",
+  "target": "PJM's ride-through requirements for large computational loads",
+  "overall_summary": "Tech4Biz, an India-based maker of a ride-through grading tool, asks FERC to accept PJM's proposal. It suggests PJM's Manual state how voltage time is counted, publish reference cases and dated values, and post Transmission Owner requirements in one place.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Tech4Biz supports the Commission's acceptance of PJM's proposal.",
+      "concern": "Supports acceptance of PJM's proposal.",
+      "bins": [
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The voltage requirements have no matching sentence.",
+      "concern": "The draft Manual does not say how voltage durations add up.",
+      "bins": [
+        "topic:ride-through-time-counting"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Tech4Biz asks that Attachment D-2 state whether voltage durations are counted",
+      "concern": "State how voltage durations are counted.",
+      "bins": [
+        "topic:ride-through-time-counting"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "It would help to clarify whether the 90 seconds is fixed by PJM or set by each Transmission Owner.",
+      "concern": "Clarify who sets the 90 second window.",
+      "bins": [
+        "topic:ride-through-time-counting"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "Tech4Biz agrees that this flexibility is valuable while computational load grows quickly.",
+      "concern": "Flexibility to change parameters has value.",
+      "bins": [
+        "topic:reference-cases-and-dated-values"
+      ],
+      "page": 5
+    },
+    {
+      "id": 6,
+      "text": "Tech4Biz suggests that PJM post every Transmission Owner's additional requirements on one PJM web page",
+      "concern": "Post all Transmission Owner requirements in one place.",
+      "bins": [
+        "topic:transmission-owner-requirements"
+      ],
+      "page": 6
+    },
+    {
+      "id": 7,
+      "text": "Tech4Biz respectfully asks the Commission to accept PJM's proposal and to encourage PJM to address the points above as it finalizes Manual 14B, Attachment D-2.",
+      "concern": "Accept the proposal and encourage the Manual points.",
+      "bins": [
+        "th:procedure",
+        "rg:pjm"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:pjm",
+      "name": "Accept PJM's ride-through proposal",
+      "stance": "support",
+      "description": "Tech4Biz asks FERC to accept PJM's operational requirements filing.",
+      "quote_ids": [
+        1,
+        7
+      ]
+    },
+    {
+      "key": "topic:ride-through-time-counting",
+      "name": "Manual should define time counting",
+      "stance": "mixed",
+      "description": "Tech4Biz says the draft states how frequency time adds up but not voltage time, and asks for a rule.",
+      "quote_ids": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "topic:reference-cases-and-dated-values",
+      "name": "Publish reference cases and dated values",
+      "stance": "support",
+      "description": "Tech4Biz values PJM's flexibility and says users need to see which values apply.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:transmission-owner-requirements",
+      "name": "Post owner requirements in one place",
+      "stance": "mixed",
+      "description": "Tech4Biz suggests one PJM page for every Transmission Owner's added requirements.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Encourage PJM to finish details",
+      "stance": "support",
+      "description": "Tech4Biz asks FERC to encourage PJM to address its points while finalizing the Manual.",
+      "quote_ids": [
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-0001",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-03",
+  "source_text": "sources/filings/text/20261204-0001_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

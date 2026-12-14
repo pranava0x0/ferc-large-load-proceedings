@@ -1,0 +1,313 @@
+{
+  "accession": "20261204-5264",
+  "filer": "Electric Power Supply Association and New England Power Generators Association, Inc.",
+  "org_type": "trade_assoc",
+  "target": "ISO New England's large load tariff filing",
+  "overall_summary": "EPSA and NEPGA ask FERC to reject the filing in full. They say it regulates retail customers, discriminates against large loads and existing generators, conflicts with NERC standards and uses a $250 per MWh redispatch trigger that is too low, and they ask FERC to keep the show cause proceeding open.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the Filing Parties are asking the Commission to regulate retail matters outside the Commission’s jurisdiction under the FPA.",
+      "concern": "The filing regulates retail matters.",
+      "bins": [
+        "th:retail",
+        "rg:isone"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The November 13 Filing represents “an impermissible intrusion on retail rate regulation”",
+      "concern": "The proposal intrudes on state retail authority.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "The Filing Parties cannot set a price limit on retail consumption simply by characterizing that limit as a condition of transmission service.",
+      "concern": "A transmission condition cannot cap retail consumption.",
+      "bins": [
+        "th:retail",
+        "pr:flex"
+      ],
+      "page": 9
+    },
+    {
+      "id": 4,
+      "text": "ISO-NE cannot be permitted to force retail customers into the wholesale market and then try to take the position that it is only acting within that market.",
+      "concern": "Loads cannot be forced to register as dispatchable demand.",
+      "bins": [
+        "th:retail",
+        "th:registry"
+      ],
+      "page": 14
+    },
+    {
+      "id": 5,
+      "text": "The November 13 Filing is unduly discriminatory and preferential because it singles out customers for redispatch based on the retail characteristics of their load without justification",
+      "concern": "Singling out loads for redispatch is discriminatory.",
+      "bins": [
+        "pr:flex",
+        "topic:undue-discrimination"
+      ],
+      "page": 17
+    },
+    {
+      "id": 6,
+      "text": "The BYONC restriction unduly limits the customers to whom existing resources may sell their capacity.",
+      "concern": "The new capacity rule shuts out existing generators.",
+      "bins": [
+        "th:adequacy",
+        "topic:existing-generation-discrimination"
+      ],
+      "page": 20
+    },
+    {
+      "id": 7,
+      "text": "Excluding load from the ICR that can, should and, ultimately, must (until state regulatory authorities decide otherwise) be served",
+      "concern": "Loads that will be served should stay in the capacity requirement.",
+      "bins": [
+        "th:adequacy",
+        "topic:installed-capacity-requirement"
+      ],
+      "page": 22
+    },
+    {
+      "id": 8,
+      "text": "This type of price-based redispatch is not only impermissible under FAC-011-5",
+      "concern": "Automatic price-based load cuts conflict with reliability standards.",
+      "bins": [
+        "pr:flex",
+        "topic:nerc-standards-conflict"
+      ],
+      "page": 24
+    },
+    {
+      "id": 9,
+      "text": "the proposed redispatch trigger of $250/MWh is unreasonably low and will undermine price formation in ISO-NE’s markets.",
+      "concern": "The $250 per MWh trigger is too low.",
+      "bins": [
+        "pr:flex",
+        "topic:redispatch-price"
+      ],
+      "page": 26
+    },
+    {
+      "id": 10,
+      "text": "the November 13 Filing is unsalvageable and must be rejected in its entirety.",
+      "concern": "Reject the whole filing.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 30
+    },
+    {
+      "id": 11,
+      "text": "it would still be inappropriate to terminate the Show-Cause Proceeding in full",
+      "concern": "Keep the show cause proceeding open even if the filing is accepted.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 31
+    },
+    {
+      "id": 12,
+      "text": "the November 13 Filing proposes to impose Interim Contract Demand Service or Non-Firm Contract Demand Service as the only options for any Large Loads that do not satisfy the BYONC requirement.",
+      "concern": "Non-firm service is effectively compulsory.",
+      "bins": [
+        "pr:flex",
+        "th:adequacy"
+      ],
+      "page": 33
+    },
+    {
+      "id": 13,
+      "text": "the proposed rules will do nothing to expedite the process, particularly since there are no deadlines specified for the studies",
+      "concern": "The generator study path sets no deadlines.",
+      "bins": [
+        "pr:proximate",
+        "pr:study"
+      ],
+      "page": 35
+    },
+    {
+      "id": 14,
+      "text": "The Commission said nothing about making the retail customer a party to that agreement.",
+      "concern": "Large loads should not be made parties to the cost recovery agreement.",
+      "bins": [
+        "pr:cost",
+        "th:retail"
+      ],
+      "page": 16
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Filing intrudes on state retail authority",
+      "stance": "oppose",
+      "description": "The associations say the curtailment scheme, dispatchable demand registration and cost recovery agreement regulate retail customers.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4,
+        14
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "No forced dispatchable demand registration",
+      "stance": "oppose",
+      "description": "They say FERC has no authority to force large loads to register and enter the wholesale market.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Price-triggered curtailment is unlawful",
+      "stance": "oppose",
+      "description": "They say the redispatch scheme caps retail consumption and leaves large loads without voluntary options.",
+      "quote_ids": [
+        3,
+        5,
+        8,
+        9,
+        12
+      ]
+    },
+    {
+      "key": "topic:undue-discrimination",
+      "name": "Large loads are singled out",
+      "stance": "oppose",
+      "description": "They say the filing does not justify treating large loads differently from other customers.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Capacity rules distort the market",
+      "stance": "oppose",
+      "description": "They say the new capacity rule and the exclusion of load from the capacity requirement harm adequacy and price signals.",
+      "quote_ids": [
+        6,
+        7,
+        12
+      ]
+    },
+    {
+      "key": "topic:existing-generation-discrimination",
+      "name": "Existing generators are shut out",
+      "stance": "oppose",
+      "description": "They say limiting large load capacity to new resources discriminates against existing generation.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:installed-capacity-requirement",
+      "name": "Keep large loads in capacity requirement",
+      "stance": "oppose",
+      "description": "They say load that must be served should not be left out of the Installed Capacity Requirement.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:nerc-standards-conflict",
+      "name": "Redispatch conflicts with NERC standards",
+      "stance": "oppose",
+      "description": "They say automatic load cuts at a fixed price violate standards that treat load shedding as a last resort.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "topic:redispatch-price",
+      "name": "Trigger price is too low",
+      "stance": "oppose",
+      "description": "They say $250 per MWh is reached without transmission problems and would harm price formation.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Reject filing and keep proceeding open",
+      "stance": "oppose",
+      "description": "They ask for rejection in full and say the show cause proceeding should not be terminated.",
+      "quote_ids": [
+        10,
+        11
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Generator study path lacks deadlines",
+      "stance": "oppose",
+      "description": "They say the co-located and proximate generator rules will not speed interconnection.",
+      "quote_ids": [
+        13
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Studies need clearer terms",
+      "stance": "oppose",
+      "description": "They say the generator studies are optional and have no deadlines.",
+      "quote_ids": [
+        13
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Cost agreement reaches retail customers",
+      "stance": "oppose",
+      "description": "They say the cost recovery agreement wrongly binds large load owners.",
+      "quote_ids": [
+        14
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "Reject ISO New England's proposal",
+      "stance": "oppose",
+      "description": "They protest the ISO New England filing as unlawful and unsalvageable.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5264",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5264_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "proximate",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "procedure",
+      "registry",
+      "retail"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "accession": "20261210-5035",
+  "filer": "Type 3 Inc.",
+  "org_type": "demand_flex",
+  "target": "SPP's Price Adaptive Load Service",
+  "overall_summary": "Type 3, a flexible large load originator with no SPP proceeding or request, supports the Price Adaptive Load Service filing. It asks that a signed agreement keep its bid cap, or get 24 months' notice of a cut, and that the annual cap review be in the Tariff with published results.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "We would like it to work, and we believe one unaddressed term will determine whether it can be financed by the customers SPP designed it for.",
+      "concern": "One open term affects financing.",
+      "bins": [
+        "topic:bid-cap-certainty",
+        "rg:spp"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "A five-dollar movement in a single tariff parameter moves the customer’s annual load factor by fifteen percentage points.",
+      "concern": "Small cap changes move load factor sharply.",
+      "bins": [
+        "topic:bid-cap-certainty"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The exit, in other words, is an exit to zero rather than an exit to an alternative.",
+      "concern": "Termination leaves the site with no service.",
+      "bins": [
+        "topic:termination-right"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "the PAL Energy Bid Curve price cap applicable to a PALSA is the cap in effect on the date that agreement is executed, for the term of that agreement",
+      "concern": "Fix the cap for the agreement's term.",
+      "bins": [
+        "pr:flex",
+        "topic:bid-cap-certainty"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "direct SPP to provide that no reduction takes effect as to an already executed agreement until at least twenty-four months after the Commission accepts the change",
+      "concern": "Or give 24 months before a reduction applies.",
+      "bins": [
+        "topic:bid-cap-certainty"
+      ],
+      "page": 3
+    },
+    {
+      "id": 6,
+      "text": "Direct SPP to state its annual review obligation in the Tariff rather than in the Market Protocols",
+      "concern": "Put the annual review in the Tariff.",
+      "bins": [
+        "topic:cap-review-in-tariff",
+        "th:procedure"
+      ],
+      "page": 3
+    },
+    {
+      "id": 7,
+      "text": "Type 3 supports the filing and urges the Commission to accept it",
+      "concern": "Accept the filing with the added requirement.",
+      "bins": [
+        "pr:flex",
+        "rg:spp"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:spp",
+      "name": "Accept SPP's price adaptive service",
+      "stance": "support",
+      "description": "Type 3 supports the filing and asks for one more protection.",
+      "quote_ids": [
+        1,
+        7
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Price responsive service merits support",
+      "stance": "support",
+      "description": "Type 3 says the customer's own price signal determines when it takes service.",
+      "quote_ids": [
+        4,
+        7
+      ]
+    },
+    {
+      "key": "topic:bid-cap-certainty",
+      "name": "Protect signed agreements from cap cuts",
+      "stance": "mixed",
+      "description": "Type 3 asks for prospective changes or at least 24 months of lead time.",
+      "quote_ids": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:termination-right",
+      "name": "Termination is no real remedy",
+      "stance": "oppose",
+      "description": "Type 3 says leaving the service leaves the delivery point with no service.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:cap-review-in-tariff",
+      "name": "Tariff review with published inputs",
+      "stance": "mixed",
+      "description": "Type 3 asks for the review duty in the Tariff and published load factors.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Condition acceptance on cap protection",
+      "stance": "mixed",
+      "description": "Type 3 asks FERC to accept the filing subject to its requirements.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261210-5035",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-578-000",
+  "filed": "2026-12-10",
+  "source_text": "sources/filings/text/20261210-5035_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "accession": "20261208-5005",
+  "filer": "Monitoring Analytics, LLC",
+  "org_type": "market_monitor",
+  "target": "The PJM Transmission Owners' large load and co-located load tariff filing",
+  "overall_summary": "PJM's Independent Market Monitor asks FERC to reject the Transmission Owners' filing. It says the cost recovery agreement and allocation method do not make large loads and generators pay the costs they cause, notably by shifting costs to all customers after 15 years.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Market Monitor supports the principle that Large Loads should make financially secured commitments before their requested transmission service results in significant transmission investment.",
+      "concern": "Large loads should give secured commitments first.",
+      "bins": [
+        "th:credit",
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "A Large Load could satisfy its minimum revenue commitment while the PJM Transmission Owner continues to recover a substantial portion of the costs of facilities constructed to serve that Large Load from other transmission customers.",
+      "concern": "Meeting the minimum can still leave others paying.",
+      "bins": [
+        "pr:cost",
+        "topic:minimum-revenue-contribution"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "A commitment to pay for 10 years of a 50 year revenue requirement does not accomplish the stated task.",
+      "concern": "A ten year term is too short.",
+      "bins": [
+        "pr:cost",
+        "topic:minimum-revenue-contribution"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "Permitting each Transmission Owner to determine the appropriate alternative agreement, minimum contribution, financial security, and related protections ensures the perpetuation of the inconsistent treatment across PJM",
+      "concern": "Owner specific agreements keep treatment inconsistent.",
+      "bins": [
+        "pr:cost",
+        "topic:single-pro-forma-agreement"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "the Commission requires a single pro forma CRA that applies to all.",
+      "concern": "Require one pro forma agreement.",
+      "bins": [
+        "topic:single-pro-forma-agreement",
+        "th:procedure"
+      ],
+      "page": 4
+    },
+    {
+      "id": 6,
+      "text": "The proposed Schedule 12 method would assign interconnection costs to all PJM customers after an arbitrary period of 15 years.",
+      "concern": "Interconnection costs move to all customers after 15 years.",
+      "bins": [
+        "pr:cost",
+        "topic:fifteen-year-cost-shift"
+      ],
+      "page": 5
+    },
+    {
+      "id": 7,
+      "text": "It is not up to the PJM Transmission Owners to provide subsidies to generators.",
+      "concern": "Owners should not subsidize generators.",
+      "bins": [
+        "topic:fifteen-year-cost-shift"
+      ],
+      "page": 6
+    },
+    {
+      "id": 8,
+      "text": "The November 16th Filing does not establish the method for determining disproportionate costs",
+      "concern": "Wholesale customer protections are undefined.",
+      "bins": [
+        "pr:cost",
+        "topic:wholesale-customer-protections"
+      ],
+      "page": 7
+    },
+    {
+      "id": 9,
+      "text": "The Commission should require a comprehensive demonstration that addresses the interaction of these mechanisms over the relevant life of the transmission facilities.",
+      "concern": "Require proof the pieces together stop cost shifts.",
+      "bins": [
+        "pr:cost",
+        "th:procedure"
+      ],
+      "page": 9
+    },
+    {
+      "id": 10,
+      "text": "The PJM Transmission Owners have not demonstrated that these changes are just and reasonable and the changes should be rejected as a result.",
+      "concern": "Reject the changes as unsupported.",
+      "bins": [
+        "th:procedure",
+        "rg:pjm"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:credit",
+      "name": "Secured commitments before investment",
+      "stance": "support",
+      "description": "The Monitor supports the principle of financially secured commitments from large loads.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Filing shifts costs to other customers",
+      "stance": "oppose",
+      "description": "The Monitor says the agreement, allocation method and fee do not make large loads and generators bear actual costs.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "key": "topic:minimum-revenue-contribution",
+      "name": "Minimum contribution is not enough",
+      "stance": "oppose",
+      "description": "The Monitor says an 80 to 100 percent minimum over ten years does not track the cost of facilities.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:single-pro-forma-agreement",
+      "name": "Require one agreement for all",
+      "stance": "oppose",
+      "description": "The Monitor opposes owner specific alternative agreements without objective criteria.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:fifteen-year-cost-shift",
+      "name": "Reject cost shift after 15 years",
+      "stance": "oppose",
+      "description": "The Monitor says moving costs to all customers after 15 years is an unsupported subsidy.",
+      "quote_ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "key": "topic:wholesale-customer-protections",
+      "name": "Wholesale protections are undefined",
+      "stance": "oppose",
+      "description": "The Monitor supports the aim and says acceptance should wait on specific, consistent mechanisms.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Reject and require full demonstration",
+      "stance": "oppose",
+      "description": "The Monitor asks for rejection and a demonstration of how the mechanisms work together.",
+      "quote_ids": [
+        5,
+        9,
+        10
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM owners' proposal unsupported",
+      "stance": "oppose",
+      "description": "The Monitor says the PJM owners have not shown the changes are just and reasonable.",
+      "quote_ids": [
+        10
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5005",
+  "proceeding": "pjm-tos-large-load",
+  "docket": "ER27-520-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5005_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit",
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

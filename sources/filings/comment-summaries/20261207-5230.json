@@ -1,0 +1,147 @@
+{
+  "accession": "20261207-5230",
+  "filer": "Edison Electric Institute",
+  "org_type": "trade_assoc",
+  "target": "The NYISO, PJM and CAISO large load filings",
+  "overall_summary": "EEI moves to intervene in the NYISO, PJM and California dockets and offers principles for judging the filings. It asks FERC to allow regional variation, protect customers while keeping cost recovery for transmission owners, and respect state authority over retail service.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Thus, the Commission should evaluate each filing on whether it achieves the objectives of the show cause orders, rather than on whether it conforms to a single template.",
+      "concern": "Judge filings by the objectives and let regions differ.",
+      "bins": [
+        "topic:regional-flexibility",
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Consistent with the show cause orders, the Commission should also continue to honor existing agreements and processes that have been established by EEI members and are working.",
+      "concern": "Keep utility agreements and processes that work.",
+      "bins": [
+        "topic:existing-agreements"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "There is broad agreement that data centers and other large loads should pay their fair share of the transmission system and provide financial protection against the risk that they do not materialize, do not ramp up as projected, or do not operate long enough to support the investments made to serve them.",
+      "concern": "Large loads should pay their share and post protection against stranded investment.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Importantly, the principle does not require a one-size-fits-all mechanism for achieving those protections.",
+      "concern": "No single protection mechanism is required.",
+      "bins": [
+        "th:credit",
+        "topic:regional-flexibility"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "transmission owners financing critical infrastructure must retain an adequate pathway to recover their prudently incurred costs and a reasonable return on their investment.",
+      "concern": "Owners need to recover prudent costs and earn a return.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 6,
+      "text": "Data centers and other large load customers are end-use retail customers, and in much of the country the terms of their service, including protections that shield other retail customers from cost shifts, are set through state-approved large load tariffs and retail service",
+      "concern": "Much of large load service is set by state tariffs.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:regional-flexibility",
+      "name": "Allow regional variation in filings",
+      "stance": "support",
+      "description": "EEI asks FERC to judge each filing on the show cause objectives and says protections need not follow one mechanism.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Judge filings by objectives",
+      "stance": "support",
+      "description": "EEI says each filing should be evaluated on whether it meets the objectives of the orders.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:existing-agreements",
+      "name": "Honor working utility agreements",
+      "stance": "support",
+      "description": "EEI asks FERC to keep honoring existing agreements and processes that are working.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Protect customers and preserve recovery",
+      "stance": "support",
+      "description": "EEI says large loads should pay a fair share and owners need a path to recover prudent costs with a return.",
+      "quote_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Varied tools against stranded costs",
+      "stance": "support",
+      "description": "EEI supports financial protection against loads that do not materialize, using mechanisms fitted to each system.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Respect state retail authority",
+      "stance": "support",
+      "description": "EEI says large loads are retail customers whose service terms are often set through state tariffs.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5230",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-499-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5230_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit",
+      "procedure",
+      "retail"
+    ],
+    "rg": []
+  }
+}

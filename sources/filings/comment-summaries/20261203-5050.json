@@ -1,0 +1,225 @@
+{
+  "accession": "20261203-5050",
+  "filer": "Base Power, Inc.",
+  "org_type": "demand_flex",
+  "target": "MISO's large load tariff filings",
+  "overall_summary": "Base Power supports the MISO filings and asks that they be accepted with changes so that aggregated distributed battery fleets are studied like network upgrades, modeled at the transmission nodes they sit behind and credited to the large loads that fund them.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Base supports the Commission’s effort through its June 18, 2026 Show Cause Order,",
+      "concern": "Base supports the show cause effort.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "MISO should evaluate existing and planned utility-grade battery fleets in large load transmission studies on equal footing with conventional network upgrades, alternative transmission technologies, and generation resources",
+      "concern": "Study battery fleets on equal footing with upgrades.",
+      "bins": [
+        "pr:study",
+        "topic:distributed-battery-fleets"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "While curtailable service may let a large load connect sooner, it does not create additional network capacity, and the underlying constraint must still be addressed by conventional transmission network investments on conventional timelines.",
+      "concern": "Curtailable service does not add network capacity.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "All eight were fully resolved by approximately 81.5 MW of strategically sited utility-grade battery fleets dispatched across 11 nodes.",
+      "concern": "A study found sited batteries cleared all modeled constraints.",
+      "bins": [
+        "topic:distributed-battery-fleets",
+        "pr:study"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "A resource should be evaluated by what it can do, not by how it connects.",
+      "concern": "Judge resources by capability.",
+      "bins": [
+        "topic:capability-based-evaluation"
+      ],
+      "page": 8
+    },
+    {
+      "id": 6,
+      "text": "Utility-grade battery fleets should therefore be represented in large load interconnection and planning studies at the transmission nodes they sit behind, on a shift factor basis.",
+      "concern": "Model battery fleets node by node.",
+      "bins": [
+        "pr:study",
+        "topic:nodal-modeling"
+      ],
+      "page": 7
+    },
+    {
+      "id": 7,
+      "text": "When a large load funds utility-grade battery fleets that relieve a transmission constraint, the benefit should accrue to the load that paid for them.",
+      "concern": "Benefits should follow the load that pays.",
+      "bins": [
+        "pr:cost",
+        "topic:attribution-to-funding-load"
+      ],
+      "page": 8
+    },
+    {
+      "id": 8,
+      "text": "that relief should reduce the load’s curtailment exposure under both Interim Network Integration Transmission Service and non-firm Grid Responsive Integration Transmission Service (GRITS)",
+      "concern": "Funded relief should cut curtailment exposure.",
+      "bins": [
+        "pr:flex",
+        "topic:attribution-to-funding-load"
+      ],
+      "page": 9
+    },
+    {
+      "id": 9,
+      "text": "Treatment of this kind should therefore be tied to enforceable performance commitments, including telemetry at the nodes the study relied on, periodic testing of delivered relief, and a defined consequence if a resource underperforms",
+      "concern": "Credit should depend on enforceable performance.",
+      "bins": [
+        "topic:performance-commitments"
+      ],
+      "page": 10
+    },
+    {
+      "id": 10,
+      "text": "Base respectfully requests that the Commission grant its motion to intervene with full party status and accept the Filings subject to the modifications",
+      "concern": "Accept the filings with the modifications.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Speed MISO large load interconnection",
+      "stance": "support",
+      "description": "Base supports the show cause effort and MISO's proposals to speed interconnection while protecting customers.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study battery fleets as solutions",
+      "stance": "mixed",
+      "description": "Base asks MISO to evaluate existing and planned fleets in large load studies and model them node by node.",
+      "quote_ids": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "key": "topic:distributed-battery-fleets",
+      "name": "Treat battery fleets as alternatives",
+      "stance": "support",
+      "description": "Base says sited fleets can relieve constraints in months and cites a study it commissioned.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Curtailment alone adds no capacity",
+      "stance": "mixed",
+      "description": "Base says curtailable service leaves constraints in place and funded relief should reduce curtailment exposure.",
+      "quote_ids": [
+        3,
+        8
+      ]
+    },
+    {
+      "key": "topic:capability-based-evaluation",
+      "name": "Evaluate resources by capability",
+      "stance": "support",
+      "description": "Base says connecting at distribution should not by itself lead to treatment as demand response.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:nodal-modeling",
+      "name": "Model fleets at transmission nodes",
+      "stance": "support",
+      "description": "Base says lumping fleets into one injection misstates their effect.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Benefits follow the paying load",
+      "stance": "support",
+      "description": "Base says a load that funds battery relief should receive the service or cost benefit.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:attribution-to-funding-load",
+      "name": "Credit funded relief to the load",
+      "stance": "support",
+      "description": "Base asks for firm capability, lower curtailment exposure or capacity value to be attributed to the funding load.",
+      "quote_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "key": "topic:performance-commitments",
+      "name": "Require enforceable battery performance",
+      "stance": "support",
+      "description": "Base says credit should require telemetry, testing and consequences for underperformance.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Accept filings with modifications",
+      "stance": "mixed",
+      "description": "Base moves to intervene and asks FERC to accept the filings subject to its changes.",
+      "quote_ids": [
+        10
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261203-5050",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-03",
+  "source_text": "sources/filings/text/20261203-5050_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

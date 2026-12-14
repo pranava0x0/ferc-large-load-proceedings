@@ -1,0 +1,161 @@
+{
+  "accession": "20261207-5037",
+  "filer": "Svolgere Group LLC",
+  "org_type": "other",
+  "target": "MISO's proposed large load cost recovery agreements",
+  "overall_summary": "Svolgere Group supports a defined study and cost assignment process and asks for clearer billing and security terms: one reconciled statement of a customer's upgrade obligations, deadlines for security reduction decisions, phase by phase commitments and written instructions for seeking FERC review.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support a defined process for studying large loads and assigning the costs of necessary upgrades.",
+      "concern": "Supports a defined study and cost assignment process.",
+      "bins": [
+        "pr:study",
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "MISO’s proposed cost-recovery agreements offer useful protections against cost shifting and overlapping security.",
+      "concern": "The agreements protect against cost shifting and double security.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "The agreements should provide one reconciled account of a customer’s upgrade obligations.",
+      "concern": "Give customers one reconciled statement.",
+      "bins": [
+        "topic:billing-transparency"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "I recommend a deadline for a written decision once the owner has a complete, eligible request.",
+      "concern": "Set a deadline for decisions on lowering security.",
+      "bins": [
+        "th:credit",
+        "topic:security-reduction-process"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "For phased load, the statement should list the upgrades for each phase and show when the associated commitments become binding.",
+      "concern": "Show phase by phase upgrades and binding dates.",
+      "bins": [
+        "pr:cost",
+        "topic:billing-transparency"
+      ],
+      "page": 3
+    },
+    {
+      "id": 6,
+      "text": "None of this should relieve a customer from meeting any applicable minimum contribution or shift costs to other customers.",
+      "concern": "Clarity should not loosen minimum contributions or shift costs.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 7,
+      "text": "I ask the Commission to direct MISO to give customers the same clarity after the study, when the bill comes due or a customer asks for collateral back.",
+      "concern": "Direct MISO to give clear billing and collateral terms.",
+      "bins": [
+        "th:credit",
+        "th:procedure"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Support a defined study process",
+      "stance": "support",
+      "description": "Svolgere supports a defined process for studying large loads.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Keep cost protections with clearer accounting",
+      "stance": "support",
+      "description": "Svolgere finds the agreements useful and asks that clarity never shift costs to other customers.",
+      "quote_ids": [
+        1,
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Make security decisions predictable",
+      "stance": "mixed",
+      "description": "Svolgere asks for written decisions on security reductions, stated remaining amounts and clear release of old instruments.",
+      "quote_ids": [
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "key": "topic:billing-transparency",
+      "name": "One reconciled customer statement",
+      "stance": "mixed",
+      "description": "Svolgere asks for invoices that trace each amount and show phase commitments.",
+      "quote_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "key": "topic:security-reduction-process",
+      "name": "Deadline for security reduction requests",
+      "stance": "mixed",
+      "description": "Svolgere recommends a decision deadline and a list of missing items for incomplete requests.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Explain how to seek FERC review",
+      "stance": "mixed",
+      "description": "Svolgere asks FERC to direct MISO to give instructions and deadlines after the study.",
+      "quote_ids": [
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5037",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5037_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "credit",
+      "procedure"
+    ],
+    "rg": []
+  }
+}
