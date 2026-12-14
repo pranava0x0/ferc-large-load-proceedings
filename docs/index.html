@@ -28,7 +28,7 @@
   <meta name="twitter:image" content="https://pranava0x0.github.io/ferc-large-load-proceedings/og-card.png" />
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b2545'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' fill='%23ffffff' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="css/styles.css?v=1227c80300" />
+  <link rel="stylesheet" href="css/styles.css?v=2fccf08846" />
 
   <script type="application/ld+json">
   {
@@ -85,12 +85,18 @@
         <h1><a href="#overview">FERC Large Load Proceedings</a></h1>
         <p class="masthead-sub">FERC’s June 18, 2026 show cause orders to six grid operators, and everything filed since</p>
       </div>
+      <nav class="topnav" aria-label="Site">
+        <a href="#overview" data-sec="now" aria-current="page">Now</a>
+        <a href="#markets" data-sec="markets">Markets</a>
+        <a href="#compare" data-sec="compare">Compare</a>
+        <a href="#record" data-sec="record">Record</a>
+      </nav>
       <p class="masthead-fresh" id="masthead-fresh" hidden></p>
     </div>
   </header>
 
   <main id="main" role="main" class="wrap">
-    <nav class="tabs" role="tablist" aria-label="Sections">
+    <nav class="tabs" role="tablist" aria-label="Record sections">
       <button class="tab" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0" data-tab="overview">Now</button>
       <button class="tab" role="tab" id="tab-comments" aria-controls="panel-comments" aria-selected="false" tabindex="-1" data-tab="comments">ANOPR</button>
       <button class="tab" role="tab" id="tab-dockets" aria-controls="panel-dockets" aria-selected="false" tabindex="-1" data-tab="dockets" aria-label="Show Cause Orders"><span class="tab-long">Show Cause Orders</span><span class="tab-short" aria-hidden="true">Orders</span></button>
@@ -155,6 +161,19 @@
 </div>
 <!-- SEO:END -->
     </section>
+    <section class="panel" id="panel-record" aria-labelledby="record-h" hidden>
+      <div class="section-head"><h2 id="record-h">Record</h2><p class="lede">Everything this site holds, by kind. Each operator’s own proceedings and documents are under <a href="#markets">Markets</a>.</p></div>
+      <ul class="rec-index">
+        <li><a href="#dockets">Show cause orders</a> The six June 18 orders and the PJM co-location order, by reform, with page-cited directives.</li>
+        <li><a href="reading/">Every document</a> The full list of filings, notices and orders read for this site, each with its original pages.</li>
+        <li><a href="#record/other">Other proceedings</a> Proceedings that are not tied to one operator.</li>
+        <li><a href="#comments">ANOPR comments</a> The 2025 to 2026 comment record on DOE’s proposal (RM26-4), quote-binned by issue.</li>
+        <li><a href="#commissioners">Commissioners</a> What each commissioner wrote and said, with timestamps.</li>
+        <li><a href="#timeline">Timeline</a> Every dated step since DOE’s October 2025 directive, filterable by proceeding.</li>
+        <li><a href="#news">Discourse</a> Press, analysts and posts on the orders, grouped by theme.</li>
+        <li><a href="#overview/clock">The 60-day clock</a> The procedural steps every order set, and what each operator filed against them.</li>
+      </ul>
+    </section>
     <section class="panel" role="tabpanel" id="panel-timeline" aria-labelledby="tab-timeline" tabindex="0" hidden></section>
     <section class="panel" role="tabpanel" id="panel-dockets" aria-labelledby="tab-dockets" tabindex="0" hidden></section>
     <section class="panel" role="tabpanel" id="panel-filings" aria-labelledby="tab-filings" tabindex="0" hidden></section>
@@ -197,6 +216,6 @@
   <template id="cm-data" data-src="js/comments-data.js?v=e3832405e5"></template>
   <template id="rec-data" data-src="js/record-data.js?v=538861770c"></template>
   <script src="js/comments-route.js?v=6cb2730408"></script>
-  <script src="js/app.js?v=abb4b6b648"></script>
+  <script src="js/app.js?v=90bfacbf55"></script>
 </body>
 </html>

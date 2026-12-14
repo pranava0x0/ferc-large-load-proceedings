@@ -1672,3 +1672,76 @@ details.acc { margin-top: 6px; }
 .ca-sum::before, .ca-isum::before { content: "\25B8"; color: var(--accent); }
 details[open] > .ca-sum::before, details[open] > .ca-isum::before { content: "\25BE"; }
 @media (pointer: coarse) { .ca-sum, .ca-isum { min-height: 44px; } }
+
+/* ---- Four sections and the home ledger (2026-12-13) ----
+   One masthead line carries the title and the four sections. The old tab bar is the bar under Record.
+   Hairline rules are the one structural device: no cards, no fills. */
+.masthead { border-bottom-width: 2px; }
+.masthead-inner { padding-block: 8px 6px; }
+.masthead h1 { font-size: clamp(18px, 2.2vw, 22px); }
+.masthead-sub { display: none; }
+:root { --on-masthead: #fff; --on-masthead-muted: #d5e6e4; }
+.topnav { display: flex; flex-wrap: wrap; gap: 0 22px; }
+.topnav a { color: var(--on-masthead-muted); text-decoration: none; font-size: 15px; padding: 8px 0 6px; border-bottom: 2px solid transparent; }
+.topnav a:hover { color: var(--on-masthead); }
+.topnav a[aria-current="page"] { color: var(--on-masthead); font-weight: 600; border-bottom-color: var(--gold); }
+/* The ledger's first row is the next deadline, so the chip would say it twice on Now. */
+body[data-section="now"] .masthead-fresh { display: none; }
+
+.tabs { display: flex; grid-template-columns: none; overflow-x: auto; }
+body:not([data-section="record"]) .tabs, .tabs #tab-overview, .tabs #tab-filings { display: none; }
+
+body[data-section="markets"] #panel-filings :is(#st-filings-compare, #st-filings-mw, #st-filings-other),
+body[data-section="compare"] #panel-filings .st-tab:not(#st-filings-compare):not(#st-filings-mw),
+body[data-section="record"] #panel-filings .st-bar,
+body:not([data-section="record"]) #panel-filings > .section-head,
+#panel-filings .reader-entry,
+body[data-section="compare"] #panel-filings :is(.fg-find, .fg-themes, .fg-live-row) { display: none; }
+/* The theme chips filter every market at once, so they sit with the cross-market list under Record. */
+body[data-section="markets"] #panel-filings .fg-themes { display: none; }
+
+.lg-lede { font-family: var(--font-display); font-size: clamp(18px, 2.3vw, 22px); line-height: 1.45; color: var(--ink); max-width: 44em; margin: 20px 0 14px; }
+.lg { list-style: none; border-bottom: 1px solid var(--rule); }
+.lg-row { display: grid; grid-template-columns: 84px minmax(0, 1fr) minmax(150px, auto); gap: 2px 16px; align-items: center; padding: 12px 0; border-top: 1px solid var(--rule); }
+.lg-op { font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; }
+.lg-op:hover { color: var(--accent); text-decoration: underline; }
+.lg-mid { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; min-width: 0; }
+.stg { display: inline-flex; gap: 3px; align-items: center; }
+.stg i { display: block; width: 20px; height: 4px; border-radius: 2px; background: var(--rule-strong); }
+.stg i.on { background: var(--ink); }
+.stg i.now { background: var(--accent); }
+.lg-stage { font-size: 13px; font-weight: 400; color: var(--text-muted); font-family: var(--font-sans); }
+.lg-what { flex-basis: 100%; font-size: 14.5px; color: var(--text-muted); }
+.lg-next { text-align: right; font-size: 14px; line-height: 1.35; }
+.lg-date { font-weight: 600; color: var(--ink); }
+.lg-soon .lg-date { color: var(--deadline); }
+.lg-days, .lg-nl { color: var(--text-muted); font-size: 13px; }
+.lg-nl { display: block; }
+.lg-key { font-size: 13px; color: var(--text-muted); margin: 8px 0 24px; }
+
+.mk-head { margin: 2px 0 20px; }
+.mk-h { font-family: var(--font-display); font-size: 22px; line-height: 1.2; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-bottom: 8px; }
+.mk-dl { border-bottom: 1px solid var(--rule); }
+.mk-dl > div { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-top: 1px solid var(--rule); font-size: 15px; }
+/* A link that wraps mid-phrase leaves a tap target split over two lines. */
+.mk-dl a { white-space: nowrap; }
+/* A search runs across every market, so the per-market summaries step aside for the matches. */
+#panel-filings.fg-filtering .mk-head { display: none; }
+.mk-dl dt { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); padding-top: 3px; }
+.mk-dates { list-style: none; margin-bottom: 4px; }
+
+.rec-index { list-style: none; max-width: 52em; border-bottom: 1px solid var(--rule); }
+.rec-index li { padding: 12px 0; border-top: 1px solid var(--rule); color: var(--text-muted); font-size: 15px; }
+.rec-index li a { display: block; font-weight: 600; font-size: 16px; }
+
+@media (max-width: 560px) {
+  .lg-row { grid-template-columns: 64px minmax(0, 1fr); }
+  .lg-next { grid-column: 2; text-align: left; }
+  .lg-nl { display: inline-block; white-space: nowrap; margin-left: 6px; }
+  .lg-what { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mk-dl > div { grid-template-columns: 76px minmax(0, 1fr); }
+}
+@media (pointer: coarse) {
+  .topnav a, .lg-op { min-height: 44px; display: inline-flex; align-items: center; }
+  .rec-index li a { padding: 6px 0; }
+}
