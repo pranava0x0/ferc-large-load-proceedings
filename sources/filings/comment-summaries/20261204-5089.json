@@ -1,0 +1,109 @@
+{
+  "accession": "20261204-5089",
+  "filer": "Comity Inc.",
+  "org_type": "other",
+  "target": "the ISO-NE large load cost recovery agreement's credit support terms (ER27-484, EL26-72)",
+  "overall_summary": "Comity, which develops insurance-backed financial security, asks FERC to accept the agreement subject to a compliance filing that expressly allows surety bonds from qualified insurers as credit support, with issuer and bond-form standards. It takes no position on the security amount.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "expressly permits surety bonds issued by financially qualified insurers as Credit Support under Articles 10.6 and 10.7",
+      "concern": "Name surety bonds as eligible credit support.",
+      "bins": [
+        "topic:surety-bonds",
+        "th:credit"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "A conforming written demand should trigger the surety’s obligation to pay without first completing a full claims review.",
+      "concern": "Bonds should pay on demand like letters of credit.",
+      "bins": [
+        "topic:surety-bonds"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "Where a qualifying surety bond provides comparable protection at a lower total cost to the customer, allowing that option can reduce the burden of meeting the required security amount and preserve liquidity.",
+      "concern": "Surety can lower customers' security costs.",
+      "bins": [
+        "th:credit",
+        "pr:cost"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "Comity takes no position in these comments on the appropriate amount of required security.",
+      "concern": "No position on the security amount.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 8
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:surety-bonds",
+      "name": "Add surety bonds with draw terms",
+      "stance": "mixed",
+      "description": "Comity wants surety bonds named in the agreement with published issuer standards and an on-demand draw mechanism.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Broaden eligible forms of credit support",
+      "stance": "mixed",
+      "description": "Comity argues the order did not limit the form of security and surety can protect the transmission owner.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Surety can reduce customer security costs",
+      "stance": "support",
+      "description": "Comity says a cheaper qualifying instrument can ease the burden without lowering the required amount.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "Required security amount left open",
+      "stance": "neutral",
+      "description": "Comity states it takes no position on how much security ISO-NE transmission owners require.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5089",
+  "proceeding": "sc-isone",
+  "docket": "EL26-72-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5089_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

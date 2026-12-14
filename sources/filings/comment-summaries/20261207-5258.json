@@ -1,0 +1,209 @@
+{
+  "accession": "20261207-5258",
+  "filer": "Microsoft",
+  "org_type": "data_center",
+  "target": "PJM's ride-through and operational requirements filing for large computational loads (ER27-522)",
+  "overall_summary": "Microsoft supports PJM's reliability goals and asks FERC to reject the filing without prejudice. It wants substantive ride-through obligations written into the tariff, limits on transmission owner discretion, exclusion or relief for existing and advanced projects, realistic compliance timelines and safeguards against later Manual changes.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Commission reject the November 2026 Filing without prejudice, provide guidance regarding the deficiencies that must be addressed in any subsequent filing",
+      "concern": "Reject the filing and guide a new one.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 6
+    },
+    {
+      "id": 2,
+      "text": "material technical performance and operational obligations, including those associated with ride-through requirements, and ramp rates, should be established in the Tariff and subject to Commission review",
+      "concern": "Core obligations belong in the tariff.",
+      "bins": [
+        "topic:tariff-versus-manuals"
+      ],
+      "page": 13
+    },
+    {
+      "id": 3,
+      "text": "PJM seeks Commission approval of a regulatory framework that would render those to-be-developed requirements mandatory, sight unseen.",
+      "concern": "Unwritten requirements would become mandatory.",
+      "bins": [
+        "topic:undeveloped-requirements"
+      ],
+      "page": 23
+    },
+    {
+      "id": 4,
+      "text": "an Eligible Customer may have an incentive to establish unnecessarily conservative performance requirements to minimize its own compliance and enforcement exposure",
+      "concern": "Customers setting their own rules may overreach.",
+      "bins": [
+        "topic:utility-discretion"
+      ],
+      "page": 28
+    },
+    {
+      "id": 5,
+      "text": "PJM’s refusal to categorically exclude Transitional Large Computational Load facilities from the application of the proposed ride-through and other operational requirements renders its proposal not just and reasonable.",
+      "concern": "Existing and advanced projects should be excluded.",
+      "bins": [
+        "topic:existing-facilities"
+      ],
+      "page": 33
+    },
+    {
+      "id": 6,
+      "text": "the associated costs for an approximately 300 MW campus could reach hundreds of millions of dollars, with implementation requiring approximately two years.",
+      "concern": "Retrofits can be very costly and slow.",
+      "bins": [
+        "pr:cost",
+        "topic:existing-facilities"
+      ],
+      "page": 35
+    },
+    {
+      "id": 7,
+      "text": "Facilities should not be deemed non-compliant or subject to disconnection on the basis of the equipment limitations for which an exemption is sought while a timely submitted exemption request remains pending.",
+      "concern": "No disconnection while an exemption request is pending.",
+      "bins": [
+        "topic:exemption-process"
+      ],
+      "page": 37
+    },
+    {
+      "id": 8,
+      "text": "any compliance period should commence only after all applicable requirements have been finalized",
+      "concern": "Compliance clocks should start after rules are final.",
+      "bins": [
+        "topic:compliance-timelines"
+      ],
+      "page": 41
+    },
+    {
+      "id": 9,
+      "text": "Within 24-30 months, completion of necessary hardware modifications pursuant to a corrective action plan.",
+      "concern": "Proposes phased deadlines for hardware changes.",
+      "bins": [
+        "topic:compliance-timelines"
+      ],
+      "page": 42
+    },
+    {
+      "id": 10,
+      "text": "Clear limitations on the scope of changes that may be implemented through Manual revisions without a subsequent FPA section 205 filing",
+      "concern": "Limit later changes made through Manuals.",
+      "bins": [
+        "topic:tariff-versus-manuals",
+        "rg:pjm"
+      ],
+      "page": 44
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Reject without prejudice and refile",
+      "stance": "oppose",
+      "description": "Microsoft asks FERC to reject the filing, explain its deficiencies and have PJM develop a revised proposal with stakeholders.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:tariff-versus-manuals",
+      "name": "Put substantive obligations in the tariff",
+      "stance": "oppose",
+      "description": "Microsoft argues the rule of reason requires performance thresholds and timelines in the tariff, with limits on Manual changes.",
+      "quote_ids": [
+        2,
+        10
+      ]
+    },
+    {
+      "key": "topic:undeveloped-requirements",
+      "name": "Unwritten operating requirements lack support",
+      "stance": "oppose",
+      "description": "Microsoft says PJM seeks authority for requirements it has not yet developed or justified.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:utility-discretion",
+      "name": "Limit stricter requirements by utilities",
+      "stance": "oppose",
+      "description": "Microsoft wants documented need, objective criteria and dispute resolution before stricter local requirements apply.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:existing-facilities",
+      "name": "Protect existing and advanced projects",
+      "stance": "oppose",
+      "description": "Microsoft asks that transitional facilities be excluded or given relief, citing retrofit limits and cost.",
+      "quote_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Retrofit investments must be proportionate",
+      "stance": "mixed",
+      "description": "Microsoft says required investments should be reasonable relative to the reliability risk.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:exemption-process",
+      "name": "Set a defined exemption process",
+      "stance": "support",
+      "description": "Microsoft proposes a filing window, documentation rules, response deadlines and protection while requests are pending.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:compliance-timelines",
+      "name": "Set phased, achievable compliance dates",
+      "stance": "mixed",
+      "description": "Microsoft wants clocks to start after all rules are final, with site assessments and staged milestones.",
+      "quote_ids": [
+        8,
+        9
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM framework needs tariff safeguards",
+      "stance": "mixed",
+      "description": "Microsoft backs PJM's reliability aim and objects to leaving later changes to PJM's own process.",
+      "quote_ids": [
+        10
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5258",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5258_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

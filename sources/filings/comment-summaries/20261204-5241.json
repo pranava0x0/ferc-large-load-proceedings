@@ -1,0 +1,150 @@
+{
+  "accession": "20261204-5241",
+  "filer": "New England Power Pool Participants Committee",
+  "org_type": "other",
+  "target": "ISO-NE's large-load tariff filing (ER27-484)",
+  "overall_summary": "NEPOOL supplements the joint filing with the record of its stakeholder votes. It strongly supports most of the revisions but did not support the cost recovery charge in Appendix C-2 of the transmission owners' cost recovery agreement, and it flags objections to the redispatch price for non-firm service.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NEPOOL joined the November 13 filing as a supporting party, except with respect to one piece of the PTOs’ proposal.",
+      "concern": "NEPOOL backs the filing apart from one part.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "they raised a concern that the proposed cost recovery charge would fail to hold potential large load customers responsible for both their incremental and embedded costs for transmission service.",
+      "concern": "The Massachusetts Attorney General and others object to the charge.",
+      "bins": [
+        "pr:cost",
+        "topic:cost-recovery-charge"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "their proposal was consistent with the Commission’s long-standing transmission pricing policy prohibition against charging an embedded cost rate and an incremental cost rate for the same transmission service on the same facilities.",
+      "concern": "The owners answer that FERC bars charging both rates.",
+      "bins": [
+        "pr:cost",
+        "topic:cost-recovery-charge"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "The Participants Committee voted separately on whether to support Attachment V and did not support it, with a roll-call vote on this item of 63.36% in favor.",
+      "concern": "The cost recovery agreement fell short of the vote threshold.",
+      "bins": [
+        "topic:cost-recovery-charge"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "The Generation Sector and some other Participants opposed the use of both an administratively set price for redispatch, as being contrary to markets, and the specific price proposed, as not high enough.",
+      "concern": "Generators object to the redispatch price.",
+      "bins": [
+        "pr:flex",
+        "topic:redispatch-price"
+      ],
+      "page": 7
+    },
+    {
+      "id": 6,
+      "text": "ISO-NE and NEPOOL agreed that there should be a commitment in the Large Load Revisions transmittal letter to revisit, beginning in 2027, the issue of the redispatch mechanism",
+      "concern": "The redispatch price will be revisited from 2027.",
+      "bins": [
+        "topic:redispatch-price"
+      ],
+      "page": 7
+    },
+    {
+      "id": 7,
+      "text": "NEPOOL strongly supports the bulk of the Large Load Revisions, except for the cost recovery charge in Appendix C-2 of the proposed Attachment V",
+      "concern": "NEPOOL's bottom line.",
+      "bins": [
+        "rg:isone",
+        "topic:cost-recovery-charge"
+      ],
+      "page": 8
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:isone",
+      "name": "Support the bulk of the revisions",
+      "stance": "support",
+      "description": "NEPOOL says it strongly supports most of the large-load revisions and joined the filing apart from one piece.",
+      "quote_ids": [
+        1,
+        7
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Cost recovery charge remains disputed",
+      "stance": "neutral",
+      "description": "NEPOOL reports the dispute over whether the charge covers both incremental and embedded costs.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:cost-recovery-charge",
+      "name": "No support for the recovery charge",
+      "stance": "oppose",
+      "description": "NEPOOL's vote on Attachment V fell short, and it excepts the Appendix C-2 charge from its support.",
+      "quote_ids": [
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Redispatch price drew objections",
+      "stance": "neutral",
+      "description": "NEPOOL reports that generators and others oppose the administratively set price for non-firm service.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:redispatch-price",
+      "name": "Revisit redispatch price from 2027",
+      "stance": "neutral",
+      "description": "NEPOOL reports the objections and the commitment to review the price through its stakeholder process.",
+      "quote_ids": [
+        5,
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5241",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5241_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "isone"
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "accession": "20261208-5273",
+  "filer": "CTC Global Corporation",
+  "org_type": "other",
+  "target": "how MISO's Large Load Project Review evaluates alternative transmission technologies (EL26-70, ER27-526)",
+  "overall_summary": "CTC Global, which makes advanced conductors, credits MISO for building technology review into every large load study and posting upgrades. It says the tariff text is too weak and asks FERC to require defined technologies, early and verified evaluation, written reasons for rejections, more mitigation time, and an open section 206 case.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO evaluates each listed ATT as a potential solution",
+      "concern": "MISO's own evaluation should be mandatory.",
+      "bins": [
+        "topic:alternative-technology-evaluation"
+      ],
+      "page": 8
+    },
+    {
+      "id": 2,
+      "text": "MISO should also define advanced conductors by performance.",
+      "concern": "Define advanced conductors by what they deliver.",
+      "bins": [
+        "topic:advanced-conductor-definition"
+      ],
+      "page": 9
+    },
+    {
+      "id": 3,
+      "text": "select the ATT whenever its benefits exceed its costs",
+      "concern": "Choose technologies when benefits exceed costs.",
+      "bins": [
+        "pr:cost",
+        "topic:advanced-conductor-definition"
+      ],
+      "page": 12
+    },
+    {
+      "id": 4,
+      "text": "MISO independently verify the TO's ATT determinations as part of the LLPR System Impact Study",
+      "concern": "MISO should check the utility's work.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 14
+    },
+    {
+      "id": 5,
+      "text": "The Tariff should require at least as much when an ATT is rejected.",
+      "concern": "Rejections need a written demonstration.",
+      "bins": [
+        "topic:alternative-technology-evaluation"
+      ],
+      "page": 15
+    },
+    {
+      "id": 6,
+      "text": "LLPR is built in the sequence of a bolt-on evaluation.",
+      "concern": "Options are tested after the design is set.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 19
+    },
+    {
+      "id": 7,
+      "text": "allow MISO to extend the mitigation deadlines, rather than withdraw the application, when additional time is needed to evaluate an ATT",
+      "concern": "Extend deadlines instead of withdrawing applications.",
+      "bins": [
+        "topic:mitigation-deadlines"
+      ],
+      "page": 22
+    },
+    {
+      "id": 8,
+      "text": "which ATTs were evaluated, which were selected, and why the rest were rejected",
+      "concern": "Post which technologies were rejected and why.",
+      "bins": [
+        "topic:public-reporting",
+        "rg:miso"
+      ],
+      "page": 20
+    },
+    {
+      "id": 9,
+      "text": "keep Docket No. EL26-70-000 open as to those concerns",
+      "concern": "Keep the show cause case open.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 23
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:alternative-technology-evaluation",
+      "name": "Make technology evaluation a tariff duty",
+      "stance": "mixed",
+      "description": "CTC wants a listed set of technologies that MISO must evaluate, with a demonstration when conventional upgrades are chosen.",
+      "quote_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "key": "topic:advanced-conductor-definition",
+      "name": "Adopt the new statutory conductor standard",
+      "stance": "support",
+      "description": "CTC asks FERC to apply the performance criteria Congress enacted and select technologies whose benefits exceed costs.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Count lifetime benefits against costs",
+      "stance": "support",
+      "description": "CTC says comparisons should include losses, avoided structures, reliability and earlier service.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Evaluate technologies early with capable models",
+      "stance": "oppose",
+      "description": "CTC says the study sequence designs first and compares later, and MISO need not verify utility determinations.",
+      "quote_ids": [
+        4,
+        6
+      ]
+    },
+    {
+      "key": "topic:mitigation-deadlines",
+      "name": "Give mitigation step more time",
+      "stance": "mixed",
+      "description": "CTC wants extensions in place of withdrawal and a chance for customers to propose a technology.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:public-reporting",
+      "name": "Report technology outcomes publicly",
+      "stance": "mixed",
+      "description": "CTC credits MISO's posting rules and asks for the reasons technologies were rejected.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "MISO posting rules as a base",
+      "stance": "mixed",
+      "description": "CTC notes MISO put posting duties in the tariff and asks for one more item.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Keep section 206 case open",
+      "stance": "support",
+      "description": "CTC says the needed changes exceed what FERC can order under section 205 alone.",
+      "quote_ids": [
+        9
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5273",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5273_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}
