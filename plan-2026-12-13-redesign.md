@@ -72,11 +72,14 @@ Preview on `http://127.0.0.1:8131/` (launch config `ferc`), then open `#overview
 - **Merge is waiting on one decision:** PR 52 (`jam/frosty-lichterman-9ffa6c`, a refresh to Dec 11 and a
   different front page) conflicts with this branch in 20 files. Decide which merges first. The second one
   needs its conflicts resolved by hand, and only one home page survives.
-- **Data refresh to Dec 13** is on `jam/unruffled-nobel-47b17d`, cut from `main` without PR 52's data. It
-  conflicts with PR 52 in 192 files and was still rebuilding when this was written. Review it after its
-  session reports the queue empty; it needs its own PR.
-- **Sub-sessions:** archive the redesign-leftovers session once PR 53 merges. Leave the two refresh
-  sessions until their branch is committed and reviewed.
+- **Data refresh to Dec 13** is committed on `jam/unruffled-nobel-47b17d` (seven commits, through
+  `f3e0ef80`), cut from `main` without PR 52's data. It is not pushed and has no PR. It conflicts with
+  PR 52 in 192 files. Its session reports 0 replies open and 0 summaries missing; its own
+  `sh tools/refresh.sh --check` was still running when this was written.
+- **Sub-sessions:** the redesign-leftovers session and the Dec 13 reading session are archived. The
+  data-refresh session is left open until its branch has a PR.
+- **Review state of PR 53 (2026-12-14):** CI `test` passes, `sh tools/refresh.sh --check` exits 0, and the
+  Codex review of `cf1f62a4` reported no findings.
 
 Next commands, in order:
 
