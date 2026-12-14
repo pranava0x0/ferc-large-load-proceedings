@@ -6,7 +6,7 @@
    "q": "What happens next, and when?",
    "steps": [],
    "leaf": [
-    "#masthead-fresh .mh-next",
+    "#panel-overview .lg-row:first-child .lg-date",
     "\\d"
    ]
   },
@@ -15,7 +15,7 @@
    "q": "Where does each grid operator stand on its order?",
    "steps": [],
    "leaf": [
-    "#panel-overview table.ot tbody tr:last-child td:nth-child(2)",
+    "#panel-overview .lg-row:last-child .lg-stage",
     "\\S"
    ]
   },
@@ -24,12 +24,12 @@
    "q": "What did PJM propose on Nov 16?",
    "steps": [
     [
-     "PJM's filing",
-     "#panel-overview .filing-brief a[href*=\"er27-531\"]"
+     "PJM in the ledger",
+     "#panel-overview .lg-op[href=\"#markets/pjm\"]"
     ]
    ],
    "leaf": [
-    "#fd-filing-er27-531-pjm-large-loads[open] .fd-body p, #fd-filing-er27-531-pjm-large-loads[open] > :not(summary)",
+    "#stp-filings-pjm .mk-head .mk-dl",
     "Fast Energization"
    ]
   },
@@ -38,7 +38,7 @@
    "q": "When are comments due on PJM's Nov 16 filing?",
    "steps": [],
    "leaf": [
-    "#panel-overview table.ot tbody tr:first-child td:nth-child(3)",
+    "#panel-overview .lg-row:has(.lg-op[href=\"#markets/pjm\"]) .lg-nl",
     "ER27-531"
    ]
   },
@@ -47,12 +47,12 @@
    "q": "How does PJM answer the order on who pays for upgrades?",
    "steps": [
     [
-     "By reform subtab",
-     "#st-overview-reforms"
+     "Compare",
+     ".topnav a[data-sec=\"compare\"]"
     ]
    ],
    "leaf": [
-    "#panel-overview .xw-t tbody tr:nth-child(2) td:nth-child(2)",
+    "#panel-filings .xw-t tbody tr:nth-child(2) td:nth-child(2)",
     "contribution|security|shortfall"
    ]
   },
@@ -61,12 +61,12 @@
    "q": "How does each market handle who pays for upgrades?",
    "steps": [
     [
-     "By reform subtab",
-     "#st-overview-reforms"
+     "Compare",
+     ".topnav a[data-sec=\"compare\"]"
     ]
    ],
    "leaf": [
-    "#panel-overview .xw-t tbody tr:nth-child(2)",
+    "#panel-filings .xw-t tbody tr:nth-child(2)",
     "Cost Shifting[\\s\\S]*recover"
    ]
   },
@@ -75,8 +75,12 @@
    "q": "What did the June order require of PJM?",
    "steps": [
     [
-     "PJM in the status table",
-     "#panel-overview table.ot tbody tr:first-child th a"
+     "PJM in the ledger",
+     "#panel-overview .lg-op[href=\"#markets/pjm\"]"
+    ],
+    [
+     "What it required",
+     "#stp-filings-pjm .mk-head a[href^=\"#dockets\"]"
     ]
    ],
    "leaf": [
@@ -89,8 +93,8 @@
    "q": "Find Google's protest of MISO's LARS filing and the page it cites",
    "steps": [
     [
-     "Filings tab",
-     "#tab-filings"
+     "Markets",
+     ".topnav a[data-sec=\"markets\"]"
     ],
     [
      "Find a document",
@@ -112,12 +116,8 @@
    "q": "Who has responded to MISO's Nov 16 filing?",
    "steps": [
     [
-     "Filings tab",
-     "#tab-filings"
-    ],
-    [
-     "MISO subtab",
-     "#st-filings-miso"
+     "MISO in the ledger",
+     "#panel-overview .lg-op[href=\"#markets/miso\"]"
     ],
     [
      "MISO large-load proceeding",
@@ -134,12 +134,8 @@
    "q": "Who supports or opposes MISO's LARS filing?",
    "steps": [
     [
-     "Filings tab",
-     "#tab-filings"
-    ],
-    [
-     "MISO subtab",
-     "#st-filings-miso"
+     "MISO in the ledger",
+     "#panel-overview .lg-op[href=\"#markets/miso\"]"
     ],
     [
      "MISO LARS proceeding",
@@ -156,8 +152,8 @@
    "q": "Has FERC acted on ATC's large-load filing?",
    "steps": [
     [
-     "Filings tab",
-     "#tab-filings"
+     "Markets",
+     ".topnav a[data-sec=\"markets\"]"
     ],
     [
      "Find a document",
@@ -175,12 +171,12 @@
    "q": "Show me the original page behind a quote",
    "steps": [
     [
-     "By reform subtab",
-     "#st-overview-reforms"
+     "Compare",
+     ".topnav a[data-sec=\"compare\"]"
     ],
     [
      "Cited page",
-     "#panel-overview .xw-t tbody tr:first-child td a"
+     "#panel-filings .xw-t tbody tr:first-child td a"
     ]
    ],
    "leaf": [
@@ -193,7 +189,11 @@
    "q": "What has happened in the show cause cases so far?",
    "steps": [
     [
-     "Timeline tab",
+     "Record",
+     ".topnav a[data-sec=\"record\"]"
+    ],
+    [
+     "Timeline in the Record bar",
      "#tab-timeline"
     ],
     [
@@ -211,8 +211,12 @@
    "q": "What did Commissioner Rosner say?",
    "steps": [
     [
-     "Commissioners tab",
-     "#tab-commissioners"
+     "Record",
+     ".topnav a[data-sec=\"record\"]"
+    ],
+    [
+     "Commissioners",
+     "#panel-record .rec-index a[href=\"#commissioners\"]"
     ],
     [
      "Rosner",
@@ -229,7 +233,11 @@
    "q": "What did ANOPR commenters say about PJM?",
    "steps": [
     [
-     "ANOPR tab",
+     "Record",
+     ".topnav a[data-sec=\"record\"]"
+    ],
+    [
+     "ANOPR in the Record bar",
      "#tab-comments"
     ],
     [
@@ -247,7 +255,11 @@
    "q": "What did Constellation say in the ANOPR comments?",
    "steps": [
     [
-     "ANOPR tab",
+     "Record",
+     ".topnav a[data-sec=\"record\"]"
+    ],
+    [
+     "ANOPR in the Record bar",
      "#tab-comments"
     ],
     [
@@ -266,7 +278,11 @@
    "q": "How did PJM's state commissions vote?",
    "steps": [
     [
-     "Discourse tab",
+     "Record",
+     ".topnav a[data-sec=\"record\"]"
+    ],
+    [
+     "Discourse in the Record bar",
      "#tab-news"
     ]
    ],
