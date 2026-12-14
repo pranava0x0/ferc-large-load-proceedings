@@ -839,3 +839,8 @@ had: docket pages requesting `/favicon.ico`. The browser check found one more, a
 docket title. A second commit on 2026-12-14 drew `D.meta.spotlight` on Compare; the navigation budget rejected
 the first placement (open, above the table), which no test would have caught.
 
+
+**2026-12-14, review of the four-section redesign.** One Sonnet reviewer, read-only, given the code diff
+(about 184K tokens). Nine findings: three confirmed and fixed, one plausible and fixed (touch targets), three
+sent to `backlog.md`, one skipped (it needs a malformed link), one pre-existing broken gate logged. Worth it: all three confirmed bugs were in paths
+the 233 tests did not reach. The browser check after the first fix found a fourth bug the fix had exposed.
