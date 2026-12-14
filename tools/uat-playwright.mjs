@@ -138,6 +138,8 @@ const GOALS = [
     { steps: [], target: Q('#panel-overview .lg-row:has(.lg-op[href="#markets/pjm"]) .lg-what'), note: "one line in the ledger row" },
   ] },
   { id: "p", goal: "PJM’s Nov 16 filing with a page citation", candidates: [
+    { steps: [SEC("compare"), { label: "open the spotlight", open: Q("details.filing-brief") }, { label: "spotlight: PJM", click: Q('.filing-brief .fb-links a[href="#filings/pjm-large-load/filing-er27-531-pjm-large-loads"]') }],
+      target: Q("#fd-filing-er27-531-pjm-large-loads .pq-pg"), note: "the spotlight link opens the filing in its proceeding" },
     { steps: [LEDGER("pjm", "PJM"), { label: "open PJM large loads", open: Q("#fg-pjm-large-load") }, { label: "open PJM's filing", open: Q("#fd-filing-er27-531-pjm-large-loads") }],
       target: Q("#fd-filing-er27-531-pjm-large-loads .pq-pg") },
   ] },
@@ -292,7 +294,13 @@ async function sweep(browser, vp, sink) {
         const val = el.getAttribute(a); if (val && /\b(undefined|NaN)\b/.test(val) && !(a !== "href" && authored(val))) holes.push(a + "=" + val.slice(0, 80));
       }));
       const de = document.documentElement;
-      return { missing: false, tabSel, subSel, section, navSec, hidden: p.hidden || p.offsetParent === null, len: text.length,
+      // The spotlight brief belongs to Compare alone, with one link per entry in D.meta.spotlight.links,
+      // each naming a document the filings panel holds.
+      const fb = document.querySelector(".filing-brief"), fbLinks = fb ? [...fb.querySelectorAll(".fb-links a")] : [];
+      const brief = { shown: !!(fb && fb.getClientRects().length), links: fbLinks.length,
+        want: ((window.FERC_DATA.meta || {}).spotlight || { links: [] }).links.length,
+        dead: fbLinks.map((a) => a.getAttribute("href") || "").filter((h) => { const d = h.split("/")[2]; return !d || !document.getElementById("fd-" + d); }) };
+      return { missing: false, tabSel, subSel, section, navSec, brief, hidden: p.hidden || p.offsetParent === null, len: text.length,
         undef: /\bundefined\b/.test(text), nan: /\bNaN\b/.test(text), attrHoles: holes, overflowX: de.scrollWidth - de.clientWidth,
         nodes: p.getElementsByTagName("*").length, docNodes: document.getElementsByTagName("*").length,
         heightVh: +(de.scrollHeight / innerHeight).toFixed(1), panelPx: Math.round(p.getBoundingClientRect().height) };
@@ -302,6 +310,13 @@ async function sweep(browser, vp, sink) {
     if (m.missing) { fail(vp.name, name, `panel ${v.sel} not in the DOM`); continue; }
     if (!m.tabSel || !m.subSel) fail(vp.name, name, `route ${v.hash} did not select its tab/sub-tab`);
     if (m.section !== v.section || m.navSec !== v.section) fail(vp.name, name, `route ${v.hash} shows section ${m.section} and the masthead marks ${m.navSec}; expected ${v.section}`);
+    if (m.brief) {
+      // A bare #filings opens the Compare pane, so the brief shows there too.
+      const onCompare = name === "compare" || name === "filings";
+      if (m.brief.shown !== onCompare) fail(vp.name, name, `the spotlight brief is ${m.brief.shown ? "showing" : "not showing"} on ${v.hash}; it belongs to the Compare pane alone`);
+      if (onCompare && (m.brief.links !== m.brief.want || !m.brief.want)) fail(vp.name, name, `the spotlight brief has ${m.brief.links} links, the data has ${m.brief.want}`);
+      if (onCompare && m.brief.dead.length) fail(vp.name, name, `spotlight links to documents not in the filings panel: ${m.brief.dead.join(", ")}`);
+    }
     if (m.hidden) fail(vp.name, name, "panel is hidden after routing to it");
     if (!m.len) fail(vp.name, name, "panel rendered no text");
     if (m.undef) fail(vp.name, name, "rendered text contains 'undefined'");

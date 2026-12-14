@@ -131,3 +131,20 @@ test("every docket page carries the app's four section links", async () => {
   }
   for (const cls of ["masthead-home", "dk-h1", "sitemap-sub"]) assert.ok(css.includes("." + cls), `no .${cls} rule in styles.css`);
 });
+
+test("Compare opens on the spotlight, drawn once, closed and without a card", () => {
+  // build-seo.mjs and build-llms.mjs bake D.meta.spotlight, so the app has to draw it somewhere.
+  assert.match(app, /class="cmp-sec" aria-labelledby="cmp-h">' \+ spotlightBrief\(\)/, "the Compare section does not open with spotlightBrief()");
+  assert.equal(app.match(/spotlightBrief\(\)/g).length, 2, "spotlightBrief() should be defined once and called once");
+  const fn = app.match(/function spotlightBrief\(\) \{[\s\S]*?\n  \}/);
+  assert.ok(fn, "no spotlightBrief() in app.js");
+  assert.match(fn[0], /D\.meta\.spotlight/);
+  assert.match(fn[0], /#filings\//, "spotlight links should open the document in its proceeding");
+  // Drawn open, the answer pushed the comparison table down and failed tools/nav-budget.mjs.
+  assert.match(fn[0], /<details class="filing-brief">/, "the brief is a disclosure");
+  assert.doesNotMatch(fn[0], /<details[^>]* open/, "the brief starts closed");
+  assert.match(css, /\.filing-brief:not\(\[open\]\) > :not\(summary\) \{ display: none; \}/, "a closed brief must hide its flex link row");
+  const rules = css.match(/^\.filing-brief \{[^}]*\}/gm) || [];
+  assert.equal(rules.length, 1, "one base .filing-brief rule; four overlapping ones were folded into it");
+  assert.doesNotMatch(rules[0], /background|border-radius|border-left/, "the brief is closed by a hairline and has no card");
+});

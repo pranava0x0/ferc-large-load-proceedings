@@ -39,10 +39,11 @@ Measured on the local build at 375 × 812: content starts at 88 px (was 198), an
    and every destination under them. Three sentences in `data.js` that named a tab were reworded.
 4. **Theme chips.** Hidden on market pages because they filter every market at once. They still show at
    `#record/other`. Decide whether they belong on a cross-market search page under Record.
-5. **`D.meta.spotlight`: kept, decision open.** `renderOverview()` no longer draws it, but `tools/build-seo.mjs`
-   bakes it into the crawlable block of `docs/index.html` and `tools/build-llms.mjs` opens `llms.txt` with it.
-   The baked block is meant to repeat only what the app shows, so either draw the brief on Compare or drop it
-   from both builders, the data and `tests/record.test.mjs`.
+5. **`D.meta.spotlight`: done, drawn on Compare (2026-12-14).** `tools/build-seo.mjs` and `tools/build-llms.mjs`
+   still read it, so it was kept, and the user chose to draw it on Compare. `spotlightBrief()` in `docs/js/app.js`
+   puts it at the top of the Compare section as a closed disclosure. Drawn open it moved the comparison table
+   down 0.56 to 0.94 screens and `tools/nav-budget.mjs --check` failed; closed it costs 0.07 screens on a phone
+   and nothing at the other two sizes.
 6. **Docket pages: done.** `tools/build-docket-pages.mjs` copies the four section links and the icon from
    `docs/index.html`. The docket title moved from the masthead to an `h1` in the page body.
 7. **Data refresh.** The docket sweep is from Dec 3. `node tools/check-staleness.mjs` flags 7 items.
