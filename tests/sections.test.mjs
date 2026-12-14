@@ -148,3 +148,22 @@ test("Compare opens on the spotlight, drawn once, closed and without a card", ()
   assert.equal(rules.length, 1, "one base .filing-brief rule; four overlapping ones were folded into it");
   assert.doesNotMatch(rules[0], /background|border-radius|border-left/, "the brief is closed by a hairline and has no card");
 });
+
+test("a filter or a toggle never writes the bare #filings address", () => {
+  // The bare address reloads onto Compare, whichever market the reader was on.
+  assert.doesNotMatch(app, /replaceState\(null, "", "#filings"/, "use filingsAddr() or filingsHash()");
+  assert.ok((app.match(/replaceState\(null, "", filingsAddr\(\)\)/g) || []).length >= 5, "filter writes go through filingsAddr()");
+});
+
+test("the ledger drops a withdrawn filing and keeps one that offers withdrawal service", () => {
+  const re = new RegExp(app.match(/var live = rows\.filter\(function \(r\) \{ return r\.doc && !\/([^/]+)\/i\.test\(r\.what\)/)[1], "i");
+  const data = readFileSync(join(ROOT, "docs", "js", "data.js"), "utf8");
+  const what = (docket) => data.match(new RegExp('docket: "' + docket + '", what: "([^"]+)"'))[1];
+  assert.ok(re.test(what("ER27-506")), "CAISO's first filing was withdrawn: " + what("ER27-506"));
+  assert.ok(!re.test(what("ER27-517")), "NYISO's filing is live: " + what("ER27-517"));
+});
+
+test("a filter is shown under Markets, where its controls are drawn", () => {
+  assert.match(app, /panel\.classList\.toggle\("fg-filtering", active\);\n[^\n]*\n[^\n]*\n\s+if \(!panel\.hidden\) setSection\(active \? "markets"/);
+  assert.match(css, /body\[data-section="markets"\] #panel-filings:not\(\.fg-themed\) \.fg-themes \{ display: none; \}/);
+});

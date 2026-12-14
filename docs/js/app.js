@@ -525,7 +525,7 @@
     var reader = c.obs && c.obs.reader;
     // The lead filing is the one the status cell reads, unless the board says it was withdrawn (CAISO refiled
     // ER27-506 as ER27-532 the same day); then the first live filing on the board stands in.
-    var live = rows.filter(function (r) { return r.doc && !/withdraw/i.test(r.what); });
+    var live = rows.filter(function (r) { return r.doc && !/withdrawn|moved to withdraw/i.test(r.what); });
     var lead = live.filter(function (r) { return reader && r.doc.split("/")[1] === reader; })[0] || live[0] || rows.filter(function (r) { return r.doc; })[0];
     return { cell: c, open: open, lead: lead, stage: !filed ? 1 : open.length ? 2 : 3 };
   }
@@ -2298,7 +2298,11 @@
     if (!filingTheme) filingKw = false;
     var q = filingQuery.length >= FQ_MIN ? filingQuery : "", active = !!(filingTheme || q), shown = 0, groupsShown = 0;
     // Filtering shows the matches per proceeding, without each proceeding's intro text.
+    panel.classList.toggle("fg-themed", !!filingTheme);   // the chips show under Markets only for a theme
     panel.classList.toggle("fg-filtering", active);
+    // A filter address can arrive before any market is picked (a shared search, a Discourse theme link).
+    // The filter is applied after activate() has chosen a section, so the section is set again here.
+    if (!panel.hidden) setSection(active ? "markets" : paneSection(subtabPick.filings || SUBTABS.filings[0][0]));
     var box = panel.querySelector("#fg-q");
     if (box && box.value.trim().toLowerCase() !== filingQuery) box.value = filingQuery;
     // Every typed word must appear: "google lars" finds Google's filing in the LARS proceeding. A word
@@ -2372,7 +2376,7 @@
       applyTheme(panel, "");
       filingHash = filingQueryHash();
       var findBox = panel.querySelector(".fg-find"); if (findBox) show(findBox, { block: "start" });
-      if (history.replaceState) history.replaceState(null, "", "#filings" + (filingHash ? "/" + filingHash : ""));
+      if (history.replaceState) history.replaceState(null, "", filingsAddr());
       return;
     }
     if (bits[0] === "theme") {
@@ -2382,7 +2386,7 @@
       // An unknown theme shows everything, so the address says so too.
       filingHash = filingTheme ? "theme/" + filingTheme + (filingKw ? "/all" : "") : "";
       var top = panel.querySelector(".fg-themes"); if (top) show(top, { block: "start" });
-      if (history.replaceState) history.replaceState(null, "", "#filings" + (filingHash ? "/" + filingHash : ""));
+      if (history.replaceState) history.replaceState(null, "", filingsAddr());
       return;
     }
     var grp = document.getElementById("fg-" + bits[0]);
@@ -2419,7 +2423,7 @@
       else { var b = t && t.closest(".th-chips .who-chip"); if (!b) return; filingKw = false; k = b.getAttribute("data-theme"); }
       applyTheme(panel, k);
       filingHash = filingTheme ? "theme/" + filingTheme + (filingKw ? "/all" : "") : filingQueryHash();
-      if (history.replaceState) history.replaceState(null, "", "#filings" + (filingHash ? "/" + filingHash : ""));
+      if (history.replaceState) history.replaceState(null, "", filingsAddr());
     });
     var box = panel.querySelector("#fg-q"), qTimer = null;
     if (box) box.addEventListener("input", function () {
@@ -2429,7 +2433,7 @@
         // A theme keeps its own address; a search on its own gets one, so a filtered list can be shared.
         if (filingTheme) return;
         filingHash = filingQueryHash();
-        if (history.replaceState) history.replaceState(null, "", "#filings" + (filingHash ? "/" + filingHash : ""));
+        if (history.replaceState) history.replaceState(null, "", filingsAddr());
       }, 120);
     });
     // Opening a proceeding or document writes its address, so the URL and the trail always match the page.
@@ -2444,7 +2448,7 @@
         var gid = g.id.slice(3), here = el === g ? gid : gid + "/" + el.id.slice(3);
         if (filingHash === here || (el === g && filingHash.indexOf(gid + "/") === 0)) {
           filingHash = el === g ? "" : gid;
-          if (history.replaceState) history.replaceState(null, "", "#filings" + (filingHash ? "/" + filingHash : ""));
+          if (history.replaceState) history.replaceState(null, "", filingsAddr());
           setCrumbs("filings", filingHash);
         }
         return;
@@ -2794,7 +2798,7 @@
       var held = document.getElementById("fg-" + filingHash.split("/")[0]);
       if (!held || !held.closest("#stp-filings-" + key)) {
         filingHash = "";
-        if (history.replaceState) history.replaceState(null, "", "#filings");
+        if (history.replaceState) history.replaceState(null, "", filingsHash());
         setCrumbs("filings", "");
       }
     }
@@ -2804,7 +2808,7 @@
     if (name === "timeline" && !panel.hidden) writeTimelineHash(timelineTrack);   // the board's pane is part of the address
     // The pane decides the section: a market pane is Markets, the comparison is Compare.
     if (name === "filings" && !panel.hidden) {
-      setSection(paneSection(key));
+      setSection(filingsSection(key));
       if (!filingHash && !pendingFiling && history.replaceState) history.replaceState(null, "", filingsHash());
       setCrumbs("filings", filingHash);
     }
@@ -2855,9 +2859,11 @@
     if (!el) return;
     // Below the four sections: a reference panel hangs off Record, a proceeding off its market.
     var pane = subtabPick.filings || SUBTABS.filings[0][0];
+    // A filter is shown under Markets while the selected pane can still be Compare, so the market is optional.
+    var mk = FG_MARKETS.filter(function (m) { return m[0] === pane; })[0];
     var parts = name === "overview" || name === "record" ? [["#" + name, ""]]
       : name !== "filings" ? [["#record", "Record"], ["#" + name, TAB_LABEL[name] || name]]
-      : section === "markets" ? [["#markets/" + pane, FG_MARKETS.filter(function (m) { return m[0] === pane; })[0][1]]]
+      : section === "markets" ? [mk ? ["#markets/" + pane, mk[1]] : ["#markets", "Markets"]]
       : section === "compare" ? [["#compare", "Compare"]] : [["#record", "Record"], ["#record/other", "Other proceedings"]];
     var R = window.FERC_RECORD;
     if (name === "filings" && rest && R && R.groups) {
@@ -2883,6 +2889,13 @@
   var section = "now", SECTIONS = ["markets", "compare", "record"];
   function isMarketPane(k) { return k !== "other" && FG_MARKETS.some(function (m) { return m[0] === k; }); }
   function paneSection(k) { return isMarketPane(k) ? "markets" : k === "other" ? "record" : "compare"; }
+  // A theme or a search filters every market at once. It is shown under Markets, where the find box and the
+  // Clear control are drawn; Compare hides both.
+  function filingsSection(k) { return panelFor("filings").classList.contains("fg-filtering") ? "markets" : paneSection(k || subtabPick.filings || SUBTABS.filings[0][0]); }
+  // The address of the filings panel as it stands: the proceeding, document or filter if one is addressed,
+  // else the section's own address. Every replaceState on this panel writes this, so a reload lands where
+  // the reader was.
+  function filingsAddr() { return filingHash ? "#filings/" + filingHash : filingsHash(); }
   function filingsHash() {
     var k = subtabPick.filings || SUBTABS.filings[0][0];
     return k === "other" ? "#record/other" : k === "compare" ? "#compare" : k === "mw" ? "#compare/mw" : "#markets/" + k;
@@ -2908,7 +2921,7 @@
   }
 
   function activate(name, focus) {
-    setSection(name === "overview" ? "now" : name === "filings" ? paneSection(subtabPick.filings || SUBTABS.filings[0][0]) : "record");
+    setSection(name === "overview" ? "now" : name === "filings" ? filingsSection() : "record");
     TABS.forEach(function (t) {
       var sel = t === name;
       var tab = tabFor(t), panel = panelFor(t);

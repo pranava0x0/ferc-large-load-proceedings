@@ -957,3 +957,25 @@ Format: date · area · description · root cause (code/test/data/source) · sta
   check caught it. Fixed: `sentence()` in `tools/build-docket-pages.mjs` trims trailing periods before adding
   one, and `tests/sections.test.mjs` fails on a doubled period in that line. Status: Fixed.
 
+
+## 2026-12-14 (four-section redesign, review round 1)
+
+One independent reviewer read the code diff; each finding was reproduced in the browser before the fix.
+Root cause is a code bug in all five. Status: Fixed, in the review-fixes commit on the redesign branch.
+
+- **Router · a shared filter link had no filter controls.** `#filings/theme/<key>` and `#filings/q=<words>`
+  opened under Compare, which hides the find box and the Clear control. The filter is applied after
+  `activate()` picks a section, so `applyTheme()` now sets the section to Markets while a filter is on and
+  restores it when the filter clears. The theme chips show under Markets only for a theme.
+- **Router · five filter and toggle writes still wrote the bare `#filings` address,** so closing a
+  proceeding on `#markets/miso` and reloading landed on Compare. They now write `filingsAddr()`.
+- **Ledger · NYISO showed the wrong filing.** The withdrawn-filing test matched "two withdrawal services".
+  It now matches "withdrawn" or "moved to withdraw". The first fix for CAISO introduced this.
+- **Breadcrumb · `setCrumbs()` threw when a filter was shown with no market picked,** which aborted the
+  rest of the route. Found while verifying the first fix. The market crumb is now optional.
+- **Touch targets · the Record index links and the market summary links were under 44 px** on a coarse
+  pointer.
+- **Page weight · the blocking first-load assets reached the 220 KB gzip budget.** Removed 51 CSS rules for
+  18 classes nothing references and for the operator table this redesign retired (about 600 bytes gzip).
+- Regression tests: three in `tests/sections.test.mjs` (address writes, the withdrawn test against both
+  filings' own text, the filter's section).
