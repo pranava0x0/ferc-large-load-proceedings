@@ -64,3 +64,29 @@ sh tools/refresh.sh --check
 
 Preview on `http://127.0.0.1:8131/` (launch config `ferc`), then open `#overview`, `#markets/pjm`,
 `#compare`, `#record`, `#record/other`, `#filings/sc-miso` and `#overview/reform/cost`.
+
+## Ship state (2026-12-14)
+
+- **PR 53** is open from `jam/laughing-heisenberg-27b8fb` with four commits, the last being the review
+  fixes (`cf1f62a4`). 236 tests and the navigation budget pass. Not merged.
+- **Merge is waiting on one decision:** PR 52 (`jam/frosty-lichterman-9ffa6c`, a refresh to Dec 11 and a
+  different front page) conflicts with this branch in 20 files. Decide which merges first. The second one
+  needs its conflicts resolved by hand, and only one home page survives.
+- **Data refresh to Dec 13** is on `jam/unruffled-nobel-47b17d`, cut from `main` without PR 52's data. It
+  conflicts with PR 52 in 192 files and was still rebuilding when this was written. Review it after its
+  session reports the queue empty; it needs its own PR.
+- **Sub-sessions:** archive the redesign-leftovers session once PR 53 merges. Leave the two refresh
+  sessions until their branch is committed and reviewed.
+
+Next commands, in order:
+
+```bash
+gh pr checks 53
+```
+
+```bash
+gh pr merge 53 --merge
+```
+
+Run the second only after the checks are green and the PR 52 order is decided. Then load the live site,
+confirm the four-link masthead and the ledger are there, and report the merged commit.
