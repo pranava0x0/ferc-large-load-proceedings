@@ -1,0 +1,137 @@
+{
+  "accession": "20261207-5037",
+  "filer": "Svolgere Group LLC",
+  "org_type": "other",
+  "target": "MISO's large-load cost recovery agreements (ER27-526)",
+  "overall_summary": "Svolgere supports a defined process for studying large loads and assigning upgrade costs, and says MISO's cost-recovery agreements protect against cost shifting. It asks for one reconciled annual statement of a customer's upgrade obligations, a predictable process for releasing security, phase-by-phase reporting, and instructions for seeking Commission review of a disputed agreement.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO's proposed cost-recovery agreements offer useful protections against cost shifting and overlapping security.",
+      "concern": "The agreements protect against cost shifting and double security.",
+      "bins": [
+        "pr:cost",
+        "rg:miso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The agreements should provide one reconciled account of a customer's upgrade obligations.",
+      "concern": "Wants one reconciled statement of upgrade obligations.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "A customer requesting less security needs a predictable decision process.",
+      "concern": "Security release needs a clear decision process.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "I recommend a deadline for a written decision once the owner has a complete, eligible request.",
+      "concern": "Wants a decision deadline for security release requests.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "For phased load, the statement should list the upgrades for each phase and show when the associated commitments become binding.",
+      "concern": "Phased loads need phase-level reporting.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 6,
+      "text": "Please explain how to seek Commission review of a disputed agreement.",
+      "concern": "Customers need instructions for seeking Commission review.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "One reconciled upgrade statement",
+      "stance": "support",
+      "description": "Supports the cost-recovery agreements and asks for a single annual statement showing each upgrade's cost basis, credits and remaining secured obligation.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Predictable security release",
+      "stance": "mixed",
+      "description": "Asks for a deadline for written decisions on security reduction requests and clarity on replacing instruments.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Phase-by-phase reporting",
+      "stance": "neutral",
+      "description": "Asks that statements list upgrades and binding commitments for each phase of a phased load.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Explain the dispute path",
+      "stance": "neutral",
+      "description": "Asks MISO to give customers written instructions for requesting Commission review and the deadline for posting security.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "MISO's cost-recovery agreements",
+      "stance": "support",
+      "description": "Backs MISO's proposal, with added reporting requests.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5037",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5037_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "credit",
+      "procedure"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

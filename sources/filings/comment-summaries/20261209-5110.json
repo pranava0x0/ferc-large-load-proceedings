@@ -1,0 +1,89 @@
+{
+  "accession": "20261209-5110",
+  "filer": "Union of Concerned Scientists",
+  "org_type": "enviro",
+  "target": "PJM's ride-through and annual reporting proposal (ER27-522)",
+  "overall_summary": "UCS asks FERC to accept its brief comments late and to approve PJM's ride-through filing. It argues the requirements must apply to existing large computational loads, relying on NERC's finding that every documented load-reduction event involved sites already operating.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Filing should be approved.",
+      "concern": "Asks FERC to approve PJM's filing.",
+      "bins": [
+        "pr:flex",
+        "rg:pjm"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "PJM's proposed definition does not exempt existing Large Computational Loads from the proposed ride-through requirements.",
+      "concern": "Applying the rules to existing loads is right.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The requirements needed to prevent this behavior have been quantified, and must be implemented at all large computational loads, regardless of when they were first put in service.",
+      "concern": "The requirements should reach every large load, old or new.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "the record shows that full, immediate application of these requirements is warranted.",
+      "concern": "Opposes exemptions and long phase-ins.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Apply ride-through to existing loads",
+      "stance": "support",
+      "description": "Supports PJM's ride-through requirements and argues for full, immediate application to existing and new computational loads.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "Approve PJM's reliability filing",
+      "stance": "support",
+      "description": "Asks FERC to approve PJM's filing as necessary to maintain bulk power system reliability.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261209-5110",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-09",
+  "source_text": "sources/filings/text/20261209-5110_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

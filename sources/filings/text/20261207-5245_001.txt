@@ -1,0 +1,137 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+Midcontinent Independent System Operator, Inc. 
+ 
+) 
+                     
+       Docket No. ER27-527-000 
+LIMITED PROTEST OF BLOOM ENERGY CORPORATION 
+Pursuant to Rule 211 of the Commission’s Rules of Practice and Procedure, 18 C.F.R. § 
+385.211 (2026), Bloom Energy Corporation (“Bloom”) submits this limited protest of the 
+November 16, 2026 filing by Midcontinent Independent System Operator, Inc. (“MISO”) 
+proposing Grid Responsive Integration Transmission Service (“GRITS”).1 
+Bloom’s protest addresses one issue. GRITS would allow a Large Load Transmission 
+Customer to combine firm and non-firm transmission service, a need the Show Cause Order 
+identified in the MISO region.2 A large load that brings its own generation to the grid should be 
+able to take firm service for the portion of its demand the grid serves, pay only for that service, 
+and receive full capacity credit for the generation it owns. GRITS does not allow that. Under 
+GRITS, MISO decides for the customer how its co-located generation is treated: the customer 
+must take transmission service for energy its own generation delivers without using the 
+Transmission System, and its generator’s capacity accreditation is limited to the firm service the 
+customer buys. The customer must therefore either pay for firm service it does not need or accept 
+interruption of the load its own generation is serving, and it loses capacity credit for generation it 
+already owns. 
+ 
+1  Midcontinent Indep. Sys. Operator, Inc., Grid Responsive Integration Transmission Service for Large Loads, 
+Docket No. ER27-527-000 (Nov. 16, 2026) (“GRITS Filing”). 
+2Id. at 2–4; see Midcontinent Indep. Sys. Operator, Inc., 195 FERC ¶ 61,212, at PP 100–105 (2026) (“Show Cause 
+Order”).
+--- PAGE 2 ---
+2 
+ 
+I. 
+MISO Should Let a Large Load Served in Part by Its Own Generation Take Firm 
+Service Only for the Portion of Its Demand the Grid Serves. 
+Under GRITS, “[c]o-located generation serving a Large Load receiving GRITS service 
+must be registered as a Generation Resource, and the Large Load Transmission Customer must 
+procure Transmission Service to receive service from the co-located resource.”3 A ZG 
+Resource’s accredited capacity is capped at the Firm GRITS quantity of its ZG Associated 
+Load.4 Firm GRITS is included in MTEP planning, and Non-Firm GRITS is interrupted when 
+LMP exceeds $100/MWh or a Capacity Advisory is declared.5 
+For a large load served by a ZG Resource at the same substation, these rules require the 
+customer to reserve transmission service for energy that does not flow over the Transmission 
+System. If the customer reserves Non-Firm GRITS for that energy, MISO will interrupt the load 
+whenever LMP exceeds $100/MWh, even while the customer’s own generator is serving it. If the 
+customer reserves Firm GRITS, it pays reservation charges, and MISO plans transmission to 
+serve load the generator already serves. For some customers, firm service with accreditation is 
+the right choice, for example where a customer wants firm grid backup for a generator with a few 
+large units. For others, such as a customer with modular, distributed generation whose largest 
+credible loss is small, it means paying for, and causing MISO to plan for, transmission the 
+customer does not need. 
+MISO’s stated reason for the rule is to apply regulation and black start charges on a gross 
+basis, so that a co-located arrangement does not avoid charges for services it receives.6 Bloom 
+ 
+3GRITS Filing at 6. 
+4Id., Tab A, Proposed Tariff, Module E-1, § 69A.3.1.g(vi); id., Tab C, Prepared Direct Testimony of Zhaoxia Xie at 
+17:15–16 (“Xie Test.”). 
+5GRITS Filing at 6–7, 9. 
+6Id. at 6, 9.
+--- PAGE 3 ---
+3 
+ 
+does not contest gross billing for those services. That concern does not require a transmission 
+reservation or an interruption for energy a co-located generator delivers at the same substation. 
+MISO describes GRITS as giving the customer “the option to determine the appropriate 
+combination of firm and non-firm contract demand transmission services needed to meet its 
+operational needs.”7 The same principle should govern how the customer’s own generation is 
+treated. MISO should not make that choice for the customer. PJM proposes Firm Contract 
+Demand Transmission Service, which provides energy and capacity up to a defined MW level 
+the customer requests, with the balance of the load served by co-located generation or non-firm 
+service.8 
+The Commission should direct MISO to allow a Large Load Transmission Customer 
+whose load is served in part by a ZG Resource to elect any Firm GRITS quantity from zero to its 
+gross load, without reserving transmission service for energy the ZG Resource delivers at the 
+same substation. A customer could set Firm GRITS net of the ZG Resource’s contracted output, 
+which may be less than its nameplate capacity where the resource is built with a margin to ensure 
+it meets that output. It could cover the ZG Resource’s largest credible contingency with Firm or 
+Non-Firm GRITS. Or it could take Firm GRITS above its net withdrawals, up to its gross load, 
+as backup for its own reliability needs.  
+MISO justifies capping a ZG Resource’s accreditation at the Firm GRITS quantity on the 
+ground that a resource is deliverable only to load that has firm transmission service.9 In the 
+ZGIA proceeding, however, MISO explained that ZG Interconnection Service “does not use the 
+ 
+7Id. at 3. 
+8PJM Interconnection, L.L.C., Proposed Tariff Revisions for Large Loads and Additional Compliance with Co-
+Location Order, Docket No. ER27-531-000, at 37–38 (Nov. 16, 2026). 
+9Xie Test. at 17:15–18:2.
+--- PAGE 4 ---
+4 
+ 
+Transmission System as NR Interconnection Service does” and that co-location provides 
+deliverability to the ZG Associated Load.10 The ZG Resource’s accreditation should therefore be 
+capped at the portion of the Coincident Peak Demand forecast attributable to the ZG Associated 
+Load, as MISO proposes in that proceeding, rather than at the Firm GRITS quantity.11 The 
+resource would then offset the load’s capacity obligation once, whatever Firm GRITS quantity 
+the customer elects.  
+Taken together, MISO’s rules leave a Large Load Transmission Customer served by a 
+ZG Resource two choices: pay for Firm GRITS for energy that MISO acknowledges is 
+deliverable to the load without use of the Transmission System, or accept interruption of the load 
+its own generator is serving.12 
+II. 
+Conclusion 
+Bloom respectfully requests that the Commission direct MISO, in a compliance filing 
+within 60 days, to allow a Large Load Transmission Customer whose load is served in part by a 
+ZG Resource to elect any Firm GRITS quantity from zero to its gross load, without reserving 
+transmission service for energy the ZG Resource delivers at the same substation, and with the 
+ZG Resource’s accreditation capped at its ZG Associated Load’s forecast demand rather than the 
+Firm GRITS quantity. 
+ 
+10Midcontinent Indep. Sys. Operator, Inc., Response to Deficiency Letter, Docket No. ER26-3552-001, at 7–8 (Nov. 
+23, 2026) (“ZGIA Deficiency Response”). 
+11Id. at 6–7. 
+12GRITS Filing at 6–7; ZGIA Deficiency Response at 8.
+--- PAGE 5 ---
+5 
+ 
+Respectfully submitted, 
+ 
+/s/ Joel D. Newton 
+Joel D. Newton 
+VP, Regulatory Law 
+Bloom Energy Corporation 
+4353 North First Street 
+San Jose, CA 95134 
+joel.newton@bloomenergy.com 
+(202) 329-1119 
+December 7, 2026
+--- PAGE 6 ---
+6 
+ 
+Certificate of Service 
+I hereby certify that I have served the foregoing document on all persons listed on the 
+Commission’s official service list compiled by the Secretary in this proceeding. 
+Dated at San Jose, CA this 7th day of December, 2026. 
+/s/ Joel D. Newton

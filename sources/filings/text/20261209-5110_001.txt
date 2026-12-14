@@ -1,0 +1,142 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+Operational Requirements for Large Computational 
+Load and Annual Transmission Service Reporting  
+Requirement  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                       Docket No. ER27-522-000 
+PJM Interconnection, L.L.C. 
+ 
+ 
+ 
+ 
+ 
+ 
+Comments of Union of Concerned Scientists 
+ 
+The Union of Concerned Scientists (“UCS”) respectfully submits supporting comments 
+on PJM Interconnection, L.L.C. (“PJM”) Section 205 petition to make revisions to the PJM Open 
+Access Transmission Tariff in Docket ER27-522-000 (“Filing”). UCS asks the Commission to 
+accept these brief comments later than the deadline set in the Commission’s notice for this 
+docket.  
+In the Filing PJM proposes to establish disturbance ride-through requirements applicable 
+to Eligible Customers taking transmission service on behalf of Large Computational Loads. PJM 
+is also proposing additional Tariff language to address ramp rates and other requirements which 
+were recently addressed by the Commission: “PJM hourly forecasts, telemetry data, and other 
+data to ensure sufficient visibility,” “equipment to enable PJM to monitor large load for impacts,” 
+equipment “enabling PJM to remotely disconnect large loads when necessary,” and specification 
+of “necessary control technologies or protection systems.”.1 
+  
+ 
+1 PJM Interconnection, L.L.C., et al., 195 FERC ¶ 61,211, at P 64 (2026) (“Show Cause 
+Order”).
+--- PAGE 2 ---
+I. 
+Comments 
+A. PJM’s proposal will address transmission reliability   
+PJM’s filing recognizes that despite any logistical and financial challenges, it cannot 
+afford to exempt any large data centers from reliability requirements: 
+PJM already has approximately 10 GW of existing computational load in its region and 
+has, in recent years, already experienced the significant consequences of large load 
+transfers. Thus, PJM’s proposed definition does not exempt existing Large Computational 
+Loads from the proposed ride-through requirements.2 
+PJM is not alone in drawing this conclusion. Through its own ongoing investigation into 
+the reliability impacts of large computational loads and in response to the order in 196 FERC ¶ 
+61,031, the North American Electric Reliability Corporation (“NERC”) has been developing 
+reliability guidelines and requirements for computational loads since late 2024 through its Large 
+Load Working Group (LLWG). NERC Project 2026-033 will specifically address ride-through 
+requirements. In the Standard Authorization Request for the project (accepted by the standards 
+committee in October 2021), the drafting team notes: 
+Every documented CILR [customer initiated load reduction] event to date involved sites 
+that were already operational, and a framework applicable only to sites entering the 
+interconnection queue after the effective date would leave the identified risk unaddressed 
+for the service life of the existing fleet.4 
+A draft white paper (due to be published this month) argues the case in even stronger 
+terms: 
+ 
+2 NERC, Reliability Insights: Large Computational Load Risks Due to Voltage Sensitivity, 
+September 2026, 18, https://www.nerc.com/globalassets/who-we-are/news/2026/09/reliability-
+insights_large-computational-load-risks-due-to-voltage-sensitivity.pdf. 
+3 https://www.nerc.com/standards/reliability-standards-under-development/2026-03-
+computational-loads-disturbance-performance 
+4 NERC, “Standard Authorization Request: Reliability Standards to Address Computational Load 
+Disturbance  Performance,” October 5, 2026, 7, 
+https://www.nerc.com/globalassets/standards/projects/2026-03/informal-comment-period--
+sar/2026-03-sar_computational_load_disturbance_performance.pdf.
+--- PAGE 3 ---
+The case for applying requirements to existing sites rests on the reliability record. The 
+CILR events that prompted this paper involved sites that were already operational at the 
+time of the events. A framework that applies only to new sites does nothing to address the 
+existing installed base, which in Northern Virginia and West Texas already represents 
+multiple GW of load with inconsistent or inadequate ride-through settings. Without 
+retroactive application, the reliability risk documented in Chapter 1 will persist for the 
+lifetime of those sites, even after new sites enter service meeting the required standards.5 
+In the paper’s conclusion, NERC summarizes the “reliability risk documented in Chapter 
+1:” 
+The central conclusion of this paper is that disturbance performance requirements for 
+computational loads are necessary for maintaining BPS reliability. The events 
+documented in Chapter 1 demonstrate that in the absence of such requirements, the 
+simultaneous transfer of computational loads to backup power during normally cleared 
+transmission faults can produce frequency deviations, voltage swells, and operational 
+challenges of a scale that requires active operator intervention. As the aggregate capacity 
+of computational loads on the BPS continues to grow—with ERCOT alone reporting over 
+9 GW of large loads operational or approved as of April 2026, and many multiples of that 
+in interconnection queues across the continent—the reliability risk associated with 
+uncoordinated large load behavior during disturbances will grow proportionally. 
+Additionally, as the technical solutions available to address reliability concerns from 
+large loads evolve, ride-through and PFAPR requirements provide a design criteria for 
+these solutions.6 
+ 
+Put simply, hyperscale data centers already behave in ways (in response to otherwise 
+routine events) that require grid operators to manually intervene quickly to prevent wide-scale 
+disturbances and outages. This is not a situation that can be managed long-term, where manual 
+intervention should be exceedingly rare and infrequent. The requirements needed to prevent this 
+behavior have been quantified, and must be implemented at all large computational loads, 
+regardless of when they were first put in service. While some may argue for exemptions or long 
+ 
+5 NERC, DRAFT Large Load Disturbance Performance: Impact Analysis and Ride-Through 
+Recommendations, June 2026, 37, https://www.nerc.com/globalassets/who-we-are/standing-
+committees/rstc/llwg/draft_llwg_white_paper_large_load_disturbance_performance_tosubmit.pdf. 
+6 Ibid., 43.
+--- PAGE 4 ---
+implementation periods,7 the record shows that full, immediate application of these requirements 
+is warranted. 
+II. 
+Conclusion 
+UCS respectfully requests that the Commission take notice of these comments. The 
+Filing proposes revised standards necessary to maintain reliability of the bulk power system. The 
+Filing should be approved. 
+The Commission has been and will continue to be presented with several sets of reforms 
+proposed by PJM and others to address needed changes in the inputs and practices governing the 
+connection and operation of computational large loads. UCS is committed to working with PJM 
+and PJM stakeholders on reforms and changes that will reasonably reflect the need to maintain 
+reliability and improve affordability for existing customers. UCS encourages the Commission to 
+act on this and the several pending proceedings related reliability and cost impacts of 
+computational large loads. 
+ 
+Respectfully submitted on this 9th day of December 2026. 
+ 
+Michael Jacobs 
+Michael Jacobs 
+Union of Concerned Scientists 
+2 Brattle Square, Suite 600 
+Cambridge, MA 02138 
+mjacobs@ucs.org 
+ 
+7 Such as MISO and ERCOT, as PJM notes: PJM Interconnection, L.L.C., PJM Interconnection, 
+L.L.C. submits tariff filing per 35.13(a)(2)(iii: Operational Requirements for Large 
+Computational Load and Annual Reporting to be effective 1/16/2027 under ER27-522 Filing 
+Type : 10, Docket ER27-522-000 (Federal Energy Regulatory Commission November 16, 2026), 
+20.

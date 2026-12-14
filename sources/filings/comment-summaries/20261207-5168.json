@@ -1,0 +1,99 @@
+{
+  "accession": "20261207-5168",
+  "filer": "CTC Global Corporation",
+  "org_type": "other",
+  "target": "NYISO's large-load filing (ER27-517)",
+  "overall_summary": "CTC Global, an advanced conductor manufacturer, moves to intervene and protests that NYISO's treatment of alternative transmission technologies falls short of the show cause order. It asks FERC to direct revisions, including a performance definition of advanced conductor, early screening and public reporting, and to keep the section 206 proceeding open.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The lowest-cost way to build new transmission can be to design it around an advanced conductor from the start.",
+      "concern": "Advanced conductors can lower the cost of new lines.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "CTC Global asks the Commission to direct NYISO to:",
+      "concern": "Asks FERC to direct specific revisions.",
+      "bins": [
+        "pr:study",
+        "rg:nyiso"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "Screen ATTs, with capable models, in the first study that names upgrades or sets deposits, and before a conventional design is set",
+      "concern": "Alternative technology screening should be mandatory and early.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "CTC Global respectfully requests that the Commission direct NYISO to revise proposed Attachment LL as described in Part III",
+      "concern": "Asks FERC to direct revisions and keep the 206 docket open.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 19
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Strengthen alternative technology evaluation",
+      "stance": "oppose",
+      "description": "Argues the tariff's evaluation of alternative transmission technologies falls short and asks for mandatory early screening, a performance definition of advanced conductor and public reporting.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Keep the 206 proceeding open",
+      "stance": "oppose",
+      "description": "Asks FERC to direct the revisions under section 206 to the extent the section 205 filing does not adopt them.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "rg:nyiso",
+      "name": "NYISO's technology evaluation terms",
+      "stance": "oppose",
+      "description": "Protests the region's filing as short of the show cause order on alternative transmission technologies.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5168",
+  "proceeding": "sc-nyiso",
+  "docket": "EL26-69-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5168_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

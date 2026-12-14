@@ -1,0 +1,118 @@
+{
+  "accession": "20261207-5273",
+  "filer": "Data Center Coalition",
+  "org_type": "data_center",
+  "target": "PJM's operational requirements for large computational loads (ER27-522)",
+  "overall_summary": "DCC recognizes that computational loads may warrant new ride-through and ramping requirements but protests that PJM's filing prescribes no substantive requirements. It asks FERC to reject the filing without prejudice to a revised proposal and to clarify that the requirements apply only to loads interconnected to the transmission system.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "DCC also recognizes that the operational characteristics of computational loads may warrant the application of certain new ride-through, ramping, and other operational requirements",
+      "concern": "Accepts that new requirements may be warranted.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "PJM's proposed tariff revisions do not prescribe any substantive requirements or provide notice of the substantive obligations that customers will be required to meet.",
+      "concern": "The tariff names no substantive requirements.",
+      "bins": [
+        "pr:flex",
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "PJM effectively receives a blank check to impose, and later change, whatever standards it ultimately places in its manuals, without any Commission review or oversight.",
+      "concern": "The Manuals give PJM a blank check.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "PJM Should Clarify That PJM's Operational Requirements Apply Only To Large Loads Interconnected To The Transmission System",
+      "concern": "Requirements should not reach distribution-level loads.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 33
+    },
+    {
+      "id": 5,
+      "text": "DCC respectfully requests that the Commission reject the Operational Requirements Filing without prejudice to PJM submitting a revised proposal consistent with this protest.",
+      "concern": "Reject without prejudice.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 36
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Requirements are unspecified",
+      "stance": "oppose",
+      "description": "Accepts that some ride-through and ramp requirements may be warranted but says the tariff leaves customers without notice of what they must meet.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Reject without prejudice",
+      "stance": "oppose",
+      "description": "Argues that operational requirements not filed with the Commission are inconsistent with the Federal Power Act and the show cause order.",
+      "quote_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Limit scope to transmission-connected loads",
+      "stance": "mixed",
+      "description": "Asks PJM to clarify the requirements do not extend to loads interconnected only to state-jurisdictional distribution.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM's operational requirements filing",
+      "stance": "oppose",
+      "description": "Protests that the filing does not close the gap the Commission identified.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5273",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5273_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "procedure",
+      "retail"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

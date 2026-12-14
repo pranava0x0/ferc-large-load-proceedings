@@ -1,0 +1,327 @@
+--- PAGE 1 ---
+1 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+PJM Interconnection, L.L.C. 
+) 
+      Docket No. ER27-522-000 
+________________________________________________________________________ 
+ 
+COMMENTS OF THE OHIO BLOCKCHAIN COUNCIL, INC. 
+________________________________________________________________________ 
+ 
+Pursuant to Rule 211 of the Rules of Practice and Procedure of the Federal Energy 
+Regulatory Commission (“Commission”), 18 C.F.R. § 385.211, and the Combined Notice 
+of Filings issued November 18, 2026, in this proceeding, the Ohio Blockchain Council, 
+Inc. (“OBC”) submits these comments on the November 16, 2026, filing by PJM 
+Interconnection, L.L.C. (“PJM”) proposing ride-through and other operational 
+requirements for Large Computational Load (“Filing”). OBC filed a doc-less motion to 
+intervene on December 2, 2026. OBC is a nonprofit trade association representing Bitcoin 
+miners, digital infrastructure operators, and data industry participants in Ohio, which is 
+located entirely within the PJM Region. Many of its members’ facilities may meet PJM’s 
+proposed definition of Large Computational Load.1 
+I. 
+INTRODUCTION AND SUMMARY 
+OBC supports reliable integration of large loads and does not oppose minimum 
+voltage and frequency ride-through requirements. PJM reports that, according to 
+Dominion’s event analysis, most of the computational load that tripped on July 22, 2026, 
+did so within PJM’s proposed voltage ride-through envelope.2 OBC’s support depends on 
+ 
+1Filing, Attachment A, proposed Tariff, Part I, Definitions (Large Computational Load). 
+2Filing, Attachment D, Declaration of Byoungkon Choi (“Choi Decl.”) ¶ 9.
+--- PAGE 2 ---
+2 
+requirements that do not require operation outside manufacturer equipment ratings and that 
+accommodate the flexible-load responses described in Part II.C.3 
+The Filing leaves the content of the requirements to the PJM Manuals, and PJM 
+seeks flexibility to change them without a lengthy stakeholder process or Commission 
+approval. OBC does not ask the Commission to set the technical requirements. It asks the 
+Commission to accept proposed Tariff, Part III, section 28.2.B subject to guardrails on how 
+PJM sets and changes those requirements, and to reject or condition the other operational 
+requirements PJM has not yet developed. OBC also asks the Commission to clarify that 
+curtailment and other flexible-load responses are not ride-through failures, and to give 
+existing facilities a workable path to compliance. 
+II. 
+COMMENTS 
+A. 
+The Commission Should Adopt Guardrails on How PJM Sets and 
+Changes the Ride-Through Requirements. 
+The Filing does not include the ride-through parameters. Proposed section 28.2.B 
+states that PJM “shall establish minimum voltage ride-through and frequency ride-through 
+requirements” to be “set forth in the PJM Manuals.”4 PJM’s witness states that PJM should 
+be able to adjust those parameters “in a timely manner, without having to rely on a lengthy 
+stakeholder process and subsequent FERC approval.”5 The proposed Tariff language 
+contains no procedure for changing the requirements, no notice requirement, and no 
+compliance period for facilities designed to an earlier version. PJM’s network service 
+ 
+3Filing, Attachment C, Declaration of David Egan (“Egan Decl.”) ¶ 15 (recognizing that “it is reasonable 
+for load owners to seek to protect their equipment from harmful operating conditions”). 
+4Proposed Tariff, Part III, section 28.2.B. 
+5Choi Decl. ¶ 9.
+--- PAGE 3 ---
+3 
+agreement incorporates the Operating Agreement, which requires compliance with the 
+Manuals, and PJM states that similar provisions will apply to its new transmission services. 
+A change would therefore bind Eligible Customers, and through them the facilities they 
+serve, once it takes effect.6 
+In its June 18, 2026, order to show cause in Docket No. EL26-67-000 (“Show Cause 
+Order”), the Commission preliminarily found that PJM’s Tariff “appears to be unjust and 
+unreasonable because it lacks provisions addressing ongoing operational requirements for 
+transmission customers taking transmission service on behalf of large loads.”7 Leaving 
+both the ride-through requirements and the process for changing them entirely to the 
+Manuals would not fully address that finding. That matters because these requirements 
+decide whether a facility can remain connected to the grid. The technical details belong in 
+PJM’s Manual process, and Commission review of every adjustment could delay needed 
+changes. The process for setting and changing them, however, should be stated in the 
+Tariff. OBC asks the Commission to accept proposed section 28.2.B on the condition that 
+PJM, on compliance, add Tariff language providing that: 
+(a) 
+PJM will post any change to the requirements with reasonable advance 
+notice before it takes effect; 
+(b) 
+changes that make the requirements more stringent will be filed with the 
+Commission before they take effect; 
+(c) 
+facilities that meet the requirements in effect at the time will have a 
+reasonable period to comply with any later change; 
+ 
+6Filing, Transmittal Letter (“Transmittal Letter”) at 23. 
+7PJM Interconnection, L.L.C., et al., 195 FERC ¶ 61,211, at P 64 (2026), quoted in Transmittal Letter at 2 
+n.5.
+--- PAGE 4 ---
+4 
+(d) 
+any solution that meets the requirements at the Point of Delivery, or at the 
+Point of Interconnection for co-located load, will count toward compliance; 
+and 
+(e) 
+more stringent requirements adopted by a Transmission Owner or Eligible 
+Customer will be posted in advance and subject to the same notice and 
+transition protections. 
+PJM’s draft Manual language has already changed in ways that affect facilities, 
+including the compliance date for existing facilities, which moved from November 1, 2028, 
+in PJM’s September draft to January 16, 2028, in its October proposal.8 Condition (d) is 
+needed because PJM’s current draft provides that temporarily substituting other resources, 
+such as on-site energy storage, for a facility’s energy consumption will not, by itself, count 
+toward compliance unless PJM and the Transmission Owner approve it in writing, which 
+they may do only on a showing that compliance by the load itself is technically infeasible.9 
+OBC’s members also have concerns with the current draft, including whether recovery 
+times after deep voltage sags reflect equipment capability and how cooling load is treated.10 
+OBC does not ask the Commission to resolve those issues here. They belong in PJM’s 
+Manual process, where the guardrails above would apply. 
+ 
+8PJM, Draft of Ride-Through Tariff and Manual Revisions for Large Computational Loads at 2 (Sept. 14, 
+2026 draft); PJM, PJM Large Computational Load (LCL) Ride-Through Requirements, Planning 
+Committee presentation at 8 (Oct. 6, 2026) (“October Proposal”); see Transmittal Letter at 3 n.9, 8 n.23. 
+9 October Proposal at 9 (proposed Manual 14B, Attachment D-2, section D-2.2); see also PJM, Q&A on 
+Large Computational Load Ride-Through Requirements at 3 (Oct. 6, 2026) (responding to a question about 
+co-located battery storage and uninterruptible power supply systems); see Transmittal Letter at 9 n.24. 
+10See, e.g., October Proposal at 12–14.
+--- PAGE 5 ---
+5 
+B. 
+The Commission Should Reject Proposed Sections 28.2.C Through 
+28.2.I Without Prejudice. 
+Proposed sections 28.2.C through 28.2.I authorize PJM to establish, in its Manuals, 
+seven additional categories of requirements, including ramp rates, remote disconnection, 
+and data and communications.11 None has been developed, and PJM states that stakeholder 
+work on them will begin in 2027.12 PJM’s witness explains that further analysis is needed 
+to “verify implementation feasibility, and assess potential impacts on existing and planned 
+facilities.”13 PJM states that these requirements will not have “any force and effect” until 
+Manual language is developed, but the proposed Tariff language does not say so.14 
+PJM has consented to the Commission severing the ride-through requirements from 
+the other operational requirements.15 OBC asks the Commission to do so and to reject 
+sections 28.2.C through 28.2.I without prejudice to PJM filing specific requirements under 
+section 205 of the Federal Power Act once they are developed. In the alternative, the 
+Commission should direct PJM to add Tariff language providing that those sections have 
+no effect until PJM files the specific requirements with the Commission, and the guardrails 
+in Part II.A should apply to them. 
+ 
+11Proposed Tariff, Part III, sections 28.2.C–28.2.I. 
+12Transmittal Letter at 9–10, 24. 
+13Choi Decl. ¶ 10. 
+14Transmittal Letter at 22. 
+15Id. at 4.
+--- PAGE 6 ---
+6 
+C. 
+The Commission Should Clarify That Curtailment and Frequency 
+Response Are Not Ride-Through Failures. 
+The ride-through requirement is aimed at large loads that disconnect unexpectedly 
+in response to a transmission disturbance.16 That is different from a load that reduces its 
+demand because it has been instructed to do so, because it participates in a demand response 
+program, or because it responds automatically to a frequency event under an under-
+frequency load shedding or frequency response program. PJM relies on instructed 
+curtailment in its companion filing, where it proposes curtailable transmission services for 
+large loads and would require Eligible Customers to be able to reduce withdrawals within 
+five minutes when instructed.17 
+The Filing does not draw this distinction, and proposed section 28.2.C would 
+authorize ramp-rate limits with no exception for instructed curtailment. OBC asks the 
+Commission to direct PJM to add Tariff language providing that a reduction in withdrawals 
+is not a ride-through failure if it is made (i) in response to an instruction from PJM, a 
+Transmission Owner, or an Eligible Customer, (ii) under a demand response program, (iii) 
+through approved under-frequency load shedding or frequency response, or (iv) as other 
+economic or grid-supporting dispatch outside a disturbance. OBC also asks the 
+Commission to direct PJM to address how any future ramp-rate limits would apply to those 
+reductions. 
+ 
+16Egan Decl. ¶¶ 14–17; Choi Decl. ¶ 9. 
+17PJM Interconnection, L.L.C., Proposed Tariff Revisions for Large Loads and Additional Compliance with 
+Co-Location Order and Request for Extended 60-Day Comment Period, Docket No. ER27-531-000, 
+Transmittal Letter at 34, 38, 78 (filed Nov. 16, 2026).
+--- PAGE 7 ---
+7 
+D. 
+The Commission Should Give Existing Facilities a Workable Path to 
+Compliance. 
+The Filing requires Transitional Large Computational Load, which includes 
+existing facilities, to comply within one year after PJM’s requested effective date of 
+January 16, 2027, or within one year of commercial operation, whichever is later.18 OBC’s 
+members report that one year is likely too short to design a solution, procure equipment 
+with lead times of 15 months or more, and install it at operating sites. OBC asks the 
+Commission to direct PJM to allow existing facilities at least 24 months to comply or, at a 
+minimum, no less time than the November 1, 2028, date in PJM’s September draft, with a 
+clear extension or exception process where equipment cannot be retrofitted. OBC also asks 
+the Commission to direct PJM to clarify that equipment added or upgraded to meet the 
+ride-through requirements is not, by itself, a “material modification,” and does not require 
+the facility to be re-studied.19 
+III. 
+CONCLUSION 
+For these reasons, OBC respectfully requests that the Commission: 
+1. 
+accept proposed Tariff, Part III, section 28.2.B subject to the conditions 
+described in Parts II.A, II.C, and II.D of these comments, and direct PJM to 
+submit a compliance filing; and 
+2. 
+reject proposed Tariff, Part III, sections 28.2.C through 28.2.I without 
+prejudice, or in the alternative, direct PJM to add Tariff language providing 
+ 
+18Proposed Tariff, Part III, section 28.2.B. 
+19Proposed Tariff, Part I, Definitions (Large Computational Load), subpart B.
+--- PAGE 8 ---
+8 
+that those sections have no effect until PJM files the specific requirements 
+with the Commission, subject to the guardrails described in Part II.A. 
+ 
+ 
+ 
+ 
+Respectfully submitted, 
+ 
+/s/ James D. Dunn 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+James D. Dunn (0085898) 
+ 
+ 
+ 
+ 
+ 
+ 
+Counsel for Ohio Blockchain Council, Inc. 
+ 
+ 
+ 
+ 
+ 
+ 
+DUNN LEGAL, LLC 
+ 
+ 
+ 
+ 
+ 
+ 
+1790 Ivanhoe Court 
+ 
+ 
+ 
+ 
+ 
+ 
+Columbus, Ohio 43220 
+ 
+ 
+ 
+ 
+ 
+ 
+james@dunnlegalstrategy.com 
+ 
+ 
+ 
+ 
+ 
+ 
+(614) 545-8041 
+ 
+ 
+Dated: December 7, 2026
+--- PAGE 9 ---
+9 
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served the foregoing document upon each 
+person designated on the official service list compiled by the Secretary in this proceeding, 
+in accordance with Rule 2010 of the Commission’s Rules of Practice and Procedure, 18 
+C.F.R. § 385.2010. Dated at Columbus, Ohio, this 7th day of December, 2026. 
+ 
+/s/ James D. Dunn 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+James D. Dunn (0085898) 
+ 
+ 
+ 
+ 
+ 
+ 
+Counsel for Ohio Blockchain Council, Inc. 
+ 
+ 
+ 
+ 
+ 
+ 
+DUNN LEGAL, LLC 
+ 
+ 
+ 
+ 
+ 
+ 
+1790 Ivanhoe Court 
+ 
+ 
+ 
+ 
+ 
+ 
+Columbus, Ohio 43220 
+ 
+ 
+ 
+ 
+ 
+ 
+james@dunnlegalstrategy.com 
+ 
+ 
+ 
+ 
+ 
+ 
+(614) 545-8041

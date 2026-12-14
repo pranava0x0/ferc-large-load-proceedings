@@ -1,0 +1,114 @@
+{
+  "accession": "20261208-5026",
+  "filer": "Individual No Affiliation",
+  "org_type": "individual",
+  "target": "NERC's proposed computational load reliability standards CLO-001-1, CLO-002-1 and CLO-003-1 (RD27-3)",
+  "overall_summary": "An individual researcher supports advancing dedicated computational load standards and asks FERC to adopt three supplements in implementation guidance or in NERC's March 1, 2027 work plan. They are documentation tiers for load models, evidence levels for declared flexibility, and measurement provenance for disturbance data.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support Commission action to advance dedicated computational load standards.",
+      "concern": "Supports the proposed standards.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "implementation guidance should establish explicit documentation tiers for the evidence supporting computational load models.",
+      "concern": "Model submissions should separate estimates from measurements.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Computational load operators may declare operational flexibility through workload curtailment, GPU power capping, energy storage dispatch, or on-site generation.",
+      "concern": "Declared flexibility needs field evidence before operators rely on it.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "I recommend supplementing those provisions with consistent measurement provenance documentation, including sensor identification, measurement quality indicators, processing history, and applicable data limitations",
+      "concern": "Disturbance data should carry provenance records.",
+      "bins": [
+        "topic:measurement-provenance"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "I respectfully request that the Commission consider incorporating model documentation tiers, supplementary Signal-Lever-Proof flexibility reporting, and disturbance measurement provenance into implementation guidance",
+      "concern": "Asks FERC to adopt the three supplements.",
+      "bins": [
+        "topic:measurement-provenance"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Advance dedicated computational load standards",
+      "stance": "support",
+      "description": "Supports Commission action on NERC's dedicated standards for computational loads.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Tier the evidence behind load models",
+      "stance": "mixed",
+      "description": "Asks for documentation tiers separating engineering estimates, commissioning measurements and observed performance in model submissions.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Verify declared flexibility in the field",
+      "stance": "mixed",
+      "description": "Asks for evidence levels so simulated flexibility is not treated as capability verified in the field.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:measurement-provenance",
+      "name": "Document measurement provenance",
+      "stance": "mixed",
+      "description": "Asks for provenance records on disturbance data and for the Commission or NERC to take up the three supplements.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5026",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5026_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [
+      "retail"
+    ],
+    "rg": []
+  }
+}

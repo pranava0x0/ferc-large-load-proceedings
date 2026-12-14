@@ -1,0 +1,346 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+Midcontinent Independent System​
+)             Docket Nos. ER27-526-000 
+Operator, Inc., et al.​
+)                                  ER27-527-000   
+​
+)                                  (not consolidated) 
+​
+​
+ 
+MOTION TO INTERVENE AND COMMENTS 
+OF BASE POWER, INC. 
+ 
+Pursuant to Rules 211, 212, and 214 of the Federal Energy Regulatory Commission’s 
+(Commission) Rules of Practice and Procedure,1 Base Power, Inc. (Base) respectfully 
+submits this motion to intervene, together with comments on the two section 205 filings 
+submitted on November 16, 2026 by the Midcontinent Independent System Operator, Inc. 
+(MISO), one jointly with the MISO Transmission Owners (MISO TOs), in response to the 
+Commission’s show cause order in Docket No. EL26-70-000 (collectively, the Filings). 
+Base supports the Commission’s effort through its June 18, 2026 Show Cause 
+Order,2 and MISO’s and the MISO TOs’ proposals to speed the interconnection of large 
+loads while protecting other customers from cost shifting,3 and encourages the Commission 
+and MISO to consider how dispatchable, distribution-connected batteries that are 
+individually telemetered and aggregated into fleets (utility-grade battery fleets) can further 
+these objectives. When network capacity is the binding constraint on large load 
+interconnection, utility-grade battery fleets can provide competitive, rapidly deployable 
+relief from transmission-level constraints and, depending on the load’s transmission service, 
+reduce curtailment exposure or support firm withdrawal capability for large loads. 
+3 See Midcontinent Indep. Sys. Operator, Inc. and MISO Transmission Owners, Transmittal Letter, Docket No. 
+ER27-526-000 (filed Nov. 16, 2026) (Omnibus Transmittal Letter); Midcontinent Indep. Sys. Operator, Inc., 
+Transmittal Letter, Docket No. ER27-527-000 (filed Nov. 16, 2026) (GRITS Transmittal Letter). 
+2 Midcontinent Indep. Sys. Operator, Inc., 195 FERC ¶ 61,212 (2026) (Show Cause Order). 
+1 18 C.F.R. §§ 385.211, 385.212, 385.214 (2026). 
+ 
+1
+--- PAGE 2 ---
+Base therefore writes with three targeted requests, each within the categories of 
+reform identified in the Show Cause Order. First, MISO should evaluate existing and 
+planned utility-grade battery fleets in large load transmission studies on equal footing with 
+conventional network upgrades, alternative transmission technologies, and generation 
+resources that obviate or defer the need for a network upgrade. Second, MISO should model 
+utility-grade battery fleets at the transmission nodes where they deliver relief and ensure 
+that any dispatch mechanism resolves to those same nodes. Third, when a large load funds 
+utility-grade battery fleets, the resulting transmission relief and capacity value4 delivered by 
+those fleets should be attributable to that large load, even if a third party operates them. 
+I.​
+MOTION TO INTERVENE 
+Base moves to intervene in each of the above-captioned proceedings. Rule 214 
+permits intervention where the movant “has or represents an interest which may be directly 
+affected by the outcome of the proceeding[.]”5 Base meets this standard. Base’s participation 
+is also in the public interest because Base brings unique operating experience with 
+dispatchable utility-grade battery fleets. 
+Base is an energy technology company that deploys distributed battery storage and 
+aggregates those resources to provide capacity, energy, and grid-balancing services, in 
+addition to backup power for residential consumers. Base is actively pursuing commercial 
+partnerships with utilities and large energy users across the country, including within 
+MISO’s footprint, and has a direct and concrete interest in how the Commission and 
+regional transmission organizations and independent system operators design frameworks 
+for large load interconnection. 
+5 18 C.F.R. § 385.214(b)(2)(ii). 
+4 MISO’s Filings keep resource adequacy outside the Large Load Project Review. Base raises capacity value here to 
+suggest that, if MISO later addresses capacity for large loads, the same attribution principle applies. 
+ 
+2
+--- PAGE 3 ---
+Base’s core business, aggregating distributed battery storage into dispatchable 
+resources, is precisely the kind of solution the Commission’s large load reforms should 
+recognize. The Commission’s action in these proceedings will directly shape whether 
+MISO’s large load reforms enable reliable, cost-effective service to large energy users, 
+which in turn affects Base’s ability to develop and operate grid-balancing resources that 
+serve those same loads. 
+Base’s interests in these proceedings cannot be adequately represented by any other 
+party. This motion is timely filed within the intervention period established by the 
+Commission. Base respectfully requests that the Commission grant this motion to intervene 
+with full party status and reserves the right to file comments, protests, answers, and briefs as 
+appropriate in these proceedings. 
+II.​
+COMMENTS 
+A.​ Utility-Grade Battery Fleets Should Be Evaluated as Potential Solutions 
+in Large Load Transmission Studies​
+ 
+Large load interconnection requests increasingly exceed what the existing 
+transmission network can serve on the timelines that those loads and the grid need. When 
+the binding constraint limiting the ability to serve a large load’s request is network capacity, 
+a common response is to wait for additional network capacity or, potentially, offer faster 
+service in exchange for curtailability. While curtailable service may let a large load connect 
+sooner, it does not create additional network capacity, and the underlying constraint must 
+still be addressed by conventional transmission network investments on conventional 
+timelines. 
+Utility-grade battery fleets offer a faster alternative to conventional network 
+upgrades. They are fleets of distribution-sited batteries, individually telemetered and 
+ 
+3
+--- PAGE 4 ---
+grouped into aggregations, that a system operator can dispatch through security-constrained 
+economic dispatch. They respond to dispatch instructions at an established ramp rate within 
+the dispatch interval, inject and withdraw power on command, and do not require advance 
+notification, event caps, opt-outs, or baseline-based measurement. Because they do not need 
+a transmission-level generation interconnection queue position, a certificate of public 
+convenience and necessity, or new land development, they can be deployed in months 
+instead of years. ERCOT’s Aggregate Distributed Energy Resource (ADER) pilot has 
+shown that such aggregations can be qualified, telemetered, and dispatched through a grid 
+operator’s balancing mechanism.6 
+Base has demonstrated the successful deployment and operation of utility-grade 
+battery fleets at scale. Base’s fleet totals more than 900 MWh and continues to grow across 
+competitive and regulated markets at a rate of 50 MW per month as of November 2026. 
+Base currently has 650 MW of contracted capacity agreements across eight regulated utility 
+partners for peak shaving and distribution asset deferral. In ERCOT, Base has qualified and 
+energized approximately 160 MWs of ADERs in less than 18 months, where Base’s 
+aggregated fleets participate in security-constrained economic dispatch around the clock, 
+providing energy and ancillary services, comparable to utility-scale storage assets. 
+Piq Energy, a transmission-modeling firm engaged by Base, tested whether 
+coordinated dispatch of a distributed battery fleet, which the study models as ADERs using 
+Base’s fleet data, could relieve transmission constraints created by a new large load 
+interconnection in the Oncor Electric Delivery footprint in ERCOT. The resulting study (Piq 
+Study)7 models a new large load interconnection at the Burleson Switch 138 kV point of 
+7 Piq Energy Corp., Flexibility without Curtailment: Aggregate DER Dispatch to Support Additional Firm Large 
+6 See, e.g., ERCOT, Aggregate Distributed Energy Resource Pilot Project Governing Document, Phase 3.3 
+(approved June 1–2, 2026), available at 
+https://www.ercot.com/files/docs/2026/03/02/ADER-Pilot-Project-Governing-Document-Phase-3.3.docx. 
+ 
+4
+--- PAGE 5 ---
+interconnection using ERCOT’s 2025 Steady State Working Group Summer 2032 U1 Base 
+Case (across a set of 85,821 contingencies), consistent with ERCOT’s existing planning 
+criteria; it then evaluates the impact of strategically located utility-grade battery fleets on the 
+binding transmission constraints. 
+In the model, adding 100 MW of new load at the Burleson Switch produced eight 
+thermal constraints across five facilities. All eight were fully resolved by approximately 
+81.5 MW of strategically sited utility-grade battery fleets dispatched across 11 nodes. The 
+effectiveness of the utility-grade battery fleets in resolving these constraints depended 
+primarily on their proximity to the constrained elements. The Piq Study therefore 
+demonstrates how utility-grade battery fleets can be sited and dispatched to relieve 
+transmission congestion and constraints as a faster alternative to, or a bridge until the 
+building of, new transmission infrastructure. To be sure, more severe or persistent 
+constraints may require infrastructure upgrades to be fully addressed in the long term. But 
+utility-grade battery fleets provide a complete solution in many circumstances—and at least 
+a bridge solution in others—so planning entities should evaluate utility-grade battery fleets 
+as one of the potential fixes for constraints. Although these study results were specific to 
+ERCOT’s transmission system, the physics that produced them, such as the power transfer 
+distribution factors (shift factors) and facility ratings, do not depend on the market in which 
+the study was run. Base can share the Piq Study methodology and inputs with MISO so that 
+its planners can replicate the analysis on MISO cases. 
+The Commission preliminarily found in the Show Cause Order that MISO’s Tariff 
+lacked clear provisions requiring the evaluation of alternative transmission technologies as 
+Load Service (Sept. 1, 2026) (Piq Study), attached as Exhibit A and available at 
+https://www.piqenergy.com/research/piq-energy-base-power---flexibility-without-curtailment.pdf. 
+ 
+5
+--- PAGE 6 ---
+potential solutions in large load studies.8 Because utility-grade battery fleets can relieve the 
+same transmission constraints as conventional network upgrades and alternative 
+transmission technologies, and can do so in months rather than years, Base requests that 
+existing and planned utility-grade battery fleets be evaluated in large load transmission 
+studies on equal footing with conventional network upgrades, generation resources, and 
+alternative transmission technologies. Planned utility-grade battery fleets should also be 
+modeled before they are in service, as planned generation and planned upgrades are. The 
+Commission has already recognized that aggregations of distributed energy resources can 
+serve as grid resources, and requires each regional transmission organization and 
+independent system operator to allow them to participate directly in its markets.9 Evaluating 
+such resources as alternatives in large load studies is consistent with that policy. For that 
+same reason, utility-grade battery fleets should be considered alongside generating facilities 
+in any process that studies electrically proximate or co-located loads, where those 
+utility-grade battery fleets can relieve the same constraints. This is a factual point about 
+capability, not a request that the Commission classify utility-grade battery fleets as 
+transmission, generation, or any other jurisdictional asset class. 
+MISO’s proposed Large Load Project Review (LLPR) references alternative 
+transmission technologies, grid-enhancing technologies, and alternative solutions, and 
+Attachment FF Sections II.G.3 and I.D.1.b provide that storage may be considered as an 
+alternative when participating as generation or demand-side resources, evaluated “on a 
+comparable basis.” Base requests that dispatchable storage and distributed energy resource 
+aggregations qualify under Section II.G.3 or Section I.D.1.b, whether registered as 
+9Participation of Distributed Energy Resource Aggregations in Markets Operated by Regional Transmission 
+Organizations and Independent System Operators, Order No. 2222, 172 FERC ¶ 61,247 (2020). 
+8 Show Cause Order at PP 61–62, 126. 
+ 
+6
+--- PAGE 7 ---
+generation or as demand-side resources, and that any proposed alternative be evaluated in 
+the LLPR Study Report. As MISO’s witness explains, the LLPR process rests on the MISO 
+Transmission Expansion Plan process, which considers “relevant alternatives.”10 
+B.​ Utility-Grade Battery Fleets Should Be Modeled at the Transmission 
+Nodes Where They Deliver Relief 
+Each battery sits on a distribution feeder downstream of a transmission node, so an 
+aggregation acts on the transmission system as a controllable change in net withdrawal at 
+that node: discharging reduces it, and charging increases it. Utility-grade battery fleets 
+should therefore be represented in large load interconnection and planning studies at the 
+transmission nodes they sit behind, on a shift factor basis. A shift factor measures how 
+much a change in withdrawal at one node affects the flow on a given facility. A node with a 
+large shift factor relative to a constrained facility can reduce an overload with a small 
+change in dispatch; a node with a small shift factor requires a larger change in dispatch to 
+provide the same level of relief; and a node that pushes flow in the same direction as the 
+congestion will make the overload worse if dispatched in that direction. A representation 
+that aggregates these resources across nodes cannot tell these cases apart, so a study that 
+lumps them into a single injection will either understate or overstate their effect, and will 
+overlook the impact these resources will have on facility constraints that a nodal modeling 
+approach would resolve. 
+The Piq Study illustrates the point. As described above, the fleet’s effectiveness 
+depended primarily on where the utility-grade battery fleets were electrically located 
+relative to the constrained elements, and resolving the constraints required diversified 
+dispatch across 11 nodes. Relieving a single constraint often requires coordinated dispatch 
+10 See Omnibus Transmittal Letter, Tab C (Prepared Direct Testimony of Jeanna Furnish) at 4; id., Tab A, 
+Attachment FF §§ I.D.1.b, I.D.1.c.iii.b.2, I.D.1.c.iii.e, II.G.3. 
+ 
+7
+--- PAGE 8 ---
+of many resources at many nodes, each weighted by its shift factor on that constraint. It is 
+worth noting that for these planning study benefits to be realized in operations, the same 
+nodal granularity must be preserved in dispatch. 
+A resource should be evaluated by what it can do, not by how it connects. 
+Connecting a dispatchable utility-grade battery fleet to the distribution system, including a 
+fleet that is a separate resource at different premises from the large load, should not by itself 
+cause it to be treated as a resource that depends on advance notification, event caps, or 
+baseline measurement. Those legacy demand response traits do not support the 
+contingency-based assumptions a large load interconnection study relies on. That is a 
+difference in function, not a judgment about the value of demand response. MISO already 
+dispatches Demand Response Resource-Type II to setpoints, comparable to Generation 
+Resources.11 Telemetry, qualification, and measurement standards for utility-grade battery 
+fleets already exist and have operated under ERCOT’s ADER pilot since 2023.12 
+Base therefore requests that MISO model utility-grade battery fleets at the 
+transmission nodes they sit behind, evaluate them by capability, and ensure that the dispatch 
+signal resolves to those same nodes, so that the relief a study identifies is the relief the 
+system can actually call on. 
+C.​ Transmission Relief and Capacity Value From Utility-Grade Battery 
+Fleets Should Be Attributable to the Large Load That Funds Them 
+When a large load funds utility-grade battery fleets that relieve a transmission 
+constraint, the benefit should accrue to the load that paid for them. A large load that funds a 
+network upgrade can receive the service the upgrade enables. Similarly, a large load that 
+12 See, e.g., ERCOT, Aggregate Distributed Energy Resource (ADER) Pilot Project Phase 3.3, Board of Directors 
+Item 10.1 (June 2026), available at 
+https://www.ercot.com/files/docs/2026/05/22/10.1-Aggregate-Distributed-Energy-Resource-ADER-Pilot-Project-Ph
+ase-3.3.pdf. 
+11 MISO Tariff, Module A § 1.D (Demand Response Resource-Type II). 
+ 
+8
+--- PAGE 9 ---
+funds a utility-grade battery fleet solution that relieves the same constraint should be 
+credited in the same way. For example, for a load seeking firm service, the relief that 
+utility-grade battery fleets funded by that load provide should be reflected in the study, 
+either by increasing the withdrawal capability the study grants or by reducing the network 
+upgrade cost assigned to the load. For a load taking interim or non-firm service, the relief 
+should reduce its exposure to curtailment, because the resources address the same constraint 
+that made its service conditional. In both cases, the studies and cost allocation applied to 
+that load should reflect the transmission relief it funded. Where a load funds utility-grade 
+battery fleets that relieve the constraint or lower the price at its node, that relief should 
+reduce the load’s curtailment exposure under both Interim Network Integration 
+Transmission Service and non-firm Grid Responsive Integration Transmission Service 
+(GRITS), including by allowing a Non-Firm GRITS customer to shift a corresponding 
+portion of its service from non-firm to firm within its GRITS Service Agreement.13 
+Likewise, where a large load contracts for utility-grade battery fleets and bears their 
+cost, the resulting capacity value should be attributable to that load.  
+Base requests that MISO recognize a commitment pathway in Attachment FF 
+Section I.D.1.d for load-funded utility-grade battery fleets, comparable to the commitment 
+tests that section already provides for other requests, with the terms of that pathway 
+developed with stakeholders.14 
+Attributing the benefits to the load that funds the utility-grade battery fleets also 
+protects other customers. If the load funds the resources through a bilateral contract, no cost 
+is recovered through transmission rates, so the load bears the cost and other customers do 
+14 See Omnibus Transmittal Letter, Tab A, Attachment FF § I.D.1.d. 
+13 See Omnibus Transmittal Letter, Tab A, Module B § 33.5; GRITS Transmittal Letter, Tab A, Module B §§ 
+37B.21–37B.22. 
+ 
+9
+--- PAGE 10 ---
+not. And because the relief can avoid or defer a network upgrade, it avoids costs that could 
+otherwise be recovered from all customers. Additionally, a load-funded resource should 
+remain free to serve other contractual arrangements or market opportunities when it is not 
+needed to relieve the constraint the load funded, provided that relief is delivered when 
+needed and the same capacity is not credited twice. 
+Base recognizes that MISO must be able to rely on any relief it credits. Treatment of 
+this kind should therefore be tied to enforceable performance commitments, including 
+telemetry at the nodes the study relied on, periodic testing of delivered relief, and a defined 
+consequence if a resource underperforms, such as reverting the load to curtailable service or 
+replacing the lost relief at the expense of the load or its utility-grade battery fleet provider 
+rather than other customers. MISO can scale these safeguards to the amount of reliance 
+placed on the utility-grade battery fleets. 
+Accordingly, Base requests that MISO adopt the principle that where a large load 
+funds utility-grade battery fleets, the benefits those resources deliver follow the load that 
+paid for them (whether that is firm withdrawal capability, reduced curtailment exposure, or 
+capacity value) and that MISO develop a method of attribution with stakeholders. 
+III.​
+CONCLUSION 
+For the foregoing reasons, Base respectfully requests that the Commission grant its 
+motion to intervene with full party status and accept the Filings subject to the modifications 
+that MISO: (1) evaluate existing and planned utility-grade battery fleets in large load 
+transmission studies on equal footing with conventional network upgrades, generation 
+resources, and alternative transmission technologies, including under Attachment FF 
+Sections II.G.3 and I.D.1.b; (2) model utility-grade battery fleets at, and dispatch them to, 
+the transmission nodes they sit behind; and (3) adopt the principle that the transmission 
+ 
+10
+--- PAGE 11 ---
+relief and, if MISO later addresses capacity, capacity value delivered by utility-grade battery 
+fleets that a large load funds be attributable to that load, including reduced curtailment 
+exposure under Interim Network Integration Transmission Service and Non-Firm GRITS 
+and a commitment pathway in Attachment FF Section I.D.1.d, and develop a method of 
+attribution. To the extent MISO can implement these measures absent modification of its 
+filings, through its planning and study procedures or otherwise, it should do so 
+expeditiously.  
+ 
+Respectfully submitted, 
+ ​           /s/ Zina Bash 
+​           /s/ Phil Bartlett 
+​           /s/ Andrew Hosea 
+_________________ 
+Zina Bash 
+Phil Bartlett 
+Andrew Hosea 
+ 
+Base Power, Inc. 
+205 E. Riverside Dr., Suite 100 
+Austin, TX 78704 
+(956) 345-9462 
+zina@basepowercompany.com 
+pbartlett@basepowercompany.com 
+ahosea@basepowercompany.com 
+ 
+ 
+ 
+ 
+Dated: December 3, 2026 
+ 
+11
+--- PAGE 12 ---
+CERTIFICATE OF SERVICE 
+ 
+I hereby certify that I have this day served the foregoing document upon each person 
+designated on the official service list compiled by the Secretary of the Commission in each of the 
+above-captioned proceedings. 
+ 
+Dated: December 3, 2026 
+ 
+Respectfully submitted, 
+ 
+__________________ 
+Phil Bartlett 
+Senior Director of Regulatory Policy 
+ 
+Base Power, Inc. 
+205 E. Riverside Dr., Suite 100 
+Austin, TX 78704 
+pbartlett@basepowercompany.com
