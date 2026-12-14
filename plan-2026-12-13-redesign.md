@@ -32,16 +32,24 @@ Measured on the local build at 375 × 812: content starts at 88 px (was 198), an
 
 1. **Navigation budget: done.** Routes in `tools/nav-questions.json` follow the four sections and the
    baseline is re-recorded. Phone total went from 42.7 to 45.2; the table is in `navigation.md`.
-2. **UAT scripts.** `tools/uat-playwright.mjs` (25 lines that name a tab) and `uat.md` follow the old tabs.
-3. **Baked copy.** `tools/build-seo.mjs` and `tools/build-llms.mjs` describe seven tabs, and the footer
-   sitemap in `docs/index.html` lists them. Rewrite for four sections, then run `sh tools/refresh.sh`.
+2. **UAT scripts: done.** `tools/uat-playwright.mjs` walks the four sections: 63 panel checks (every panel,
+   sub-tab and section address), 21 docket page checks and 78 goal measurements at three viewports, 0 failures.
+   The run is logged in `uat.md`.
+3. **Baked copy: done.** The footer sitemap and the "Read the site" block of `llms.txt` list the four sections
+   and every destination under them. Three sentences in `data.js` that named a tab were reworded.
 4. **Theme chips.** Hidden on market pages because they filter every market at once. They still show at
    `#record/other`. Decide whether they belong on a cross-market search page under Record.
-5. **`D.meta.spotlight`** (the Nov 16 brief) is no longer drawn. Delete it or place it on Compare.
-6. **Docket pages** under `docs/dockets/` keep the old masthead. Regenerate them with the new nav
-   (`tools/build-docket-pages.mjs`).
+5. **`D.meta.spotlight`: kept, decision open.** `renderOverview()` no longer draws it, but `tools/build-seo.mjs`
+   bakes it into the crawlable block of `docs/index.html` and `tools/build-llms.mjs` opens `llms.txt` with it.
+   The baked block is meant to repeat only what the app shows, so either draw the brief on Compare or drop it
+   from both builders, the data and `tests/record.test.mjs`.
+6. **Docket pages: done.** `tools/build-docket-pages.mjs` copies the four section links and the icon from
+   `docs/index.html`. The docket title moved from the masthead to an `h1` in the page body.
 7. **Data refresh.** The docket sweep is from Dec 3. `node tools/check-staleness.mjs` flags 7 items.
-8. **DESIGN.md.** Record the ledger, the stage marks and the single-line masthead in the site section.
+8. **DESIGN.md: done.** Section 8.11 records the sections, the masthead, the ledger and the stage marks.
+
+Found on the way and not done: the reading room (`docs/reading/`) has its own header that still links
+"Filings" (`../#filings`), and Compare is 9.2 screens on a 375 px phone. Both are in `backlog.md`.
 
 ## How to check
 

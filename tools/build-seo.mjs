@@ -3,13 +3,13 @@
 //   node tools/build-seo.mjs          # regenerate
 //   node tools/build-seo.mjs --check  # exit non-zero if stale
 //
-// WHY: every one of the six tab panels ships EMPTY and is filled by app.js. Measured before this
-// existed, the served HTML carried 113 words — a masthead, six tab labels and a noscript apology —
+// WHY: every panel ships EMPTY and is filled by app.js. Measured before this existed, the served
+// HTML carried 113 words (a masthead, the tab labels of the time and a noscript apology)
 // on a site holding 3,500 pages of analysed comment record. Googlebot renders JS on a second,
 // budget-limited pass; Bing, most LLM crawlers and every social unfurler largely do not. So the
 // richest thing about this site was invisible to the crawlers that matter most for it.
 //
-// This bakes a real summary into the default-visible Overview panel. app.js replaces that panel on
+// This bakes a real summary into the default-visible Now panel (#panel-overview). app.js replaces it on
 // first render, so a JS visitor sees the app and a crawler sees the same facts in HTML. That is
 // progressive enhancement, not cloaking: the baked text is a strict subset of what the app renders,
 // drawn from the same data.js, never keyword-stuffed and never hidden from users.
@@ -110,9 +110,9 @@ function replaceBetween(html, block) {
   const i = html.indexOf(START);
   const j = html.indexOf(END);
   if (i === -1 || j === -1) {
-    // First run: inject into the default-visible Overview panel.
+    // First run: inject into the default-visible Now panel.
     const panel = '<section class="panel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">';
-    if (!html.includes(panel)) throw new Error("could not find the Overview panel to bake into");
+    if (!html.includes(panel)) throw new Error("could not find #panel-overview to bake into");
     return html.replace(panel, `${panel}\n${block}\n    `);
   }
   return html.slice(0, i) + block + html.slice(j + END.length);

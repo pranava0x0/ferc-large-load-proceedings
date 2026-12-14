@@ -828,3 +828,13 @@ Second pass the same day (eLibrary back up), then review before merge:
 Main loop (Claude Opus 5.5): re-sweep, ingest, board and timeline edits, the Persistence Analytics position and
 summary, UX check of the comment-date board at desktop and 375 px.
 
+### 2026-12-13 · Four sections: redesign leftovers
+
+No subagents and no web search. One session started from the redesign session, main loop on Claude Fable 5.2:
+footer sitemap and `llms.txt` copy for the four sections, the docket page masthead, the UAT harness rewrite
+(77 of 78 goal paths were failing), `DESIGN.md` section 8.11, three link tests. Token use was not read from the
+session. What was worth it: running the old harness first, which listed every dead path in one pass, and probing
+the live DOM for a batch of selectors per route before writing paths. The harness run found one thing no test
+had: docket pages requesting `/favicon.ico`. The browser check found one more, a doubled period under each
+docket title.
+

@@ -230,6 +230,52 @@ For a large list of analyzed items (the 268 audited comments), three patterns ma
 
 A stat strip must have exactly as many cells as it has real numbers; if a metric is dropped, drop the grid column too (a `repeat(N)` that outruns the items leaves a dead cell). And never keep a stat whose label has gone stale — "9 read in full" implied only 9 were analyzed once all 268 were; the honest headline is "268 audited summaries."
 
+### 8.11 This site: four sections, one masthead line, the home ledger (2026-12-13)
+
+**Four sections over seven panels.** The masthead links Now (`#overview`), Markets (`#markets/<slug>`), Compare
+(`#compare`, `#compare/mw`) and Record (`#record`). Each answers one reader question: what is happening, what one
+operator did, how the six differ, where the source is. The seven panels and their addresses are unchanged. Markets
+and Compare are views of the filings panel: `paneSection()` in `docs/js/app.js` maps a pane to its section, and CSS
+keyed on `body[data-section]` hides the sub-tab buttons that belong to another section. Record is an index page
+(`.rec-index`, one hairline row per kind of material). The old tab bar shows only under Record, without its Now and
+Filings buttons, so the index has to link every other panel; `tests/sections.test.mjs` checks that it does.
+
+**One masthead line.** Site name on the left, the four links (`.topnav`) on the right, a 2 px gold rule under the
+bar. `.masthead-sub` is hidden at every width. The next-deadline chip is hidden on Now, where the first ledger row
+already gives that date. The current section carries `aria-current="page"` and a gold underline; the other links
+use `--on-masthead-muted`. On a 375 px phone content starts 88 px down (198 px before). Links are 44 px tall under
+`pointer: coarse` only (§ 12.12).
+
+**The same bar outside the app.** Docket pages under `docs/dockets/` are static files. `siteNav()` in
+`tools/build-docket-pages.mjs` copies the four links from `docs/index.html`, so a section added there reaches those
+pages on the next build. The site name there is a paragraph (`.masthead-home`) and the page's own title is the one
+`h1` (`.dk-h1`) in the body. No link is marked current on a docket page; its breadcrumb (Record, Show cause orders)
+says where it sits.
+
+**The ledger (`.lg-*`).** Now opens on one sentence in the display serif (`.lg-lede`) and six rows, one per
+operator, sorted by next date. A row is a three-column grid, `84px / 1fr / auto`: the operator (`.lg-op`, a link to
+its market page), the stage marks with the stage name and a one-line gist of its filing (`.lg-mid`, `.lg-stage`,
+`.lg-what`), and the next date with its docket (`.lg-next`, `.lg-date`, `.lg-days`, `.lg-nl`). Hairline rules
+separate rows. There are no cards and no fills; the rule is this page's one structural device (§ 1.1).
+
+The first dated row is the next deadline and its date takes `--deadline` red (`.lg-soon`). Under 560 px the date
+drops under the middle column and the gist truncates to one line. Rows read `D.procedural.commentDates`, so a date
+that passes leaves its row with no edit, and an operator with no open date reads "No open comment date" at the
+stage "Awaiting FERC".
+
+**Stage marks (`.stg`).** Four bars, 20 by 4 px, one per step every proceeding passes: June order, filed,
+comments, FERC ruling. Finished steps are `--ink`, the current step is `--accent`, later steps are
+`--rule-strong`. The group is `role="img"` with the stage in words (`aria-label="Stage 3 of 4: Comments open"`),
+and the stage name is also printed beside it, so the bars are never the only signal (§ 9). The same marks head each
+market page (`.mk-h`), and a key under the ledger names the four steps.
+
+**Market summary (`.mk-head`, `.mk-dl`).** A market page opens with a definition list of up to four rows (Ordered,
+Proposed, Next, Record) before its proceedings. A search runs across every market, so the summaries hide while a query is
+typed (`.fg-filtering .mk-head`).
+
+**Footer sitemap.** The footer lists the four sections with one line each. A section's own destinations sit under
+its line at body weight (`.sitemap-sub`). `tests/sections.test.mjs` resolves every footer link against the router.
+
 ---
 
 ## 9. Accessibility (baseline)

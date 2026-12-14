@@ -330,3 +330,20 @@ Recommended next steps, in order:
   new accessions, positions, checks). A script could fill it from the worklist, the diff stat and the refresh log.
 - **Position packets on pleading paper** (low). `position-packet.mjs` keeps line numbers from numbered-line PDFs
   (Tesla, 20261130-5296) and splits their paragraphs poorly; strip the margin numbers when most lines start with one.
+
+## From the 2026-12-13 redesign (four sections)
+
+- **Decide what happens to `D.meta.spotlight`** (medium). The Nov 16 brief is no longer drawn by the app, but
+  `tools/build-seo.mjs` and `tools/build-llms.mjs` still publish it. The crawlable block in `docs/index.html` is
+  meant to repeat only what the app shows. Draw it on Compare, or remove it from both builders, `data.js` and
+  `tests/record.test.mjs`.
+- **Reading room header** (medium). `docs/reading/` pages carry their own header with a "Filings" link to
+  `../#filings`. Give them the four section links the docket pages now copy from `docs/index.html`.
+- **Compare is 9.2 screens on a phone** (medium). Reaching DOE's proposal on flexible service costs 8.79 from Now
+  at 375 px, against 5.73 through Record, Orders, Five reforms (UAT goal y, 2026-12-13). A jump row or closed
+  reform rows would shorten it.
+- **Theme chips on a cross-market page** (low). They show only at `#record/other` and filter every market; UAT goal
+  s reaches them in 4 steps on a phone.
+- **A newest-documents list** (low). The redesign removed the Newest documents list from the filings panel, so UAT
+  goal v (the newest document in two taps) was retired. The Record index could carry one.
+
