@@ -1,0 +1,200 @@
+{
+  "accession": "20261207-5208",
+  "filer": "New York Independent System Operator, Inc.",
+  "org_type": "rto_iso",
+  "target": "LS Power Grid New York's proposed large load upgrade cost recovery revisions to NYISO's tariff (ER27-518)",
+  "overall_summary": "NYISO protests LS Power Grid's company-specific cost recovery framework because it goes beyond LS Power's filing rights, cannot practicably run on NYISO's billing, settlement and credit systems, and spreads implementation costs and risk to others. It asks FERC to reject the filing without prejudice and takes no position on the formula rate or recovery agreement.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The NYISO takes no position at this time on several features of the LS Power Grid Filing, including the substance of its formula rate and cost recovery agreement proposals.",
+      "concern": "NYISO takes no position on the rate formula or agreement.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The NYISO believes that two-party CRAs are appropriate in the NYISO region.",
+      "concern": "Two-party cost recovery agreements suit New York.",
+      "bins": [
+        "topic:two-party-cost-recovery-agreements",
+        "rg:nyiso"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "its proposed revisions to NYISO OATT Rate Schedule 10 exceed the scope of LS Power Grid’s FPA Section 205 filing rights.",
+      "concern": "The Rate Schedule 10 changes exceed LS Power's filing rights.",
+      "bins": [
+        "topic:reserved-filing-rights",
+        "rg:nyiso"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "LS Power Grid unilaterally proposes that the costs of implementation for its new and unique obligations be covered by Transmission Customers generally, instead of by those directly responsible for Network Upgrades associated with Large Loads.",
+      "concern": "Implementation costs would fall on all customers.",
+      "bins": [
+        "pr:cost",
+        "topic:implementation-cost-shift"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "Taking these implementation issues together, it would require a multisystem, multiyear effort for NYISO to accommodate the proposed changes and enable LS Power Grid’s requested functionality.",
+      "concern": "Implementation would take many systems and years.",
+      "bins": [
+        "topic:billing-system-feasibility"
+      ],
+      "page": 8
+    },
+    {
+      "id": 6,
+      "text": "The current CMS is not built to segregate collateral",
+      "concern": "NYISO cannot hold segregated security for one company.",
+      "bins": [
+        "th:credit",
+        "topic:billing-system-feasibility"
+      ],
+      "page": 11
+    },
+    {
+      "id": 7,
+      "text": "Recovering those costs through Rate Schedule 1 of the NYISO OATT would allocate them to all NYISO Transmission Customers.",
+      "concern": "Rate Schedule 1 recovery would charge all customers.",
+      "bins": [
+        "pr:cost",
+        "topic:implementation-cost-shift"
+      ],
+      "page": 14
+    },
+    {
+      "id": 8,
+      "text": "The NYTOs’ cost recovery proposals in Docket No. ER27-529-000 avoid these difficulties because the NYTOs are able to build on their own billing and settlement mechanisms",
+      "concern": "The other New York utilities' approach avoids these problems.",
+      "bins": [
+        "topic:billing-system-feasibility",
+        "rg:nyiso"
+      ],
+      "page": 12
+    },
+    {
+      "id": 9,
+      "text": "the NYISO respectfully asks the Commission to reject",
+      "concern": "NYISO asks for rejection without prejudice.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 15
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Do not socialize company implementation costs",
+      "stance": "oppose",
+      "description": "NYISO objects to spreading the cost of running LS Power's framework to all transmission customers.",
+      "quote_ids": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "key": "topic:reserved-filing-rights",
+      "name": "Tariff changes exceed filing rights",
+      "stance": "oppose",
+      "description": "NYISO says the Rate Schedule 10 changes go beyond LS Power's reserved right to file for cost recovery.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:billing-system-feasibility",
+      "name": "NYISO systems cannot run the framework",
+      "stance": "oppose",
+      "description": "NYISO says billing, settlement and credit systems would need multiyear changes.",
+      "quote_ids": [
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "key": "topic:implementation-cost-shift",
+      "name": "Costs and risk shift to others",
+      "stance": "oppose",
+      "description": "NYISO says the framework places implementation cost and LS Power's risk on others.",
+      "quote_ids": [
+        4,
+        7
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "NYISO should not hold LS security",
+      "stance": "oppose",
+      "description": "NYISO says it cannot practicably hold security and termination fees for one Transmission Owner.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:two-party-cost-recovery-agreements",
+      "name": "Two-party agreements are appropriate",
+      "stance": "support",
+      "description": "NYISO says it need not be a party to cost recovery agreements.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Reject without prejudice and refile",
+      "stance": "oppose",
+      "description": "NYISO asks for rejection and offers to work with LS Power on a workable version.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "rg:nyiso",
+      "name": "Keep billing with Transmission Owners",
+      "stance": "oppose",
+      "description": "NYISO says Transmission Owners should bill, collect data and hold security as New York practice does.",
+      "quote_ids": [
+        2,
+        3,
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5208",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-518-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5208_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit",
+      "procedure"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

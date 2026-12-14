@@ -1,0 +1,148 @@
+{
+  "accession": "20261208-5072",
+  "filer": "Cebron E. O'Bier Jr.",
+  "org_type": "individual",
+  "target": "SPP's large load revisions (ER27-559)",
+  "overall_summary": "A Red River County, Texas resident supports SPP's public reporting and advanced technology provisions and asks for more detail and earlier updates on planned facilities, a public list of paired generation requests and a date for conforming existing agreements.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support making the SPP Transmission Expansion Plan searchable and filterable and requiring Host Transmission Owners to report the Network Upgrades and costs for each HILL delivery point.",
+      "concern": "Supports public reporting of large load upgrades and costs.",
+      "bins": [
+        "th:registry",
+        "topic:public-upgrade-reporting"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The \"non-confidential information\" limit should not be used to withhold the location and type of new facilities that landowners need to know about.",
+      "concern": "Confidentiality should not hide facility location and type.",
+      "bins": [
+        "topic:public-upgrade-reporting"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "I ask that the data be updated as each HILL delivery point study is completed, not only once a year, so landowners learn of planned facilities before routes are fixed.",
+      "concern": "Update data as studies finish.",
+      "bins": [
+        "topic:public-upgrade-reporting"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "Using existing corridors means fewer new easements across farm and ranch land.",
+      "concern": "Advanced technologies can limit new easements.",
+      "bins": [
+        "pr:study",
+        "topic:advanced-technologies-and-easements"
+      ],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "text": "I ask that the requests SPP evaluates under the new Non-Transmission Facility pathways (including NTF-HILLGA) be listed publicly with size and general location",
+      "concern": "List paired generation requests publicly.",
+      "bins": [
+        "pr:colo",
+        "th:registry",
+        "topic:public-upgrade-reporting"
+      ],
+      "page": 1
+    },
+    {
+      "id": 6,
+      "text": "I ask the Commission to set a date by which all existing HILL agreements must include the new operational provisions.",
+      "concern": "Set a date for conforming existing agreements.",
+      "bins": [
+        "topic:existing-agreement-conformance"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:public-upgrade-reporting",
+      "name": "Publish upgrade locations and timing",
+      "stance": "support",
+      "description": "The resident supports public upgrade data and asks for county, type, voltage, cost and timely updates.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Make large load information visible",
+      "stance": "support",
+      "description": "The resident asks for public visibility into upgrades and paired generation requests.",
+      "quote_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study advanced technologies before new lines",
+      "stance": "support",
+      "description": "The resident supports required technology review and asks that results be public.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "List paired generation requests publicly",
+      "stance": "support",
+      "description": "The resident asks for a public list of Non-Transmission Facility requests.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:advanced-technologies-and-easements",
+      "name": "Use existing corridors to limit easements",
+      "stance": "support",
+      "description": "The resident says existing corridors mean fewer easements on farm and ranch land.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:existing-agreement-conformance",
+      "name": "Set date to conform agreements",
+      "stance": "mixed",
+      "description": "The resident asks for a fixed date in place of conforming at the next amendment.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5072",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-559-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5072_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "study"
+    ],
+    "th": [
+      "registry"
+    ],
+    "rg": []
+  }
+}

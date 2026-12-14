@@ -1,0 +1,224 @@
+{
+  "accession": "20261208-5093",
+  "filer": "Sierra Club",
+  "org_type": "enviro",
+  "target": "ISO New England's large load show cause response and tariff filing (EL26-72, ER27-484)",
+  "overall_summary": "Sierra Club files form letters from 93 members and supporters in the ISO-NE region asking FERC to weigh six points: advanced technology review, cost transparency, co-location and behind-the-meter rules, flexible service, consistent study of nearby generation and durable interconnection reform. Some letters add personal remarks. The cover letter asks FERC to accept them after the comment date.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "They ask the Commission to weigh six points as it evaluates ISO New England’s response",
+      "concern": "The letters offer six tests for ISO-NE's response.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "They are the comments of individual members of the public, not supplemental to the protest Sierra Club filed jointly on December 4, 2026.",
+      "concern": "The letters stand apart from the earlier joint protest.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Tariff revisions should require RTOs to consistently evaluate advanced transmission technologies (ATTs) as part of transmission planning and when serving new large loads.",
+      "concern": "Require consistent technology evaluation.",
+      "bins": [
+        "pr:study",
+        "topic:advanced-technology-deployment"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "If ATTs are found to be the most cost-effective option, RTOs should be required to deploy them or risk losing cost recovery.",
+      "concern": "Deploy cost-effective technologies or lose recovery.",
+      "bins": [
+        "pr:study",
+        "topic:advanced-technology-deployment"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "Tariffs should establish clear, transparent methods for identifying, tracking, and assigning transmission costs associated with large loads.",
+      "concern": "Track and assign large load transmission costs.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 6,
+      "text": "Tariff revisions should support co-location and behind-the-meter resources in ways that allow states to achieve clean energy and emissions goals.",
+      "concern": "Co-location rules should fit state clean energy goals.",
+      "bins": [
+        "pr:colo",
+        "topic:state-clean-energy-goals"
+      ],
+      "page": 4
+    },
+    {
+      "id": 7,
+      "text": "Innovative transmission service options can reduce unnecessary grid expansion",
+      "concern": "Flexible service can avoid unneeded grid expansion.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 4
+    },
+    {
+      "id": 8,
+      "text": "RTOs should adopt consistent methodologies for studying generation that serves nearby or co-located large loads.",
+      "concern": "Study nearby and co-located generation consistently.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 4
+    },
+    {
+      "id": 9,
+      "text": "RTOs should use this proceeding to implement durable interconnection reforms rather than relying on temporary fast-track exceptions that undermine Order 2023.",
+      "concern": "Use lasting interconnection reform in place of fast tracks.",
+      "bins": [
+        "th:adequacy",
+        "topic:fast-track-exceptions"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Evaluate advanced transmission technologies consistently",
+      "stance": "neutral",
+      "description": "The letters ask that technologies be evaluated in planning and load studies.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "topic:advanced-technology-deployment",
+      "name": "Require deployment of cost-effective technologies",
+      "stance": "neutral",
+      "description": "The letters tie cost recovery to using technologies found most cost-effective.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Make large load costs traceable",
+      "stance": "neutral",
+      "description": "The letters ask for clear methods to assign costs and prevent shifting.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Fit co-location to clean energy goals",
+      "stance": "neutral",
+      "description": "The letters ask that co-location rules accommodate state goals and clean resources.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:state-clean-energy-goals",
+      "name": "Protect state emissions and energy goals",
+      "stance": "neutral",
+      "description": "The letters link co-location rules to state clean energy policy.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Offer alternatives to firm service",
+      "stance": "neutral",
+      "description": "The letters say flexible service options can reduce grid expansion.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Study nearby generation by consistent methods",
+      "stance": "neutral",
+      "description": "The letters ask for consistent study of generation serving nearby load.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Secure generation through durable reform",
+      "stance": "neutral",
+      "description": "The letters ask for lasting interconnection reforms to keep generation adequate.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "topic:fast-track-exceptions",
+      "name": "Avoid temporary fast-track interconnection exceptions",
+      "stance": "neutral",
+      "description": "The letters say fast-track exceptions undermine Order 2023.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Accept letters after comment date",
+      "stance": "neutral",
+      "description": "Sierra Club asks FERC to accept late member letters that raise no new issues.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "Six tests for ISO-NE's response",
+      "stance": "neutral",
+      "description": "The letters ask FERC to judge ISO-NE's response against six points.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5093",
+  "proceeding": "sc-isone",
+  "docket": "EL26-72-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5093_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "flex",
+      "proximate",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

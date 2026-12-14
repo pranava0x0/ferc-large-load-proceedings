@@ -1,0 +1,115 @@
+{
+  "accession": "20261207-5147",
+  "filer": "North American Electric Reliability Corporation and 6 Regional Entities",
+  "org_type": "reliability",
+  "target": "MISO's large load tariff filing (ER27-526) and the other RTO/ISO tariff filings",
+  "overall_summary": "NERC and the Regional Entities move to intervene and report that, from a reliability view, the RTO and ISO large load filings are generally consistent with their computational load work. They stress quick harmonization of reliability procedures and update FERC on ride-through projects.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "From a reliability perspective, the Tariff Filings are generally consistent with ERO Enterprise activities under the NERC Petitions and large load action plan.",
+      "concern": "The tariff filings generally match NERC's reliability work.",
+      "bins": [
+        "topic:reliability-harmonization"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "different timelines and internal governance processes may yield slightly different outcomes.",
+      "concern": "Parallel processes may produce slightly different rules.",
+      "bins": [
+        "topic:reliability-harmonization"
+      ],
+      "page": 7
+    },
+    {
+      "id": 3,
+      "text": "The inclusion of specifics on operational requirements for computational load in RTO/ISO procedures, manuals, and protocols as reflected in most of the Tariff Filings could support harmonization with NERC Reliability Standards as technical understanding and stakeholder processes progress.",
+      "concern": "Putting operating details in procedures can help align with NERC standards.",
+      "bins": [
+        "topic:reliability-harmonization",
+        "topic:ride-through-standards"
+      ],
+      "page": 8
+    },
+    {
+      "id": 4,
+      "text": "The ERO Enterprise underscores the value of expeditious harmonization among reliability related procedures as parallel efforts increase the risk of divergence and potential confusion.",
+      "concern": "Harmonize reliability procedures quickly to avoid divergence.",
+      "bins": [
+        "topic:reliability-harmonization"
+      ],
+      "page": 8
+    },
+    {
+      "id": 5,
+      "text": "The ERO Enterprise is continuing to advance reliability as computational load interconnects with the BPS, as illustrated by projects to address disturbance performance ride-through.",
+      "concern": "NERC is continuing work on ride-through performance.",
+      "bins": [
+        "topic:ride-through-standards"
+      ],
+      "page": 8
+    },
+    {
+      "id": 6,
+      "text": "The ERO Enterprise moves to intervene and comment to provide information on the record regarding efforts to harmonize its activities with those being led by stakeholders, such as the RTOs/ISOs, under parallel processes.",
+      "concern": "The group intervenes to put coordination efforts on the record.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:reliability-harmonization",
+      "name": "Harmonize tariff and NERC reliability rules",
+      "stance": "neutral",
+      "description": "NERC says the filings generally match its work and urges quick alignment of reliability procedures to limit divergence.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "topic:ride-through-standards",
+      "name": "Ride-through standards work is continuing",
+      "stance": "neutral",
+      "description": "NERC describes operating detail in procedures and its ongoing disturbance ride-through projects.",
+      "quote_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Intervenes to inform the record",
+      "stance": "neutral",
+      "description": "The group moves to intervene and comment to report coordination under parallel processes.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5147",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5147_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

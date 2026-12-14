@@ -1,0 +1,246 @@
+{
+  "accession": "20261210-5239",
+  "filer": "Crusoe Technologies LLC",
+  "org_type": "data_center",
+  "target": "SPP's Load Safe Harbor Limit filing",
+  "overall_summary": "Crusoe, a data center developer, supports safeguards against cost shifting and asks the Commission to require SPP to justify and refine its Load Safe Harbor Limit. It seeks support for the cap and forty-year term, transparent charge calculations, predictable security reductions and fair treatment of canceled later phases and pending requests.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Crusoe supports reasonable safeguards against speculative development and cost shifting.",
+      "concern": "Supports safeguards against speculation and cost shifts.",
+      "bins": [
+        "pr:cost",
+        "rg:spp"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "The safe harbor thus limits regional funding, not the customer’s financial exposure.",
+      "concern": "The limit leaves customer exposure uncapped.",
+      "bins": [
+        "pr:cost",
+        "topic:safe-harbor-cap"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "requests further explanation of why the same fixed funding limit appropriately applies to much larger, phased delivery point requests.",
+      "concern": "Explain one fixed cap for large phased requests.",
+      "bins": [
+        "topic:safe-harbor-cap"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "the threshold-based calculation does not explain why forty years is the appropriate direct assignment payment term.",
+      "concern": "The forty-year term is not explained.",
+      "bins": [
+        "topic:payment-term"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "Crusoe does not seek unlimited regional funding or automatic preferential treatment for generation-backed projects",
+      "concern": "No unlimited funding or preference is sought.",
+      "bins": [
+        "pr:cost",
+        "pr:colo"
+      ],
+      "page": 5
+    },
+    {
+      "id": 6,
+      "text": "the Commission should also require SPP to provide affected customers with sufficient information to check the upgrade-cost allocations and monthly payments",
+      "concern": "Customers should be able to check charges.",
+      "bins": [
+        "topic:billing-transparency"
+      ],
+      "page": 6
+    },
+    {
+      "id": 7,
+      "text": "without requiring collateral disproportionate to the obligation secured.",
+      "concern": "Collateral should match the remaining obligation.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 7
+    },
+    {
+      "id": 8,
+      "text": "customers should not have to tie up additional collateral merely to secure that obligation a second time.",
+      "concern": "No double collateral for one obligation.",
+      "bins": [
+        "th:credit",
+        "th:retail"
+      ],
+      "page": 8
+    },
+    {
+      "id": 9,
+      "text": "Cancellation should not automatically erase responsibility for costs already incurred or irrevocably committed on the customer’s behalf.",
+      "concern": "Incurred costs stay owed after cancellation.",
+      "bins": [
+        "topic:canceled-phases",
+        "pr:cost"
+      ],
+      "page": 9
+    },
+    {
+      "id": 10,
+      "text": "The requested protection should distinguish unavoidable commitments from later-phase costs that can still be avoided.",
+      "concern": "Separate unavoidable from avoidable phase costs.",
+      "bins": [
+        "topic:canceled-phases"
+      ],
+      "page": 10
+    },
+    {
+      "id": 11,
+      "text": "Crusoe supports SPP’s proposed application of the LSHL to delivery point requests submitted for study on or after the effective date.",
+      "concern": "Apply the limit only to later study requests.",
+      "bins": [
+        "topic:transition",
+        "pr:study"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Protect other customers with proportionate obligations",
+      "stance": "mixed",
+      "description": "Crusoe supports safeguards and asks for predictable, proportionate cost responsibility for large phased projects.",
+      "quote_ids": [
+        1,
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "key": "topic:safe-harbor-cap",
+      "name": "Justify the fixed aggregate funding cap",
+      "stance": "mixed",
+      "description": "SPP should explain why $25 million applies to much larger phased requests and review it annually.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:payment-term",
+      "name": "Justify the forty-year payment term",
+      "stance": "mixed",
+      "description": "The filing does not explain why forty years was chosen over the twenty years recommended by a stakeholder team.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:billing-transparency",
+      "name": "Show charges and prevent double recovery",
+      "stance": "mixed",
+      "description": "Upgrade calculations and a formula-rate workpaper should make the split traceable.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Make security reductions predictable",
+      "stance": "mixed",
+      "description": "Objective criteria for reduction, release and equivalent support are needed.",
+      "quote_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "key": "topic:canceled-phases",
+      "name": "Avoid costs for canceled later phases",
+      "stance": "mixed",
+      "description": "Staged construction and commitments should limit avoidable costs while incurred costs remain owed.",
+      "quote_ids": [
+        9,
+        10
+      ]
+    },
+    {
+      "key": "topic:transition",
+      "name": "Protect pending commercial arrangements",
+      "stance": "mixed",
+      "description": "Continued processing of pending requests should not by itself create new obligations.",
+      "quote_ids": [
+        11
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Recognize retail or filed security agreements",
+      "stance": "mixed",
+      "description": "Comparable protection under an enforceable agreement should satisfy the requirement.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "No automatic preference for generation-backed projects",
+      "stance": "neutral",
+      "description": "Crusoe does not seek preferential treatment for generation-backed development.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Limit the cap to new study requests",
+      "stance": "support",
+      "description": "Apply the limit to requests submitted on or after the effective date.",
+      "quote_ids": [
+        11
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "Refine SPP's limit before acceptance",
+      "stance": "mixed",
+      "description": "SPP should explain its choices before the Commission accepts them.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261210-5239",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-577-000",
+  "filed": "2026-12-10",
+  "source_text": "sources/filings/text/20261210-5239_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "study"
+    ],
+    "th": [
+      "credit",
+      "retail"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

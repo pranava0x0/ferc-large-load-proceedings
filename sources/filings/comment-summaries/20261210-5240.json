@@ -1,0 +1,224 @@
+{
+  "accession": "20261210-5240",
+  "filer": "Crusoe Technologies LLC",
+  "org_type": "data_center",
+  "target": "SPP's Price Adaptive Load Service filing",
+  "overall_summary": "Crusoe supports SPP's Price Adaptive Load Service as a voluntary option and asks for targeted revisions before customers elect it. It seeks clarity on how curtailment applies to on-site generation, broader bid ceiling testing with published annual reviews, combined billing examples, and partial conversions that leave the service in place for remaining load.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Crusoe supports making PALS available to these configurations.",
+      "concern": "Supports the service alongside on-site generation.",
+      "bins": [
+        "pr:flex",
+        "pr:colo"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "the tariff should make clear whether a zero-withdrawal instruction limits imports from the Transmission System or consumption measured at the separately metered PAL.",
+      "concern": "Say what a zero instruction limits.",
+      "bins": [
+        "topic:curtailment-metering",
+        "pr:colo"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "The Commission should require SPP to explain whether appropriate controls and separate metering could address that concern without a categorical prohibition.",
+      "concern": "Justify barring the two services at one point.",
+      "bins": [
+        "topic:service-combination",
+        "pr:flex"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "Those results provide a basis for evaluating the initial ceiling, but they do not establish how the ceiling will perform across materially different locations and operating conditions.",
+      "concern": "Bid ceiling testing is too narrow.",
+      "bins": [
+        "topic:bid-ceiling"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "a commitment to publish an annual review of the bid ceiling",
+      "concern": "Publish annual ceiling reviews.",
+      "bins": [
+        "topic:bid-ceiling"
+      ],
+      "page": 6
+    },
+    {
+      "id": 6,
+      "text": "A customer considering PALS needs to understand its total cost, not just its transmission rate.",
+      "concern": "Customers need total cost, beyond the transmission rate.",
+      "bins": [
+        "topic:billing-transparency",
+        "pr:cost"
+      ],
+      "page": 7
+    },
+    {
+      "id": 7,
+      "text": "SPP should provide a consolidated description and these worked examples before customers elect PALS",
+      "concern": "Give worked billing examples before election.",
+      "bins": [
+        "topic:billing-transparency"
+      ],
+      "page": 7
+    },
+    {
+      "id": 8,
+      "text": "so that converting part of a load to another transmission service does not automatically terminate PALS for the remainder.",
+      "concern": "Partial conversion should not end the service.",
+      "bins": [
+        "topic:phased-conversion"
+      ],
+      "page": 8
+    },
+    {
+      "id": 9,
+      "text": "SPP should provide implementation milestones identifying when applications and studies may proceed",
+      "concern": "Set implementation milestones.",
+      "bins": [
+        "pr:study",
+        "topic:phased-conversion"
+      ],
+      "page": 9
+    },
+    {
+      "id": 10,
+      "text": "Crusoe respectfully requests that the Commission accept the establishment of PALS subject to the targeted agreement revisions",
+      "concern": "Accept the service with revisions.",
+      "bins": [
+        "rg:spp"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:spp",
+      "name": "Accept the service with targeted revisions",
+      "stance": "mixed",
+      "description": "Crusoe asks for acceptance subject to agreement revisions and operating and billing clarifications.",
+      "quote_ids": [
+        10
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Support a voluntary flexible load option",
+      "stance": "support",
+      "description": "The service gives flexible loads another voluntary choice if obligations are clear.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Accommodate generation-backed campuses",
+      "stance": "mixed",
+      "description": "Rules should show how curtailment and metering apply to load served by on-site generation.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:curtailment-metering",
+      "name": "Identify the meter used for compliance",
+      "stance": "mixed",
+      "description": "SPP should say whether a zero instruction limits grid imports or load consumption.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:service-combination",
+      "name": "Explain ban on combining two services",
+      "stance": "oppose",
+      "description": "The bar on conditional service and this service at one delivery point needs justification.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:bid-ceiling",
+      "name": "Test and review the price ceiling",
+      "stance": "mixed",
+      "description": "The $25 ceiling should be tested more broadly and reviewed every year under a tariff commitment.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:billing-transparency",
+      "name": "Provide combined billing examples",
+      "stance": "mixed",
+      "description": "Customers need to see which charges are capped and how they add up.",
+      "quote_ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "key": "topic:phased-conversion",
+      "name": "Keep service for unconverted load",
+      "stance": "oppose",
+      "description": "Termination provisions could end the service for load not being converted.",
+      "quote_ids": [
+        8,
+        9
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Disclose combined costs to customers",
+      "stance": "mixed",
+      "description": "Crusoe asks for disclosure and does not ask for a new cap on the bill.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Coordinate implementation and study timing",
+      "stance": "mixed",
+      "description": "SPP should say whether studies must be repeated if implementation slips.",
+      "quote_ids": [
+        9
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261210-5240",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-578-000",
+  "filed": "2026-12-10",
+  "source_text": "sources/filings/text/20261210-5240_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "spp"
+    ]
+  }
+}

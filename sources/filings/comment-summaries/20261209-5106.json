@@ -1,0 +1,289 @@
+{
+  "accession": "20261209-5106",
+  "filer": "CTC Global Corporation",
+  "org_type": "other",
+  "target": "PJM's large load tariff filing and the related show cause proceeding",
+  "overall_summary": "CTC Global, a maker of advanced conductors, intervenes and protests the alternative transmission technology provisions of PJM's large load filing. It asks for automatic and early evaluation, a required demonstration when conventional upgrades are chosen, a performance definition of advanced conductor, public posting of upgrades, and that the section 206 proceeding stay open.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "an advanced conductor delivers its full savings only when it is part of the design from the first step",
+      "concern": "Advanced conductors must be designed in from the start.",
+      "bins": [
+        "topic:att-early-evaluation"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "an ATT is evaluated only if a customer asks for it at Decision Point II",
+      "concern": "Evaluation happens only on customer request.",
+      "bins": [
+        "topic:att-evaluation-automatic",
+        "rg:pjm"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "PJM decides \"in its sole discretion\" whether to use an ATT",
+      "concern": "PJM has sole discretion over technology use.",
+      "bins": [
+        "topic:att-demonstration"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "Every participant would share in the benefit; no single participant has reason to bear the cost.",
+      "concern": "No single customer has reason to ask.",
+      "bins": [
+        "topic:att-evaluation-automatic",
+        "pr:study"
+      ],
+      "page": 7
+    },
+    {
+      "id": 5,
+      "text": "the Transmission Provider evaluates all nine ATTs in every study, without a customer request",
+      "concern": "Evaluate all nine technologies in every study.",
+      "bins": [
+        "topic:att-evaluation-automatic",
+        "pr:study"
+      ],
+      "page": 8
+    },
+    {
+      "id": 6,
+      "text": "The proposal also puts the modeling burden on the wrong party.",
+      "concern": "The customer should not supply the models.",
+      "bins": [
+        "topic:att-early-evaluation",
+        "pr:study"
+      ],
+      "page": 9
+    },
+    {
+      "id": 7,
+      "text": "An evaluation is only as good as the model behind it.",
+      "concern": "Weak models make weak evaluations.",
+      "bins": [
+        "topic:att-early-evaluation"
+      ],
+      "page": 9
+    },
+    {
+      "id": 8,
+      "text": "The savings on number of circuits, structures, foundations, right-of-way, and schedule were lost when the design was set.",
+      "concern": "Late comparison loses design savings.",
+      "bins": [
+        "topic:att-early-evaluation"
+      ],
+      "page": 10
+    },
+    {
+      "id": 9,
+      "text": "An explanation gives reasons. A demonstration proves they hold up.",
+      "concern": "An explanation is weaker than a demonstration.",
+      "bins": [
+        "topic:att-demonstration"
+      ],
+      "page": 13
+    },
+    {
+      "id": 10,
+      "text": "The demonstration therefore must be made for each IRR.",
+      "concern": "Require a demonstration for each reinforcement.",
+      "bins": [
+        "topic:att-demonstration",
+        "pr:cost"
+      ],
+      "page": 13
+    },
+    {
+      "id": 11,
+      "text": "It omits dynamic line ratings",
+      "concern": "Dynamic line ratings are missing from the list.",
+      "bins": [
+        "topic:att-list-and-definition"
+      ],
+      "page": 14
+    },
+    {
+      "id": 12,
+      "text": "a conductor that carries more power with less sag lets a line use fewer structures and",
+      "concern": "Define advanced conductors by performance.",
+      "bins": [
+        "topic:att-list-and-definition"
+      ],
+      "page": 16
+    },
+    {
+      "id": 13,
+      "text": "Neither commitment is codified",
+      "concern": "Posting commitments are not in the tariff.",
+      "bins": [
+        "topic:upgrade-posting"
+      ],
+      "page": 19
+    },
+    {
+      "id": 14,
+      "text": "PJM should also apply the ATT evaluation, as revised, to load requests it studies under the Necessary Studies process",
+      "concern": "Apply the evaluation to interim studies too.",
+      "bins": [
+        "pr:study",
+        "pr:proximate",
+        "topic:att-early-evaluation"
+      ],
+      "page": 20
+    },
+    {
+      "id": 15,
+      "text": "The Commission should deny PJM's request to close the section 206 proceeding as to Paragraphs 61–62",
+      "concern": "Keep the section 206 proceeding open.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 22
+    },
+    {
+      "id": 16,
+      "text": "severance only removes provisions.",
+      "concern": "Severance cannot fix the provisions.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 21
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:pjm",
+      "name": "Revise PJM's technology provisions",
+      "stance": "oppose",
+      "description": "CTC Global says the request-based, discretionary provisions meet neither element of the Commission's paragraph 62.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:att-evaluation-automatic",
+      "name": "Make technology evaluation automatic",
+      "stance": "oppose",
+      "description": "All nine technologies should be studied in every relevant cycle without a customer request.",
+      "quote_ids": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:att-early-evaluation",
+      "name": "Screen technologies early with PJM models",
+      "stance": "oppose",
+      "description": "Screening should happen in each screening turn, before deposits are at risk and designs are set.",
+      "quote_ids": [
+        1,
+        6,
+        7,
+        8,
+        14
+      ]
+    },
+    {
+      "key": "topic:att-demonstration",
+      "name": "Require proof for conventional upgrade choices",
+      "stance": "oppose",
+      "description": "Sole discretion and an explanation should be replaced by a documented demonstration for each reinforcement.",
+      "quote_ids": [
+        3,
+        9,
+        10
+      ]
+    },
+    {
+      "key": "topic:att-list-and-definition",
+      "name": "Complete the list and define conductors",
+      "stance": "mixed",
+      "description": "Add dynamic line ratings and a performance definition based on the new statute.",
+      "quote_ids": [
+        11,
+        12
+      ]
+    },
+    {
+      "key": "topic:upgrade-posting",
+      "name": "Codify posting by equipment type",
+      "stance": "oppose",
+      "description": "PJM should post upgrades by equipment type and which technologies were evaluated or rejected.",
+      "quote_ids": [
+        13
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Keep the section 206 case open",
+      "stance": "oppose",
+      "description": "Only section 206 lets the Commission set replacement provisions.",
+      "quote_ids": [
+        15,
+        16
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Put modeling on transmission providers",
+      "stance": "mixed",
+      "description": "Providers and owners, with their data, should model the technologies.",
+      "quote_ids": [
+        4,
+        5,
+        6,
+        14
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Compare costs over facility life",
+      "stance": "mixed",
+      "description": "Costs should include energy losses over the life of the line.",
+      "quote_ids": [
+        10
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Cover interim load studies",
+      "stance": "mixed",
+      "description": "Loads studied before the fast process should also get technology evaluation.",
+      "quote_ids": [
+        14
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261209-5106",
+  "proceeding": "sc-pjm",
+  "docket": "EL26-67-000",
+  "filed": "2026-12-09",
+  "source_text": "sources/filings/text/20261209-5106_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "proximate",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

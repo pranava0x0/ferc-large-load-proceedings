@@ -1,0 +1,181 @@
+{
+  "accession": "20261210-5244",
+  "filer": "Type 3 Inc.",
+  "org_type": "demand_flex",
+  "target": "CAISO's large load tariff amendment (ER27-532)",
+  "overall_summary": "Type 3 supports CAISO's filing and asks for three additions to proposed Section 25.7.2: each interim service agreement should state its cumulative curtailment limit or say it has none, give an expected date for the supporting upgrades, and say that curtailability ends when they are complete.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "CAISO’s is that its tariff does not require a bound to be set at all.",
+      "concern": "The tariff does not require any limit on curtailment.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "CAISO identified the binding constraint as transmission construction timelines rather than supply, and addressed that constraint instead of asking each customer to bring a generator.",
+      "concern": "CAISO rightly did not require customers to bring their own generation.",
+      "bins": [
+        "pr:colo",
+        "rg:caiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "These are demanding requirements. They are also the right kind of requirement, because a developer can engineer to them, price them, and show a lender what they cost before signing anything.",
+      "concern": "Numeric ride-through and ramp rules are demanding and workable.",
+      "bins": [
+        "topic:ride-through-standards"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Flexible Interim Load Interconnection is the correct instrument. A load willing to be curtailed while upgrades are built should not wait behind those upgrades.",
+      "concern": "Flexible interim service is the right tool.",
+      "bins": [
+        "pr:flex",
+        "rg:caiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "Nothing in Section 25.7.2 requires the agreement to state a maximum number of events, a maximum number of hours in a month or a year, or any other cumulative limit.",
+      "concern": "No cumulative curtailment limit is required.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 6,
+      "text": "Subparagraph (f) requires the agreement to identify the facilities that conclude the FILI. It does not require a date by which those facilities are expected to be in service, a milestone, or any consequence if they are not built.",
+      "concern": "No expected end date is required.",
+      "bins": [
+        "pr:flex",
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 7,
+      "text": "A bound that the parties negotiate is not a cap. It is a disclosure.",
+      "concern": "A negotiated limit written into the agreement discloses terms without capping them.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 8,
+      "text": "require the agreement to state its bound. Add to the list of minimum terms: the maximum cumulative duration or frequency of curtailment under the agreement, or an express statement that the agreement provides for none.",
+      "concern": "The agreement should state the curtailment limit or that there is none.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 4
+    },
+    {
+      "id": 9,
+      "text": "require the agreement to state its expected end. Add to the same list: the date or milestone by which the Network Upgrades or Interconnection Facilities identified under subparagraph (f) are expected to be placed in service, and the consequences under the agreement if they are not.",
+      "concern": "The agreement should state when upgrades are expected and what happens if they slip.",
+      "bins": [
+        "pr:flex",
+        "pr:study"
+      ],
+      "page": 5
+    },
+    {
+      "id": 10,
+      "text": "Add to Section 25.7.2 a provision that the curtailability requirements under the agreement conclude on completion of the facilities identified under subparagraph (f).",
+      "concern": "The tariff should say curtailability ends when the facilities are complete.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Require curtailment bounds in agreements",
+      "stance": "mixed",
+      "description": "The filer supports flexible interim service but says the tariff should require each agreement to state a curtailment limit or none, an expected end and that curtailability ends.",
+      "quote_ids": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "No bring-your-own-generation requirement",
+      "stance": "support",
+      "description": "The filer supports CAISO addressing transmission timelines without requiring customer-supplied generation.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:ride-through-standards",
+      "name": "Numeric ride-through rules are workable",
+      "stance": "support",
+      "description": "The filer says the numeric requirements are demanding and can be engineered and priced.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "State the expected upgrade date",
+      "stance": "mixed",
+      "description": "The filer asks that agreements give a date or milestone for the upgrades and the consequences of delay.",
+      "quote_ids": [
+        6,
+        9
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "Accept CAISO filing with additions",
+      "stance": "mixed",
+      "description": "The filer supports CAISO's approach, including interim service and no generation condition, while seeking tariff additions.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261210-5244",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filed": "2026-12-10",
+  "source_text": "sources/filings/text/20261210-5244_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

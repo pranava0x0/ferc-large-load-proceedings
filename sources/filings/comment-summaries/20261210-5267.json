@@ -1,0 +1,118 @@
+{
+  "accession": "20261210-5267",
+  "filer": "ModsSys, LLC",
+  "org_type": "other",
+  "target": "CAISO's large-load tariff amendment",
+  "overall_summary": "ModsSys supports CAISO's objectives and asks that verified, lasting reductions in facility electricity demand be counted in large load studies, forecasts and planning. It asks the Commission to seek clarification from CAISO on how proposed sections 25.7.1 to 25.7.3 would treat such reductions.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "sustained reductions in underlying electricity demand receive explicit consideration alongside operational flexibility, curtailment, and infrastructure expansion.",
+      "concern": "Lasting demand cuts deserve explicit consideration.",
+      "bins": [
+        "topic:sustained-demand-reduction"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Operational flexibility primarily addresses when and under what conditions electricity is consumed. Sustained demand reduction addresses how much electricity is required to",
+      "concern": "Flexibility shifts timing while efficiency lowers the amount.",
+      "bins": [
+        "topic:sustained-demand-reduction",
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Recognition of sustained demand reduction should not replace or diminish applicable curtailment obligations, financial safeguards, operating limitations, or reliability requirements.",
+      "concern": "Demand cuts should leave existing obligations in place.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "ModsSys recommends that material and verifiable changes in underlying facility demand resulting from implemented energy efficiency and thermal management measures be appropriately reflected in applicable demand forecasts.",
+      "concern": "Verified efficiency should show up in forecasts.",
+      "bins": [
+        "th:registry",
+        "topic:sustained-demand-reduction"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "Projected or unverified energy savings should not be treated as guaranteed reductions in infrastructure capacity requirements.",
+      "concern": "Only verified savings should reduce planned infrastructure.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:sustained-demand-reduction",
+      "name": "Count verified, lasting demand reductions",
+      "stance": "mixed",
+      "description": "ModsSys asks that efficiency and cooling measures that lower a facility's normal demand be considered apart from curtailment.",
+      "quote_ids": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Keep curtailment duties alongside efficiency credit",
+      "stance": "neutral",
+      "description": "Efficiency complements interim flexible service and should not reduce curtailment obligations or safeguards.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Reflect efficiency in demand forecasts",
+      "stance": "mixed",
+      "description": "Verified efficiency improvements should appear in demand forecasts, including performance in extreme heat.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Plan only around verified savings",
+      "stance": "mixed",
+      "description": "Unverified savings should not be treated as guaranteed cuts in required infrastructure.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261210-5267-2",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filed": "2026-12-10",
+  "source_text": "sources/filings/text/20261210-5267_002.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [
+      "registry"
+    ],
+    "rg": []
+  }
+}
