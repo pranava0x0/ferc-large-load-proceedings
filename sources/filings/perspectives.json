@@ -3547,5 +3547,330 @@
     "quote": "Subject to these modifications and clarifications, API believes that SPP’s proposed",
     "quote_page": 3,
     "target": "SPP's High Impact Large Load filing"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5210",
+      "rec-20261203-5061"
+    ],
+    "theme": "Study design",
+    "title": "Base Power asks FERC to require battery fleets in large-load studies",
+    "speaker": "Base Power Company",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Base Power supports the California large-load filings by CAISO, SCE, PG&E and SDG&E if they are changed. It asks that distributed battery fleets be studied on equal footing with network upgrades, modeled at their transmission nodes, and credited to the large load that funds them.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5061",
+    "locator": "PDF pp. 1 to 10; the attached Piq Energy study was not read",
+    "stance": "supports with changes",
+    "quote": "For the foregoing reasons, Base respectfully requests that the Commission grant its motion to intervene with full party status and accept the Filings subject to the following modifications",
+    "quote_page": 10,
+    "target": "SCE's large-load interconnection filing"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5343",
+      "rec-20261210-5267"
+    ],
+    "theme": "Study design",
+    "title": "ModsSys asks FERC to seek clarity on counting efficiency savings",
+    "speaker": "ModsSys, LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "ModsSys supports the goals of CAISO's large-load amendment. It asks FERC to seek clarification from CAISO on how verified, lasting reductions in facility demand may count in interconnection studies, demand forecasts and transmission planning under proposed sections 25.7.1 to 25.7.3.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5267",
+    "locator": "PDF pp. 1 to 5 of the comments; one-page cover letter filed with them",
+    "stance": "supports with changes",
+    "quote": "ModsSys supports CAISO's objectives of facilitating reliable large load interconnections, improving operational visibility, optimizing transmission infrastructure utilization, and protecting existing electricity customers from unnecessary costs.",
+    "quote_page": 1,
+    "target": "CAISO's large-load tariff amendment",
+    "quote_slug": "rec-20261210-5267-2"
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261203-5018"
+    ],
+    "theme": "Study design",
+    "title": "Base Power asks FERC to open ISO-NE's rules to batteries",
+    "speaker": "Base Power, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Base Power supports ISO-NE's filing if it is changed. It asks that distributed battery fleets be studied like network upgrades, modeled by transmission node, credited to the large load that funds them, and allowed to meet the re-dispatch requirement for interim and non-firm loads.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5018",
+    "locator": "PDF pp. 1 to 13; the attached Piq Energy study was not read",
+    "stance": "supports with changes",
+    "quote": "For the foregoing reasons, Base respectfully requests that the Commission grant its motion to intervene with full party status and accept ISO-NE’s filing subject to the modifications",
+    "quote_page": 12,
+    "target": "ISO-NE's large-load tariff filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261204-5233"
+    ],
+    "theme": "Who pays",
+    "title": "New England consumer advocates ask FERC to reject cost credit",
+    "speaker": "Massachusetts Attorney General's Office, Connecticut Office of Consumer Counsel, Maine Office of the Public Advocate, New Hampshire Office of the Consumer Advocate and Rhode Island Division of Public Utilities and Carriers",
+    "kind": "state",
+    "relation": "direct",
+    "text": "The advocates protest only the transmission owners' cost recovery framework, which offsets upgrade costs with standard transmission payments and shifts the rest to other ratepayers. They ask FERC to reject it and order a revision, and they support the remainder of the filing.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5233",
+    "locator": "PDF pp. 1 to 17; the attached Palmer affidavit was not read",
+    "stance": "opposes in part",
+    "quote": "the Consumer Advocates urge the Commission to reject the PTO AC proposed cost allocation framework",
+    "quote_page": 7,
+    "target": "ISO-NE and transmission owners' large-load tariff filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261204-5255"
+    ],
+    "theme": "Curtailment",
+    "title": "Data Center Coalition asks FERC to reject key ISO-NE terms",
+    "speaker": "Data Center Coalition",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The coalition opposes the bring-your-own-capacity requirement and price-based curtailment of non-firm service as discriminatory and an intrusion on state retail authority. It also asks FERC to order changes to the non-firm rate, grandfathering, the cost recovery agreement, security and operating requirements.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5255",
+    "locator": "PDF pp. 4 to 82",
+    "stance": "opposes in part",
+    "quote": "DCC respectfully requests that the Commission reject the proposed BYONC requirement and mandatory price-based curtailment mechanism",
+    "quote_page": 9,
+    "target": "ISO-NE's large-load tariff filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261207-5069"
+    ],
+    "theme": "Curtailment",
+    "title": "ISO-NE's market monitor asks FERC to reject the filing",
+    "speaker": "Potomac Economics, Ltd., External Market Monitor for ISO New England",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The monitor supports the service tiers but opposes the requirement that large loads bring new generation and the fixed $250 per MWh curtailment price. It asks FERC to reject the filing and give ISO-NE guidance for a new proposal.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5069",
+    "locator": "PDF pp. 1 to 12",
+    "stance": "asks FERC to reject",
+    "quote": "Given the fundamental economic concerns, we raise regarding a number of aspects of ISO-NE’s proposed provisions for integrating new large loads in its market, we respectfully recommend that the Commission reject the filing",
+    "quote_page": 12,
+    "target": "ISO-NE's large-load tariff filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261207-5135"
+    ],
+    "theme": "Reliability standards",
+    "title": "NERC and regional entities ask FERC to accept reliability comments",
+    "speaker": "North American Electric Reliability Corporation, Midwest Reliability Organization, Northeast Power Coordinating Council, ReliabilityFirst Corporation, SERC Reliability Corporation, Texas Reliability Entity and Western Electricity Coordinating Council",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The reliability organizations say the reliability provisions in ISO-NE's and the other grid operators' filings are generally consistent with their computational load work and urge quick harmonization. They ask FERC to accept the comments and take no position on approving the tariff.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5135",
+    "locator": "PDF pp. 1 to 9",
+    "stance": "procedural",
+    "quote": "From a reliability perspective, the Tariff Filings are generally consistent with ERO Enterprise activities under the NERC Petitions and large load action plan.",
+    "quote_page": 7,
+    "target": "ISO-NE's large-load tariff filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-526-miso-large-loads",
+      "rec-20261211-5199"
+    ],
+    "theme": "Curtailment",
+    "title": "Type 3 asks FERC to put limits on MISO interim service",
+    "speaker": "Type 3 Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Type 3 supports MISO's filing and asks FERC to accept it with additions. The tariff should say what the interim service end date means, continue the service when upgrades are late through no fault of the customer, end it when firm service starts, and give written notice of each counted curtailment failure.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5199",
+    "locator": "PDF pp. 1 to 6",
+    "stance": "supports with changes",
+    "quote": "Type 3 supports the filing and urges the Commission to accept it, subject to a requirement",
+    "quote_page": 6,
+    "target": "MISO's large-load filing"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5286",
+      "rec-20261207-5253"
+    ],
+    "theme": "Who pays",
+    "title": "New York transmission owners ask FERC to fix LS Power's filing",
+    "speaker": "Central Hudson Gas & Electric Corporation, Consolidated Edison Company of New York, Niagara Mohawk Power Corporation (National Grid), New York Power Authority, New York State Electric & Gas Corporation, Orange and Rockland Utilities, Long Island Power Authority and Rochester Gas and Electric Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The New York Transmission Owners conditionally protest LS Power's proposal. They oppose spreading unrecovered large load upgrade costs statewide and requiring load serving entities to sign and secure cost recovery agreements. They ask FERC to reject or condition the filing unless it is clarified.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5253",
+    "locator": "PDF pp. 1 to 18",
+    "stance": "opposes in part",
+    "quote": "Absent such clarification, the Commission should reject the Filing or condition its acceptance on the modifications requested herein.",
+    "quote_page": 2,
+    "target": "LS Power Grid New York's upgrade cost recovery filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-522-pjm-ride-through",
+      "rec-20261207-5273"
+    ],
+    "theme": "Reliability standards",
+    "title": "Data Center Coalition asks FERC to reject PJM's requirements",
+    "speaker": "Data Center Coalition",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The coalition protests PJM's operational requirements because the tariff leaves their substance to manuals that are mostly unwritten. It asks FERC to reject the filing without prejudice and to require filed standards, transition protections for existing and developing loads, and limits on stricter zonal rules.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5273",
+    "locator": "PDF pp. 1 to 36",
+    "stance": "asks FERC to reject",
+    "quote": "DCC respectfully requests that the Commission reject the Operational Requirements Filing without prejudice to PJM submitting a revised proposal consistent with this protest.",
+    "quote_page": 36,
+    "target": "PJM's large load operational requirements filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-522-pjm-ride-through",
+      "rec-20261207-5281"
+    ],
+    "theme": "Reliability standards",
+    "title": "Ohio Blockchain Council asks FERC for guardrails on PJM",
+    "speaker": "Ohio Blockchain Council, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The council asks FERC to accept PJM's ride-through section on conditions for notice and filing of stricter changes, and to reject the other requirement sections until they are written. It also asks that curtailment not count as a ride-through failure and that existing facilities get at least 24 months.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5281",
+    "locator": "PDF pp. 1 to 8",
+    "stance": "opposes in part",
+    "quote": "OBC asks the Commission to do so and to reject sections 28.2.C through 28.2.I without prejudice",
+    "quote_page": 5,
+    "target": "PJM's large load operational requirements filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-522-pjm-ride-through",
+      "rec-20261207-5288"
+    ],
+    "theme": "Reliability standards",
+    "title": "Constellation asks FERC to move PJM's requirements into tariff",
+    "speaker": "Constellation Energy Generation, LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Constellation protests leaving operational requirements to the PJM Manuals and asks FERC to reject the filing in part without prejudice. It also asks FERC to confirm that a missed manual requirement is not by itself a misoperation that could suspend or end service.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5288",
+    "locator": "PDF pp. 1 to 5",
+    "stance": "opposes in part",
+    "quote": "The Commission should reject the Operational Requirements Filing in part without prejudice to PJM refiling Tariff provisions that identify each category of operational requirement and its key parameters.",
+    "quote_page": 1,
+    "target": "PJM's large load operational requirements filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-520-pjm-tos-large-loads",
+      "rec-20261207-5201"
+    ],
+    "theme": "Federal and state authority",
+    "title": "EEI asks FERC to allow regional variation in filings",
+    "speaker": "Edison Electric Institute",
+    "kind": "party",
+    "relation": "direct",
+    "text": "EEI intervenes and offers principles for the New York, PJM and California filings without supporting or opposing any one of them. It asks FERC to allow regional variation, protect customers with varied credit tools while letting owners recover costs, and respect state authority over retail service.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5201",
+    "locator": "PDF pp. 1 to 3",
+    "stance": "procedural",
+    "quote": "the Commission should evaluate each filing on whether it achieves the objectives of the show cause orders, rather than on whether it conforms to a single template.",
+    "quote_page": 2,
+    "target": "The NYISO, PJM and CAISO large load filings"
+  },
+  {
+    "slugs": [
+      "filing-er27-520-pjm-tos-large-loads",
+      "rec-20261211-5024"
+    ],
+    "theme": "Cost recovery",
+    "title": "Type 3 asks FERC to defer commitments when service is late",
+    "speaker": "Type 3 Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Type 3 supports the Transmission Owners' filing and asks for conditions. The revenue commitment should be deferred when firm service is unavailable on the scheduled date for reasons outside the customer's control, non-firm rate inputs should be published in advance, and the owners should say whether curtailment affects the rate.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5024",
+    "locator": "PDF pp. 1 to 5",
+    "stance": "supports with changes",
+    "quote": "Type 3 supports the filing and urges the Commission to accept it, subject to a requirement",
+    "quote_page": 5,
+    "target": "PJM Transmission Owners' large-load rate filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-531-pjm-large-loads",
+      "rec-20261209-5106"
+    ],
+    "theme": "Study design",
+    "title": "CTC Global asks FERC to require advanced technology studies",
+    "speaker": "CTC Global Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "CTC Global protests PJM's provisions on alternative transmission technologies. It asks FERC to require automatic, early evaluation and a documented demonstration when conventional upgrades are chosen, and to keep the section 206 proceeding open to order those revisions.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261209-5106",
+    "locator": "PDF pp. 1 to 22",
+    "stance": "opposes in part",
+    "quote": "Those provisions, proposed sections 408(C)(3) and 409(B)(5), adopt neither element of Paragraph 62.",
+    "quote_page": 5,
+    "target": "PJM's large load filing"
+  },
+  {
+    "slugs": [
+      "rec-20261119-5227",
+      "rec-20261204-5023"
+    ],
+    "theme": "Cost recovery",
+    "title": "Svolgere asks FERC for clearer SPP safe harbor terms",
+    "speaker": "Svolgere Group LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Svolgere intervenes and supports protecting other customers through clear cost assignment under SPP's proposed Load Safe Harbor Limit. It asks for annual cost reporting by study, defined security reduction procedures and clear terms for direct assignment payments.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5023",
+    "locator": "PDF pp. 1 to 7",
+    "stance": "supports with changes",
+    "quote": "I support an allocation of large-load project costs that protects other transmission customers and gives the requesting customer a clear financial obligation.",
+    "quote_page": 1,
+    "target": "SPP's Load Safe Harbor Limit filing"
+  },
+  {
+    "slugs": [
+      "rec-20261119-5227",
+      "rec-20261210-5239"
+    ],
+    "theme": "Cost recovery",
+    "title": "Crusoe asks FERC to make SPP justify its cost cap",
+    "speaker": "Crusoe Technologies LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Crusoe supports safeguards against cost shifting and asks FERC to require SPP to justify its cost cap and forty-year term. It also seeks transparent charge calculations, predictable security reductions and reasonable treatment of canceled later phases.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5239",
+    "locator": "PDF pp. 1 to 10",
+    "stance": "supports with changes",
+    "quote": "Crusoe supports reasonable safeguards against speculative development and cost shifting.",
+    "quote_page": 3,
+    "target": "SPP's Load Safe Harbor Limit filing"
+  },
+  {
+    "slugs": [
+      "rec-20261119-5243",
+      "rec-20261210-5240"
+    ],
+    "theme": "Curtailment",
+    "title": "Crusoe asks FERC to adjust SPP's price adaptive service",
+    "speaker": "Crusoe Technologies LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Crusoe supports the service and asks FERC to accept it with revisions. SPP should say how curtailment applies to on-site generation, test and review its bid ceiling, give combined billing examples and keep the service for load that is not converted.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5240",
+    "locator": "PDF pp. 1 to 10",
+    "stance": "supports with changes",
+    "quote": "Crusoe respectfully requests that the Commission accept the establishment of PALS subject to the targeted agreement revisions",
+    "quote_page": 10,
+    "target": "SPP's Price Adaptive Load Service filing"
   }
 ]
