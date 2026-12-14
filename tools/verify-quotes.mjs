@@ -247,7 +247,15 @@ for (const th of D.voiceThemes || []) {
 // 3b) Timeline event bodies (REQUIRED). These were swept by nothing until the 2026-07-28 news refresh,
 //     which is how a named speaker's quote could reach the rail unbacked. An event body may quote an
 //     order, a FERC/DOE text, or a captured news snippet, so check against the union of all three.
-const timelineCorpus = `${newsEvidenceText} ¶ ${wholeCorpus}`;
+// Committed video captions (sources/videos/text, tools/fetch-video-transcripts.py): a timeline body may quote
+// a commissioner at an open meeting, and that caption text is committed like any other source.
+const captionDir = join(ROOT, "sources", "videos", "text");
+const captionText = existsSync(captionDir) ? readdirSync(captionDir).filter((f) => f.endsWith(".txt")).map((f) => loose(read("sources", "videos", "text", f))).join(" ¶ ") : "";
+// Committed filing page text (sources/filings/text, tools/ingest-record-tier.py): a timeline body may quote a
+// protest or comment in the record, read against its original like everything else there.
+const filingTextDir = join(ROOT, "sources", "filings", "text");
+const filingText = existsSync(filingTextDir) ? readdirSync(filingTextDir).filter((f) => f.endsWith(".txt")).map((f) => loose(read("sources", "filings", "text", f))).join(" ¶ ") : "";
+const timelineCorpus = `${newsEvidenceText} ¶ ${wholeCorpus} ¶ ${captionText} ¶ ${filingText}`;
 for (const e of D.timeline || []) {
   for (const q of proseQuotes(e.body || "")) req(`timeline "${e.title}"`, q, timelineCorpus);
 }
@@ -259,6 +267,31 @@ for (const [id, t] of Object.entries(D.tracks || {})) {
   for (const [field, text] of [["status", t.status?.line], ["what", t.what], ["whySeparate", t.whySeparate], ["next", t.next?.note]]) {
     for (const q of proseQuotes(text || "")) req(`track ${id} ${field}`, q, timelineCorpus);
   }
+}
+
+// 3d) Front-page quotes (REQUIRED). Each names its own source: a filing's accession (checked against that
+//     filing's committed page text in sources/filings/text) or a video id and timestamp (checked against the
+//     committed captions). A quote with neither, or whose source text is missing, fails.
+const front = D.meta?.front;
+if (front) {
+  const filingDir = join(ROOT, "sources", "filings", "text");
+  const own = (q) => {
+    if (q.video) { const f = join(ROOT, "sources", "videos", "text", `${q.video}.txt`); return existsSync(f) ? loose(readFileSync(f, "utf8")) : ""; }
+    if (q.acc) return loose(readdirSync(filingDir).filter((f) => f.startsWith(`${q.acc}_`)).map((f) => readFileSync(join(filingDir, f), "utf8")).join(" ¶ "));
+    return "";
+  };
+  // The caption prints "p. N", so the quote must sit on PDF page N (the "--- PAGE N ---" blocks the ingest writes).
+  const onPage = (q) => {
+    const raw = readdirSync(filingDir).filter((f) => f.startsWith(`${q.acc}_`)).map((f) => readFileSync(join(filingDir, f), "utf8")).join("\n");
+    const parts = raw.split(/^--- PAGE (\d+) ---$/m);
+    for (let i = 1; i < parts.length; i += 2) if (+parts[i] === q.pg) return loose(parts[i + 1]);
+    return "";
+  };
+  for (const s of [front.lead, ...(front.stories || [])]) if (s?.quote) {
+    req(`front page "${s.head}"`, s.quote.q, own(s.quote));
+    if (s.quote.acc && s.quote.pg) req(`front page "${s.head}" on p. ${s.quote.pg}`, s.quote.q, onPage(s.quote));
+  }
+  for (const q of front.voices || []) req(`front page voice (${q.who})`, q.q, own(q));
 }
 
 // Section IV briefing quotes (REQUIRED) — templated across the six §206 orders, so check each against the

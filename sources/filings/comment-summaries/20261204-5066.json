@@ -1,0 +1,89 @@
+{
+  "accession": "20261204-5066",
+  "filer": "Maine Office of the Public Advocate",
+  "org_type": "consumer_advocate",
+  "target": "ISO-NE's large-load tariff filing and Market Rule 1 (ER27-484)",
+  "overall_summary": "The Maine Office of the Public Advocate files a partial protest on one issue. It asks FERC to find the filing does not produce just and reasonable rates because ISO-NE made no changes to Market Rule 1, and to direct ISO-NE to amend Market Rule 1 to reduce price effects on existing customers.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the interconnection of these loads presents a significant risk that wholesale electricity prices will increase substantially",
+      "concern": "Large loads will raise wholesale prices for existing customers.",
+      "bins": [
+        "pr:cost",
+        "rg:isone"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "The Maine OPA asks the Commission to direct ISO New England to amend its Market Rule 1 to incorporate such changes.",
+      "concern": "Direct ISO-NE to amend Market Rule 1.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "This protest focuses solely on ISO New England's failure to make changes to Market Rule 1",
+      "concern": "The protest is limited to Market Rule 1.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Large loads raise prices for existing users",
+      "stance": "oppose",
+      "description": "Argues interconnecting large loads will raise wholesale prices and asks FERC to find the filing's rates not just and reasonable.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Amend Market Rule 1",
+      "stance": "oppose",
+      "description": "Objects that the filing leaves Market Rule 1 unchanged and asks FERC to direct amendments to mitigate market impacts.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "ISO-NE's large-load filing",
+      "stance": "oppose",
+      "description": "A partial protest limited to wholesale energy market effects.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5066",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5066_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

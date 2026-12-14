@@ -1,0 +1,126 @@
+{
+  "accession": "20261207-5069",
+  "filer": "Potomac Economics, Ltd.",
+  "org_type": "market_monitor",
+  "target": "ISO-NE's large-load integration filing (ER27-484)",
+  "overall_summary": "ISO-NE's External Market Monitor moves to intervene out of time and supports firm, interim and non-firm service options. It asks FERC to reject the bring-your-own-new-capacity requirement and the fixed $250/MWh curtailment price as inconsistent with efficient markets.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Potomac Economics supports establishing clear, workable rules for integrating large loads into New England's transmission system and wholesale markets.",
+      "concern": "Supports clear rules for large loads.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Provisions that seek to shield existing customers from the effects of such price increases are inconsistent with competitive market principals and efficient market performance.",
+      "concern": "Shielding customers from price increases harms markets.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "This BYONC is an unprecedented eligibility requirement for taking service in an RTO market",
+      "concern": "The capacity requirement is unprecedented.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "We believe the Commission should reject the proposed fixed $250 per MWh requirement",
+      "concern": "Reject the fixed curtailment price.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 7
+    },
+    {
+      "id": 5,
+      "text": "curtailing a large load simply because the LMP at its location exceeds $250 per MWh in hours when resources are adequate and transmission constraints are manageable is unreasonable.",
+      "concern": "Price-only curtailment is not justified.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 8
+    },
+    {
+      "id": 6,
+      "text": "There is value in providing customers reasonable options to take different types of service.",
+      "concern": "Firm, interim and non-firm options are valuable.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:adequacy",
+      "name": "Reject the bring-your-own-capacity rule",
+      "stance": "oppose",
+      "description": "Finds the requirement violates economic principles, limits resource options and may steer loads into inefficient behind-the-meter generation.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Options good, fixed $250 price not",
+      "stance": "mixed",
+      "description": "Supports differentiated firm, interim and non-firm service but asks FERC to reject a fixed $250/MWh curtailment price.",
+      "quote_ids": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Separate caused costs from price effects",
+      "stance": "mixed",
+      "description": "Distinguishes transmission costs caused by large loads from higher energy and capacity prices from rising demand, which it says markets should not shield.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "ISO-NE's large-load filing",
+      "stance": "mixed",
+      "description": "Supports a useful foundation and has concerns about several provisions.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5069",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5069_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

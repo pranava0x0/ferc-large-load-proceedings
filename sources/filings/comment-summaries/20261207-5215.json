@@ -1,0 +1,108 @@
+{
+  "accession": "20261207-5215",
+  "filer": "Walmart Inc.",
+  "org_type": "industrial",
+  "target": "MISO's Grid Responsive Integration Transmission Service, GRITS (ER27-527)",
+  "overall_summary": "Walmart generally supports GRITS as a voluntary option mixing firm and non-firm service, and files a limited protest. It asks for transparency and periodic review of the $100/MWh offer cap, clear interruption and restoration procedures, and a separate rate filing reviewed before service begins.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Walmart generally supports MISO's effort to establish GRITS as an additional transmission service option for Large Loads.",
+      "concern": "Supports GRITS as a new option.",
+      "bins": [
+        "pr:flex",
+        "rg:miso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "GRITS should not become a default expectation or an indirect prerequisite for customers seeking firm transmission service.",
+      "concern": "GRITS must stay voluntary.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Walmart also recommends that MISO establish a process for periodically reviewing the GRITS Offer Cap.",
+      "concern": "Review the $100/MWh cap periodically.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "customers must be able to understand the operational obligations associated with the service before making a long-term commercial commitment.",
+      "concern": "Interruption and restoration rules must be clear.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "The applicable rates should be submitted through a separate filing, supported by appropriate cost and rate-design information, and subject to the Commission's review before GRITS service begins.",
+      "concern": "Rates need a separate filing and review.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Support GRITS with clearer terms",
+      "stance": "mixed",
+      "description": "Supports a voluntary firm and non-firm option and asks for a justified, reviewable offer cap and clear interruption and restoration procedures.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Review GRITS rates separately",
+      "stance": "mixed",
+      "description": "Asks FERC to make clear that accepting the framework does not approve future rate design, and to review rates before service begins.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "MISO's GRITS filing",
+      "stance": "mixed",
+      "description": "Generally supports continued development of GRITS, subject to added transparency and protections.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5215",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-527-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5215_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

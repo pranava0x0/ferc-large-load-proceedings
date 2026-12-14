@@ -1,0 +1,118 @@
+{
+  "accession": "20261208-5029",
+  "filer": "Walmart Inc.",
+  "org_type": "industrial",
+  "target": "MISO's large-load integration proposal and cost recovery agreements (ER27-526)",
+  "overall_summary": "Walmart generally supports MISO's framework, including the project review process, cost recovery agreements and transparency measures. It asks that costs follow cost causation and system benefits, that financial security be proportionate and not duplicated, and that the review process allow reasonable changes without restarting.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Walmart generally supports MISO's proposed framework.",
+      "concern": "Supports MISO's framework.",
+      "bins": [
+        "rg:miso",
+        "pr:study"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Walmart also supports the general principle that customers requesting new transmission service should bear responsibility for costs directly attributable to their requests.",
+      "concern": "Customers should pay costs they directly cause.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Costs associated with broader regional reliability, transmission capability, or other demonstrable system benefits should be allocated consistent with the applicable regional cost allocation methodology.",
+      "concern": "Broad system benefits should be allocated regionally.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "the financial obligations associated with the LL-CRA and LLITO-CRA should be proportionate to the actual financial exposure and risk associated with a project.",
+      "concern": "Security should match project risk.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "customers should not be unnecessarily required to restart the entire process.",
+      "concern": "Minor changes should not restart the review.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Predictable, flexible project review",
+      "stance": "support",
+      "description": "Supports the dedicated review process and asks that reasonable schedule and ramp changes not force a restart.",
+      "quote_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Costs follow cost causation",
+      "stance": "mixed",
+      "description": "Supports direct assignment of attributable costs and asks that broader system benefits be allocated regionally, without duplicate recovery.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Proportionate, coordinated security",
+      "stance": "mixed",
+      "description": "Accepts financial security and asks that it match project risk and avoid duplicate collateral across agreements.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "MISO's large-load framework",
+      "stance": "support",
+      "description": "Generally supports the framework and asks for added clarity and protections in implementation.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5029",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5029_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

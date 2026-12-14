@@ -1,0 +1,143 @@
+{
+  "accession": "20261204-5234",
+  "filer": "Conservation Law Foundation, Environmental Defense Fund, Environmental League of Massachusetts, Natural Resources Defense Council, Sierra Club and Sustainable FERC Project",
+  "org_type": "enviro",
+  "target": "ISO-NE's and the New England transmission owners' large-load filing (ER27-484, EL26-72)",
+  "overall_summary": "The public interest organizations protest in part. They support the capacity and redispatch protections, but say the 50 MW large load definition misses computational loads and the transmission owners' credit mechanism allows cost shifts. They urge FERC to use section 206 to set a replacement rate covering computational loads over 20 MW.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The joint proposal takes several important steps toward preventing such an unjust and unreasonable outcome",
+      "concern": "The joint proposal takes important protective steps.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "requiring that large loads seeking firm transmission service bring their own new capacity in order to prevent cost shifts in the capacity market",
+      "concern": "Supports the bring-your-own-capacity requirement.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "implementing procedures to redispatch large loads taking flexible service under certain high price conditions in order to prevent cost shifts in the energy market",
+      "concern": "Supports price-based redispatch of flexible loads.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "ISO New England and Transmission Owners' proposed definition of a large load fails to be appropriately tailored to include all the computational large load facilities that FERC should regulate",
+      "concern": "The 50 MW definition misses computational loads.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "New England Transmission Owners' proposal to allow large loads to credit their transmission service payments against their upgrade costs directly permits significant cost shifts to existing load.",
+      "concern": "Crediting service payments against upgrades shifts costs.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 6,
+      "text": "we urge the Commission to proceed under its section 206 authority to implement those portions of the Joint New England Transmittal that are just and reasonable",
+      "concern": "Use section 206 to implement the sound parts and set a replacement rate.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:adequacy",
+      "name": "Bring-your-own-capacity is just and reasonable",
+      "stance": "support",
+      "description": "Supports requiring large loads taking firm service to bring new capacity to prevent cost shifts in the capacity market.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Price-based dispatch protects customers",
+      "stance": "support",
+      "description": "Supports redispatching non-firm large loads under high price conditions to prevent energy market cost shifts.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:large-load-definition",
+      "name": "Extend coverage to computational loads over 20 MW",
+      "stance": "oppose",
+      "description": "Argues the 50 MW threshold lets data centers escape protections and asks that they apply to data centers over 20 MW.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Credit mechanism permits cost shifts",
+      "stance": "oppose",
+      "description": "Objects that crediting service payments against upgrade costs fails to hold large loads responsible for all incremental transmission costs.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Proceed under section 206",
+      "stance": "mixed",
+      "description": "Urges FERC to implement the sound parts of the filing and set a replacement rate under section 206, given the new federal legislation and the open 206 proceeding.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "ISO-NE and owners' joint proposal",
+      "stance": "mixed",
+      "description": "Takes important steps but needs changes to its definition and cost recovery.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5234",
+  "proceeding": "sc-isone",
+  "docket": "EL26-72-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5234_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

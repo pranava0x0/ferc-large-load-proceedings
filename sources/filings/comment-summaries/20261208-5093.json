@@ -1,0 +1,136 @@
+{
+  "accession": "20261208-5093",
+  "filer": "Sierra Club",
+  "org_type": "enviro",
+  "target": "ISO-NE's response to the show cause order (EL26-72, ER27-484)",
+  "overall_summary": "Sierra Club files 93 letters from its members and supporters in New England, with a cover letter asking FERC to accept them after the comment date. The letters ask FERC to weigh six points in evaluating ISO-NE's response: advanced transmission technology evaluation, cost transparency, co-location rules, flexible service, consistent generation studies and durable interconnection reforms.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Sierra Club submits the attached letters from 93 of its members and supporters in the ISO New England region for the record in the dockets listed above.",
+      "concern": "Files 93 member letters on ISO-NE's response.",
+      "bins": [
+        "rg:isone",
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Consistent evaluation of advanced transmission technologies in planning and in serving new large loads, and their use where they are the most cost-effective option.",
+      "concern": "Evaluate advanced transmission technologies consistently.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Clear methods to identify, track, and assign the transmission costs of large loads, with enough information for states and utilities to keep those costs from shifting to other ratepayers.",
+      "concern": "Transparent methods to keep large-load costs from shifting.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "Alternatives to traditional firm service that reflect the flexibility of many large loads and avoid unnecessary grid expansion.",
+      "concern": "Offer alternatives to traditional firm service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "text": "Durable interconnection reforms rather than temporary fast-track exceptions to the Order No. 2023 process.",
+      "concern": "Prefer durable reforms to fast-track exceptions.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Evaluate advanced technologies consistently",
+      "stance": "mixed",
+      "description": "Asks FERC to weigh consistent evaluation of advanced transmission technologies in planning and in serving new large loads, and consistent methods for studying nearby generation.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Transparent large-load cost tracking",
+      "stance": "mixed",
+      "description": "Asks for clear methods to identify, track and assign large-load transmission costs so states and utilities can prevent cost shifting.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Alternatives to firm service",
+      "stance": "mixed",
+      "description": "Asks for flexible transmission service options that reflect large loads' flexibility and reduce unnecessary grid expansion.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Durable reforms for adequate generation",
+      "stance": "mixed",
+      "description": "Asks for lasting interconnection reforms and not temporary fast-track exceptions to the Order No. 2023 process.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Accept late member letters",
+      "stance": "neutral",
+      "description": "Asks FERC to accept the letters, filed after the comment date, which raise no new factual or legal issues.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "ISO-NE's response",
+      "stance": "neutral",
+      "description": "Letters ask FERC to weigh six points in evaluating ISO-NE's response without taking a position on specific provisions.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5093",
+  "proceeding": "sc-isone",
+  "docket": "EL26-72-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5093_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

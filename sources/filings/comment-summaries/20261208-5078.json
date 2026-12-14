@@ -1,0 +1,99 @@
+{
+  "accession": "20261208-5078",
+  "filer": "Individual No Affiliation",
+  "org_type": "individual",
+  "target": "SPP's Price Adaptive Load Service (ER27-578)",
+  "overall_summary": "A Red River County, Texas resident supports SPP's curtailment priority and its duty to curtail with unreserved-use penalties. The comment asks FERC to lock the priority below firm service, end the service for repeated failure to curtail, and require public reporting of each curtailment event.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support SPP's rule that Price Adaptive Load Service is curtailed before all firm service, including service to homes and farms.",
+      "concern": "Supports curtailing the service ahead of all firm customers.",
+      "bins": [
+        "pr:flex",
+        "rg:spp"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "I support the mandatory duty to curtail and the unreserved-use penalties for failing to do so.",
+      "concern": "Supports the duty to curtail and its penalties.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "I ask that repeated failure to curtail also end the service.",
+      "concern": "Wants repeated failure to curtail to end the service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "Each curtailment event should be reported publicly, including the date, duration, MW called, and MW actually curtailed.",
+      "concern": "Wants each curtailment event published.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Curtailment priority and enforcement",
+      "stance": "support",
+      "description": "Supports curtailment before firm service and the penalties for not curtailing. Asks for the priority to be fixed and for repeated failure to end the service.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Report every curtailment event",
+      "stance": "neutral",
+      "description": "Asks for public reporting of the date, duration, MW called and MW curtailed for each event.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "SPP's curtailment-based service",
+      "stance": "support",
+      "description": "Backs SPP's curtailment priority rule, with added safeguards.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5078",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-578-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5078_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "registry"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

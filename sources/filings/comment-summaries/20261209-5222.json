@@ -1,0 +1,108 @@
+{
+  "accession": "20261209-5222",
+  "filer": "Plus Power",
+  "org_type": "generator_ipp",
+  "target": "SPP's large-load tariff revisions and show cause response (ER27-559, ER27-577, ER27-578, EL26-68)",
+  "overall_summary": "Plus Power supports SPP's framework for studying high impact large loads with paired generation and for cost transparency, and asks for targeted changes so battery storage can speed integration. It asks FERC to decline SPP's request to deem the show cause order resolved.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Commenters support SPP's framework to study High Impact Large Loads (HILLs) alongside paired generation",
+      "concern": "Supports SPP's study framework.",
+      "bins": [
+        "pr:study",
+        "rg:spp"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The Commission should preserve those elements while declining SPP's request",
+      "concern": "Decline to deem the show cause order resolved.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Subjecting battery storage to a separate, unaligned charging study timeline while other resources complete HILLGA in 90 days is unduly discriminatory",
+      "concern": "Storage charging studies must fit the 90-day window.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "The Commission should require SPP to complete any required ESR-LA or charging evaluation concurrently within the same 90-day HILLGA study window before tendering a HILL generation interconnection agreement.",
+      "concern": "Complete charging studies within the same window.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Support SPP's paired-generation studies",
+      "stance": "support",
+      "description": "Supports studying high impact large loads alongside paired generation and improved cost transparency.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Align storage studies with 90 days",
+      "stance": "mixed",
+      "description": "Asks FERC to require storage charging studies in the same 90-day window as discharge studies and not leave them on a separate timeline.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Do not deem order resolved",
+      "stance": "oppose",
+      "description": "Asks FERC to preserve SPP's elements while declining its request to treat the show cause order as fully resolved.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "SPP's large-load filings",
+      "stance": "mixed",
+      "description": "Supports the framework and offers targeted modifications.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261209-5222",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-12-09",
+  "source_text": "sources/filings/text/20261209-5222_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

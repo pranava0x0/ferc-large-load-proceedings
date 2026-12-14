@@ -1,0 +1,855 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA  
+BEFORE THE  
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+North American Electric Reliability Corporation 
+) 
+) 
+Docket No. RR27-1-000 
+ 
+ 
+MOTION FOR LEAVE TO ANSWER AND ANSWER OF THE  
+NORTH AMERICAN ELECTRIC RELIABILITY CORPORATION  
+ 
+ 
+ 
+ 
+Marisa Hecht 
+Senior Counsel 
+North American Electric Reliability 
+Corporation 
+1401 H Street NW, Suite 410 
+Washington, D.C. 20005 
+202-400-3000 
+marisa.hecht@nerc.net 
+ 
+Counsel for the North American Electric 
+Reliability Corporation 
+ 
+ 
+ 
+ 
+December 4, 2026
+--- PAGE 2 ---
+TABLE OF CONTENTS 
+i 
+ 
+I. 
+NOTICES AND COMMUNICATIONS ................................................................................ 2 
+II. 
+ISSUES RAISED IN COMMENTS ....................................................................................... 3 
+III. ANSWER ................................................................................................................................ 3 
+A. 
+The proposed registry criteria are within the jurisdictional boundaries of the Federal 
+Power Act.................................................................................................................................... 4 
+B. 
+NERC’s Commission-approved registration framework provides the necessary regulatory 
+certainty, consistency, and due process. ................................................................................... 10 
+C. 
+NERC provided appropriate justification in the NERC Registry Criteria Petition. ......... 15 
+D. 
+The proposed Computational Load Owner and Computational Load Operator criteria are 
+clear. .......................................................................................................................................... 17 
+E. 
+The Commission should not direct additional revisions. .................................................. 20 
+IV. CONCLUSION ..................................................................................................................... 20
+--- PAGE 3 ---
+1 
+ 
+UNITED STATES OF AMERICA  
+BEFORE THE  
+FEDERAL ENERGY REGULATORY COMMISSION 
+North American Electric Reliability Corporation 
+) 
+) 
+Docket No. RR27-1-000 
+ 
+ 
+MOTION FOR LEAVE TO ANSWER AND ANSWER OF THE  
+NORTH AMERICAN ELECTRIC RELIABILITY CORPORATION  
+ 
+Pursuant to Rules 212 and 213 of the Federal Energy Regulatory Commission (the 
+“Commission” or “FERC”) Rules of Practice and Procedure, 1 the North American Electric 
+Reliability Corporation (“NERC”)2 hereby moves for leave to answer the comments filed in the 
+above-mentioned docket by EdgeConneX, Inc. (“ECX”), 3  Electricity Customer Alliance 
+(“ECA”),4 QTS Data Centers (“QTS”),5 and the Data Center Coalition (“DCC”).6 NERC provides 
+additional information on the record to assist Commission decision-making regarding the proposed 
+registry criteria addressing computational loads.7 NERC respectfully requests that the Commission 
+waive Rule 213(a)(2) and grant NERC leave to submit this answer.8  
+ 
+1  
+18 C.F.R. §§ 385.212 and 385.213 (2026). 
+2  
+The Commission certified NERC as the electric reliability organization (“ERO”) in accordance with 
+Section 215 of the FPA. N. Am. Elec. Reliability Corp., 116 FERC ¶ 61,062 (2006) [hereinafter ERO Certification 
+Order]. 
+3  
+Motion to Intervene of EdgeConnex, Inc.; Comments of EdgeConneX, Inc, Docket No. RR27-1-000 (Nov. 
+20, 2026) [hereinafter ECX Comments]. 
+4  
+Comments and Request for Additional Proceedings of Electricity Customer Alliance, Docket No. RR27-1-
+000 (Nov. 20, 2026) [hereinafter ECA Comments]. 
+5  
+Motion to Intervene and Comments of QTS Data Centers, Docket No. RR27-1-000 (Nov. 20, 2026) 
+[hereinafter QTS Comments]. 
+6  
+Motion to Intervene and Comments of the Data Center Coalition, Docket No. RR27-1-000 (Nov. 20, 2026) 
+[hereinafter DCC Comments]. 
+7  
+Petition of the North American Electric Reliability Corporation for Approval of Revisions to the NERC 
+Rules of Procedure Regarding Computational Load and Request for Expedited Action, Docket No. RR27-1-000 
+(Oct. 21, 2026) [hereinafter NERC Registry Criteria Petition] 
+8  
+18 C.F.R. § 385.213(a)(2). See, e.g., Order Approving Revisions to N. Am. Elec. Reliability Corp. Rules of 
+Procedure and Requiring Compliance Filing, 187 FERC ¶ 61,196 at P 19 (2024) (answer was accepted as it 
+“provided information that assisted [the Commission in its] decision-making process” in approving revisions to the 
+NERC Rules of Procedure registry criteria) [hereinafter IBR Registration Order]; Order on Electric Reliability
+--- PAGE 4 ---
+2 
+ 
+NERC appreciates the extensive engagement and input, including from ECX, ECA, QTS, 
+and DCC, 9 during its Rules of Procedure revisions process. In addition, NERC appreciates the 
+supportive comments filed in response to its NERC Registry Criteria Petition. The NERC Registry 
+Criteria Petition provides an accurate and complete record for the Commission’s decision-making, 
+including an appropriate basis for the Commission to approve the revisions as just, reasonable, not 
+unduly discriminatory, and in the public interest. Moreover, Attachments 4-A and 4-B to the 
+NERC Registry Criteria Petition include consideration of comments in which NERC addresses the 
+issues raised in comments from ECX, ECA, QTS, and DCC. Nevertheless, NERC provides herein 
+additional precedent and explanation to assist the Commission in its decision-making.10 
+I. 
+NOTICES AND COMMUNICATIONS 
+Notices and communications with respect to this filing may be addressed to the following:11 
+Soo Jin Kim* 
+Vice President, Registration and Standards 
+Marisa Hecht* 
+Senior Counsel 
+North American Electric Reliability 
+Corporation 
+1401 H Street NW 
+Suite 410 
+Washington, D.C. 20005 
+202-400-3000 
+soo.jin.kim@nerc.net 
+marisa.hecht@nerc.net 
+ 
+ 
+ 
+Organization Risk-based Registration Initiative and Requiring Compliance Filing, 150 FERC ¶ 61,213 at P 15 
+(2015) (waiving Rule 213(a)(2) to accept NERC’s answer because it assisted in decision-making process) 
+[hereinafter Risk-Based Registration Order]. 
+9  
+ECX, ECA, QTS, and DCC submitted comments to NERC during the public postings of the registry 
+criteria. Their comments and NERC’s consideration of comments are in Attachments 4-A and 4-B to the NERC 
+Registry Criteria Petition. 
+10  
+NERC will not address comments on the proposed Reliability Standards pending in Docket No. RD27-3-
+000, but NERC will reference the pending Reliability Standards requirements to the extent they impact the 
+justification of the proposed registry criteria. 
+11  
+Persons to be included on the Commission’s service list are identified by an asterisk.
+--- PAGE 5 ---
+3 
+ 
+II. 
+ISSUES RAISED IN COMMENTS 
+FERC noticed the filing of the NERC Registry Criteria Petition for public comment until 
+November 20, 2026.12 The filing received comments from 10 entities, and 12 entities moved to 
+intervene without comments. In this answer, NERC responds to the following issues raised by four 
+commenters because they request a) rejection of the criteria or expedited review; b) remand; or c) 
+a directive for further revisions or analysis: 
+1) Commenters state that NERC’s proposed registry criteria may exceed jurisdictional 
+bounds of section 215 of the Federal Power Act.13 
+2) Commenters suggest the proposed registry criteria do not provide regulatory certainty 
+or notice.14 
+3) Commenters assert that NERC did not provide sufficient justification or request 
+additional analysis.15 
+4) Commenters claim that the proposed registry criteria are not clear.16 
+5) Commenter requests the Commission direct further revisions or issue interpretations.17 
+III. 
+ANSWER 
+NERC responds to issues raised in comments with the following statements: 1) the 
+proposed criteria are within the jurisdictional boundaries of the Federal Power Act section 215; 2) 
+the NERC registration framework provides the necessary regulatory certainty, consistency, and 
+due process; 3) NERC provided the appropriate justification for Commission decision-making; 4) 
+ 
+12  
+Combined Notice of Filing #1, Docket No. RR27-1-000 (Oct. 22, 2026). 
+13  
+DCC Comments at 6-15; ECA Comments at 12-14. 
+14  
+ECX Comments at 3-6, DCC Comments at 15-19, 25-26; QTS Comments at 5-12. 
+15  
+ECX Comments at 6-9; ECA Comments at 5-11. 
+16  
+DCC Comments at 15-23; ECX Comments at 3-6; QTS Comments at 5-12. 
+17  
+QTS Comments at 4-22.
+--- PAGE 6 ---
+4 
+ 
+the proposed registry criteria are clear; and 5) the Commission should not direct additional 
+revisions. NERC discusses each statement in detail in this section. 
+A. The proposed registry criteria are within the jurisdictional boundaries of the 
+Federal Power Act. 
+As noted in the NERC Registry Criteria Petition, FERC precedent and legislative history 
+of the Federal Power Act indicate that “users” of the Bulk Power System should be defined broadly 
+to encompass all those who “use” the Bulk Power System. DCC and ECA misconstrue the Federal 
+Power Act and Commission precedent18 to erroneously limit the meaning of “user” of the Bulk 
+Power System. They contend “user” of the Bulk Power System excludes end users and requires a 
+“direct” connection to the Bulk Power System.19 Neither the Federal Power Act nor Commission 
+precedent support such a narrow interpretation.  
+The plain language of section 215 of the Federal Power Act20 does not exclude all “end 
+users” from “user[s] of the Bulk Power System” and does not limit such users to only those with 
+a direct connection to Bulk Power System facilities. Congress enacted section 215 of the Federal 
+Power Act to provide the Commission and the ERO the authority to prevent cascading blackouts 
+through mandatory Reliability Standards applicable to all users, owners, and operators of the Bulk 
+Power System.21 As provided in the NERC Registry Criteria Petition, section 215(b)(1) of the 
+ 
+18  
+Both DCC and ECA rely upon the Commission precedent and legislative history NERC provided in its 
+NERC Registry Criteria Petition. See 148 Cong. S1874 (daily ed. Mar. 14, 2002) (statements of Sen. Thomas and 
+Sen. Bingaman); Mandatory Reliability Standards for the Bulk-Power System, Order No. 693, 118 FERC ¶ 61,218 
+at P 116, (2007) [hereinafter Order No. 693], order on reh’g, Order No. 693-A, 120 FERC 61,053 (2007); Rules 
+Concerning Certification of the Electric Reliability Organization; and Procedures for the Establishment, Approval, 
+and Enforcement of Electric Reliability Standards, Order No. 672, 114 FERC 61,104 at PP 98-99 (2006) 
+[hereinafter Order No. 672], order on reh’g, Order No. 672-A, 114 FERC 61,328 (2006). 
+19  
+DCC Comments at 6-15; ECA Comments at 12-14. 
+20  
+16 U.S. Code § 824o. 
+21  
+The Commission stated “Further, the legislative history makes clear that, among other things, the reliability 
+provision was added to the [Federal Power Act] to prevent cascading blackouts. The debate during consideration of 
+the Conference Report on the proposed bill states that mandatory, enforceable reliability rules began in response to 
+the 1996 blackouts in the Pacific Northwest and gained more urgency with the Northeast blackout of 2003. 
+Exclusion of federal entities from the reliability provision would run counter to this legislative purpose as it would
+--- PAGE 7 ---
+5 
+ 
+Federal Power Act states that all users, owners, and operators of the Bulk Power System in the 
+United States will be subject to Commission-approved Reliability Standards.22 The Federal Power 
+Act grants the Commission, via the ERO, authority to regulate “users, owners and operators of the 
+[Bulk Power System].”23 The only limitation to that authority is that NERC cannot: (1) develop 
+and enforce Reliability Standards for reliable operation of facilities used in the local distribution 
+of electric energy, or (2) order the construction of additional generation or transmission capacity 
+or set and enforce compliance with standards for adequacy or safety of electric facilities or 
+services.24 To support these activities, section 215(c)(2)(B) allocates funding of the ERO equitably 
+among a subset of users, namely, “end users.”25 
+If Congress intended to limit the Commission’s and the ERO’s authority to only regulate a 
+subset of Bulk Power System users, owners, and operators, it would have done so. Congress did 
+not do so. Instead, Congress provided the Commission and the ERO the authority to impose 
+reliability requirements on users of the Bulk Power System as necessary to maintain reliability. As 
+discussed in the Commission’s Computational Loads Order26 and the NERC Registry Criteria 
+Petition, the Commission and the ERO must exercise their authority to address the reliability risks 
+posed by Computational Load Sites to support their reliable integration with the Bulk Power 
+ 
+create significant gaps in an otherwise comprehensive program to apply mandatory Reliability Standards to better 
+assure the reliability of the Bulk-Power System…. Thus, it stands to reason that Congress intended that all users, 
+owners, and operators of the Bulk-Power System, including federal entities, be required to comply with the 
+Reliability Standards.” See N. Amer. Elec. Reliability Corp., Order Addressing Applicability of Section 215 of the 
+Federal Power Act to Federal Entities, 129 FERC ¶ 61,033 at P 37 (2009). 
+22  
+16 U.S.C. § 824o(b)(1). 
+23  
+Id. 
+24  
+16 U.S.C. § 824o(i)(1) and (2). 
+25  
+16 U.S.C. § 824o(c)(2)(B). 
+26  
+Order Directing the North American Electric Reliability Corporation to file Reliability Standard(s) 
+Pertaining to Computational Load Integration, 196 FERC ¶ 61,031 (2026) [hereinafter Computational Loads 
+Order].
+--- PAGE 8 ---
+6 
+ 
+System. Such regulation begins with registering the owners and operators of those sites as “users” 
+of the Bulk Power System subject to reliability requirements. 
+DCC attempts to justify its interpretation through statutory construction analysis,27 but such 
+word-by-word review is unnecessary when the statute’s plain meaning is clear. Congress said “all 
+users.” While DCC asserts that the term “end users” is statutory context that narrows the scope of 
+“users,” DCC’s inference that “users” are completely distinct from “end users” has no bearing on 
+reliability jurisdiction. DCC incorrectly claims that Congress’s use of both terms in section 215 of 
+the Federal Power Act means two, entirely discrete groups without any overlap. 28 Congress 
+allocating funding to “end users” does not mean all end users are excluded from users of the Bulk 
+Power System, particularly where the Congressional record indicates that Congress intended to 
+include within FERC’s and the ERO’s jurisdiction “all users of the transmission grid. There are no 
+loopholes. No one will be exempt.”29 An “end user” is simply one category of “user” subject to 
+FERC’s and the ERO’s jurisdiction and to which the funding of the ERO’s activities are allocated 
+under section 215. 
+Furthermore, Commission precedent supports a broad reading of “user of the Bulk Power 
+System.” DCC and ECA attempt to imply the Commission defined “user of the Bulk Power 
+System” as one whose facilities are “directly connected” to the Bulk Power System. However, 
+DCC and ECA misconstrue the Commission’s mention of “directly connected” or “directly 
+connected to the Bulk Power System” to indicate the Commission was defining the limits of its 
+ 
+27  
+DCC asserts “user” should be given the meaning of “use” as defined in the context of a federal health care 
+fraud statute, citing a U.S. Supreme Court case. However, DCC omitted a relevant corollary in the Supreme Court 
+precedent that “‘use’ … draws meaning from its context.” Dubin v. United States, 599 U.S. 110, 118 (2003) (citing 
+Bailey v. United States, 516 U. S. 137, 143 (1995)). 
+28  
+The Commission agreed that users, owners, or operators of the Bulk Power System can also be end users, 
+stating “[t]he … phrase [user, owner, or operator of the Bulk Power System] refers to an entity that must comply 
+with the Reliability Standards, and perhaps also pay directly for the cost of the ERO.” Order No. 672 at P 101. 
+29  
+148 Cong. S1874 (daily ed. Mar. 14, 2002) (statement of Sen. Thomas).
+--- PAGE 9 ---
+7 
+ 
+jurisdiction based on a direct connection.30 Rather, the Commission declined to define user of the 
+Bulk Power System and provided “general” examples where a customer may or may not be a user 
+of the Bulk Power System. In declining a definition, the Commission stated, “we recognize that 
+‘user of the Bulk-Power System’ is a critical jurisdictional term. However, at this time, we do not 
+think it is appropriate to try and develop a specific definition.”31 Accordingly, deciding against a 
+specific definition and referring to “general” examples32 do not insinuate “user of the Bulk Power 
+System” should be defined by “direct connection.” In fact, in that same order, the Commission 
+rejected NERC’s proposed term that “exclude[d] an end-use customer who receives electric energy 
+indirectly from the Bulk-Power System.”33 Therefore, Commission precedent preserved FERC’s 
+ability to regulate users with an “indirect” connection to the Bulk Power System and did not 
+explicitly require a “direct” connection to be defined as a user of the Bulk Power System. 
+In contrast, NERC relied on this precedent not to specifically define user of the Bulk Power 
+System but to demonstrate FERC contemplated a user could include a large customer. Moreover, 
+the Commission concluded that “the precise scope of the term ‘[u]ser of the Bulk-Power System,’ 
+and thus the extent of persons subject to the Reliability Standards, would be best considered in the 
+context of our review of those [Reliability] Standards, taking into account the views of the ERO 
+and others.”34 Should the Commission determine it needs to define the “precise scope” of a user 
+ 
+30  
+Order No. 672 at PP 98-99. 
+31  
+Id. at P 99. 
+32  
+The Commission interpreted NERC’s use of “generally” to permit flexibility in its registry criteria as 
+follows: “The use of the term ‘generally’ allows the ERO and Regional Entities flexibility to register a generator 
+meeting those descriptions if the ERO or a Regional Entity determines that the facility is needed for Bulk-Power 
+System reliability.” Mandatory Reliability Standards for the Bulk-Power System, Order No. 693-A, 120 FERC ¶ 
+61,053 at P 43 (2007). 
+33  
+Order No. 672 at P 79. 
+34  
+Id. at P 99.
+--- PAGE 10 ---
+8 
+ 
+of the Bulk Power System in order to approve the proposed registry criteria,35 the Commission 
+may consider the proposed registry criteria in conjunction with the proposed applicable Reliability 
+Standards filed in Docket No. RD27-3-000.36 
+Additional Commission precedent indicates an expansive reading of “user of the Bulk 
+Power System.” For instance, while DCC claims that the statutory exclusion of local distribution 
+from the definition of Bulk Power System means a “user” similarly should be limited, Commission 
+precedent directly contradicts that claim: 
+[T]he owner or operator of a local distribution facility can be a user of the 
+Bulk-Power System. If the owner or operator of a local distribution facility 
+is a “user” of the Bulk-Power System, it must comply with all relevant 
+Reliability Standards as a user.37 
+ 
+Similarly, the Commission remarked that NERC should register certain users, such as 
+demand side aggregators, if the loss of their load shedding capability would affect the reliability 
+or operability of the Bulk Power System.38 Thus, “user of the Bulk Power System” means “all” 
+users. 
+However, while “user of the Bulk Power System” is a broad category, actual regulation of 
+users is limited by the purpose of the statute. Accordingly, even as NERC recognizes the 
+ 
+35  
+Notably, American Public Power Association, Large Public Power Council, and Transmission Access 
+Policy Study Group requested the Commission not make a broader determination about the scope of the Bulk- 
+Power System and the identification of other users that may be subject to registration that are not part of the 
+proposed registry criteria. In contrast, Electricity Consumers Resource Council urged the Commission to thoroughly 
+examine jurisdictional limits to ensure that it does not establish an unintended precedent. See Motion to Intervene 
+and Comments of American Public Power Association, Large Public Power Council, and Transmission Access 
+Policy Study Group, Docket No. RR27-1-000 at 4 (Nov. 20, 2026); Motion to Intervene and Comments of Electricity 
+Consumers Resource Council, Docket No. RR27-1-000 at 5-6 (Nov. 20, 2026). 
+36  
+Petition of the North American Electric Reliability Corporation for Approval of Reliability Standards to 
+Support the Integration of Computational Load and Request for Expedited Action, Docket No. RD27-3-000 (Nov. 
+16, 2026). 
+37  
+Order No. 672 at P 100. In a footnote, the Commission also states “Similarly, an owner or operator of a 
+generating facility may be a user of the Bulk-Power System without that facility necessarily being a part of the Bulk-
+Power System.” Order No. 672 at P 100 n.18. 
+38  
+Mandatory Reliability Standards for Critical Infrastructure Protection, Order No. 706, 122 FERC ¶ 61,040 
+at P 51 (2008).
+--- PAGE 11 ---
+9 
+ 
+Commission’s broad authority in regulating users of the Bulk Power System, NERC’s approach 
+to identifying users, owners, and operators who must register focuses on a subset with a material 
+impact to the Bulk Power System, consistent with the reliability purpose of section 215.39 As stated 
+in the NERC Registry Criteria Petition, the proposed registry criteria balance the need to include 
+a large amount of computational load while also helping to ensure smaller, less impactful entities 
+are excluded. Notably, NERC does not draw a jurisdictional line with its proposed registry criteria 
+but instead proposes limiting thresholds to support reliability that are well within the 
+Commission’s jurisdiction. 
+As stated above, the NERC Registry Criteria Petition appropriately describes the 
+Commission’s authority in registering Computational Load Owners and Computational Load 
+Operators as users of the Bulk Power System, and DCC and ECA misconstrue the precedent NERC 
+cited. While Congress provided broad authority to regulate all users of the Bulk Power System, 
+such authority is limited by the purpose of section 215. The NERC Registry Criteria Petition makes 
+clear that the electrical behavior of computational loads causes direct impacts on the stability40 of 
+the Bulk Power System that, at scale, can lead to the very events Congress enacted section 215 to 
+prevent. 
+ 
+39  
+NERC Rules of Procedure Appendix 5B states, “The potential costs and effort of registering every 
+organization potentially within the scope of “owner, operator, and user of the BPS,” while ignoring their impact 
+upon reliability, would be disproportionate to the improvement in reliability that would reasonably be anticipated 
+from doing so.” Available at https://www.nerc.com/globalassets/who-we-are/rules-of-procedure/appendix-5b.pdf 
+40  
+In addition to the incidents discussed in the NERC Registry Criteria Petition, there are several incidents 
+from customer-initiated load reduction listed in the NERC Large Load Working Group white paper “Large Load 
+Disturbance Performance, Impact Analysis and Ride-Through Recommendations”, which is pending approval from 
+the NERC Reliability and Security Technical Committee, https://www.nerc.com/globalassets/who-we-are/standing-
+committees/rstc/2026/12-08/09_large-load-disturbance-performance--clean.pdf. Once approved, the white paper will 
+be listed in the “RSTC Task Forces and Working Groups White Papers” section on NERC’s White Papers web page, 
+https://www.nerc.com/our-work/white-papers.
+--- PAGE 12 ---
+10 
+ 
+B. NERC’s Commission-approved registration framework provides the 
+necessary regulatory certainty, consistency, and due process. 
+DCC, ECX, and QTS assert that NERC’s proposal lacks regulatory certainty and clarity. 
+As described below, however, NERC’s registration framework provides the regulatory certainty 
+and due process within which NERC and the Regional Entities will apply the proposed 
+Computational Load Owner and Computational Load Operator registry criteria. This framework 
+includes appropriate safeguards to produce consistent results; neither NERC staff nor Regional 
+Entity staff have a “blank check” to make “ad hoc” decisions. To the contrary, NERC’s oversight, 
+registration process, and appeals processes help ensure a Regional Entity can exercise reasonable 
+judgment with consistent support from NERC and other Regional Entities. As such, entities have 
+certainty and predictability once placed on the NERC Compliance Registry. 
+The Commission has long found NERC’s registration framework provides the necessary 
+regulatory certainty for users, owners, and operators of the Bulk Power System.41 In addition to its 
+initial approval of NERC’s registration process, the Commission has also approved NERC’s 
+approach through revisions to incorporate risk-based concepts42 and revisions expanding the 
+framework outside the Bulk Electric System.43  
+The proposed revisions in the NERC Registry Criteria Petition operate within this 
+Commission-approved framework and should be considered in that context. As described in 
+ 
+41  
+ERO Certification Order.  
+42  
+Risk-Based Registration Order. 
+43  
+IBR Registration Order. NERC added non-BES inverter-based generating resources to its functional entity 
+types of Generator Owner or Generator Operator. These non-BES inverter based generating resources either have or 
+contribute to an aggregate nameplate capacity of greater than or equal to 20 MVA, connected through a system 
+designed primarily for delivering such capacity to a common point of connection at a voltage greater than or equal to 
+60 kV (Category 2 Generator Owner or Generator Operator). “Therefore, the Commission confirms … that the 
+Bulk-Power System reaches farther than those facilities that are included in NERC’s definition of the bulk electric 
+system.” Order No. 693 at P 76.
+--- PAGE 13 ---
+11 
+ 
+NERC’s consideration of comments44 and below, the proposed framework provides the regulatory 
+certainty regarding who is responsible for compliance with applicable Reliability Standards.  
+In first proposing its registration framework to the Commission to support certification of 
+NERC as the ERO, NERC, as summarized by the Commission, stated that: 
+[T]his compliance registry process provides an appropriate level of 
+specificity in identifying users, owners and operators of the Bulk-Power 
+System and ensures that an entity which is subject to a Reliability Standard 
+will know its status in advance and have an opportunity to challenge that 
+determination.45 
+ 
+In response, the Commission approved NERC’s proposed framework, stating:  
+NERC's functional approach provides a reasonable means to ensure that 
+the proper entities are registered and that each knows which Commission-
+approved Reliability Standard(s) are applicable to it. The proposed notice 
+and appeals provisions allow for adequate due process. Accordingly, we 
+accept NERC's proposed registration process ….46 
+ 
+In Order No. 693 approving the initial suite of Reliability Standards, the Commission remarked 
+upon the registration process providing regulatory certainty: 
+The Commission believes that, at the outset of this new program, it is 
+important to have as much certainty and stability as possible regarding 
+which users, owners and operators of the Bulk-Power System must comply 
+with mandatory and enforceable Reliability Standards. NERC, as the ERO, 
+has developed an approach to accomplish this through its compliance 
+registry process.47 
+ 
+The Commission also stated: 
+ 
+The Commission’s determination above to rely on the ERO’s compliance 
+registry process to identify users, owners and operators of the Bulk-Power 
+System that must comply with new mandatory and enforceable Reliability 
+Standards should resolve the concerns … regarding the need to identify and 
+ 
+44  
+NERC Registry Criteria Petition Attachments 4-A and 4-B. 
+45  
+ERO Certification Order at P 675. 
+46  
+Id. at P 689. 
+47  
+Order No. 693 at P 92.
+--- PAGE 14 ---
+12 
+ 
+provide timely notice to those users of the Bulk-Power System that are 
+expected to comply with specific Reliability Standards.48 
+ 
+The registration framework NERC uses today carries forward many of the hallmarks of the 
+initial proposal, most notably that entities have regulatory certainty when listed on the NERC 
+Compliance Registry.49 In particular, NERC Rules of Procedure Section 501.1.3.1 states that 
+“NERC shall notify each organization that it is on the [NERC Compliance Registry]. The 
+Registered Entity is responsible for compliance with all the Reliability Standards applicable to the 
+functions for which it is registered from the time it receives the Registration notification from 
+NERC.”50 Accordingly, entities are not responsible for compliance prior to going through the 
+registration process to determine whether they should be added to the NERC Compliance Registry. 
+Through this process, NERC provides notice that entities meet the criteria or are material to the 
+Bulk Power System and will be responsible for compliance with applicable Reliability Standards.  
+For the proposed Computational Load Owner and Computational Load Operator functions, 
+candidates will not be expected to apply the criteria without guidance from NERC and the Regional 
+Entities and without having gone through the registration process. Through this process, entities 
+will have regulatory certainty based on the registration determination and their listing on the NERC 
+Compliance Registry as Computational Load Owners and Computational Load Operators. 
+When applying the specific Computational Load Owner and Computational Load Operator 
+criteria within this framework, NERC has procedures and processes in place to help ensure the 
+criteria is applied consistently and fairly on a case-by-case basis. In Appendix 5B to the NERC 
+ 
+48  
+Id. at P 115. 
+49  
+The NERC Compliance Registry is available on NERC’s website at 
+https://www.nerc.com/programs/registration/compliance-registry-files. 
+50  
+NERC Rules of Procedure, Section 501.1.3.1 (effective Nov. 28, 2023), 
+https://www.nerc.com/globalassets/who-we-are/rules-of-procedure/NERC-ROP-and-Appendices.pdf.
+--- PAGE 15 ---
+13 
+ 
+Rules of Procedure, NERC and the Regional Entities identified two principles that are key to the 
+entity selection process: 
+1. 
+There needs to be consistency between Regions and across the continent with 
+respect to which entities are registered; and 
+2. 
+Any entity reasonably deemed material to the reliability of the [Bulk Power 
+System] will be registered, irrespective of other considerations.51 
+ 
+In alignment with these guiding principles, NERC has established processes that promote 
+consistency but also allow for the judgment necessary to assess materiality on a case-by-case basis. 
+ 
+NERC’s oversight of the Regional Entities establishes consistent application of registration 
+processes and criteria. NERC’s oversight approach includes proactive coordination across all 
+Regional Entities as well as targeted, annual review of each Regional Entity to identify possible 
+inconsistent practices. As part of its proactive collaboration, NERC and the Regional Entities meet 
+at least monthly to ensure alignment in practices and application of registry criteria. NERC and the 
+Regional Entities work together to develop ERO Enterprise Registration Reference52 documents or 
+other guidance documents to prescribe desired consistent practices across Regional Entities.  
+Currently, NERC and the Regional Entities are developing an ERO Enterprise Registration 
+Reference document for application of the proposed Computational Load Owner and 
+Computational Load Operator registry criteria. Pending Commission approval of the registry 
+criteria as proposed, NERC and the Regional Entities plan to publicly post the document prior to 
+initiating registration of Computational Load Owners and Computational Load Operators for 
+transparency. 
+ 
+51  
+NERC Rules of Procedure, Appendix 5B at p. 2 (effective June 27, 2024), 
+https://www.nerc.com/globalassets/who-we-are/rules-of-procedure/appendix-5b.pdf. 
+52  
+ERO Enterprise Registration Reference documents support consistency in applying the NERC Registry 
+Criteria and are available on NERC’s website at https://www.nerc.com/programs/registration/registration-
+documentation.
+--- PAGE 16 ---
+14 
+ 
+While NERC and the Regional Entities promote consistency, facts and circumstances may 
+lead to seemingly different determinations. To help address any perceived inconsistency, NERC 
+and the Regional Entities implemented safeguards. First, NERC approves all entities listed on the 
+NERC Compliance Registry.53 Second, the ERO Enterprise established a Program Alignment 
+Process to identify, prioritize, and resolve alignment issues across the ERO Enterprise.54 Under this 
+process, entities can submit, anonymously if desired, consistency issues to a third-party application 
+for NERC to consider if remediation is necessary. Third, the NERC Rules of Procedure provide 
+opportunities for entities to challenge a Regional Entity determination, such as registration as a 
+Computational Load Owner or Computational Load Operator. Entities may submit a request for a 
+NERC-led Registration Review Panel, which establishes a panel of NERC and Regional Entity staff 
+(except the Regional Entity whose staff made the determination at issue) to review the matter.55 
+Should an entity still disagree with the determination, the NERC Rules of Procedure allow further 
+appeal to the NERC Board of Trustees Regulatory Oversight Committee56 for consideration. Of 
+course, entities may still appeal registration determinations to the Commission, but both the panel 
+and Board appeal process allow time for the Regional Entity and the entity to work toward a 
+resolution. Accordingly, NERC’s processes provide ample due process for those entities who do 
+not believe the criteria was applied appropriately or consistently to their circumstances. 
+ 
+53  
+“Once the Regional Entity makes a registration decision, the registration recommendation is forwarded to 
+NERC for final review and approval.” NERC, ERO Enterprise Registration Procedure at 2 (June 11, 2026), 
+https://www.nerc.com/globalassets/programs/registration/registration-documentation/ero-enterprise-registration-
+procedure.pdf.  
+54  
+ERO Enterprise Program Alignment Process, https://www.nerc.com/programs/compliance/ero-enterprise-
+program-alignment-process (last visited Nov. 23, 2026). 
+55  
+NERC Rules of Procedure, Appendix 5A Section III.D (effective June 27, 2024), 
+https://www.nerc.com/globalassets/who-we-are/rules-of-procedure/appendix-5a.pdf. 
+56  
+The NERC Rules of Procedure state the appellate committee is the Board of Trustees Compliance 
+Committee, which Appendix 2 defines as ““Board of Trustees Compliance Committee,” “BOTCC” or “Compliance 
+Committee” means the Compliance Committee of the NERC Board of Trustees, or its successor.” The Regulatory 
+Oversight Committee is the successor of the disbanded BOTCC.
+--- PAGE 17 ---
+15 
+ 
+C. NERC provided appropriate justification in the NERC Registry Criteria 
+Petition. 
+The NERC Registry Criteria Petition provides appropriate justification for the proposed 
+criteria. Specifically, NERC provided the engineering and technical analysis demonstrating the 
+need to register entities that can cover identified reliability gaps.57  
+The proposed revisions are consistent with Commission precedent ECX relied upon to 
+support its comment that NERC did not provide adequate justification for its decision.58 ECX cited 
+the Commission’s decision to initially reject NERC’s proposal to eliminate the Load Serving 
+Entity function from its functional entity types.59 In that proceeding, the Commission requested 
+additional analysis from NERC on whether the requirements that applied to Load Serving Entities 
+would be covered by a responsible entity or if there would be a reliability gap.60 Specifically, the 
+Commission requested an adjusted estimate on the number of Load Serving Entities that would be 
+deregistered as well as additional information on how reliability tasks will be accomplished.61 The 
+Commission’s determination in that circumstance depended on whether there was a reliability gap 
+without a registered entity responsible for certain reliability tasks.  
+In contrast, all proposed requirements addressing computational load assign responsibility 
+to either an existing registered entity or a proposed functional entity type. NERC’s justification of 
+its proposal appropriately focused on identified reliability gaps and the need to register proposed 
+Computational Load Owners and Computational Load Operators to address those risks. 
+ 
+57  
+NERC Registry Criteria Petition, Attachment 1. 
+58  
+ECX Comments at 6-7. 
+59  
+Id. at 7. See Risk-Based Registration Order at P 37. 
+60  
+Risk-Based Registration Order at PP 37-38. 
+61  
+Id. at P 41.
+--- PAGE 18 ---
+16 
+ 
+ECX’s comment that NERC lacks justification for its decision not to explicitly identify 
+tenants or co-tenants 62 is also unfounded. The NERC Registry Criteria Petition provided 
+appropriate justification for NERC’s decision to use the owner and operator framework. As further 
+detailed in the NERC Registry Criteria Petition, application of this framework is not ambiguous 
+when applied to tenants. NERC’s consideration of comments provides NERC’s reasoning for how 
+the proposed framework addresses a multitude of organizational structures, including tenants.63 In 
+addition, commenters supported the owner and operator framework as appropriate for various 
+business arrangements.64  
+As described in the NERC Registry Criteria Petition, NERC considered more explicitly 
+referencing tenants or co-tenants in its initial posting proposing a “Computational Load Entity” as 
+“the end-user or the entity that hosts end-users that receives electric power for Computational 
+Load.”65 In its technical reasoning document supporting that proposal, NERC noted that including 
+the phrase “or the entities that host end-users” intended to clarify the registration candidate in those 
+scenarios where a data center, for instance, hosts tenants.66 However, commenters proposed that 
+the owner and operator structure was more appropriate for computational load, including 
+colocation and multi-tenant arrangements.67 NERC appropriately considered an alternative more 
+explicitly referencing tenants but comments recommended the owner and operator division better 
+ 
+62  
+ECX Comments at 6-7. 
+63  
+NERC Registry Criteria Petition Attachments 4-A and 4-B. 
+64  
+Id. 
+65  
+NERC Registry Criteria Petition Attachment 4-A provides a summary of the initial proposed criteria in the 
+Consideration of Comments. 
+66  
+NERC provided technical reasoning in support of its April posting at 
+https://www.nerc.com/globalassets/who-we-are/rules-of-procedure/proposed/cle-technical-reasoning-april-2026-
+posting.pdf. 
+67  
+NERC Registry Criteria Petition Attachment 4-B (see comments, among others, from Data Center 
+Coalition, Trades Association, Microsoft, and Arevon, who notes that “The use of ‘end-user’ could introduce lessee 
+or tenant entities as separately registrable parties, creating a three-tier registration structure (owner, operator, tenant) 
+that is unprecedented in NERC’s framework and operationally unworkable without further guidance.”).
+--- PAGE 19 ---
+17 
+ 
+reflected the structure of Computational Load Sites, with tenants potentially being operators. 
+NERC using discretion between two alternatives is consistent with Commission precedent.68 
+D. The proposed Computational Load Owner and Computational Load 
+Operator criteria are clear. 
+ 
+As described in the NERC Registry Criteria Petition, the proposed registry criteria for 
+Computational Load Owner and Computational Load Operator, including the definition of 
+Computational Load Site, provide clear, general criteria describing the entities who must be 
+registered within NERC’s framework. In particular, phrases such as “single location,” “primarily 
+contain IT infrastructure,” and “supplied through electrical equipment” each have an intended 
+purpose as described in the NERC Registry Criteria Petition, Section VI. 
+Moreover, the use of the owner and operator framework is not ambiguous in its 
+applicability to arrangements that have one or more tenants. In fact, NERC notes that the landlord-
+tenant relationship is not unique to computational loads; NERC encounters such arrangements 
+when applying the Transmission Owner, Transmission Operator, Generator Owner, and Generator 
+Operator registry criteria.69 In this subsection, NERC provides additional examples of ways NERC 
+could handle such arrangements. However, NERC notes that this subsection does not pre-
+determine the outcomes of the application of the proposed registry criteria to a specific entity. Such 
+determinations appropriately would be made through the registration process based on facts and 
+circumstances.  
+In the August 2026 comment period on the proposed registry criteria, commenters 
+requested additional specificity on how the owner and operator structure applies in scenarios with 
+ 
+68  
+IBR Registration Order at P 52 (finding NERC’s choice between two alternatives an appropriate exercise of 
+discretion in addressing registration of non-BES inverter-based generating resources). 
+69  
+The Transmission Owner/Generator Owner and Transmission Operator/Generator Operator functions use 
+the same verbs as the proposed Computational Load Owner and Computational Load Operator, which is “owns and 
+maintains” and “operates”, respectively.
+--- PAGE 20 ---
+18 
+ 
+multiple tenants.70 In response, NERC noted that the registration framework provides options for 
+entities with varying organizational arrangements to bilaterally agree to assign responsibility for 
+compliance with Reliability Standards.71 For example, multiple tenants operating a Computational 
+Load Site could meet the definition of Computational Load Operator; while each of these may 
+choose to register independently as Computational Load Operators, they could also agree that one 
+entity registers as a Computational Load Operator and takes responsibility for compliance on the 
+other tenants’ behalf. NERC notes that it lacks authority to require entities to modify existing 
+agreements or to enter into a new agreement to explicitly assign Reliability Standards compliance 
+responsibilities but highlights that NERC’s procedures contemplate such agreements. 
+DCC, QTS, and ECX comment that these mechanisms are still unclear or may not apply to 
+certain tenant arrangements.72 In particular, ECX notes that the Computational Load Owner 
+criteria may not apply to a tenant even if the tenant has the information required from 
+Computational Load Owners under proposed Reliability Standards. Furthermore, ECX comments 
+that the tenant may not agree to take on compliance responsibility or may consider the information 
+confidential under their lease agreement. While NERC appreciates these concerns, as described in 
+the NERC Registry Criteria Petition, its registration framework and the proposed criteria address 
+those situations.  
+Moreover, Commission precedent clarifies how the “owns and maintains” language applies 
+in a landlord-tenant arrangement where there is no explicit agreement for a tenant to assume 
+ 
+70  
+NERC Registry Criteria Petition Attachment 4-A. 
+71  
+Id. See NERC Rules of Procedure, Appendix 5B, n.6 states: “Exclusion: an entity will not be registered 
+based on these criteria if responsibilities for compliance with approved NERC Reliability Standards or associated 
+Requirements including reporting have been transferred by written agreement to another entity that has registered 
+for the appropriate function for the transferred responsibilities, including bilateral agreements and Sections 501, 507, 
+and 508 of the NERC Rules of Procedure.” 
+72  
+DCC Comments at 15-18, QTS Comments at 9-12, and ECX Comments at 7-9.
+--- PAGE 21 ---
+19 
+ 
+responsibility for compliance with Reliability Standards requirements. In an appeal of NERC’s 
+determination to register the United States Department of Energy Portsmouth/Paducah Project 
+Office (“DOE Portsmouth”) as a Transmission Owner,73 FERC clarified that absent an explicit 
+transfer of responsibility for compliance with applicable Reliability Standards requirements, the 
+owner of facilities is the appropriate entity to be registered. In that case, DOE Portsmouth claimed 
+that while it owned the transmission facilities, it did not maintain them and it was not responsible 
+to operate or direct the operation of the facilities.74 DOE Portsmouth claimed its lease agreement 
+transferred Transmission Owner compliance responsibilities to the tenant.75 The Commission 
+rejected the appeal and upheld NERC’s decision to register DOE Portsmouth as a Transmission 
+Owner because “the language [in the lease] upon which DOE Portsmouth relies is ambiguous and 
+does not clearly contemplate that DOE Portsmouth has transferred to [its tenant] responsibility for 
+compliance with future regulatory obligations such as mandatory Reliability Standards.”76  
+As stated in NERC’s consideration of comments, NERC acknowledges that new entrants 
+to NERC processes may need further assistance in determining how best to ensure their 
+Computational Load Sites have appropriately registered Computational Load Owners and 
+Computational Load Operators, particularly in the situations where tenants are involved. To that 
+end, NERC and the Regional Entities are committed to working with entities to address such 
+arrangements. Moreover, NERC requested expedited treatment from the Commission in approving 
+ 
+73  
+Both at present and at the time of the DOE Portsmouth appeal, Transmission Owner was defined in the 
+NERC Registry Criteria as “the entity that owns and maintains transmission Facilities.” NERC Rules of Procedure, 
+Appendix 5B. 
+74  
+U.S. Department of Energy, Portsmouth/Paducah Project Office, 124 FERC ¶ 61,072 (2008) (finding 
+NERC properly registered DOE Portsmouth as a Transmission Owner and Transmission Operator and remanding 
+NERC registration of DOE Portsmouth as a Load Serving Entity) [hereinafter July 2008 Order], order on 
+compliance filing, 139 FERC ¶ 61,054 (2012), order denying reh’g and clarification and compliance filing, 141 
+FERC ¶ 61,108 (2012). 
+75  
+July 2008 Order.  
+76  
+Id. at P 43.
+--- PAGE 22 ---
+20 
+ 
+the proposed registry criteria to allow more immediate engagement with entities prior to applicable 
+Reliability Standards becoming effective. 
+E. The Commission should not direct additional revisions. 
+NERC appreciates QTS supporting approval of the proposed registry criteria but disagrees 
+that the Commission should direct further revisions. First, as NERC will not in this answer address 
+each “concession” listed in QTS comments, NERC notes that its silence on any of the 
+“concessions” does not mean tacit agreement or concession. Second, NERC appreciates that QTS 
+found its consideration of comments helpful in reviewing the criteria. However, NERC does not 
+need to further revise the proposed registry criteria to incorporate language from its consideration 
+of comments because the registration framework described in subsection B of the instant filing 
+reinforces consistency in application of the proposed registry criteria, including ensuring its 
+consistency with concepts described in the consideration of comments, depending on facts and 
+circumstances.  
+While the Commission should not direct additional revisions to the registry criteria, NERC 
+will continue to monitor computational total connected Load and connection voltage with respect 
+to the aggregate risks and reserves the right to propose additional registry criteria changes in the 
+future to address any risks to the Bulk Power System.77  
+IV. 
+CONCLUSION 
+As requested in the NERC Registry Criteria Petition, NERC respectfully requests that the 
+Commission approve the proposed revisions to the NERC Rules of Procedure and provide 
+ 
+77  
+This includes reserving the right to revisit its decision to remove Load Serving Entities, although NERC at 
+this time has determined not to pursue reestablishment of Load Serving Entities in its registry criteria. (ECA 
+Comments at 11 suggested NERC revisit its decision to remove Load Serving Entities).
+--- PAGE 23 ---
+21 
+ 
+expedited treatment. NERC also respectfully requests the Commission grant the motion for leave 
+to answer as it assists the Commission in its decision-making. 
+Respectfully submitted, 
+ 
+ 
+ 
+ 
+/s/ Marisa Hecht 
+ 
+Marisa Hecht 
+Senior Counsel 
+North American Electric Reliability Corporation 
+1401 H Street NW, Suite 410 
+Washington, D.C. 20005 
+202-400-3000 
+marisa.hecht@nerc.net 
+ 
+Counsel for the North American Electric Reliability Corporation 
+ 
+Date: December 4, 2026
+--- PAGE 24 ---
+CERTIFICATE OF SERVICE 
+ 
+ 
+I hereby certify that on this 4th day of December, 2026, I have served a copy of the 
+foregoing document upon all parties listed on the official service list compiled by the Secretary 
+in the above-captioned proceeding.  
+ 
+Dated at Washington, D.C., this 4th day of December, 2026.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+/s/ Marisa Hecht 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Marisa Hecht 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Counsel for the North American Electric  
+Reliability Corporation

@@ -1,0 +1,97 @@
+{
+  "accession": "20261207-5053",
+  "filer": "Minnesota Power [ALLETE, Inc.]",
+  "org_type": "transmission_owner",
+  "target": "MISO's Large Load Cost Recovery Agreement (ER27-526)",
+  "overall_summary": "Minnesota Power moves to intervene, supports MISO's framework and asks FERC to approve the filing. It asks FERC to clarify that a transmission owner may meet the cost recovery requirement through a Commission-filed non-conforming agreement directly with the customer that gives comparable or greater protection.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Minnesota Power supports the framework's objectives and MISO's stakeholder process.",
+      "concern": "Supports the framework and process.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "the Commission should permit a Transmission Owner to satisfy the applicable cost recovery requirement through a Commission-filed non-conforming agreement",
+      "concern": "Allow a filed direct agreement to satisfy the requirement.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "upon a showing that the non-conforming agreement provides comparable or greater protection against cost shifting to other Transmission Customers.",
+      "concern": "The direct agreement must protect others equally.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "Minnesota Power respectfully requests that the Commission grant its motion to intervene, approve MISO's Omnibus Filing, and provide the requested clarification",
+      "concern": "Approve the filing with the clarification.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Allow direct customer agreements",
+      "stance": "mixed",
+      "description": "Asks FERC to let a transmission owner satisfy the cost recovery requirement with a filed non-conforming agreement showing comparable protection.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Approve MISO's filing",
+      "stance": "support",
+      "description": "Requests intervention and approval of MISO's Omnibus Filing.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "MISO's large-load framework",
+      "stance": "support",
+      "description": "Supports the framework's objectives and stakeholder process.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5053",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5053_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

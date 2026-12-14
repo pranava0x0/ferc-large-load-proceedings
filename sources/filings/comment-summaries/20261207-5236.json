@@ -1,0 +1,99 @@
+{
+  "accession": "20261207-5236",
+  "filer": "ON Energy Storage, Inc.",
+  "org_type": "other",
+  "target": "PJM's ride-through requirements for large computational loads (ER27-522)",
+  "overall_summary": "ON.energy moves to intervene and strongly supports PJM's proposal, urging FERC to accept the ride-through provisions effective January 16, 2027. It recommends clarifications on transition, material modification and transmission owner terms, an outside energization deadline, and treating a series-connected UPS as part of the load.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ON.energy strongly supports the proposal and urges the Commission to accept the ride-through provisions effective January 16, 2027, as PJM requests.",
+      "concern": "Accept PJM's ride-through provisions on schedule.",
+      "bins": [
+        "pr:flex",
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "These reliability risks are technically manageable, and managing these risks is compatible with continued load growth.",
+      "concern": "Ride-through is technically manageable.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Encourage PJM to establish an outside energization deadline for prospective facilities that receive transitional treatment.",
+      "concern": "Set an outer deadline for transitional facilities.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "Encourage PJM to recognize a series-connected, integrated uninterruptible power supply (\"UPS\") as part of the Large Computational Load and to require modeling, testing, and validation.",
+      "concern": "Treat an integrated UPS as part of the load.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Accept ride-through, recognize integrated UPS",
+      "stance": "support",
+      "description": "Supports the ride-through provisions as a sound response to a demonstrated reliability problem and asks PJM to treat an integrated UPS as part of the load with modeling and testing.",
+      "quote_ids": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Clarify transition terms",
+      "stance": "mixed",
+      "description": "Asks PJM to clarify transitional, material modification and transmission owner provisions and to set an outside energization deadline.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM's ride-through proposal",
+      "stance": "support",
+      "description": "Urges timely acceptance, with severance from the other requirements if necessary.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5236",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5236_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

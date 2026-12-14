@@ -69,7 +69,8 @@ test("the discussion page leads with positions and drops procedure-only dockets"
   const cards = html.slice(html.indexOf('id="positions"'), html.indexOf("</section>", html.indexOf('id="positions"'))).match(/<article /g) || [];
   assert.ok(cards.length >= 9, `only ${cards.length} positions on the LARS page`);
   assert.doesNotMatch(html, /<p class="meta">\s*·| · · /, "a position card has an empty label");
-  assert.throws(() => read("docs", "reading", "discussion-er27-526.html"), /ENOENT/, "an extension motion alone made a discussion page");
+  // ER27-526 had only an extension motion until Dec 2026 replies were read, so it had no page. It now has real positions.
+  assert.match(read("docs", "reading", "discussion-er27-526.html"), /<h2>Positions read for this site<\/h2>/, "a discussion page leads with positions, never an extension motion alone");
   assert.match(execFileSync(process.execPath, ["tools/build-filing-readers.mjs", "--check"], { cwd: ROOT, encoding: "utf8" }), /Readers verified/);
 });
 

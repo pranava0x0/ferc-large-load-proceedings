@@ -1,0 +1,128 @@
+{
+  "accession": "20261208-5005",
+  "filer": "Monitoring Analytics, LLC",
+  "org_type": "market_monitor",
+  "target": "The PJM Transmission Owners' large-load cost recovery and cost allocation proposal (ER27-520)",
+  "overall_summary": "The Independent Market Monitor for PJM says the filing protects transmission owner revenue and not other customers, and asks FERC to reject it. It objects to the minimum revenue commitment, to shifting interconnection costs to all customers after 15 years, to deferring wholesale customer protections, and to the lack of a showing that cost shifting is prevented.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The PJM Transmission Owners have not demonstrated that these changes are just and reasonable and the changes should be rejected as a result.",
+      "concern": "Reject the filing.",
+      "bins": [
+        "pr:cost",
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The Market Monitor supports the principle that Large Loads should make financially secured commitments before their requested transmission service results in significant transmission investment.",
+      "concern": "Supports secured commitments in principle.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "A commitment to pay for 10 years of a 50 year revenue requirement does not accomplish the stated task.",
+      "concern": "A 10-year term covers too little of the cost.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "the Commission requires a single pro forma CRA that applies to all.",
+      "concern": "Require one pro forma agreement for all owners.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "The costs were caused by generators and Large Loads and that does not change after 15 years.",
+      "concern": "Interconnection costs should not shift to all customers after 15 years.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 5
+    },
+    {
+      "id": 6,
+      "text": "The Commission should condition acceptance on the submission and approval of specific mechanisms that provide consistent, enforceable protections across the PJM region.",
+      "concern": "Wholesale customer protections cannot wait for compliance filings.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 8
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Large loads would not bear actual costs",
+      "stance": "oppose",
+      "description": "Argues the filing shifts interconnection costs to all customers after 15 years and allows differing alternative agreements, and asks for one pro forma agreement.",
+      "quote_ids": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Minimum commitment is too short",
+      "stance": "mixed",
+      "description": "Supports secured commitments but finds a 10-year, 80 to 100 percent minimum contribution inadequate against a 50-year revenue requirement.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Do not defer wholesale customer protections",
+      "stance": "oppose",
+      "description": "Asks FERC to condition acceptance on specific, enforceable protections for direct wholesale customers and not on future compliance filings.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM transmission owners' proposal",
+      "stance": "oppose",
+      "description": "Finds the filing protects owners' revenue requirements more than other PJM customers.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5005",
+  "proceeding": "pjm-tos-large-load",
+  "docket": "ER27-520-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5005_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit",
+      "retail"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

@@ -11,6 +11,84 @@
   "tokens": 692
  },
  {
+  "accession": "20261203-5061",
+  "slug": "rec-20261203-5061",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-508-000",
+  "filer": "Base Power Company",
+  "filed": "2026-12-03",
+  "title": "Motion to Intervene and Comments of Base Power Company to California Independent System Operator's 11/16/2026 Large Load Tariff Amendment",
+  "source_text": "sources/filings/text/20261203-5061_001.txt",
+  "tokens": 3157
+ },
+ {
+  "accession": "20261207-5204",
+  "slug": "rec-20261207-5204",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-499-000",
+  "filer": "Edison Electric Institute",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene and Comments of Edison Electric Institute on the Large Load Interconnection filings",
+  "source_text": "sources/filings/text/20261207-5204_001.txt",
+  "tokens": 1191
+ },
+ {
+  "accession": "20261207-5230",
+  "slug": "rec-20261207-5230",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-499-000",
+  "filer": "Edison Electric Institute",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene and Comments of Edison Electric Institute on the New York Independent System Operator, Inc.’s 11/16/2026 filings",
+  "source_text": "sources/filings/text/20261207-5230_001.txt",
+  "tokens": 1191,
+  "duplicate_of": "20261207-5204"
+ },
+ {
+  "accession": "20261207-5286",
+  "slug": "rec-20261207-5286",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-528-000",
+  "filer": "Pacific Gas and Electric Company",
+  "filed": "2026-12-07",
+  "title": "Comments of Pacific Gas and Electric Company on the large load proposals filed by LS Power Grid California, LLC, et al",
+  "source_text": "sources/filings/text/20261207-5286_001.txt",
+  "tokens": 2852
+ },
+ {
+  "accession": "20261207-5291",
+  "slug": "rec-20261207-5291",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-528-000",
+  "filer": "Southern California Edison Company",
+  "filed": "2026-12-07",
+  "title": "Comments of Southern California Edison Company in response to the filings by LS Power Grid California, LLC et al",
+  "source_text": "sources/filings/text/20261207-5291_001.txt",
+  "tokens": 1943
+ },
+ {
+  "accession": "20261210-5244",
+  "slug": "rec-20261210-5244",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filer": "Type 3 Inc.",
+  "filed": "2026-12-10",
+  "title": "Comments of Type 3 Inc. re California Independent System Operator Corporation's 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261210-5244_001.txt",
+  "tokens": 2395
+ },
+ {
+  "accession": "20261210-5267",
+  "slug": "rec-20261210-5267-2",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filer": "ModsSys, LLC",
+  "filed": "2026-12-10",
+  "title": "Comments of ModsSys, LLC regarding sustained demand reduction in large load interconnection and transmission planning re the 11/16/2026 Large Load Tariff…",
+  "source_text": "sources/filings/text/20261210-5267_002.txt",
+  "tokens": 985
+ },
+ {
   "accession": "20261125-5185",
   "slug": "rec-20261125-5185",
   "proceeding": "isone-large-load",
@@ -20,6 +98,237 @@
   "title": "Supplemental Comments of Anthony Salisbury on the revisions related to the Integration of Large Loads to the Transmission System filed by ISO New England,…",
   "source_text": "sources/filings/text/20261125-5185_001.txt",
   "tokens": 1264
+ },
+ {
+  "accession": "20261203-5018",
+  "slug": "rec-20261203-5018",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "Base Power, Inc.",
+  "filed": "2026-12-03",
+  "title": "Motion to Intervene and Comments of Base Power, Inc. on ISO New England Inc.'s 11/13/2026 Section 205 filing",
+  "source_text": "sources/filings/text/20261203-5018_001.txt",
+  "tokens": 3848
+ },
+ {
+  "accession": "20261204-5066",
+  "slug": "rec-20261204-5066",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "Maine Office of the Public Advocate",
+  "filed": "2026-12-04",
+  "title": "Partial Protest of Maine Office of the Public Advocate to ISO New England, Inc.’s 11/13/2026 filing",
+  "source_text": "sources/filings/text/20261204-5066_001.txt",
+  "tokens": 2300
+ },
+ {
+  "accession": "20261204-5184",
+  "slug": "rec-20261204-5184",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "Edison Electric Institute",
+  "filed": "2026-12-04",
+  "title": "Motion to Intervene and Comments of Edison Electric Institute in response to FERC's orders to show cause issued on 06/18/2026",
+  "source_text": "sources/filings/text/20261204-5184_001.txt",
+  "tokens": 1137
+ },
+ {
+  "accession": "20261204-5193",
+  "slug": "rec-20261204-5193",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "New England States Committee on Electricity",
+  "filed": "2026-12-04",
+  "title": "Comments of New England States Committee on Electricity in support of the 11/13/2026 filing by ISO New England, Inc., et al",
+  "source_text": "sources/filings/text/20261204-5193_001.txt",
+  "tokens": 1962
+ },
+ {
+  "accession": "20261204-5233",
+  "slug": "rec-20261204-5233",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "Massachusetts Attorney General, Connecticut Office of Consumer Counsel, Maine Office of the Public Advocate, New Hampshire Office of the Consumer Advocate and Rhode Island Division of Public Utilities and Carriers",
+  "filed": "2026-12-04",
+  "title": "Joint Partial Protest of Massachusetts Attorney General, et. al. in response to ISO New England Inc.'s et al. 11/13/2026 filing",
+  "source_text": "sources/filings/text/20261204-5233_001.txt",
+  "tokens": 9967
+ },
+ {
+  "accession": "20261204-5240",
+  "slug": "rec-20261204-5240",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "American Petroleum Institute",
+  "filed": "2026-12-04",
+  "title": "Comments of American Petroleum Institute re ISO New England Inc.'s et al. revisions related to the Integration of Large Loads to the Transmission System",
+  "source_text": "sources/filings/text/20261204-5240_001.txt",
+  "tokens": 3699
+ },
+ {
+  "accession": "20261204-5241",
+  "slug": "rec-20261204-5241",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "New England Power Pool Participants Committee",
+  "filed": "2026-12-04",
+  "title": "Supplemental Comments of the New England Power Pool Participants Committee re ISO New England, Inc.’s 11/13/2026 filing",
+  "source_text": "sources/filings/text/20261204-5241_001.txt",
+  "tokens": 3641
+ },
+ {
+  "accession": "20261204-5242",
+  "slug": "rec-20261204-5242",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "Advanced Energy United",
+  "filed": "2026-12-04",
+  "title": "Comments of Advanced Energy United in response to ISO New England, Inc.'s et al. 11/13/2026 filing",
+  "source_text": "sources/filings/text/20261204-5242_001.txt",
+  "tokens": 6409
+ },
+ {
+  "accession": "20261204-5248",
+  "slug": "rec-20261204-5248",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "Vistra Corp.",
+  "filed": "2026-12-04",
+  "title": "Protest of Vistra Corp. to ISO New England, Inc.’s 11/13/2026 filing",
+  "source_text": "sources/filings/text/20261204-5248_001.txt",
+  "tokens": 10053
+ },
+ {
+  "accession": "20261204-5255",
+  "slug": "rec-20261204-5255",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "Data Center Coalition",
+  "filed": "2026-12-04",
+  "title": "Motion to Intervene and Protest of Data Center Coalition in response to ISO New England Inc.'s et al. 11/13/2026 filing",
+  "source_text": "sources/filings/text/20261204-5255_001.txt",
+  "tokens": 26828
+ },
+ {
+  "accession": "20261204-5264",
+  "slug": "rec-20261204-5264",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "Electric Power Supply Association and New England Power Generators Association",
+  "filed": "2026-12-04",
+  "title": "Joint Protest of the Electric Power Supply Association and the New England Power Generators Association, Inc. in opposition to the 11/13/2026 filing by ISO…",
+  "source_text": "sources/filings/text/20261204-5264_001.txt",
+  "tokens": 11342
+ },
+ {
+  "accession": "20261207-5069",
+  "slug": "rec-20261207-5069",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "Potomac Economics, Ltd.",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene Out of Time and Comments of Potomac Economics, Ltd. in response to ISO New England, Inc.'s et al. proposed tariff revisions",
+  "source_text": "sources/filings/text/20261207-5069_001.txt",
+  "tokens": 3537
+ },
+ {
+  "accession": "20261207-5135",
+  "slug": "rec-20261207-5135",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "North American Electric Reliability Corporation and the Regional Entities",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. on the Regional Transmission Organization and Independent System…",
+  "source_text": "sources/filings/text/20261207-5135_001.txt",
+  "tokens": 3094
+ },
+ {
+  "accession": "20261203-5050",
+  "slug": "rec-20261203-5050",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filer": "Base Power, Inc.",
+  "filed": "2026-12-03",
+  "title": "Motion to Intervene and Comments of Base Power, Inc. on the 11/16/2026 filings by the Midcontinent System Operator, Inc",
+  "source_text": "sources/filings/text/20261203-5050_001.txt",
+  "tokens": 3227
+ },
+ {
+  "accession": "20261207-5037",
+  "slug": "rec-20261207-5037",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filer": "Svolgere Group LLC",
+  "filed": "2026-12-07",
+  "title": "Comments of Svolgere Group LLC on Large Load Cost Recovery",
+  "source_text": "sources/filings/text/20261207-5037_001.txt",
+  "tokens": 1076
+ },
+ {
+  "accession": "20261207-5053",
+  "slug": "rec-20261207-5053",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filer": "Minnesota Power [ALLETE, Inc.]",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene and Comments of Minnesota Power [ALLETE, Inc.] on the large-load framework proposed by the Midcontinent Independent System Operator,…",
+  "source_text": "sources/filings/text/20261207-5053_001.txt",
+  "tokens": 2679
+ },
+ {
+  "accession": "20261207-5147",
+  "slug": "rec-20261207-5147",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filer": "North American Electric Reliability Corporation and the Regional Entities",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. on Regional Transmission Organization and Independent System…",
+  "source_text": "sources/filings/text/20261207-5147_001.txt",
+  "tokens": 3095
+ },
+ {
+  "accession": "20261207-5215",
+  "slug": "rec-20261207-5215",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-527-000",
+  "filer": "Walmart Inc.",
+  "filed": "2026-12-07",
+  "title": "Comments and Limited Protest of Walmart Inc. in response to the 11/16/2026 filing by Midcontinent Independent System Operator, Inc",
+  "source_text": "sources/filings/text/20261207-5215_001.txt",
+  "tokens": 1802
+ },
+ {
+  "accession": "20261207-5245",
+  "slug": "rec-20261207-5245",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-527-000",
+  "filer": "Bloom Energy Corporation",
+  "filed": "2026-12-07",
+  "title": "Limited Protest of Bloom Energy Corporation in response to Midcontinent Independent System Operator, Inc.’s 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261207-5245_001.txt",
+  "tokens": 1226
+ },
+ {
+  "accession": "20261208-5029",
+  "slug": "rec-20261208-5029",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filer": "Walmart Inc.",
+  "filed": "2026-12-08",
+  "title": "Comments of Walmart Inc. on the 11/16/2026 filings by the Midcontinent System Operator, Inc. et al",
+  "source_text": "sources/filings/text/20261208-5029_001.txt",
+  "tokens": 2257
+ },
+ {
+  "accession": "20261208-5085",
+  "slug": "rec-20261208-5085",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filer": "Sierra Club, Natural Resources Defense Council, Sustainable FERC Project, Fresh Energy, Clean Grid Alliance, Community Collaboration on Climate Change and Michigan Environmental Justice Coalition",
+  "filed": "2026-12-08",
+  "title": "Motion of Clean Energy Advocates and Community Organizations to Consolidate Proceedings and Establish Paper Hearing Proceedings, or in the Alternative, to…",
+  "source_text": "sources/filings/text/20261208-5085_001.txt",
+  "tokens": 2611
  },
  {
   "accession": "20261102-5143",
@@ -132,6 +441,105 @@
   "tokens": 1279
  },
  {
+  "accession": "20261204-5033",
+  "slug": "rec-20261204-5033",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filer": "North American Electric Reliability Corporation",
+  "filed": "2026-12-04",
+  "title": "Motion for Leave to Answer and Answer of the North American Electric Reliability Corporation in response to the comments filed by EdgeConneX, Inc. et al",
+  "source_text": "sources/filings/text/20261204-5033_001.txt",
+  "tokens": 7103
+ },
+ {
+  "accession": "20261207-5262",
+  "slug": "rec-20261207-5262",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filer": "American Public Power Association and 2 others",
+  "filed": "2026-12-07",
+  "title": "Limited Answer of American Public Power Association, Large Public Power Council, and Transmission Access Policy Study Group in support of the North American…",
+  "source_text": "sources/filings/text/20261207-5262_001.txt",
+  "tokens": 1997
+ },
+ {
+  "accession": "20261208-5026",
+  "slug": "rec-20261208-5026",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "Individual No Affiliation",
+  "filed": "2026-12-08",
+  "title": "Technical Comments of Seyed Mahmoud Sajjadi Mohammadabadi, Ph.D., on the computational load model validation, operational flexibility evidence, and…",
+  "source_text": "sources/filings/text/20261208-5026_001.txt",
+  "tokens": 1354
+ },
+ {
+  "accession": "20261203-5115",
+  "slug": "rec-20261203-5115",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filer": "Base Power Company",
+  "filed": "2026-12-03",
+  "title": "Motion to Intervene and Comments of Base Power, Inc. re New York Independent System Operator, Inc. 11/16/2026 tariff filing",
+  "source_text": "sources/filings/text/20261203-5115_001.txt",
+  "tokens": 3539
+ },
+ {
+  "accession": "20261207-5159",
+  "slug": "rec-20261207-5159",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filer": "North American Electric Reliability Corporation and the Regional Entities",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. on the New York Independent System Operator, Inc.’s 11/16/2026…",
+  "source_text": "sources/filings/text/20261207-5159_001.txt",
+  "tokens": 3098
+ },
+ {
+  "accession": "20261207-5208",
+  "slug": "rec-20261207-5208",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-518-000",
+  "filer": "New York Independent System Operator, Inc.",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene and Limited Protest of New York Independent System Operator, Inc. re LS Power Grid New York Corporation I's 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261207-5208_001.txt",
+  "tokens": 5178
+ },
+ {
+  "accession": "20261207-5253",
+  "slug": "rec-20261207-5253",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-518-000",
+  "filer": "Central Hudson Gas & Electric Corporation, Consolidated Edison Company of New York, Niagara Mohawk Power Corporation d/b/a National Grid, New York Power Authority, New York State Electric & Gas Corporation and Orange and Rockland Utilities",
+  "filed": "2026-12-07",
+  "title": "Conditional Protest of Central Hudson Gas & Electric Corporation, et al. to LS Power Grid New York Corporation I's 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261207-5253_001.txt",
+  "tokens": 6130
+ },
+ {
+  "accession": "20261207-5256",
+  "slug": "rec-20261207-5256-2",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-518-000",
+  "filer": "New York State Public Service Commission",
+  "filed": "2026-12-07",
+  "title": "Notice of Intervention and Protest of New York State Public Service Commission re LS Power Grid New York Corporation I’s 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261207-5256_002.txt",
+  "tokens": 1357
+ },
+ {
+  "accession": "20261208-5030",
+  "slug": "rec-20261208-5030",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-529-000",
+  "filer": "Individual No Affiliation",
+  "filed": "2026-12-08",
+  "title": "Comments of Kerri R. Paul on New York Independent System Operator, Inc.’s proposed integration of large loads, ratepayer protections, allocation of…",
+  "source_text": "sources/filings/text/20261208-5030_001.txt",
+  "tokens": 110
+ },
+ {
   "accession": "20261130-5070",
   "slug": "rec-20261130-5070",
   "proceeding": "pjm-large-load",
@@ -143,6 +551,138 @@
   "tokens": 749
  },
  {
+  "accession": "20261204-0001",
+  "slug": "rec-20261204-0001",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filer": "Tech4Biz Solutions Private Limited",
+  "filed": "2026-12-03",
+  "title": "Comments of Tech4Biz Solutions Private Limited in response to the Commission's Combined Notice of Filings #1 issued on 11/18/2026",
+  "source_text": "sources/filings/text/20261204-0001_001.txt",
+  "tokens": 1727
+ },
+ {
+  "accession": "20261204-5017",
+  "slug": "rec-20261204-5017-2",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-531-000",
+  "filer": "Oikonomia Architektur",
+  "filed": "2026-12-04",
+  "title": "Comments of Joseph William Iko o/b/o Oikonomia Architektur re Declaration of Constitutional Restoration & Large-Load Ratepayer Ring-Fence Audit",
+  "source_text": "sources/filings/text/20261204-5017_002.txt",
+  "tokens": 5348
+ },
+ {
+  "accession": "20261207-5165",
+  "slug": "rec-20261207-5165",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filer": "North American Electric Reliability Corporation and the Regional Entities",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. Regional Transmission Organization and Independent System…",
+  "source_text": "sources/filings/text/20261207-5165_001.txt",
+  "tokens": 3096
+ },
+ {
+  "accession": "20261207-5196",
+  "slug": "rec-20261207-5196",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filer": "Aiontracks, Inc.",
+  "filed": "2026-12-07",
+  "title": "Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing",
+  "source_text": "sources/filings/text/20261207-5196_002.txt",
+  "tokens": 1291
+ },
+ {
+  "accession": "20261207-5236",
+  "slug": "rec-20261207-5236",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filer": "ON Energy Storage, Inc.",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene and Comments of ON Energy Storage, Inc. in support of the proposal of PJM Interconnection, L.L.C. to establish voltage et al",
+  "source_text": "sources/filings/text/20261207-5236_001.txt",
+  "tokens": 5715
+ },
+ {
+  "accession": "20261207-5258",
+  "slug": "rec-20261207-5258",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filer": "Microsoft Corporation",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene, Comments, and Protest of Microsoft Corporation in response to PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261207-5258_001.txt",
+  "tokens": 13974
+ },
+ {
+  "accession": "20261207-5273",
+  "slug": "rec-20261207-5273",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filer": "Data Center Coalition",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene and Protest of the Data Center Coalition of PJM Interconnection, L.L.C.’s proposed operational requirements for Large Computational Loads",
+  "source_text": "sources/filings/text/20261207-5273_001.txt",
+  "tokens": 11470
+ },
+ {
+  "accession": "20261207-5281",
+  "slug": "rec-20261207-5281",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filer": "Ohio Blockchain Council, Inc.",
+  "filed": "2026-12-07",
+  "title": "Comments of Ohio Blockchain Council, Inc. on PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261207-5281_001.txt",
+  "tokens": 1973
+ },
+ {
+  "accession": "20261207-5288",
+  "slug": "rec-20261207-5288",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filer": "Constellation Energy Generation, LLC",
+  "filed": "2026-12-07",
+  "title": "Limited Protest and Comments of Constellation Energy Generation, LLC in response to PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261207-5288_001.txt",
+  "tokens": 1646
+ },
+ {
+  "accession": "20261208-5261",
+  "slug": "rec-20261208-5261",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filer": "Monitoring Analytics, LLC",
+  "filed": "2026-12-08",
+  "title": "Comments of the Independent Market Monitor for PJM in response to PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261208-5261_001.txt",
+  "tokens": 1468
+ },
+ {
+  "accession": "20261209-5021",
+  "slug": "rec-20261209-5021",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filer": "Loudoun Data Center Watch",
+  "filed": "2026-12-09",
+  "title": "Comments of Loudoun Data Center Watch on public reporting of major transfers to backup power and PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261209-5021_001.txt",
+  "tokens": 294
+ },
+ {
+  "accession": "20261209-5110",
+  "slug": "rec-20261209-5110",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filer": "Union of Concerned Scientists",
+  "filed": "2026-12-09",
+  "title": "Comments of the Union of Concerned Scientists in support of PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261209-5110_001.txt",
+  "tokens": 1090
+ },
+ {
   "accession": "20261202-5030",
   "slug": "rec-20261202-5030",
   "proceeding": "pjm-tos-large-load",
@@ -152,6 +692,28 @@
   "title": "Comments of Bonnie and Dwayne Holleron re proposed transmission projects, et al",
   "source_text": "sources/filings/text/20261202-5030_001.txt",
   "tokens": 286
+ },
+ {
+  "accession": "20261207-5201",
+  "slug": "rec-20261207-5201",
+  "proceeding": "pjm-tos-large-load",
+  "docket": "ER27-520-000",
+  "filer": "Edison Electric Institute",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene and Comments of Edison Electric Institute on PECO Energy Company et al.’s 11/16/2026 filings",
+  "source_text": "sources/filings/text/20261207-5201_001.txt",
+  "tokens": 1191
+ },
+ {
+  "accession": "20261208-5005",
+  "slug": "rec-20261208-5005",
+  "proceeding": "pjm-tos-large-load",
+  "docket": "ER27-520-000",
+  "filer": "Monitoring Analytics, LLC",
+  "filed": "2026-12-08",
+  "title": "Comments of the Independent Market Monitor for PJM on the 11/16/2026 filing filed by PJM Interconnection, L.L.C. o/b/o Exelon Corporation, et al",
+  "source_text": "sources/filings/text/20261208-5005_001.txt",
+  "tokens": 2844
  },
  {
   "accession": "20261113-5103",
@@ -176,6 +738,17 @@
   "tokens": 1236
  },
  {
+  "accession": "20261208-5272",
+  "slug": "rec-20261208-5272",
+  "proceeding": "sc-caiso",
+  "docket": "EL26-71-000",
+  "filer": "CTC Global Corporation",
+  "filed": "2026-12-08",
+  "title": "Motion to Intervene, Comments, and Protest of CTC Global Corporation re California Independent System Operator Corporation's et al. 11/16/2026 et al. filings",
+  "source_text": "sources/filings/text/20261208-5272_001.txt",
+  "tokens": 7385
+ },
+ {
   "accession": "20261123-5193",
   "slug": "rec-20261123-5193",
   "proceeding": "sc-isone",
@@ -185,6 +758,61 @@
   "title": "Comments of Anthony Salisbury in support of the direction of ISO New England Inc.'s revisions related to the Integration of Large Loads to the Transmission…",
   "source_text": "sources/filings/text/20261123-5193_001.txt",
   "tokens": 1885
+ },
+ {
+  "accession": "20261204-5089",
+  "slug": "rec-20261204-5089",
+  "proceeding": "sc-isone",
+  "docket": "EL26-72-000",
+  "filer": "Comity Inc.",
+  "filed": "2026-12-04",
+  "title": "Comments of Comity Inc. on ISO New England Inc.'s revisions related to the Integration of Large Loads to the Transmission System",
+  "source_text": "sources/filings/text/20261204-5089_001.txt",
+  "tokens": 2014
+ },
+ {
+  "accession": "20261204-5228",
+  "slug": "rec-20261204-5228",
+  "proceeding": "sc-isone",
+  "docket": "EL26-72-000",
+  "filer": "Plus Power",
+  "filed": "2026-12-04",
+  "title": "Comments of Plus Power Services on ISO New England’s Response to FERC 206 Large Load Show Cause Order and Proposed Large Load Tariff Changes",
+  "source_text": "sources/filings/text/20261204-5228_001.txt",
+  "tokens": 2058
+ },
+ {
+  "accession": "20261204-5234",
+  "slug": "rec-20261204-5234",
+  "proceeding": "sc-isone",
+  "docket": "EL26-72-000",
+  "filer": "Conservation Law Foundation, Environmental Defense Fund, Environmental League of Massachusetts, Natural Resources Defense Council, Sierra Club and Sustainable FERC Project",
+  "filed": "2026-12-04",
+  "title": "Protest of Conservation Law Foundation et al. re revisions to ISO New England Inc.'s Transmission, Markets and Services Tariff related to the Integration of…",
+  "source_text": "sources/filings/text/20261204-5234_001.txt",
+  "tokens": 19318
+ },
+ {
+  "accession": "20261207-5155",
+  "slug": "rec-20261207-5155",
+  "proceeding": "sc-isone",
+  "docket": "EL26-72-000",
+  "filer": "CTC Global Corporation",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene, Protest and Comments of CTC Global Corporation re the 11/13/10206 filing by ISO New England, Inc. et al",
+  "source_text": "sources/filings/text/20261207-5155_001.txt",
+  "tokens": 7357
+ },
+ {
+  "accession": "20261208-5093",
+  "slug": "rec-20261208-5093",
+  "proceeding": "sc-isone",
+  "docket": "EL26-72-000",
+  "filer": "Sierra Club",
+  "filed": "2026-12-08",
+  "title": "Comments of Sierra Club o/b/o 93 members in response to FERC's 06/18/2026 order to show cause",
+  "source_text": "sources/filings/text/20261208-5093_001.txt",
+  "tokens": 50101
  },
  {
   "accession": "20260624-5016",
@@ -251,6 +879,17 @@
   "title": "Comments of Olabanji John Ogunyemi on the Midcontinent Independent System Operator, Inc.’s 11/16/2026 Large Load filing and the 06/18/2026 Show Cause Order",
   "source_text": "sources/filings/text/20261120-5248_001.txt",
   "tokens": 1435
+ },
+ {
+  "accession": "20261208-5273",
+  "slug": "rec-20261208-5273",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filer": "CTC Global Corporation",
+  "filed": "2026-12-08",
+  "title": "Motion to Intervene, Comments, and Protest of CTC Global Corporation on the Midcontinent Independent System Operator, Inc.’s 11/16/2026 Large Load filing et al",
+  "source_text": "sources/filings/text/20261208-5273_001.txt",
+  "tokens": 7539
  },
  {
   "accession": "20260629-5029",
@@ -330,6 +969,28 @@
   "tokens": 634
  },
  {
+  "accession": "20261207-5121",
+  "slug": "rec-20261207-5121",
+  "proceeding": "sc-nyiso",
+  "docket": "EL26-69-000",
+  "filer": "Comity Inc.",
+  "filed": "2026-12-07",
+  "title": "Comments of Comity Inc. on the New York Transmission Owners' proposed Large Load Security Agreement",
+  "source_text": "sources/filings/text/20261207-5121_001.txt",
+  "tokens": 1805
+ },
+ {
+  "accession": "20261207-5168",
+  "slug": "rec-20261207-5168",
+  "proceeding": "sc-nyiso",
+  "docket": "EL26-69-000",
+  "filer": "CTC Global Corporation",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene, Comments and Protest of CTC Global Corporation on New York Independent System Operator Inc’s 11/16/2026 tariff filing",
+  "source_text": "sources/filings/text/20261207-5168_001.txt",
+  "tokens": 6384
+ },
+ {
   "accession": "20260708-5011",
   "slug": "filing-20260708-5011",
   "proceeding": "sc-pjm",
@@ -397,6 +1058,28 @@
   "tokens": 1551
  },
  {
+  "accession": "20261208-5007",
+  "slug": "rec-20261208-5007",
+  "proceeding": "sc-pjm",
+  "docket": "EL26-67-000",
+  "filer": "WATT Coalition and AMP Coalition",
+  "filed": "2026-12-08",
+  "title": "Motion to Intervene and Comments of WATT Coalition, et al. on the responses to FERC's 08/18/2026 Orders to Show Cause",
+  "source_text": "sources/filings/text/20261208-5007_001.txt",
+  "tokens": 18478
+ },
+ {
+  "accession": "20261209-5106",
+  "slug": "rec-20261209-5106",
+  "proceeding": "sc-pjm",
+  "docket": "EL26-67-000",
+  "filer": "CTC Global Corporation",
+  "filed": "2026-12-09",
+  "title": "Motion to Intervene, Protest, and Comments of CTC Global Corporation on PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261209-5106_001.txt",
+  "tokens": 7212
+ },
+ {
   "accession": "20260715-5116",
   "slug": "filing-20260715-5116",
   "proceeding": "sc-spp",
@@ -419,6 +1102,28 @@
   "tokens": 1744
  },
  {
+  "accession": "20261207-5195",
+  "slug": "rec-20261207-5195",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filer": "National Association of Manufacturers",
+  "filed": "2026-12-07",
+  "title": "Motion to Intervene and Comments of the National Association of Manufacturers on PJM Interconnection, L.L.C.'s Large Load Integration Filings",
+  "source_text": "sources/filings/text/20261207-5195_001.txt",
+  "tokens": 12265
+ },
+ {
+  "accession": "20261209-5222",
+  "slug": "rec-20261209-5222",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filer": "Plus Power",
+  "filed": "2026-12-09",
+  "title": "Comments of Plus Power Services on Southwest Power Pool Inc.'s large load tariff revisions and Show Case response",
+  "source_text": "sources/filings/text/20261209-5222_001.txt",
+  "tokens": 1973
+ },
+ {
   "accession": "20261202-5032",
   "slug": "rec-20261202-5032-2",
   "proceeding": "spp-large-load",
@@ -439,5 +1144,115 @@
   "title": "Comments of Persistence Analytics Group LLC on Southwest Power Pool, Inc.’s 11/19/2026 tariff proposal to establish a Load Safe Harbor Limit for delivery…",
   "source_text": "sources/filings/text/20261202-5035_002.txt",
   "tokens": 827
+ },
+ {
+  "accession": "20261203-5043",
+  "slug": "rec-20261203-5043",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-559-000",
+  "filer": "Base Power, Inc.",
+  "filed": "2026-12-03",
+  "title": "Motion to Intervene and Comments of Base Power, Inc. on the proposed revisions to the Open Access Transmission Tariff filed by Southwest Power Pool, Inc. on…",
+  "source_text": "sources/filings/text/20261203-5043_001.txt",
+  "tokens": 3187
+ },
+ {
+  "accession": "20261204-5023",
+  "slug": "rec-20261204-5023",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-577-000",
+  "filer": "Svolgere Group LLC",
+  "filed": "2026-12-04",
+  "title": "Motion to Intervene and Comments of Svolgere Group LLC on Southwest Power Pool's proposed Load Safe Harbor Limit for delivery point costs",
+  "source_text": "sources/filings/text/20261204-5023_001.txt",
+  "tokens": 1861
+ },
+ {
+  "accession": "20261208-5049",
+  "slug": "rec-20261208-5049",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-559-000",
+  "filer": "North American Electric Reliability Corporation and the Regional Entities",
+  "filed": "2026-12-08",
+  "title": "Motion to Intervene and Comments of North American Electric Reliability Corporation et al. on Regional Transmission Organization et al. Large Load Tariff…",
+  "source_text": "sources/filings/text/20261208-5049_001.txt",
+  "tokens": 3093
+ },
+ {
+  "accession": "20261208-5072",
+  "slug": "rec-20261208-5072",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-559-000",
+  "filer": "Individual No Affiliation",
+  "filed": "2026-12-08",
+  "title": "Comments of Cebron E O'Bier, Jr. on the proposed revisions to the Open Access Transmission Tariff filed by Southwest Power Pool, Inc. on 11/18/2026",
+  "source_text": "sources/filings/text/20261208-5072_001.txt",
+  "tokens": 386
+ },
+ {
+  "accession": "20261208-5078",
+  "slug": "rec-20261208-5078",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-578-000",
+  "filer": "Individual No Affiliation",
+  "filed": "2026-12-08",
+  "title": "Comments of Cebron E. O'Bier, Jr. re Southwest Power Pool, Inc.'s Price Adaptive Load Service",
+  "source_text": "sources/filings/text/20261208-5078_001.txt",
+  "tokens": 194
+ },
+ {
+  "accession": "20261208-5079",
+  "slug": "rec-20261208-5079",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-577-000",
+  "filer": "Individual No Affiliation",
+  "filed": "2026-12-08",
+  "title": "Comments of Cebron E. O'Bier, Jr. on Southwest Power Pool, Inc.'s proposed Load Safe Harbor Limit for delivery point costs",
+  "source_text": "sources/filings/text/20261208-5079_001.txt",
+  "tokens": 313
+ },
+ {
+  "accession": "20261209-5207",
+  "slug": "rec-20261209-5207",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-559-000",
+  "filer": "American Petroleum Institute",
+  "filed": "2026-12-09",
+  "title": "Comments of American Petroleum Institute in response to Southwest Power Pool, Inc.’s 11/18/2026 filing",
+  "source_text": "sources/filings/text/20261209-5207_001.txt",
+  "tokens": 3186
+ },
+ {
+  "accession": "20261210-5035",
+  "slug": "rec-20261210-5035",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-578-000",
+  "filer": "Type 3 Inc.",
+  "filed": "2026-12-10",
+  "title": "Comments of Type 3 Inc. on Southwest Power Pool, Inc.’s 11/19/2026 tariff filing",
+  "source_text": "sources/filings/text/20261210-5035_001.txt",
+  "tokens": 1574
+ },
+ {
+  "accession": "20261210-5239",
+  "slug": "rec-20261210-5239",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-577-000",
+  "filer": "Crusoe Technologies LLC",
+  "filed": "2026-12-10",
+  "title": "Comments of Crusoe Technologies LLC on Southwest Power Pool, Inc.'s 11/19/2026 proposed tariff revisions to establish load safe harbor limit for delivery…",
+  "source_text": "sources/filings/text/20261210-5239_001.txt",
+  "tokens": 2766
+ },
+ {
+  "accession": "20261210-5240",
+  "slug": "rec-20261210-5240",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-578-000",
+  "filer": "Crusoe Technologies LLC",
+  "filed": "2026-12-10",
+  "title": "Comments of Crusoe Technologies LLC on Southwest Power Pool, Inc.'s 11/19/2026 proposed tariff revisions to add the price adaptive load service",
+  "source_text": "sources/filings/text/20261210-5240_001.txt",
+  "tokens": 2336
  }
 ]

@@ -1,0 +1,96 @@
+{
+  "accession": "20261204-5241",
+  "filer": "New England Power Pool Participants Committee",
+  "org_type": "trade_assoc",
+  "target": "ISO-NE's large-load integration filing (ER27-484)",
+  "overall_summary": "NEPOOL reports that its Participants Committee supported ISO-NE's Large Load Revisions except the transmission owners' Cost Recovery Agreement, which did not reach the required vote. It flags the re-dispatch price and the cost recovery charge as the two contested items and expects them to be addressed in pleadings.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NEPOOL joined the November 13 filing as a supporting party, except with respect to one piece of the PTOs' proposal.",
+      "concern": "NEPOOL supports the filing except the Cost Recovery Agreement.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "the proposed cost recovery charge would fail to hold potential large load customers responsible for both their incremental and embedded costs for transmission service.",
+      "concern": "Some participants say the charge misses embedded costs.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "The Participants Committee voted separately on whether to support Attachment V and did not support it",
+      "concern": "The Cost Recovery Agreement did not get NEPOOL support.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "The Generation Sector and some other Participants opposed the use of both an administratively set price for redispatch, as being contrary to markets, and the specific price proposed, as not high enough.",
+      "concern": "The $250 re-dispatch price was contested.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:isone",
+      "name": "Supports the filing except Attachment V",
+      "stance": "mixed",
+      "description": "Reports Participants Committee support for the Large Load Revisions other than the Cost Recovery Agreement.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Cost recovery charge was contested",
+      "stance": "mixed",
+      "description": "Reports concerns that Appendix C-2's charge omits embedded costs, and that the agreement did not receive the votes needed for NEPOOL support.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Re-dispatch price drew opposition",
+      "stance": "neutral",
+      "description": "Reports that generation interests opposed an administratively set re-dispatch price, with ISO-NE committing to review it beginning in 2027.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5241",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5241_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "isone"
+    ]
+  }
+}

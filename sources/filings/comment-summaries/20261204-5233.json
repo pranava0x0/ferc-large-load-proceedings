@@ -1,0 +1,107 @@
+{
+  "accession": "20261204-5233",
+  "filer": "Massachusetts Attorney General, Connecticut Office of Consumer Counsel, Maine Office of the Public Advocate, New Hampshire Office of the Consumer Advocate and Rhode Island Division of Public Utilities and Carriers",
+  "org_type": "consumer_advocate",
+  "target": "The New England transmission owners' Large Load Cost Recovery Agreement in ISO-NE's filing (ER27-484)",
+  "overall_summary": "The New England consumer advocates file a joint partial protest of the transmission owners' cost recovery agreement and cost allocation framework. They say it shifts large-load upgrade costs to regional ratepayers because large loads would not pay embedded system costs as well as incremental upgrade costs. They ask FERC to reject the framework and order a revision.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Overall, the proposed Tariff Revisions address the categories of reform the Commission identified in its Show Cause Order",
+      "concern": "The rest of the filing meets the reform categories.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The Consumer Advocates oppose and protest the PTO AC's proposed Large Load CRA and related cost allocation framework as it fails to protect ratepayers from unjust and unreasonable shifting of Large Load triggered network upgrade interconnection costs to regional ratepayers.",
+      "concern": "The agreement shifts upgrade costs to ratepayers.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 7
+    },
+    {
+      "id": 3,
+      "text": "Requiring existing customers to pay for the costs of incremental Large Load network upgrades is not just or reasonable",
+      "concern": "Existing customers should not pay for incremental large-load upgrades.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 29
+    },
+    {
+      "id": 4,
+      "text": "the Commission could require Large Load to pay both embedded and incremental transmission costs, which would avoid a cost shift",
+      "concern": "Large loads should pay embedded and incremental costs.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 29
+    },
+    {
+      "id": 5,
+      "text": "the Consumer Advocates respectfully request that the Commission: (1) reject the PTO AC proposed cost allocation framework, and (2) order the PTO AC to revise its proposal consistent with both the mandate and the spirit of the Show Cause Order.",
+      "concern": "Reject the framework and order a revision.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 17
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Large loads must pay embedded and incremental costs",
+      "stance": "oppose",
+      "description": "Argues the cost recovery agreement lets existing customers carry upgrade costs and that requiring both embedded and incremental costs fits transmission pricing policy.",
+      "quote_ids": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Reject and revise the framework",
+      "stance": "oppose",
+      "description": "Asks FERC to reject the cost allocation framework and order the transmission owners to revise it.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "Rest of ISO-NE's filing addresses the reforms",
+      "stance": "support",
+      "description": "Says the tariff revisions overall address the show cause order's reform categories; the protest is limited to the cost recovery agreement.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5233",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5233_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "accession": "20261207-5208",
+  "filer": "New York Independent System Operator, Inc.",
+  "org_type": "rto_iso",
+  "target": "LS Power Grid New York's large-load cost recovery filing (ER27-518)",
+  "overall_summary": "NYISO moves to intervene and files a limited protest. It takes no position on LS Power Grid's formula rate or cost recovery agreement, but asks FERC to reject the filing without prejudice because it cannot be implemented in NYISO's billing, settlement and credit systems without costs imposed on other customers.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The NYISO believes that two-party CRAs are appropriate in the NYISO region.",
+      "concern": "Two-party cost recovery agreements suit New York.",
+      "bins": [
+        "pr:cost",
+        "rg:nyiso"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "The NYISO also takes no position on the substance of LS Power Grid's proposed two-party Cost Recovery Agreement (\"CRA\") or the sufficiency of its safeguards against cost-shifting.",
+      "concern": "No position on the agreement's cost shifting safeguards.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "the NYISO protests the LS Power Grid Filing because its proposed revisions to NYISO OATT Rate Schedule 10 exceed the scope of LS Power Grid's FPA Section 205 filing rights.",
+      "concern": "The filing exceeds LS Power's section 205 rights.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "LS Power Grid's requested functions cannot be practicably implemented under the NYISO's current software and systems.",
+      "concern": "NYISO's systems cannot carry out the requested functions.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "reject the LS Power Grid Filing without prejudice and encourage LS Power Grid to work with the NYISO to develop and re-submit a practicably implementable proposal",
+      "concern": "Reject without prejudice and resubmit.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 16
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "No position on the agreement's substance",
+      "stance": "neutral",
+      "description": "Takes no position on the formula rate or the sufficiency of the agreement's cost shifting safeguards and finds two-party agreements appropriate.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Filing exceeds section 205 rights",
+      "stance": "oppose",
+      "description": "Argues the changes to Rate Schedule 10 go beyond LS Power Grid's reserved filing rights under its Operating Agreement.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Reject without prejudice and resubmit",
+      "stance": "oppose",
+      "description": "Says the proposal cannot be implemented in NYISO systems and would socialize costs, and asks for rejection without prejudice.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "rg:nyiso",
+      "name": "LS Power Grid's New York filing",
+      "stance": "oppose",
+      "description": "Protests the filing in limited respects while accepting that LS Power Grid needs cost recovery provisions.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5208",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-518-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5208_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "procedure",
+      "retail"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

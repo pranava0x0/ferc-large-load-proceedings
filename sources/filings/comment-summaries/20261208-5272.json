@@ -1,0 +1,99 @@
+{
+  "accession": "20261208-5272",
+  "filer": "CTC Global Corporation",
+  "org_type": "other",
+  "target": "CAISO's and the participating owners' large-load filings (ER27-532)",
+  "overall_summary": "CTC Global, an advanced conductor manufacturer, moves to intervene and protests that CAISO's treatment of alternative transmission technologies falls short of the show cause order. It asks FERC to direct revisions, including a performance definition of advanced conductor, early screening and public reporting, and to keep the section 206 proceeding open.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The lowest-cost way to build new transmission can be to design it around an advanced conductor from the start.",
+      "concern": "Advanced conductors can lower the cost of new lines.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "CTC Global asks the Commission to direct CAISO and the PTOs to:",
+      "concern": "Asks FERC to direct specific revisions.",
+      "bins": [
+        "pr:study",
+        "rg:caiso"
+      ],
+      "page": 7
+    },
+    {
+      "id": 3,
+      "text": "Adopt one consistent standard: ATT evaluation of all nine technologies in every large load study, by every PTO",
+      "concern": "Alternative technology screening should be mandatory and early.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "CTC Global respectfully requests that the Commission grant its motion to intervene with full party status, direct CAISO and the PTOs to revise their tariffs as described in Part III",
+      "concern": "Asks FERC to direct revisions and keep the 206 docket open.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 23
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Strengthen alternative technology evaluation",
+      "stance": "oppose",
+      "description": "Argues the tariff's evaluation of alternative transmission technologies falls short and asks for mandatory early screening, a performance definition of advanced conductor and public reporting.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Keep the 206 proceeding open",
+      "stance": "oppose",
+      "description": "Asks FERC to direct the revisions under section 206 to the extent the section 205 filing does not adopt them.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "CAISO's technology evaluation terms",
+      "stance": "oppose",
+      "description": "Protests the region's filing as short of the show cause order on alternative transmission technologies.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5272",
+  "proceeding": "sc-caiso",
+  "docket": "EL26-71-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5272_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

@@ -828,3 +828,15 @@ Second pass the same day (eLibrary back up), then review before merge:
 Main loop (Claude Opus 5.5): re-sweep, ingest, board and timeline edits, the Persistence Analytics position and
 summary, UX check of the comment-date board at desktop and 375 px.
 
+
+### 2026-12-11 · Dec 11 refresh and front page
+
+| Agent | Model | Task | Tokens | Tool uses | Outcome |
+|---|---|---|---|---|---|
+| general-purpose | Claude Sonnet 5.5 | Mine past Claude Code and Codex sessions for open requests | 88,813 | 8 | Grouped design, coverage and routine asks; confirmed no-eyebrows, scroll budget and commissioner-video asks recur since Nov 9 |
+| general-purpose | Claude Sonnet 5.5 | Draft positions for 65 Dec 3 to Dec 10 replies from `position-packet` | 197,582 | 51 | 68 entries, queue at 0; one test assertion updated (ER27-526 now has positions) |
+| general-purpose | Claude Sonnet 5.5 | Write the 74 missing comment summaries | see below | | |
+
+Main loop (Claude Opus 5.5): eLibrary sweep (70 sheets; EL25-49 on the third try), 93 of 95 documents captured and
+ingested, Nov 19 open-meeting captions and quotes, the Dec 17 meeting, timeline and track updates, the front page,
+DESIGN.md rewrite, quote-gate extensions, nav-budget at three sizes.
