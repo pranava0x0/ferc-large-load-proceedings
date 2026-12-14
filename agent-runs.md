@@ -828,3 +828,14 @@ Second pass the same day (eLibrary back up), then review before merge:
 Main loop (Claude Opus 5.5): re-sweep, ingest, board and timeline edits, the Persistence Analytics position and
 summary, UX check of the comment-date board at desktop and 375 px.
 
+
+### 2026-12-13 · Dec 13 refresh
+
+No subagents. Main loop (Claude Fable 5.2), one session that hit the usage limit once and was resumed: sweep of
+all 70 sheets on the first pass, capture and ingest of 101 documents, five FERC notices read from committed
+text, the auction complaint's docket found by web search and read from PJM's PDF and the eLibrary notice, board
+and timeline edits, date bump to Dec 13. The session's own token count was not available to it.
+
+Not done: the reading. 72 replies in watched proceedings and 79 comment summaries are queued, about 380K body
+tokens. The Nov 29 chunk cost 707,101 tokens for 36 filings (about 85K body tokens), so this queue is roughly
+2 to 3 million tokens with two Sonnet readers. It was left for a go-ahead.

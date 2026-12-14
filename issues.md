@@ -936,3 +936,15 @@ Format: date · area · description · root cause (code/test/data/source) · sta
   session ran them by hand (all passed). Root cause: the gate's coverage half no longer matches how the catalog is
   used. Fixed: refresh.sh runs `validate-documents` without `--strict`, so reading errors still fail the run and
   the gap count is reported on its last line; `--coverage` still lists the gaps. Status: Fixed.
+- **2026-12-13 · tools/ingest-record-tier.py · crash on the sweep's own byproducts** (code). `refresh.sh --sweep`
+  writes `new-rows.json` (a list) and `candidate-baseline.json` into the sheets directory, and the ingester
+  called `.get` on every JSON file there. Root cause: the two tools were written apart and never run back to
+  back on one directory. Fixed: the ingester skips anything that is not a sheet object. No regression test;
+  the next sweep exercises it. Status: Fixed (d8b02520).
+- **2026-12-13 · tests/procedural.test.mjs · a ruling on a grouped board row could not pass** (test). The moved
+  and denied branches checked `r.docket`, which a `dockets` row does not have. Root cause: no grouped row had
+  a ruling until FERC's Dec 4 notices. Fixed: the test checks every docket in the group against the notice,
+  and was shown to fail on a row holding a docket the notice does not name. Status: Fixed.
+- **2026-12-13 · reading queue · 72 replies and 79 comment summaries unread** (data). Tests 148, 150, 152, 204
+  and 207 fail until they are read (`node tools/curation-queue.mjs`, `node tools/filing-comments.mjs worklist`).
+  Status: Open.
