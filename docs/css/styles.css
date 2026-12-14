@@ -1578,6 +1578,9 @@ details.tl-item .srcs { padding: 0 0 10px 128px; }
 .sitemap ul { list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px 28px; font-size: 13.5px; color: #cfe2e0; }
 @media (min-width: 760px) { .sitemap ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .sitemap a { font-weight: 700; margin-right: 6px; color: #fff; }
+/* A section's own destinations sit under its line, at body weight so the four sections still lead. */
+.sitemap-sub { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 3px; }
+.sitemap-sub a { font-weight: 400; margin-right: 0; }
 @media (pointer: coarse) { .sitemap a { display: inline-flex; align-items: center; min-height: 44px; } }
 .xw-more { font-size: 13px; margin: 8px 0 0; }
 @media (pointer: coarse) { .xw-more a { display: inline-flex; align-items: center; min-height: 44px; } }
@@ -1685,6 +1688,12 @@ details[open] > .ca-sum::before, details[open] > .ca-isum::before { content: "\2
 .topnav a { color: var(--on-masthead-muted); text-decoration: none; font-size: 15px; padding: 8px 0 6px; border-bottom: 2px solid transparent; }
 .topnav a:hover { color: var(--on-masthead); }
 .topnav a[aria-current="page"] { color: var(--on-masthead); font-weight: 600; border-bottom-color: var(--gold); }
+/* Pages outside the app (docs/dockets/) carry the same bar. Their own title is the h1 in the page body. */
+.masthead-home { font-family: var(--font-display); font-weight: 700; font-size: clamp(18px, 2.2vw, 22px); line-height: 1.15; color: var(--on-masthead); }
+.masthead-home a { color: inherit; text-decoration: none; }
+.masthead-home a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.dk-h1 { font-family: var(--font-display); font-size: clamp(22px, 3.4vw, 28px); line-height: 1.2; color: var(--masthead); margin: 0 0 6px; }
+.dk-page > .dk-sub { margin: 0 0 16px; }
 /* The ledger's first row is the next deadline, so the chip would say it twice on Now. */
 body[data-section="now"] .masthead-fresh { display: none; }
 

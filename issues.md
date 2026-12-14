@@ -936,3 +936,24 @@ Format: date · area · description · root cause (code/test/data/source) · sta
   session ran them by hand (all passed). Root cause: the gate's coverage half no longer matches how the catalog is
   used. Fixed: refresh.sh runs `validate-documents` without `--strict`, so reading errors still fail the run and
   the gap count is reported on its last line; `--coverage` still lists the gaps. Status: Fixed.
+- **2026-12-13 · tools/uat-playwright.mjs · every goal path but one failed after the four-section redesign** (test).
+  77 of 78 goal measurements failed: the paths tapped `#tab-*` buttons that are hidden outside Record, the
+  operator table (`.ot`), the spotlight (`.filing-brief`) and the jump row, all removed in 60f005e4. Root cause:
+  test bug, the harness followed the old layout. Fixed: paths go through the masthead, the home ledger and the
+  Record index; the sweep also routes to each section address and each docket page. Status: Fixed.
+- **2026-12-13 · tools/uat-playwright.mjs · a title that quotes "three undefined terms" failed the sweep** (test).
+  The attribute check flags the words "undefined" and "NaN". The Nov 30 deficiency letter's summary uses the word
+  in a sentence, and the timeline repeats it in a `title`. Root cause: test bug. Fixed: a hit in `title` or
+  `aria-label` is excused when its surrounding words appear verbatim in the data; `href` is never excused. Checked
+  against the real title (excused) and three template holes (flagged). Status: Fixed.
+- **2026-12-13 · tools/uat-playwright.mjs · "newest event" used the UTC date** (test). `toISOString()` names
+  tomorrow on a US evening, so the helper picked a deadline still under Ahead and the goal failed. Root cause:
+  test bug. Fixed: the helper builds the local date the way `todayISO()` in `app.js` does. Status: Fixed.
+- **2026-12-13 · docs/dockets/ · docket pages requested `/favicon.ico` and got a 404** (code). The pages had no
+  icon link, so the browser asked the host root. Found as a console error in the new docket page sweep. Fixed:
+  `siteIcon()` in `tools/build-docket-pages.mjs` copies the app's data: icon line. Status: Fixed.
+- **2026-12-13 · docs/dockets/ · the line under a docket title read "L.L.C.. 195 FERC"** (code). The template
+  added a period after an operator name that ends in one. Seen in the browser at 375 px; no test or harness
+  check caught it. Fixed: `sentence()` in `tools/build-docket-pages.mjs` trims trailing periods before adding
+  one, and `tests/sections.test.mjs` fails on a doubled period in that line. Status: Fixed.
+

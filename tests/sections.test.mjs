@@ -57,3 +57,77 @@ test("old addresses still resolve", () => {
   assert.match(app, /tab === "overview" && \/\^reform\\\/\[a-z\]\+\$\/\.test\(rest \|\| ""\)\) tab = "compare"/, "#overview/reform/<key> redirects to Compare");
   assert.match(app, /id="xwalk"/, "the reform rows are rendered somewhere");
 });
+
+// The footer sitemap, llms.txt and the docket pages each repeat the four sections outside the app.
+// A link the router does not accept there fails silently, so each copy is read back and resolved.
+const FG_MARKETS = [...app.match(/var FG_MARKETS = (\[\[[\s\S]*?\]\]);/)[1].matchAll(/\["([a-z]+)", "/g)].map((m) => m[1]).filter((k) => k !== "other");
+const resolves = (hash) => {
+  const [tab, rest] = hash.replace(/^#/, "").split(/\/(.*)/);
+  if (tab === "markets") return !rest || FG_MARKETS.includes(rest);
+  if (tab === "compare") return !rest || rest === "mw";
+  if (tab === "record") return !rest || rest === "other";
+  return TABS.includes(tab);
+};
+
+test("the footer sitemap names the four sections and reaches every market and panel", async () => {
+  const { loadData, marketSlug } = await import("../tools/build-llms.mjs");
+  const D = loadData();
+  const map = html.match(/<nav class="sitemap"[\s\S]*?<\/nav>/);
+  assert.ok(map, "no .sitemap in index.html");
+  const hrefs = [...map[0].matchAll(/<a href="([^"]+)"/g)].map((m) => m[1]);
+  const top = [...map[0].matchAll(/<li><a href="([^"]+)"/g)].map((m) => m[1]);
+  assert.deepEqual(top, ["#overview", "#markets", "#compare", "#record"]);
+  for (const h of hrefs) {
+    if (h.startsWith("#")) assert.ok(resolves(h), `${h} is not a route`);
+    else assert.ok(existsSync(join(ROOT, "docs", h, "index.html")), `${h} has no index.html`);
+  }
+  assert.equal(D.dockets.length, FG_MARKETS.length, "one market pane per show cause order");
+  for (const d of D.dockets) {
+    assert.ok(FG_MARKETS.includes(marketSlug(d)), `${d.rto} has no market pane named ${marketSlug(d)}`);
+    assert.ok(hrefs.includes("#markets/" + marketSlug(d)), `footer has no link to ${d.rto}`);
+  }
+  for (const t of TABS.filter((x) => x !== "filings")) assert.ok(hrefs.includes("#" + t), `footer has no link to #${t}`);
+  assert.doesNotMatch(map[0], /\btabs?\b/i, "the footer still talks about tabs");
+});
+
+test("llms.txt lists the four sections with links the router accepts", async () => {
+  const { loadData, buildLlmsTxt } = await import("../tools/build-llms.mjs");
+  const D = loadData();
+  const SITE = "https://pranava0x0.github.io/ferc-large-load-proceedings/";
+  const read = buildLlmsTxt(D).split("## Read the site\n")[1];
+  assert.ok(read, "llms.txt has no Read the site section");
+  const lines = read.trim().split("\n");
+  assert.deepEqual(lines.map((l) => l.match(/^- \[([^\]]+)\]/)[1]), ["Now", "Markets", "Compare", "Record"]);
+  const hashes = [...read.matchAll(/\]\(([^)]+)\)/g)].map((m) => m[1]);
+  assert.ok(hashes.length >= 4 + D.dockets.length, `only ${hashes.length} links`);
+  for (const u of hashes) {
+    assert.ok(u.startsWith(SITE), `${u} leaves the site`);
+    const rel = u.slice(SITE.length);
+    if (rel.startsWith("#")) assert.ok(resolves(rel), `${rel} is not a route`);
+    else assert.ok(existsSync(join(ROOT, "docs", rel, "index.html")), `${rel} has no index.html`);
+  }
+  assert.doesNotMatch(read, /\btabs?\b/i, "llms.txt still sends readers to a tab");
+});
+
+test("every docket page carries the app's four section links", async () => {
+  const { loadData, allDockets, slugFor, siteNav } = await import("../tools/build-docket-pages.mjs");
+  const appNav = [...html.match(/<nav class="topnav"[\s\S]*?<\/nav>/)[0].matchAll(/<a href="(#[^"]+)"[^>]*>([^<]+)</g)].map((m) => [m[1], m[2]]);
+  assert.equal(appNav.length, 4);
+  assert.equal([...siteNav().matchAll(/<a /g)].length, 4);
+  const pages = allDockets(loadData());
+  assert.ok(pages.length >= 7, `only ${pages.length} docket pages`);
+  for (const d of pages) {
+    const page = readFileSync(join(ROOT, "docs", "dockets", slugFor(d), "index.html"), "utf8");
+    const nav = page.match(/<nav class="topnav"[\s\S]*?<\/nav>/);
+    assert.ok(nav, `${slugFor(d)} has no .topnav`);
+    const links = [...nav[0].matchAll(/<a href="\.\.\/\.\.\/(#[^"]+)">([^<]+)</g)].map((m) => [m[1], m[2]]);
+    assert.deepEqual(links, appNav, `${slugFor(d)} nav differs from the app's`);
+    assert.equal([...page.matchAll(/<h1[ >]/g)].length, 1, `${slugFor(d)} needs exactly one h1`);
+    assert.match(page, /<h1 class="dk-h1">[^<]*Docket /, `${slugFor(d)} h1 is not the docket title`);
+    // "PJM Interconnection, L.L.C." ends in its own period; the line under the title once read "L.L.C.. 195".
+    const sub = (page.match(/<p class="dk-sub">([^<]*)/) || [])[1];
+    assert.ok(sub, `${slugFor(d)} has no line under its title`);
+    assert.doesNotMatch(sub, /\.\./, `${slugFor(d)}: doubled period in "${sub}"`);
+  }
+  for (const cls of ["masthead-home", "dk-h1", "sitemap-sub"]) assert.ok(css.includes("." + cls), `no .${cls} rule in styles.css`);
+});

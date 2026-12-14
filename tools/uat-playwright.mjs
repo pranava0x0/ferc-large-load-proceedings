@@ -6,21 +6,27 @@
 //   node tools/uat-playwright.mjs --json                 # the full result object on stdout instead
 //
 // Needs only `playwright` (resolved from Node's global path; the repo stays dependency-free). Writes
-// exactly two screenshots (the Overview above the fold, 375x812 and 1280x800) plus results.json to --out
+// one screenshot per viewport (the Now page above the fold) plus results.json to --out
 // (default: <os tmpdir>/ferc-uat), so no binary lands in the repo.
 //
-// What fails the run (exit 1): a tab or Comments sub-tab that never rendered (no panel, empty text, or the
-// route did not select it), the words "undefined"/"NaN" in rendered text or in an href/aria-label/title,
-// horizontal overflow on any panel, any console error or uncaught page error, any failed or >=400 request,
-// and a reader goal whose target cannot be found or never comes into view. Every check reports how many
-// things it looked at, and an empty set is a failure, never a pass.
+// The site has four sections in the masthead (Now, Markets, Compare, Record) over seven panels. The sweep
+// routes to every panel, every Comments sub-tab, every section address (each market in the home ledger,
+// #compare, #compare/mw, #record, #record/other) and every docket page in sitemap.xml.
 //
-// Interaction depth, per reader goal, from a fresh load of the Overview (base URL, no hash):
+// What fails the run (exit 1): a panel, sub-tab or section address that never rendered (no panel, empty
+// text, the route did not select it, or the masthead marks another section), the words "undefined"/"NaN"
+// in rendered text or in an href/aria-label/title (a title that repeats a sentence from the data is
+// excused), horizontal overflow, a docket page whose four section links differ from the app's, any console
+// error or uncaught page error, any failed or >=400 request, and a reader goal whose target cannot be
+// found or never comes into view. Every check reports how many things it looked at, and an empty set is a
+// failure, never a pass.
+//
+// Interaction depth, per reader goal, from a fresh load of the Now page (base URL, no hash):
 //   clicks  taps on real elements, each preceded by the scroll needed to bring that element into view
 //   typed   keyboard entries (one per field filled)
-//   hswipe  horizontal swipes inside an overflow-x container (the tablist at 375px)
+//   hswipe  horizontal swipes inside an overflow-x container (the bar under Record at 375px)
 //   scroll  total vertical scroll, in viewport heights, measured from window.scrollY before/after
-// "In view" means the element's top edge sits below the sticky tablist and its first min(h, 40) px are
+// "In view" means the element's top edge sits below the bar under Record when it is stuck, and its first min(h, 40) px are
 // above the viewport bottom, read from getBoundingClientRect after every step. Each goal has candidate
 // paths; the reported one minimises clicks + typed + hswipe + scroll (one viewport of scroll costs the
 // same as one tap). Clicks are dispatched with el.click() AFTER the measured scroll, so Playwright's own
@@ -42,6 +48,10 @@ const WAIT = 700;
 
 
 const EXPECTED_TABS = ["overview", "dockets", "filings", "timeline", "comments", "news", "commissioners"];
+const EXPECTED_SECTIONS = ["now", "markets", "compare", "record"];
+// The section the masthead should mark for each panel's own address.
+// A bare #filings opens the first pane, which is the comparison.
+const TAB_SECTION = { overview: "now", filings: "compare" };
 const VIEWPORTS = [
   { name: "mobile", width: 375, height: 812, isMobile: true, hasTouch: true, deviceScaleFactor: 2 },
   { name: "tablet", width: 768, height: 1024, isMobile: true, hasTouch: true, deviceScaleFactor: 2 },
@@ -53,126 +63,137 @@ const VIEWPORTS = [
 // closed), { type: <resolver>, text }. A resolver is a JS expression evaluated in the page that yields an
 // Element or null. `label` is what the report prints for the step.
 const Q = (sel) => `document.querySelector(${JSON.stringify(sel)})`;
+// First match a reader can see. The filings panel keeps every market's pane in the DOM, so the first match
+// in document order is often inside a pane that is not showing.
+const V = (sel) => `__vis(${JSON.stringify(sel)})`;
+// The steps a reader repeats: a section in the masthead, an operator in the home ledger, an entry in the
+// Record index, a button in the bar under Record.
+const SEC = (s) => ({ label: s[0].toUpperCase() + s.slice(1), click: Q(`.topnav a[data-sec="${s}"]`) });
+const LEDGER = (m, name) => ({ label: `ledger: ${name}`, click: Q(`#panel-overview .lg-op[href="#markets/${m}"]`) });
+const INDEX = (hash, name) => ({ label: `Record index: ${name}`, click: Q(`#panel-record .rec-index a[href="${hash}"]`) });
+const BAR = (t, name) => ({ label: `Record bar: ${name}`, click: Q(`#tab-${t}`) });
 const GOALS = [
-  { id: "a", goal: "Where each operator stands (status of every show cause proceeding)", candidates: [
-    { steps: [], target: Q(".ot tbody tr") },
+  { id: "a", goal: "Where each operator stands (stage of every show cause proceeding)", candidates: [
+    { steps: [], target: Q("#panel-overview .lg-row .lg-stage"), note: "home ledger" },
   ] },
   { id: "b", goal: "Next deadline", candidates: [
-    { steps: [], target: `(()=>{const e=document.getElementById('masthead-fresh');return e&&!e.hidden?e:null})()` , note: "masthead chip" },
-    { steps: [], target: Q('.proc-step[aria-current="date"]'), note: "procedural board 'next' row" },
+    { steps: [], target: Q("#panel-overview .lg-row .lg-date"), note: "first ledger row with a date" },
+    { steps: [], target: Q("#panel-overview .now-next li"), note: "Deadlines list" },
   ] },
   { id: "c", goal: "Filing matrix (procedural board, what has been filed)", candidates: [
     { steps: [{ label: "open 'The 60-day clock'", open: "__accWith('#fm-h')" }], target: Q("#fm-h") },
-    { steps: [{ label: "Coming up: 60-day clock link", click: Q('.now-next-card a[href="#overview/clock"]') }], target: Q("#fm-h"), note: "Coming up card links the clock" },
-    { steps: [{ label: "jump '60-day clock'", click: Q('#panel-overview .jump-btn[data-jump="#acc-clock"]') }], target: Q("#fm-h"), note: "jump row" },
+    { steps: [SEC("record"), INDEX("#overview/clock", "The 60-day clock")], target: Q("#fm-h"), note: "Record index" },
   ] },
   { id: "d", goal: "Commissioner June 18 statements", candidates: [
-    { steps: [{ label: "tab Commissioners", click: Q("#tab-commissioners") }], target: Q(".commish-list .commish-rowcard") },
-    { steps: [{ label: "tab Commissioners", click: Q("#tab-commissioners") }, { label: "jump June 18 statements", click: Q('#panel-commissioners .jump-btn-plain[data-jump="#commish-h"]') }], target: Q(".commish-list .commish-rowcard") },
-    { steps: [{ label: "tab Dockets", click: Q("#tab-dockets") }, { label: "open E-7 commissioner block", open: Q("#panel-dockets details.docket details.dcom") }],
-      target: Q("#panel-dockets details.docket details.dcom[open] .commish-row") },
+    { steps: [SEC("record"), INDEX("#commissioners", "Commissioners"), { label: "sub-tab June 18 statements", click: Q("#st-commissioners-june") }], target: V(".commish-list .commish-rowcard") },
+    { steps: [SEC("record"), BAR("dockets", "Orders"), { label: "sub-tab Dockets", click: Q("#st-dockets-dockets") }, { label: "open the EL26-67 card", open: "__docket('EL26-67')" },
+      { label: "open its commissioner block", open: "(__docket('EL26-67')||document).querySelector('details.dcom')" }],
+      target: "(__docket('EL26-67')||document).querySelector('details.dcom[open] .commish-row')" },
   ] },
   { id: "e", goal: "Newest timeline event (latest dated on or before today)", candidates: [
-    { steps: [], target: Q(".now-latest li") , note: "Now: Latest in the record" },
-    { steps: [{ label: "tab Timeline", click: Q("#tab-timeline") }], target: "__newestEvent()" },
+    { steps: [SEC("record"), INDEX("#timeline", "Timeline"), { label: "sub-tab So far", click: Q("#st-timeline-sofar") }], target: "__newestEvent()" },
+    { steps: [SEC("record"), INDEX("#timeline", "Timeline")], target: "__newestEvent()", note: "dated today, so it is still under Ahead" },
   ] },
-  { id: "f", goal: "EL26-67 order PDF link (Dockets tab)", candidates: [
-    { steps: [{ label: "tab Dockets", click: Q("#tab-dockets") }, { label: "open the EL26-67 card", open: "__docket('EL26-67')" }],
+  { id: "f", goal: "EL26-67 order PDF link", candidates: [
+    { steps: [LEDGER("pjm", "PJM"), { label: "What it required", click: Q('#stp-filings-pjm .mk-head a[href^="#dockets/"]') }],
+      target: `(__docket('EL26-67')||document).querySelector('.order-link')`, note: "market summary opens the card" },
+    { steps: [SEC("record"), INDEX("#dockets", "Show cause orders"), { label: "sub-tab Dockets", click: Q("#st-dockets-dockets") }, { label: "open the EL26-67 card", open: "__docket('EL26-67')" }],
       target: `(__docket('EL26-67')||document).querySelector('.order-link')` },
-    { steps: [{ label: "PJM row in the operator table", click: Q('.ot a[href="#dockets/EL26-67"]') }],
-      target: `(__docket('EL26-67')||document).querySelector('.order-link')`, note: "operator link opens the card" },
   ] },
   { id: "g", goal: "Comments by-issue policy map", candidates: [
-    { steps: [{ label: "tab Comments", click: Q("#tab-comments") }, { label: "sub-tab By issue", click: Q("#cmsub-issue") }], target: Q("#cmsec-issue .cm-pm-landing") },
-    { steps: [{ label: "tab Comments", click: Q("#tab-comments") }, { label: "policy-map promo card", click: Q(".cm-pm-promo") }], target: Q("#cmsec-issue .cm-pm-landing") },
-    { steps: [{ label: "procedural board 'record issues' link", click: Q("#panel-overview a.proc-lands") }], target: Q("#cmsec-issue .cm-pm-landing") },
+    { steps: [SEC("record"), INDEX("#comments", "ANOPR comments"), { label: "sub-tab By issue", click: Q("#cmsub-issue") }], target: Q("#cmsec-issue .cm-pm-landing") },
+    { steps: [SEC("record"), INDEX("#comments", "ANOPR comments"), { label: "policy-map promo card", click: Q(".cm-pm-promo") }], target: Q("#cmsec-issue .cm-pm-landing") },
+    { steps: [{ label: "open 'The 60-day clock'", open: "__accWith('#fm-h')" }, { label: "procedural board 'record issues' link", click: Q("#panel-overview a.proc-lands") }], target: Q("#cmsec-issue .cm-pm-landing") },
   ] },
-  { id: "h", goal: "A comment by organisation via All-comments search (Constellation)", candidates: [
-    { steps: [{ label: "tab Comments", click: Q("#tab-comments") }, { label: "sub-tab All comments", click: Q("#cmsub-summaries") },
-      { label: "tap search box", click: Q("#cm-search") }, { label: "type 'Constellation'", type: Q("#cm-search"), text: "Constellation" }],
-      target: `[...document.querySelectorAll('#cmsec-summaries .cm-row:not([hidden])')].find(r=>/Constellation/i.test(r.querySelector('.cm-row-org')?.textContent||''))||null` },
+  { id: "h", goal: "A comment by organisation, found by name (Constellation)", candidates: [
+    { steps: [SEC("record"), INDEX("#comments", "ANOPR comments"), { label: "tap 'Find a commenter'", click: Q("#cm-find") }, { label: "type 'Constellation'", type: Q("#cm-find"), text: "Constellation" }],
+      target: `[...document.querySelectorAll('#panel-comments .cm-row:not([hidden])')].find(r=>r.offsetParent!==null&&/Constellation/i.test(r.querySelector('.cm-row-org')?.textContent||''))||null` },
   ] },
   { id: "i", goal: "Latest news / Discourse quote", candidates: [
-    { steps: [{ label: "tab Discourse", click: Q("#tab-news") }, { label: "By date", click: Q('.dx-views .who-chip[data-view="date"]') }], target: Q("#dx-view .dx") },
+    { steps: [SEC("record"), INDEX("#news", "Discourse"), { label: "By date", click: Q('.dx-views .who-chip[data-view="date"]') }], target: Q("#dx-view .dx") },
   ] },
   { id: "j", goal: "Newest spoken commissioner quote (video, timestamped)", candidates: [
-    { steps: [{ label: "tab Commissioners", click: Q("#tab-commissioners") }], target: Q("#panel-commissioners .appear .sq") },
+    { steps: [SEC("record"), INDEX("#commissioners", "Commissioners")], target: V("#panel-commissioners .appear .sq") },
   ] },
   { id: "k", goal: "Everything one commissioner (Rosner) said on video", candidates: [
-    { steps: [{ label: "tab Commissioners", click: Q("#tab-commissioners") }, { label: "chip Rosner", click: Q('.who-chip[data-who="rosner"]') }],
+    { steps: [SEC("record"), INDEX("#commissioners", "Commissioners"), { label: "chip Rosner", click: Q('.who-chip[data-who="rosner"]') }],
       target: Q('#panel-commissioners .appear:not([hidden]) .sq[data-who="rosner"]:not([hidden])') },
   ] },
   { id: "l", goal: "Contents (chapter list) of the Oct 21 reliability conference video", candidates: [
-    { steps: [{ label: "tab Commissioners", click: Q("#tab-commissioners") }, { label: "open its Contents", open: "__vtoc('e-LMMOKOhcc')" }],
+    { steps: [SEC("record"), INDEX("#commissioners", "Commissioners"), { label: "open its Contents", open: "__vtoc('e-LMMOKOhcc')" }],
       target: "(__vtoc('e-LMMOKOhcc')||document).querySelector('ol li')" },
   ] },
   { id: "m", goal: "A protest's position in MISO LARS (Google), with its page", candidates: [
-    { steps: [{ label: "tab Filings", click: Q("#tab-filings") }, { label: "open MISO LARS", open: Q("#fg-miso-lars") }, { label: "open Google's protest", open: Q("#fd-protest-er27-25-google") }],
+    { steps: [LEDGER("miso", "MISO"), { label: "open MISO LARS", open: Q("#fg-miso-lars") }, { label: "open Google's protest", open: Q("#fd-protest-er27-25-google") }],
       target: Q("#fd-protest-er27-25-google .pts .pq-pg") },
+    { steps: [SEC("markets"), { label: "tap the document filter", click: Q("#fg-q") }, { label: "type 'Google LARS'", type: Q("#fg-q"), text: "Google LARS" }, { label: "open Google's protest", open: Q("#fd-protest-er27-25-google") }],
+      target: Q("#fd-protest-er27-25-google .pts .pq-pg"), note: "found by search" },
   ] },
   { id: "n", goal: "What FERC held in the Oct 9 Large Load order (first holding)", candidates: [
-    { steps: [{ label: "tab Filings", click: Q("#tab-filings") }, { label: "open PJM Large Load registry", open: Q("#fg-pjm-large-load-definition") }, { label: "open FERC's order", open: Q("#fd-order-er26-3515-pjm-large-load") }],
+    { steps: [LEDGER("pjm", "PJM"), { label: "open PJM Large Load registry", open: Q("#fg-pjm-large-load-definition") }, { label: "open FERC's order", open: Q("#fd-order-er26-3515-pjm-large-load") }],
       target: Q("#fd-order-er26-3515-pjm-large-load .pts li") },
   ] },
-  { id: "o", goal: "What PJM filed Nov 16", candidates: [
-    { steps: [], target: Q('.filing-brief a[href^="#filings/pjm-large-load/"]') },
+  { id: "o", goal: "What PJM proposed on Nov 16", candidates: [
+    { steps: [LEDGER("pjm", "PJM")], target: Q("#stp-filings-pjm .mk-head .mk-dl"), note: "market summary: ordered, proposed, next" },
+    { steps: [], target: Q('#panel-overview .lg-row:has(.lg-op[href="#markets/pjm"]) .lg-what'), note: "one line in the ledger row" },
   ] },
   { id: "p", goal: "PJM’s Nov 16 filing with a page citation", candidates: [
-    { steps: [{ label: "PJM filing", click: Q('.filing-brief a[href^="#filings/pjm-large-load/"]') }],
-      target: Q("#fd-filing-er27-531-pjm-large-loads .pq-pg"), note: "spotlight link opens the document" },
-    { steps: [{ label: "operator table: Read the filing", click: Q('.ot a[href$="/filing-er27-531-pjm-large-loads"]') }],
-      target: Q("#fd-filing-er27-531-pjm-large-loads .pq-pg"), note: "operator row opens the document" },
+    { steps: [LEDGER("pjm", "PJM"), { label: "open PJM large loads", open: Q("#fg-pjm-large-load") }, { label: "open PJM's filing", open: Q("#fd-filing-er27-531-pjm-large-loads") }],
+      target: Q("#fd-filing-er27-531-pjm-large-loads .pq-pg") },
   ] },
   { id: "p2", goal: "ISO-NE’s Nov 13 filing with a page citation", candidates: [
-    { steps: [{ label: "operator table: Read the filing", click: Q('.ot a[href$="/filing-er27-484-isone-large-loads"]') }],
-      target: Q("#fd-filing-er27-484-isone-large-loads .pq-pg"), note: "operator row opens the document" },
-    { steps: [{ label: "jump 'Each operator'", click: Q('#panel-overview .jump-btn[data-jump="#ops-h"]') }, { label: "operator table: Read the filing", click: Q('.ot a[href$="/filing-er27-484-isone-large-loads"]') }],
-      target: Q("#fd-filing-er27-484-isone-large-loads .pq-pg"), note: "jump row, then the operator row" },
+    { steps: [LEDGER("isone", "ISO-NE"), { label: "open its proceeding", open: `(${Q("#fd-filing-er27-484-isone-large-loads")}||document.body).closest('details.fgroup')` },
+      { label: "open ISO-NE's filing", open: Q("#fd-filing-er27-484-isone-large-loads") }],
+      target: Q("#fd-filing-er27-484-isone-large-loads .pq-pg") },
   ] },
   { id: "x", goal: "How PJM answered the June order on who pays (quote with page)", candidates: [
-    { steps: [{ label: "open 'Who pays'", open: Q("#xw-cost") }], target: Q("#xw-cost .xw-ans .xw-q a") },
-    { steps: [{ label: "jump 'By reform'", click: Q('#panel-overview .jump-btn[data-jump="#xw-h"]') }, { label: "open 'Who pays'", open: Q("#xw-cost") }], target: Q("#xw-cost .xw-ans .xw-q a"), note: "jump row" },
+    { steps: [SEC("compare")], target: Q("#panel-filings .xw-t tbody tr:nth-child(2) td a"), note: "reform by market table" },
+    { steps: [SEC("compare"), { label: "open 'Who pays'", open: Q("#xw-cost") }], target: Q("#xw-cost .xw-ans .xw-q a"), note: "reform rows" },
   ] },
   { id: "y", goal: "What DOE's ANOPR proposed on flexible service", candidates: [
-    { steps: [{ label: "open 'Flexible service'", open: Q("#xw-flex") }], target: Q("#xw-flex .xw-doe li") },
-    { steps: [{ label: "jump 'By reform'", click: Q('#panel-overview .jump-btn[data-jump="#xw-h"]') }, { label: "open 'Flexible service'", open: Q("#xw-flex") }], target: Q("#xw-flex .xw-doe li"), note: "jump row" },
-    { steps: [{ label: "tab Orders", click: Q("#tab-dockets") }, { label: "open the five reforms", open: "__accWith('.cat-doe')" }], target: Q(".cat[open] .cat-doe li") },
+    { steps: [SEC("compare"), { label: "open 'Flexible service'", open: Q("#xw-flex") }], target: Q("#xw-flex .xw-doe li") },
+    { steps: [SEC("record"), BAR("dockets", "Orders"), { label: "sub-tab Five reforms", click: Q("#st-dockets-reforms") }, { label: "open the five reforms", open: "__accWith('.cat-doe')" },
+      { label: "open the flexible-service card", open: "__catWith('Flexible')" }], target: "(__catWith('Flexible')||document).querySelector('.cat-doe li')", note: "Orders, five reforms" },
+  ] },
+  { id: "z", goal: "Megawatt figures in the filings", candidates: [
+    { steps: [SEC("compare"), { label: "sub-tab Megawatts", click: Q("#st-filings-mw") }], target: Q("#stp-filings-mw .fc-sec") },
   ] },
   { id: "r", goal: "How a filing connects to the June orders (the order directive it bears on)", candidates: [
-    { steps: [{ label: "tab Filings", click: Q("#tab-filings") }, { label: "open MISO LARS", open: Q("#fg-miso-lars") }, { label: "open MISO's LARS filing", open: Q("#fd-filing-er27-25-miso-lars") }],
+    { steps: [LEDGER("miso", "MISO"), { label: "open MISO LARS", open: Q("#fg-miso-lars") }, { label: "open MISO's LARS filing", open: Q("#fd-filing-er27-25-miso-lars") }],
       target: Q("#fd-filing-er27-25-miso-lars .fd-link .oa") },
   ] },
   { id: "s", goal: "Every filing on one theme (who pays for upgrades)", candidates: [
-    { steps: [{ label: "tab Filings", click: Q("#tab-filings") }, { label: "theme chip", click: Q('.th-chips .who-chip[data-theme="cost"]') }], target: Q(".fdoc:not([hidden])") },
+    { steps: [SEC("record"), INDEX("#record/other", "Other proceedings"), { label: "theme chip", click: Q('.th-chips .who-chip[data-theme="cost"]') }], target: V(".fdoc:not([hidden])") },
   ] },
   { id: "t", goal: "What the orders require, by reform and operator", candidates: [
-    { steps: [{ label: "tab Orders", click: Q("#tab-dockets") }], target: Q(".om-chips a") },
+    { steps: [SEC("record"), INDEX("#dockets", "Show cause orders")], target: V(".om-chips a") },
   ] },
   { id: "q", goal: "What Valley Electric asked FERC for", candidates: [
-    { steps: [{ label: "Latest in the record: Valley Electric", click: Q('.now-latest a[href*="valley-electric"]') }],
-      target: Q("#fd-motion-el26-71-valley-electric-rescind .fd-sum") },
+    { steps: [LEDGER("caiso", "CAISO"), { label: "open its proceeding", open: `(${Q("#fd-motion-el26-71-valley-electric-rescind")}||document.body).closest('details.fgroup')` },
+      { label: "open the motion", open: Q("#fd-motion-el26-71-valley-electric-rescind") }], target: Q("#fd-motion-el26-71-valley-electric-rescind .fd-sum") },
+    { steps: [SEC("markets"), { label: "tap the document filter", click: Q("#fg-q") }, { label: "type 'Valley Electric'", type: Q("#fg-q"), text: "Valley Electric" }],
+      target: V('.fdoc:not([hidden])[id*="valley-electric"] .fd-tease'), note: "summary shows on the closed row" },
   ] },
   { id: "u", goal: "What one filer said, found by name (Google)", candidates: [
-    { steps: [{ label: "tab Filings", click: Q("#tab-filings") }, { label: "tap the document filter", click: Q("#fg-q") }, { label: "type 'google'", type: Q("#fg-q"), text: "google" }],
-      target: Q(".fdoc:not([hidden]) .fd-tease"), note: "summary shows on the closed row" },
-  ] },
-  { id: "v", goal: "The newest document, with its first cited point", candidates: [
-    { steps: [{ label: "tab Filings", click: Q("#tab-filings") }, { label: "first row of Newest documents", click: Q(".fl-list a") }],
-      target: Q(".fdoc[open] .pts li") },
+    { steps: [SEC("markets"), { label: "tap the document filter", click: Q("#fg-q") }, { label: "type 'google'", type: Q("#fg-q"), text: "google" }],
+      target: V(".fdoc:not([hidden]) .fd-tease"), note: "summary shows on the closed row" },
   ] },
   { id: "w", goal: "A proceeding with one document (Duke NITSA), read", candidates: [
-    { steps: [{ label: "tab Filings", click: Q("#tab-filings") }, { label: "open the proceeding", open: Q("#fg-duke-nitsa") }],
+    { steps: [SEC("record"), INDEX("#record/other", "Other proceedings"), { label: "open the proceeding", open: Q("#fg-duke-nitsa") }],
       target: Q("#fg-duke-nitsa .fdoc[open] .fd-sum"), note: "its only document opens with it" },
   ] },
 ];
 
 // Page-side helpers the resolvers above call. Installed on every page before any script runs.
 const HELPERS = `
+window.__vis = (sel) => [...document.querySelectorAll(sel)].find(e => e.offsetParent !== null) || null;
 window.__docket = (id) => [...document.querySelectorAll('#panel-dockets details.docket')].find(d => d.querySelector('summary')?.textContent.includes(id) || d.textContent.includes(id + '-000')) || null;
 window.__vtoc = (id) => [...document.querySelectorAll('#panel-commissioners .appear')].find(a => a.querySelector('a[href*="' + id + '"]'))?.querySelector('details.vtoc') || null;
 window.__tenetBy = (g, filer) => [...document.querySelectorAll('#fg-' + g + ' .tenet:not([hidden])')].find(t => [...t.querySelectorAll('.tq-cite')].some(c => c.textContent.startsWith(filer))) || null;
+window.__catWith = (word) => [...document.querySelectorAll('#panel-dockets details.cat')].find(d => d.querySelector('.cat-title')?.textContent.includes(word)) || null;
 window.__accWith = (sel) => [...document.querySelectorAll('details.acc')].find(d => d.querySelector(sel) && d.offsetParent !== null) || null;
-window.__newestIdx = () => { const D = window.FERC_DATA, today = new Date().toISOString().slice(0, 10); let best = -1;
+// The reader's own date, as the app reads it. toISOString() is UTC and names tomorrow on a US evening.
+window.__newestIdx = () => { const D = window.FERC_DATA, n = new Date(), today = n.getFullYear() + '-' + String(n.getMonth() + 1).padStart(2, '0') + '-' + String(n.getDate()).padStart(2, '0'); let best = -1;
   (D.timeline || []).forEach((e, i) => { const iso = String(e.iso || '').slice(0, 10); if (iso && iso <= today && (best < 0 || iso >= String(D.timeline[best].iso).slice(0, 10))) best = i; }); return best; };
 window.__newestEvent = () => { const i = __newestIdx(); if (i < 0) return null; const iso = String(window.FERC_DATA.timeline[i].iso); return document.getElementById('tl-' + iso); };
 window.__newestTrackLink = () => { const i = __newestIdx(); const t = i < 0 ? null : window.FERC_DATA.timeline[i].track; return t ? document.querySelector('.stand-link[href="#timeline/track/' + t + '"]') : null; };
@@ -229,12 +250,23 @@ async function sweep(browser, vp, sink) {
   if (!tabs.length) fail(vp.name, "tabs", "no tabs found in the tablist");
   for (const t of EXPECTED_TABS) if (!tabs.includes(t)) fail(vp.name, "tabs", `expected tab #${t} missing from the tablist`);
 
+  const secs = await page.$$eval(".topnav a[data-sec]", (els) => els.map((e) => e.getAttribute("data-sec")));
+  if (JSON.stringify(secs) !== JSON.stringify(EXPECTED_SECTIONS)) fail(vp.name, "sections", `masthead sections are [${secs}], expected [${EXPECTED_SECTIONS}]`);
+
   const views = [];
-  for (const t of tabs) views.push({ tab: t, hash: "#" + t, sel: "#panel-" + t });
+  for (const t of tabs) views.push({ tab: t, hash: "#" + t, sel: "#panel-" + t, section: TAB_SECTION[t] || "record" });
+  // Section addresses. The markets come from the home ledger, so a seventh operator is swept without an edit here.
+  const markets = await page.$$eval("#panel-overview .lg-op", (els) => els.map((e) => (e.getAttribute("href") || "").replace("#markets/", "")));
+  if (markets.length < 6) fail(vp.name, "sections", `the home ledger links ${markets.length} markets, expected 6`);
+  for (const m of markets) views.push({ name: "markets/" + m, hash: "#markets/" + m, sel: "#stp-filings-" + m, section: "markets" });
+  views.push({ name: "compare", hash: "#compare", sel: "#stp-filings-compare", section: "compare" },
+    { name: "compare/mw", hash: "#compare/mw", sel: "#stp-filings-mw", section: "compare" },
+    { name: "record", hash: "#record", sel: "#panel-record", section: "record" },
+    { name: "record/other", hash: "#record/other", sel: "#stp-filings-other", section: "record" });
   if (tabs.includes("comments")) {
     const subs = await page.evaluate(() => (window.CommentsRoute && window.CommentsRoute.SUBS) || []);
     if (!subs.length) fail(vp.name, "comments", "CommentsRoute.SUBS is empty: no sub-tabs to check");
-    for (const s of subs) views.push({ tab: "comments", sub: s, hash: "#comments/" + s, sel: "#cmsec-" + s });
+    for (const s of subs) views.push({ tab: "comments", sub: s, hash: "#comments/" + s, sel: "#cmsec-" + s, section: "record" });
   }
   const panels = [];
   for (const v of views) {
@@ -242,24 +274,34 @@ async function sweep(browser, vp, sink) {
     await sleep(WAIT);
     const m = await page.evaluate(({ sel, tab, sub }) => {
       const p = document.querySelector(sel);
-      const tabSel = document.getElementById("tab-" + tab)?.getAttribute("aria-selected") === "true";
+      const tabSel = tab ? document.getElementById("tab-" + tab)?.getAttribute("aria-selected") === "true" : true;
+      const section = document.body.getAttribute("data-section");
+      const navSec = document.querySelector('.topnav a[aria-current="page"]')?.getAttribute("data-sec") || null;
+      // A title can repeat a sentence from the data that uses the word ("three undefined terms"). That is
+      // prose, so a hit is excused only when its surrounding words appear verbatim in the data.
+      const src = JSON.stringify(window.FERC_DATA || {}) + JSON.stringify(window.FERC_RECORD || {});
+      const authored = (val) => [...val.matchAll(/\b(undefined|NaN)\b/g)].every((x) => {
+        const ctx = val.slice(Math.max(0, x.index - 12), x.index + x[0].length + 12);
+        return ctx.length > x[0].length + 8 && src.includes(ctx);
+      });
       const subSel = sub ? document.getElementById("cmsub-" + sub)?.getAttribute("aria-selected") === "true" : true;
-      if (!p) return { missing: true, tabSel, subSel };
+      if (!p) return { missing: true, tabSel, subSel, section, navSec };
       const text = p.innerText || "";
       const holes = [];
       p.querySelectorAll("[href],[aria-label],[title]").forEach((el) => ["href", "aria-label", "title"].forEach((a) => {
-        const val = el.getAttribute(a); if (val && /\b(undefined|NaN)\b/.test(val)) holes.push(a + "=" + val.slice(0, 80));
+        const val = el.getAttribute(a); if (val && /\b(undefined|NaN)\b/.test(val) && !(a !== "href" && authored(val))) holes.push(a + "=" + val.slice(0, 80));
       }));
       const de = document.documentElement;
-      return { missing: false, tabSel, subSel, hidden: p.hidden || p.offsetParent === null, len: text.length,
+      return { missing: false, tabSel, subSel, section, navSec, hidden: p.hidden || p.offsetParent === null, len: text.length,
         undef: /\bundefined\b/.test(text), nan: /\bNaN\b/.test(text), attrHoles: holes, overflowX: de.scrollWidth - de.clientWidth,
         nodes: p.getElementsByTagName("*").length, docNodes: document.getElementsByTagName("*").length,
         heightVh: +(de.scrollHeight / innerHeight).toFixed(1), panelPx: Math.round(p.getBoundingClientRect().height) };
     }, v);
-    const name = v.sub ? `comments/${v.sub}` : v.tab;
+    const name = v.name || (v.sub ? `comments/${v.sub}` : v.tab);
     panels.push({ name, ...m });
     if (m.missing) { fail(vp.name, name, `panel ${v.sel} not in the DOM`); continue; }
     if (!m.tabSel || !m.subSel) fail(vp.name, name, `route ${v.hash} did not select its tab/sub-tab`);
+    if (m.section !== v.section || m.navSec !== v.section) fail(vp.name, name, `route ${v.hash} shows section ${m.section} and the masthead marks ${m.navSec}; expected ${v.section}`);
     if (m.hidden) fail(vp.name, name, "panel is hidden after routing to it");
     if (!m.len) fail(vp.name, name, "panel rendered no text");
     if (m.undef) fail(vp.name, name, "rendered text contains 'undefined'");
@@ -269,12 +311,41 @@ async function sweep(browser, vp, sink) {
   }
   if (!panels.length) fail(vp.name, "panels", "no panels were checked");
   const afterSweepRequests = await page.evaluate(() => 1 + performance.getEntriesByType("resource").length);
+
+  // Docket pages are static files outside the app. Each must carry the app's four section links, and
+  // one of those links must land on its section. The list comes from sitemap.xml, the same registry
+  // tools/build-seo.mjs writes, so a new docket page is checked without an edit here.
+  const appNav = await page.$$eval(".topnav a[data-sec]", (els) => els.map((e) => [e.getAttribute("href"), e.textContent.trim()]));
+  const xml = await (await fetch(new URL("sitemap.xml", BASE))).text();
+  const docketUrls = [...xml.matchAll(/<loc>[^<]*?\/(dockets\/[^<\/]+\/)<\/loc>/g)].map((x) => x[1]);
+  if (docketUrls.length < 7) fail(vp.name, "docket pages", `sitemap.xml lists ${docketUrls.length} docket pages, expected at least 7`);
+  const dockets = [];
+  for (const rel of docketUrls) {
+    await page.goto(new URL(rel, BASE).href, { waitUntil: "load" });
+    const d = await page.evaluate(() => {
+      const de = document.documentElement, text = document.body.innerText || "";
+      return { nav: [...document.querySelectorAll(".topnav a")].map((a) => [a.getAttribute("href").replace("../../", ""), a.textContent.trim()]),
+        h1: [...document.querySelectorAll("h1")].map((h) => h.textContent.trim()), overflowX: de.scrollWidth - de.clientWidth,
+        len: text.length, undef: /\b(undefined|NaN)\b/.test(text), home: !!document.querySelector('.masthead-home a[href="../../"]') };
+    });
+    dockets.push({ page: rel, ...d });
+    if (JSON.stringify(d.nav) !== JSON.stringify(appNav)) fail(vp.name, rel, `section links are ${JSON.stringify(d.nav)}, the app's are ${JSON.stringify(appNav)}`);
+    if (d.h1.length !== 1 || !/Docket /.test(d.h1[0] || "")) fail(vp.name, rel, `expected one h1 naming the docket, found ${JSON.stringify(d.h1)}`);
+    if (!d.home) fail(vp.name, rel, "the masthead has no link back to the site");
+    if (!d.len || d.undef) fail(vp.name, rel, d.len ? "rendered text contains undefined/NaN" : "page rendered no text");
+    if (d.overflowX !== 0) fail(vp.name, rel, `horizontal overflow ${d.overflowX}px`);
+  }
+  if (docketUrls.length) {
+    await page.evaluate(() => document.querySelector('.topnav a[href$="#markets"]').click());
+    await page.waitForFunction(() => document.body.getAttribute("data-section") === "markets", null, { timeout: 10000 })
+      .catch(() => fail(vp.name, docketUrls[docketUrls.length - 1], "its Markets link did not open the Markets section"));
+  }
   await ctx.close();
-  return { perf: { ...perf, requestsAfterSweep: afterSweepRequests }, panels };
+  return { perf: { ...perf, requestsAfterSweep: afterSweepRequests }, panels, dockets };
 }
 
 // ---- 2. interaction depth ----
-// Measured geometry of an element relative to the viewport and the sticky tablist.
+// Measured geometry of an element relative to the viewport and the bar under Record (hidden elsewhere).
 async function geom(page, handle) {
   return page.evaluate((el) => {
     if (!el || !el.isConnected) return null;
@@ -282,7 +353,7 @@ async function geom(page, handle) {
     if (!r.width && !r.height) return { visible: false };
     const tabs = document.querySelector(".tabs");
     const tr = tabs ? tabs.getBoundingClientRect() : null;
-    const occ = tr && tr.top <= 0.5 && !tabs.contains(el) ? tr.bottom : 0;   // stuck tablist covers the top
+    const occ = tr && tr.height && tr.top <= 0.5 && !tabs.contains(el) ? tr.bottom : 0;   // a stuck bar covers the top
     return { visible: true, top: r.top, left: r.left, right: r.right, h: r.height, vh: innerHeight, vw: innerWidth, occ };
   }, handle);
 }
@@ -417,8 +488,9 @@ async function main() {
         path: g.best ? (g.best.path.join(" > ") || "(none: on load)") + (g.best.note ? ` [${g.best.note}]` : "") : "" })), ["goal", "clicks", "typed", "hswipe", "scrollVh", "cost", "path"]));
     }
     const nPanels = Object.values(result.viewports).reduce((a, v) => a + v.panels.length, 0);
+    const nDockets = Object.values(result.viewports).reduce((a, v) => a + v.dockets.length, 0);
     const nGoals = Object.values(result.viewports).reduce((a, v) => a + v.depth.length, 0);
-    console.log(`\n${failures.length ? "✗" : "✓"} ${nPanels} panel checks · ${nGoals} goal measurements · ${failures.length} failure(s) · results + screenshots in ${OUT}`);
+    console.log(`\n${failures.length ? "✗" : "✓"} ${nPanels} panel checks · ${nDockets} docket page checks · ${nGoals} goal measurements · ${failures.length} failure(s) · results + screenshots in ${OUT}`);
     failures.forEach((f) => console.log(`  ✗ [${f.viewport}] ${f.area}: ${f.msg}`));
   }
   process.exit(failures.length ? 1 : 0);
