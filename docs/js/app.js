@@ -655,7 +655,8 @@
         '<span class="xw-sub">' + esc(c.ferc) + "</span></span>" + xwSummaryDots(c.key) + '<span class="acc-chev" aria-hidden="true">›</span></summary>' +
         '<div class="xw-body">' + xwBody(c) + "</div></details>";
     }).join("");
-    if (xwPending) { var k = xwPending; xwPending = null; openAt("xw-" + k); }
+    // The answers can arrive after the reader has moved on; open the row only while Compare is still showing.
+    if (xwPending) { var k = xwPending; xwPending = null; if (!panelFor("filings").hidden && subtabPick.filings === "compare") openAt("xw-" + k); }
   }
   document.addEventListener("click", function (ev) {
     var b = ev.target.closest && ev.target.closest(".xw-retry");
@@ -2642,6 +2643,7 @@
   }
   // Switch tabs from the hash/router, routing the Comments sub-state through the comments module.
   function goTab(tab, rest, focus) {
+    xwPending = null;   // a new route supersedes a reform row still waiting on its data
     // The reform rows moved from Now to Compare; the old address still opens them.
     if (tab === "overview" && /^reform\/[a-z]+$/.test(rest || "")) tab = "compare";
     if (tab === "record" && rest !== "other") { showRecord(); return; }
@@ -2913,6 +2915,7 @@
   function showRecord() {
     TABS.forEach(function (t) { var tab = tabFor(t); tab.setAttribute("aria-selected", "false"); tab.tabIndex = -1; panelFor(t).hidden = true; });
     tabFor("comments").tabIndex = 0;
+    if (!rendered.comments) pendingCommentsRoute = null;   // as activate() does: a link left before its data loaded is dropped
     setSection("record");
     document.getElementById("panel-record").hidden = false;
     if (history.replaceState) history.replaceState(null, "", "#record");
