@@ -977,5 +977,11 @@ Root cause is a code bug in all five. Status: Fixed, in the review-fixes commit 
   pointer.
 - **Page weight · the blocking first-load assets reached the 220 KB gzip budget.** Removed 51 CSS rules for
   18 classes nothing references and for the operator table this redesign retired (about 600 bytes gzip).
-- Regression tests: three in `tests/sections.test.mjs` (address writes, the withdrawn test against both
+- **Router · a reform row still waiting on `answers.json` pulled the reader back to Compare** after they
+  had moved to a market page. `goTab()` now drops the pending row, and the row opens only while Compare is
+  showing. Found by the Codex review of PR 53; reproduced with the data load delayed three seconds.
+- **Router · `showRecord()` kept a Comments link the reader had left before its data loaded,** so the
+  Comments tab replayed it later. It now drops the pending route, as `activate()` does. Same review;
+  reproduced with the script load delayed.
+- Regression tests: four in `tests/sections.test.mjs` (address writes, the withdrawn test against both
   filings' own text, the filter's section).

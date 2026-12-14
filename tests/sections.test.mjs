@@ -167,3 +167,12 @@ test("a filter is shown under Markets, where its controls are drawn", () => {
   assert.match(app, /panel\.classList\.toggle\("fg-filtering", active\);\n[^\n]*\n[^\n]*\n\s+if \(!panel\.hidden\) setSection\(active \? "markets"/);
   assert.match(css, /body\[data-section="markets"\] #panel-filings:not\(\.fg-themed\) \.fg-themes \{ display: none; \}/);
 });
+
+test("a route left before its data loads is not replayed later", () => {
+  // Found in review of PR 53: both were set by one route and consumed after the reader had gone elsewhere.
+  const go = app.slice(app.indexOf("function goTab(tab, rest, focus) {"));
+  assert.match(go.slice(0, 120), /xwPending = null;/, "goTab() drops a pending reform row before routing");
+  assert.match(app, /if \(xwPending\) \{[^\n]*subtabPick\.filings === "compare"\) openAt\(/, "the row opens only while Compare is showing");
+  const rec = app.slice(app.indexOf("function showRecord() {"), app.indexOf("function activate(name, focus) {"));
+  assert.match(rec, /if \(!rendered\.comments\) pendingCommentsRoute = null;/, "showRecord() drops a pending Comments route");
+});
