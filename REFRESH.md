@@ -590,3 +590,10 @@ figure in a bullet or value must appear in the quote under it. An empty paramete
 - **A ten-day sweep around three comment deadlines outruns one session's reading.** 95 filings with a document arrived in the window; 72 are replies in watched proceedings and 79 need comment summaries (about 380K body tokens). Commit the sweep and the FERC rulings first, then read in chunks with `tools/position-packet.mjs`; five tests (148, 150, 152, 204, 207) stay red until the queue is empty.
 - **Sources that produced something this run:** eLibrary sheets (all five FERC notices), pjm.com filings (the complaint). Web search found the complaint's docket and nothing on a governance tally or an auction result.
 
+
+### 2026-12-14 (clearing the reading queue)
+- **Read once, write both.** One Sonnet reader per chunk wrote each filing's comment summary and its position in the same pass. 79 filings (72 positions) cost 732,463 reader tokens in four chunks of about 20 (about 95K body tokens each), two at a time, against an estimate of 2 to 3 million.
+- **Gate by script before any audit.** Readers wrote positions to one scratch file per filing (never `perspectives.json` directly), and a script checked the quote against `docs/reading/<slug>/source.json` on the cited page, the stance vocabulary, the slugs and the copy rules. A merge step appended the passing entries.
+- **A letter can be longer than it needs.** Sierra Club 20261208-5093 is a 3-page cover letter plus 93 form letters; pages 1 to 4 carry it.
+- **eLibrary's titles can undersell a filing.** EEI filed one letter under NYISO, PJM and CAISO dockets (20261207-5201, -5204, -5230) with identical page text.
+- **Not checked:** several Dec 7 filings say a federal law affecting these dockets was enacted on Dec 3 (readers saw it called BAAJA). Trace it to a primary source on the next run.

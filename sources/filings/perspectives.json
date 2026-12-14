@@ -4556,5 +4556,23 @@
     "quote_page": 4,
     "target": "SPP's Price Adaptive Load Service filing",
     "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5035"
+  },
+  {
+    "slugs": [
+      "filing-er27-25-miso-lars",
+      "rec-20261208-5081"
+    ],
+    "theme": "Review timetable",
+    "title": "Clean energy groups ask FERC to consolidate three MISO filings",
+    "speaker": "Sierra Club, Natural Resources Defense Council, Sustainable FERC Project, Fresh Energy, Clean Grid Alliance, Community Collaboration on Climate Change and Michigan Environmental Justice Coalition",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The groups move to consolidate MISO's zero injection, resource study and large load filings and set a paper hearing, saying the separate study processes cannot see one another. If FERC declines and MISO does not fix them, they ask it to reject the affected provisions.",
+    "locator": "PDF pp. 1 to 9",
+    "stance": "procedural",
+    "quote": "The Commission should consolidate the ZGIA, LARS, and Omnibus filings and establish paper hearing procedures.",
+    "quote_page": 6,
+    "target": "MISO's ZGIA, LARS and large load filings",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5081"
   }
 ]
