@@ -104,7 +104,8 @@ def main() -> int:
     rows: dict[str, dict] = {}
     for f in sorted(a.sheets.glob("*.json")):
         sheet = json.loads(f.read_text())
-        if sheet.get("status") != "checked":
+        # refresh.sh --sweep writes new-rows.json (a list) and candidate-baseline.json beside the sheets.
+        if not isinstance(sheet, dict) or sheet.get("status") != "checked":
             logging.warning("skipping unchecked sheet %s", f.name)
             continue
         for r in sheet["records"]:

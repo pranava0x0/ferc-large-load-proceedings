@@ -1,0 +1,216 @@
+--- PAGE 1 ---
+Tech4Biz Solutions Private Limited 
+NGR Arcade, 4th Floor, HSR Layout Sector 1 
+Bengaluru, Karnataka 560102, India 
+yasha.khandelwal@tech4biz.io 
+November 26, 2026 
+FILED 
+E!IORETAF-( OF THE 
+'?,GY 
+SSIOU 
+i .. 
+-, 
+il 
+U 
+I G 
+I N 
+A 
+L 
+, 
+' 1\ 
+0 
+Re: 
+PJM Interconnection, L.L.C., Docket No. ER27-522-000
+ 
+Comments of Tech4Biz Solutions Private Limited 
+Dear Secretary Reese: 
+Enclosed for filing in the above docket is the original of the Comments of 
+Tech4Biz Solutions Private Limited, submitted in response to the Commission's 
+Combined Notice of Filings #1 issued on November 18, 2026, which set a comment date 
+of December 7, 2026. 
+Tech4Biz is based in India. The FERC Online registration form accepts addresses 
+in the United States, Canada, and Mexico only, so Tech4Biz could not complete the full 
+eRegistration that eFiling requires. Tech4Biz is therefore filing by courier delivery under 
+18 C.F.R. § 385.2001(a)(1)(ii). A copy has been served on the applicant, PJM 
+Interconnection, L.L.C., by electronic mail. 
+Please direct any questions about this filing to me at 
+yasha.khandelwal@tech4biz.io. 
+Resp tfully submitted, 
+Yasha Khandelwal 
+Co-founder and Chief Executive Officer 
+Tech4Biz Solutions Private Limited 
+Enclosure 
+The Honorable Debbie-Anne A. Reese 
+Secretary 
+Federal Energy Regulatory Commission 
+12225 Wilkins Avenue 
+Rockville, Maryland 20852
+--- PAGE 2 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+PJM Interconnection, L.L.C. 
+) 
+Docket No. ER27-522-000 
+COMMENTS OF TECH4BIZ SOLUTIONS PRIVATE LIMITED 
+In response to the Commission's Combined Notice of Filings #1 issued on 
+November 18, 2026, Tech4Biz Solutions Private Limited ("Tech4Biz") submits these 
+comments on the November 16, 2026 filing by PJM Interconnection, L.L.C. ("PJM") on 
+operational requirements for Large Computational Load. 
+Tech4Biz supports the Commission's acceptance of PJM's proposal. These 
+comments concern the technical criteria that proposed Tariff, Part III, section 28.2 places 
+in the PJM Manuals. PJM states that it is "at an advanced stage of the process for 
+developing Manual language for the ride-through requirement" (Transmittal Letter at 3). 
+Tech4Biz offers three suggestions that would help facility owners, Transmission 
+Owners, and PJM apply those criteria the same way. Documents cited in short form are 
+listed at the end. 
+I. COMMUNICATIONS 
+Please direct communications about these comments to: 
+Yasha Khandelwal 
+Co-founder and Chief Executive Officer 
+Tech4Biz Solutions Private Limited 
+NGR Arcade, 4th Floor, HSR Layout Sector 1 
+Bengaluru, Karnataka 560102, India 
+yasha.khandelwal@tech4biz.io 
+II. ABOUT TECH4BIZ 
+Tech4Biz is an engineering company based in Bengaluru, India. It develops and 
+maintains ridethrough, an open-source tool released under the MIT license. The tool 
+grades a computational facility's response to a recorded or simulated voltage disturbance
+--- PAGE 3 ---
+against a published ride-through requirement. 
+ridethrough currently covers ERGOT Nodal Operating Guide Section 2.15 and 
+Energinet Technical Regulation 3.4.3. Its public repository lists which ERCOT clauses it 
+grades, and includes scripts that check its ERGOT ride-through tables and voltage 
+requirement values against the published rule text 
+(github.com/tech4biz-yasha/ridethrough; DOI 10.5281/zenodo.23622860). Tech4Biz is 
+not a PJM Member and does not take transmission service in the PJM Region. 
+Building the tool required Tech4Biz to decide how time is counted when a voltage 
+event does not sit inside a single row of a ride-through table. The suggestions below come 
+from that work. 
+III. COMMENTS 
+A. The Manual should state how time is counted across voltage bands and 
+across repeated sags 
+PJM's draft Manual 14B, Attachment D-2 would require transmission customers 
+to ensure that a Large Computational Load rides through "the voltage conditions of the 
+magnitude and duration specified in Table 1 and Figure 1" (October 6 Presentation, slide 
+12). Table 1 sets minimum ride-through times by voltage band, for example 2.0 seconds 
+for 0.80 ≤ V < 0.90 per unit and 0.25 seconds for V < 0.50 per unit (slide 10). 
+That is clear for a sag that stays in one band. A recorded disturbance can pass 
+through several bands, for example a deep sag while a fault is on the system followed by a 
+partial recovery after it clears. PJM also notes that fault and reclose operations "can result 
+in multiple voltage sags and swells occurring over a relatively short period" (PJM Q&A at 
+5). 
+For frequency, the draft states how time is counted: "The specified durations of 
+Table 2 are cumulative over one or more disturbances within a 10-minute time period" 
+(slide 17). The voltage requirements have no matching sentence. Two simple cases show
+--- PAGE 4 ---
+why the choice matters. 
+1.
+Voltage falls to 0.45 per unit for 0.2 seconds, then sits at 0.85 per unit for 1.9 
+seconds before returning above 0.90 per unit. Counted band by band, the event 
+spends 0.2 seconds below 0.50 per unit (limit 0.25 seconds) and 1.9 seconds 
+between 0.80 and 0.90 per unit (limit 2.0 seconds), so the facility must ride 
+through. Counted as total time below 0.90 per unit, the event lasts 2.1 seconds, 
+which exceeds the 2.0 seconds allowed in that band, so the facility is not required 
+to ride through. 
+2.
+Six sags to 0.85 per unit, each lasting 0.4 seconds, occur within 90 seconds. 
+Assessed one at a time, each sag is well inside the 2.0 seconds allowed in that 
+band. Added together, as the draft does for frequency, they total 2.4 seconds, 
+which exceeds that band's 2.0 seconds. 
+In each case one reading requires the facility to stay connected and the other does 
+not. The draft's requirement for sags between 0.50 and 0.90 per unit depends on the same 
+answer, because it applies when voltage returns "within the applicable ride-through 
+duration specified in Table 1" (slide 13). 
+The answer also matters when recorded events are reviewed. PJM's witness 
+reports Dominion's finding that most Large Computational Load tripping during the July 
+22, 2026 event "occurred within PJM's proposed voltage ride-through envelope" (Choi 
+Declaration ¶ 9). 
+Tech4Biz asks that Attachment D-2 state whether voltage durations are counted 
+per band, as total time below each band's upper edge, or by another method. It should also 
+state whether time accumulates across separate sags within a stated period. For ERCOT's 
+corresponding table, Tech4Biz's tool counts total time below each band's upper edge 
+within a single excursion and assesses separate sags one at a time. Its documentation 
+identifies the first of these as Tech4Biz's own reading.
+--- PAGE 5 ---
+A related point: the repeated-sag provision refers to "a 90-second period specified 
+by the applicable TO" (slide 14). It would help to clarify whether the 90 seconds is fixed 
+by PJM or set by each Transmission Owner. 
+B. Reference cases and dated values would keep assessments consistent as 
+parameters change 
+PJM states that facilities will be required to demonstrate compliance "through the 
+submission of applicable models and supporting technical information," and intends to 
+provide guidance on modeling requirements (PJM Q&A at 1). PJM's witness explains that 
+PJM should have "the flexibility to adjust the voltage and frequency ride-through 
+parameters in a timely manner" (Choi Declaration ¶ 9). 
+Tech4Biz agrees that this flexibility is valuable while computational load grows 
+quickly. It also means facility owners, model developers, and Transmission Owners need 
+a dependable way to see which values apply and how PJM judges a given event. 
+Tech4Biz suggests that PJM publish, alongside Attachment D-2: 
+1.
+A small set of reference voltage and frequency profiles, including multi-band and 
+repeated-sag cases like those above, each with the result the Manual requires 
+(must ride through, or is not required to). 
+2.
+Each revision of the Table 1 and Table 2 values with its effective date, in a 
+machine-readable file next to the Manual text. 
+With these, anyone can check a model study, a vendor claim, or a software tool 
+against PJM's own answers before a submission reaches PJM. Tech4Biz will add 
+Attachment D-2 to ridethrough once PJM finalizes it, and would be glad to contribute 
+candidate reference cases. 
+C. Transmission Owner requirements above the PJM minimum should be 
+published in one place 
+Proposed section 28.2 lets an Eligible Customer or Transmission Owner set 
+requirements "more stringent than the minimum requirements established by
+--- PAGE 6 ---
+Transmission Provider" and modify them as conditions change (Attachment B at 23). 
+Asked how such requirements would be reviewed and published, PJM said it "will 
+continue to consider stakeholder feedback regarding transparency, coordination, and 
+communication of any Transmission Owner-specific requirements" (PJM Q&A at 4-5). 
+Tech4Biz suggests that PJM post every Transmission Owner's additional 
+requirements on one PJM web page, in the same table format as Tables 1 and 2, with 
+effective dates. A facility could then confirm which requirement applies at its location. It 
+would also make it easier to see that requirements are "applied in a not unduly 
+discriminatory manner," as section 28.2 requires (Attachment B at 23). 
+IV. CONCLUSION 
+Tech4Biz respectfully asks the Commission to accept PJM's proposal and to 
+encourage PJM to address the points above as it finalizes Manual 14B, Attachment D-2. 
+Respectfully submitted, 
+Yasha K andelwal 
+Co-founder and Chief Executive Officer 
+Tech4Biz Solutions Private Limited 
+NGR Arcade, 4th Floor, HSR Layout Sector 1 
+Bengaluru, Karnataka 560102, India 
+yasha.khandelwal@tech4biz.io 
+Dated: November 26, 2026 
+DOCUMENTS CITED 
+PJM Interconnection, L.L.C., Transmittal Letter, Docket No. ER27-522-000 (Nov. 
+16, 2026) ("Transmittal Letter"). 
+Attachment B to the Transmittal Letter, Revisions to the PJM Open Access 
+Transmission Tariff (Clean Format) ("Attachment B").
+--- PAGE 7 ---
+•
+Attachment D to the Transmittal Letter, Declaration of Byoungkon Choi ("Choi 
+Declaration"). 
+•
+PJM Interconnection, L.L.C., PJM Large Computational Load (LCL) Ride-Through 
+Requirements, Planning Committee presentation (Oct. 6, 2026) ("October 6 
+Presentation"), cited in notes 9 and 28 of the Transmittal Letter: 
+https://www.pjm.com/-/media/DotCom/committees-groups/ 
+committees/pc/2026/20261006/ 
+20261006-item-07-b---1-Icl-ride-through-requirements-solution---presentation.pdf 
+•
+PJM Interconnection, L.L.C., Q & A on Large Computational Load Ride-Through 
+Requirements (Oct. 6, 2026) ("PJM Q&A"), cited in note 24 of the Transmittal 
+Letter: 
+https://www.pjm.com/-/media/DotCom/committees-groups/ 
+committees/pc/2026/20261006/ 
+20261006-item-07-b---3-qa-on-lcl-rt-requirements.pdf 
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served the foregoing document by electronic 
+mail on the applicant, PJM Interconnection, L.L.C., at the addresses designated for 
+service in its filing, in accordance with Rule 2010 of the Commission's Rules of Practice 
+and Procedure, 18 C.F.R. § 385.2010. 
+Dated at Bengaluru, India, this 26th day of November, 2026. 
+NJ,-7L---------
+Yasha Khandelwal
