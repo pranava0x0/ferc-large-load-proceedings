@@ -1,0 +1,1089 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+) 
+PJM Interconnection, L.L.C. 
+ ) 
+ ) 
+ Docket No. ER27-522-000
+ 
+MOTION TO INTERVENE AND  
+PROTEST OF THE DATA CENTER COALITION 
+ 
+Pursuant to Rules 211, 212, and 214 of the Rules of Practice and Procedure of the Federal 
+Energy Regulatory Commission (“FERC” or the “Commission”)1 and the Commission’s 
+November 18, 2026 Combined Notice of Filings #1,2 the Data Center Coalition (“DCC”)3 hereby 
+moves to intervene and submits this protest of PJM Interconnection, L.L.C.’s (“PJM”) proposed 
+operational requirements for Large Computational Loads.4 
+I. 
+INTRODUCTION 
+Maintaining grid reliability is a top priority for DCC and its members.  Data centers depend 
+on a reliable grid to deliver the services that underpin the modern economy.  DCC and its members 
+recognize that PJM hosts a significant and growing share of the nation’s computational load and 
+that PJM has experienced several load-transfer events in recent years.5  DCC also recognizes that 
+the operational characteristics of computational loads may warrant the application of certain new 
+ 
+1 18 C.F.R. §§ 385.211, 385.212 and 385.214. 
+2 PJM Interconnection, L.L.C., et al., Docket Nos. ER27-522-000, et al., Combined Notice of Filings #1 
+(Nov. 18, 2026).  
+3 The DCC is a membership organization of leading data center owners and operators.  Public testimony and 
+written comments submitted by DCC do not necessarily reflect the views of each individual DCC member.  A list of 
+current DCC members is accessible at https://www.datacentercoalition.org/members. 
+4 PJM Interconnection, L.L.C., Docket No. ER27-522-000, Proposal to Address Operational Requirements 
+for Large Computational Load and Establish an Annual Transmission Service Reporting Requirement (Nov. 16, 2026) 
+(“Operational Requirements Filing”).  
+5 Operational Requirements Filing, Transmittal Letter at 5-6; id., Att. D, Declaration of Byoungkon Choi on 
+Behalf of PJM Interconnection, L.L.C. ¶ 8.
+--- PAGE 2 ---
+- 2 - 
+ride-through, ramping, and other operational requirements to transmission customers serving 
+Large Computational Loads that are interconnected to the transmission system.   
+DCC appreciates PJM’s efforts to develop operational requirements to address the 
+Commission’s concern that the “Tariff does not specify ramp rate or ride-through requirements 
+with which the transmission customer taking transmission service on behalf of the large load must 
+comply.”6  But PJM’s filing does not close the gap identified by the Commission.  While PJM’s 
+proposed tariff revisions state that Eligible Customers serving Large Computational Loads will be 
+subject to ride-through requirements, ramp rate limitations, electromagnetic transient (“EMT”) 
+performance requirements, and other requirements, PJM’s proposed tariff revisions do not 
+prescribe any substantive requirements or provide notice of the substantive obligations that 
+customers will be required to meet.  Instead, PJM states that it plans to develop the substance of 
+most of these requirements through stakeholder processes in 2027 and to include these 
+requirements in its business practice manuals.7  The result is a framework under which Eligible 
+Customers serving Large Computational Loads will be left in the dark about the requirements that 
+will govern their service and PJM effectively receives a blank check to impose, and later change, 
+whatever standards it ultimately places in its manuals, without any Commission review or 
+oversight.   
+PJM proposes to compound the uncertainty for customers by authorizing each Eligible 
+Customer or Transmission Owner to establish its own ride-through requirements so long as such 
+ 
+6 PJM Interconnection, L.L.C., et al., 195 FERC ¶ 61,211, at P 64 (2026) (“Show Cause Order”). 
+7 Operational Requirements Filing, Transmittal Letter at 10 (“The Manual language will be developed and 
+specified in the PJM Manuals only after PJM has undergone the requisite additional study and stakeholder engagement 
+in 2027”); id. at 24 (“With respect to other ongoing operational requirements applicable to Eligible Customers taking 
+transmission on behalf of Large Computational Load, PJM is committed to developing Manual language through the 
+stakeholder process starting in early 2027”); id., Proposed Tariff, Part III § 28.2(B)-(I).
+--- PAGE 3 ---
+- 3 - 
+requirements are no less stringent than the minimum requirements set forth in the PJM manuals.8  
+This means that even where a Large Computational Load has complied with the ride-through 
+requirements imposed by PJM, it could be required to make additional investments at any time to 
+meet heightened standards that are unilaterally imposed by an Eligible Customer or Transmission 
+Owner based on a seemingly unlimited list of considerations by the Eligible Customer or the 
+Transmission Owner.9  The practical effect is that the operative requirements applicable to a large 
+load could vary from zone to zone and change without notice—with no Commission oversight at 
+any level. 
+PJM also proposes to apply these yet-to-be-developed requirements to Large 
+Computational Loads that have commenced operation or met certain development milestones by 
+the proposed effective date of its tariff revisions with no grandfathering or meaningful transition 
+period.  PJM’s only accommodation for these facilities is a short compliance period applicable to 
+the ride-through requirement alone.10  That approach cannot be reconciled with the Commission’s 
+finding that responses to the Show Cause Order must avoid disrupting existing commercial 
+arrangements and be limited to prospective reforms.11  Under PJM’s proposal, facilities that were 
+designed, financed, and constructed in reliance on the rules in effect at the time—and that are 
+already serving customers or in advanced stages of development—could be required to redesign 
+or retrofit their facilities to meet standards that do not yet exist on a timeline that may begin running 
+before the standards are even finalized.  Such retrofits would require new equipment that would 
+take years to engineer, procure, and install; construction and coordinated outages at facilities 
+ 
+8 Id., Proposed Tariff, Part III § 28.2(B); id., Transmittal Letter at 13-16.  
+9 Id., Proposed Tariff, Part III § 28.2(B). 
+10 See id., Part III § 28.2(B). 
+11 Show Cause Order at PP 5, 38 (“This proceeding is not intended to disrupt existing commercial 
+arrangements, but rather to establish prospective reforms”).
+--- PAGE 4 ---
+- 4 - 
+already in operation; and significant investments that were not contemplated when these facilities 
+were financed and/or developed or when the owner of a Large Computational Load executed leases 
+with its tenants or other commercial contracts.   
+DCC recognizes that PJM’s proposal is driven by a desire to maintain the reliability of the 
+transmission system and to protect the public interest.  But imposing new operational requirements 
+on projects that are already in operation or that have achieved material development milestones, 
+without a reasonable transition period advances neither objective.  Operational requirements will 
+maintain reliability only if the projects subject to them can take the steps necessary to comply. 
+That requires not only that the standards PJM ultimately adopts be technically sound, but also that 
+PJM establish a process that provides Large Computational Loads the time necessary to engineer, 
+procure, install, and commission the equipment needed to bring them into compliance.  At the 
+same time, adopting standards that cannot be met with commercially available technology, or that 
+can be satisfied only by halting construction of a data center for years at a cost of hundreds of 
+millions or even billions of dollars, has the potential to significantly impair the continued 
+development of a sector that is vital to the national interest and is inconsistent with the Show Cause 
+Order’s objective of ensuring “the timely, efficient, and reliable integration of large and co-located 
+loads onto the transmission system.”12  
+A more careful balance must be struck that provides customers with clear notice of the 
+requirements that they will be required to comply with, that ensures that any standards that are 
+adopted are technically sound, and that provides a feasible timeline for implementation.  Although 
+DCC believes that the Commission should reject the Operational Requirements Filing, DCC 
+ 
+12 Id. at P 2.
+--- PAGE 5 ---
+- 5 - 
+requests that the Commission’s order provide guidance to PJM on how its framework should be 
+reformed consistent with the following principles:  
+• Any substantive standards adopted by PJM and/or a Transmission Owner should be 
+filed with the Commission and included in the tariff to provide parties with the notice 
+required by the Federal Power Act (“FPA”) and the information needed to bring their 
+projects into compliance, and to provide the Commission and interested parties the 
+opportunity to ensure that standards are technically sound, carefully considered, and 
+capable of mitigating reliability risks. 
+• Where possible, the standards adopted within the PJM region should be aligned with 
+applicable North American Electric Reliability Corporation (“NERC”) standards 
+except where a demonstrated regional reliability need requires a separate standard. 
+• Any standards, or changes to the standards, should be accompanied by an 
+implementation timeline that is based on an objective assessment of the time necessary 
+to bring those projects that will be subject to the standard into compliance.  
+• Finally, the tariff should include a process under which individual customers may 
+obtain an exemption or extension of the time to comply with ride-through, ramp rate, 
+or other requirements where redesigns and/or retrofits of new equipment are required 
+upon a demonstration that compliance would be infeasible, lead to undue delays, be 
+cost prohibitive, or cannot be achieved during the applicable timeline. 
+Rejecting PJM’s filing need not, and should not, delay efforts to address the reliability 
+concerns that motivated it.  Even once standards are developed and approved, implementation will 
+take time.  This is particularly true of ride-through requirements, which are the requirements most 
+directly aimed at the load transfer events PJM has experienced over the past three years.  
+Equipment procurement and supply chain constraints, engineering and design work, construction, 
+and the need to schedule outages means that bringing existing projects into compliance with these 
+standards will take years—regardless of whatever implementation period PJM may include in its 
+tariff.  DCC therefore urges the Commission to direct PJM, as it develops and finalizes its 
+operational requirements, to work collaboratively with data center developers and Transmission 
+Owners on interim measures that can mitigate reliability risks while permanent operational 
+requirements are established.  At a minimum, this should include the following three steps.
+--- PAGE 6 ---
+- 6 - 
+First, PJM should conduct studies that identify the actual risks that load transfer events 
+pose to the PJM transmission system.  These studies should determine the magnitude of load loss 
+that creates a reliability concern on PJM’s system and the system conditions and scenarios under 
+which that concern arises.  The Electric Reliability Council of Texas, Inc. (“ERCOT”) performed 
+a similar analysis earlier this year, which identified 3,200 MW as the current limit for load loss 
+events.13  To DCC’s knowledge, PJM has not undertaken a comparable analysis.  Conducting a 
+ride-through assessment would ensure that PJM, the Commission, and the industry develop a 
+shared understanding of the scale of the risks, allow PJM and stakeholders to work to identify 
+measures that can be taken in the near term to mitigate those risks, and support the development 
+of long-term reliability standards.   
+Second, PJM should work with utilities and data center developers to maximize the ride-
+through capability of existing projects using equipment already installed or procured.  In many 
+cases, data center developers can improve ride-through performance in the near term by adjusting 
+settings and software configurations to maximize the performance of existing equipment.  While 
+these measures would not be sufficient to allow an existing data center to meet the new ride-
+through requirements that are being considered by PJM, they can offer meaningful reliability 
+benefits now, without the delays associated with redesigning and retrofitting facilities.  
+Third, operational data centers and their interconnecting transmission owners should 
+conduct joint protection and control coordination assessments, with the technical protection and 
+control experts on both sides working directly together.  These assessments should evaluate how 
+faults and disturbances propagate between the transmission system and data center facilities.  
+ 
+13 See Elec. Reliability Council of Texas, Final Ad Hoc Interim Voltage Ride-Through Assessment for Large 
+Loads 
+Requesting 
+Initial 
+Energization 
+Before 
+July 
+1, 
+2026 
+(May 
+21, 
+2026), 
+available 
+at: 
+https://www.ercot.com/files/docs/2026/05/21/Final-Interim-LL-VRT-assessment-update-
+_20260521_LLWG_rev1.pdf.
+--- PAGE 7 ---
+- 7 - 
+Issues to examine include transmission line reclosing practices, protection clearing times, and 
+under- and over-voltage and frequency settings.  The goal should be to identify improvements that 
+can be made to both existing data center projects and existing transmission facilities to reduce the 
+risk of ride-through-related load loss.  
+Collectively, these measures would allow PJM and the data center industry to begin 
+reducing reliability risks immediately, inform the development of permanent standards with actual 
+system data, and do so without the risks of imposing untested requirements through unfiled 
+manuals. 
+II. 
+PROTEST 
+A. 
+PJM Has Not Met Its Burden To Demonstrate That Its Proposal Is Just, 
+Reasonable, And Not Unduly Discriminatory 
+1. 
+PJM Has Not Demonstrated That Its Proposed Operational 
+Requirements Are Just, Reasonable, Or Capable Of Maintaining 
+Reliability 
+PJM has the burden under Section 205 of the FPA of demonstrating that its proposed tariff 
+revisions are just, reasonable, and not unduly discriminatory or preferential.14  Yet, PJM has not 
+provided any evidence demonstrating that the requirements that it is proposing to impose on 
+Computational Loads meet this standard or are capable of safeguarding reliability.  Indeed, PJM 
+has not proposed any substantive operational requirements in its filing.  Instead, PJM’s proposed 
+tariff language merely contains references to its manuals where these standards will be contained 
+once they are developed.  
+PJM’s approach raises a basic problem.  Even if the FPA allowed PJM to simply cross-
+reference manuals where any standards that are developed will be contained—which, as addressed 
+below, it does not—PJM’s failure to file the standards that it will apply to Large Computational 
+ 
+14 16 U.S.C. § 824d.
+--- PAGE 8 ---
+- 8 - 
+Loads means that the Commission does not have any record evidence that would provide it a basis 
+for assessing the merits of PJM’s proposed tariff provisions.  The Commission does not have any 
+information about the obligations that will be imposed on Eligible Customers serving Large 
+Computational Loads, the impact that they will have on customers, or whether they will be capable 
+of addressing the reliability issues that it cites as the basis for the filing.  Nor can the Commission 
+presume that the tariff revisions are just and reasonable merely because they reference categories 
+of requirements that may be needed to ensure that Large Computational Loads can be reliably 
+integrated into the grid.   
+The reason that PJM has not filed the substance of the operational requirements with FERC 
+is simple.  The operational requirements have not been developed yet.  PJM states that it is in an 
+“advanced stage of the process for developing Manual language” for one of the myriad 
+requirements that it proposes to reference in its manuals: the ride-through requirement.15  With 
+respect to the remaining standards, PJM states that it “plans to commence stakeholder engagement 
+in early 2027 to develop Manual language and requirements applicable to other operational 
+requirements set forth in the Show Cause Order.”16  In other words, PJM has proposed to revise 
+its tariff to provide itself the authority to impose operational requirements on Eligible Customers 
+serving Large Computational Loads before any of the substantive standards have been developed.   
+PJM’s filing in this proceeding is premature and reverses the logical order for developing 
+and implementing tariff language.  Rather than developing the operational requirements that will 
+apply to Large Computational Loads and then making a filing with the Commission proposing to 
+revise its tariff to implement these standards, PJM has proposed to revise its tariff when PJM itself 
+ 
+15 Operational Requirements Filing, Transmittal Letter at 3. 
+16 Id. at 3-4 (emphasis added).
+--- PAGE 9 ---
+- 9 - 
+does not actually know what standards it ultimately will adopt.  Indeed, it is not even clear that all 
+the categories of requirements referenced in the proposed tariff language will be developed or 
+implemented.  
+ 
+The operational requirements imposed on Eligible Customers taking service on behalf of 
+Large Computational Loads will have profound implications for both system reliability and the 
+continued security and prosperity of the United States.  No one disputes that maintaining the 
+reliability of the bulk electric system is critical.  But the data centers currently operating or being 
+developed in PJM are not merely large loads to be managed; they are critical infrastructure 
+underpinning the nation’s economic competitiveness, technological leadership, and national 
+security.  If PJM adopts standards and implementation timelines that are unworkable, it will not 
+only leave the underlying reliability issues unresolved, but it has the potential to do irreparable 
+harm to a vital commercial sector at a pivotal time of development and when foreign competitors 
+are actively seeking to displace the United States’ leadership.   
+ 
+The significance of the issues at stake creates a paramount need for Commission oversight.  
+The operational requirements imposed on Large Computational Loads are simply too important to 
+leave to unfiled manuals developed through a future stakeholder process without meaningful 
+procedural protections or Commission oversight.  The Commission must play a role in ensuring 
+that the operational requirements that are adopted by PJM effectively mitigate reliability risk while 
+giving due consideration to the settled expectations of the industry by establishing a balanced and 
+workable compliance framework.  PJM’s proposal to relegate the standards to a future manual 
+takes the Commission out of the equation and deprives it of the information necessary to evaluate 
+whether the tariff revisions that have been proposed are just and reasonable.
+--- PAGE 10 ---
+- 10 - 
+DCC does not doubt that PJM will do its best to establish workable operational 
+requirements.  But the reality is that this is an emerging and complicated area.  The need for distinct 
+standards for Eligible Customers serving Large Computational Loads only recently became 
+apparent.  What standards are necessary to mitigate reliability risks, the content of these standards, 
+and the extent to which these standards can be met using existing technology are all issues that 
+remain subject to debate by NERC, grid operators, transmission owners, data center developers, 
+equipment manufacturers, and other industry participants.  The Commission has a critical role to 
+play in ensuring that this debate is resolved in a manner that is consistent with the objective of 
+maintaining the reliability of the grid and the broader public interest.  
+Indeed, Section 215 of the FPA reflects Congress’s determination that FERC must play a 
+leading role in “ensuring a stable and reliable nationwide power grid.”17  Although PJM’s filing in 
+this proceeding is governed by Section 205 of the FPA, the operational standards that are adopted 
+by PJM—which overlap in part with standards being developed by NERC—are likely to be no 
+less consequential than those that the Commission approves under Section 215.  It would be an 
+abdication of the Commission’s responsibility to allow PJM and other grid operators to impose 
+reliability standards through unfiled manuals that are not subject to Commission oversight. 
+In short, PJM’s approach deprives the Commission and commenters of any ability to 
+evaluate whether PJM’s requirements are just and reasonable.  Without the operative standards 
+before it, the Commission cannot determine whether the requirements are supported by 
+demonstrated reliability needs, reasonably tailored to the risks PJM identifies, or technically 
+feasible for existing and planned facilities.  PJM’s own witness concedes that PJM is not proposing 
+specific ramp-rate and design-envelope requirements because “further analysis is needed to define 
+ 
+17 New York v. FERC, 783 F.3d 946, 950 (2nd Cir. 2015).  See also 16 U.S.C. § 824o.
+--- PAGE 11 ---
+- 11 - 
+appropriate performance expectations, verify implementation feasibility, and assess potential 
+impacts on existing and planned facilities.”18  The Commission is thus being asked to accept 
+requirements whose feasibility and impacts PJM itself has not yet assessed. 
+Because PJM has not provided any evidence demonstrating that the operational 
+requirements that it proposes to impose on customers taking service on behalf of Large 
+Computational Loads are just and reasonable, the Commission should reject the filing without 
+prejudice to PJM making a filing revising its tariff to incorporate the operative standards in the 
+tariff supported by evidence demonstrating the standards will address reliability risks and lead to 
+just and reasonable results. 
+2. 
+PJM Has Not Demonstrated That Its Proposed Treatment Of Existing 
+Large Loads And Transitional Large Computational Loads Is Just And 
+Reasonable 
+PJM also has not demonstrated that its proposed application of these operational 
+requirements to customers serving Large Computational Loads that are in operation or 
+development is just, reasonable, or consistent with the Show Cause Order.  The Show Cause Order 
+explicitly recognized that the discussed reforms are “not intended to disrupt existing commercial 
+arrangements, but rather to establish prospective reforms.”19  The Commission explained that any 
+tariff revisions should “propose a reasonable implementation period to ensure minimal disruption 
+to such existing commercial arrangements,” and that any Section 205 filing should “provide a 
+reasoned explanation for how the proposal will avoid disrupting existing commercial 
+arrangements.”20  The Commission more recently reiterated these concerns in rejecting PJM’s 
+ 
+18 Operational Requirements Filing, Att. D, Declaration of Byoungkon Choi on Behalf of PJM 
+Interconnection, L.L.C. ¶ 10. 
+19 Show Cause Order at PP 5, 38. 
+20 Id.
+--- PAGE 12 ---
+- 12 - 
+Interim Resource Adequacy Service proposal, encouraging PJM to address how future tariff 
+reforms would “protect existing commercial arrangements.”21 
+PJM’s proposal does not meet this standard.  Under PJM’s proposal, existing large loads 
+that have “achieved commercial operation” prior to the effective date of PJM’s filing would be 
+swept into the category of “Transitional Large Computational Load,” together with facilities that 
+are well under-development and that have initiated interconnection studies, executed agreements, 
+or commenced construction.22  PJM then proposes to apply its operational requirements to all 
+Transitional Large Computational Loads with no grandfathering of any kind.23 
+PJM’s sole accommodation for Transitional Large Computational Load is a provision 
+requiring Eligible Customers serving Transitional Large Computational Load to achieve 
+compliance with its ride-through requirements “no later than [61 days from filing plus one year], 
+or within one (1) year of its Commercial Operation Date, whichever is later.”24  Given PJM’s 
+requested January 16, 2027 effective date, this means that every facility that reached commercial 
+operation before approximately January 2027—potentially including the approximately 10 
+gigawatts (“GW”) of computational load already operating in PJM25—would be required to 
+comply with PJM’s ride-through requirements—which have not yet been established—by 
+approximately January 2028. 
+That period is inadequate on its face because it bears no relationship to the time required 
+to bring an existing facility into compliance.  As an initial matter, the limited transition period that 
+ 
+21 PJM Interconnection, L.L.C., 197 FERC ¶ 61,019, at P 31 (2026). 
+22 Operational Requirements Filing, Proposed Tariff, Part I, Definitions L-M-N (Large Computational Load). 
+23 Id., Transmittal Letter at 18-19. 
+24 Id., Proposed Tariff, Part III § 28.2(B). 
+25 Id., Transmittal Letter at 5, 18; id., Att. D, Declaration of Byoungkon Choi on Behalf of PJM 
+Interconnection, L.L.C. ¶ 8.
+--- PAGE 13 ---
+- 13 - 
+PJM offers for ride-through requirements would begin running from the effective date of the tariff 
+revisions, not from the date the actual ride-through standards are finalized and published in the 
+manuals.  The time available to existing facilities to evaluate the standards, engineer solutions, 
+procure equipment, obtain any necessary permits, and schedule outages to install retrofits could 
+therefore be far shorter than one year.   
+PJM also has not demonstrated that the limited transition period that it has proposed for 
+ride-through requirements is tied to any objective assessment of the time that would be necessary 
+for projects to come into compliance with these requirements.  For Large Computational Loads 
+that have not been designed to comply with ride-through requirements, complying with new ride-
+through standards may require a complete redesign and retrofit of existing components.  This can 
+include procuring uninterruptible power supply (“UPS”) systems and power electronic conversion 
+equipment, modifying protection and control settings, and installing energy storage or other 
+equipment—work that must be coordinated with ongoing operations serving customers that 
+depend on uninterrupted service and that is subject to equipment lead times that frequently far 
+exceed one year.  Notably, the one-year period that PJM has proposed is not even sufficient to 
+accommodate the current lead time for the UPS systems needed to comply with ride-through 
+requirements, which is approximately 18 months and will likely only grow as the demand for such 
+equipment increases.   
+The costs of retrofitting an operating data center to satisfy new ride-through requirements 
+also were not, and could not have been, accounted for in the commercial arrangements 
+underpinning these facilities, which were designed, financed, and leased before PJM proposed
+--- PAGE 14 ---
+- 14 - 
+these requirements—requirements that PJM has yet to define.26  Data center owners and operators 
+finance their facilities, enter into long-term leases with tenants, and commit to service levels with 
+customers based on a project’s design and expected costs.  Many tenants have entered into leases 
+with terms of 15 years or more based on a specific building design, delivery schedule, capacity, 
+and operating model.  Changes to the requirements applicable to a project will affect not only its 
+owner, but also its tenants’ deployment schedules, business commitments, and ability to operate 
+as planned.  Requiring new infrastructure investments that were not contemplated in those 
+financings, leases, and customer contracts will upset these arrangements by requiring the customer 
+to incur substantial costs and cause exactly the sort of disruption to existing commercial 
+arrangements that the Show Cause Order directed PJM to avoid.27   
+The consequences are equally significant for projects that are already under development.  
+Once designs are substantially complete and major equipment has been ordered, a change in 
+requirements can invalidate engineering decisions, strand procured equipment, disrupt 
+construction sequencing, and materially delay delivery of the project to tenants.  Long-lead 
+equipment and existing contractual commitments can make it impractical to redesign a project 
+midstream, and any such redesign would likely result in significant financial and schedule 
+consequences.   
+While the transition period that PJM has proposed for Transitional Large Computational 
+Loads to comply with PJM’s forthcoming ride-through requirements is wholly inadequate, it is 
+ 
+26 NERC’s Large Loads Working Group has likewise recognized that the costs of complying with ride-
+through requirements “are expected to be higher for sites already in operation.”  NERC, Standard Authorization 
+Request: Reliability Standards to Address Computational Load Disturbance Performance at 8 (Oct. 5, 2026), available 
+at: 
+https://www.nerc.com/globalassets/standards/projects/2026-03/informal-comment-period--sar/2026-03-
+sar_computational_load_disturbance_performance.pdf.  See also Operational Requirements Filing, Att. D, 
+Declaration of Byoungkon Choi on Behalf of PJM Interconnection, L.L.C. ¶ 10 (acknowledging that, for its ramp-rate 
+and design-envelope requirements, PJM has yet to “assess potential impacts on existing and planned facilities”). 
+27 See Show Cause Order at PP 5, 38.
+--- PAGE 15 ---
+- 15 - 
+preferable to what PJM has proposed for its other operational requirements: no transition period at 
+all.  Specifically, the one-year (or less) transitional compliance provision PJM has proposed for 
+Transitional Large Computational Load applies “for purposes of these requirements” within the 
+ride-through requirements subsection.28  PJM has, however, proposed no similar transition 
+mechanism within the subsections of its proposed tariff revisions addressing the ramp rate, EMT, 
+auxiliary equipment and protection system, maintenance outage, remote disconnection, control 
+technology, and data and communication requirements.29  The implication is that the 
+approximately 10 GW of computational loads already operating in PJM30 along with those loads 
+in the advanced stages of development will be required to comply with PJM’s yet-to-be-proposed 
+operational requirements with no transition period at all.   
+PJM states that it will develop the non-ride-through operational requirements “with due 
+consideration for implementation dates,” but no transition mechanism appears in the tariff and thus 
+existing and under-development computational loads’ only assurance that they will be provided a 
+reasonable time frame to make investments necessary to meet these requirements is PJM’s 
+statement.31  And since PJM has not heeded the Commission’s admonition to provide a “reasonable 
+implementation period[s] to ensure minimal disruption to such existing commercial 
+arrangements,”32 there is little reason for customers to have confidence that any additional 
+ 
+28 Operational Requirements Filing, Proposed Tariff, Part III § 28.2(B) (“Notwithstanding the above, where 
+an Eligible Customer is taking transmission service on behalf of Transitional Large Computational Load for purposes 
+of these requirements, the Eligible Customers shall achieve compliance with respect to the Transitional Large 
+Computational Load no later than [61 days from filing plus one year], or within one (1) year of its Commercial 
+Operation Date, whichever is later.”). 
+29 Id., Part III § 28.2(C)-(I). 
+30 Id., Att. D, Declaration of Byoungkon Choi on Behalf of PJM Interconnection, L.L.C. ¶ 8. 
+31 Id., Transmittal Letter at 22. 
+32 Show Cause Order at P 5.
+--- PAGE 16 ---
+- 16 - 
+transition periods will be provided in the future and, even if they are, that these periods will be 
+adequate to allow customers to comply.  
+Given the focus on ride-through requirements, it is easy to overlook that the application of 
+ramp rate limitations and other requirements can have significant implications for the design and 
+operation of Large Computational Loads.33  For instance, although the precise strategy used to 
+mitigate ramping will vary from facility to facility, complying with ramp rate requirements may 
+require a data center to install new storage or generation capabilities to allow it to smooth changes 
+in demand at the point of interconnection.  The engineering, redesign, equipment procurement, 
+and installation of new storage or generation capability can take two to three years.  Indeed, the 
+lead time for battery storage equipment capable of providing ramp smoothing currently is 24 
+months or more.  And the costs of adding ramp smoothing capabilities can easily add hundreds of 
+millions, or even billions, of dollars to the costs of a data center.  Yet, there is nothing in the tariff 
+that would require PJM to establish a reasonable implementation period for any ramp rate 
+requirements that are established.   
+PJM argues that exempting existing Large Computational Loads would leave a substantial 
+portion of current reliability risk unaddressed given the size of PJM’s existing computational load 
+and the load-transfer events PJM has experienced.34  But PJM overlooks an important point.  While 
+imposing technical requirements on Eligible Customers serving Large Computational Loads that 
+these projects cannot meet in the time allowed may create compliance risk for the Eligible 
+ 
+33 See, e.g., Operational Requirements Filing, Att. D, Declaration of Byoungkon Choi on Behalf of PJM 
+Interconnection, L.L.C. ¶ 10 (noting that for ramp-rate limit and design-envelope requirements “further analysis is 
+needed to define appropriate performance expectations, verify implementation feasibility, and assess potential impacts 
+on existing and planned facilities.”). 
+34 Id., Transmittal Letter at 18-21; id., Att. D, Declaration of Byoungkon Choi on Behalf of PJM 
+Interconnection, L.L.C. ¶ 8.
+--- PAGE 17 ---
+- 17 - 
+Customer, it will not do anything to mitigate the reliability risks that PJM seeks to address through 
+this proceeding.  
+PJM also suggests that applying the requirements to existing projects is consistent with the 
+existing obligation of network customers to operate their facilities consistent with good utility 
+practice.35  Setting aside the fact that a Large Computational Load is unlikely to itself be a network 
+customer with a standalone obligation to operate or take service in a manner that is consistent with 
+good utility practice, PJM’s argument ultimately proves too much.  If existing good utility practice 
+obligations already required existing projects to meet the ride-through and other requirements PJM 
+intends to develop, there would be no need for new tariff provisions; Eligible Customers and the 
+Large Computational Loads they serve would already be complying with the standards that PJM 
+now seeks to unilaterally impose.  But existing projects were designed based on the standards that 
+were in place at the time and the general good utility practice standard—which by definition 
+encompasses a range of “acceptable practices, methods, or acts generally accepted in the 
+region”36—could not have put customers on notice of specific ride-through envelopes and ramp 
+limits that PJM has yet to develop.  PJM cannot retroactively convert a general standard of care 
+into a requirement to invest significant sums into retrofitting facilities to meet specific new 
+performance criteria. 
+Consistent with the Show Cause Order, the Commission should require PJM to adopt 
+transition provisions that protect the reliance interests of existing and under-development Large 
+Computational Loads.  Customers that provide objective evidence that the relevant project reached 
+commercial operation or entered into material commercial commitments—such as executed 
+ 
+35 Id., Transmittal Letter at 19-21. 
+36 Id. at 19-20 (quoting PJM Tariff definition of “Good Utility Practice”).
+--- PAGE 18 ---
+- 18 - 
+interconnection agreements, transmission or utility service agreements, or major equipment 
+orders—before the effective date of PJM’s proposed tariff revisions should be exempt from ride-
+through and ramp-rate requirements.  It is the ride-through and ramp requirements that are most 
+likely to require redesign and retrofits and therefore to disrupt existing commercial arrangements.37 
+To the extent the Commission concludes that certain Transitional Large Computational 
+Loads must ultimately satisfy ride-through or ramp requirements, any such obligation should be 
+subject to meaningful protections set out in the tariff, including: (1) a compliance period that runs 
+from the date the Commission accepts the actual standards and that is long enough to accommodate 
+engineering, procurement, installation, and outage scheduling at operating facilities (e.g., 2-3 
+years); (2) a process where customers would be able to obtain an exemption from requirements, or 
+an extension of the time to comply, when compatible with reliability upon a demonstration that 
+compliance would be infeasible, lead to undue delays, be cost prohibitive, or cannot be achieved 
+during the applicable timeline; (3) a defined process, with deadlines and dispute resolution, for 
+submitting and resolving exemption and extension requests;38 and (4) language requiring PJM and 
+ 
+37 The Commission should also require PJM to clarify its definition of “Materially Modified Large 
+Computational Load.”  Id., Proposed Tariff, Part I, Definitions L-M-N (Materially Modified Large Computational 
+Load).  As drafted, PJM’s definition of Materially Modified Large Computational Load captures not only existing 
+loads that cross the 50 MW threshold, but any existing load modified in a manner “otherwise constituting a material 
+modification as determined by Transmission Provider and the applicable Transmission Owner.”  Id.  But PJM’s tariff 
+does not define what constitutes a material modification of a load, leaving existing facilities unable to determine 
+whether routine upgrades or equipment changes could subject them to the full set of requirements applicable to new 
+load. 
+38 This type of framework is not novel.  NERC Reliability Standard PRC-029-2, approved earlier this year, 
+permits certain inverter-based resources with documented hardware limitations to obtain relief from ride-through 
+requirements based in part on executed interconnection agreements and equipment procurement contracts.  N. Am. 
+Elec. Reliability Corp., Docket No. RD26-10-000 (Sept. 30, 2026) (delegated letter order); NERC Reliability Standard 
+PRC-029-2, Requirement R4 & Measure M4. NERC’s pending standards to establish ride-through requirements for 
+computational loads likewise contemplates separate implementation dates for new and existing sites, a defined 
+timeline for submitting exemption requests, and criteria for qualifying for and obtaining acceptance of exemptions.  
+NERC, Standard Authorization Request: Reliability Standards to Address Computational Load Disturbance 
+Performance at 7 (Oct. 5, 2026), available at: https://www.nerc.com/globalassets/standards/projects/2026-
+03/informal-comment-period--sar/2026-03-sar_computational_load_disturbance_performance.pdf; see also id. at 4 
+(contemplating “a tiered applicability and effective date structure addressing sites that are already operational or that 
+hold executed interconnection agreements”).  Existing computational loads should receive no less consideration.
+--- PAGE 19 ---
+- 19 - 
+Transmission Owners to offer support and cooperate in good faith with customers that are 
+attempting to bring their projects into compliance rather than resorting to punitive measures, such 
+as penalties and disconnection. 
+There also must be meaningful protections in place for compliance with PJM’s other 
+operational requirements.  Although ride-through and ramp rate requirements are likely to be the 
+most disruptive, compliance with PJM’s EMT, auxiliary equipment and protection system, remote 
+disconnection, control technology, and data and communication requirements may also require 
+existing and under-development projects to undertake retrofits, install new equipment, or redesign 
+facility systems, none of which can be accomplished overnight.  As with ride-through and ramp 
+rate requirements, demanding that customers immediately comply with requirements that they 
+have no ability to meet does little to actually address reliability risks; it simply places customers 
+in noncompliance and exposes them to penalties or disconnection without producing any 
+corresponding reliability benefit.  For that reason, there should be protections in place for other 
+operational requirements adopted by PJM that are comparable to those extended for ride-through 
+and ramp rate requirements, including compliance periods that reflect the time actually necessary 
+for customers to bring their facilities into compliance and a process for customers to obtain an 
+exemption or extension when compatible with reliability.  These protections would ensure that 
+PJM’s operational requirements are implemented in a manner that actually advances reliability, 
+rather than one that imposes obligations customers cannot meet and disrupts the existing 
+commercial arrangements that the Show Cause Order directed PJM to protect.
+--- PAGE 20 ---
+- 20 - 
+B. 
+Imposing Operational Requirements That Have Not Been Filed With The 
+Commission Is Inconsistent With The FPA And The Show Cause Order 
+ 
+1.  
+The FPA Requires PJM To File Its Operational Requirements With 
+The Commission 
+ 
+PJM’s proposal to relegate operational requirements to unfiled manuals also is inconsistent 
+with the notice requirements of the FPA.  The FPA provides that no rate, term, condition, or 
+practice may be imposed on customers without a Section 205 filing and a determination by the 
+Commission that proposed rates, terms, conditions, or practices are just, reasonable, and not 
+unduly discriminatory or preferential.39  These requirements are reflected in the Filed Rate 
+Doctrine, which “forbids a regulated entity [from charging] rates for its services other than those 
+properly filed with the appropriate federal regulatory authority.”40  The purpose of the Filed Rate 
+Doctrine is to ensure that customers receive advance notice of the terms and conditions of service 
+and to allow the Commission to exercise the oversight necessary to fulfill its statutory 
+responsibilities.41  As the courts have recognized, the requirement “of transparent, public filing of 
+rates ensures evenhandedness, fairness, stability, and predictability” in the provision of FERC-
+jurisdictional service.42 
+These requirements are not satisfied merely because a public utility has filed a tariff.  
+Consistent with the FPA’s objective of providing notice, the Commission’s regulations require 
+that a public utility file with the Commission “full and complete rate schedules and tariffs” that 
+“clearly and specifically” set forth the rates, terms, and conditions of service and the practices 
+ 
+39 16 U.S.C. § 824d(a), (d), and (e). 
+40 Ark. La. Gas Co. v. Hall, 453 U.S. 571, 577 (1981). 
+41 Cogentrix Energy Power Mgmt., LLC v. FERC, 24 F.4th 677, 683 (D.C. Cir. 2022). See also Town of 
+Concord v. FERC, 955 F.2d 67, 71 (D.C. Cir. 1992) (explaining that the purpose of the Filed Rate Doctrine is the 
+“preservation of the agency’s primary jurisdiction over reasonableness of rates and the need to insure that regulated 
+companies charge only those rates of which the agency has been made cognizant”) (quoting Ark. La. Gas Co. v. Hall, 
+453 U.S. 571, 577-78 (1981)). 
+42 W. Deptford Energy, LLC v. FERC, 766 F.3d 10, 12 (D.C. Cir. 2014).
+--- PAGE 21 ---
+- 21 - 
+affecting them.43  The Commission has recognized that an applicant in a Section 205 filing has the 
+responsibility of demonstrating that its proposed tariff “clearly, completely, and unambiguously 
+identif[ies] services, rates and terms, and conditions.”44  A tariff that omits key terms and 
+conditions of service in favor of open-ended references to a utility’s procedures and manuals is 
+inconsistent with the FPA and the Filed Rate Doctrine and ultimately unjust and unreasonable.45   
+The opaque tariff revisions PJM has proposed in this proceeding are inconsistent with these 
+requirements.  Although PJM describes its proposal as “establishing the framework” for 
+operational requirements,46 the proposed tariff revisions do not establish a framework at all.  Each 
+proposed tariff provision consists of little more than a statement that PJM “shall establish” 
+requirements with which Eligible Customers serving Large Computational Load “must comply, 
+which shall be set forth in the PJM Manuals.”47   
+For example, PJM’s proposed ride-through provision does not identify the voltage or 
+frequency disturbances that a facility must ride through, the duration of those disturbances, or how 
+performance will be measured; it states only that the requirements will “establish the minimum 
+performance criteria necessary to support the reliable operation” of the system.48  PJM’s ramp rate 
+provision consists of a single sentence that does not identify a ramp limit, a methodology for setting 
+one, or how a facility’s ramp rate will be measured.49  The EMT performance, auxiliary equipment 
+and protection system, maintenance outage, remote disconnection, control technology, and data 
+and communication provisions likewise identify only the subject matter of a future requirement, 
+ 
+43 18 C.F.R. § 35.1(a); Sw. Power Pool, Inc., 182 FERC ¶ 61,100, at P 34 (2023).  
+44 Boston Edison Co., 98 FERC ¶ 61,292, at P 21 (2002).  
+45 Keyspan-Ravenswood, LLC v. FERC, 474 F.3d 804, 810-11 (D.C. Cir. 2007). 
+46 Operational Requirements Filing, Transmittal Letter at 4. 
+47 See id., Proposed Tariff, Part III § 28.2(B)-(I). 
+48 Id., Part III § 28.2(B). 
+49 Id., Part III § 28.2(C).
+--- PAGE 22 ---
+- 22 - 
+not the requirement itself.50  The result of PJM’s proposal is that a customer reviewing PJM’s 
+proposed tariff revisions could not determine the voltage or frequency disturbances its facility must 
+ride through, the ramp limit that will apply, the EMT models it must supply,51 the equipment it 
+must install, the data it must provide or when, or how compliance will be measured, tested, or 
+verified.  In short, the tariff tells customers which operational requirements the Manuals will 
+address, but says nothing regarding the obligations customers will be required to satisfy. 
+Large Computational Loads can make the investments needed to support reliability only if 
+they understand the requirements that will apply to their Eligible Customers and that such 
+requirements will not be subject to change overnight.  Data center equipment—UPS systems, 
+power electronic conversion equipment, protection relays, and energy storage—is procured and 
+engineered years in advance.  A framework under which the governing standards can change after 
+equipment has been procured and installed, without notice or Commission review, undermines the 
+predictability that the notice requirements of the FPA are intended to provide.   
+PJM’s principal justification for leaving its standards to the manuals is that it needs the 
+flexibility to update them “without having to rely on a lengthy stakeholder process and subsequent 
+FERC approval.”52  But the mere prospect that a requirement may need to change is not a basis for 
+excluding it from the tariff.  Including the substantive standards in the tariff does not freeze them 
+in time.  PJM retains its right under FPA Section 205 to propose changes as it deems necessary—
+ 
+50 Id., Part III § 28.2(D)-(I). 
+51 Even compliance with modeling requirements can present significant complexity.  Accurately representing 
+a Large Computational Load in EMT and other dynamic studies requires modeling the facility’s controls, protection 
+systems, power transfer behaviors, and response to disturbances.  Original equipment manufacturer (“OEM”) supplied 
+models capable of doing so are not always available.  In practice, this means that a developer may need to rely on 
+generic models that are tuned against manufacturer equipment settings and validated against field measurements.  If 
+PJM, an Eligible Customer, or a Transmission Owner were to accept only OEM-supplied models, customers may be 
+unable to demonstrate compliance even where their facilities perform as required. 
+52 Operational Requirements Filing, Att. D, Declaration of Byoungkon Choi on Behalf of PJM 
+Interconnection, L.L.C. ¶ 9.
+--- PAGE 23 ---
+- 23 - 
+just as it does for every other aspect of its tariff.  The Commission made precisely this point in 
+rejecting PJM’s proposal to post its capacity auction schedule on its website, recognizing that PJM 
+could make an additional Section 205 filing should further modifications become necessary.53  
+Given the significant effect these requirements have on customers’ investment decisions and 
+ability to obtain service, requiring 60 days’ notice and Commission acceptance before PJM 
+changes them is hardly an undue burden. 
+Nor does the Commission’s acceptance of SPP’s High Impact Large Load (“HILL”) 
+framework support PJM’s approach.54  The Commission’s order accepting the HILL framework 
+did not address the Rule of Reason or whether ride-through guidelines may be placed in a non-
+tariff document and it therefore cannot be read as endorsing PJM’s approach.55  Moreover, as the 
+Commission described it, SPP’s framework includes specific operational obligations, such as a 
+requirement that the transmission owner install a phasor measurement unit or similar equipment 
+at the transmission customer’s expense.56  PJM’s proposal, by contrast, is not a framework at all; 
+it is a series of references to manuals that, for most requirements, have not yet been written. 
+2. 
+The Rule Of Reason Does Not Excuse PJM From Filing Its Operational 
+Requirements 
+ 
+The Commission’s Rule of Reason also does not relieve PJM of its obligation to specify 
+the operational requirements that will apply to customers serving Large Computational Loads in 
+ 
+53 PJM Interconnection, L.L.C., 183 FERC ¶ 61,172, at P 39 (2023) (“[W]e note that PJM has the ability to 
+make an additional FPA section 205 filing for a further modification of future auction deadlines should it so choose.”). 
+54 Operational Requirements Filing, Transmittal Letter at 21-22 (citing Sw. Power Pool, Inc., 194 FERC ¶ 
+61,031, at P 20 (2026)). 
+55 Duke Energy Progress, LLC, 177 FERC ¶ 61,001, at P 37, n.64 (2021) (“Questions which merely lurk in 
+the record, neither brought to the attention of the court nor ruled upon, are not to be considered as having been so 
+decided as to constitute precedent”) (quoting Webster v. Fall, 266 U.S. 507 (1925)), order on reh’g, 179 FERC ¶ 
+61,007 (2022); PJM Interconnection, L.L.C., 153 FERC ¶ 61,308, at P 13 (2015) (“[S]ilence is not evidence of 
+Commission policy.”). 
+56 Show Cause Order at P 15 (describing Sw. Power Pool, Inc., 194 FERC ¶ 61,031, at PP 18-21).
+--- PAGE 24 ---
+- 24 - 
+its tariff.  The Rule of Reason recognizes that there are an “infinitude of practices affecting rates 
+and services”57 and seeks to balance the burden on the public utility that has the obligation to file 
+such practices with the Commission’s statutory obligations and the need to provide customers with 
+sufficient notice of a change in the terms of service.58  As such, the Rule of Reason excuses public 
+utilities from filing implementation details of “practical insignificance” with the Commission.59  
+But the Rule of Reason does not permit a utility to omit practices from its tariff that significantly 
+affect rates or services simply because the utility would prefer to retain flexibility.60  Indeed, the 
+Commission has required public utilities to include in their tariffs more inconsequential matters 
+than operational requirements that are needed to preserve reliability, including the criteria used to 
+identify contingent facilities in the interconnection process61 and the precise schedule for 
+conducting capacity auctions.62 
+In applying the Rule of Reason, courts and the Commission consider whether a practice 
+(1) affects rates and services significantly, (2) is realistically susceptible of specification, and (3) 
+is not so generally understood or implied by the terms of the tariff as to render its recitation 
+superfluous.63  Where these criteria are met, the practice must be included in the tariff.  PJM’s 
+operational requirements for Large Computational Loads satisfy each element of this test.   
+First, the operational requirements plainly “significantly affect” the terms and conditions 
+of service.  PJM proposes that compliance with these requirements will be a “condition of 
+ 
+57 City of Cleveland v. FERC, 773 F.2d 1368, 1376 (D.C. Cir. 1985). 
+58 PJM Interconnection, L.L.C., 183 FERC ¶ 61,172, at P 39 (2023). 
+59 Pub. Serv. Comm’n of N.Y. v. FERC, 813 F.2d 448, 454 (D.C. Cir. 1987). 
+60 PacifiCorp, 127 FERC ¶ 61,144, at P 11 (2009). 
+61 Reform of Generator Interconnection Procedures & Agreements, Order No. 845, 163 FERC ¶ 61,043, at 
+P 199 (2018), order on reh’g & clarification, Order No. 845-A, 166 FERC ¶ 61,137, order on reh’g & clarification, 
+Order No. 845-B, 168 FERC ¶ 61,092 (2019).   
+62 PJM Interconnection, L.L.C., 183 FERC ¶ 61,172, at P 39 (2023). 
+63 City of Cleveland v. FERC, 773 F.2d 1368, 1376 (D.C. Cir. 1985); Cometa Energia, S.A. de C.V. v. Cal. 
+Indep. Sys. Operator Corp., 191 FERC ¶ 61,089, at PP 10, 19 (2025), order on reh’g, 193 FERC ¶ 61,022 (2025).
+--- PAGE 25 ---
+- 25 - 
+interconnection,”64 and states that non-compliance will carry consequences, including referrals to 
+the Market Monitoring Unit and NERC and “action at or before the Commission.”65  Given that 
+these operational requirements will determine whether an Eligible Customer may obtain and retain 
+transmission service, they are not terms that can be relegated to PJM’s manuals.  The operational 
+requirements imposed by PJM may also require substantial investments from Large Computational 
+Loads to satisfy them—substantial investments that can in no way be considered a matter of 
+“practical insignificance.”  
+Second, operational requirements are realistically susceptible of specification in the PJM 
+tariff.  The ride-through requirements recently presented to stakeholders that PJM says are at an 
+“advanced stage of development” are the sort of numerical provisions that courts and the 
+Commission have consistently found are “susceptible of specification” and should be included in 
+the tariff.66  Similarly, ramp limits are numerical thresholds which are precisely the type of 
+requirement that the Rule of Reason requires to be stated in a tariff.  And the Commission has long 
+required operational requirements and other technical performance standards for generating 
+facilities, as well as measurement and verification protocols, metering standards, data submission 
+deadlines, and outage procedures, to be set out in filed tariffs and agreements.67  Indeed, PJM 
+currently specifies the ride-through requirements that will be applied to generation resources in its 
+ 
+64 Operational Requirements Filing, Transmittal Letter at 18. 
+65 Id. at 16. 
+66 Id. at 5; PJM Large Computational Load (LCL) Ride-Through Requirements (PJM Interconnection 
+Proposal) 
+at 
+3 
+(Oct. 
+6, 
+2026), 
+available 
+at: 
+https://www.pjm.com/-/media/DotCom/committees-
+groups/committees/pc/2026/20261006/20261006-item-07-b---1-lcl-ride-through-requirements-solution---
+presentation.pdf;  City & Cnty. of San Francisco v. FERC, 24 F.4th 652, 661 (D.C. Cir. 2022) (“Even if the 75 kW 
+threshold is a guidepost, however, that kind of numerical threshold is the type of requirement that the ‘rule of reason’ 
+requires be stated in the [t]ariff, as a numerical threshold is ‘realistically susceptible of specification.’”) (quoting 
+Keyspan-Ravenswood, LLC v. FERC, 474 F.3d 804, 811 (D.C. Cir. 2007)).   
+67 See, e.g., Midwest Indep. Transmission Sys. Operator, Inc., 114 FERC ¶ 61,270 (2006), order on reh’g, 
+135 FERC ¶ 61,065 (2011); Midcontinent Indep. Sys. Operator, Inc., 187 FERC ¶ 61,144 (2024); Midwest Indep. 
+Transmission Sys. Operator, Inc., 137 FERC ¶ 61,214, at P 79 (2011); Midcontinent Indep. Sys. Operator, Inc., 169 
+FERC ¶ 61,137, at P 252 (2019); PJM Interconnection, L.L.C., 182 FERC ¶ 61,143, at P 249 (2023).
+--- PAGE 26 ---
+- 26 - 
+tariff68 and the California Independent System Operator Corporation has proposed to include 
+detailed ride-through and other operational requirements applicable to large loads in its tariff.69  
+There is no reason that PJM cannot specify its operational requirements, once developed, in its 
+tariff.  
+Third, nothing about these requirements is generally understood or implied by the tariff’s 
+express terms.  There is no industry-standard set of ride-through, ramp rate, or EMT requirements 
+for computational load that customers could infer from the tariff.  A cross-reference that merely 
+tells customers that requirements will be “set forth in the PJM Manuals” does not imply any 
+particular ride-through envelope or ramp rate.70  And it certainly does not provide the clear and 
+specific notice the FPA requires.71  
+DCC acknowledges PJM’s stated urgency with respect to implementing ride-through and 
+other operational requirements for Large Computational Loads.  But that urgency does not excuse 
+PJM from satisfying the requirements of the FPA.  Moreover, given that PJM indicates that its 
+ride-through language is in an advanced stage of development, there would be little further delay 
+caused by it filing such criteria with the Commission.72  The Commission should direct PJM to 
+file the actual ride-through performance criteria—including the voltage and frequency envelopes, 
+durations, and testing and verification procedures—and other operational requirement language 
+once developed so that the Commission can determine whether such requirements are just, 
+reasonable, and not unduly discriminatory consistent with its statutory obligation under the FPA. 
+ 
+68 See PJM Tariff, Part IX, Subpart B, Schedule H § A & B. 
+69 Cal. Indep. Sys. Operator Corp., Docket No. ER27-532-000, Response to Show Cause Order, Proposed 
+Tariff §§ 25.7.1.1, 25.7.1.2, 25.7.1.3, 25.7.1.4 (Nov. 16, 2026).  
+70 See, e.g., Hecate Energy Greene Cnty. 3 LLC v. FERC, 72 F.4th 1307, 1314 (D.C. Cir. 2023). 
+71 See Keyspan-Ravenswood, LLC v. FERC, 474 F.3d 804, 810 (D.C. Cir. 2007); 18 C.F.R. § 35.1(a). 
+72 Operational Requirements Filing, Transmittal Letter at 3-5, 8-9.
+--- PAGE 27 ---
+- 27 - 
+3. 
+PJM Has Not Justified Allowing Eligible Customers And Transmission 
+Owners To Impose More Stringent Requirements On Large 
+Computational Loads  
+ 
+PJM’s proposal goes beyond delegating the substance of its requirements to its own 
+manuals.  PJM’s proposed tariff revisions provide that each “Eligible Customer (or Transmission 
+Owner) shall establish voltage ride-through and frequency ride-through requirements” applicable 
+to Eligible Customers serving Large Computational Load and that such requirements may be 
+“more stringent than the minimum requirements established by Transmission Provider.”73 
+Furthermore, under PJM’s proposed tariff language, nothing precludes an Eligible Customer or 
+Transmission Owner from “modifying” those requirements “as necessary to address changes in 
+system conditions, reliability needs, applicable NERC Reliability Standards or Transmission 
+Provider operating requirements.”74  The only constraints that PJM places on the ride-through 
+requirements imposed by Eligible Customers or Transmission Owners are that they be “based 
+upon” a list of reliability and planning-related considerations and that they be applied in a not 
+unduly discriminatory manner.75 
+PJM has not demonstrated that allowing Eligible Customers or Transmission Owners to 
+unilaterally impose stricter ride-through requirements on Large Computational Loads is just and 
+reasonable.  Indeed, as with PJM’s own ride-through requirements, PJM has provided the 
+Commission with no basis on which to judge whether the ride-through requirements that may be 
+imposed by Eligible Customers and Transmission Owners will be just and reasonable.  PJM has 
+instead proposed to provide a blank check to Eligible Customers and Transmission Owners to 
+impose, and later modify, ride-through requirements on Eligible Customers serving Large 
+ 
+73 Id., Proposed Tariff, Part III § 28.2(B). 
+74 Id. 
+75 Id.
+--- PAGE 28 ---
+- 28 - 
+Computational Loads that will never be filed with the Commission.  This blank check does not 
+satisfy the filing requirements of the FPA and has not been shown to be just, reasonable, and not 
+unduly discriminatory or preferential. 
+The proposed tariff language also does not provide any meaningful constraint on the 
+requirements that Eligible Customers and Transmission Owners may impose or the reasons that 
+they may impose them.76  The list of permissible bases for imposing stricter ride-through 
+requirements—reliability, planning, operational, stability, protection coordination, voltage 
+performance, frequency performance, restoration, balancing, reserve management, “or other 
+reliability-related considerations”—is broad enough to justify virtually any requirement.77  The 
+Commission has rejected tariff provisions that grant this type of unfettered discretion to utilities 
+without objective standards and it should do the same here.78 
+Moreover, PJM provides no explanation why Transmission Owner-specific requirements 
+cannot be filed.  If more stringent requirements are needed in particular locations or for particular 
+projects, the Transmission Owner or PJM should file a standalone agreement identifying the need 
+for more exacting requirements in a particular region or for a particular customer.  Not only will 
+this ensure that standards are technically supported, but it will also help ensure that customers are 
+not subject to arbitrary differences in service and help protect against undue discrimination.  Even 
+if Transmission Owners are going to be given the opportunity to impose their own requirements, 
+these requirements should be filed with and approved by the Commission.   
+ 
+76 The provision also is unclear as to which entity’s requirements govern: it authorizes an “Eligible Customer” 
+to establish requirements “applicable to Eligible Customers,” and authorizes more stringent requirements “where the 
+Transmission Owner determines” they are necessary, without explaining how a customer would learn of those 
+requirements.  Id. 
+77 Id. 
+78 See Sw. Power Pool, Inc., 175 FERC ¶ 61,198, at PP 9, 39-40 (2021) (rejecting provision that “contains 
+no objective standards, criteria, or thresholds”), order on reh’g, 184 FERC ¶ 61,028, at PP 49-52, order on reh’g, 185 
+FERC ¶ 61,189 (2023); PJM Interconnection, L.L.C., 173 FERC ¶ 61,244, at PP 22-26 (2020) (rejecting PJM proposal 
+that provided PJM “too much discretion”).
+--- PAGE 29 ---
+- 29 - 
+4. 
+Disparate Standards Have The Potential To Make Compliance More 
+Difficult And Undermine Reliability 
+ 
+Filing the operational requirements adopted by PJM or individual Transmission Owners is 
+important for another reason: it is necessary to ensure that the requirements applicable to customers 
+serving Large Computational Loads are technically sound, actually address reliability concerns, 
+and do not have unintended consequences.  The Commission elected to proceed through individual 
+show cause orders directed to each of the regional transmission organizations (“RTO”) and 
+independent system operators (“ISO”), and those orders leave room for each market to tailor 
+operational requirements for large loads to its region.79  The framework that appears to be emerging 
+is one in which each RTO/ISO and, in some cases, individual transmission owners, will adopt its 
+own ride-through, ramp-rate, and other technical requirements for large loads—at the same time 
+that NERC is working to establish registration criteria and reliability standards for large 
+computational loads. 
+This layered framework—under which a single Large Computational Load may be subject 
+to NERC requirements, PJM requirements, and Eligible Customer or Transmission Owner 
+requirements, each of which may differ from the requirements that apply in other regions and in 
+neighboring zones within PJM—has the potential to lead to fragmentation that will make 
+compliance more difficult and studies more complex.  Large load developers operating nationally 
+rely on standardized electrical architectures, equipment specifications, controls, procurement 
+strategies, and vendor support.  If materially different ride-through, post-fault recovery, ramp-rate, 
+or modeling requirements require different equipment or control configurations from region to 
+region, or from one Transmission Owner’s zone to the next, equipment manufacturers will lack a 
+common set of standards to design to, and fragmentation becomes a procurement and compliance 
+ 
+79 Show Cause Order (Chairman Swett, concurring at P 6).
+--- PAGE 30 ---
+- 30 - 
+problem.  Materially divergent requirements also may limit the availability of commercially 
+available equipment and manufacturer-supported models capable of demonstrating compliance. 
+And a customer that designs and procures equipment to satisfy the standards applicable when its 
+project is developed could later be required to redesign or replace that equipment if PJM, an 
+Eligible Customer, or a Transmission Owner adopts materially different requirements.   
+These concerns are particularly acute in PJM.  PJM spans thirteen states and the District of 
+Columbia and encompasses numerous Transmission Owner zones.  It also hosts a significant and 
+growing share of the nation’s computational load.  Under PJM’s proposal, a developer with 
+projects in multiple Transmission Owner zones could face a different ride-through envelope in 
+each zone, none of which would be on file with the Commission and any of which could change 
+without notice.  That outcome is the opposite of the “clear and consistent” tariff provisions the 
+Commission directed PJM to adopt in the Show Cause Order.80 
+DCC recognizes that demonstrated regional reliability needs may warrant technical 
+requirements that are tailored to PJM or to a sub-region within PJM.  But materially different 
+requirements should be adopted only where they are justified by need.  Ideally, where NERC has 
+adopted, or is in the process of adopting, requirements applicable to large loads, PJM and the 
+Transmission Owners would adopt those requirements, and any incremental technical 
+requirements would be justified by a demonstrated regional or local reliability need in a filing with 
+the Commission.  Commission review is the mechanism for ensuring that this occurs.  If the 
+substance of these requirements is left to manuals and Transmission Owner practices that are not 
+filed with the Commission, neither the Commission nor customers will have an opportunity to 
+ 
+80 Show Cause Order at PP 10, 50-51, 64.
+--- PAGE 31 ---
+- 31 - 
+evaluate whether a region- or zone-specific requirement is necessary or whether it unnecessarily 
+diverges from NERC standards and the requirements that apply elsewhere. 
+5. 
+PJM’s Proposal To Place Operational Requirements In Its Manuals Is 
+Not Responsive To The Show Cause Order 
+ 
+PJM’s proposal to include the operational requirements applicable to Large Computational 
+Load in its manuals is also inconsistent with the Show Cause Order.  The Commission issued the 
+Show Cause Order because it was concerned, among other things, that the PJM tariff lacked clear 
+and consistent provisions addressing ongoing operational requirements for transmission customers 
+taking transmission service on behalf of large loads.81  Specifically, the Commission identified the 
+fact that the PJM tariff did not specify certain operational requirements applicable to large loads, 
+including the forecasts, telemetry, and other data that transmission customers must provide, the 
+monitoring equipment that transmission owners must install and transmission customers must pay 
+for, the conditions under which PJM may remotely disconnect a large load, the ramp rate and ride-
+through requirements with which transmission customers must comply, and the control 
+technologies and protection systems that may be necessary to limit withdrawals.82  The 
+Commission also expressed concern that, without pro forma provisions in transmission service 
+agreements memorializing these terms, PJM may be unable to enforce ongoing operational 
+requirements.83 
+PJM’s proposal to leave its proposed operational requirements out of the tariff does not 
+respond to these concerns.  For instance, in response to the Commission’s concern that the PJM 
+tariff did not specify “the terms and conditions under which PJM may remotely disconnect the 
+ 
+81 Id. at P 64. 
+82 Id. 
+83 Id. at P 65.
+--- PAGE 32 ---
+- 32 - 
+large load (e.g., emergency conditions, so that transmission equipment is not harmed),”84 PJM has 
+proposed a remote disconnection provision that says nothing about when or under what conditions 
+PJM may disconnect a large load.85  PJM’s proposed tariff provision for remote disconnection 
+states only that PJM will establish requirements in the manuals regarding remote disconnection 
+capability.86  Remote disconnection of load is an extraordinary measure and the conditions under 
+which PJM may exercise that authority are among the most consequential terms of service a large 
+load will face.  The Commission clearly understood the significance of these requirements in 
+finding that the terms and conditions upon which remote disconnections could occur should be in 
+the tariff.87  Yet PJM has not included such terms in response to the Commission’s findings.   
+PJM’s response to the Commission’s concern that without pro forma provisions in 
+transmission service agreements memorializing operational requirements, PJM may be unable to 
+enforce ongoing operational requirements is similarly troubling.88  Rather than proposing pro 
+forma service agreement provisions, PJM states that its existing service agreements incorporate 
+the Operating Agreement, which requires compliance with the PJM manuals.89  But PJM overlooks 
+that courts have found provisions of unfiled manuals that significantly affect the terms and 
+conditions of service to be unenforceable even where the manuals were incorporated by reference 
+into the tariff90 and the Commission has stated that it has no obligation to enforce unfiled manual 
+provisions.91  Moreover, if the operational requirements PJM places in its manuals were 
+ 
+84 Id. at P 64. 
+85 Id., Proposed Tariff, Part III § 28.2(G). 
+86 Id. 
+87 Show Cause Order at PP 64-65. 
+88 Id. at P 65. 
+89 Operational Requirements Filing, Transmittal Letter at 23. 
+90 Keyspan-Ravenswood, LLC v. FERC, 474 F.3d 804, 810 (D.C. Cir. 2007). 
+91 RWE Clean Energy, LLC v. PJM Interconnection, L.L.C., 194 FERC ¶ 61,212, at P 38 (2026).
+--- PAGE 33 ---
+- 33 - 
+enforceable, it could place the Commission in the role of enforcing requirements that it had never 
+found to be just, reasonable, and not unduly discriminatory and may in fact be unjust, 
+unreasonable, and unduly discriminatory.  This is just one of the many reasons why it is imperative 
+that PJM include its actual operational requirements in its tariff and not merely opaque references 
+to its manuals.  
+ 
+C. 
+PJM Should Clarify That PJM’s Operational Requirements Apply Only To 
+Large Loads Interconnected To The Transmission System 
+ 
+PJM defines Large Computational Load as a subset of its definition of Large Load.92  DCC 
+does not seek to relitigate that latter definition here.  But the Commission accepted the Large Load 
+definition for the purpose of identifying loads for PJM’s large load registry.93  The Commission 
+did not consider whether that definition—which does not include a voltage threshold or require 
+interconnection to the transmission system—is an appropriate basis for imposing ride-through, 
+ramp, remote disconnection, and other operational requirements that may require substantial 
+investment.  That is a distinct question that must be resolved on the record in this proceeding. 
+As written, the Large Computational Load definition could be interpreted as extending 
+PJM’s operational requirements to loads interconnected solely to state-jurisdictional distribution 
+facilities.  The Show Cause Order’s findings related to operational requirements were grounded in 
+the unique impacts of large loads “interconnecting to the transmission system” and the definition 
+the Commission identified as reasonable was limited to loads that interconnect to the transmission 
+system at a voltage greater than 69 kV.94  PJM has not shown that a computational load served 
+through distribution facilities presents the same transmission-level risks or that imposing 
+ 
+92 PJM Interconnection, L.L.C., 197 FERC ¶ 61,019, at PP 27-30 (2026); Operational Requirements Filing, 
+Transmittal Letter at 10-11. 
+93 PJM Interconnection, L.L.C., 197 FERC ¶ 61,019, at PP 27, 31, 48, 50 (2026). 
+94 Show Cause Order at PP 45, 47, 58.
+--- PAGE 34 ---
+- 34 - 
+transmission-level operational requirements on such loads is consistent with the jurisdictional 
+limits of the FPA that the Commission recognized in the Show Cause Order.95  Indeed, PJM’s 
+proposal to impose ride-through requirements “as a condition of interconnection” presupposes an 
+interconnection to the transmission system.96  To avoid confusion and jurisdictional overreach, the 
+Commission should direct PJM to clarify in the tariff that the operational requirements will apply 
+only to Large Computational Load interconnected to the transmission system. 
+III. 
+MOTION TO INTERVENE  
+DCC respectfully moves to intervene in this proceeding. DCC is the membership 
+organization for the U.S. data center industry, representing leading data center owners and 
+operators that develop, operate, and maintain data center infrastructure and teams across the 
+country.  DCC members operate data centers that constitute significant loads in PJM and DCC has 
+been an active stakeholder in efforts to ensure reliability, enable new generation, and discipline 
+load forecasts.  
+DCC’s member companies provide the essential digital infrastructure that underpins the 
+modern economy and supports critical public services, including cloud computing, artificial 
+intelligence, emergency response systems, and public safety operations.  From 2017 to 2023, the 
+data center industry contributed $3.5 trillion to U.S. GDP.  As the industry unlocks unprecedented 
+economic opportunities across the PJM region, supporting reliability is a foundational priority for 
+DCC members and the communities they serve.  DCC advocates for grid reforms that maintain 
+reliability, minimize unnecessary cost burdens, align with cost causation principles, facilitate 
+ 
+95 Id. at P 48. 
+96 Operational Requirements Filing, Transmittal Letter at 18.
+--- PAGE 35 ---
+- 35 - 
+responsible load growth, support the development of new generation, and enhance grid resilience 
+system-wide without imposing undue costs on existing ratepayers.   
+For the above reasons, DCC has a substantial interest in the outcome of this proceeding 
+that cannot be represented adequately by any other participant to this proceeding.  DCC’s 
+intervention is in the public interest and its motion for leave to intervene in this proceeding should 
+be granted. 
+IV. 
+CORRESPONDENCE AND COMMUNICATIONS 
+DCC requests that the following names be placed on the official service list for this 
+proceeding by the Commission and that all correspondence and communications with respect to 
+this proceeding be addressed to the following:97 
+Morgan A. Sipple 
+Director, Energy Policy – FERC and RTOs 
+DATA CENTER COALITION 
+1250 H Street, NW 
+Washington, DC 20005 
+morgan@datacentercoalition.org  
+ 
+ 
+Stephen J. Hug 
+Ben N. Reiter 
+AKIN GUMP STRAUSS HAUER & FELD LLP 
+2001 K Street, N.W. 
+Washington, D.C. 20006 
+Tel: (202) 887-4000 
+shug@akingump.com  
+breiter@akingump.com 
+ 
+ 
+97 DCC respectfully requests waiver of Rule 203(b)(3) of the Commission’s regulations, 18 C.F.R. § 
+385.203(b)(3), in order to permit designation of more than two persons for service in this proceeding.
+--- PAGE 36 ---
+- 36 - 
+V. 
+CONCLUSION 
+For the reasons set forth above, DCC respectfully requests that the Commission reject the 
+Operational Requirements Filing without prejudice to PJM submitting a revised proposal 
+consistent with this protest.   
+ 
+Respectfully submitted, 
+ 
+ 
+ 
+/s/ Stephen J. Hug 
+Morgan A. Sipple 
+Director, Energy Policy – FERC and RTOs 
+DATA CENTER COALITION 
+1250 H Street, NW 
+Washington, DC  20005 
+morgan@datacentercoalition.org  
+ 
+Data Center Coalition 
+Stephen J. Hug 
+Ben N. Reiter 
+AKIN GUMP STRAUSS HAUER & FELD LLP 
+2001 K Street, N.W. 
+Washington, D.C.  20006 
+Tel: (202) 887-4000 
+shug@akingump.com 
+breiter@akingump.com 
+ 
+ 
+ 
+Dated: December 7, 2026 
+ 
+Counsel for the Data Center Coalition
+--- PAGE 37 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served a copy of the foregoing document on the persons 
+designated on the official service list compiled by the Secretary in this proceeding. 
+ 
+Dated at Washington, D.C., this 7th day of December 2026. 
+/s/ Stephen J. Hug 
+ 
+ 
+ 
+Stephen J. Hug
