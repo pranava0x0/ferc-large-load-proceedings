@@ -1,0 +1,167 @@
+{
+  "accession": "20261203-5043",
+  "filer": "Base Power, Inc.",
+  "org_type": "demand_flex",
+  "target": "SPP's high impact large load filing and price adaptive load service (ER27-559, ER27-578)",
+  "overall_summary": "Base, a distributed battery company, supports SPP's proposals and asks for changes so that aggregated utility-grade battery fleets are studied alongside network upgrades, modeled and dispatched at their transmission nodes, and credited to the large load that funds them, including under the curtailable service.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "SPP should evaluate existing and planned utility-grade battery fleets in large load transmission studies on equal footing with conventional network upgrades",
+      "concern": "Study battery fleets alongside network upgrades.",
+      "bins": [
+        "pr:study",
+        "topic:battery-fleets-as-alternative"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "All eight were fully resolved by approximately 81.5 MW of strategically sited utility-grade battery fleets dispatched across 11 nodes.",
+      "concern": "A sponsored study shows fleets clearing constraints.",
+      "bins": [
+        "topic:battery-fleets-as-alternative",
+        "pr:flex"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "A zonal representation cannot tell these cases apart",
+      "concern": "Zonal modeling misses where relief helps.",
+      "bins": [
+        "topic:nodal-modeling"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "When a large load funds utility-grade battery fleets that relieve a transmission constraint, the benefit should accrue to the load that paid for them.",
+      "concern": "Credit relief to the load that pays.",
+      "bins": [
+        "pr:cost",
+        "topic:load-funded-relief"
+      ],
+      "page": 8
+    },
+    {
+      "id": 5,
+      "text": "SPP should allow large loads taking PALS to pursue that path",
+      "concern": "Let curtailable loads ease limits with batteries.",
+      "bins": [
+        "pr:flex",
+        "topic:load-funded-relief",
+        "rg:spp"
+      ],
+      "page": 9
+    },
+    {
+      "id": 6,
+      "text": "a defined consequence if a resource underperforms, such as reverting the load to curtailable service",
+      "concern": "Credited relief needs enforceable performance terms.",
+      "bins": [
+        "topic:performance-safeguards"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Add battery fleets to studies",
+      "stance": "mixed",
+      "description": "Base wants SPP to study existing and planned fleets, report alternatives considered and explain any rejection.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:battery-fleets-as-alternative",
+      "name": "Treat fleets as an upgrade alternative",
+      "stance": "support",
+      "description": "Base says fleets can be deployed in months and can relieve the same constraints as some upgrades.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:nodal-modeling",
+      "name": "Model and dispatch at each node",
+      "stance": "mixed",
+      "description": "Base wants fleets represented on a shift factor basis at the transmission nodes they sit behind.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Load that funds relief gets it",
+      "stance": "support",
+      "description": "Base says a load paying for battery relief should get the service or cost reduction it enables.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:load-funded-relief",
+      "name": "Attribute relief to the funding load",
+      "stance": "support",
+      "description": "Base asks SPP to adopt the principle and develop an attribution method with stakeholders.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Battery relief can reduce curtailment",
+      "stance": "support",
+      "description": "Base says fleets can lower curtailment exposure for loads taking non-firm service.",
+      "quote_ids": [
+        2,
+        5
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "Improve SPP curtailable service option",
+      "stance": "mixed",
+      "description": "Base asks SPP to let price adaptive load service customers relax or remove limits through fleet partnerships.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:performance-safeguards",
+      "name": "Back credited relief with safeguards",
+      "stance": "support",
+      "description": "Base proposes telemetry, testing and consequences for underperformance.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261203-5043",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-559-000",
+  "filed": "2026-12-03",
+  "source_text": "sources/filings/text/20261203-5043_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "spp"
+    ]
+  }
+}

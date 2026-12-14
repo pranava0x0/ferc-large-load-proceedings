@@ -1,0 +1,67 @@
+{
+  "accession": "20261208-5030",
+  "filer": "Kerri R. Paul",
+  "org_type": "individual",
+  "target": "NYISO's large-load filing (ER27-529)",
+  "overall_summary": "A cover letter asking FERC to place an accompanying comment on large-load integration and shared upgrade cost allocation in the record, out of time if needed. The comment itself is not in the file read.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the potential allocation of shared grid upgrade costs to existing electricity\ncustomers.",
+      "concern": "Concern over upgrade costs falling on existing customers.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "If the applicable comment period has expired, I respectfully\nrequest acceptance of the comment out of time.",
+      "concern": "Asks for late acceptance if needed.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Question upgrade costs for existing customers",
+      "stance": "neutral",
+      "description": "The filer raises the potential allocation of shared upgrade costs to existing customers and asks FERC to consider the questions.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Accept the comment if late",
+      "stance": "neutral",
+      "description": "The filer asks that the comment be included in the record, out of time if necessary.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5030",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-529-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5030_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "accession": "20261207-5286",
+  "filer": "Pacific Gas and Electric Company",
+  "org_type": "transmission_owner",
+  "target": "the LS Power Grid California and DesertLink transmission owner tariff filings (ER27-528, ER27-534)",
+  "overall_summary": "PG&E generally supports the two filings but says neither protects customers from cost shifts on broad reliability network upgrades. It asks FERC to accept them and require a minimum revenue commitment backed by security, as PG&E and SCE propose, or a comparable mechanism.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "all TO Tariffs within the CAISO region must include cost responsibility protections to address broad reliability network upgrades",
+      "concern": "Every California tariff needs protection for reliability upgrade costs.",
+      "bins": [
+        "pr:cost",
+        "rg:caiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "neither LS Power nor DesertLink appear to include cost responsibility protections for these reliability network upgrades in their proposed tariffs.",
+      "concern": "The two filings lack this protection.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Other customers would pick up a greater share of the costs of those facilities because the large load contributes less or nothing towards them.",
+      "concern": "Unrealized load shifts upgrade costs to other customers.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "PG&E proposes to require large load customers to enter into a cost recovery agreement that establishes a minimum annual revenue obligation calculated based on the applicable RAC or Local Access Charge",
+      "concern": "PG&E's own design sets a minimum annual revenue obligation.",
+      "bins": [
+        "pr:cost",
+        "topic:minimum-revenue-obligation"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "backed by financial security equal to five years of that obligation.",
+      "concern": "Security covers five years of the obligation.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 6
+    },
+    {
+      "id": 6,
+      "text": "These approaches are reasonable and reduce the risk of cost shifting to other transmission customers.",
+      "concern": "PG&E asks FERC to accept the PG&E and SCE approaches.",
+      "bins": [
+        "topic:minimum-revenue-obligation",
+        "rg:caiso"
+      ],
+      "page": 7
+    },
+    {
+      "id": 7,
+      "text": "through a minimum revenue commitment backed by security, as PG&E and SCE propose, or a comparable mechanism.",
+      "concern": "The requested fix for LS Power and DesertLink.",
+      "bins": [
+        "th:credit",
+        "pr:cost"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Cover broad reliability upgrade costs",
+      "stance": "mixed",
+      "description": "PG&E says the LS Power and DesertLink agreements reach large-load driven and assigned projects but leave broad reliability upgrades unprotected, so costs can shift across the CAISO region.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Back minimum obligation with security",
+      "stance": "support",
+      "description": "PG&E describes five years of security behind its obligation and asks that LS Power and DesertLink add a secured commitment or a comparable mechanism.",
+      "quote_ids": [
+        5,
+        7
+      ]
+    },
+    {
+      "key": "topic:minimum-revenue-obligation",
+      "name": "Accept the PG&E and SCE design",
+      "stance": "support",
+      "description": "PG&E says its minimum annual revenue obligation and SCE's use requested capacity as a proxy for each load's share of costs.",
+      "quote_ids": [
+        4,
+        6
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "Require consistent protections across CAISO",
+      "stance": "mixed",
+      "description": "PG&E accepts differences in implementation but wants consistent cost responsibility across CAISO transmission owners.",
+      "quote_ids": [
+        1,
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5286",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-528-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5286_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

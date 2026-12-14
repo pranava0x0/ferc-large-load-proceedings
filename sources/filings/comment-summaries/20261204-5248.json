@@ -1,0 +1,277 @@
+{
+  "accession": "20261204-5248",
+  "filer": "Vistra Corp.",
+  "org_type": "generator_ipp",
+  "target": "ISO-NE's large-load tariff filing (ER27-484)",
+  "overall_summary": "Vistra asks FERC to reject the filing and lift the abeyance of the show cause case. It says limiting firm service to loads with new capacity breaks open access rules, and it attacks the price-based curtailment trigger, the capacity market exclusion, the rates, the one-strike penalty, the study process and the missing co-location process.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Commission should reject ISO-NE’s Filing and lift its abeyance of the ISO-NE show cause proceeding to move forward with the briefing established in the Show Cause Order.",
+      "concern": "Reject the filing and resume the show cause case.",
+      "bins": [
+        "rg:isone",
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "ISO-NE’s proposal creates barriers to accessing Firm Contract Demand Service and Regional Network Service that violate the Commission’s open access requirements",
+      "concern": "Eligibility limits violate open access.",
+      "bins": [
+        "topic:firm-service-eligibility"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Neither factor justifies the discrimination because from a wholesale perspective, both Eligible Customers are similarly situated",
+      "concern": "Requiring new capacity discriminates between similar customers.",
+      "bins": [
+        "topic:firm-service-eligibility",
+        "th:adequacy"
+      ],
+      "page": 8
+    },
+    {
+      "id": 4,
+      "text": "Each MW of accredited capacity provides the same resource adequacy benefits, regardless of whether it is from a new resource or an existing resource.",
+      "concern": "New and existing capacity should be treated alike.",
+      "bins": [
+        "th:adequacy",
+        "topic:firm-service-eligibility"
+      ],
+      "page": 8
+    },
+    {
+      "id": 5,
+      "text": "non-firm transmission service should be based on transmission system conditions, not energy market conditions.",
+      "concern": "Curtailment should follow transmission conditions.",
+      "bins": [
+        "pr:flex",
+        "topic:price-based-curtailment"
+      ],
+      "page": 10
+    },
+    {
+      "id": 6,
+      "text": "ISO-NE’s proposed curtailment at $250/MWh is off by a factor of two at minimum",
+      "concern": "The price trigger is set far too low even on ISO-NE's own logic.",
+      "bins": [
+        "topic:price-based-curtailment"
+      ],
+      "page": 15
+    },
+    {
+      "id": 7,
+      "text": "Customers that have paid for their own new capacity and brought it into service should not be subject to curtailment based on a price reflecting an energy shortage.",
+      "concern": "Loads that brought capacity should not be price-curtailed.",
+      "bins": [
+        "topic:price-based-curtailment",
+        "th:adequacy"
+      ],
+      "page": 16
+    },
+    {
+      "id": 8,
+      "text": "Excluding new Large Loads taking non-firm transmission service from the capacity market will also distort capacity price signals",
+      "concern": "Excluding non-firm load risks capacity shortfalls.",
+      "bins": [
+        "th:adequacy",
+        "topic:capacity-market-exclusion"
+      ],
+      "page": 17
+    },
+    {
+      "id": 9,
+      "text": "ISO-NE therefore proposes to charge the Regional Network Service rate for products that provide inferior levels of transmission service to Regional Network Service.",
+      "concern": "Inferior services are priced at the full network rate.",
+      "bins": [
+        "pr:cost",
+        "topic:transmission-service-rates"
+      ],
+      "page": 20
+    },
+    {
+      "id": 10,
+      "text": "Termination of service after two misoperations is already past the outer bound of penalties that the Commission has previously permitted",
+      "concern": "The one-strike penalty is too harsh.",
+      "bins": [
+        "topic:misoperation-penalty"
+      ],
+      "page": 21
+    },
+    {
+      "id": 11,
+      "text": "There are no rules in the Tariff about how that Transmission Owner study is conducted or on what timeline",
+      "concern": "A prerequisite owner study is unregulated.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 23
+    },
+    {
+      "id": 12,
+      "text": "the study process as proposed would span far longer than the 90 days the Commission preliminarily found to be appropriate in the Show Cause Order.",
+      "concern": "Studies would take much longer than 90 days.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 23
+    },
+    {
+      "id": 13,
+      "text": "these revisions do not establish a process for existing generators with interconnection service, including Capacity Network Resource Interconnection Service, to modify their interconnection configurations to serve a co-located load.",
+      "concern": "No path for co-locating load with existing generators.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 28
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:isone",
+      "name": "Reject ISO-NE's large-load filing",
+      "stance": "oppose",
+      "description": "Vistra says the filing does not remedy the defects in FERC's preliminary findings and proposes new unlawful mechanisms.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Lift abeyance and restart briefing",
+      "stance": "support",
+      "description": "Vistra asks FERC to resume the briefing set out in the show cause order.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:firm-service-eligibility",
+      "name": "New capacity condition breaks open access",
+      "stance": "oppose",
+      "description": "Vistra says limiting firm and network service by retail load characteristics is unduly discriminatory and favors new capacity.",
+      "quote_ids": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Treat new and existing capacity alike",
+      "stance": "oppose",
+      "description": "Vistra says existing capacity gives the same adequacy benefit and that loads with their own new capacity should not face price curtailment.",
+      "quote_ids": [
+        3,
+        4,
+        7,
+        8
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Tie non-firm curtailment to transmission",
+      "stance": "oppose",
+      "description": "Vistra says non-firm service should be curtailed for transmission conditions and not energy market prices.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:price-based-curtailment",
+      "name": "The $250 trigger is unjustified",
+      "stance": "oppose",
+      "description": "Vistra says the trigger conflates energy and transmission, is set too low and reaches interim customers who brought capacity.",
+      "quote_ids": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "topic:capacity-market-exclusion",
+      "name": "Keep non-firm load in capacity market",
+      "stance": "oppose",
+      "description": "Vistra says excluding non-firm large loads distorts capacity prices and risks shortfalls.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Inferior service priced at full rate",
+      "stance": "oppose",
+      "description": "Vistra says charging the network rate for all three new services is foreclosed by the PJM co-location order.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "topic:transmission-service-rates",
+      "name": "Reject identical rates for new services",
+      "stance": "oppose",
+      "description": "Vistra says inferior and harder to obtain services cannot carry the Regional Network Service price.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "topic:misoperation-penalty",
+      "name": "One-strike termination is too severe",
+      "stance": "oppose",
+      "description": "Vistra says even two strikes exceeds past penalties and ISO-NE has not explained one.",
+      "quote_ids": [
+        10
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study process lacks limits and deadlines",
+      "stance": "oppose",
+      "description": "Vistra says open discretion and a prerequisite owner study invite discrimination and push timelines past 90 days.",
+      "quote_ids": [
+        11,
+        12
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "No process for existing generator co-location",
+      "stance": "oppose",
+      "description": "Vistra says the filing does not respond to the finding that such a process must be set out or described.",
+      "quote_ids": [
+        13
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5248",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5248_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

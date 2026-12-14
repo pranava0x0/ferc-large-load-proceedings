@@ -1,0 +1,125 @@
+{
+  "accession": "20261204-5193",
+  "filer": "New England States Committee on Electricity",
+  "org_type": "state_assoc",
+  "target": "ISO-NE's large-load tariff filing (ER27-484)",
+  "overall_summary": "NESCOE, speaking for the six New England states, supports the filing as addressing all five reform categories and broadly matching its principles. It asks filing parties, states and stakeholders to monitor how the revisions perform and to identify refinements.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NESCOE supports the Filing and agrees with the Filing Parties that the Tariff Revisions are designed to address the Commission’s concerns in each of the Show Cause Order’s five categories of reform.",
+      "concern": "The states support the filing across all five reforms.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "NESCOE’s central priorities remain consumer protection, energy affordability, local control, and electric system reliability.",
+      "concern": "The states' priorities for large loads.",
+      "bins": [
+        "topic:consumer-protection"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "it is difficult to say exactly how the proposal will play out as the interconnection of large loads potentially become more common in New England.",
+      "concern": "The proposal is new and its effects are uncertain.",
+      "bins": [
+        "topic:monitor-and-refine"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "stakeholders should monitor whether the proposed Tariff Revisions are performing as intended and should identify any refinements needed",
+      "concern": "Monitor results and refine the tariff.",
+      "bins": [
+        "topic:monitor-and-refine",
+        "topic:consumer-protection"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "the Commission should take the opportunity to maximize benefits that accrue to the broadest population.",
+      "concern": "Changes to the tariff should maximize broad benefits.",
+      "bins": [
+        "topic:consumer-protection"
+      ],
+      "page": 6
+    },
+    {
+      "id": 6,
+      "text": "NESCOE looks forward to continued collaboration with the Filing Parties, consumer advocates, and New England stakeholders",
+      "concern": "The capacity design will come in a later filing.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:isone",
+      "name": "Support ISO-NE's large-load filing",
+      "stance": "support",
+      "description": "NESCOE supports the filing and says it addresses the Commission's concerns in each reform category.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:consumer-protection",
+      "name": "Put ratepayer protection and affordability first",
+      "stance": "support",
+      "description": "NESCOE's priorities are consumer protection, affordability, local control and reliability, and it says the filing generally aligns with its principles.",
+      "quote_ids": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:monitor-and-refine",
+      "name": "Monitor performance and refine later",
+      "stance": "neutral",
+      "description": "NESCOE calls the proposal a first of its kind and asks for monitoring and refinements.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Shape the later capacity filing together",
+      "stance": "neutral",
+      "description": "NESCOE looks forward to collaborating on the future filing on new capacity requirements for large loads.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5193",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5193_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

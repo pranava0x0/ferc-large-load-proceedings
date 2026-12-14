@@ -3872,5 +3872,330 @@
     "quote": "Crusoe respectfully requests that the Commission accept the establishment of PALS subject to the targeted agreement revisions",
     "quote_page": 10,
     "target": "SPP's Price Adaptive Load Service filing"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5105",
+      "rec-20261207-5204"
+    ],
+    "theme": "Federal and state authority",
+    "title": "EEI asks FERC to allow regional variation on large loads",
+    "speaker": "Edison Electric Institute",
+    "kind": "party",
+    "relation": "direct",
+    "text": "EEI moves to intervene in the NYISO, PJM and CAISO dockets and takes no position on any single filing. It asks FERC to judge each region by the show cause objectives, to keep a path for transmission owners to recover prudent costs, and to leave retail terms to state regulators. The same letter covers ER27-517, ER27-520, ER27-522, ER27-528 and ER27-532, among other dockets.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5204",
+    "locator": "PDF pp. 1 to 3",
+    "target": "the CAISO, NYISO and PJM large-load filings",
+    "stance": "procedural",
+    "quote": "EEI moves to intervene in the above-captioned dockets and provides the following comments on foundational issues that the Commission should consider",
+    "quote_page": 1
+  },
+  {
+    "slugs": [
+      "rec-20261116-5329",
+      "rec-20261207-5286"
+    ],
+    "theme": "Customer costs",
+    "title": "PG&E asks FERC to require upgrade cost protections",
+    "speaker": "Pacific Gas and Electric Company",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PG&E generally supports the LS Power and DesertLink tariffs but says neither covers broad reliability network upgrades, whose costs would fall on customers across the CAISO region if a large load does not materialize. It asks FERC to require a minimum revenue commitment backed by security, as PG&E and SCE propose, or a comparable mechanism. The comments also cover DesertLink in ER27-534.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5286",
+    "locator": "PDF pp. 1 to 9",
+    "target": "the LS Power Grid California and DesertLink large-load tariffs",
+    "stance": "supports with changes",
+    "quote": "requests that the Commission accept these Participating Transmission Owners’ (“PTOs”) tariffs (“TO Tariffs”) but direct modifications as set forth below.",
+    "quote_page": 1
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261204-5193"
+    ],
+    "theme": "Customer costs",
+    "title": "NESCOE asks FERC to weigh broad benefits in ISO-NE's plan",
+    "speaker": "New England States Committee on Electricity",
+    "kind": "state",
+    "relation": "direct",
+    "text": "NESCOE supports the filing on behalf of the six New England states, saying it addresses all five reform categories. It asks that performance be monitored for needed refinements, and that any Commission changes to the tariff maximize benefits to the broadest population.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5193",
+    "locator": "PDF pp. 2 to 7",
+    "target": "ISO-NE's large-load filing",
+    "stance": "supports",
+    "quote": "For the reasons stated herein, NESCOE supports the Filing.",
+    "quote_page": 7
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261204-5241"
+    ],
+    "theme": "Cost recovery",
+    "title": "NEPOOL asks FERC to note its dispute over a recovery charge",
+    "speaker": "New England Power Pool Participants Committee",
+    "kind": "party",
+    "relation": "direct",
+    "text": "NEPOOL strongly supports most of the revisions it co-filed, except the cost recovery charge in Appendix C-2 of the transmission owners' proposed Attachment V, which its members did not support. It takes no substantive position on whether Attachment V is just and reasonable and expects the redispatch price for non-firm service to be contested.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5241",
+    "locator": "PDF pp. 1 to 8; vote tables on pp. 10 to 13 skimmed",
+    "target": "ISO-NE's large-load filing",
+    "stance": "supports",
+    "quote": "NEPOOL strongly supports the bulk of the Large Load Revisions, except for the cost recovery charge in Appendix C-2 of the proposed Attachment V",
+    "quote_page": 8
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261204-5248"
+    ],
+    "theme": "Open access",
+    "title": "Vistra asks FERC to reject ISO-NE's large-load filing",
+    "speaker": "Vistra Corp.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Vistra protests the filing, mainly the rule limiting firm service to loads with new capacity, the $250 per MWh curtailment trigger, the exclusion of non-firm load from the capacity market and one rate for all new services. It asks FERC to reject the filing and lift the abeyance of the show cause case.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5248",
+    "locator": "PDF pp. 1 to 29",
+    "target": "ISO-NE's large-load filing",
+    "stance": "asks FERC to reject",
+    "quote": "Vistra respectfully requests that the Commission reject ISO-NE’s Filing and lift its abeyance of the ISO-NE show cause proceeding",
+    "quote_page": 29
+  },
+  {
+    "slugs": [
+      "filing-er27-526-miso-large-loads",
+      "rec-20261207-5053"
+    ],
+    "theme": "Cost recovery",
+    "title": "Minnesota Power asks FERC to allow direct agreements",
+    "speaker": "Minnesota Power, an operating division of ALLETE, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Minnesota Power supports MISO's framework and asks FERC to approve it. It asks for confirmation that a filed non-conforming agreement assigning upgrade costs directly to the end-use customer can replace the pro forma cost recovery agreement when it protects other customers at least as well.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5053",
+    "locator": "PDF pp. 1 to 7",
+    "target": "MISO's large-load filing",
+    "stance": "supports with changes",
+    "quote": "respectfully requests that the Commission grant its motion to intervene, approve MISO’s Omnibus Filing, and provide the requested clarification",
+    "quote_page": 7
+  },
+  {
+    "slugs": [
+      "filing-er27-526-miso-large-loads",
+      "rec-20261208-5029"
+    ],
+    "theme": "Who pays",
+    "title": "Walmart asks FERC to tie MISO load costs to cost causation",
+    "speaker": "Walmart Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Walmart generally supports MISO's proposed framework, including the review process, cost recovery agreements and interim service options. It asks FERC to ensure that costs follow causation and recognize wider system benefits, that security is proportionate to risk, and that advanced projects get reasonable transition terms.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5029",
+    "locator": "PDF pp. 1 to 6",
+    "target": "MISO's large-load filing",
+    "stance": "supports with changes",
+    "quote": "The Commission should ensure, however, that the final framework maintains a clear connection between customer cost responsibility and actual cost causation",
+    "quote_page": 5
+  },
+  {
+    "slugs": [
+      "filing-er27-517-nyiso-large-loads",
+      "rec-20261207-5159"
+    ],
+    "theme": "Reliability standards",
+    "title": "NERC asks FERC to accept reliability comments on NYISO's plan",
+    "speaker": "North American Electric Reliability Corporation, Midwest Reliability Organization, Northeast Power Coordinating Council, ReliabilityFirst Corporation, SERC Reliability Corporation, Texas Reliability Entity and Western Electricity Coordinating Council",
+    "kind": "party",
+    "relation": "direct",
+    "text": "NERC and the Regional Entities move to intervene and say the reliability parts of the large-load filings are generally consistent with their computational load work. They urge quick harmonization of reliability procedures and take no position on matters outside section 215.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5159",
+    "locator": "PDF pp. 1 to 9",
+    "target": "NYISO's large-load filing",
+    "stance": "procedural",
+    "quote": "From a reliability perspective, the Tariff Filings are generally consistent with ERO Enterprise activities under the NERC Petitions and large load action plan.",
+    "quote_page": 7
+  },
+  {
+    "slugs": [
+      "filing-er27-531-pjm-large-loads",
+      "rec-20261204-5017"
+    ],
+    "theme": "Who pays",
+    "title": "Oikonomia asks that data centers fund all their grid costs",
+    "speaker": "Joseph William Iko, Oikonomia Architektur",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The filer takes no position on PJM's filing. In a broader legislative package on finance and oversight, it asks for a law and regulatory proceedings that would put data-center loads over 25 MW in separate tariff classes and require them to fund all incremental generation, substation and transmission costs before connecting.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5017",
+    "locator": "Cover letter and monograph, PDF pp. 1 to 10; relevant passages on pp. 2, 6 and 9",
+    "target": "data-center cost assignment",
+    "stance": "procedural",
+    "quote": "Requires FERC and state utility commissions to place all data-center loads (>25 MW) into\nisolated industrial tariff classes obligated to self-fund 100% of incremental generation,\nsubstation, and transmission capex prior to interconnection.",
+    "quote_page": 9,
+    "quote_slug": "rec-20261204-5017-2"
+  },
+  {
+    "slugs": [
+      "filing-er27-522-pjm-ride-through",
+      "rec-20261207-5258"
+    ],
+    "theme": "Reliability standards",
+    "title": "Microsoft asks FERC to reject PJM's ride-through filing",
+    "speaker": "Microsoft Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Microsoft supports PJM's reliability goals but asks FERC to reject the filing without prejudice and give guidance for a new one. It wants performance requirements and compliance dates in the tariff, limits on stricter utility rules, relief for existing and advanced projects and safeguards against later changes.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5258",
+    "locator": "Comments and protest, PDF pp. 1 to 47 (certificate of service omitted)",
+    "target": "the ride-through filing",
+    "stance": "asks FERC to reject",
+    "quote": "Commission reject the November 2026 Filing without prejudice, provide guidance regarding the deficiencies that must be addressed in any subsequent filing",
+    "quote_page": 6
+  },
+  {
+    "slugs": [
+      "filing-er27-522-pjm-ride-through",
+      "rec-20261208-5261"
+    ],
+    "theme": "Reliability standards",
+    "title": "PJM's Market Monitor asks FERC to consider added requirements",
+    "speaker": "Monitoring Analytics, LLC, the Independent Market Monitor for PJM",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The Market Monitor generally supports PJM's ride-through and reporting proposals. It asks that PJM manuals also cover reactive power and voltage stability, define the 25 MW threshold clearly, keep the transmission customer responsible for compliance and require annual reporting detailed by load.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5261",
+    "locator": "PDF pp. 1 to 5",
+    "target": "PJM's ride-through filing",
+    "stance": "supports with changes",
+    "quote": "The Market Monitor supports PJM’s proposed tariff revisions and encourages PJM to use subsequent stakeholder and Manual development processes",
+    "quote_page": 3
+  },
+  {
+    "slugs": [
+      "filing-er27-522-pjm-ride-through",
+      "rec-20261209-5110"
+    ],
+    "theme": "Reliability standards",
+    "title": "UCS asks FERC to approve PJM's ride-through rules",
+    "speaker": "Union of Concerned Scientists",
+    "kind": "party",
+    "relation": "direct",
+    "text": "UCS supports PJM's filing and asks FERC to approve it, saying ride-through requirements should apply fully and at once to existing as well as new large data centers. It asks that its comments be accepted after the deadline.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261209-5110",
+    "locator": "PDF pp. 1 to 4",
+    "target": "PJM's ride-through filing",
+    "stance": "supports",
+    "quote": "The Filing should be approved.",
+    "quote_page": 4
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261204-5089"
+    ],
+    "theme": "Credit support",
+    "title": "Comity asks FERC to allow surety bonds in New England",
+    "speaker": "Comity Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Comity supports requiring adequate security and asks FERC to accept the ISO-NE cost recovery agreement subject to a compliance filing that expressly permits qualifying surety bonds as credit support. It takes no position on the required amount.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5089",
+    "locator": "Comments, PDF pp. 1 to 8 (signature audit trail omitted)",
+    "target": "the cost recovery agreement",
+    "stance": "supports with changes",
+    "quote": "expressly permits surety bonds issued by financially qualified insurers as Credit Support under Articles 10.6 and 10.7",
+    "quote_page": 1
+  },
+  {
+    "slugs": [
+      "filing-er27-526-miso-large-loads",
+      "rec-20261208-5273"
+    ],
+    "theme": "Study design",
+    "title": "CTC Global asks FERC to strengthen MISO's technology review",
+    "speaker": "CTC Global Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "CTC Global credits MISO for building alternative transmission technology review into every large load study but says the tariff is too weak. It asks FERC to require a defined list, early and verified evaluation, reasons for rejections and more mitigation time, and to keep the show cause case open.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5273",
+    "locator": "Motion, comments and protest, PDF pp. 1 to 24 (certificate of service omitted)",
+    "target": "the technology evaluation provisions",
+    "stance": "supports with changes",
+    "quote": "keep Docket No. EL26-70-000 open as to those concerns",
+    "quote_page": 23
+  },
+  {
+    "slugs": [
+      "rec-20261116-5335",
+      "rec-20261207-5121"
+    ],
+    "theme": "Credit support",
+    "title": "Comity asks FERC to allow surety bonds in New York",
+    "speaker": "Comity Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Comity supports the New York transmission owners' aim of protecting other customers and asks FERC to accept their security agreement subject to a compliance filing that adds qualifying surety bonds as eligible security. It takes no position on the required amount.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5121",
+    "locator": "Comments, PDF pp. 1 to 8",
+    "target": "the security agreement",
+    "stance": "supports with changes",
+    "quote": "adds surety bonds issued by financially qualified insurers to the eligible forms of Security in § 1.22",
+    "quote_page": 1
+  },
+  {
+    "slugs": [
+      "filing-er27-531-pjm-large-loads",
+      "rec-20261208-5007"
+    ],
+    "theme": "Study design",
+    "title": "WATT and AMP ask FERC to require real technology studies",
+    "speaker": "WATT Coalition and AMP Coalition",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The coalitions comment on the responses of PJM, MISO, SPP, NYISO, ISO-NE, CAISO and the transmission owners together. They say most do not show that planning software can model advanced transmission technologies or that results will be reported, and ask FERC to require more tariff detail, early evaluation and filed study procedures.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5007",
+    "locator": "Comments and Appendices A to C, PDF pp. 1 to 21; the Grid Strategies report in Appendix D (pp. 22 onward) was not read",
+    "target": "the show cause responses",
+    "stance": "supports with changes",
+    "quote": "specify when ATTs are evaluated, not merely that they are.",
+    "quote_page": 13
+  },
+  {
+    "slugs": [
+      "rec-20261118-5252",
+      "rec-20261203-5043"
+    ],
+    "theme": "Study design",
+    "title": "Base Power asks FERC to have SPP study battery fleets",
+    "speaker": "Base Power, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Base supports SPP's large load proposals and asks FERC to accept them with changes. SPP would have to study utility-grade battery fleets alongside network upgrades, model them at their transmission nodes and credit the relief to the large load that pays. The comments also cover the price adaptive service filing (ER27-578).",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5043",
+    "locator": "Motion and comments, PDF pp. 1 to 11 (certificate of service omitted)",
+    "target": "the high impact large load filing",
+    "stance": "supports with changes",
+    "quote": "SPP should evaluate existing and planned utility-grade battery fleets in large load transmission studies on equal footing with conventional network upgrades",
+    "quote_page": 2
+  },
+  {
+    "slugs": [
+      "rec-20261118-5252",
+      "rec-20261208-5049"
+    ],
+    "theme": "Reliability standards",
+    "title": "NERC asks FERC to accept reliability comments on SPP's plan",
+    "speaker": "North American Electric Reliability Corporation, Midwest Reliability Organization, Northeast Power Coordinating Council, ReliabilityFirst Corporation, SERC Reliability Corporation, Texas Reliability Entity and Western Electricity Coordinating Council",
+    "kind": "party",
+    "relation": "direct",
+    "text": "NERC and the Regional Entities move to intervene and say the reliability parts of the large-load filings are generally consistent with their computational load work. They urge quick harmonization of reliability procedures and take no position on matters outside section 215.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5049",
+    "locator": "PDF pp. 1 to 9",
+    "target": "SPP's large-load filing",
+    "stance": "procedural",
+    "quote": "From a reliability perspective, the Tariff Filings are generally consistent with ERO Enterprise activities under the NERC Petitions and large load action plan.",
+    "quote_page": 7
   }
 ]

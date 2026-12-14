@@ -1,0 +1,178 @@
+{
+  "accession": "20261208-5007",
+  "filer": "WATT Coalition and AMP Coalition",
+  "org_type": "trade_assoc",
+  "target": "how the grid operators' and transmission owners' show cause responses handle advanced transmission technologies (filed across the show cause and section 205 dockets)",
+  "overall_summary": "The two technology coalitions say most responses commit to evaluating advanced transmission technologies without showing that their software can model them or that results will be reported. They point to SPP as the strongest, and ask FERC to require more tariff detail, early evaluation, and filing of manuals, study procedures and modeling software.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "note a gap between utilities’ and system operators’ intentions and the reported capabilities of their grid modeling software.",
+      "concern": "Modeling tools lag the stated commitments.",
+      "bins": [
+        "pr:study",
+        "topic:modeling-capability"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "is the only response that clearly states how they will evaluate ATTs and report on the results.",
+      "concern": "SPP's response is the example to follow.",
+      "bins": [
+        "rg:spp",
+        "topic:public-reporting"
+      ],
+      "page": 9
+    },
+    {
+      "id": 3,
+      "text": "Most responses also did not address FERC’s expectations around study requirements.",
+      "concern": "Most responses skip study requirements.",
+      "bins": [
+        "topic:alternative-technology-evaluation"
+      ],
+      "page": 9
+    },
+    {
+      "id": 4,
+      "text": "a lack of diligence in identifying and utilizing models is not grounds for further delay or relief from the requirements",
+      "concern": "Missing models should not excuse delay.",
+      "bins": [
+        "topic:modeling-capability"
+      ],
+      "page": 12
+    },
+    {
+      "id": 5,
+      "text": "specify when ATTs are evaluated, not merely that they are.",
+      "concern": "Procedures must say when evaluation happens.",
+      "bins": [
+        "pr:study",
+        "topic:evaluation-timing"
+      ],
+      "page": 13
+    },
+    {
+      "id": 6,
+      "text": "require submission of business practice manuals, study procedures, modeling software, and operating practices alongside the transmittal letter.",
+      "concern": "File manuals and software information too.",
+      "bins": [
+        "th:procedure",
+        "topic:public-reporting"
+      ],
+      "page": 14
+    },
+    {
+      "id": 7,
+      "text": "with deployments that have unlocked more than 100 MW of capacity for new industrial and computing loads.",
+      "concern": "Deployed devices already add capacity for large loads.",
+      "bins": [
+        "pr:flex",
+        "topic:alternative-technology-evaluation"
+      ],
+      "page": 18
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Study procedures need early, capable evaluation",
+      "stance": "oppose",
+      "description": "The coalitions say tools cannot fully represent the technologies and evaluation must come before a preferred design is chosen.",
+      "quote_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "key": "topic:modeling-capability",
+      "name": "Require models that represent the technologies",
+      "stance": "oppose",
+      "description": "The coalitions say the responses do not show capable software and that this should not excuse delay.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "SPP's approach is the best example",
+      "stance": "support",
+      "description": "The coalitions say SPP describes mandatory studies, capable models and reporting for each technology.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:public-reporting",
+      "name": "Require transparent reporting of results",
+      "stance": "mixed",
+      "description": "The coalitions want reported results, reasons for rejections and supporting study documents.",
+      "quote_ids": [
+        2,
+        6
+      ]
+    },
+    {
+      "key": "topic:alternative-technology-evaluation",
+      "name": "Evaluate the full technology list unprompted",
+      "stance": "mixed",
+      "description": "The coalitions say some responses omit dynamic line ratings or evaluate only on request.",
+      "quote_ids": [
+        3,
+        7
+      ]
+    },
+    {
+      "key": "topic:evaluation-timing",
+      "name": "Evaluate before the design is fixed",
+      "stance": "support",
+      "description": "The coalitions want technologies modeled while the preferred solution is being selected.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Require manuals with the filings",
+      "stance": "mixed",
+      "description": "The coalitions ask FERC to require more tariff detail and submission of manuals and study procedures.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Power flow devices add load capacity",
+      "stance": "support",
+      "description": "The coalitions cite utility deployments that serve new industrial and computing loads.",
+      "quote_ids": [
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5007",
+  "proceeding": "sc-pjm",
+  "docket": "EL26-67-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5007_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

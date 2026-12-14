@@ -1,0 +1,107 @@
+{
+  "accession": "20261207-5204",
+  "filer": "Edison Electric Institute",
+  "org_type": "trade_assoc",
+  "target": "the large-load filings of NYISO, PJM, CAISO and their transmission owners",
+  "overall_summary": "EEI moves to intervene and gives principles for reviewing the filings in all regions: judge each on whether it meets the show cause objectives, keep a path for transmission owners to recover investment while protecting customers, and respect state authority over retail service.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the Commission should evaluate each filing on whether it achieves the objectives of the show cause orders, rather than on whether it conforms to a single template.",
+      "concern": "Judge filings by outcome and allow regional variation.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "the principle does not require a one-size-fits-all mechanism for achieving those protections.",
+      "concern": "Customer protections can take different forms.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "transmission owners financing critical infrastructure must retain an adequate pathway to recover their prudently incurred costs and a reasonable return on their investment.",
+      "concern": "Owners need cost recovery and a return.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Cooperative federalism is both the most legally durable path and the fastest path to bringing large loads online reliably and affordably.",
+      "concern": "Federal review should complement state retail tariffs.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Allow regional variation across filings",
+      "stance": "neutral",
+      "description": "EEI urges review of each filing against the show cause objectives without requiring one template.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Protect customers and preserve cost recovery",
+      "stance": "support",
+      "description": "EEI says large loads can be held to protections in several ways and that transmission owners need a path to recover prudent costs and a return.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "No single credit mechanism required",
+      "stance": "neutral",
+      "description": "EEI says protection against cost shifts does not call for one uniform mechanism.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Respect state authority over retail service",
+      "stance": "support",
+      "description": "EEI asks that Commission review complement state-approved retail tariffs.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5204",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-499-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5204_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit",
+      "procedure",
+      "retail"
+    ],
+    "rg": []
+  }
+}

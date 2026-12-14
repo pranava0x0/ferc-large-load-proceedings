@@ -1,0 +1,109 @@
+{
+  "accession": "20261207-5121",
+  "filer": "Comity Inc.",
+  "org_type": "other",
+  "target": "the New York transmission owners' large load security agreement (ER27-529, EL26-69)",
+  "overall_summary": "Comity asks FERC to accept the New York transmission owners' security agreement subject to a compliance filing that adds surety bonds from qualified insurers as eligible security, with a bond form and on-demand draw terms. It supports the protection objective and takes no position on the amount.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "adds surety bonds issued by financially qualified insurers to the eligible forms of Security in § 1.22",
+      "concern": "Add surety bonds to eligible security.",
+      "bins": [
+        "topic:surety-bonds",
+        "th:credit"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Payment should require no prior court judgment, Customer consent, or exhaustion of remedies against the Customer.",
+      "concern": "Bonds should pay without litigation first.",
+      "bins": [
+        "topic:surety-bonds"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "Allowing a qualifying bond would let the customer compare premiums, bank fees, collateral requirements and the cost of committed capital",
+      "concern": "Customers could compare security costs.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "Comity supports the transmission owners’ objective of protecting other customers from upgrade costs if a project is abandoned or the customer defaults.",
+      "concern": "Backs protecting other customers from upgrade costs.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:surety-bonds",
+      "name": "Add surety bonds with draw terms",
+      "stance": "mixed",
+      "description": "Comity wants surety bonds added to the eligible security with issuer standards and a pro forma bond exhibit.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Broaden eligible forms of security",
+      "stance": "mixed",
+      "description": "Comity says NYISO's own deposit rules and FERC precedent already accept surety bonds.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Surety can reduce customer security costs",
+      "stance": "support",
+      "description": "Comity says a choice of instrument lets customers weigh fees and collateral over a long security period.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "rg:nyiso",
+      "name": "Supports shielding other customers",
+      "stance": "support",
+      "description": "Comity backs the transmission owners' aim of keeping abandoned upgrade costs off other customers.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5121",
+  "proceeding": "sc-nyiso",
+  "docket": "EL26-69-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5121_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "accession": "20261209-5110",
+  "filer": "Union of Concerned Scientists",
+  "org_type": "enviro",
+  "target": "PJM's ride-through and operational requirements filing (ER27-522)",
+  "overall_summary": "UCS asks FERC to approve PJM's filing and to accept its comments late. It says ride-through requirements must apply now to existing as well as new large data centers.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Union of Concerned Scientists (“UCS”) respectfully submits supporting comments",
+      "concern": "Supports PJM's filing.",
+      "bins": [
+        "rg:pjm"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "UCS asks the Commission to accept these brief comments later than the deadline set in the Commission’s notice for this docket.",
+      "concern": "Requests late acceptance.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "must be implemented at all large computational loads, regardless of when they were first put in service.",
+      "concern": "Requirements should cover existing loads.",
+      "bins": [
+        "topic:apply-to-existing-loads"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "the record shows that full, immediate application of these requirements is warranted.",
+      "concern": "No exemptions or long phase-in.",
+      "bins": [
+        "topic:apply-to-existing-loads",
+        "topic:ride-through"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "The Filing should be approved.",
+      "concern": "Approve the filing.",
+      "bins": [
+        "rg:pjm",
+        "topic:ride-through"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:pjm",
+      "name": "Approve PJM's ride-through filing",
+      "stance": "support",
+      "description": "UCS says the filing proposes standards needed for reliability and should be approved.",
+      "quote_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "key": "topic:ride-through",
+      "name": "Ride-through rules protect reliability",
+      "stance": "support",
+      "description": "UCS says data center transfers already force operator intervention and ride-through rules are needed.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:apply-to-existing-loads",
+      "name": "Apply requirements to existing loads now",
+      "stance": "support",
+      "description": "UCS says exempting sites already in service would leave the identified risk in place.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Accept comments after the deadline",
+      "stance": "neutral",
+      "description": "UCS asks for late acceptance.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261209-5110",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-09",
+  "source_text": "sources/filings/text/20261209-5110_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}
