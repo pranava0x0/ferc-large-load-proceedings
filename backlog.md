@@ -330,3 +330,10 @@ Recommended next steps, in order:
   new accessions, positions, checks). A script could fill it from the worklist, the diff stat and the refresh log.
 - **Position packets on pleading paper** (low). `position-packet.mjs` keeps line numbers from numbered-line PDFs
   (Tesla, 20261130-5296) and splits their paragraphs poorly; strip the margin numbers when most lines start with one.
+- **Add EL27-21 to the swept dockets (2026-12-13, medium).** The consumer advocates' auction complaint against
+  PJM. It needs a key in `sheet-baseline.json`, a `dockets` entry in `refresh-coverage.json` and a `match` in
+  `proceedings.json`, then a first full sweep (39 rows on Dec 13). The complaint and FERC's Dec 3 notice are
+  cited from pjm.com and eLibrary for now; PJM's Nov 30 preliminary answer (20261130-5432) is unread.
+- **Read the two court petitions on the backstop order (2026-12-13, low).** 20261210-5297 (D.C. Circuit,
+  Maryland OPC and others) and 20261211-0010 (Sixth Circuit, East Kentucky Power) are in the reading room and
+  not on the Timeline. Also unread: the Dec 8 motion to consolidate ER27-25, ER27-526 and ER26-3552.
