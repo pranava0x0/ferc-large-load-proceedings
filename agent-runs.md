@@ -836,5 +836,6 @@ footer sitemap and `llms.txt` copy for the four sections, the docket page masthe
 session. What was worth it: running the old harness first, which listed every dead path in one pass, and probing
 the live DOM for a batch of selectors per route before writing paths. The harness run found one thing no test
 had: docket pages requesting `/favicon.ico`. The browser check found one more, a doubled period under each
-docket title.
+docket title. A second commit on 2026-12-14 drew `D.meta.spotlight` on Compare; the navigation budget rejected
+the first placement (open, above the table), which no test would have caught.
 

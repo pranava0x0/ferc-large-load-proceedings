@@ -199,12 +199,20 @@ a:hover { color: var(--accent-ink); }
   .tab .tab-short { display: inline; }
 }
 
-.filing-brief { border-left: 3px solid var(--accent); padding: 0 12px; }
-.filing-brief h2, .filing-brief p { margin: 4px 0; }
-.filing-brief p { }
-.filing-brief div { display: flex; flex-wrap: wrap; gap: 0 16px; }
-.filing-brief a { display: inline-flex; align-items: center; }
-@media (pointer: coarse) { .filing-brief a { min-height: 44px; } }
+/* The curated answer at the top of Compare: a closed disclosure, one line tall, closed by a hairline like the
+   ledger rows. No card and no fill. */
+.filing-brief { margin: 0 0 14px; border-bottom: 1px solid var(--rule); }
+.fb-sum { cursor: pointer; list-style: none; display: flex; align-items: baseline; gap: 8px; padding: 8px 0; color: var(--accent-ink); }
+.fb-sum::-webkit-details-marker { display: none; }
+.fb-sum::before { content: "\25B8"; color: var(--accent); }
+.filing-brief[open] > .fb-sum::before { content: "\25BE"; }
+.fb-q { font-weight: 600; font-size: 15px; }
+.filing-brief p { margin: 0 0 8px; max-width: 76ch; }
+.filing-brief .fb-links { display: flex; flex-wrap: wrap; gap: 0 18px; margin: 0 0 6px; max-width: none; }
+.filing-brief .fb-links a { display: inline-flex; align-items: center; font-weight: 600; }
+/* An author display on a child outranks the browser's closed-details rule (DESIGN.md, the details trap). */
+.filing-brief:not([open]) > :not(summary) { display: none; }
+@media (pointer: coarse) { .fb-sum, .filing-brief .fb-links a { min-height: 44px; } .fb-sum { align-items: center; } }
 
 /* In-page jumps on the Overview (buttons, not hash links: the router owns the hash) and the Timeline. */
 .jump-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; }
@@ -1283,8 +1291,6 @@ h2, h3, h4, .section-head h2, .acc-h2 { color: var(--ink); letter-spacing: -0.01
 .now-more { margin-top: 8px; font-size: 14px; }
 .trackpill { display: inline-block; font-size: 11.5px; font-weight: 600; color: var(--text-secondary); background: var(--surface-2); border: 1px solid var(--rule); border-radius: 999px; padding: 1px 8px; text-decoration: none; vertical-align: 1px; }
 a.trackpill:hover { border-color: var(--accent); color: var(--accent-ink); }
-.filing-brief { margin: 18px 0 0; border-left: 3px solid var(--accent); padding: 2px 0 2px 14px; }
-.filing-brief h2 { font-size: 18px; }
 
 /* operator table */
 .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
@@ -1515,15 +1521,13 @@ details.tl-item .srcs { padding: 0 0 10px 128px; }
 .masthead :focus-visible { outline-color: var(--gold); }
 .skip-link { background: var(--gold); color: var(--gold-ink); }
 
-.section-head h2, .acc-h2, .now-h, .filing-brief h2, .now-card h2 { font-family: var(--font-display); letter-spacing: 0; }
+.section-head h2, .acc-h2, .now-h, .now-card h2 { font-family: var(--font-display); letter-spacing: 0; }
 .now-h { color: var(--accent-ink); }
 .tab[aria-selected="true"] { color: var(--accent-ink); border-bottom-color: var(--accent); }
 .tab:hover { color: var(--accent-ink); }
 
 .now-card { border-top: 3px solid var(--accent); box-shadow: 0 1px 2px rgba(8, 82, 76, 0.06); }
 .now-next-card { border-top-color: var(--gold); }
-.filing-brief { background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; padding: 12px 16px; }
-.filing-brief div a { font-weight: 600; }
 .ot thead th { background: var(--accent-wash); color: var(--accent-ink); }
 .footer { background: var(--masthead); color: #cfe2e0; border-top: 3px solid var(--gold); }
 .footer-meta { color: #b9d3d0; }
@@ -1593,7 +1597,6 @@ details.tl-item .srcs { padding: 0 0 10px 128px; }
   .ot-gist { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   .masthead-fresh .mh-next { display: block; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 }
-.filing-brief { margin: 0 0 14px; }
 
 
 /* Nov 16 filings compared: reforms x markets (app.js xwTable). */

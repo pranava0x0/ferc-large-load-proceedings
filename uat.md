@@ -70,6 +70,11 @@ phone / tablet / desktop. "Before" is the 2026-11-18 run on the seven-tab layout
   Compare. Docket pages are read from `sitemap.xml`. Goal v (first row of Newest documents) is retired: the list
   is gone. New goal z. `V()` picks the first visible match, because every market's pane stays in the DOM.
   "Newest event" uses the local date. A `title` that quotes a data sentence containing "undefined" is excused.
+- **Added 2026-12-14, the spotlight on Compare:** `D.meta.spotlight` is drawn at the top of Compare as a closed
+  disclosure. Goal p (PJM's Nov 16 filing with a page citation) has a second path through it, Compare, open
+  the spotlight, PJM, at 3.7 / 3 / 3 against 4 to 7 through the ledger. Drawn open, the brief failed
+  `tools/nav-budget.mjs --check` on seven routes. The sweep fails when the brief shows outside the Compare pane,
+  when its link count differs from the data, or when a link names a document the filings panel lacks.
 - **Carry over:** keyboard-only pass through the masthead links and the ledger; the docket pages at 768 px with
   a long docket title; the theme chips' reach from a market page.
 

@@ -333,10 +333,8 @@ Recommended next steps, in order:
 
 ## From the 2026-12-13 redesign (four sections)
 
-- **Decide what happens to `D.meta.spotlight`** (medium). The Nov 16 brief is no longer drawn by the app, but
-  `tools/build-seo.mjs` and `tools/build-llms.mjs` still publish it. The crawlable block in `docs/index.html` is
-  meant to repeat only what the app shows. Draw it on Compare, or remove it from both builders, `data.js` and
-  `tests/record.test.mjs`.
+- ~~**Decide what happens to `D.meta.spotlight`**~~ Done 2026-12-14: drawn at the top of Compare as a closed
+  disclosure (`details.filing-brief`). Drawn open it failed the navigation budget.
 - **Reading room header** (medium). `docs/reading/` pages carry their own header with a "Filings" link to
   `../#filings`. Give them the four section links the docket pages now copy from `docs/index.html`.
 - **Compare is 9.2 screens on a phone** (medium). Reaching DOE's proposal on flexible service costs 8.79 from Now

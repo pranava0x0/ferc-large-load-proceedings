@@ -269,6 +269,13 @@ comments, FERC ruling. Finished steps are `--ink`, the current step is `--accent
 and the stage name is also printed beside it, so the bars are never the only signal (§ 9). The same marks head each
 market page (`.mk-h`), and a key under the ledger names the four steps.
 
+**The spotlight on Compare (`details.filing-brief`).** `D.meta.spotlight` is one curated question, its answer and
+a link to each filing. It sits at the top of Compare as a closed disclosure, one line tall, closed by a hairline
+with no card. It starts closed because of a measurement: drawn open it moved the comparison table down 0.56 to
+0.94 screens and seven navigation budget routes failed. The link row is `display: flex`, so the rule
+`.filing-brief:not([open]) > :not(summary) { display: none; }` keeps a closed brief closed (the details trap,
+§ 7). `tools/build-seo.mjs` and `tools/build-llms.mjs` bake the same entry.
+
 **Market summary (`.mk-head`, `.mk-dl`).** A market page opens with a definition list of up to four rows (Ordered,
 Proposed, Next, Record) before its proceedings. A search runs across every market, so the summaries hide while a query is
 typed (`.fg-filtering .mk-head`).

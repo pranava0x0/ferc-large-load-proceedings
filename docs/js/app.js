@@ -679,6 +679,17 @@
     });
   }
 
+  // The curated answer in D.meta.spotlight sits at the top of Compare as a closed disclosure: its question is
+  // one line, so the comparison table keeps its place (drawn open, the answer pushed the table down 0.56 to
+  // 0.94 screens and failed the navigation budget). Each link opens a filing in its own proceeding.
+  // build-seo.mjs and build-llms.mjs bake the same entry, so the crawlable copy repeats what the app holds.
+  function spotlightBrief() {
+    var f = D.meta.spotlight;
+    if (!f) return "";
+    return '<details class="filing-brief"><summary class="fb-sum"><span class="fb-q" role="heading" aria-level="2" id="latest-filing">' + esc(f.title) + "</span></summary><p>" + esc(f.answer) + '</p><p class="fb-links">' +
+      f.links.map(function (l) { return '<a href="#filings/' + esc(l.group) + (l.doc ? "/" + esc(l.doc) : "") + '">' + esc(l.label) + "</a>"; }).join("") + "</p></details>";
+  }
+
   function renderOverview() {
     var today = todayISO();
     var dated = (D.timeline || []).filter(function (e) { return /^\d{4}-\d{2}-\d{2}/.test(e.iso || ""); });
@@ -2252,7 +2263,7 @@
       "") +
       // Filings land in batches, so a "newest" list says little; the full list is one link away.
       '<p class="reader-entry"><a href="reading/">Full document list</a></p>' + find + chips +
-      '<section class="cmp-sec" aria-labelledby="cmp-h"><h2 class="now-h" id="cmp-h">Responses to the June orders, by reform</h2><div class="xw-compare"><p class="cm-loading" role="status">Loading the comparison…</p></div>' +
+      '<section class="cmp-sec" aria-labelledby="cmp-h">' + spotlightBrief() + '<h2 class="now-h" id="cmp-h">Responses to the June orders, by reform</h2><div class="xw-compare"><p class="cm-loading" role="status">Loading the comparison…</p></div>' +
       '<h2 class="now-h" id="xw-h">Asked and answered, reform by reform</h2><p class="xw-lede">Filled marker: the filing addresses the reform.</p>' +
       '<div id="xwalk"><p class="cm-loading" role="status">Loading the comparison…</p></div></section>' +
       FG_MARKETS.map(function (m) {
