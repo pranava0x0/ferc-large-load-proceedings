@@ -1,0 +1,173 @@
+{
+  "accession": "20261207-5196",
+  "filer": "Aiontracks, Inc.",
+  "org_type": "other",
+  "target": "PJM's proposed operational requirements for Large Computational Load (ER27-522)",
+  "overall_summary": "Aiontracks, a load-control software company that states its commercial interest, supports PJM's filing and keeping existing facilities in scope. It argues software ramping can provide ride-through without new hardware and lists five points for the PJM Manuals.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "AIONTRACKS supports PJM's proposal, and particularly its application to facilities already in service, “Transitional Large Computational Load” as defined in the filing.",
+      "concern": "Supports the proposal, including coverage of existing facilities.",
+      "bins": [
+        "rg:pjm",
+        "topic:existing-load-ride-through"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "A requirement limited to new facilities with computing load cannot contain an effect that starts in existing ones.",
+      "concern": "Limiting rules to new facilities would not stop cascading loss.",
+      "bins": [
+        "th:adequacy",
+        "topic:existing-load-ride-through"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "An exemption attached to an Eligible Customer’s facility for its life would give a free pass to  several generations of equipment that should have met the ride-through requirement.",
+      "concern": "Lifetime exemptions would cover later equipment too.",
+      "bins": [
+        "topic:existing-load-ride-through"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Using software to ramp up and down computing load while maintaining grid connection does.",
+      "concern": "Software ramping can limit current during faults.",
+      "bins": [
+        "topic:software-ride-through-compliance"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "The model's protection elements were disabled by design.",
+      "concern": "The filer discloses limits of its evidence.",
+      "bins": [
+        "topic:software-ride-through-compliance"
+      ],
+      "page": 4
+    },
+    {
+      "id": 6,
+      "text": "that the evidence for any exception  be reviewed when computing equipment is replaced.",
+      "concern": "Exceptions should be documented and revisited.",
+      "bins": [
+        "topic:existing-load-ride-through"
+      ],
+      "page": 5
+    },
+    {
+      "id": 7,
+      "text": "State that controlled ramping of computing load is an accepted means of compliance.",
+      "concern": "Manuals should accept software ramping as compliance.",
+      "bins": [
+        "topic:software-ride-through-compliance"
+      ],
+      "page": 5
+    },
+    {
+      "id": 8,
+      "text": "The ride-through obligation therefore passes through as many as three parties before it reaches the equipment that must respond.",
+      "concern": "Obligation passes through several parties before reaching equipment.",
+      "bins": [
+        "topic:compliance-responsibility-chain"
+      ],
+      "page": 5
+    },
+    {
+      "id": 9,
+      "text": "AIONTRACKS asks that the manuals add a staged process ahead of those steps.",
+      "concern": "Add a staged cure process before referrals.",
+      "bins": [
+        "topic:staged-noncompliance-process"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:existing-load-ride-through",
+      "name": "Keep existing facilities in scope",
+      "stance": "support",
+      "description": "Aiontracks supports covering Transitional Large Computational Load and asks that any exception be documented and narrow.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "key": "topic:software-ride-through-compliance",
+      "name": "Accept software ramping as compliance",
+      "stance": "support",
+      "description": "Aiontracks says controlled ramping of computing load addresses the requirement and asks the manuals to say so.",
+      "quote_ids": [
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "key": "topic:compliance-responsibility-chain",
+      "name": "Let parties demonstrate compliance together",
+      "stance": "support",
+      "description": "The filer asks that building owners, equipment operators and customers be able to show compliance jointly.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "topic:staged-noncompliance-process",
+      "name": "Add a staged noncompliance process",
+      "stance": "mixed",
+      "description": "The filer asks for root cause, corrective plan and implementation steps before referrals.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Existing load poses present reliability risk",
+      "stance": "support",
+      "description": "The filer says loss at existing facilities cascades to their neighbors.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "Accept PJM ride-through filing",
+      "stance": "support",
+      "description": "Aiontracks asks FERC to accept PJM's filing.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5196",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5196_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

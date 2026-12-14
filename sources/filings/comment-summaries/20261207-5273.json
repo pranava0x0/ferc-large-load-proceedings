@@ -1,0 +1,313 @@
+{
+  "accession": "20261207-5273",
+  "filer": "Data Center Coalition",
+  "org_type": "data_center",
+  "target": "PJM's large computational load operational requirements filing",
+  "overall_summary": "The Data Center Coalition moves to intervene and protests PJM's operational requirements for large computational loads. It asks the Commission to reject the filing without prejudice and to require the substantive standards in the tariff, a workable transition for existing and developing loads, and limits on stricter local rules.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "PJM’s proposed tariff revisions do not prescribe any substantive requirements or provide notice of the substantive obligations that customers will be required to meet.",
+      "concern": "The tariff states no substantive requirements.",
+      "bins": [
+        "topic:standards-in-tariff",
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "PJM effectively receives a blank check to impose, and later change, whatever standards it ultimately places in its manuals",
+      "concern": "Manual-based standards give PJM unreviewed discretion.",
+      "bins": [
+        "topic:standards-in-tariff"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Although DCC believes that the Commission should reject the Operational Requirements Filing",
+      "concern": "The coalition wants the filing rejected.",
+      "bins": [
+        "rg:pjm"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "DCC therefore urges the Commission to direct PJM, as it develops and finalizes its operational requirements, to work collaboratively with data center developers and Transmission Owners on interim measures",
+      "concern": "Adopt interim reliability measures with developers.",
+      "bins": [
+        "topic:interim-measures",
+        "pr:flex"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "PJM should conduct studies that identify the actual risks that load transfer events pose to the PJM transmission system.",
+      "concern": "Study the actual load loss risk first.",
+      "bins": [
+        "topic:interim-measures",
+        "th:adequacy"
+      ],
+      "page": 6
+    },
+    {
+      "id": 6,
+      "text": "PJM’s filing in this proceeding is premature and reverses the logical order for developing and implementing tariff language.",
+      "concern": "The filing comes before the standards exist.",
+      "bins": [
+        "th:procedure",
+        "topic:standards-in-tariff"
+      ],
+      "page": 8
+    },
+    {
+      "id": 7,
+      "text": "It would be an abdication of the Commission’s responsibility to allow PJM and other grid operators to impose reliability standards through unfiled manuals",
+      "concern": "Unfiled manuals escape Commission oversight.",
+      "bins": [
+        "topic:standards-in-tariff"
+      ],
+      "page": 10
+    },
+    {
+      "id": 8,
+      "text": "PJM then proposes to apply its operational requirements to all Transitional Large Computational Loads with no grandfathering of any kind.",
+      "concern": "Existing loads get no grandfathering.",
+      "bins": [
+        "topic:transition-for-existing-loads"
+      ],
+      "page": 12
+    },
+    {
+      "id": 9,
+      "text": "which is approximately 18 months and will likely only grow",
+      "concern": "Power supply equipment takes longer than the deadline allows.",
+      "bins": [
+        "topic:transition-for-existing-loads"
+      ],
+      "page": 13
+    },
+    {
+      "id": 10,
+      "text": "the lead time for battery storage equipment capable of providing ramp smoothing currently is 24 months or more.",
+      "concern": "Ramp equipment takes two years or more.",
+      "bins": [
+        "topic:transition-for-existing-loads"
+      ],
+      "page": 16
+    },
+    {
+      "id": 11,
+      "text": "should be exempt from ride- through and ramp-rate requirements.",
+      "concern": "Exempt committed projects from ride-through and ramp rules.",
+      "bins": [
+        "topic:transition-for-existing-loads"
+      ],
+      "page": 18
+    },
+    {
+      "id": 12,
+      "text": "a compliance period that runs from the date the Commission accepts the actual standards",
+      "concern": "Start compliance periods at standard acceptance.",
+      "bins": [
+        "topic:transition-for-existing-loads"
+      ],
+      "page": 18
+    },
+    {
+      "id": 13,
+      "text": "There is no reason that PJM cannot specify its operational requirements, once developed, in its tariff.",
+      "concern": "The requirements can be written into the tariff.",
+      "bins": [
+        "topic:standards-in-tariff"
+      ],
+      "page": 26
+    },
+    {
+      "id": 14,
+      "text": "PJM has not demonstrated that allowing Eligible Customers or Transmission Owners to unilaterally impose stricter ride-through requirements on Large Computational Loads is just and reasonable.",
+      "concern": "Stricter local requirements are not justified.",
+      "bins": [
+        "topic:stricter-local-requirements"
+      ],
+      "page": 27
+    },
+    {
+      "id": 15,
+      "text": "materially different requirements should be adopted only where they are justified by need.",
+      "concern": "Regional differences need demonstrated justification.",
+      "bins": [
+        "topic:stricter-local-requirements",
+        "topic:nerc-alignment"
+      ],
+      "page": 30
+    },
+    {
+      "id": 16,
+      "text": "has proposed a remote disconnection provision that says nothing about when or under what conditions PJM may disconnect",
+      "concern": "Remote disconnection conditions are missing.",
+      "bins": [
+        "topic:remote-disconnection"
+      ],
+      "page": 32
+    },
+    {
+      "id": 17,
+      "text": "the Commission should direct PJM to clarify in the tariff that the operational requirements will apply only to Large Computational Load interconnected to the transmission system.",
+      "concern": "Limit the rules to transmission-connected loads.",
+      "bins": [
+        "th:registry",
+        "topic:transmission-connected-only"
+      ],
+      "page": 34
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:pjm",
+      "name": "Reject PJM's operational requirements filing",
+      "stance": "oppose",
+      "description": "The coalition asks for rejection without prejudice to a revised filing that contains the standards.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "topic:standards-in-tariff",
+      "name": "File the actual standards in the tariff",
+      "stance": "oppose",
+      "description": "Requirements left to manuals give customers no notice and escape Commission review.",
+      "quote_ids": [
+        1,
+        2,
+        6,
+        7,
+        13
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Filing came before standards were developed",
+      "stance": "oppose",
+      "description": "PJM asks for authority before most requirements have been written.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:transition-for-existing-loads",
+      "name": "Protect existing loads with real transitions",
+      "stance": "oppose",
+      "description": "One year for ride-through and nothing for other rules is too short given equipment lead times; committed projects should be exempt from ride-through and ramp rules.",
+      "quote_ids": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "key": "topic:stricter-local-requirements",
+      "name": "Limit stricter zonal ride-through rules",
+      "stance": "oppose",
+      "description": "Eligible customers and owners could impose and change stricter rules without filing them.",
+      "quote_ids": [
+        14,
+        15
+      ]
+    },
+    {
+      "key": "topic:nerc-alignment",
+      "name": "Align standards with NERC where possible",
+      "stance": "mixed",
+      "description": "Regional differences should rest on a demonstrated need.",
+      "quote_ids": [
+        15
+      ]
+    },
+    {
+      "key": "topic:interim-measures",
+      "name": "Take near-term steps while standards develop",
+      "stance": "support",
+      "description": "Risk studies, settings changes on existing equipment and joint protection reviews can reduce risk now.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:remote-disconnection",
+      "name": "State remote disconnection conditions in tariff",
+      "stance": "oppose",
+      "description": "The proposed provision does not say when PJM may disconnect a load.",
+      "quote_ids": [
+        16
+      ]
+    },
+    {
+      "key": "topic:transmission-connected-only",
+      "name": "Apply rules to transmission-connected loads only",
+      "stance": "oppose",
+      "description": "The definition could reach loads served only from state-jurisdictional distribution.",
+      "quote_ids": [
+        17
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Use interim measures with data centers",
+      "stance": "mixed",
+      "description": "Data centers can improve ride-through with existing equipment before permanent rules apply.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Study load loss risk on PJM",
+      "stance": "neutral",
+      "description": "PJM has no analysis of the load loss level that creates a reliability concern.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Keep the large load definition's reach narrow",
+      "stance": "mixed",
+      "description": "The registry definition was accepted for registration and needs a separate look for operating rules.",
+      "quote_ids": [
+        17
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5273",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5273_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "adequacy",
+      "procedure",
+      "registry"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

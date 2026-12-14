@@ -1,0 +1,87 @@
+{
+  "accession": "20261208-5078",
+  "filer": "Cebron E. O'Bier Jr.",
+  "org_type": "individual",
+  "target": "SPP's Price Adaptive Load Service filing",
+  "overall_summary": "A Red River County, Texas resident supports SPP curtailing this service before all firm service and penalizing failures to curtail. He asks that repeated failures end the service and that each curtailment be reported publicly.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support SPP's rule that Price Adaptive Load Service is curtailed before all firm service, including service to homes and farms.",
+      "concern": "Supports curtailing this service first.",
+      "bins": [
+        "pr:flex",
+        "rg:spp"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "I ask that repeated failure to curtail also end the service.",
+      "concern": "Repeat noncompliance should end service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Each curtailment event should be reported publicly, including the date, duration, MW called, and MW actually curtailed.",
+      "concern": "Curtailments should be public.",
+      "bins": [
+        "topic:curtailment-reporting"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Curtail first and end noncompliant service",
+      "stance": "mixed",
+      "description": "The resident supports curtailment before firm service and unreserved-use penalties, and asks that repeated failure end the service.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "Support SPP's curtailment priority",
+      "stance": "support",
+      "description": "He asks the Commission to make clear the priority can never rise above firm service.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:curtailment-reporting",
+      "name": "Report every curtailment publicly",
+      "stance": "mixed",
+      "description": "Reports should give date, duration, megawatts called and megawatts curtailed.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5078",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-578-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5078_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "spp"
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "accession": "20261211-5199",
+  "filer": "Type 3 Inc.",
+  "org_type": "demand_flex",
+  "target": "MISO's large-load filing",
+  "overall_summary": "Type 3, a developer of curtailable load, supports MISO's large-load filing and asks FERC to accept it with four tariff additions. They would define the end date of interim service, continue it if upgrades are late, end it when firm service starts, and require written notice of each counted curtailment failure.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Firm Service Step Up is a genuinely new idea.",
+      "concern": "The step-up feature is new and welcome.",
+      "bins": [
+        "rg:miso",
+        "topic:firm-service-step-up"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "We support it without qualification.",
+      "concern": "Full support for step-up service.",
+      "bins": [
+        "topic:firm-service-step-up"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "The restriction on demand response participation is correctly reasoned and should be accepted.",
+      "concern": "Accept the demand response restriction.",
+      "bins": [
+        "pr:flex",
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "MISO’s cost-shifting reasoning is sound, the Resource Adequacy treatment protects other customers",
+      "concern": "The firm rate and capacity treatment protect others.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "The difficulty is that the Tariff does not make it temporary. It makes it terminable.",
+      "concern": "Interim service can end with no defined finish.",
+      "bins": [
+        "topic:interim-service-end-date",
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 6,
+      "text": "A hard stop on a date no one is required to hit cannot be underwritten at all.",
+      "concern": "An end date tied to nothing cannot be financed.",
+      "bins": [
+        "topic:interim-service-end-date"
+      ],
+      "page": 4
+    },
+    {
+      "id": 7,
+      "text": "Interim NITS continues on its existing terms without requiring a new Large Load Project Review application",
+      "concern": "Late upgrades should not cut off interim service.",
+      "bins": [
+        "topic:interim-service-end-date"
+      ],
+      "page": 5
+    },
+    {
+      "id": 8,
+      "text": "We ask that the customer be told when it has used its first occasion.",
+      "concern": "Give notice of a counted curtailment failure.",
+      "bins": [
+        "pr:flex",
+        "topic:curtailment-notice"
+      ],
+      "page": 5
+    },
+    {
+      "id": 9,
+      "text": "Type 3 supports the filing and urges the Commission to accept it",
+      "concern": "Accept the filing with conditions.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Accept MISO's filing with conditions",
+      "stance": "support",
+      "description": "Type 3 calls the filing good, praising step-up service and the grid-responsive service, and asks for acceptance subject to four additions.",
+      "quote_ids": [
+        1,
+        3,
+        9
+      ]
+    },
+    {
+      "key": "topic:firm-service-step-up",
+      "name": "Support converting service to firm in phases",
+      "stance": "support",
+      "description": "Step-up service lets a load move portions from non-firm to firm as capability arrives.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Bound interim service and give notice",
+      "stance": "mixed",
+      "description": "Type 3 accepts curtailment penalties but wants a defined end date and notice before termination, and supports the demand response limit.",
+      "quote_ids": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Keep the firm rate for interim service",
+      "stance": "support",
+      "description": "Type 3 does not ask for a discount because it would shift costs.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:interim-service-end-date",
+      "name": "Define when interim service ends",
+      "stance": "mixed",
+      "description": "The end date should track expected upgrade service dates, with interim service continuing through delays not caused by the customer.",
+      "quote_ids": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "topic:curtailment-notice",
+      "name": "Require written notice of counted failures",
+      "stance": "mixed",
+      "description": "An occasion not noticed in writing should not count toward permanent termination.",
+      "quote_ids": [
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261211-5199",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-11",
+  "source_text": "sources/filings/text/20261211-5199_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

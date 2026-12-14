@@ -1,0 +1,149 @@
+{
+  "accession": "20261204-5233",
+  "filer": "Massachusetts Attorney General and 4 others",
+  "org_type": "consumer_advocate",
+  "target": "The New England transmission owners' proposed Large Load cost recovery framework",
+  "overall_summary": "Consumer advocates from five New England states protest only the transmission owners' large load cost recovery framework, which credits a large load's standard transmission payments against its upgrade costs. They ask the Commission to reject it and order a revision that charges both embedded and incremental costs, and support the rest of the filing.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the PTO AC’s proposed cost allocation framework fails to protect ratepayers from unjust and unreasonable cost shifts from the interconnection of Large Loads.",
+      "concern": "The framework lets costs shift to other ratepayers.",
+      "bins": [
+        "pr:cost",
+        "rg:isone"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "the Consumer Advocates support the remainder of the proposed Tariff Revisions.",
+      "concern": "They support the other tariff revisions.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "This framework will essentially operate as a discount or credit to the Large Load customer at the expense of existing transmission customers",
+      "concern": "The crediting works as a discount paid for by others.",
+      "bins": [
+        "pr:cost",
+        "topic:cost-recovery-crediting"
+      ],
+      "page": 10
+    },
+    {
+      "id": 4,
+      "text": "For this hypothetical scenario, ratepayers would end up paying over $92 million in five years",
+      "concern": "The owners' own example shifts over $92 million in five years.",
+      "bins": [
+        "topic:cost-recovery-crediting"
+      ],
+      "page": 11
+    },
+    {
+      "id": 5,
+      "text": "This annual cost shift is unjust and unreasonable because it “requires existing customers to pay for upgrades that were not necessary but for the large load interconnecting to the system.”",
+      "concern": "Others pay for upgrades they did not cause.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 12
+    },
+    {
+      "id": 6,
+      "text": "the Commission should take this opportunity to update its pricing policy to allow for such a requirement.",
+      "concern": "Change the pricing policy if it bars charging both.",
+      "bins": [
+        "topic:and-pricing-policy"
+      ],
+      "page": 14
+    },
+    {
+      "id": 7,
+      "text": "there is a new federal law, BAAJA, that will require FERC and the PTO AC to hold Large Loads accountable for both of these costs in order to protect ratepayers.",
+      "concern": "A new federal law will require charging both costs.",
+      "bins": [
+        "topic:and-pricing-policy",
+        "pr:cost"
+      ],
+      "page": 15
+    },
+    {
+      "id": 8,
+      "text": "Commission: (1) reject the PTO AC proposed cost allocation framework, and (2) order the PTO AC to revise its proposal",
+      "concern": "Reject and order a revision.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 17
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Reject crediting that shifts upgrade costs",
+      "stance": "oppose",
+      "description": "The advocates say the framework leaves existing customers paying for upgrades that only large loads need, and ask that it be rejected and revised.",
+      "quote_ids": [
+        1,
+        3,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "key": "topic:cost-recovery-crediting",
+      "name": "Crediting transmission payments discounts large loads",
+      "stance": "oppose",
+      "description": "Offsetting upgrade costs with standard transmission payments socializes the balance, over $92 million in five years in the owners' example.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "topic:and-pricing-policy",
+      "name": "Charge both embedded and incremental costs",
+      "stance": "oppose",
+      "description": "Charging for existing service and new upgrades fits current pricing policy, which the Commission should otherwise update, and new federal law will require it.",
+      "quote_ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "Protest only the cost recovery framework",
+      "stance": "mixed",
+      "description": "The advocates oppose the transmission owners' cost framework and support the remainder of the tariff revisions.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5233",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5233_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": [
+      "isone"
+    ]
+  }
+}

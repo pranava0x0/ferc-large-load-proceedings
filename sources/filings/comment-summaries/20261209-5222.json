@@ -1,0 +1,264 @@
+{
+  "accession": "20261209-5222",
+  "filer": "Plus Power Services, LLC",
+  "org_type": "clean_energy",
+  "target": "SPP's large load tariff filings and show cause response (ER27-559, ER27-577, ER27-578, EL26-68)",
+  "overall_summary": "Plus Power, a battery storage developer, supports SPP's framework and asks for changes so storage can speed large load integration: enforceable study handoff deadlines, charging studies inside the 90 day window, transparent accreditation, storage review alongside grid-enhancing technologies, a defined-duration flexible option, charging headroom and software readiness, with EL26-68 kept open.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Commission should preserve those elements while declining SPP's request in its November 20, 2026 Show Cause Response4 to deem the June 18, 2026 Show Cause Order5 fully resolved.",
+      "concern": "Keep SPP's good elements but do not treat the order as resolved.",
+      "bins": [
+        "th:procedure",
+        "rg:spp"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "If those actions remain outside of the SPP timeline, a paired-generation project can be delayed for months waiting on the utility to file before SPP's 90-day study even begins.",
+      "concern": "Utility steps outside SPP's clock delay paired generation.",
+      "bins": [
+        "pr:study",
+        "topic:study-handoff-deadlines"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The Commission should require SPP to complete any required ESR-LA or charging evaluation concurrently within the same 90-day HILLGA study window before tendering a HILL generation interconnection agreement.",
+      "concern": "Study storage charging within the same 90 days.",
+      "bins": [
+        "pr:study",
+        "pr:proximate",
+        "topic:storage-charging-studies"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "SPP should be required to publicly post the underlying assumptions, inputs, state-of-charge and recharge treatment across single and consecutive events, and modeling logic used to accredit paired storage, in a manner third parties can replicate.",
+      "concern": "Publish storage accreditation assumptions.",
+      "bins": [
+        "th:adequacy",
+        "topic:storage-accreditation-transparency"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "the Commission should require SPP to evaluate proposed or applicable battery storage mitigations alongside GETs",
+      "concern": "Evaluate storage next to grid-enhancing technologies.",
+      "bins": [
+        "pr:study",
+        "pr:cost",
+        "topic:storage-as-transmission-mitigation"
+      ],
+      "page": 4
+    },
+    {
+      "id": 6,
+      "text": "A two-hour flexible service option, for example, would allow a customer backed by finite-duration storage to commit to a measurable two-hour grid reduction without promising indefinite curtailment, while preserving emergency curtailment authority.",
+      "concern": "Offer a defined-duration flexible service option.",
+      "bins": [
+        "pr:flex",
+        "rg:spp"
+      ],
+      "page": 4
+    },
+    {
+      "id": 7,
+      "text": "SPP should allow studied charging headroom at the shared point of interconnection under low stress system conditions so a battery co-located with a large load can recharge and enable load flexibility.",
+      "concern": "Let co-located batteries charge using studied headroom.",
+      "bins": [
+        "pr:colo",
+        "pr:flex"
+      ],
+      "page": 4
+    },
+    {
+      "id": 8,
+      "text": "The Tariff sets no enforceable deadline for utility receipt notice, LSE or Transmission Owner study handoffs, or customer escalation when a utility misses a handoff.",
+      "concern": "No deadlines bind utility handoffs.",
+      "bins": [
+        "pr:study",
+        "topic:study-handoff-deadlines"
+      ],
+      "page": 5
+    },
+    {
+      "id": 9,
+      "text": "The Commission should direct SPP to file a software readiness assessment",
+      "concern": "Require a software readiness assessment.",
+      "bins": [
+        "topic:software-readiness",
+        "rg:spp"
+      ],
+      "page": 5
+    },
+    {
+      "id": 10,
+      "text": "Where SPP's Section 205 filings do not fully address the gaps mentioned above, the Commission should use its open Section 206 authority in Docket No. EL26-68-000 to direct targeted Tariff revisions",
+      "concern": "Use section 206 to fix remaining gaps.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Put study steps on a clock",
+      "stance": "mixed",
+      "description": "Plus Power supports paired study but asks for deadlines on utility handoffs and charging and storage reviews within study timelines.",
+      "quote_ids": [
+        2,
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Offer defined-duration flexible service",
+      "stance": "mixed",
+      "description": "The filer supports voluntary flexible service and asks for a limited-duration option.",
+      "quote_ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Allow studied charging headroom",
+      "stance": "mixed",
+      "description": "The filer says non-netting caps keep co-located batteries from recharging.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Study paired storage on schedule",
+      "stance": "mixed",
+      "description": "The filer supports studying loads with paired generation and asks that storage charging fit the same window.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Avoid shifting storage mitigation costs",
+      "stance": "support",
+      "description": "The filer supports cost guardrails and asks for storage review without shifting costs to other ratepayers.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:study-handoff-deadlines",
+      "name": "Set deadlines for utility handoffs",
+      "stance": "oppose",
+      "description": "The filer says missing deadlines create a bottleneck before SPP studies begin.",
+      "quote_ids": [
+        2,
+        8
+      ]
+    },
+    {
+      "key": "topic:storage-charging-studies",
+      "name": "Align charging studies with 90 days",
+      "stance": "oppose",
+      "description": "The filer says a separate charging study timeline discriminates against storage.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:storage-accreditation-transparency",
+      "name": "Publish storage accreditation assumptions",
+      "stance": "support",
+      "description": "The filer asks for replicable public inputs and modeling logic.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:storage-as-transmission-mitigation",
+      "name": "Evaluate storage alongside grid technologies",
+      "stance": "support",
+      "description": "The filer asks that storage be studied where it could defer upgrades.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:software-readiness",
+      "name": "Assess software before delays accrue",
+      "stance": "support",
+      "description": "The filer asks SPP to file a readiness assessment and remediation plan.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Make storage accreditation assumptions visible",
+      "stance": "support",
+      "description": "The filer ties HILLGA sizing and firm service to replicable accreditation.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Keep the section 206 docket open",
+      "stance": "oppose",
+      "description": "The filer asks FERC not to deem the order resolved.",
+      "quote_ids": [
+        1,
+        10
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "Accept SPP framework with changes",
+      "stance": "mixed",
+      "description": "Plus Power asks FERC to accept SPP's constructive elements with targeted changes.",
+      "quote_ids": [
+        1,
+        6,
+        9
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261209-5222",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-12-09",
+  "source_text": "sources/filings/text/20261209-5222_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "flex",
+      "proximate",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

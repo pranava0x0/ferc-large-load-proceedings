@@ -1,0 +1,195 @@
+{
+  "accession": "20261209-5207",
+  "filer": "American Petroleum Institute",
+  "org_type": "oil_gas",
+  "target": "SPP's High Impact Large Load tariff revisions (ER27-559)",
+  "overall_summary": "API supports SPP's technology evaluation, behind-the-meter terms and paired generation pathway, and asks FERC to narrow the large load definition, permanently protect existing and planned industrial demand, recognize behind-the-meter benefits and support new gas and transmission infrastructure.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "API supports several important elements of SPP’s Filing.",
+      "concern": "API supports key parts of the filing.",
+      "bins": [
+        "rg:spp"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "SPP’s definition remains broader than necessary to address the planning concern that prompted this proceeding.",
+      "concern": "The load definition is too broad.",
+      "bins": [
+        "th:registry",
+        "topic:large-load-definition"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "Oil and natural gas facilities should not be swept into a framework designed for a distinct category of emerging computational load solely because a facility exceeds a specified megawatt threshold.",
+      "concern": "Oil and gas sites should not be covered just for size.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "Demand that utilities and SPP have already included in load forecasts, transmission plans, facilities, and service arrangements should remain permanently outside the HILL framework.",
+      "concern": "Previously planned demand should stay outside the framework.",
+      "bins": [
+        "topic:existing-load-protection"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "API therefore recommends that SPP expressly exclude incremental demand associated with routine maintenance and repair, equipment replacement, safety improvements",
+      "concern": "Ordinary facility upgrades should not trigger coverage.",
+      "bins": [
+        "topic:existing-load-protection"
+      ],
+      "page": 7
+    },
+    {
+      "id": 6,
+      "text": "API supports SPP’s proposal to require every HILL Delivery Point Study to evaluate the appropriateness of grid-enhancing technologies and to explain the results of that evaluation in the study report.",
+      "concern": "Supports required evaluation of grid-enhancing technologies.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 8
+    },
+    {
+      "id": 7,
+      "text": "The Commission should therefore require SPP to evaluate Behind-The-Meter Generation based on its actual configuration and demonstrated system impacts.",
+      "concern": "Judge behind-the-meter generation on actual impacts.",
+      "bins": [
+        "pr:colo",
+        "topic:behind-the-meter-benefits"
+      ],
+      "page": 9
+    },
+    {
+      "id": 8,
+      "text": "API supports policies that facilitate faster interconnection of generation and large loads that elect to bring their own generation, particularly dispatchable, reliable generation projects with a viable path forward.",
+      "concern": "Supports faster paired generation interconnection.",
+      "bins": [
+        "pr:colo",
+        "pr:study"
+      ],
+      "page": 10
+    },
+    {
+      "id": 9,
+      "text": "it is not a substitute for building the pipelines, storage, transmission, and generation infrastructure required to serve sustained regional growth reliably and affordably",
+      "concern": "Tariff rules do not replace new infrastructure.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 12
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:large-load-definition",
+      "name": "Narrow the large load definition",
+      "stance": "oppose",
+      "description": "API says SPP's definition reaches traditional industrial sites that do not raise the same planning concern.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Target new computational loads only",
+      "stance": "oppose",
+      "description": "API wants coverage focused on the loads that prompted the inquiry.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:existing-load-protection",
+      "name": "Permanently protect existing industrial demand",
+      "stance": "mixed",
+      "description": "API supports prospective application but asks for durable exclusions for planned demand and ordinary upgrades.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Keep technology evaluation with real comparison",
+      "stance": "support",
+      "description": "API supports required evaluation and a substantive comparison of options.",
+      "quote_ids": [
+        6,
+        8
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Credit behind-the-meter and paired generation",
+      "stance": "support",
+      "description": "API supports the paired generation pathway and recognition of behind-the-meter benefits.",
+      "quote_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "key": "topic:behind-the-meter-benefits",
+      "name": "Recognize behind-the-meter generation benefits",
+      "stance": "mixed",
+      "description": "API says study duties should not mean such generation gives no benefit.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Build gas and grid infrastructure",
+      "stance": "support",
+      "description": "API says load rules are not a substitute for pipelines, storage, generation and transmission.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "Accept SPP elements with clarifications",
+      "stance": "mixed",
+      "description": "API asks FERC to clarify scope while preserving much of SPP's proposal.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261209-5207",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-559-000",
+  "filed": "2026-12-09",
+  "source_text": "sources/filings/text/20261209-5207_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "registry"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

@@ -3258,5 +3258,294 @@
     "target": "SPP’s Load Safe Harbor Limit filing",
     "quote_slug": "rec-20261202-5035-2",
     "quote_page": 1
+  },
+  {
+    "slugs": [
+      "rec-20261116-5343",
+      "rec-20261210-5244"
+    ],
+    "theme": "Curtailment",
+    "title": "Type 3 asks FERC to require curtailment limits and an end date in CAISO's interim service agreements",
+    "speaker": "Type 3 Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Type 3 supports CAISO's filing. It asks that each Flexible Interim Load Interconnection agreement state a maximum cumulative curtailment or say there is none, give the expected date for the supporting upgrades and the consequences of delay, and end curtailability when they are complete.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5244",
+    "locator": "PDF pp. 1 to 5",
+    "stance": "supports with changes",
+    "quote": "Type 3 supports the filing and urges the Commission to accept it, subject to a requirement",
+    "quote_page": 5,
+    "target": "CAISO's large load filing"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5210",
+      "rec-20261211-5203"
+    ],
+    "theme": "Curtailment",
+    "title": "Type 3 asks FERC to align California utilities' flexible service agreements",
+    "speaker": "Type 3 Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Type 3 supports the SCE filing and the related PG&E (ER27-513) and SDG&E (ER27-521) filings. It asks that each agreement state that interim service ends automatically once full service starts, give the estimated duration and expected annual curtailment, and include CAISO as a party where CAISO sets the limit.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5203",
+    "locator": "PDF pp. 1 to 6",
+    "stance": "supports with changes",
+    "quote": "Type 3 supports these filings and urges the Commission to accept them, subject to a requirement",
+    "quote_page": 6,
+    "target": "the California utilities' large load filings"
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261204-5184"
+    ],
+    "theme": "Federal and state authority",
+    "title": "EEI asks FERC to judge each large load filing against the show cause objectives",
+    "speaker": "Edison Electric Institute",
+    "kind": "party",
+    "relation": "direct",
+    "text": "EEI moves to intervene and asks FERC to let regions and utilities meet the show cause objectives in different ways, to keep a path for transmission owners to recover prudent costs, and to respect state authority over retail service. It takes no position on ISO New England's proposal itself.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5184",
+    "locator": "PDF pp. 1 to 3",
+    "stance": "procedural",
+    "quote": "Thus, the Commission should evaluate each filing on whether it achieves the objectives of the show cause orders, rather than on whether it conforms to a single template.",
+    "quote_page": 2,
+    "target": "ISO New England's large load filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-526-miso-large-loads",
+      "rec-20261207-5147"
+    ],
+    "theme": "Reliability standards",
+    "title": "NERC asks FERC to accept its comments on aligning tariff and reliability rules",
+    "speaker": "North American Electric Reliability Corporation, Midwest Reliability Organization, Northeast Power Coordinating Council, Inc., ReliabilityFirst Corporation, SERC Reliability Corporation, Texas Reliability Entity, Inc. and Western Electricity Coordinating Council",
+    "kind": "party",
+    "relation": "direct",
+    "text": "NERC and the Regional Entities move to intervene and say the reliability terms in the RTO and ISO large load filings, MISO's among them, are generally consistent with NERC's computational load work. They stress quick harmonization of reliability procedures and take no position on approval.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5147",
+    "locator": "PDF pp. 1 to 9",
+    "stance": "procedural",
+    "quote": "From a reliability perspective, the Tariff Filings are generally consistent with ERO Enterprise activities under the NERC Petitions and large load action plan.",
+    "quote_page": 7,
+    "target": "MISO's large load filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-527-miso-grits",
+      "rec-20261207-5215"
+    ],
+    "theme": "Curtailment",
+    "title": "Walmart asks FERC to require support for MISO's $100 offer cap and separate review of GRITS rates",
+    "speaker": "Walmart Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Walmart generally supports GRITS as a voluntary service and files a limited protest. It asks FERC to require support for the $100/MWh offer cap and a way to review it, clear interruption and restoration rules, and a separate section 205 filing for GRITS rates.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5215",
+    "locator": "PDF pp. 1 to 5",
+    "stance": "supports with changes",
+    "quote": "Walmart therefore supports continued development of GRITS, subject to the additional transparency and protections discussed below.",
+    "quote_page": 1,
+    "target": "MISO's GRITS filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-527-miso-grits",
+      "rec-20261207-5245"
+    ],
+    "theme": "Co-location",
+    "title": "Bloom Energy asks FERC to let loads with their own generation choose their firm quantity in MISO",
+    "speaker": "Bloom Energy Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Bloom protests one part of GRITS: a large load served by co-located generation must reserve transmission for energy that does not use the grid, and accreditation is capped at the firm quantity bought. It asks FERC to direct MISO, in a filing within 60 days, to allow any firm quantity from zero to gross load and to cap accreditation at the load's forecast demand.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5245",
+    "locator": "PDF pp. 1 to 4",
+    "stance": "opposes in part",
+    "quote": "The customer must therefore either pay for firm service it does not need or accept interruption of the load its own generation is serving, and it loses capacity credit for generation it already owns.",
+    "quote_page": 1,
+    "target": "MISO's GRITS filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-517-nyiso-large-loads",
+      "rec-20261203-5115"
+    ],
+    "theme": "Study design",
+    "title": "Base Power asks FERC to require New York studies to weigh battery fleets alongside network upgrades",
+    "speaker": "Base Power, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Base supports the NYISO and New York Transmission Owner (ER27-529) filings with three changes. It asks that battery fleets be studied on equal footing with network upgrades, be modeled at the transmission node where they give relief, and have that relief and capacity value credited to the large load that pays for them.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5115",
+    "locator": "PDF pp. 1 to 12; the attached Piq Energy study supports the argument and was read in part",
+    "stance": "supports with changes",
+    "quote": "For the foregoing reasons, Base respectfully requests that the Commission grant its motion to intervene with full party status and accept the NYISO Filing and NYTO Filing subject to three modifications.",
+    "quote_page": 11,
+    "target": "NYISO's large load filing"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5286",
+      "rec-20261207-5208"
+    ],
+    "theme": "Cost recovery",
+    "title": "NYISO asks FERC to reject LS Power's cost recovery framework and have it refiled",
+    "speaker": "New York Independent System Operator, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "NYISO protests LS Power Grid's company-specific framework because NYISO's billing, settlement and credit systems cannot practicably run it and it would shift costs and risk to others. It asks FERC to reject the filing without prejudice and takes no position on the formula rate or the cost recovery agreement itself.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5208",
+    "locator": "PDF pp. 1 to 15",
+    "stance": "asks FERC to reject",
+    "quote": "The NYISO therefore respectfully requests that the Commission reject the LS Power Grid Filing without prejudice",
+    "quote_page": 2,
+    "target": "LS Power Grid New York's large load filing"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5286",
+      "rec-20261207-5256"
+    ],
+    "theme": "Customer costs",
+    "title": "New York PSC asks FERC to reject LS Power's large load cost recovery filing",
+    "speaker": "New York State Public Service Commission",
+    "kind": "state",
+    "relation": "direct",
+    "text": "The PSC protests the filing because large loads would pay only for the upgrades they trigger, which leaves out existing facilities and invites rate shopping between Transmission Owners. It asks FERC to reject the filing and recommends a technical conference.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5256",
+    "locator": "Attachment PDF pp. 1 to 5",
+    "stance": "asks FERC to reject",
+    "quote": "the NYSPSC respectfully requests that the Commission reject the Tariff Filing because the proposed rates have not been demonstrated to be just and reasonable.",
+    "quote_page": 5,
+    "target": "LS Power Grid New York's large load filing",
+    "quote_slug": "rec-20261207-5256-2"
+  },
+  {
+    "slugs": [
+      "filing-er27-522-pjm-ride-through",
+      "rec-20261207-5196"
+    ],
+    "theme": "Reliability standards",
+    "title": "Aiontracks asks FERC to accept PJM's ride-through rules with existing facilities covered",
+    "speaker": "Aiontracks, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Aiontracks, a load-control software company with a stated commercial interest, supports PJM's proposal and keeping existing computing load in scope. It asks FERC to encourage PJM to address five manual points, including accepting software-controlled ramping as compliance and adding a staged process for noncompliance.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5196",
+    "locator": "PDF pp. 1 to 6; Exhibit A not reviewed",
+    "stance": "supports",
+    "quote": "AIONTRACKS respectfully asks the Commission to accept PJM's filing with existing facilities",
+    "quote_page": 6,
+    "target": "PJM's large computational load filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-522-pjm-ride-through",
+      "rec-20261211-5020"
+    ],
+    "theme": "Reliability standards",
+    "title": "Type 3 asks FERC to keep PJM's requirements from binding before they are written",
+    "speaker": "Type 3 Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Type 3 supports PJM's ride-through filing and its large load tariff filing (ER27-531). It asks that no operational requirement bind until its manual language is posted, that suspension and disqualification not apply before then, and that stricter later requirements come with a compliance period.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5020",
+    "locator": "PDF pp. 1 to 6",
+    "stance": "supports with changes",
+    "quote": "Type 3 supports both filings and urges the Commission to accept them, subject to a requirement",
+    "quote_page": 6,
+    "target": "PJM's large load and ride-through filings"
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261207-5155"
+    ],
+    "theme": "Study design",
+    "title": "CTC Global asks FERC to tighten ISO New England's review of advanced transmission technologies",
+    "speaker": "CTC Global Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "CTC Global, a maker of advanced conductors, supports mandatory ISO-performed evaluation but protests its gaps. It asks FERC to add dynamic line ratings and a conductor performance standard, require a demonstration before rejecting a technology, evaluate earlier, and keep EL26-72 open on these points.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5155",
+    "locator": "PDF pp. 1 to 23",
+    "stance": "supports with changes",
+    "quote": "The Commission should accept ISO-NE's ATT provisions as a floor, deny the request to terminate the section 206 proceeding as to the ATT findings",
+    "quote_page": 22,
+    "target": "ISO New England's large load filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261208-5093"
+    ],
+    "theme": "Customer costs",
+    "title": "Sierra Club asks FERC to accept 93 member letters on ISO-NE's large load response",
+    "speaker": "Sierra Club",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Sierra Club files letters from 93 members and supporters asking FERC to weigh six points on ISO-NE's response, including cost transparency, advanced transmission technologies, flexible service and durable interconnection reform. It asks FERC to accept the letters after the comment date and takes no position on ISO-NE's proposal in its cover letter.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5093",
+    "locator": "PDF pp. 1 to 4; the other letters repeat page 4, some with personal additions",
+    "stance": "procedural",
+    "quote": "They ask the Commission to weigh six points as it evaluates ISO New England’s response",
+    "quote_page": 1,
+    "target": "ISO-NE's large load filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-517-nyiso-large-loads",
+      "rec-20261207-5168"
+    ],
+    "theme": "Study design",
+    "title": "CTC Global asks FERC to require NYISO to screen advanced transmission technologies early",
+    "speaker": "CTC Global Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "CTC Global, a maker of advanced conductors, protests that NYISO's technology review omits dynamic line ratings and happens only in the Facilities Study. It asks FERC to require screening in the System Impact Study, a demonstration before rejecting a technology, public results, and an open EL26-69 proceeding.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5168",
+    "locator": "PDF pp. 1 to 19",
+    "stance": "opposes in part",
+    "quote": "is a step forward but does not meet the Order's requirements.",
+    "quote_page": 5,
+    "target": "NYISO's large load filing"
+  },
+  {
+    "slugs": [
+      "rec-20261118-5252",
+      "rec-20261209-5222"
+    ],
+    "theme": "Generator access",
+    "title": "Plus Power asks FERC to add storage and study deadlines to SPP's large load rules",
+    "speaker": "Plus Power Services, LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Plus Power supports SPP's large load, safe harbor and flexible load filings and asks for targeted changes: deadlines on utility study handoffs, storage charging studied within the 90 day window, open accreditation assumptions and a defined-duration flexible option. It asks FERC to keep EL26-68 open for any gaps.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261209-5222",
+    "locator": "PDF pp. 1 to 6",
+    "stance": "supports with changes",
+    "quote": "The Commission should accept the constructive elements of SPP's filings, require the targeted storage-access, load-flexibility, and implementation modifications detailed above",
+    "quote_page": 6,
+    "target": "SPP's large load filings"
+  },
+  {
+    "slugs": [
+      "rec-20261118-5252",
+      "rec-20261209-5207"
+    ],
+    "theme": "Load definition",
+    "title": "API asks FERC to narrow SPP's large load definition and protect existing industry",
+    "speaker": "American Petroleum Institute",
+    "kind": "party",
+    "relation": "direct",
+    "text": "API supports SPP's technology review and paired generation pathway and asks for changes: a narrower large load definition, permanent protection for existing and planned industrial demand, recognition of behind-the-meter generation and attention to gas pipeline and storage buildout.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261209-5207",
+    "locator": "PDF pp. 1 to 14",
+    "stance": "supports with changes",
+    "quote": "Subject to these modifications and clarifications, API believes that SPP’s proposed",
+    "quote_page": 3,
+    "target": "SPP's High Impact Large Load filing"
   }
 ]

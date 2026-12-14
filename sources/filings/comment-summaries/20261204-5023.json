@@ -1,0 +1,158 @@
+{
+  "accession": "20261204-5023",
+  "filer": "Svolgere Group",
+  "org_type": "other",
+  "target": "SPP's Load Safe Harbor Limit filing",
+  "overall_summary": "Svolgere, a policy consultancy, supports allocating large load project costs in a way that protects other customers and intervenes on SPP's Load Safe Harbor Limit. It asks for more cost reporting and clearer security and direct assignment terms before and after adoption.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support an allocation of large-load project costs that protects other transmission customers and gives the requesting customer a clear financial obligation.",
+      "concern": "Supports protecting others with clear customer obligations.",
+      "bins": [
+        "pr:cost",
+        "rg:spp"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "SPP's proposed Load Safe Harbor Limit establishes clear boundaries between Base Plan allocation and direct assignment and, therefore, merits adequate discussion and defined procedures for securing funds, before adoption.",
+      "concern": "The limit draws clear lines but needs procedures.",
+      "bins": [
+        "pr:cost",
+        "topic:safe-harbor-limit"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Applying the filed proposal puts 18 over a limit.",
+      "concern": "The filed limit catches 18 of 41 past studies.",
+      "bins": [
+        "topic:safe-harbor-limit"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "For each study, the annual filing should report requested load in MW, total upgrade cost, cost per MW and the upgrade’s in-service date.",
+      "concern": "Report costs for each study annually.",
+      "bins": [
+        "topic:cost-reporting"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "Any complete application to reduce or waive the amount should be acted upon in writing within a defined period.",
+      "concern": "Decide security reduction requests on a deadline.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 5
+    },
+    {
+      "id": 6,
+      "text": "The terms and conditions governing continuation, calculation and termination of the payments should be clearly set forth in the agreement.",
+      "concern": "Put payment terms in the agreement.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 5
+    },
+    {
+      "id": 7,
+      "text": "SPP should also set forth a criterion to determine which requests would be considered individually, and which would be considered part of the same overall project.",
+      "concern": "Set a test to stop request splitting.",
+      "bins": [
+        "topic:safe-harbor-limit",
+        "th:registry"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Protect other customers with clear assignment",
+      "stance": "mixed",
+      "description": "Svolgere supports cost allocation that protects others and asks that direct assignment terms, start dates and amounts be spelled out.",
+      "quote_ids": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "key": "topic:safe-harbor-limit",
+      "name": "Explain and test the safe harbor limit",
+      "stance": "mixed",
+      "description": "The limit merits discussion, a comparison with the working group's lower figure and a rule against splitting requests.",
+      "quote_ids": [
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "key": "topic:cost-reporting",
+      "name": "Report study costs annually",
+      "stance": "mixed",
+      "description": "SPP should report load, cost, cost per megawatt and service dates, and show actual costs later.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Clarify security reductions and waivers",
+      "stance": "mixed",
+      "description": "Customers should get annual security statements and timely written decisions.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Rules for grouping related requests",
+      "stance": "neutral",
+      "description": "A stated criterion would limit splitting requests.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "Support with procedures before adoption",
+      "stance": "mixed",
+      "description": "The consultancy sees merit in SPP's proposal while asking for defined procedures.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5023",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-577-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5023_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit",
+      "registry"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

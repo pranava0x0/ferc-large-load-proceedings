@@ -1,0 +1,121 @@
+{
+  "accession": "20261208-5026",
+  "filer": "Seyed Mahmoud Sajjadi Mohammadabadi",
+  "org_type": "individual",
+  "target": "NERC's proposed computational load reliability standards",
+  "overall_summary": "An engineer and researcher filing individually supports Commission action on NERC's proposed standards CLO-001-1 to CLO-003-1. He asks for implementation guidance or later NERC work on documenting model evidence, proving declared load flexibility, and recording the source of disturbance measurements.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support Commission action to advance dedicated computational load standards.",
+      "concern": "Supports standards for computational loads.",
+      "bins": [
+        "topic:computational-load-standards"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Without documented assumptions for those mechanisms, planning models can miss staged load transfers or synchronized active power recovery after a fault.",
+      "concern": "Undocumented equipment settings can leave models missing load behavior.",
+      "bins": [
+        "topic:load-model-validation"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Model submissions should distinguish engineering estimates, controlled commissioning measurements, and observed operating performance under representative load profiles.",
+      "concern": "Model data should say what kind of evidence supports it.",
+      "bins": [
+        "topic:load-model-validation"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "System operators can rely on those declarations in planning and operations only when documented evidence shows that the facility can deliver the stated response magnitude, latency, and duration under stressed grid conditions.",
+      "concern": "Declared flexibility needs proof before reliance.",
+      "bins": [
+        "topic:flexibility-verification",
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "Implementation guidance for CLO-002-1 and CLO-003-1 should clarify how electrical measurements taken at the facility boundary can support compliance without requiring unnecessary access to tenant workloads.",
+      "concern": "Multitenant sites need boundary measurement guidance.",
+      "bins": [
+        "topic:disturbance-monitoring"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:computational-load-standards",
+      "name": "Act on dedicated computational load standards",
+      "stance": "support",
+      "description": "The commenter supports Commission action and offers implementation guidance ideas.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:load-model-validation",
+      "name": "Document evidence behind load models",
+      "stance": "mixed",
+      "description": "Models should separate engineering estimates, commissioning tests and observed performance so planners can judge confidence.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:flexibility-verification",
+      "name": "Require proof of declared load flexibility",
+      "stance": "mixed",
+      "description": "Operators should rely on declared flexibility only when evidence shows the facility can deliver it, with a three-level classification.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Grade flexibility claims by field evidence",
+      "stance": "mixed",
+      "description": "Simulated flexibility should not be treated as equal to capability verified in the field.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:disturbance-monitoring",
+      "name": "Clarify measurements at multitenant sites",
+      "stance": "mixed",
+      "description": "Guidance should explain how facility boundary measurements support compliance without access to tenant workloads.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5026",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5026_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "accession": "20261207-5201",
+  "filer": "Edison Electric Institute",
+  "org_type": "trade_assoc",
+  "target": "The large load compliance filings of NYISO, PJM, CAISO and their transmission owners",
+  "overall_summary": "EEI intervenes in the New York, PJM and California dockets and comments on principles for reviewing the filings without taking a position on any particular one. It asks the Commission to allow regional variation, keep cost protections flexible with a path to recovery for transmission owners, and respect state authority.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "specifically supports the Federal Energy Regulatory Commission’s efforts to reform the rules governing the provision of transmission service to large loads",
+      "concern": "Supports the Commission's large load reforms.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "the Commission should evaluate each filing on whether it achieves the objectives of the show cause orders, rather than on whether it conforms to a single template.",
+      "concern": "Judge filings on outcomes, not a template.",
+      "bins": [
+        "topic:regional-flexibility"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "the Commission should also continue to honor existing agreements and processes that have been established by EEI members and are working.",
+      "concern": "Honor existing agreements and processes.",
+      "bins": [
+        "topic:regional-flexibility"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "data centers and other large loads should pay their fair share of the transmission system",
+      "concern": "Large loads should pay their share.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "the principle does not require a one-size-fits-all mechanism for achieving those protections.",
+      "concern": "No single mechanism for cost protection is needed.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 6,
+      "text": "transmission owners financing critical infrastructure must retain an adequate pathway to recover their prudently incurred costs and a reasonable return on their investment.",
+      "concern": "Owners need a path to recover investment.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 7,
+      "text": "Cooperative federalism is both the most legally durable path and the fastest path to bringing large loads online reliably and affordably.",
+      "concern": "Cooperate with state regulators.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:regional-flexibility",
+      "name": "Allow regional and utility variation",
+      "stance": "support",
+      "description": "Each filing should be judged on meeting the show cause objectives, with existing working arrangements kept.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Large loads pay, owners can recover",
+      "stance": "support",
+      "description": "Large loads should pay their fair share and owners need recovery of prudent costs and a return.",
+      "quote_ids": [
+        4,
+        6
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Use varied credit and commitment tools",
+      "stance": "support",
+      "description": "Security, minimum terms, exit fees and direct assignment can be fitted to each system.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Respect state authority over retail service",
+      "stance": "support",
+      "description": "State large load tariffs and retail agreements should be complemented by the Commission's review.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Support the reforms and intervene",
+      "stance": "neutral",
+      "description": "EEI supports the large load reforms and moves to intervene in the listed dockets.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5201",
+  "proceeding": "pjm-tos-large-load",
+  "docket": "ER27-520-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5201_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit",
+      "procedure",
+      "retail"
+    ],
+    "rg": []
+  }
+}

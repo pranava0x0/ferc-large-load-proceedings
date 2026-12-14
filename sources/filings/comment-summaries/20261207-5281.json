@@ -1,0 +1,206 @@
+{
+  "accession": "20261207-5281",
+  "filer": "Ohio Blockchain Council",
+  "org_type": "trade_assoc",
+  "target": "PJM's large computational load operational requirements filing",
+  "overall_summary": "The Ohio Blockchain Council supports minimum ride-through requirements with guardrails on how PJM sets and changes them. It asks the Commission to accept the ride-through section on conditions, reject the other undeveloped requirements without prejudice, treat instructed curtailment as compliant and give existing facilities at least 24 months.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "OBC supports reliable integration of large loads and does not oppose minimum voltage and frequency ride-through requirements.",
+      "concern": "No opposition to minimum ride-through requirements.",
+      "bins": [
+        "rg:pjm"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The process for setting and changing them, however, should be stated in the Tariff.",
+      "concern": "The change process belongs in the tariff.",
+      "bins": [
+        "topic:standards-in-tariff"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "changes that make the requirements more stringent will be filed with the Commission before they take effect;",
+      "concern": "File stricter changes with the Commission.",
+      "bins": [
+        "topic:standards-in-tariff",
+        "th:procedure"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "any solution that meets the requirements at the Point of Delivery, or at the Point of Interconnection for co-located load, will count toward compliance;",
+      "concern": "Count any solution that works at the delivery point.",
+      "bins": [
+        "topic:compliance-solutions",
+        "pr:flex"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "OBC asks the Commission to do so and to reject sections 28.2.C through 28.2.I without prejudice",
+      "concern": "Reject the seven undeveloped categories without prejudice.",
+      "bins": [
+        "rg:pjm",
+        "topic:undeveloped-requirements"
+      ],
+      "page": 5
+    },
+    {
+      "id": 6,
+      "text": "OBC asks the Commission to direct PJM to add Tariff language providing that a reduction in withdrawals is not a ride-through failure",
+      "concern": "Instructed reductions are not ride-through failures.",
+      "bins": [
+        "pr:flex",
+        "topic:curtailment-not-failure"
+      ],
+      "page": 6
+    },
+    {
+      "id": 7,
+      "text": "OBC’s members report that one year is likely too short to design a solution, procure equipment with lead times of 15 months or more, and install it at operating sites.",
+      "concern": "One year is too short for existing sites.",
+      "bins": [
+        "topic:transition-for-existing-loads"
+      ],
+      "page": 7
+    },
+    {
+      "id": 8,
+      "text": "allow existing facilities at least 24 months to comply",
+      "concern": "Give existing facilities at least 24 months.",
+      "bins": [
+        "topic:transition-for-existing-loads"
+      ],
+      "page": 7
+    },
+    {
+      "id": 9,
+      "text": "that equipment added or upgraded to meet the ride-through requirements is not, by itself, a “material modification,”",
+      "concern": "Compliance upgrades should not trigger restudy.",
+      "bins": [
+        "topic:transition-for-existing-loads",
+        "pr:study"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:pjm",
+      "name": "Accept ride-through rules with conditions",
+      "stance": "mixed",
+      "description": "The council supports ride-through requirements but asks for conditions and rejection of the rest.",
+      "quote_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "key": "topic:standards-in-tariff",
+      "name": "Put the change process in the tariff",
+      "stance": "mixed",
+      "description": "Technical details can stay in manuals if notice, filing of stricter changes and transition protections are in the tariff.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:undeveloped-requirements",
+      "name": "Reject requirements not yet written",
+      "stance": "oppose",
+      "description": "The seven other categories should be refiled once developed.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:curtailment-not-failure",
+      "name": "Exclude instructed curtailment from failures",
+      "stance": "mixed",
+      "description": "Demand response, instructed reductions and frequency response should not count as ride-through failures.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:transition-for-existing-loads",
+      "name": "Give existing sites more time",
+      "stance": "oppose",
+      "description": "The one-year deadline should be at least 24 months with an exception process.",
+      "quote_ids": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "key": "topic:compliance-solutions",
+      "name": "Allow storage and other solutions",
+      "stance": "mixed",
+      "description": "Any solution meeting requirements at the delivery or interconnection point should count.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Protect flexible load responses",
+      "stance": "mixed",
+      "description": "Flexible responses should not be penalized.",
+      "quote_ids": [
+        4,
+        6
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "File stricter changes before effect",
+      "stance": "mixed",
+      "description": "More stringent changes need Commission filing.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Upgrades for compliance avoid restudy",
+      "stance": "mixed",
+      "description": "Equipment upgrades to comply should not require restudy.",
+      "quote_ids": [
+        9
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5281",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5281_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

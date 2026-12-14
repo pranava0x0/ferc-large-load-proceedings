@@ -1,0 +1,245 @@
+{
+  "accession": "20261207-5155",
+  "filer": "CTC Global Corporation",
+  "org_type": "other",
+  "target": "ISO New England's and the Participating Transmission Owners' large load filing (ER27-484, EL26-72)",
+  "overall_summary": "CTC Global, an advanced conductor maker, supports making alternative transmission technology studies mandatory and ISO-performed but protests the gaps. It asks for dynamic line ratings, a performance standard for advanced conductors, a demonstration when such technologies are rejected, earlier evaluation, capable models, customer review and posting, and an open section 206 proceeding.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ISO-NE's response gets a great deal right on ATTs.",
+      "concern": "ISO-NE handles much of the technology requirement well.",
+      "bins": [
+        "pr:study",
+        "rg:isone"
+      ],
+      "page": 6
+    },
+    {
+      "id": 2,
+      "text": "But ISO-NE's ATT provision is, nearly word for word, the provision in its generator interconnection procedures that implements Order No. 2023.",
+      "concern": "The provision copies the generator interconnection rule.",
+      "bins": [
+        "pr:study",
+        "rg:isone"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "It omits dynamic line ratings,36 which the Show Cause Order includes among the technologies to be evaluated",
+      "concern": "Dynamic line ratings are missing from the list.",
+      "bins": [
+        "topic:dynamic-line-ratings"
+      ],
+      "page": 8
+    },
+    {
+      "id": 4,
+      "text": "The Tariff also does not define \"advanced conductors.\"",
+      "concern": "Advanced conductors are not defined.",
+      "bins": [
+        "topic:advanced-conductor-standard"
+      ],
+      "page": 8
+    },
+    {
+      "id": 5,
+      "text": "A performance standard works only if it is the first step in planning, not the last.",
+      "concern": "Apply the performance standard at the start of planning.",
+      "bins": [
+        "topic:advanced-conductor-standard",
+        "pr:study"
+      ],
+      "page": 11
+    },
+    {
+      "id": 6,
+      "text": "Second, an explanation is not a demonstration.",
+      "concern": "An explanation is weaker than the required demonstration.",
+      "bins": [
+        "topic:att-rejection-demonstration"
+      ],
+      "page": 13
+    },
+    {
+      "id": 7,
+      "text": "These benefits can be captured only if ATTs are in the solution set when the need is defined, when alternatives are developed, and when the design is set",
+      "concern": "Evaluate technologies before the design is set.",
+      "bins": [
+        "pr:study",
+        "topic:att-evaluation-timing"
+      ],
+      "page": 15
+    },
+    {
+      "id": 8,
+      "text": "It does not specifically require that the models be able to represent ATTs.",
+      "concern": "Study models need not represent these technologies.",
+      "bins": [
+        "topic:att-capable-models"
+      ],
+      "page": 18
+    },
+    {
+      "id": 9,
+      "text": "A customer whose study is completed on schedule has no comparable right, and so no practical way to test a determination that an ATT should not be used.",
+      "concern": "Customers cannot test a rejection when studies finish on time.",
+      "bins": [
+        "topic:customer-study-data-access"
+      ],
+      "page": 19
+    },
+    {
+      "id": 10,
+      "text": "every Large Load that signs a PTO study agreement in the next six months will be studied without it",
+      "concern": "Loads studied before June 2027 miss the evaluation.",
+      "bins": [
+        "pr:study",
+        "topic:transition-gap"
+      ],
+      "page": 20
+    },
+    {
+      "id": 11,
+      "text": "If the section 206 proceeding is terminated in full, the Commission's preliminary ATT findings would be left without a remedy.",
+      "concern": "Ending the 206 case would leave findings unremedied.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 22
+    },
+    {
+      "id": 12,
+      "text": "The Commission should accept ISO-NE's ATT provisions as a floor, deny the request to terminate the section 206 proceeding as to the ATT findings",
+      "concern": "Accept the provisions as a floor and keep the case open.",
+      "bins": [
+        "th:procedure",
+        "pr:study"
+      ],
+      "page": 22
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Strengthen transmission technology evaluation",
+      "stance": "mixed",
+      "description": "CTC credits mandatory ISO-performed evaluation but asks for stronger lists, timing, standards and coverage.",
+      "quote_ids": [
+        1,
+        2,
+        5,
+        7,
+        10,
+        12
+      ]
+    },
+    {
+      "key": "topic:dynamic-line-ratings",
+      "name": "Add dynamic line ratings",
+      "stance": "oppose",
+      "description": "CTC says omitting dynamic line ratings departs from the show cause order.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:advanced-conductor-standard",
+      "name": "Set performance standard for conductors",
+      "stance": "oppose",
+      "description": "CTC says the tariff lacks a definition and wants the new statutory four-part standard applied first.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:att-rejection-demonstration",
+      "name": "Require demonstration when technologies rejected",
+      "stance": "oppose",
+      "description": "CTC says an explanation falls short of showing infeasibility, higher cost or slower timing.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:att-evaluation-timing",
+      "name": "Evaluate before design is set",
+      "stance": "oppose",
+      "description": "CTC says late comparison against a finished design loses most savings.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:att-capable-models",
+      "name": "Require capable study models",
+      "stance": "oppose",
+      "description": "CTC asks that models represent advanced conductor behavior and line ratings.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "topic:customer-study-data-access",
+      "name": "Give customers study data",
+      "stance": "oppose",
+      "description": "CTC asks for workpaper access and a chance to request re-evaluation.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "topic:transition-gap",
+      "name": "Cover loads studied before June 2027",
+      "stance": "oppose",
+      "description": "CTC asks that unfinished transition studies also get the evaluation.",
+      "quote_ids": [
+        10
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Keep the section 206 case open",
+      "stance": "oppose",
+      "description": "CTC asks FERC to deny termination as to the alternative technology findings.",
+      "quote_ids": [
+        11,
+        12
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "Accept ISO-NE provisions as a floor",
+      "stance": "mixed",
+      "description": "CTC says ISO-NE gets much right but leaves concerns unresolved.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5155",
+  "proceeding": "sc-isone",
+  "docket": "EL26-72-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5155_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}
