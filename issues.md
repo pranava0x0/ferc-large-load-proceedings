@@ -159,6 +159,14 @@ Format: date · area · description · root cause (code/test/data/source) · sta
 
 ## Fixed
 
+- **2026-09-24 · workflow · comment-summary workflow could report false completion (ported 2026-12-14).** A
+  worker could report `written` while the validator said `warn` or `fail`; a failed audit did not count as a
+  failure; the generation date defaulted to 2026-06-25. Root cause: **code**. Fix: input and date validation,
+  matching-accession and validator gates, separate `failedAudit`, a `complete` flag, deduplication, a
+  five-record batch cap and at most two repair attempts per worker; `tests/comment-workflow.test.mjs`. Written
+  on branch `vibe/refresh-ux-september` (closed PR #21, commit 79260e17) and carried to main on
+  `comment-workflow-gates`. Status: **Fixed**.
+
 - **2026-11-29 · tooling and UI · review of the code PR 48 merged (root cause: code bug, all six).** Fixed in
   the review-fixes branch after the merge.
   - `filing-comments.mjs build` and `build --check` passed with no summaries on disk: an empty roll-up
