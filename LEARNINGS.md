@@ -330,3 +330,18 @@ sets.
   the command itself.
 - **Catalog filer strings concatenate parties with no separator.** Split only at a seam after a word that ends an
   organization's name; camel-case names (SunZia, FirstEnergy) survive, and corporate suffixes and states rejoin the name.
+
+## 2026-12-14: four sections, one review round
+
+- **List open PRs before briefing a parallel session.** The Dec 13 refresh was cut from `main` while PR 52 already held a
+  refresh to Dec 11, so the two branches conflict in 192 files and much of the reading was done twice. `gh pr list` first.
+- **A regex over a filing's description matches more than the word you meant.** `/withdraw/` dropped CAISO's withdrawn
+  filing and also NYISO's "two withdrawal services". Test a prose match against every row's own text, both ways.
+- **A section override has to reach every reader of the selected pane.** Showing a filter under Markets while the selected
+  pane was still Compare made `setCrumbs()` index an empty lookup and throw, which aborted the rest of the route. After
+  changing what picks the section, grep each reader of `subtabPick` and `section`.
+- **State set before a later step can be overwritten by it.** `activate()` chose the section, then `routeFiling()` applied
+  the filter. The fix lives in the step that runs last (`applyTheme()`), where the filter state is known.
+- **A fix can spend another gate's budget.** Showing the theme chips for a search pushed results down and cost the tablet
+  find-document route 0.69; the new CSS rules reached the 220 KB first-load cap. Rerun every gate after a review fix.
+- **`tools/refresh.sh --check` takes over ten minutes.** Start it in the background before the other gates.

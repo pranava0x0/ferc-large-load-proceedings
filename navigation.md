@@ -82,6 +82,42 @@ now cost 1 where they cost a short scroll before; the next deadline is answered 
 type ("Supports the proposal with changes") and opens to a plain summary and one quote with its page. New
 question: who supports or opposes MISO's LARS filing (phone 4.62, tablet 3.87, desktop 4.71).
 
+## Four sections (baseline 2026-12-13)
+
+The seven tabs became four sections: Now, Markets, Compare and Record. The seven panels and their addresses
+are unchanged; Markets and Compare are views of the filings panel, and Record is an index above the other
+five. Each cell is the cost before and after, from `tools/nav-baseline.json` at `749ea896` and on this branch.
+
+| Question | Phone | Tablet | Desktop |
+|---|---|---|---|
+| What happens next, and when? | 0 | 0 | 0 |
+| Where does each grid operator stand on its order? | 2.75 to 0.5 | 1.27 to 0 | 0.93 to 0 |
+| What did PJM propose on Nov 16? | 1 | 1 | 1 |
+| When are comments due on PJM's Nov 16 filing? | 0.71 to 0 | 0 | 0 |
+| How does PJM answer the order on who pays for upgrades? | 1.72 to 1.84 | 1 | 1 |
+| How does each market handle who pays for upgrades? | 1.72 to 1.84 | 1 | 1 |
+| What did the June order require of PJM? | 1 to 2 | 1 to 2 | 1 to 2 |
+| Find Google's protest of MISO's LARS filing and the page it cites | 5.58 to 5.23 | 4.94 to 4 | 4.73 to 4 |
+| Who has responded to MISO's Nov 16 filing? | 4.79 to 4.59 | 4 to 3 | 3.74 to 2.88 |
+| Who supports or opposes MISO's LARS filing? | 4.96 to 4.61 | 3.87 to 2.98 | 4.71 to 3.93 |
+| Has FERC acted on ATC's large-load filing? | 3 | 3 | 3 |
+| Show me the original page behind a quote | 2 | 2 | 2 |
+| What has happened in the show cause cases so far? | 2 to 3 | 2 to 3 | 2 to 3 |
+| What did Commissioner Rosner say? | 2.59 to 3.57 | 2 to 3 | 2 to 3 |
+| What did ANOPR commenters say about PJM? | 2.97 to 4.02 | 2 to 3 | 2 to 3 |
+| What did Constellation say in the ANOPR comments? | 4.93 to 5.98 | 3.66 to 4.65 | 3.59 to 4.58 |
+| How did PJM's state commissions vote? | 1 to 2 | 1 to 2 | 1 to 2 |
+| **Total** | 42.7 to 45.2 | 33.7 to 35.6 | 33.7 to 36.4 |
+
+What moved, and why:
+
+- **Cheaper:** operator status and the PJM comment date are read off the home ledger. The MISO questions start
+  from the MISO row on the ledger, one tap fewer than the Filings tab and its MISO sub-tab.
+- **One tap dearer:** the five Record questions, because the panel bar now sits under Record. The June order
+  for PJM is two taps (ledger row, then "What it required") where the old status table linked it in one.
+- **Close to the cap:** the Constellation ANOPR question costs 5.98 on a phone against a cap of 6. Content
+  added above the commenter list will fail the gate; shorten that route before adding to the ANOPR panel.
+
 ## Gaps: questions the site cannot answer yet
 
 Each needs data before it needs a route. When one becomes answerable, it gets a question in

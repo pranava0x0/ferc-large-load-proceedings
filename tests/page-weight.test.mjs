@@ -33,7 +33,10 @@ test("blocking first-load assets stay under the gzip budget", () => {
   const files = ["index.html", ...refs];
   const gz = files.reduce((n, f) => n + gzipSync(readFileSync(join(docs, f)), { level: 9 }).length, 0);
   // 178 KB on 2026-11-02 (index 11, styles 16, data 112, route 1, app 39). Raise deliberately, not by drift.
-  const BUDGET = 220 * 1024;
+  // Raised from 220 to 228 KB on 2026-12-14: the Dec 11 refresh and the four-section redesign each reached
+  // 220 KB alone and measure 224 KB together (index 12, styles 24, data 122, route 1, app 65). backlog.md has
+  // the item to move a table out of the first load.
+  const BUDGET = 228 * 1024;
   assert.ok(gz <= BUDGET, `blocking first-load weight is ${Math.round(gz / 1024)} KB gzip across ${files.join(", ")}; budget ${BUDGET / 1024} KB`);
 });
 
