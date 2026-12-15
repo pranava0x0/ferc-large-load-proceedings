@@ -2,13 +2,13 @@
   "accession": "20261207-5069",
   "filer": "Potomac Economics, Ltd.",
   "org_type": "market_monitor",
-  "target": "ISO-NE's large-load tariff filing",
-  "overall_summary": "ISO-NE's External Market Monitor supports clear large-load rules but says the bring-your-own-new-generation requirement and the fixed $250 per MWh curtailment price conflict with efficient markets. It asks the Commission to reject the filing and give guidance for a new proposal.",
+  "target": "ISO-NE's large-load integration filing (ER27-484)",
+  "overall_summary": "ISO-NE's External Market Monitor moves to intervene out of time and supports firm, interim and non-firm service options. It asks FERC to reject the bring-your-own-new-capacity requirement and the fixed $250/MWh curtailment price as inconsistent with efficient markets.",
   "quotes": [
     {
       "id": 1,
-      "text": "ISO New England Inc. (“ISO-NE”) and the other Filing Parties have proposed a useful foundation for addressing large loads",
-      "concern": "The filing is a useful starting point.",
+      "text": "Potomac Economics supports establishing clear, workable rules for integrating large loads into New England's transmission system and wholesale markets.",
+      "concern": "Supports clear rules for large loads.",
       "bins": [
         "rg:isone"
       ],
@@ -17,204 +17,92 @@
     {
       "id": 2,
       "text": "Provisions that seek to shield existing customers from the effects of such price increases are inconsistent with competitive market principals and efficient market performance.",
-      "concern": "Shielding customers from price rises conflicts with markets.",
+      "concern": "Shielding customers from price increases harms markets.",
       "bins": [
-        "pr:cost",
-        "th:adequacy"
+        "pr:cost"
       ],
       "page": 3
     },
     {
       "id": 3,
-      "text": "The proposed Firm Contract Demand, Interim Contract Demand, and Non-Firm Contract Demand services support efficient selection among different levels of reliability.",
-      "concern": "The service tiers support efficient choices.",
+      "text": "This BYONC is an unprecedented eligibility requirement for taking service in an RTO market",
+      "concern": "The capacity requirement is unprecedented.",
       "bins": [
-        "pr:flex"
-      ],
-      "page": 3
-    },
-    {
-      "id": 4,
-      "text": "By requiring that the new demand for capacity be satisfied by a new supply of capacity, the BYONC requirement is effectively designed to prevent the capacity margin from falling and capacity prices from increasing.",
-      "concern": "The new-generation rule is designed to hold prices down.",
-      "bins": [
-        "th:adequacy",
-        "topic:bring-your-own-generation"
+        "th:adequacy"
       ],
       "page": 4
     },
     {
-      "id": 5,
-      "text": "Ultimately, the best way to limit price increases and deteriorating reliability is through the development of new supply, which requires efficient market incentives.",
-      "concern": "New supply through market incentives is the answer.",
-      "bins": [
-        "th:adequacy"
-      ],
-      "page": 5
-    },
-    {
-      "id": 6,
-      "text": "it would be inappropriate for an RTO to supersede state authority to apply BYONC at the wholesale market level.",
-      "concern": "The grid operator should leave this requirement to states.",
-      "bins": [
-        "th:retail",
-        "topic:bring-your-own-generation"
-      ],
-      "page": 6
-    },
-    {
-      "id": 7,
-      "text": "We believe the Commission should reject the proposed fixed $250 per MWh requirement because it fundamentally violates the third economic principle described above, compelling large loads to curtail uneconomically and distorting the efficient performance of the real-time market.",
+      "id": 4,
+      "text": "We believe the Commission should reject the proposed fixed $250 per MWh requirement",
       "concern": "Reject the fixed curtailment price.",
       "bins": [
-        "pr:flex",
-        "topic:curtailment-price"
+        "pr:flex"
       ],
       "page": 7
     },
     {
-      "id": 8,
-      "text": "However, curtailing a large load simply because the LMP at its location exceeds $250 per MWh in hours when resources are adequate and transmission constraints are manageable is unreasonable.",
-      "concern": "Price alone should not trigger curtailment.",
+      "id": 5,
+      "text": "curtailing a large load simply because the LMP at its location exceeds $250 per MWh in hours when resources are adequate and transmission constraints are manageable is unreasonable.",
+      "concern": "Price-only curtailment is not justified.",
       "bins": [
-        "pr:flex",
-        "topic:curtailment-price"
+        "pr:flex"
       ],
       "page": 8
     },
     {
-      "id": 9,
-      "text": "we recommend the Commission require the ISO to perform a more detailed assessment and adjust the cost allocation to non-firm loads and co-location arrangements as needed.",
-      "concern": "Study ancillary service cost allocation further.",
+      "id": 6,
+      "text": "There is value in providing customers reasonable options to take different types of service.",
+      "concern": "Firm, interim and non-firm options are valuable.",
       "bins": [
-        "pr:cost",
-        "pr:colo"
+        "pr:flex"
       ],
-      "page": 11
-    },
-    {
-      "id": 10,
-      "text": "we believe it is efficient and beneficial for the market to allow non-firm loads to provide ancillary services.",
-      "concern": "Non-firm loads should be able to provide reserves.",
-      "bins": [
-        "topic:load-ancillary-services"
-      ],
-      "page": 12
-    },
-    {
-      "id": 11,
-      "text": "we respectfully recommend that the Commission reject the filing and provide clear guidance",
-      "concern": "Reject and give guidance.",
-      "bins": [
-        "rg:isone",
-        "th:procedure"
-      ],
-      "page": 12
+      "page": 3
     }
   ],
   "bins": [
     {
-      "key": "rg:isone",
-      "name": "Reject ISO-NE's filing and give guidance",
-      "stance": "oppose",
-      "description": "The monitor sees a useful foundation but asks the Commission to reject the filing so ISO-NE can develop a more reasonable proposal.",
-      "quote_ids": [
-        1,
-        11
-      ]
-    },
-    {
       "key": "th:adequacy",
-      "name": "Drop the bring-your-own-new-generation requirement",
+      "name": "Reject the bring-your-own-capacity rule",
       "stance": "oppose",
-      "description": "The requirement holds down capacity prices by blocking access to existing supply. New supply should come through market incentives.",
+      "description": "Finds the requirement violates economic principles, limits resource options and may steer loads into inefficient behind-the-meter generation.",
       "quote_ids": [
-        2,
-        4,
-        5
-      ]
-    },
-    {
-      "key": "topic:bring-your-own-generation",
-      "name": "Leave generation requirements to the states",
-      "stance": "oppose",
-      "description": "The monitor says an RTO should not supersede state authority to impose such requirements.",
-      "quote_ids": [
-        4,
-        6
-      ]
-    },
-    {
-      "key": "th:retail",
-      "name": "Leave generation requirements to states",
-      "stance": "oppose",
-      "description": "Congress gave this authority to states, so a wholesale market rule would supersede it.",
-      "quote_ids": [
-        6
-      ]
-    },
-    {
-      "key": "topic:curtailment-price",
-      "name": "Reject the fixed $250 curtailment price",
-      "stance": "oppose",
-      "description": "A fixed price forces uneconomic curtailment in hours with adequate resources and manageable constraints.",
-      "quote_ids": [
-        7,
-        8
+        3
       ]
     },
     {
       "key": "pr:flex",
-      "name": "Support service tiers, curtail for reliability",
+      "name": "Options good, fixed $250 price not",
       "stance": "mixed",
-      "description": "The firm, interim and non-firm tiers are efficient, but curtailment should follow reliability needs.",
+      "description": "Supports differentiated firm, interim and non-firm service but asks FERC to reject a fixed $250/MWh curtailment price.",
       "quote_ids": [
-        3,
-        7,
-        8
+        4,
+        5,
+        6
       ]
     },
     {
       "key": "pr:cost",
-      "name": "Assess cost allocation in more detail",
+      "name": "Separate caused costs from price effects",
       "stance": "mixed",
-      "description": "Shielding existing customers from price rises is not a proper goal, and ancillary service charges need a fuller beneficiary-pays study.",
+      "description": "Distinguishes transmission costs caused by large loads from higher energy and capacity prices from rising demand, which it says markets should not shield.",
       "quote_ids": [
-        2,
-        9
+        2
       ]
     },
     {
-      "key": "pr:colo",
-      "name": "Revisit charges on co-located loads",
+      "key": "rg:isone",
+      "name": "ISO-NE's large-load filing",
       "stance": "mixed",
-      "description": "The monitor questions parts of the gross load charges applied to co-located loads.",
+      "description": "Supports a useful foundation and has concerns about several provisions.",
       "quote_ids": [
-        9
-      ]
-    },
-    {
-      "key": "topic:load-ancillary-services",
-      "name": "Let non-firm loads provide reserves",
-      "stance": "oppose",
-      "description": "The monitor favors allowing non-firm loads to provide ancillary services, which ISO-NE would prohibit.",
-      "quote_ids": [
-        10
-      ]
-    },
-    {
-      "key": "th:procedure",
-      "name": "Require a revised proposal",
-      "stance": "neutral",
-      "description": "The monitor asks for clear guidance to shape a new filing.",
-      "quote_ids": [
-        11
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -225,14 +113,11 @@
   "source_text": "sources/filings/text/20261207-5069_001.txt",
   "lenses": {
     "pr": [
-      "colo",
       "cost",
       "flex"
     ],
     "th": [
-      "adequacy",
-      "procedure",
-      "retail"
+      "adequacy"
     ],
     "rg": [
       "isone"

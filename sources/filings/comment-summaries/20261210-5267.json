@@ -2,32 +2,31 @@
   "accession": "20261210-5267",
   "filer": "ModsSys, LLC",
   "org_type": "other",
-  "target": "CAISO's large-load tariff amendment",
-  "overall_summary": "ModsSys supports CAISO's objectives and asks that verified, lasting reductions in facility electricity demand be counted in large load studies, forecasts and planning. It asks the Commission to seek clarification from CAISO on how proposed sections 25.7.1 to 25.7.3 would treat such reductions.",
+  "target": "CAISO's Large Load Tariff Amendment (ER27-532)",
+  "overall_summary": "ModsSys supports CAISO's goals and asks FERC to have CAISO say how verified, sustained cuts in a facility's underlying demand count in interconnection studies, planning and forecasts. It says such credit should not replace curtailment obligations, security or reliability requirements.",
   "quotes": [
     {
       "id": 1,
-      "text": "sustained reductions in underlying electricity demand receive explicit consideration alongside operational flexibility, curtailment, and infrastructure expansion.",
-      "concern": "Lasting demand cuts deserve explicit consideration.",
+      "text": "ModsSys supports CAISO's objectives of facilitating reliable large load interconnections, improving operational visibility, optimizing transmission infrastructure utilization, and protecting existing electricity customers from unnecessary costs.",
+      "concern": "Supports CAISO's aims.",
       "bins": [
-        "topic:sustained-demand-reduction"
+        "rg:caiso"
       ],
       "page": 1
     },
     {
       "id": 2,
-      "text": "Operational flexibility primarily addresses when and under what conditions electricity is consumed. Sustained demand reduction addresses how much electricity is required to",
-      "concern": "Flexibility shifts timing while efficiency lowers the amount.",
+      "text": "Where supported by credible engineering analysis and measurement, reductions in cooling-related electrical demand and other underlying facility loads should be eligible for consideration in:",
+      "concern": "Verified efficiency cuts should count in interconnection and planning studies.",
       "bins": [
-        "topic:sustained-demand-reduction",
-        "pr:flex"
+        "pr:study"
       ],
-      "page": 1
+      "page": 2
     },
     {
       "id": 3,
       "text": "Recognition of sustained demand reduction should not replace or diminish applicable curtailment obligations, financial safeguards, operating limitations, or reliability requirements.",
-      "concern": "Demand cuts should leave existing obligations in place.",
+      "concern": "Efficiency credit must not weaken curtailment or security terms.",
       "bins": [
         "pr:flex"
       ],
@@ -35,68 +34,65 @@
     },
     {
       "id": 4,
-      "text": "ModsSys recommends that material and verifiable changes in underlying facility demand resulting from implemented energy efficiency and thermal management measures be appropriately reflected in applicable demand forecasts.",
-      "concern": "Verified efficiency should show up in forecasts.",
+      "text": "Projected or unverified energy savings should not be treated as guaranteed reductions in infrastructure capacity requirements.",
+      "concern": "Only verified reductions should count.",
       "bins": [
-        "th:registry",
-        "topic:sustained-demand-reduction"
+        "pr:study"
       ],
-      "page": 3
+      "page": 4
     },
     {
       "id": 5,
-      "text": "Projected or unverified energy savings should not be treated as guaranteed reductions in infrastructure capacity requirements.",
-      "concern": "Only verified savings should reduce planned infrastructure.",
+      "text": "ModsSys respectfully requests that the Commission seek clarification from CAISO regarding:",
+      "concern": "Asks FERC to seek clarification from CAISO on four points.",
       "bins": [
-        "pr:study"
+        "topic:sustained-demand-reduction"
       ],
       "page": 4
     }
   ],
   "bins": [
     {
-      "key": "topic:sustained-demand-reduction",
-      "name": "Count verified, lasting demand reductions",
+      "key": "pr:study",
+      "name": "Credit verified demand reductions in studies",
       "stance": "mixed",
-      "description": "ModsSys asks that efficiency and cooling measures that lower a facility's normal demand be considered apart from curtailment.",
+      "description": "Asks that independently verified, sustained reductions in facility demand be eligible for consideration in interconnection assessments and planning cases. Unverified savings should not count.",
       "quote_ids": [
-        1,
         2,
         4
       ]
     },
     {
       "key": "pr:flex",
-      "name": "Keep curtailment duties alongside efficiency credit",
-      "stance": "neutral",
-      "description": "Efficiency complements interim flexible service and should not reduce curtailment obligations or safeguards.",
+      "name": "Efficiency complements curtailment",
+      "stance": "support",
+      "description": "Treats sustained demand reduction as an addition to flexible interim interconnection and curtailment, which stay in force.",
       "quote_ids": [
-        2,
         3
       ]
     },
     {
-      "key": "th:registry",
-      "name": "Reflect efficiency in demand forecasts",
+      "key": "topic:sustained-demand-reduction",
+      "name": "Clarify treatment of sustained reductions",
       "stance": "mixed",
-      "description": "Verified efficiency improvements should appear in demand forecasts, including performance in extreme heat.",
+      "description": "Asks FERC to seek clarification from CAISO on how verified efficiency gains fit sections 25.7.1 to 25.7.3.",
       "quote_ids": [
-        4
+        5
       ]
     },
     {
-      "key": "pr:study",
-      "name": "Plan only around verified savings",
-      "stance": "mixed",
-      "description": "Unverified savings should not be treated as guaranteed cuts in required infrastructure.",
+      "key": "rg:caiso",
+      "name": "Supports CAISO's objectives",
+      "stance": "support",
+      "description": "Backs CAISO's stated goals for large-load interconnection while asking for added clarification.",
       "quote_ids": [
-        5
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -110,9 +106,9 @@
       "flex",
       "study"
     ],
-    "th": [
-      "registry"
-    ],
-    "rg": []
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
   }
 }

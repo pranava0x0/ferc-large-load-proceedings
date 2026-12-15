@@ -7,6 +7,21 @@ Format: date · area · description · root cause (code/test/data/source) · sta
 
 ## Open
 
+- **2026-12-11 · data · two timeline entries carried invented dates.** "FERC decides whether to accept, modify,
+  or impose a §206 remedy" sat at Dec 17 and "Rehearing and court-review risk" at Dec 18, with display dates
+  "After the response records close" and "Parallel lane"; no document set either date. Root cause: **data**
+  (a placeholder sorted by a made-up `iso`). Fixed: the Dec 17 entry is now FERC's scheduled December open meeting
+  (`fercmtg1217`), and the Dec 18 "parallel lane" entry is removed; the court petitions of Dec 9 and 10 are on the
+  rail as dated events. Status: Fixed.
+- **2026-12-11 · source · two Dec 7 to Dec 10 accessions would not download.** 20261207-5180 (PG&E, ER27-528/-534)
+  and 20261210-5087 (IMEA service-list update) listed two files each and captured none on two tries. Root cause:
+  **source** (not confirmed; check the file list in a browser). Status: Fixed on Dec 13. 20261210-5087 downloaded
+  on the Dec 13 sweep; 20261207-5180 is restricted (refiled publicly as 20261207-5286) and is listed in
+  `sources/filings/not-public.json`.
+- **2026-12-11 · test · verify-quotes could not check a timeline quote from a filing or a meeting.** The timeline
+  corpus held orders, FERC/DOE texts and news snippets only, so a quote from a protest or a caption failed even
+  when committed. Fixed: the corpus now includes `sources/filings/text` and `sources/videos/text`, and the new
+  front-page block is checked against each quote's own accession or video. Status: Fixed.
 - **2026-11-29 · data · three comparison bullets for SPP stated a figure their quote did not carry.** The
   bullet for the PALS deposit named a $2,000 fee, the cost bullet named $500,000 and the nearby-generation
   bullet named 5 MW, while each quote held only part of that. The page test passed because it checks that the
@@ -944,7 +959,9 @@ Format: date · area · description · root cause (code/test/data/source) · sta
 - **2026-12-13 · tests/procedural.test.mjs · a ruling on a grouped board row could not pass** (test). The moved
   and denied branches checked `r.docket`, which a `dockets` row does not have. Root cause: no grouped row had
   a ruling until FERC's Dec 4 notices. Fixed: the test checks every docket in the group against the notice,
-  and was shown to fail on a row holding a docket the notice does not name. Status: Fixed.
+  and was shown to fail on a row holding a docket the notice does not name. The Dec 11 refresh (PR #52) made
+  the same fix; the merge kept its version. Status: Fixed.
 - **2026-12-13 · reading queue · 72 replies and 79 comment summaries unread** (data). Tests 148, 150, 152, 204
   and 207 fail until they are read (`node tools/curation-queue.mjs`, `node tools/filing-comments.mjs worklist`).
-  Status: Open.
+  Status: Fixed. The Dec 11 refresh read most of the same filings; where both branches read one, the merge
+  kept main's reading. This branch added the five Dec 11 filings main had not ingested.

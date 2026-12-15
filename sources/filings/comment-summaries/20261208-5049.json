@@ -1,128 +1,72 @@
 {
   "accession": "20261208-5049",
-  "filer": "North American Electric Reliability Corporation and the Regional Entities (ERO Enterprise)",
+  "filer": "North American Electric Reliability Corporation and the Regional Entities",
   "org_type": "reliability",
-  "target": "SPP's large-load tariff filing (ER27-559) and the other RTO and ISO large-load filings",
-  "overall_summary": "The ERO Enterprise moves to intervene and says the reliability parts of the RTO and ISO large-load filings, including SPP's, are generally consistent with its computational load work. It reports on coordination and next steps and urges quick harmonization of reliability procedures.",
+  "target": "SPP's large-load tariff filings (ER27-559, ER27-577 and ER27-578)",
+  "overall_summary": "The ERO Enterprise moves to intervene and comments only on matters under section 215. It finds the reliability aspects of the tariff filings generally consistent with its own work on computational loads, and asks FERC to accept its comments and an update on parallel standards efforts.",
   "quotes": [
     {
       "id": 1,
       "text": "From a reliability perspective, the Tariff Filings are generally consistent with ERO Enterprise activities under the NERC Petitions and large load action plan.",
-      "concern": "The tariff filings are broadly consistent with NERC's work.",
+      "concern": "The filings align with NERC's reliability work.",
       "bins": [
-        "rg:spp",
-        "th:registry"
+        "th:retail",
+        "rg:spp"
       ],
       "page": 7
     },
     {
       "id": 2,
-      "text": "These comments are focused only on matters as related to section 215 of the FPA. The ERO Enterprise declines to comment on matters outside of its purview.",
-      "concern": "Comments are limited to reliability.",
+      "text": "The ERO Enterprise underscores the value of expeditious harmonization among reliability related procedures as parallel efforts increase the risk of divergence and potential confusion.",
+      "concern": "Tariff and NERC requirements should be harmonized quickly.",
       "bins": [
-        "th:retail"
+        "th:procedure"
       ],
-      "page": 1
+      "page": 8
     },
     {
       "id": 3,
-      "text": "all of the proposed Tariffs would include minimum disturbance performance",
-      "concern": "Every filing sets disturbance ride-through requirements.",
-      "bins": [
-        "topic:ride-through"
-      ],
-      "page": 7
-    },
-    {
-      "id": 4,
-      "text": "The inclusion of specifics on operational requirements for computational load in RTO/ISO procedures, manuals, and protocols as reflected in most of the Tariff Filings could support harmonization with NERC Reliability Standards",
-      "concern": "Detail in procedures can help match NERC standards.",
-      "bins": [
-        "topic:harmonize-reliability-rules"
-      ],
-      "page": 8
-    },
-    {
-      "id": 5,
-      "text": "The ERO Enterprise underscores the value of expeditious harmonization among reliability related procedures as parallel efforts increase the risk of divergence and potential confusion.",
-      "concern": "Harmonize parallel rules quickly.",
-      "bins": [
-        "topic:harmonize-reliability-rules",
-        "th:procedure"
-      ],
-      "page": 8
-    },
-    {
-      "id": 6,
-      "text": "the parties request that the Commission grant this motion to intervene and comment as within the public interest.",
-      "concern": "Asks to intervene.",
+      "text": "the ERO Enterprise respectfully requests that the Commission accept the comments herein.",
+      "concern": "Asks FERC to accept the comments.",
       "bins": [
         "th:procedure"
       ],
-      "page": 6
+      "page": 9
     }
   ],
   "bins": [
     {
-      "key": "rg:spp",
-      "name": "SPP filing consistent with reliability work",
-      "stance": "neutral",
-      "description": "The ERO Enterprise says the reliability provisions of the tariff filings, filed in this case on ER27-559, are generally consistent with its activities.",
-      "quote_ids": [
-        1
-      ]
-    },
-    {
-      "key": "th:registry",
-      "name": "Tariff work complements NERC registration",
-      "stance": "neutral",
-      "description": "The ERO Enterprise says the filings are consistent with its petitions on computational load registry criteria and standards.",
-      "quote_ids": [
-        1
-      ]
-    },
-    {
       "key": "th:retail",
-      "name": "Comment only on section 215 matters",
-      "stance": "neutral",
-      "description": "The ERO Enterprise limits itself to reliability matters under section 215.",
-      "quote_ids": [
-        2
-      ]
-    },
-    {
-      "key": "topic:ride-through",
-      "name": "Filings include disturbance ride-through minimums",
-      "stance": "neutral",
-      "description": "The ERO Enterprise notes that all proposed tariffs set minimum ride-through requirements.",
-      "quote_ids": [
-        3
-      ]
-    },
-    {
-      "key": "topic:harmonize-reliability-rules",
-      "name": "Harmonize reliability rules without delay",
+      "name": "Tariff reliability terms align with NERC",
       "stance": "support",
-      "description": "The ERO Enterprise says tariff procedures should converge with NERC standards to avoid confusion.",
+      "description": "Finds the reliability provisions generally consistent with the ERO Enterprise's petitions and large load action plan, within section 215.",
       "quote_ids": [
-        4,
-        5
+        1
       ]
     },
     {
       "key": "th:procedure",
-      "name": "Grant intervention and accept comments",
+      "name": "Harmonize parallel efforts",
       "stance": "neutral",
-      "description": "The ERO Enterprise asks to intervene and comment.",
+      "description": "Stresses expeditious harmonization between RTO and ISO procedures and NERC standards and reports on its coordination and ride-through project.",
       "quote_ids": [
-        5,
-        6
+        2,
+        3
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "Filing consistent with NERC activities",
+      "stance": "support",
+      "description": "Reliability aspects of this region's filing are generally consistent with ERO Enterprise activities.",
+      "quote_ids": [
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -135,7 +79,6 @@
     "pr": [],
     "th": [
       "procedure",
-      "registry",
       "retail"
     ],
     "rg": [

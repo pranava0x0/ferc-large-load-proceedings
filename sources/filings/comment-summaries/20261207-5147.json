@@ -1,102 +1,72 @@
 {
   "accession": "20261207-5147",
-  "filer": "North American Electric Reliability Corporation and 6 Regional Entities",
+  "filer": "North American Electric Reliability Corporation and the Regional Entities",
   "org_type": "reliability",
-  "target": "MISO's large load tariff filing (ER27-526) and the other RTO/ISO tariff filings",
-  "overall_summary": "NERC and the Regional Entities move to intervene and report that, from a reliability view, the RTO and ISO large load filings are generally consistent with their computational load work. They stress quick harmonization of reliability procedures and update FERC on ride-through projects.",
+  "target": "MISO's large-load tariff filings (ER27-526 and ER27-527)",
+  "overall_summary": "The ERO Enterprise moves to intervene and comments only on matters under section 215. It finds the reliability aspects of the tariff filings generally consistent with its own work on computational loads, and asks FERC to accept its comments and an update on parallel standards efforts.",
   "quotes": [
     {
       "id": 1,
       "text": "From a reliability perspective, the Tariff Filings are generally consistent with ERO Enterprise activities under the NERC Petitions and large load action plan.",
-      "concern": "The tariff filings generally match NERC's reliability work.",
+      "concern": "The filings align with NERC's reliability work.",
       "bins": [
-        "topic:reliability-harmonization"
+        "th:retail",
+        "rg:miso"
       ],
       "page": 7
     },
     {
       "id": 2,
-      "text": "different timelines and internal governance processes may yield slightly different outcomes.",
-      "concern": "Parallel processes may produce slightly different rules.",
-      "bins": [
-        "topic:reliability-harmonization"
-      ],
-      "page": 7
-    },
-    {
-      "id": 3,
-      "text": "The inclusion of specifics on operational requirements for computational load in RTO/ISO procedures, manuals, and protocols as reflected in most of the Tariff Filings could support harmonization with NERC Reliability Standards as technical understanding and stakeholder processes progress.",
-      "concern": "Putting operating details in procedures can help align with NERC standards.",
-      "bins": [
-        "topic:reliability-harmonization",
-        "topic:ride-through-standards"
-      ],
-      "page": 8
-    },
-    {
-      "id": 4,
       "text": "The ERO Enterprise underscores the value of expeditious harmonization among reliability related procedures as parallel efforts increase the risk of divergence and potential confusion.",
-      "concern": "Harmonize reliability procedures quickly to avoid divergence.",
-      "bins": [
-        "topic:reliability-harmonization"
-      ],
-      "page": 8
-    },
-    {
-      "id": 5,
-      "text": "The ERO Enterprise is continuing to advance reliability as computational load interconnects with the BPS, as illustrated by projects to address disturbance performance ride-through.",
-      "concern": "NERC is continuing work on ride-through performance.",
-      "bins": [
-        "topic:ride-through-standards"
-      ],
-      "page": 8
-    },
-    {
-      "id": 6,
-      "text": "The ERO Enterprise moves to intervene and comment to provide information on the record regarding efforts to harmonize its activities with those being led by stakeholders, such as the RTOs/ISOs, under parallel processes.",
-      "concern": "The group intervenes to put coordination efforts on the record.",
+      "concern": "Tariff and NERC requirements should be harmonized quickly.",
       "bins": [
         "th:procedure"
       ],
-      "page": 6
+      "page": 8
+    },
+    {
+      "id": 3,
+      "text": "the ERO Enterprise respectfully requests that the Commission accept the comments herein.",
+      "concern": "Asks FERC to accept the comments.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 9
     }
   ],
   "bins": [
     {
-      "key": "topic:reliability-harmonization",
-      "name": "Harmonize tariff and NERC reliability rules",
-      "stance": "neutral",
-      "description": "NERC says the filings generally match its work and urges quick alignment of reliability procedures to limit divergence.",
+      "key": "th:retail",
+      "name": "Tariff reliability terms align with NERC",
+      "stance": "support",
+      "description": "Finds the reliability provisions generally consistent with the ERO Enterprise's petitions and large load action plan, within section 215.",
       "quote_ids": [
-        1,
-        2,
-        3,
-        4
-      ]
-    },
-    {
-      "key": "topic:ride-through-standards",
-      "name": "Ride-through standards work is continuing",
-      "stance": "neutral",
-      "description": "NERC describes operating detail in procedures and its ongoing disturbance ride-through projects.",
-      "quote_ids": [
-        3,
-        5
+        1
       ]
     },
     {
       "key": "th:procedure",
-      "name": "Intervenes to inform the record",
+      "name": "Harmonize parallel efforts",
       "stance": "neutral",
-      "description": "The group moves to intervene and comment to report coordination under parallel processes.",
+      "description": "Stresses expeditious harmonization between RTO and ISO procedures and NERC standards and reports on its coordination and ride-through project.",
       "quote_ids": [
-        6
+        2,
+        3
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "Filing consistent with NERC activities",
+      "stance": "support",
+      "description": "Reliability aspects of this region's filing are generally consistent with ERO Enterprise activities.",
+      "quote_ids": [
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -108,8 +78,11 @@
   "lenses": {
     "pr": [],
     "th": [
-      "procedure"
+      "procedure",
+      "retail"
     ],
-    "rg": []
+    "rg": [
+      "miso"
+    ]
   }
 }

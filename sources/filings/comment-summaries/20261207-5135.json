@@ -1,104 +1,72 @@
 {
   "accession": "20261207-5135",
-  "filer": "North American Electric Reliability Corporation and 6 others",
+  "filer": "North American Electric Reliability Corporation and the Regional Entities",
   "org_type": "reliability",
-  "target": "The RTO and ISO large-load tariff filings, including ISO-NE's",
-  "overall_summary": "NERC and six regional reliability entities say the reliability provisions of the grid operators' large-load filings are generally consistent with their own work on computational load. They report on coordination and next steps, and ask the Commission to accept the comments, taking no position on approving the tariffs.",
+  "target": "ISO-NE's large-load tariff filings (ER27-484)",
+  "overall_summary": "The ERO Enterprise moves to intervene and comments only on matters under section 215. It finds the reliability aspects of the tariff filings generally consistent with its own work on computational loads, and asks FERC to accept its comments and an update on parallel standards efforts.",
   "quotes": [
     {
       "id": 1,
       "text": "From a reliability perspective, the Tariff Filings are generally consistent with ERO Enterprise activities under the NERC Petitions and large load action plan.",
-      "concern": "The filings generally match NERC's reliability work.",
+      "concern": "The filings align with NERC's reliability work.",
       "bins": [
-        "topic:nerc-alignment"
+        "th:retail",
+        "rg:isone"
       ],
       "page": 7
     },
     {
       "id": 2,
-      "text": "While stakeholders collaborate to minimize differences, different timelines and internal governance processes may yield slightly different outcomes.",
-      "concern": "Parallel processes may produce small differences.",
+      "text": "The ERO Enterprise underscores the value of expeditious harmonization among reliability related procedures as parallel efforts increase the risk of divergence and potential confusion.",
+      "concern": "Tariff and NERC requirements should be harmonized quickly.",
       "bins": [
-        "topic:nerc-alignment",
         "th:procedure"
       ],
-      "page": 7
+      "page": 8
     },
     {
       "id": 3,
-      "text": "all of the proposed Tariffs would include minimum disturbance performance",
-      "concern": "Every filed tariff includes ride-through requirements.",
+      "text": "the ERO Enterprise respectfully requests that the Commission accept the comments herein.",
+      "concern": "Asks FERC to accept the comments.",
       "bins": [
-        "topic:ride-through"
+        "th:procedure"
       ],
-      "page": 7
-    },
-    {
-      "id": 4,
-      "text": "could support harmonization with NERC Reliability Standards as technical understanding and stakeholder processes progress.",
-      "concern": "Putting details in procedures helps later harmonization.",
-      "bins": [
-        "topic:nerc-alignment",
-        "topic:ride-through"
-      ],
-      "page": 8
-    },
-    {
-      "id": 5,
-      "text": "The ERO Enterprise underscores the value of expeditious harmonization among reliability related procedures as parallel efforts increase the risk of divergence and potential confusion.",
-      "concern": "Harmonize reliability procedures quickly.",
-      "bins": [
-        "topic:nerc-alignment"
-      ],
-      "page": 8
-    },
-    {
-      "id": 6,
-      "text": "On October 21, 2026, after RSTC endorsement, the Standards Committee (“SC”) initiated Project 2026-03 (Computational Loads Disturbance Performance)",
-      "concern": "NERC has begun a ride-through standards project.",
-      "bins": [
-        "topic:ride-through"
-      ],
-      "page": 8
+      "page": 9
     }
   ],
   "bins": [
     {
-      "key": "topic:nerc-alignment",
-      "name": "Harmonize tariff reliability rules with NERC",
-      "stance": "mixed",
-      "description": "The reliability entities find the filings generally consistent with their work and urge quick harmonization to avoid divergence.",
+      "key": "th:retail",
+      "name": "Tariff reliability terms align with NERC",
+      "stance": "support",
+      "description": "Finds the reliability provisions generally consistent with the ERO Enterprise's petitions and large load action plan, within section 215.",
       "quote_ids": [
-        1,
-        2,
-        4,
-        5
-      ]
-    },
-    {
-      "key": "topic:ride-through",
-      "name": "Ride-through rules are advancing in parallel",
-      "stance": "neutral",
-      "description": "All the tariffs propose ride-through requirements, and NERC has started a related standards project.",
-      "quote_ids": [
-        3,
-        4,
-        6
+        1
       ]
     },
     {
       "key": "th:procedure",
-      "name": "Parallel timelines may produce differences",
+      "name": "Harmonize parallel efforts",
       "stance": "neutral",
-      "description": "Different timelines and governance may yield slightly different outcomes.",
+      "description": "Stresses expeditious harmonization between RTO and ISO procedures and NERC standards and reports on its coordination and ride-through project.",
       "quote_ids": [
-        2
+        2,
+        3
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "Filing consistent with NERC activities",
+      "stance": "support",
+      "description": "Reliability aspects of this region's filing are generally consistent with ERO Enterprise activities.",
+      "quote_ids": [
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -110,8 +78,11 @@
   "lenses": {
     "pr": [],
     "th": [
-      "procedure"
+      "procedure",
+      "retail"
     ],
-    "rg": []
+    "rg": [
+      "isone"
+    ]
   }
 }

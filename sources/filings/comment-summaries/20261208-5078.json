@@ -1,14 +1,14 @@
 {
   "accession": "20261208-5078",
-  "filer": "Cebron E. O'Bier Jr.",
+  "filer": "Individual No Affiliation",
   "org_type": "individual",
-  "target": "SPP's Price Adaptive Load Service filing",
-  "overall_summary": "A Red River County, Texas resident supports SPP curtailing this service before all firm service and penalizing failures to curtail. He asks that repeated failures end the service and that each curtailment be reported publicly.",
+  "target": "SPP's Price Adaptive Load Service (ER27-578)",
+  "overall_summary": "A Red River County, Texas resident supports SPP's curtailment priority and its duty to curtail with unreserved-use penalties. The comment asks FERC to lock the priority below firm service, end the service for repeated failure to curtail, and require public reporting of each curtailment event.",
   "quotes": [
     {
       "id": 1,
       "text": "I support SPP's rule that Price Adaptive Load Service is curtailed before all firm service, including service to homes and farms.",
-      "concern": "Supports curtailing this service first.",
+      "concern": "Supports curtailing the service ahead of all firm customers.",
       "bins": [
         "pr:flex",
         "rg:spp"
@@ -17,8 +17,8 @@
     },
     {
       "id": 2,
-      "text": "I ask that repeated failure to curtail also end the service.",
-      "concern": "Repeat noncompliance should end service.",
+      "text": "I support the mandatory duty to curtail and the unreserved-use penalties for failing to do so.",
+      "concern": "Supports the duty to curtail and its penalties.",
       "bins": [
         "pr:flex"
       ],
@@ -26,10 +26,19 @@
     },
     {
       "id": 3,
-      "text": "Each curtailment event should be reported publicly, including the date, duration, MW called, and MW actually curtailed.",
-      "concern": "Curtailments should be public.",
+      "text": "I ask that repeated failure to curtail also end the service.",
+      "concern": "Wants repeated failure to curtail to end the service.",
       "bins": [
-        "topic:curtailment-reporting"
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "Each curtailment event should be reported publicly, including the date, duration, MW called, and MW actually curtailed.",
+      "concern": "Wants each curtailment event published.",
+      "bins": [
+        "th:registry"
       ],
       "page": 1
     }
@@ -37,36 +46,37 @@
   "bins": [
     {
       "key": "pr:flex",
-      "name": "Curtail first and end noncompliant service",
-      "stance": "mixed",
-      "description": "The resident supports curtailment before firm service and unreserved-use penalties, and asks that repeated failure end the service.",
+      "name": "Curtailment priority and enforcement",
+      "stance": "support",
+      "description": "Supports curtailment before firm service and the penalties for not curtailing. Asks for the priority to be fixed and for repeated failure to end the service.",
       "quote_ids": [
         1,
-        2
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Report every curtailment event",
+      "stance": "neutral",
+      "description": "Asks for public reporting of the date, duration, MW called and MW curtailed for each event.",
+      "quote_ids": [
+        4
       ]
     },
     {
       "key": "rg:spp",
-      "name": "Support SPP's curtailment priority",
+      "name": "SPP's curtailment-based service",
       "stance": "support",
-      "description": "He asks the Commission to make clear the priority can never rise above firm service.",
+      "description": "Backs SPP's curtailment priority rule, with added safeguards.",
       "quote_ids": [
         1
-      ]
-    },
-    {
-      "key": "topic:curtailment-reporting",
-      "name": "Report every curtailment publicly",
-      "stance": "mixed",
-      "description": "Reports should give date, duration, megawatts called and megawatts curtailed.",
-      "quote_ids": [
-        3
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -79,7 +89,9 @@
     "pr": [
       "flex"
     ],
-    "th": [],
+    "th": [
+      "registry"
+    ],
     "rg": [
       "spp"
     ]

@@ -1,140 +1,72 @@
 {
   "accession": "20261207-5262",
-  "filer": "American Public Power Association, Large Public Power Council and Transmission Access Policy Study Group",
+  "filer": "American Public Power Association and 2 others",
   "org_type": "trade_assoc",
-  "target": "NERC's petition to register computational load owners and operators (RR27-1)",
-  "overall_summary": "APPA, LPPC and TAPS answer commenters who would rely on tariffs instead of registration. They ask FERC to approve NERC's registry criteria on the existing record, without remand, further proceedings or a return to load-serving entity registration.",
+  "target": "NERC's proposed registration of computational load owners and operators (RR27-1)",
+  "overall_summary": "APPA, LPPC and TAPS answer commenters who suggest reliability duties could be imposed through utility tariffs. They ask FERC to approve NERC's registration petition without remand or further proceedings, because registration lets enforceable duties reach the entities that control load performance.",
   "quotes": [
     {
       "id": 1,
-      "text": "The Federal Energy Regulatory Commission (Commission) should approve the North American Electric Reliability Corporation’s (NERC) proposed criteria for registering owners and operators of computational load sites.",
-      "concern": "FERC should approve the registry criteria.",
+      "text": "The Federal Energy Regulatory Commission (Commission) should approve the North American Electric Reliability Corporation's (NERC) proposed criteria for registering owners and operators of computational load sites.",
+      "concern": "Approve NERC's registration criteria.",
       "bins": [
-        "th:registry"
+        "th:retail"
       ],
       "page": 1
     },
     {
       "id": 2,
-      "text": "Where bulk-power system reliability depends on actions only those owners and operators can take, they should be directly accountable for taking them rather than leaving their serving utilities to secure and enforce that performance.",
-      "concern": "Load owners and operators should be directly accountable.",
+      "text": "they should be directly accountable for taking them rather than leaving their serving utilities to secure and enforce that performance.",
+      "concern": "Load owners should answer directly for reliability duties.",
       "bins": [
-        "th:registry",
-        "topic:direct-registration-over-tariffs"
+        "th:retail"
       ],
       "page": 1
     },
     {
       "id": 3,
-      "text": "relying on requirements imposed on existing registrants can leave those entities",
-      "concern": "Utility-administered requirements can leave utilities answerable for load they do not control.",
-      "bins": [
-        "topic:direct-registration-over-tariffs"
-      ],
-      "page": 2
-    },
-    {
-      "id": 4,
-      "text": "Direct registration allows an applicable, Commission-approved reliability standard to bind the load operator in its own right, without depending on the terms or parties to a particular agreement.",
-      "concern": "Registration binds load operators without relying on contracts.",
-      "bins": [
-        "topic:direct-registration-over-tariffs"
-      ],
-      "page": 4
-    },
-    {
-      "id": 5,
-      "text": "Registering computational load owners and operators and establishing a discrete set of reliability requirements that they are capable of complying with is complementary to the use of tariffs and creating new reliability standards for existing registered entities.",
-      "concern": "Registration complements tariffs and standards for existing entities.",
-      "bins": [
-        "th:registry",
-        "topic:direct-registration-over-tariffs"
-      ],
-      "page": 4
-    },
-    {
-      "id": 6,
-      "text": "NERC has already evaluated this proposal,17 and it correctly concluded that there is no need at this time to reinstate the defunct LSE registration category.",
-      "concern": "No need to restore load-serving entity registration.",
-      "bins": [
-        "topic:load-serving-entity-registration"
-      ],
-      "page": 5
-    },
-    {
-      "id": 7,
-      "text": "The Commission has ample evidence on this record to conclude that it does.",
-      "concern": "The record shows the petition meets section 215.",
-      "bins": [
-        "th:procedure"
-      ],
-      "page": 4
-    },
-    {
-      "id": 8,
-      "text": "the Commission can find that the entities covered by these criteria are users of the bulk-power",
-      "concern": "The covered entities are users of the bulk-power system.",
+      "text": "registration allows enforceable obligations to directly reach the entities able to control that performance.",
+      "concern": "Registration reaches the entity that controls the load.",
       "bins": [
         "th:retail"
       ],
-      "page": 5
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "NERC already considered utility-administered requirements as an alternative to direct registration",
+      "concern": "The tariff alternative was already weighed.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
     }
   ],
   "bins": [
     {
-      "key": "th:registry",
-      "name": "Approve computational load registry criteria",
+      "key": "th:retail",
+      "name": "Register computational load operators",
       "stance": "support",
-      "description": "The joint filers ask FERC to approve registration of computational load owners and operators.",
+      "description": "Supports direct NERC registration so that load owners and operators are accountable, and not their serving utilities.",
       "quote_ids": [
         1,
         2,
-        5
-      ]
-    },
-    {
-      "key": "topic:direct-registration-over-tariffs",
-      "name": "Registration beats tariff-only requirements",
-      "stance": "support",
-      "description": "The filers say direct registration reaches the entities that control load performance and complements tariffs.",
-      "quote_ids": [
-        2,
-        3,
-        4,
-        5
-      ]
-    },
-    {
-      "key": "topic:load-serving-entity-registration",
-      "name": "Do not revive LSE registration",
-      "stance": "oppose",
-      "description": "The filers say reinstating load-serving entity registration is out of scope and would not close the gaps.",
-      "quote_ids": [
-        6
+        3
       ]
     },
     {
       "key": "th:procedure",
       "name": "No remand or further proceedings",
-      "stance": "oppose",
-      "description": "The filers say the record is enough to approve the petition.",
-      "quote_ids": [
-        7
-      ]
-    },
-    {
-      "key": "th:retail",
-      "name": "Covered entities are bulk-power users",
       "stance": "support",
-      "description": "The filers say FERC can find these entities are users of the bulk-power system without settling wider boundary questions.",
+      "description": "Says NERC already considered utility-administered requirements and that neither remand nor more proceedings is needed.",
       "quote_ids": [
-        8
+        4
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -147,7 +79,6 @@
     "pr": [],
     "th": [
       "procedure",
-      "registry",
       "retail"
     ],
     "rg": []

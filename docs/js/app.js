@@ -405,7 +405,7 @@
       if (q) briefBit = '<span class="cm-pm-brief">Briefs the “' + esc(q.t) + '” question (§ IV)</span>';
     }
     return '<section class="cm-pm-strip" aria-label="From record to rule">' +
-      '<div class="cm-pm-head"><span class="cm-pm-kicker">From record to rule</span>' + pmStatusChip(row.status) + "</div>" +
+      '<div class="cm-pm-head">' + pmStatusChip(row.status) + "</div>" +
       '<div class="cm-pm-anopr"><span class="cm-pm-lbl">DOE ANOPR asked</span> ' + esc(row.anopr) + "</div>" +
       didLine +
       '<div class="cm-pm-forward">' + pmNextChip(row.next) + briefBit + "</div>" +
@@ -509,22 +509,58 @@
       '<figcaption id="tg-cap">Circles are actions; diamonds are deadlines. Months before June 2026 are compressed.</figcaption></figure>';
   }
 
-  // One row per order: the operator, its reset deadline, what it has said it will file, and the two
-  // places to go next. The plan text is the filing matrix's own observation, so the two never disagree.
+  // One card per order: the operator, where its filing stands, its next date, and the filing itself.
+  // The status line is the filing matrix's own observation, so the two never disagree.
   function operatorTable() {
-    var ps = procStatus();
+    var ps = procStatus(), today = todayISO();
     var STATUS = { "signaled": "Said it will file", "filed-verified": "Filed", "filed-reported": "Reported filed", "upcoming": "Not yet due", "none-observed": "Nothing observed" };
-    var rows = (D.dockets || []).map(function (d) {
-      var c = filingCell(d.docket, "showcause", ps), nx = d.next;
-      var gist = c.obs ? c.obs.gist : "";
-      var n = nx && nx.iso ? daysUntil(nx.iso) : -1;
-      return '<tr><th scope="row"><a href="#dockets/' + esc(docketKey(d.docket)) + '">' + esc(d.rto) + '</a> <span class="ot-item">' + esc(d.item) + " · " + esc(d.docket.replace(/-000$/, "")) + "</span></th>" +
-        '<td><span class="ot-status st-' + esc(c.status) + '">' + esc(STATUS[c.status] || c.status) + '</span> <span class="ot-gist">' + esc(firstSentence(gist)) + "</span></td>" +
-        '<td class="ot-due">' + (nx ? (nx.iso ? '<span class="mono">' + esc(fmtISO(nx.iso).replace(/, \d{4}$/, "")) + "</span>" + (n >= 0 ? ' <span class="ot-days">' + inDays(n) + "</span>" : "") + "<br>" : "") + esc(nx.what) : '<span class="na">—</span>') + "</td>" +
-        // A filed row opens the filing itself (routeFiling finds a document in whichever group holds it).
-        '<td class="ot-go"><a href="#filings/sc-' + esc(d.rto.toLowerCase().replace(/[^a-z]/g, "")) + (c.obs && c.obs.reader ? "/" + esc(c.obs.reader) + '">Read the filing' : '">Filings') + "</a></td></tr>";
+    var cards = (D.dockets || []).map(function (d) {
+      var c = filingCell(d.docket, "showcause", ps), nx = d.next && d.next.iso && d.next.iso.slice(0, 10) >= today ? d.next : null;
+      var n = nx ? daysUntil(nx.iso) : NaN;
+      var go = "#filings/sc-" + esc(d.rto.toLowerCase().replace(/[^a-z]/g, "")) + (c.obs && c.obs.reader ? "/" + esc(c.obs.reader) : "");
+      return '<li class="oc"><div class="oc-head"><a class="oc-name" href="#dockets/' + esc(docketKey(d.docket)) + '">' + esc(d.rto) + '</a>' +
+        '<span class="ot-status st-' + esc(c.status) + '">' + esc(STATUS[c.status] || c.status) + "</span></div>" +
+        (nx ? '<p class="oc-next"><span class="mono">' + esc(fmtISO(nx.iso).replace(/, \d{4}$/, "")) + '</span> <span class="ot-days">' + inDays(n) + "</span> " + esc(firstSentence(nx.what)) + "</p>"
+          : '<p class="oc-next none">' + esc(d.next && d.next.what ? firstSentence(d.next.what) : "No date set") + "</p>") +
+        '<a class="oc-go" href="' + go + '">' + (c.obs && c.obs.reader ? "Read the filing" : "Filings") + "</a></li>";
     }).join("");
-    return '<div class="table-wrap"><table class="ot"><thead><tr><th>Operator and order</th><th>Status</th><th>Next</th><th></th></tr></thead><tbody>' + rows + "</tbody></table></div>";
+    return '<ul class="ot">' + cards + "</ul>";
+  }
+
+  // A front-page quote: the words, who said them, and a link to the page or the second they were said.
+  function fpCite(q) {
+    var who = q.who ? (D.commissioners || []).filter(function (c) { return c.key === q.who; })[0] : null;
+    var name = who ? (who.role === "Chairman" ? "Chairman " : "Commissioner ") + who.name.replace(/\s[A-Z]\.\s/, " ") : (q.by || "");
+    var href = q.video ? "https://www.youtube.com/watch?v=" + q.video + "&t=" + atSecs(q.at) + "s" : q.href || "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=" + q.acc;
+    var where = q.video ? (q.where || "video") + " " + q.at.replace(/^00:/, "") : (q.where || q.acc) + (q.pg ? ", p. " + q.pg : "");
+    return '<figcaption>' + esc(name + (q.on ? ", " + q.on : "")) + ' · <a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' + esc(where) + "</a></figcaption>";
+  }
+  function fpQuote(q, cls) {
+    return q ? '<figure class="fp-q' + (cls ? " " + cls : "") + '"><blockquote><p>“' + esc(q.q) + "”</p></blockquote>" + fpCite(q) + "</figure>" : "";
+  }
+  function fpStory(s, lead) {
+    var h = lead ? "h2" : "h3";
+    return '<article class="fp-story' + (lead ? " fp-lead" : "") + '"><' + h + ' class="fp-hl"><a href="' + esc(s.href) + '">' + esc(s.head) + "</a></" + h + ">" +
+      (s.deck ? '<p class="fp-deck">' + esc(s.deck) + "</p>" : "") + fpQuote(s.quote) + "</article>";
+  }
+  function frontPage() {
+    var F = D.meta.front, today = todayISO();
+    var next = (D.timeline || []).filter(function (e) { return e.kind === "deadline" && /^\d{4}-\d{2}-\d{2}/.test(e.iso || "") && isoOf(e) >= today; })
+      .sort(function (a, b) { return a.iso < b.iso ? -1 : 1; }).slice(0, 5);
+    var dates = '<ol class="fp-dates">' + next.map(function (e) {
+      var n = daysUntil(e.iso);
+      return '<li><a href="#timeline/at/' + esc(e.iso) + '"><span class="fd-d mono">' + esc(fmtISO(isoOf(e)).replace(/, \d{4}$/, "")) +
+        '</span><span class="fd-n">' + inDays(n) + '</span><span class="fd-t">' + esc(e.title) + "</span></a></li>";
+    }).join("") + "</ol>";
+    var voices = (F.voices || []).map(function (q) { return fpQuote(q, "fp-voice"); }).join("");
+    return '<div class="front">' +
+      '<div class="fp-top">' + fpStory(F.lead, true) +
+      '<aside class="fp-rail" aria-labelledby="fp-next-h"><h2 id="fp-next-h">Coming up</h2>' + dates +
+      '<a class="fp-more" href="#timeline">Every date</a></aside></div>' +
+      '<section class="fp-ops" aria-labelledby="ops-h"><h2 id="ops-h">Status by operator</h2>' + operatorTable() + "</section>" +
+      '<section class="fp-stories" aria-labelledby="fp-more-h"><h2 id="fp-more-h">More news</h2>' + F.stories.map(function (s) { return fpStory(s); }).join("") + "</section>" +
+      (voices ? '<section class="fp-voices" aria-labelledby="fp-v-h"><h2 id="fp-v-h">From the dais</h2><div class="fp-vgrid">' + voices + '</div><a class="fp-more" href="#commissioners">Every appearance</a></section>' : "") +
+      "</div>";
   }
 
   /* ---- Asked and answered: DOE's ANOPR principle -> the June order's words -> what each operator filed ---- */
@@ -640,20 +676,6 @@
   }
 
   function renderOverview() {
-    var today = todayISO();
-    var dated = (D.timeline || []).filter(function (e) { return /^\d{4}-\d{2}-\d{2}/.test(e.iso || ""); });
-    var next = dated.filter(function (e) { return e.kind === "deadline" && isoOf(e) >= today; })
-      .sort(function (a, b) { return a.iso < b.iso ? -1 : 1; }).slice(0, 4);
-    var pill = function (e) { var t = D.tracks[e.track]; return t ? '<a class="trackpill" href="#timeline/track/' + esc(e.track) + '">' + esc(t.short) + "</a>" : ""; };
-    var nextList = '<ol class="now-next">' + next.map(function (e) {
-      var n = daysUntil(e.iso);
-      return '<li><span class="nn-date"><span class="mono">' + esc(fmtISO(isoOf(e)).replace(/, \d{4}$/, "")) + '</span><span class="nn-days">' + inDays(n) + "</span></span>" +
-        '<span class="nn-t">' + esc(e.title) + " " + pill(e) + "</span></li>";
-    }).join("") + "</ol>";
-    var f = D.meta.spotlight;
-    var links = f.links.map(function (link) {
-      return '<a href="#filings/' + esc(link.group) + (link.doc ? "/" + esc(link.doc) : "") + '">' + esc(link.label) + "</a>";
-    }).join("");
     var m = D.meta;
     var glance = '<dl class="glance">' +
       "<div><dt>Authority</dt><dd>" + esc(m.authority) + "</dd></div>" +
@@ -662,20 +684,12 @@
       "<div><dt>Commission</dt><dd>" + esc(m.commissioners) + "</dd></div>" +
       '<div><dt>Order record as of</dt><dd class="mono">' + esc(m.capture) + "</dd></div>" +
       "</dl>";
-    // One row of jumps, so every Overview section is one tap from the top on a phone (UAT 2026-11-18:
-    // the reform crosswalk sat 5 to 6 screens down at 375 px).
-    var jumps = '<nav class="jump-row" aria-label="On this page">' + [["#ops-h", "Each operator"], ["#xw-h", "By reform"], ["#tg-h", "Record so far"], ["#acc-clock", "60-day clock"]].map(function (j) {
-      return '<button type="button" class="jump-btn" data-jump="' + j[0] + '">' + j[1] + "</button>";
-    }).join("") + "</nav>";
-    // Subtab order follows page order: the Nov 16 brief (the default), then Status by operator.
-    return jumps + '<section class="filing-brief" aria-labelledby="latest-filing"><h2 id="latest-filing">' + esc(f.title) + "</h2><p>" + esc(f.answer) + "</p><div>" + links + "</div></section>" +
-      '<section aria-labelledby="ops-h"><span id="stand-h" class="jump-anchor"></span><h2 class="now-h" id="ops-h">Status by operator</h2>' + operatorTable() + "</section>" +
-      '<section class="now-card now-next-card" aria-labelledby="now-next-h"><h2 id="now-next-h">Deadlines</h2>' + nextList + "</section>" +
+    return frontPage() +
       '<section class="xw" aria-labelledby="xw-h"><h2 class="now-h" id="xw-h">Filings by reform</h2>' +
-      '<div class="xw-compare"></div><p class="xw-lede">Filled marker: the filing addresses the reform.</p>' +
+      '<div class="xw-compare"></div>' +
       '<div id="xwalk"><p class="cm-loading" role="status">Loading the comparison…</p></div></section>' +
       accSection("Status by proceeding", "", renderStandStrip(), false, Object.keys(D.tracks || {}).length) +
-      accSection("The 60-day clock and who has filed", "The procedural steps every order set, and what each operator filed against them.", renderProcedural(), false, null, "acc-clock") +
+      accSection("The 60-day clock and who has filed", "", renderProcedural(), false, null, "acc-clock") +
       accSection("Background: from the DOE directive to the June orders", "", paras(m.summary) + glance, false, null);
   }
 
@@ -2673,8 +2687,8 @@
   // element (a direct child of the panel, [selector, index among matches]) to the next pane's start;
   // anything before the first pane stays visible above the bar. Comments has its own bar already.
   var SUBTABS = {
-    // Overview runs from the Nov 16 highlights through each operator's status to the deadlines.
-    overview: [["overview", "Overview", ".filing-brief"],
+    // Overview: the front page (lead, coming up, operators, news, commissioners), then reforms, then background.
+    overview: [["overview", "Front page", ".front"],
       ["reforms", "By reform", ".xw"], ["background", "Background", "details.acc"]],
     dockets: [["june", "June 18 orders", "#reforms-h"], ["reforms", "Five reforms", "details.acc"], ["dockets", "Dockets", ".section-head", 1], ["follow", "File or follow", ".section-head", 2]],
     filings: [["compare", "Compare", ".cmp-sec"], ["pjm", "PJM", ".fg-mkt[data-mkt=pjm]"], ["miso", "MISO", ".fg-mkt[data-mkt=miso]"], ["spp", "SPP", ".fg-mkt[data-mkt=spp]"], ["caiso", "CAISO", ".fg-mkt[data-mkt=caiso]"],

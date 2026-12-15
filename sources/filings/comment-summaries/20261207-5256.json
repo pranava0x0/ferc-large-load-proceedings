@@ -2,13 +2,13 @@
   "accession": "20261207-5256",
   "filer": "New York State Public Service Commission",
   "org_type": "state_commission",
-  "target": "LS Power Grid New York's proposed large load upgrade cost recovery revisions (ER27-518)",
-  "overall_summary": "The New York PSC protests LS Power's filing as unjust and unreasonable because large loads would pay only for triggered upgrades and not for existing facilities. It asks FERC to reject it and recommends a technical conference.",
+  "target": "LS Power Grid New York's large-load cost recovery agreement filing (ER27-518)",
+  "overall_summary": "The New York PSC intervenes and protests LS Power's proposed cost recovery agreement. It asks FERC to reject the filing as not shown to be just and reasonable, because large loads would not bear the cost of existing facilities, and recommends a technical conference.",
   "quotes": [
     {
       "id": 1,
-      "text": "the mechanism proposed for recovering the costs of upgrades necessary to interconnect and serve a large load customer could fail to adequately recover the costs of existing transmission assets by limiting recovery from large loads to only the costs associated with such upgrades.",
-      "concern": "Large loads would pay for upgrades but not existing assets.",
+      "text": "the NYSPSC requests that the Commission reject the Tariff Filing as unjust and unreasonable",
+      "concern": "Asks FERC to reject the filing.",
       "bins": [
         "pr:cost",
         "rg:nyiso"
@@ -17,18 +17,17 @@
     },
     {
       "id": 2,
-      "text": "the CRA could result in uneconomic upgrades at no additional cost to large loads and encourage rate shopping for the more favorable terms of LS Power’s CRA in comparison to that of other Transmission Owners.",
-      "concern": "The agreement could invite uneconomic upgrades and rate shopping.",
+      "text": "the Tariff Filing provides a cost recovery calculation that fails to allocate the costs of existing facilities, as well as the large load-driven upgrade costs, to the large loads.",
+      "concern": "Large loads would not pay for existing facilities they use.",
       "bins": [
-        "pr:cost",
-        "topic:rate-shopping-between-owners"
+        "pr:cost"
       ],
       "page": 4
     },
     {
       "id": 3,
-      "text": "LS Power’s proposed arrangement would provide opportunities for preferential treatment to large loads through free ridership for use of the existing system",
-      "concern": "Large loads could use the existing system free.",
+      "text": "LS Power's proposed arrangement would provide opportunities for preferential treatment to large loads through free ridership for use of the existing system",
+      "concern": "The design invites free ridership and rate shopping.",
       "bins": [
         "pr:cost"
       ],
@@ -36,30 +35,10 @@
     },
     {
       "id": 4,
-      "text": "It is unclear why upgrades driven by large loads would result in unallocated costs, thereby impacting existing customers",
-      "concern": "Unallocated upgrade costs could fall on existing customers.",
-      "bins": [
-        "pr:cost",
-        "topic:unallocated-upgrade-costs"
-      ],
-      "page": 5
-    },
-    {
-      "id": 5,
-      "text": "the NYSPSC respectfully requests that the Commission reject the Tariff Filing because the proposed rates have not been demonstrated to be just and reasonable.",
-      "concern": "The PSC asks FERC to reject the filing.",
+      "text": "The NYSPSC recommends that a technical conference be convened",
+      "concern": "Recommends a technical conference to cure the deficiencies.",
       "bins": [
         "th:procedure"
-      ],
-      "page": 5
-    },
-    {
-      "id": 6,
-      "text": "The NYSPSC recommends that a technical conference be convened to discuss the ambiguities",
-      "concern": "A technical conference should address the gaps.",
-      "bins": [
-        "th:procedure",
-        "topic:technical-conference"
       ],
       "page": 5
     }
@@ -67,58 +46,29 @@
   "bins": [
     {
       "key": "pr:cost",
-      "name": "Large loads must pay for existing system",
+      "name": "Existing facility costs left unallocated",
       "stance": "oppose",
-      "description": "The PSC says recovering only triggered upgrade costs would let large loads ride free on existing facilities.",
+      "description": "Argues the proposal limits recovery to upgrade costs and leaves out costs of existing facilities, inviting free ridership and cost shifting.",
       "quote_ids": [
         1,
         2,
-        3,
-        4
-      ]
-    },
-    {
-      "key": "topic:rate-shopping-between-owners",
-      "name": "Terms could invite rate shopping",
-      "stance": "oppose",
-      "description": "The PSC says more favorable terms than other owners offer could draw customers to LS Power.",
-      "quote_ids": [
-        2
-      ]
-    },
-    {
-      "key": "topic:unallocated-upgrade-costs",
-      "name": "Unallocated upgrade costs are unexplained",
-      "stance": "oppose",
-      "description": "The PSC questions why any load-driven upgrade cost would be left for other customers.",
-      "quote_ids": [
-        4
-      ]
-    },
-    {
-      "key": "topic:technical-conference",
-      "name": "Hold a technical conference",
-      "stance": "support",
-      "description": "The PSC recommends a conference on ambiguities, deficiencies and alternatives.",
-      "quote_ids": [
-        6
+        3
       ]
     },
     {
       "key": "th:procedure",
-      "name": "Reject the filing",
-      "stance": "oppose",
-      "description": "The PSC asks FERC to reject the rates as not shown to be just and reasonable.",
+      "name": "Convene a technical conference",
+      "stance": "neutral",
+      "description": "Recommends a technical conference on ambiguities, possible fixes and alternative tariff language.",
       "quote_ids": [
-        5,
-        6
+        4
       ]
     },
     {
       "key": "rg:nyiso",
-      "name": "Protect New York customers from shifting",
+      "name": "Reject LS Power's New York filing",
       "stance": "oppose",
-      "description": "The PSC protests LS Power's approach to New York large load cost recovery.",
+      "description": "Asks FERC to reject the filing as not shown to be just and reasonable.",
       "quote_ids": [
         1
       ]
@@ -126,7 +76,7 @@
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },

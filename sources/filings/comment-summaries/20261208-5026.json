@@ -1,108 +1,98 @@
 {
   "accession": "20261208-5026",
-  "filer": "Seyed Mahmoud Sajjadi Mohammadabadi",
+  "filer": "Individual No Affiliation",
   "org_type": "individual",
-  "target": "NERC's proposed computational load reliability standards",
-  "overall_summary": "An engineer and researcher filing individually supports Commission action on NERC's proposed standards CLO-001-1 to CLO-003-1. He asks for implementation guidance or later NERC work on documenting model evidence, proving declared load flexibility, and recording the source of disturbance measurements.",
+  "target": "NERC's proposed computational load reliability standards CLO-001-1, CLO-002-1 and CLO-003-1 (RD27-3)",
+  "overall_summary": "An individual researcher supports advancing dedicated computational load standards and asks FERC to adopt three supplements in implementation guidance or in NERC's March 1, 2027 work plan. They are documentation tiers for load models, evidence levels for declared flexibility, and measurement provenance for disturbance data.",
   "quotes": [
     {
       "id": 1,
       "text": "I support Commission action to advance dedicated computational load standards.",
-      "concern": "Supports standards for computational loads.",
+      "concern": "Supports the proposed standards.",
       "bins": [
-        "topic:computational-load-standards"
+        "th:retail"
       ],
       "page": 1
     },
     {
       "id": 2,
-      "text": "Without documented assumptions for those mechanisms, planning models can miss staged load transfers or synchronized active power recovery after a fault.",
-      "concern": "Undocumented equipment settings can leave models missing load behavior.",
+      "text": "implementation guidance should establish explicit documentation tiers for the evidence supporting computational load models.",
+      "concern": "Model submissions should separate estimates from measurements.",
       "bins": [
-        "topic:load-model-validation"
+        "pr:study"
       ],
       "page": 2
     },
     {
       "id": 3,
-      "text": "Model submissions should distinguish engineering estimates, controlled commissioning measurements, and observed operating performance under representative load profiles.",
-      "concern": "Model data should say what kind of evidence supports it.",
+      "text": "Computational load operators may declare operational flexibility through workload curtailment, GPU power capping, energy storage dispatch, or on-site generation.",
+      "concern": "Declared flexibility needs field evidence before operators rely on it.",
       "bins": [
-        "topic:load-model-validation"
-      ],
-      "page": 2
-    },
-    {
-      "id": 4,
-      "text": "System operators can rely on those declarations in planning and operations only when documented evidence shows that the facility can deliver the stated response magnitude, latency, and duration under stressed grid conditions.",
-      "concern": "Declared flexibility needs proof before reliance.",
-      "bins": [
-        "topic:flexibility-verification",
         "pr:flex"
       ],
       "page": 2
     },
     {
-      "id": 5,
-      "text": "Implementation guidance for CLO-002-1 and CLO-003-1 should clarify how electrical measurements taken at the facility boundary can support compliance without requiring unnecessary access to tenant workloads.",
-      "concern": "Multitenant sites need boundary measurement guidance.",
+      "id": 4,
+      "text": "I recommend supplementing those provisions with consistent measurement provenance documentation, including sensor identification, measurement quality indicators, processing history, and applicable data limitations",
+      "concern": "Disturbance data should carry provenance records.",
       "bins": [
-        "topic:disturbance-monitoring"
+        "topic:measurement-provenance"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "I respectfully request that the Commission consider incorporating model documentation tiers, supplementary Signal-Lever-Proof flexibility reporting, and disturbance measurement provenance into implementation guidance",
+      "concern": "Asks FERC to adopt the three supplements.",
+      "bins": [
+        "topic:measurement-provenance"
       ],
       "page": 3
     }
   ],
   "bins": [
     {
-      "key": "topic:computational-load-standards",
-      "name": "Act on dedicated computational load standards",
+      "key": "th:retail",
+      "name": "Advance dedicated computational load standards",
       "stance": "support",
-      "description": "The commenter supports Commission action and offers implementation guidance ideas.",
+      "description": "Supports Commission action on NERC's dedicated standards for computational loads.",
       "quote_ids": [
         1
       ]
     },
     {
-      "key": "topic:load-model-validation",
-      "name": "Document evidence behind load models",
+      "key": "pr:study",
+      "name": "Tier the evidence behind load models",
       "stance": "mixed",
-      "description": "Models should separate engineering estimates, commissioning tests and observed performance so planners can judge confidence.",
+      "description": "Asks for documentation tiers separating engineering estimates, commissioning measurements and observed performance in model submissions.",
       "quote_ids": [
-        2,
-        3
-      ]
-    },
-    {
-      "key": "topic:flexibility-verification",
-      "name": "Require proof of declared load flexibility",
-      "stance": "mixed",
-      "description": "Operators should rely on declared flexibility only when evidence shows the facility can deliver it, with a three-level classification.",
-      "quote_ids": [
-        4
+        2
       ]
     },
     {
       "key": "pr:flex",
-      "name": "Grade flexibility claims by field evidence",
+      "name": "Verify declared flexibility in the field",
       "stance": "mixed",
-      "description": "Simulated flexibility should not be treated as equal to capability verified in the field.",
+      "description": "Asks for evidence levels so simulated flexibility is not treated as capability verified in the field.",
       "quote_ids": [
-        4
+        3
       ]
     },
     {
-      "key": "topic:disturbance-monitoring",
-      "name": "Clarify measurements at multitenant sites",
+      "key": "topic:measurement-provenance",
+      "name": "Document measurement provenance",
       "stance": "mixed",
-      "description": "Guidance should explain how facility boundary measurements support compliance without access to tenant workloads.",
+      "description": "Asks for provenance records on disturbance data and for the Commission or NERC to take up the three supplements.",
       "quote_ids": [
+        4,
         5
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -113,9 +103,12 @@
   "source_text": "sources/filings/text/20261208-5026_001.txt",
   "lenses": {
     "pr": [
-      "flex"
+      "flex",
+      "study"
     ],
-    "th": [],
+    "th": [
+      "retail"
+    ],
     "rg": []
   }
 }

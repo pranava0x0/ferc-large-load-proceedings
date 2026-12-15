@@ -1,156 +1,126 @@
 {
   "accession": "20261208-5261",
-  "filer": "Monitoring Analytics, LLC (Independent Market Monitor for PJM)",
+  "filer": "Monitoring Analytics, LLC",
   "org_type": "market_monitor",
-  "target": "PJM's ride-through and operational requirements filing (ER27-522)",
-  "overall_summary": "The Market Monitor generally supports PJM's ride-through and reporting proposals and asks that the manual requirements also cover reactive power and voltage stability, set clear criteria for the 25 MW threshold, keep the transmission customer responsible for compliance and require detailed annual reporting.",
+  "target": "PJM's ride-through and annual reporting proposal (ER27-522)",
+  "overall_summary": "The Independent Market Monitor for PJM generally supports the proposal and asks that it be built out. It wants the Manuals to cover reactive power and voltage stability, clear threshold and customer-responsibility rules, and annual reports that name loads and distinguish requested, approved and actual service.",
   "quotes": [
     {
       "id": 1,
       "text": "The Market Monitor generally supports PJM's November 16, 2026, proposal to establish voltage and frequency ride through requirements for Large Computational Loads",
-      "concern": "Supports ride-through requirements.",
+      "concern": "Supports the ride-through proposal.",
       "bins": [
-        "rg:pjm",
-        "topic:ride-through"
+        "pr:flex",
+        "rg:pjm"
       ],
       "page": 2
     },
     {
       "id": 2,
-      "text": "the Manual requirements should expressly address the potential effects of computational load on transmission system reactive power requirements and voltage stability.",
-      "concern": "Manuals should cover reactive power and voltage.",
+      "text": "PJM should therefore evaluate the reactive power characteristics of Large Computational Loads, including their power factor, dynamic reactive power requirements, voltage control behavior, and response during system disturbances",
+      "concern": "Manuals should address reactive power and voltage.",
       "bins": [
-        "topic:reactive-power-and-voltage"
+        "th:adequacy"
       ],
-      "page": 2
+      "page": 3
     },
     {
       "id": 3,
       "text": "The requirements could include the obligation to ensure that data center backup generation is a black start resource for PJM.",
-      "concern": "Backup generation could serve black start.",
+      "concern": "Backup generation could serve as black start.",
       "bins": [
-        "topic:data-center-black-start"
+        "th:adequacy"
       ],
       "page": 3
     },
     {
       "id": 4,
-      "text": "PJM should also provide for periodic reassessment where changes in facility equipment or operating characteristics may cause a facility to meet the Large Computational Load definition.",
-      "concern": "Reassess facilities against the 25 MW definition.",
+      "text": "The Market Monitor recommends, however, that PJM establish clear and objective Manual criteria for measuring the 25 MW threshold",
+      "concern": "The 25 MW threshold needs objective criteria.",
       "bins": [
-        "th:registry",
-        "topic:25-mw-threshold"
+        "pr:study"
       ],
       "page": 4
     },
     {
       "id": 5,
-      "text": "continue to consider whether it is appropriate to further reduce the size threshold for these requirements.",
-      "concern": "The threshold might need to be lower.",
+      "text": "The requirements must not become ineffective because the transmission customer, load owner, facility operator, and other contractual parties are different entities.",
+      "concern": "Compliance duty must not depend on who owns the facility.",
       "bins": [
-        "topic:25-mw-threshold"
+        "th:retail"
       ],
       "page": 4
     },
     {
       "id": 6,
-      "text": "The identity of the facility owner, operator, or other contractual counterparty should not create uncertainty regarding responsibility for compliance",
-      "concern": "The customer's compliance duty must be clear.",
-      "bins": [
-        "topic:customer-compliance-responsibility"
-      ],
-      "page": 4
-    },
-    {
-      "id": 7,
       "text": "Reporting that provides only aggregated service totals will not permit the Commission and stakeholders to evaluate how the new transmission service arrangements are being used",
-      "concern": "Annual reporting needs load-level detail.",
+      "concern": "Annual reports need load-level detail.",
       "bins": [
-        "th:registry",
-        "topic:annual-service-reporting"
+        "th:registry"
       ],
       "page": 5
     }
   ],
   "bins": [
     {
-      "key": "rg:pjm",
-      "name": "Support PJM filing with additions",
+      "key": "pr:flex",
+      "name": "Ride-through is a positive step",
       "stance": "support",
-      "description": "The Market Monitor calls PJM's proposal a positive step and supports the tariff revisions.",
+      "description": "Supports PJM's voltage and frequency ride-through requirements and asks that Manual development be comprehensive and integrated.",
       "quote_ids": [
         1
       ]
     },
     {
-      "key": "topic:ride-through",
-      "name": "Enforceable ride-through is necessary",
-      "stance": "support",
-      "description": "The Market Monitor supports voltage and frequency ride-through requirements.",
-      "quote_ids": [
-        1
-      ]
-    },
-    {
-      "key": "topic:reactive-power-and-voltage",
-      "name": "Add reactive power and voltage requirements",
+      "key": "th:adequacy",
+      "name": "Add reactive power and black start",
       "stance": "mixed",
-      "description": "The Market Monitor says ride-through alone does not secure enough reactive power and voltage control.",
+      "description": "Asks PJM to evaluate reactive power and voltage characteristics of large loads and consider backup generation as a black start resource.",
       "quote_ids": [
-        2
-      ]
-    },
-    {
-      "key": "topic:data-center-black-start",
-      "name": "Consider data center backup as black start",
-      "stance": "neutral",
-      "description": "The Market Monitor raises an obligation to make backup generation a black start resource.",
-      "quote_ids": [
+        2,
         3
       ]
     },
     {
-      "key": "th:registry",
-      "name": "Keep load identification and reporting current",
+      "key": "pr:study",
+      "name": "Define the 25 MW threshold",
       "stance": "mixed",
-      "description": "The Market Monitor asks for reassessment of facilities and reporting that identifies computational loads.",
+      "description": "Supports using electrical characteristics rather than end use and asks for objective measurement criteria.",
       "quote_ids": [
-        4,
-        7
+        4
       ]
     },
     {
-      "key": "topic:25-mw-threshold",
-      "name": "Clarify the 25 MW threshold",
+      "key": "th:retail",
+      "name": "Customer responsibility for compliance",
       "stance": "mixed",
-      "description": "The Market Monitor asks for objective criteria, a stated basis and continued thought about lowering it.",
+      "description": "Asks that the Eligible Customer's responsibility be clear even where it does not own or operate the facility.",
       "quote_ids": [
-        4,
         5
       ]
     },
     {
-      "key": "topic:customer-compliance-responsibility",
-      "name": "Keep the transmission customer accountable",
+      "key": "th:registry",
+      "name": "Name loads in annual reports",
       "stance": "mixed",
-      "description": "The Market Monitor asks that different owners and operators not let a load avoid requirements.",
+      "description": "Supports the annual reporting requirement and asks for names, locations, bus identification and requested, approved and actual service.",
       "quote_ids": [
         6
       ]
     },
     {
-      "key": "topic:annual-service-reporting",
-      "name": "Report load-level service use",
-      "stance": "mixed",
-      "description": "The Market Monitor supports annual reporting and asks for names, locations and requested versus actual service.",
+      "key": "rg:pjm",
+      "name": "PJM's ride-through filing",
+      "stance": "support",
+      "description": "Generally supports the filing and asks for more.",
       "quote_ids": [
-        7
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -160,9 +130,14 @@
   "filed": "2026-12-08",
   "source_text": "sources/filings/text/20261208-5261_001.txt",
   "lenses": {
-    "pr": [],
+    "pr": [
+      "flex",
+      "study"
+    ],
     "th": [
-      "registry"
+      "adequacy",
+      "registry",
+      "retail"
     ],
     "rg": [
       "pjm"

@@ -1,16 +1,15 @@
 {
   "accession": "20261204-5228",
   "filer": "Plus Power",
-  "org_type": "clean_energy",
-  "target": "ISO New England's response to the show cause order and proposed large load tariff changes",
-  "overall_summary": "Plus Power, a battery storage developer, supports ISO-NE studying large loads with their supporting generation. It asks for paired study of battery charging and discharging, a duration limited service, transparent storage accreditation, transmission owner deadlines, a software readiness filing and keeping EL26-72 open.",
+  "org_type": "generator_ipp",
+  "target": "ISO-NE's large-load filing and response to the show cause order (ER27-484, EL26-72)",
+  "overall_summary": "Plus Power supports ISO-NE's proposal to study large loads with their supporting generation and asks FERC to preserve it. It asks for three targeted changes for battery storage and objects to ending the section 206 proceeding in full.",
   "quotes": [
     {
       "id": 1,
-      "text": "Plus Power supports ISO New England’s (ISO-NE) proposal to study large loads and their supporting generation together and to let eligible generation meet a load’s redispatch instruction.",
-      "concern": "Supports joint study and generator redispatch.",
+      "text": "Plus Power supports ISO New England's (ISO-NE) proposal to study large loads and their supporting generation together and to let eligible generation meet a load's redispatch instruction.",
+      "concern": "Supports joint study of load and generation.",
       "bins": [
-        "pr:colo",
         "pr:study",
         "rg:isone"
       ],
@@ -18,8 +17,8 @@
     },
     {
       "id": 2,
-      "text": "The Commission should preserve those provisions but decline the ISO’s and the Participating Transmission Owners’ request to terminate the section 206 proceeding in full.",
-      "concern": "Do not terminate the whole proceeding.",
+      "text": "The Commission should preserve those provisions but decline the ISO's and the Participating Transmission Owners' request to terminate the section 206 proceeding in full.",
+      "concern": "Keep the 206 proceeding open.",
       "bins": [
         "th:procedure"
       ],
@@ -27,202 +26,73 @@
     },
     {
       "id": 3,
-      "text": "should not need a utility to sponsor its generator application.",
-      "concern": "Large load developers may apply directly.",
+      "text": "study charging and discharging on the same timeline, offer a duration limited transmission service, and make storage accreditation transparent before large load customers commit to firm service.",
+      "concern": "Three changes would help storage work for large loads.",
       "bins": [
-        "topic:direct-application"
+        "pr:flex"
       ],
-      "page": 2
+      "page": 1
     },
     {
       "id": 4,
-      "text": "the Commission should require ISO-NE to evaluate charging and discharging together",
-      "concern": "Study both battery modes at once.",
+      "text": "Separating timely, complete paired applications into sequential studies solely because a battery charges would penalize storage without identifying the reliability problem a joint study would miss.",
+      "concern": "Study charging and discharging together.",
       "bins": [
-        "pr:study",
-        "topic:paired-storage-study"
+        "pr:colo"
       ],
       "page": 2
-    },
-    {
-      "id": 5,
-      "text": "The proposed redispatch price tells a customer when price-based redispatch may begin, not how long an event may last or how soon the next one may start.",
-      "concern": "Redispatch events have no duration or frequency limit.",
-      "bins": [
-        "pr:flex",
-        "topic:duration-limited-service"
-      ],
-      "page": 2
-    },
-    {
-      "id": 6,
-      "text": "The Commission should require ISO-NE to develop an optional service with a stated notice period, maximum duration per economic redispatch event, and event-frequency or recovery limits.",
-      "concern": "Offer a duration defined service option.",
-      "bins": [
-        "pr:flex",
-        "topic:duration-limited-service"
-      ],
-      "page": 2
-    },
-    {
-      "id": 7,
-      "text": "Demonstrated capability by the generator, regardless of technology or fuel should be the standard",
-      "concern": "Accredit on demonstrated capability.",
-      "bins": [
-        "th:adequacy",
-        "topic:storage-accreditation"
-      ],
-      "page": 3
-    },
-    {
-      "id": 8,
-      "text": "The Commission should require ISO-NE to file a readiness assessment that distinguishes updates to existing software from functions that require replacement.",
-      "concern": "Require a software readiness assessment.",
-      "bins": [
-        "topic:software-readiness"
-      ],
-      "page": 3
-    },
-    {
-      "id": 9,
-      "text": "The first step in the process is the only one without a timeline.",
-      "concern": "Transmission owners have no report deadline.",
-      "bins": [
-        "pr:study",
-        "topic:owner-study-deadline"
-      ],
-      "page": 4
-    },
-    {
-      "id": 10,
-      "text": "owner should deliver the report within 45 days of receiving a complete request.",
-      "concern": "Set a 45 day report deadline.",
-      "bins": [
-        "pr:study",
-        "topic:owner-study-deadline"
-      ],
-      "page": 4
     }
   ],
   "bins": [
     {
-      "key": "rg:isone",
-      "name": "Preserve core ISO-NE study design",
+      "key": "pr:study",
+      "name": "Support joint load and generation study",
       "stance": "support",
-      "description": "Plus Power supports the joint study and redispatch provisions and asks for changes.",
+      "description": "Supports studying large loads and supporting generation together and letting generation meet a redispatch instruction.",
       "quote_ids": [
         1
       ]
     },
     {
       "key": "pr:colo",
-      "name": "Let paired generation meet redispatch",
-      "stance": "support",
-      "description": "Plus Power supports letting eligible generation meet a load's redispatch instruction.",
-      "quote_ids": [
-        1
-      ]
-    },
-    {
-      "key": "pr:study",
-      "name": "Faster, paired, time limited studies",
+      "name": "Study battery charging with discharging",
       "stance": "mixed",
-      "description": "Plus Power asks for concurrent battery study and transmission owner deadlines.",
-      "quote_ids": [
-        1,
-        4,
-        9,
-        10
-      ]
-    },
-    {
-      "key": "topic:direct-application",
-      "name": "Keep direct developer applications",
-      "stance": "support",
-      "description": "Plus Power says an independent developer should not need utility sponsorship.",
-      "quote_ids": [
-        3
-      ]
-    },
-    {
-      "key": "topic:paired-storage-study",
-      "name": "Study charging and discharging together",
-      "stance": "mixed",
-      "description": "Plus Power says sequential study would penalize storage.",
+      "description": "Asks FERC to require both operating modes in the same 90-day study so storage is not pushed into a later cluster.",
       "quote_ids": [
         4
       ]
     },
     {
       "key": "pr:flex",
-      "name": "Offer duration limited service",
+      "name": "Offer duration-limited service",
       "stance": "mixed",
-      "description": "Plus Power asks for notice, duration and frequency limits.",
+      "description": "Asks for a duration-limited transmission service and transparent storage accreditation before customers commit to firm service.",
       "quote_ids": [
-        5,
-        6
-      ]
-    },
-    {
-      "key": "topic:duration-limited-service",
-      "name": "Define redispatch event limits",
-      "stance": "mixed",
-      "description": "Plus Power says the price trigger does not bound event length or frequency.",
-      "quote_ids": [
-        5,
-        6
-      ]
-    },
-    {
-      "key": "th:adequacy",
-      "name": "Accredit demonstrated storage capability",
-      "stance": "mixed",
-      "description": "Plus Power asks ISO-NE to disclose how it credits battery megawatts.",
-      "quote_ids": [
-        7
-      ]
-    },
-    {
-      "key": "topic:storage-accreditation",
-      "name": "Disclose storage accreditation early",
-      "stance": "mixed",
-      "description": "Plus Power wants the method shown before customers commit to firm service.",
-      "quote_ids": [
-        7
-      ]
-    },
-    {
-      "key": "topic:software-readiness",
-      "name": "Assess software before launch dates",
-      "stance": "support",
-      "description": "Plus Power asks for a filing on what must be built and tested.",
-      "quote_ids": [
-        8
-      ]
-    },
-    {
-      "key": "topic:owner-study-deadline",
-      "name": "Deadline for owner facilities study",
-      "stance": "mixed",
-      "description": "Plus Power asks for acknowledgment in three business days and a report in 45 days.",
-      "quote_ids": [
-        9,
-        10
+        3
       ]
     },
     {
       "key": "th:procedure",
-      "name": "Keep EL26-72 open",
+      "name": "Do not terminate the 206 proceeding",
       "stance": "oppose",
-      "description": "Plus Power opposes ending the section 206 proceeding in full.",
+      "description": "Asks FERC to decline the request to end the show cause proceeding in full.",
       "quote_ids": [
         2
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "ISO-NE's large-load proposal",
+      "stance": "mixed",
+      "description": "Supports key provisions with targeted modifications.",
+      "quote_ids": [
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -238,7 +108,6 @@
       "study"
     ],
     "th": [
-      "adequacy",
       "procedure"
     ],
     "rg": [

@@ -2,223 +2,89 @@
   "accession": "20261204-5240",
   "filer": "American Petroleum Institute",
   "org_type": "oil_gas",
-  "target": "ISO New England's large load tariff filing",
-  "overall_summary": "API supports parts of ISO New England's proposal but asks FERC to narrow the large load definition to computational loads, permanently exempt existing demand and give more credit to behind-the-meter generation. It also asks that future bring-your-own-capacity rules be fuel neutral and that gas pipeline constraints be addressed.",
+  "target": "ISO-NE's large-load integration filing (ER27-484)",
+  "overall_summary": "API supports ISO-NE's evaluation of advanced transmission technologies and a faster pathway for generation serving co-located loads. It asks FERC to keep the Large Load definition focused on emerging computational loads and to make the bring-your-own-new-capacity framework fuel-neutral and not capture existing industrial customers.",
   "quotes": [
     {
       "id": 1,
-      "text": "Policies designed to address one category of load should not automatically apply to another.",
-      "concern": "Rules for computational loads should not sweep in traditional industry.",
+      "text": "API supports several important elements of ISO-NE's Filing.",
+      "concern": "Supports parts of the filing.",
       "bins": [
-        "topic:load-definition"
+        "rg:isone",
+        "pr:colo"
       ],
       "page": 2
     },
     {
       "id": 2,
-      "text": "API therefore respectfully requests that the Commission direct ISO-NE to better tailor the Large Load definition to the planning and operational characteristics that gave rise to this proceeding, rather than relying primarily on load size or end use.",
-      "concern": "Tailor the definition to the loads that caused the problem.",
+      "text": "Policies designed to address one category of load should not automatically apply to another.",
+      "concern": "Computational load rules should not sweep in existing industry.",
       "bins": [
-        "topic:load-definition",
-        "rg:isone"
+        "topic:large-load-definition"
       ],
-      "page": 4
+      "page": 2
     },
     {
       "id": 3,
-      "text": "At a minimum, the framework should expressly exclude oil and natural gas infrastructure",
-      "concern": "Exclude oil and gas infrastructure.",
+      "text": "the definition of Large Load is appropriately focused on the emerging computational loads that prompted the Commission's inquiry",
+      "concern": "Keep the Large Load definition narrow.",
       "bins": [
-        "topic:load-definition"
+        "topic:large-load-definition"
       ],
-      "page": 5
+      "page": 2
     },
     {
       "id": 4,
-      "text": "API therefore encourages the Commission to require ISO-NE to evaluate behind-the-meter generation based on its actual configuration and demonstrated system impacts.",
-      "concern": "Credit behind-the-meter generation for its demonstrated effects.",
-      "bins": [
-        "pr:colo",
-        "topic:behind-the-meter-generation"
-      ],
-      "page": 6
-    },
-    {
-      "id": 5,
-      "text": "Previously served demand should remain permanently exempt from the Large Load framework.",
-      "concern": "Existing served demand should stay exempt for good.",
-      "bins": [
-        "topic:existing-demand-exemption"
-      ],
-      "page": 6
-    },
-    {
-      "id": 6,
-      "text": "the consequence should not be to convert a longstanding industrial facility into a new Large Load for purposes of its previously served demand.",
-      "concern": "Upgrades should not turn an existing plant into a new large load.",
-      "bins": [
-        "topic:existing-demand-exemption"
-      ],
-      "page": 8
-    },
-    {
-      "id": 7,
-      "text": "API encourages the Commission to ensure that the framework provides clear and predictable requirements and appropriately accounts for the broader implications of redispatch pricing on infrastructure investment decisions.",
-      "concern": "The redispatch price needs justification in light of investment effects.",
-      "bins": [
-        "pr:flex"
-      ],
-      "page": 8
-    },
-    {
-      "id": 8,
-      "text": "This is a constructive feature of the proposal.",
-      "concern": "Studying advanced transmission technologies is a good feature.",
-      "bins": [
-        "pr:study",
-        "topic:advanced-transmission-technologies"
-      ],
-      "page": 10
-    },
-    {
-      "id": 9,
-      "text": "The region therefore needs to focus not only on accommodating new electric demand, but also on expanding the energy infrastructure necessary to reliably serve that demand.",
-      "concern": "New England needs more gas and power infrastructure.",
-      "bins": [
-        "th:adequacy",
-        "topic:gas-pipeline-constraints"
-      ],
-      "page": 11
-    },
-    {
-      "id": 10,
-      "text": "Any future framework should remain fuel-neutral and recognize the reliability value of new dispatchable natural gas generation.",
-      "concern": "Capacity rules should be fuel neutral and value gas.",
+      "text": "framework remains fuel-neutral and does not inadvertently capture existing industrial customers",
+      "concern": "The capacity framework should be fuel-neutral and exclude existing industry.",
       "bins": [
         "th:adequacy"
       ],
-      "page": 12
-    },
-    {
-      "id": 11,
-      "text": "API supports ISO-NE's proposal to create an expedited pathway for generation associated with a Co-Located Large Load or Electrically Proximate Large Load.",
-      "concern": "Support faster interconnection for co-located and nearby generation.",
-      "bins": [
-        "pr:proximate",
-        "pr:colo"
-      ],
-      "page": 13
+      "page": 3
     }
   ],
   "bins": [
     {
-      "key": "topic:load-definition",
-      "name": "Narrow the large load definition",
-      "stance": "oppose",
-      "description": "API says the 50 MW definition is too broad and should exclude oil and gas infrastructure.",
+      "key": "pr:colo",
+      "name": "Support faster co-located generation pathway",
+      "stance": "support",
+      "description": "Supports ISO-NE's evaluation of advanced transmission technologies and a more efficient pathway for generation serving co-located and electrically proximate loads.",
       "quote_ids": [
-        1,
+        1
+      ]
+    },
+    {
+      "key": "topic:large-load-definition",
+      "name": "Keep the Large Load definition narrow",
+      "stance": "mixed",
+      "description": "Asks FERC to focus the definition on emerging computational loads and protect existing industrial facilities from retroactive treatment.",
+      "quote_ids": [
         2,
         3
       ]
     },
     {
-      "key": "topic:existing-demand-exemption",
-      "name": "Exempt existing demand permanently",
-      "stance": "oppose",
-      "description": "API opposes moving existing demand into the framework after later growth or upgrades.",
-      "quote_ids": [
-        5,
-        6
-      ]
-    },
-    {
-      "key": "pr:colo",
-      "name": "Credit on-site and co-located generation",
+      "key": "th:adequacy",
+      "name": "Keep capacity rules fuel-neutral",
       "stance": "mixed",
-      "description": "API supports the expedited co-location path and asks that behind-the-meter generation be judged on actual system effects.",
-      "quote_ids": [
-        4,
-        11
-      ]
-    },
-    {
-      "key": "topic:behind-the-meter-generation",
-      "name": "Recognize behind-the-meter benefits",
-      "stance": "oppose",
-      "description": "API objects to treating gross demand as the sole measure of a large load's effect.",
+      "description": "Asks that the forthcoming bring-your-own-new-capacity framework be fuel-neutral and not capture existing industrial customers.",
       "quote_ids": [
         4
       ]
     },
     {
-      "key": "pr:flex",
-      "name": "Justify the redispatch price",
-      "stance": "mixed",
-      "description": "API accepts that ISO-NE needs redispatch tools and asks that the price be justified and calibrated.",
-      "quote_ids": [
-        7
-      ]
-    },
-    {
-      "key": "pr:study",
-      "name": "Keep advanced technology evaluation",
-      "stance": "support",
-      "description": "API supports evaluating advanced transmission technologies, with pipeline impacts considered.",
-      "quote_ids": [
-        8
-      ]
-    },
-    {
-      "key": "topic:advanced-transmission-technologies",
-      "name": "Compare technologies on real performance",
-      "stance": "support",
-      "description": "API asks that advanced and conventional solutions be compared on performance, cost and deployment limits.",
-      "quote_ids": [
-        8
-      ]
-    },
-    {
-      "key": "th:adequacy",
-      "name": "Fuel-neutral capacity and more gas",
-      "stance": "mixed",
-      "description": "API asks that future capacity rules be fuel neutral and says gas constraints remain essential to reliability.",
-      "quote_ids": [
-        9,
-        10
-      ]
-    },
-    {
-      "key": "topic:gas-pipeline-constraints",
-      "name": "Expand gas pipeline and storage",
-      "stance": "neutral",
-      "description": "API says large load policy has to address New England's gas delivery limits.",
-      "quote_ids": [
-        9
-      ]
-    },
-    {
-      "key": "pr:proximate",
-      "name": "Support expedited proximate generation path",
-      "stance": "support",
-      "description": "API supports the path for generation serving co-located and electrically proximate loads.",
-      "quote_ids": [
-        11
-      ]
-    },
-    {
       "key": "rg:isone",
-      "name": "Tailor ISO-NE's framework",
+      "name": "ISO-NE's large-load filing",
       "stance": "mixed",
-      "description": "API says the ISO-NE proposal can be constructive if modified.",
+      "description": "Supports elements and has concerns about the breadth of the framework.",
       "quote_ids": [
-        2
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -229,10 +95,7 @@
   "source_text": "sources/filings/text/20261204-5240_001.txt",
   "lenses": {
     "pr": [
-      "colo",
-      "flex",
-      "proximate",
-      "study"
+      "colo"
     ],
     "th": [
       "adequacy"

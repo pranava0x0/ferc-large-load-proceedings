@@ -2,13 +2,13 @@
   "accession": "20261207-5291",
   "filer": "Southern California Edison Company",
   "org_type": "transmission_owner",
-  "target": "The LS Power Grid California and DesertLink large load tariff revisions",
-  "overall_summary": "SCE generally supports the two tariff filings, including their study procedures, but says their cost shifting provisions may not cover all network upgrades needed for large loads. It asks FERC to set those provisions for hearing and settlement procedures and to convene a technical conference.",
+  "target": "LS Power Grid California's and DesertLink's large-load tariff revisions (ER27-528, ER27-534)",
+  "overall_summary": "SCE generally supports the study procedures in both filings but says their cost shifting protections look inadequate. It asks FERC to set the cost shifting provisions for hearing and settlement procedures and to convene a technical conference on protections within the CAISO area.",
   "quotes": [
     {
       "id": 1,
-      "text": "SCE generally supports the LS Power and DesertLink tariff revisions, including the study procedures",
-      "concern": "SCE generally supports the filings and their study procedures.",
+      "text": "SCE generally supports the LS Power and DesertLink tariff revisions, including the study procedures for new large load interconnections.",
+      "concern": "Supports the study procedures.",
       "bins": [
         "pr:study",
         "rg:caiso"
@@ -17,61 +17,28 @@
     },
     {
       "id": 2,
-      "text": "the cost shifting provisions in the proposed revised LS Power and DesertLink tariffs do not appear to adequately address the risk of cost shifting associated with network upgrades needed to serve eligible customers seeking interconnection on behalf of large loads.",
-      "concern": "The cost shifting provisions look inadequate.",
+      "text": "the cost shifting provisions in the proposed revised LS Power and DesertLink tariffs do not appear to adequately address the risk of cost shifting associated with network upgrades needed to serve eligible customers",
+      "concern": "The cost shifting protections look inadequate.",
       "bins": [
-        "pr:cost",
-        "rg:caiso"
+        "pr:cost"
       ],
       "page": 2
     },
     {
       "id": 3,
-      "text": "Flexibility in design, however, does not excuse any PTO from providing adequate protection.",
-      "concern": "Design flexibility does not excuse weak protection.",
+      "text": "do not protect against cost shifts due to broader network upgrades necessary to serve the large load.",
+      "concern": "Security covers only upgrades triggered by the large load.",
       "bins": [
-        "pr:cost",
-        "th:credit"
-      ],
-      "page": 3
-    },
-    {
-      "id": 4,
-      "text": "they appear to in practice only to require security for upgrades specifically triggered by the interconnection of a large load, and do not protect against cost shifts due to broader network upgrades necessary to serve the large load.",
-      "concern": "Security covers only triggered upgrades and misses broader ones.",
-      "bins": [
-        "pr:cost",
-        "th:credit"
+        "pr:cost"
       ],
       "page": 4
     },
     {
-      "id": 5,
-      "text": "no such process for CAISO to allocate costs currently exists, nor has the CAISO committed to creating one.",
-      "concern": "No CAISO process yet assigns planning-driven upgrade costs.",
+      "id": 4,
+      "text": "the Commission should set the cost shifting mitigation provisions in the above-captioned LS Power and DesertLink section 205 submissions for hearing and settlement procedures and convene a technical conference",
+      "concern": "Asks for hearing, settlement and a technical conference.",
       "bins": [
-        "pr:cost",
-        "rg:caiso"
-      ],
-      "page": 5
-    },
-    {
-      "id": 6,
-      "text": "SCE also believes there is value in a certain degree of alignment amongst the various PTO proposals within the CAISO balancing authority.",
-      "concern": "Protections across CAISO transmission owners should be somewhat aligned.",
-      "bins": [
-        "topic:pto-alignment",
-        "rg:caiso"
-      ],
-      "page": 5
-    },
-    {
-      "id": 7,
-      "text": "the Commission should set the cost shifting mitigation provisions in the above-captioned LS Power and DesertLink section 205 submissions for hearing and settlement procedures and convene a technical conference on cost shifting protections within the CAISO balancing authority",
-      "concern": "Set cost shifting provisions for hearing and hold a technical conference.",
-      "bins": [
-        "th:procedure",
-        "pr:cost"
+        "th:procedure"
       ],
       "page": 6
     }
@@ -79,70 +46,45 @@
   "bins": [
     {
       "key": "pr:study",
-      "name": "Support the proposed study procedures",
+      "name": "Study procedures are acceptable",
       "stance": "support",
-      "description": "SCE generally supports the LS Power and DesertLink revisions, including the study procedures.",
+      "description": "Generally supports the study procedures for new large load interconnections in both filings.",
       "quote_ids": [
         1
       ]
     },
     {
       "key": "pr:cost",
-      "name": "Cost shift protection is inadequate",
+      "name": "Cost shifting protection falls short",
       "stance": "oppose",
-      "description": "SCE says the proposals may leave broader network upgrade costs on other customers and asks for hearing on the provisions.",
+      "description": "Argues the filings require security only for large-load-driven upgrades and miss broader network upgrades needed to serve the load.",
       "quote_ids": [
         2,
-        3,
-        4,
-        5,
-        7
-      ]
-    },
-    {
-      "key": "th:credit",
-      "name": "Security should cover all upgrades",
-      "stance": "oppose",
-      "description": "SCE says the security requirements appear to reach only upgrades triggered by a large load.",
-      "quote_ids": [
-        3,
-        4
-      ]
-    },
-    {
-      "key": "topic:pto-alignment",
-      "name": "Align protections across transmission owners",
-      "stance": "support",
-      "description": "SCE sees value in some alignment among the CAISO area proposals.",
-      "quote_ids": [
-        6
+        3
       ]
     },
     {
       "key": "th:procedure",
-      "name": "Set hearing and technical conference",
-      "stance": "support",
-      "description": "SCE asks for hearing and settlement procedures and a technical conference on cost shifting.",
+      "name": "Hearing and technical conference",
+      "stance": "neutral",
+      "description": "Asks FERC to set the cost shifting provisions for hearing and settlement procedures and convene a technical conference.",
       "quote_ids": [
-        7
+        4
       ]
     },
     {
       "key": "rg:caiso",
-      "name": "Fix CAISO area cost protections",
+      "name": "Two CAISO owner filings",
       "stance": "mixed",
-      "description": "SCE supports the revisions generally and says the cost shifting protections in the CAISO area need work.",
+      "description": "Supports the studies in the LS Power and DesertLink filings but not their cost shifting terms.",
       "quote_ids": [
-        1,
-        2,
-        5,
-        6
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -157,7 +99,6 @@
       "study"
     ],
     "th": [
-      "credit",
       "procedure"
     ],
     "rg": [

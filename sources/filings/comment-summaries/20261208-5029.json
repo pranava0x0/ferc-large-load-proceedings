@@ -1,204 +1,100 @@
 {
   "accession": "20261208-5029",
   "filer": "Walmart Inc.",
-  "org_type": "other",
-  "target": "MISO's large-load filing (ER27-526)",
-  "overall_summary": "Walmart generally supports MISO's framework and asks FERC to accept it while ensuring costs follow cost causation and system benefits, security matches project risk, the transparency dashboard is useful, grid technologies are weighed and new rules do not disrupt advanced projects.",
+  "org_type": "industrial",
+  "target": "MISO's large-load integration proposal and cost recovery agreements (ER27-526)",
+  "overall_summary": "Walmart generally supports MISO's framework, including the project review process, cost recovery agreements and transparency measures. It asks that costs follow cost causation and system benefits, that financial security be proportionate and not duplicated, and that the review process allow reasonable changes without restarting.",
   "quotes": [
     {
       "id": 1,
       "text": "Walmart generally supports MISO's proposed framework.",
-      "concern": "General support for MISO's filing.",
+      "concern": "Supports MISO's framework.",
       "bins": [
-        "rg:miso"
+        "rg:miso",
+        "pr:study"
       ],
       "page": 1
     },
     {
       "id": 2,
-      "text": "customers should not be unnecessarily required to restart the entire process.",
-      "concern": "Minor project changes should not reset the study.",
+      "text": "Walmart also supports the general principle that customers requesting new transmission service should bear responsibility for costs directly attributable to their requests.",
+      "concern": "Customers should pay costs they directly cause.",
       "bins": [
-        "pr:study"
+        "pr:cost"
       ],
-      "page": 2
+      "page": 1
     },
     {
       "id": 3,
-      "text": "The fact that a particular customer initially triggers the need for a transmission upgrade does not necessarily establish that all associated costs are attributable exclusively to that customer.",
-      "concern": "Triggering an upgrade does not make all its cost the customer's.",
-      "bins": [
-        "pr:cost",
-        "topic:system-benefits"
-      ],
-      "page": 2
-    },
-    {
-      "id": 4,
       "text": "Costs associated with broader regional reliability, transmission capability, or other demonstrable system benefits should be allocated consistent with the applicable regional cost allocation methodology.",
-      "concern": "Broad benefits should be regionally allocated.",
+      "concern": "Broad system benefits should be allocated regionally.",
       "bins": [
-        "topic:system-benefits",
         "pr:cost"
       ],
       "page": 2
     },
     {
-      "id": 5,
+      "id": 4,
       "text": "the financial obligations associated with the LL-CRA and LLITO-CRA should be proportionate to the actual financial exposure and risk associated with a project.",
-      "concern": "Security should match real risk.",
+      "concern": "Security should match project risk.",
       "bins": [
         "th:credit"
       ],
       "page": 3
     },
     {
-      "id": 6,
-      "text": "do not result in duplicative collateral obligations for the same underlying exposure.",
-      "concern": "Avoid double collateral.",
+      "id": 5,
+      "text": "customers should not be unnecessarily required to restart the entire process.",
+      "concern": "Minor changes should not restart the review.",
       "bins": [
-        "th:credit"
-      ],
-      "page": 3
-    },
-    {
-      "id": 7,
-      "text": "confidentiality protections should not unnecessarily limit access to aggregate information needed to evaluate regional load growth and associated transmission investment.",
-      "concern": "Keep aggregate load data available on the dashboard.",
-      "bins": [
-        "th:registry",
-        "topic:transparency-dashboard"
-      ],
-      "page": 4
-    },
-    {
-      "id": 8,
-      "text": "not create an indefinite period of uncertainty regarding their ability to operate or obtain the firm service necessary to support their facilities.",
-      "concern": "Interim service should lead to firm service.",
-      "bins": [
-        "pr:flex"
-      ],
-      "page": 4
-    },
-    {
-      "id": 9,
-      "text": "Walmart encourages MISO and the Transmission Owners to evaluate these alternatives early enough in the study process to meaningfully influence the selection of transmission solutions.",
-      "concern": "Weigh grid-enhancing technologies early.",
-      "bins": [
-        "topic:grid-enhancing-technologies",
         "pr:study"
       ],
-      "page": 5
-    },
-    {
-      "id": 10,
-      "text": "Any new financial, operational, or study requirements should be implemented prospectively and provide reasonable notice and transition periods.",
-      "concern": "New rules should apply going forward with transition.",
-      "bins": [
-        "th:procedure"
-      ],
-      "page": 5
+      "page": 2
     }
   ],
   "bins": [
     {
-      "key": "rg:miso",
-      "name": "Accept MISO's framework with safeguards",
-      "stance": "support",
-      "description": "Walmart generally supports the review process, cost agreements, transparency measures and new service options.",
-      "quote_ids": [
-        1
-      ]
-    },
-    {
       "key": "pr:study",
-      "name": "Predictable and flexible load study",
-      "stance": "mixed",
-      "description": "Walmart wants project changes handled without restarting and alternatives weighed early in study.",
+      "name": "Predictable, flexible project review",
+      "stance": "support",
+      "description": "Supports the dedicated review process and asks that reasonable schedule and ramp changes not force a restart.",
       "quote_ids": [
-        2,
-        9
+        1,
+        5
       ]
     },
     {
       "key": "pr:cost",
-      "name": "Assign costs by cause and benefit",
+      "name": "Costs follow cost causation",
       "stance": "mixed",
-      "description": "Walmart supports directly attributable costs for the customer and regional allocation for broader benefits.",
+      "description": "Supports direct assignment of attributable costs and asks that broader system benefits be allocated regionally, without duplicate recovery.",
       "quote_ids": [
-        3,
-        4
-      ]
-    },
-    {
-      "key": "topic:system-benefits",
-      "name": "Share costs of broadly beneficial upgrades",
-      "stance": "mixed",
-      "description": "Walmart says an upgrade a customer triggers may benefit others and asks for credits or adjustments.",
-      "quote_ids": [
-        3,
-        4
+        2,
+        3
       ]
     },
     {
       "key": "th:credit",
-      "name": "Scale security to project risk",
+      "name": "Proportionate, coordinated security",
       "stance": "mixed",
-      "description": "Walmart asks that security be proportionate and not duplicated across agreements.",
+      "description": "Accepts financial security and asks that it match project risk and avoid duplicate collateral across agreements.",
       "quote_ids": [
-        5,
-        6
+        4
       ]
     },
     {
-      "key": "th:registry",
-      "name": "Publish aggregate large-load information",
+      "key": "rg:miso",
+      "name": "MISO's large-load framework",
       "stance": "support",
-      "description": "Walmart supports the dashboard and asks that confidentiality not limit aggregate data.",
+      "description": "Generally supports the framework and asks for added clarity and protections in implementation.",
       "quote_ids": [
-        7
-      ]
-    },
-    {
-      "key": "topic:transparency-dashboard",
-      "name": "Make the dashboard searchable and current",
-      "stance": "support",
-      "description": "Walmart asks for a searchable, regularly updated dashboard with project status and costs.",
-      "quote_ids": [
-        7
-      ]
-    },
-    {
-      "key": "pr:flex",
-      "name": "Keep interim service clearly bounded",
-      "stance": "support",
-      "description": "Walmart supports voluntary interim and step-up service with defined curtailment conditions and a path to firm service.",
-      "quote_ids": [
-        8
-      ]
-    },
-    {
-      "key": "topic:grid-enhancing-technologies",
-      "name": "Weigh grid technologies before upgrades",
-      "stance": "support",
-      "description": "Walmart wants alternative and grid-enhancing technologies evaluated early and choices explained.",
-      "quote_ids": [
-        9
-      ]
-    },
-    {
-      "key": "th:procedure",
-      "name": "Apply new requirements prospectively",
-      "stance": "neutral",
-      "description": "Walmart asks for transition provisions for projects already advanced.",
-      "quote_ids": [
-        10
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -210,13 +106,10 @@
   "lenses": {
     "pr": [
       "cost",
-      "flex",
       "study"
     ],
     "th": [
-      "credit",
-      "procedure",
-      "registry"
+      "credit"
     ],
     "rg": [
       "miso"
