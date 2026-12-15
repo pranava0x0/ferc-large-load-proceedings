@@ -20,6 +20,34 @@
    ]
   },
   {
+   "id": "latest-news",
+   "q": "What is the latest development, in the filer's own words?",
+   "steps": [
+    [
+     "In the news, on Now",
+     "#acc-news > summary"
+    ]
+   ],
+   "leaf": [
+    "#acc-news .fp-story .fp-q blockquote",
+    "\\w"
+   ]
+  },
+  {
+   "id": "latest-commissioner",
+   "q": "What did a commissioner say most recently?",
+   "steps": [
+    [
+     "In the news, on Now",
+     "#acc-news > summary"
+    ]
+   ],
+   "leaf": [
+    "#acc-news .fp-voice blockquote",
+    "\\w"
+   ]
+  },
+  {
    "id": "pjm-proposal",
    "q": "What did PJM propose on Nov 16?",
    "steps": [

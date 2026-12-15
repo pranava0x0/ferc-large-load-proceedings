@@ -1,0 +1,137 @@
+{
+  "accession": "20261208-5072",
+  "filer": "Individual No Affiliation",
+  "org_type": "individual",
+  "target": "SPP's large-load revisions, RR805 and RR808 (ER27-559)",
+  "overall_summary": "A Red River County, Texas resident supports SPP's public data on large-load upgrades and its grid-enhancing technology study requirement. The comment asks FERC to require location and facility detail, faster updates, public technology results, a public list of on-site generation requests, and a date for conforming existing agreements.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support making the SPP Transmission Expansion Plan searchable and filterable and requiring Host Transmission Owners to report the Network Upgrades and costs for each HILL delivery point.",
+      "concern": "Supports public, searchable upgrade and cost data.",
+      "bins": [
+        "th:registry",
+        "rg:spp"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The \"non-confidential information\" limit should not be used to withhold the location and type of new facilities that landowners need to know about.",
+      "concern": "Confidentiality should not hide where facilities will go.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "I ask that the data be updated as each HILL delivery point study is completed, not only once a year",
+      "concern": "Wants updates as each study finishes.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "I support requiring every HILL Delivery Point Study to evaluate grid-enhancing technologies and advanced conductors before new lines are chosen.",
+      "concern": "Supports studying grid-enhancing technologies first.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "text": "I ask that the requests SPP evaluates under the new Non-Transmission Facility pathways (including NTF-HILLGA) be listed publicly with size and general location",
+      "concern": "Wants on-site generation requests listed publicly.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 1
+    },
+    {
+      "id": 6,
+      "text": "I ask the Commission to set a date by which all existing HILL agreements must include the new operational provisions.",
+      "concern": "Wants a deadline for existing agreements.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Public upgrade data with locations",
+      "stance": "support",
+      "description": "Supports public reporting of upgrades and costs and asks for location, facility type and timely updates.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study grid-enhancing technologies first",
+      "stance": "support",
+      "description": "Supports requiring each delivery point study to evaluate grid-enhancing technologies and advanced conductors and to post the results.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "List on-site generation requests",
+      "stance": "neutral",
+      "description": "Asks that requests under the Non-Transmission Facility pathways be listed publicly with size and general location.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Set a conforming date",
+      "stance": "neutral",
+      "description": "Asks FERC to set a date by which existing agreements must carry the new provisions.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "SPP's large-load revisions",
+      "stance": "support",
+      "description": "Backs the transparency and study provisions, with added requests.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5072",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-559-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5072_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "study"
+    ],
+    "th": [
+      "procedure",
+      "registry"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

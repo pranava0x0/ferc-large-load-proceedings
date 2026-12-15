@@ -173,7 +173,7 @@ test("comment-date board: moves and requests say what their documents say", () =
       assert.ok(txt, `${id}: the notice that moved the date is committed`);
       const t = flat(txt);
       assert.ok(t.includes(longDate(r.moved.to)) || t.includes(slashDate(r.moved.to)), `${id}: the notice names ${r.moved.to}`);
-      assert.ok(t.includes(r.docket), `${id}: the notice names the docket`);
+      for (const d of r.dockets ? r.dockets.map((x) => x.docket) : [r.docket]) assert.ok(t.includes(d), `${id}: the notice names ${d}`);
       moves++;
     }
     for (const a of r.asks || []) {
@@ -188,7 +188,7 @@ test("comment-date board: moves and requests say what their documents say", () =
       } else if (a.outcome === "denied") {
         // FERC's notice refused the request: it is committed, names the docket and says so, and the date stands.
         const n = a.ruling && textOf(a.ruling.doc.split("rec-")[1]);
-        assert.ok(n && /\bmotion[^.]*\bis denied\b/i.test(flat(n)) && flat(n).includes(r.docket), `${id}: the denial notice is committed and denies a motion`);
+        assert.ok(n && /\bmotion[^.]*\bis denied\b/i.test(flat(n)) && (r.dockets ? r.dockets.map((x) => x.docket) : [r.docket]).every((d) => flat(n).includes(d)), `${id}: the denial notice is committed, denies a motion and names every docket`);
         const long = new Date(a.ruling.date + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
         assert.ok(flat(n).includes("(" + long + ")"), `${id}: the notice is dated ${long}, the ruling's date`);
         assert.ok(flat(n).includes(new Date(a.to + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })), `${id}: the notice recites the date asked for`);

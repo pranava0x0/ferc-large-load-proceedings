@@ -213,7 +213,6 @@ a:hover { color: var(--accent-ink); }
 @media (pointer: coarse) { .fb-sum, .filing-brief .fb-links a { min-height: 44px; } .fb-sum { align-items: center; } }
 
 /* In-page jumps on the Overview (buttons, not hash links: the router owns the hash) and the Timeline. */
-.jump-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; }
 .jump-btn {
   appearance: none; font-family: var(--font-sans); font-size: 13px; font-weight: 600; cursor: pointer;
   color: var(--accent-ink); background: var(--surface-2); border: 1px solid var(--rule-strong);
@@ -916,7 +915,6 @@ details.dcom .commish-rows { display: grid; gap: 10px; margin-top: 8px; }
 
 .cm-pm-strip { margin: 10px 0 4px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 6px; }
 .cm-pm-head { display: flex; align-items: center; gap: 10px; margin-bottom: 7px; }
-.cm-pm-kicker { font-size: 10.5px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--text-muted); }
 .cm-pm-lbl { font-size: 10px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--text-muted); margin-right: 5px; }
 .cm-pm-anopr { font-size: 12.5px; line-height: 1.5; color: var(--text-secondary); }
 .cm-pm-didline { margin-top: 8px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
@@ -1255,12 +1253,7 @@ h2, h3, h4, .section-head h2, .acc-h2 { color: var(--ink); letter-spacing: -0.01
 @media (min-width: 900px) { .now-grid { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } }
 .now-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 14px 16px; }
 .now-card h2 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
-.now-next, .now-latest { list-style: none; }
-.now-next li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 10px; padding: 7px 0; border-top: 1px solid var(--rule); }
-.now-next li:first-child { border-top: none; }
-.nn-date { display: flex; flex-direction: column; font-weight: 700; color: var(--deadline); }
-.nn-days { font-weight: 500; font-size: 12.5px; color: var(--text-muted); }
-.nn-t { font-size: 14.5px; }
+.now-latest { list-style: none; }
 .now-latest li { display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 10px; padding: 6px 0; border-top: 1px solid var(--rule); font-size: 14.5px; align-items: baseline; }
 .now-latest li:first-child { border-top: none; }
 .now-latest .trackpill { margin-left: 2px; }
@@ -1268,7 +1261,7 @@ h2, h3, h4, .section-head h2, .acc-h2 { color: var(--ink); letter-spacing: -0.01
 .trackpill { display: inline-block; font-size: 11.5px; font-weight: 600; color: var(--text-secondary); background: var(--surface-2); border: 1px solid var(--rule); border-radius: 999px; padding: 1px 8px; text-decoration: none; vertical-align: 1px; }
 a.trackpill:hover { border-color: var(--accent); color: var(--accent-ink); }
 
-/* operator table */
+/* operator cards */
 .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 
 /* timeline graphic */
@@ -1465,7 +1458,7 @@ details.tl-item .srcs { padding: 0 0 10px 128px; }
 .masthead-sub { color: #d5e6e4; font-size: 14.5px; }
 .masthead-fresh .mh-next { background: var(--gold); color: var(--gold-ink); border-radius: 999px; padding: 4px 12px; font-weight: 600; }
 .masthead-fresh .mh-next .mono { color: var(--gold-ink); font-weight: 700; }
-.mh-lbl { text-transform: uppercase; font-size: 11px; letter-spacing: 0.06em; font-weight: 700; margin-right: 2px; }
+.mh-lbl { font-weight: 700; margin-right: 2px; }
 .mh-days { font-weight: 500; opacity: 0.85; }
 .masthead :focus-visible { outline-color: var(--gold); }
 .skip-link { background: var(--gold); color: var(--gold-ink); }
@@ -1486,7 +1479,6 @@ details.tl-item .srcs { padding: 0 0 10px 128px; }
 .footer strong { color: #ffffff; }
 
 /* Asked and answered: one row per reform, a marker per operator, a three-step chain inside. */
-.xw-lede { color: var(--text-secondary); font-size: 15px; margin: -4px 0 10px; }
 .xw-cat { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; margin: 0 0 8px; scroll-margin-top: 60px; }
 @media (max-width: 1060px) { .xw-cat { scroll-margin-top: 104px; } }
 .xw-cat > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 28px minmax(0, 1fr) auto 18px; gap: 4px 12px; align-items: center; padding: 12px 14px; min-height: 44px; }
@@ -1505,7 +1497,7 @@ details.tl-item .srcs { padding: 0 0 10px 128px; }
   .xw-cat > summary .acc-chev { grid-row: 1; grid-column: 3; }
 }
 .xw-body { padding: 12px 14px 14px; }
-.xw-step { flex-wrap: wrap; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent-ink); margin: 0 0 6px; display: flex; align-items: center; gap: 6px; }
+.xw-step { flex-wrap: wrap; font-size: 12px; font-weight: 700; color: var(--accent-ink); margin: 0 0 6px; display: flex; align-items: center; gap: 6px; }
 .xw-n { width: 18px; height: 18px; border-radius: 50%; background: var(--accent-wash); color: var(--accent-ink); display: inline-flex; align-items: center; justify-content: center; font-size: 11px; }
 .xw-cite { font-weight: 500; text-transform: none; letter-spacing: 0; color: var(--text-muted); }
 .xw-doe { background: var(--bg); border-radius: 6px; padding: 10px 12px; margin-bottom: 12px; }
@@ -1537,10 +1529,9 @@ details.tl-item .srcs { padding: 0 0 10px 128px; }
 .xw-more { font-size: 13px; margin: 8px 0 0; }
 @media (pointer: coarse) { .xw-more a { display: inline-flex; align-items: center; min-height: 44px; } }
 
-/* Overview jumps and phone density (UAT 2026-11-18). */
+/* Overview anchors and phone density (UAT 2026-11-18). */
 #ops-h, #xw-h, #tg-h { scroll-margin-top: 60px; }
 @media (max-width: 1060px) { #ops-h, #xw-h, #tg-h { scroll-margin-top: 104px; } }
-#panel-overview > .jump-row { margin: 0 0 12px; }
 @media (max-width: 640px) {
   .masthead-fresh .mh-next { display: block; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 }
@@ -1704,4 +1695,28 @@ body[data-section="markets"] #panel-filings:not(.fg-themed) .fg-themes { display
   .topnav a, .lg-op { min-height: 44px; display: inline-flex; align-items: center; }
   .rec-index li a { display: flex; align-items: center; min-height: 44px; }
   .mk-dl a, .lg-key a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+/* ---------------------------------------------------------------- news fold on Now (2026-12-14)
+   The stories and dais quotes written for the Dec 11 front page, as one folded section. Rules between
+   stories, no cards. */
+.front h3 { font-family: var(--font-display); }
+.fp-hl { font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; font-size: clamp(18px, 2vw, 21px); }
+.fp-hl a { color: var(--ink); text-decoration: none; }
+.fp-hl a:hover { color: var(--accent-ink); text-decoration: underline; text-decoration-thickness: 1px; }
+.fp-deck { margin: 8px 0 0; font-size: 16px; color: var(--text-secondary); max-width: 68ch; }
+.fp-q { margin: 12px 0 0; }
+.fp-q blockquote { border-left: 3px solid var(--gold); padding: 0 0 0 12px; }
+.fp-q blockquote p { font-family: var(--font-display); font-size: 17px; line-height: 1.4; color: var(--ink); }
+.fp-q figcaption { margin-top: 4px; padding-left: 15px; font-size: 13px; color: var(--text-muted); }
+.fp-story { padding: 14px 0; border-top: 1px solid var(--rule); }
+.fp-story:first-child { border-top: none; padding-top: 4px; }
+.fp-vh { font-size: 18px; font-weight: 700; margin: 0; padding-top: 14px; border-top: 1px solid var(--rule); }
+.fp-vgrid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px 28px; }
+@media (min-width: 700px) { .fp-vgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .fp-vgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.fp-voice { margin-top: 10px; }
+.fp-more { display: inline-block; margin-top: 6px; font-size: 14px; }
+@media (pointer: coarse) {
+  .fp-hl a { display: block; padding: 10px 0; }
+  .fp-q figcaption a, .fp-more { display: inline-flex; align-items: center; min-height: 44px; }
 }

@@ -93,3 +93,16 @@ gh pr merge 53 --merge
 
 Run the second only after the checks are green and the PR 52 order is decided. Then load the live site,
 confirm the four-link masthead and the ledger are there, and report the merged commit.
+
+## Merge order (2026-12-14, the user said "merge all, in order")
+
+1. PR 52 (Dec 11 refresh, new front page): merged at `925a20d2`.
+2. PR 53 (this branch): `main` merged in; the front page's stories and dais quotes are the folded "In the
+   news" section on Now. Merge once CI passes: `gh pr merge 53 --merge`.
+3. PR 54 (Dec 13 refresh, branch `jam/unruffled-nobel-47b17d`, worktree `../unruffled-nobel-47b17d`): its
+   session was resolving conflicts with PR 52 when it hit a usage limit. After PR 53 merges, merge `main`
+   into it again (never rebase), regenerate `docs/index.html` and the other generated files, run
+   `sh tools/refresh.sh`, the tests and the quote verifiers, push, and merge. Its positions and summaries
+   were read by a model and have not been reviewed by a person.
+4. Then load the live site and check the masthead, the ledger, the news section and the dates; archive the
+   refresh session.

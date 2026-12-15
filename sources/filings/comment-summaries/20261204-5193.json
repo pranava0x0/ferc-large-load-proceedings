@@ -1,0 +1,117 @@
+{
+  "accession": "20261204-5193",
+  "filer": "New England States Committee on Electricity",
+  "org_type": "state_assoc",
+  "target": "ISO-NE's large-load integration filing (ER27-484)",
+  "overall_summary": "NESCOE, speaking for the six New England states, supports the filing as addressing all five reform categories and aligning with its principles of consumer protection, affordability, local control and reliability. It says the region should monitor how the revisions perform and refine them.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NESCOE supports the Filing and believes that the proposed Tariff Revisions address the Commission's concerns in each of the five categories of reform of the Show Cause Order",
+      "concern": "Supports the filing on all five reform categories.",
+      "bins": [
+        "rg:isone",
+        "pr:study"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "NESCOE's central priorities remain consumer protection, energy affordability, local control, and electric system reliability.",
+      "concern": "States the priorities the filing is measured against.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "the Filing Parties, states, and stakeholders should monitor whether the proposed Tariff Revisions are performing as intended and should identify any refinements needed",
+      "concern": "Monitor performance and refine over time.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "Large Loads must bring their own new capacity",
+      "concern": "Notes the bring-your-own-capacity structure that a later filing will detail.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:isone",
+      "name": "Supports ISO-NE's filing",
+      "stance": "support",
+      "description": "Supports the filing and appreciates ISO-NE's engagement with states and stakeholders.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Filing meets the reform categories",
+      "stance": "support",
+      "description": "Finds the revisions address each of the five reform categories in the show cause order.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Prioritize ratepayer protection",
+      "stance": "support",
+      "description": "Finds the filing reflects consideration of ratepayer cost impacts, local control, reliability and transparency.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Monitor and refine",
+      "stance": "neutral",
+      "description": "Says this is a first-of-its-kind proposal whose performance should be watched for needed refinements.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Bring-your-own-capacity notice",
+      "stance": "support",
+      "description": "Describes the filing's notice that large loads bring new capacity and looks forward to a separate filing next year.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5193",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5193_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

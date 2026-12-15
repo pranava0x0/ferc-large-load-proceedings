@@ -1,0 +1,89 @@
+{
+  "accession": "20261204-5089",
+  "filer": "Comity Inc.",
+  "org_type": "other",
+  "target": "ISO-NE's Large Load Cost Recovery Agreement credit support (ER27-484)",
+  "overall_summary": "Comity asks FERC to accept the Cost Recovery Agreement subject to a compliance filing that expressly permits surety bonds from financially qualified insurers as credit support before and after commercial operation. It does not seek a lower security amount or any exemption.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Comity respectfully requests that the Commission accept the Large Load Cost Recovery Agreement (CRA) subject to a compliance filing that expressly permits surety bonds issued by financially qualified insurers as Credit Support under Articles 10.6 and 10.7",
+      "concern": "Accept the agreement with a surety bond option added.",
+      "bins": [
+        "th:credit",
+        "rg:isone"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Comity does not seek a reduction in the required security or an exemption for any customer.",
+      "concern": "The request does not lower security.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Article 10 should name surety bonds, rather than leaving their eligibility to separate negotiation of each participating transmission owner's Appendix D",
+      "concern": "Name surety in the agreement itself.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "ISO-NE's own Tariff already accepts surety.",
+      "concern": "ISO-NE already accepts surety for interconnection deposits.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:credit",
+      "name": "Permit surety bonds as credit support",
+      "stance": "mixed",
+      "description": "Supports adequate security and asks that qualifying surety bonds expressly count, with issuer and bond-form standards in Appendix D.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "ISO-NE's cost recovery agreement",
+      "stance": "mixed",
+      "description": "Asks for acceptance subject to a compliance filing on credit support forms.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5089",
+  "proceeding": "sc-isone",
+  "docket": "EL26-72-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5089_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

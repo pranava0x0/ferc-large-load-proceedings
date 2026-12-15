@@ -1,0 +1,120 @@
+{
+  "accession": "20261207-5245",
+  "filer": "Bloom Energy Corporation",
+  "org_type": "generator_ipp",
+  "target": "MISO's Grid Responsive Integration Transmission Service, GRITS (ER27-527)",
+  "overall_summary": "Bloom Energy files a limited protest on one issue. It asks FERC to direct MISO to let a large load served partly by its own generation elect any firm GRITS quantity from zero to gross load, without reserving transmission for energy its generator delivers at the same substation, and to cap the generator's accreditation at the associated load's forecast demand.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "A large load that brings its own generation to the grid should be able to take firm service for the portion of its demand the grid serves, pay only for that service, and receive full capacity credit for the generation it owns.",
+      "concern": "Firm service should cover only what the grid serves.",
+      "bins": [
+        "pr:colo",
+        "rg:miso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "GRITS does not allow that.",
+      "concern": "MISO's proposal does not allow this.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "The customer must therefore either pay for firm service it does not need or accept interruption of the load its own generation is serving, and it loses capacity credit for generation it already owns.",
+      "concern": "Customers pay for unneeded firm service or lose load and capacity credit.",
+      "bins": [
+        "pr:colo",
+        "th:adequacy"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "The Commission should direct MISO to allow a Large Load Transmission Customer whose load is served in part by a ZG Resource to elect any Firm GRITS quantity from zero to its gross load",
+      "concern": "Let customers choose any firm quantity from zero to gross load.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "The ZG Resource's accreditation should therefore be capped at the portion of the Coincident Peak Demand forecast attributable to the ZG Associated Load",
+      "concern": "Cap accreditation at the associated load's forecast peak.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:colo",
+      "name": "Co-located generation penalized under GRITS",
+      "stance": "oppose",
+      "description": "Argues GRITS forces a co-located customer to buy firm service for energy that never uses the transmission system or accept interruption of load its own generator serves.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Let customers elect firm quantity",
+      "stance": "oppose",
+      "description": "Asks FERC to direct a compliance filing letting customers elect any firm quantity from zero to gross load.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Accredit own generation fully",
+      "stance": "oppose",
+      "description": "Objects to capping accreditation at the firm GRITS quantity and asks for a cap at the associated load's forecast demand.",
+      "quote_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "MISO's GRITS proposal",
+      "stance": "mixed",
+      "description": "Limited protest on one issue, and does not contest MISO's gross billing for regulation and black start charges.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5245",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-527-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5245_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "flex"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

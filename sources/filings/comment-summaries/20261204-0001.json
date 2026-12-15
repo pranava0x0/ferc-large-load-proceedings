@@ -1,0 +1,109 @@
+{
+  "accession": "20261204-0001",
+  "filer": "Tech4Biz Solutions Private Limited",
+  "org_type": "other",
+  "target": "PJM's ride-through requirements for large computational loads (ER27-522)",
+  "overall_summary": "Tech4Biz supports acceptance of PJM's proposal and offers three suggestions for the Manual: state how ride-through time is counted across voltage bands and repeated sags, publish reference cases and dated parameter values, and post transmission owner requirements in one place.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Tech4Biz supports the Commission's acceptance of PJM's proposal.",
+      "concern": "Supports acceptance.",
+      "bins": [
+        "pr:flex",
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The voltage requirements have no matching sentence.",
+      "concern": "The draft says how frequency time is counted but not voltage time.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Tech4Biz asks that Attachment D-2 state whether voltage durations are counted per band, as total time below each band's upper edge, or by another method.",
+      "concern": "Asks PJM to state the counting method.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "A small set of reference voltage and frequency profiles, including multi-band and repeated-sag cases like those above, each with the result the Manual requires",
+      "concern": "Publish reference cases with required results.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "Tech4Biz suggests that PJM post every Transmission Owner's additional requirements on one PJM web page",
+      "concern": "Post owner-specific requirements in one place.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Specify how ride-through time counts",
+      "stance": "support",
+      "description": "Supports PJM's proposal and asks the Manual to state whether durations count per band or cumulatively across repeated sags.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Publish reference cases and owner rules",
+      "stance": "neutral",
+      "description": "Asks PJM to publish reference profiles, dated parameter values and all transmission owner requirements in one place.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM's ride-through proposal",
+      "stance": "support",
+      "description": "Urges acceptance and asks PJM to address the points while finalizing Manual 14B, Attachment D-2.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-0001",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-03",
+  "source_text": "sources/filings/text/20261204-0001_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "registry"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

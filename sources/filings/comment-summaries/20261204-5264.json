@@ -1,0 +1,98 @@
+{
+  "accession": "20261204-5264",
+  "filer": "Electric Power Supply Association and New England Power Generators Association",
+  "org_type": "generator_ipp",
+  "target": "ISO-NE's large-load integration filing (ER27-484)",
+  "overall_summary": "EPSA and NEPGA protest that the filing must be rejected in its entirety. They argue it regulates retail sales and consumption outside FERC's jurisdiction, as PJM's rejected interim resource adequacy proposal did, and that it is unduly preferential and discriminatory and fails the filers' burden under section 205.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the November 13 Filing must be rejected because, like PJM Interconnection, L.L.C. (\"PJM\") in its recently rejected Interim Resource Adequacy Service (\"IRAS\") proposal, the Filing Parties are asking the Commission to regulate retail matters outside the Commission's jurisdiction under the FPA.",
+      "concern": "The filing regulates retail matters outside FERC's jurisdiction.",
+      "bins": [
+        "th:retail",
+        "rg:isone"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The November 13 Filing represents \"an impermissible intrusion on retail rate regulation\" because it will result in ISO-NE, rather than any State authority, controlling which retail customers will be able to consume power and under what conditions.",
+      "concern": "ISO-NE would control retail consumption.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "The Filing Should Be Rejected in Its Entirety",
+      "concern": "Reject the filing in full.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 30
+    },
+    {
+      "id": 4,
+      "text": "EPSA and NEPGA respectfully request that the Commission reject the November 13 Filing",
+      "concern": "Reject the filing.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 36
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Filing regulates retail consumption",
+      "stance": "oppose",
+      "description": "Argues the $250/MWh curtailment of loads that fail the capacity requirement intrudes on retail regulation reserved to states, as in PJM's rejected proposal.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Reject the filing in its entirety",
+      "stance": "oppose",
+      "description": "Says the filing is unjust, unduly preferential and discriminatory and that the filing parties have not met their burden.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "ISO-NE's large-load filing",
+      "stance": "oppose",
+      "description": "Protests the filing as beyond FERC's jurisdiction and contrary to the Federal Power Act.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5264",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5264_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "retail"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

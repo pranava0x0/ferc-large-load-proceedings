@@ -1,0 +1,88 @@
+{
+  "accession": "20261207-5165",
+  "filer": "North American Electric Reliability Corporation and the Regional Entities",
+  "org_type": "reliability",
+  "target": "PJM's large-load tariff filings (ER27-522 and ER27-531)",
+  "overall_summary": "The ERO Enterprise moves to intervene and comments only on matters under section 215. It finds the reliability aspects of the tariff filings generally consistent with its own work on computational loads, and asks FERC to accept its comments and an update on parallel standards efforts.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "From a reliability perspective, the Tariff Filings are generally consistent with ERO Enterprise activities under the NERC Petitions and large load action plan.",
+      "concern": "The filings align with NERC's reliability work.",
+      "bins": [
+        "th:retail",
+        "rg:pjm"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "The ERO Enterprise underscores the value of expeditious harmonization among reliability related procedures as parallel efforts increase the risk of divergence and potential confusion.",
+      "concern": "Tariff and NERC requirements should be harmonized quickly.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 8
+    },
+    {
+      "id": 3,
+      "text": "the ERO Enterprise respectfully requests that the Commission accept the comments herein.",
+      "concern": "Asks FERC to accept the comments.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Tariff reliability terms align with NERC",
+      "stance": "support",
+      "description": "Finds the reliability provisions generally consistent with the ERO Enterprise's petitions and large load action plan, within section 215.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Harmonize parallel efforts",
+      "stance": "neutral",
+      "description": "Stresses expeditious harmonization between RTO and ISO procedures and NERC standards and reports on its coordination and ride-through project.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "Filing consistent with NERC activities",
+      "stance": "support",
+      "description": "Reliability aspects of this region's filing are generally consistent with ERO Enterprise activities.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5165",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5165_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "retail"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

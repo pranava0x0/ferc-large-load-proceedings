@@ -1,0 +1,89 @@
+{
+  "accession": "20261209-5021",
+  "filer": "Loudoun Data Center Watch",
+  "org_type": "other",
+  "target": "PJM's ride-through proposal (ER27-522)",
+  "overall_summary": "Loudoun Data Center Watch asks FERC to require PJM to propose a threshold for reporting significant large-load transfers to backup power and to publish a summary within 30 days. It does not ask FERC to set air-quality standards.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I'm asking the Commission to require PJM to report publicly after major events in which large computing loads disconnect from the grid and switch to backup power.",
+      "concern": "Wants public reporting after large loads drop to backup power.",
+      "bins": [
+        "th:registry",
+        "rg:pjm"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "PJM's proposed annual report covers demand for and use of certain transmission services.",
+      "concern": "The annual report in the filing does not cover these events.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "I ask the Commission to require PJM to propose a threshold for reporting significant transfers and to publish a summary within 30 days",
+      "concern": "Asks for a reporting threshold and a 30-day summary.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "Protect sensitive infrastructure details while making the basic event timeline public.",
+      "concern": "Public timeline with sensitive details protected.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Publish post-event transfer reports",
+      "stance": "mixed",
+      "description": "Finds the proposed annual report too thin and asks for an event threshold and a 30-day summary of timing, load transferred and backup generation use.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM reporting falls short",
+      "stance": "mixed",
+      "description": "Seeks added public reporting from PJM after events like July 22, 2026.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261209-5021",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-09",
+  "source_text": "sources/filings/text/20261209-5021_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

@@ -358,3 +358,6 @@ Recommended next steps, in order:
   `#compare`, so the opened row cannot be shared.
 - **Section tests read the source text (low).** Two tests in `tests/sections.test.mjs` assert that a
   rule or redirect is written, not that it works; `tools/uat-playwright.mjs` is the working check.
+- **First-load weight is 224 KB gzip against a cap raised to 228 KB (high).** `core-data.js` is 122 KB of it.
+  Move a table that only one lazy panel reads (the filing matrix, the comment-date board's history, or the
+  commissioner statements) into its own deferred script, as `news-data.js` already is, then lower the cap.

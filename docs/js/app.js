@@ -405,7 +405,7 @@
       if (q) briefBit = '<span class="cm-pm-brief">Briefs the “' + esc(q.t) + '” question (§ IV)</span>';
     }
     return '<section class="cm-pm-strip" aria-label="From record to rule">' +
-      '<div class="cm-pm-head"><span class="cm-pm-kicker">From record to rule</span>' + pmStatusChip(row.status) + "</div>" +
+      '<div class="cm-pm-head">' + pmStatusChip(row.status) + "</div>" +
       '<div class="cm-pm-anopr"><span class="cm-pm-lbl">DOE ANOPR asked</span> ' + esc(row.anopr) + "</div>" +
       didLine +
       '<div class="cm-pm-forward">' + pmNextChip(row.next) + briefBit + "</div>" +
@@ -567,6 +567,34 @@
       "<div><dt>Record</dt><dd>The proceedings below hold the responses and every document.</dd></div></dl></section>";
   }
 
+  // A news quote: the words, who said them, and a link to the page or the second they were said.
+  function fpCite(q) {
+    var who = q.who ? (D.commissioners || []).filter(function (c) { return c.key === q.who; })[0] : null;
+    var name = who ? (who.role === "Chairman" ? "Chairman " : "Commissioner ") + who.name.replace(/\s[A-Z]\.\s/, " ") : (q.by || "");
+    var href = q.video ? "https://www.youtube.com/watch?v=" + q.video + "&t=" + atSecs(q.at) + "s" : q.href || "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=" + q.acc;
+    var where = q.video ? (q.where || "video") + " " + q.at.replace(/^00:/, "") : (q.where || q.acc) + (q.pg ? ", p. " + q.pg : "");
+    return '<figcaption>' + esc(name + (q.on ? ", " + q.on : "")) + ' · <a href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' + esc(where) + "</a></figcaption>";
+  }
+  function fpQuote(q, cls) {
+    return q ? '<figure class="fp-q' + (cls ? " " + cls : "") + '"><blockquote><p>“' + esc(q.q) + "”</p></blockquote>" + fpCite(q) + "</figure>" : "";
+  }
+  function fpStory(s, lead) {
+    var h = lead ? "h2" : "h3";
+    return '<article class="fp-story' + (lead ? " fp-lead" : "") + '"><' + h + ' class="fp-hl"><a href="' + esc(s.href) + '">' + esc(s.head) + "</a></" + h + ">" +
+      (s.deck ? '<p class="fp-deck">' + esc(s.deck) + "</p>" : "") + fpQuote(s.quote) + "</article>";
+  }
+  // The stories and dais quotes written for the Dec 11 front page, kept on Now as one folded section. The
+  // ledger above it already gives each operator's status and the next dates, so those two parts are not repeated.
+  function newsFold() {
+    var F = D.meta.front;
+    if (!F || !F.lead) return "";
+    var stories = [F.lead].concat(F.stories || []);
+    var voices = (F.voices || []).map(function (q) { return fpQuote(q, "fp-voice"); }).join("");
+    var body = '<div class="front">' + stories.map(function (s) { return fpStory(s); }).join("") +
+      (voices ? '<h3 class="fp-vh">From the dais</h3><div class="fp-vgrid">' + voices + '</div><a class="fp-more" href="#commissioners">Every appearance</a>' : "") + "</div>";
+    return accSection("In the news", "", body, false, stories.length, "acc-news");
+  }
+
   /* ---- Asked and answered: DOE's ANOPR principle -> the June order's words -> what each operator filed ---- */
   // data/answers.json is written by tools/build-record-data.mjs from the reform key a reading puts on
   // each point. A blank cell means none of the points read from that filing names the reform. It is
@@ -720,8 +748,9 @@
     return '<section class="lg-sec" aria-labelledby="ops-h"><h2 class="sr-only" id="ops-h">Status by operator</h2><p class="lg-lede">' + esc(lede) + "</p>" + ledger() +
       '<p class="lg-key">Stage marks: June order, filed, comments, FERC ruling. ' + esc(asOf) + '<a href="#timeline/dates">Every comment date</a></p></section>' +
       '<section class="now-card now-next-card" aria-labelledby="now-next-h"><h2 id="now-next-h">Deadlines</h2>' + nextList + "</section>" +
+      newsFold() +
       accSection("Status by proceeding", "", renderStandStrip(), false, Object.keys(D.tracks || {}).length) +
-      accSection("The 60-day clock and who has filed", "The procedural steps every order set, and what each operator filed against them.", renderProcedural(), false, null, "acc-clock") +
+      accSection("The 60-day clock and who has filed", "", renderProcedural(), false, null, "acc-clock") +
       accSection("Background: from the DOE directive to the June orders", "", paras(m.summary) + glance, false, null);
   }
 
@@ -2265,7 +2294,7 @@
       // Filings land in batches, so a "newest" list says little; the full list is one link away.
       '<p class="reader-entry"><a href="reading/">Full document list</a></p>' + find + chips +
       '<section class="cmp-sec" aria-labelledby="cmp-h">' + spotlightBrief() + '<h2 class="now-h" id="cmp-h">Responses to the June orders, by reform</h2><div class="xw-compare"><p class="cm-loading" role="status">Loading the comparison…</p></div>' +
-      '<h2 class="now-h" id="xw-h">Asked and answered, reform by reform</h2><p class="xw-lede">Filled marker: the filing addresses the reform.</p>' +
+      '<h2 class="now-h" id="xw-h">Asked and answered, reform by reform</h2>' +
       '<div id="xwalk"><p class="cm-loading" role="status">Loading the comparison…</p></div></section>' +
       FG_MARKETS.map(function (m) {
         var gs = sc.concat(rel).filter(function (g) { return marketOf(g) === m[0]; });
