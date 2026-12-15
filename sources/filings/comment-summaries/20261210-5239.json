@@ -1,0 +1,109 @@
+{
+  "accession": "20261210-5239",
+  "filer": "Crusoe Technologies LLC",
+  "org_type": "data_center",
+  "target": "SPP's Load Safe Harbor Limit on delivery point costs (ER27-577)",
+  "overall_summary": "Crusoe supports reasonable safeguards against speculative development and cost shifting, and asks FERC to require SPP to justify its change in upgrade-cost responsibility, aggregate cap and 40-year term. It also asks for transparent allocations, predictable security release and fair treatment of canceled later phases.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Crusoe supports reasonable safeguards against speculative development and cost shifting.",
+      "concern": "Supports safeguards in principle.",
+      "bins": [
+        "pr:cost",
+        "rg:spp"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "The safe harbor thus limits regional funding, not the customer's financial exposure.",
+      "concern": "The limit does not cap what the customer may owe.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Require SPP to justify its proposed change in upgrade-cost responsibility, including its coverage beyond large loads, treatment of larger phased requests, aggregate funding cap, and forty-year payment term.",
+      "concern": "SPP must justify the cost allocation changes.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Require SPP to establish predictable criteria for security reduction, release, and equivalent support",
+      "concern": "Security release needs predictable criteria.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "Require SPP to provide reasonable treatment of costs associated with canceled later phases",
+      "concern": "Canceled later phases need fair cost treatment.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Justify the cap, term and coverage",
+      "stance": "mixed",
+      "description": "Supports cost safeguards but asks SPP to justify its direct assignment, aggregate cap, 40-year term and coverage beyond large loads.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Proportionate, predictable security",
+      "stance": "mixed",
+      "description": "Asks for security proportionate to the remaining obligation, predictable release and mitigation of costs for canceled phases.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "SPP's safe harbor limit",
+      "stance": "mixed",
+      "description": "Asks for justification and revisions to make obligations workable for phased campuses.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261210-5239",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-577-000",
+  "filed": "2026-12-10",
+  "source_text": "sources/filings/text/20261210-5239_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

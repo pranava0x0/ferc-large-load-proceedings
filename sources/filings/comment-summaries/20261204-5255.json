@@ -1,0 +1,144 @@
+{
+  "accession": "20261204-5255",
+  "filer": "Data Center Coalition",
+  "org_type": "data_center",
+  "target": "ISO-NE's large-load integration filing (ER27-484)",
+  "overall_summary": "DCC commends ISO-NE for its effort and for the defined study process and cost posting, but protests that the framework would undermine the show cause order's objectives. It argues the filing denies large loads comparable transmission access, imposes a bring-your-own-capacity rule and price-based curtailment, and intrudes on state retail authority, and asks FERC to issue an order consistent with its protest.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "DCC commends ISO-NE and the PTOs for the substantial effort reflected in the Filing.",
+      "concern": "Credits the effort in the filing.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 6
+    },
+    {
+      "id": 2,
+      "text": "DCC is concerned that the framework outlined in the Filing would undermine the very objectives that the Show Cause Order sought to advance.",
+      "concern": "The framework works against the order's goals.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "transmission customers serving Large Loads should no longer have access to transmission service comparable to the transmission service that is available to serve every other load in New England.",
+      "concern": "The filing denies large loads comparable access.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "ISO-NE's BYONC Requirement And Curtailment Framework Unlawfully Intrude On State Authority Over Retail Service",
+      "concern": "Capacity and curtailment rules intrude on state retail authority.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "ISO-NE Has Not Demonstrated That Its Proposed BYONC Requirement Is Just And Reasonable",
+      "concern": "The capacity requirement is not shown just and reasonable.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 6,
+      "text": "Charging The RNS Rate For Inferior Service Is Unjust And Unreasonable",
+      "concern": "Charging the full network rate for lesser service is unjust.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Framework erects barriers to entry",
+      "stance": "oppose",
+      "description": "Says the filing would create new barriers and uncertainty for large loads, though it credits the defined application and study process.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Comparable access and curtailment",
+      "stance": "oppose",
+      "description": "Argues large loads are denied access to legacy transmission services and that market-price curtailment of non-firm service is discriminatory.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Intrusion on state retail authority",
+      "stance": "oppose",
+      "description": "Argues the capacity requirement and the curtailment framework regulate retail service beyond FERC's jurisdiction.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Capacity requirement not justified",
+      "stance": "oppose",
+      "description": "Says ISO-NE has not demonstrated that its bring-your-own-capacity requirement is just and reasonable.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Network rate charged for inferior service",
+      "stance": "oppose",
+      "description": "Objects to charging the Regional Network Service rate for the new non-firm and interim services.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "ISO-NE's large-load filing",
+      "stance": "oppose",
+      "description": "Protests the filing while commending the effort behind it.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5255",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5255_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "retail"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

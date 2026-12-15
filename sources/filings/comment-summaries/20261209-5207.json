@@ -1,0 +1,106 @@
+{
+  "accession": "20261209-5207",
+  "filer": "American Petroleum Institute",
+  "org_type": "oil_gas",
+  "target": "SPP's High Impact Large Load and non-transmission facility revisions (ER27-559)",
+  "overall_summary": "API supports parts of SPP's filing, including evaluation of advanced transmission technologies and clearer treatment of behind-the-meter and co-located generation. It asks FERC to keep the definition of High Impact Large Load focused on new computational loads and to protect previously served industrial demand.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "API supports several important elements of SPP's Filing.",
+      "concern": "Supports parts of the filing.",
+      "bins": [
+        "rg:spp",
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Policies designed to address one category of load should not automatically apply to another.",
+      "concern": "Computational load rules should not sweep in existing industry.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "the definition of HILL remains appropriately focused on the genuinely new loads presenting the extraordinary planning characteristics that prompted the Commission's inquiry",
+      "concern": "Keep the definition of HILL narrow.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "Behind-The-Meter Generation is appropriately recognized for the transmission and reliability benefits it can provide",
+      "concern": "Recognize the benefits of behind-the-meter generation.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Support study of advanced technologies",
+      "stance": "support",
+      "description": "Supports evaluating grid-enhancing and other advanced transmission technologies and a defined study pathway for generation tied to a large load.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:large-load-definition",
+      "name": "Keep the HILL definition narrow",
+      "stance": "mixed",
+      "description": "Asks FERC to focus the definition on genuinely new loads and protect previously served and planned demand at existing facilities.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Recognize behind-the-meter generation",
+      "stance": "mixed",
+      "description": "Supports clearer treatment of behind-the-meter and co-located generation and asks that its benefits be recognized.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "SPP's HILL revisions",
+      "stance": "mixed",
+      "description": "Supports key elements and asks for clarification of scope.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261209-5207",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-559-000",
+  "filed": "2026-12-09",
+  "source_text": "sources/filings/text/20261209-5207_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "spp"
+    ]
+  }
+}

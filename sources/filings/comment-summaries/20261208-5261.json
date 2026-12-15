@@ -1,0 +1,146 @@
+{
+  "accession": "20261208-5261",
+  "filer": "Monitoring Analytics, LLC",
+  "org_type": "market_monitor",
+  "target": "PJM's ride-through and annual reporting proposal (ER27-522)",
+  "overall_summary": "The Independent Market Monitor for PJM generally supports the proposal and asks that it be built out. It wants the Manuals to cover reactive power and voltage stability, clear threshold and customer-responsibility rules, and annual reports that name loads and distinguish requested, approved and actual service.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Market Monitor generally supports PJM's November 16, 2026, proposal to establish voltage and frequency ride through requirements for Large Computational Loads",
+      "concern": "Supports the ride-through proposal.",
+      "bins": [
+        "pr:flex",
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "PJM should therefore evaluate the reactive power characteristics of Large Computational Loads, including their power factor, dynamic reactive power requirements, voltage control behavior, and response during system disturbances",
+      "concern": "Manuals should address reactive power and voltage.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "The requirements could include the obligation to ensure that data center backup generation is a black start resource for PJM.",
+      "concern": "Backup generation could serve as black start.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "The Market Monitor recommends, however, that PJM establish clear and objective Manual criteria for measuring the 25 MW threshold",
+      "concern": "The 25 MW threshold needs objective criteria.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "The requirements must not become ineffective because the transmission customer, load owner, facility operator, and other contractual parties are different entities.",
+      "concern": "Compliance duty must not depend on who owns the facility.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 4
+    },
+    {
+      "id": 6,
+      "text": "Reporting that provides only aggregated service totals will not permit the Commission and stakeholders to evaluate how the new transmission service arrangements are being used",
+      "concern": "Annual reports need load-level detail.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Ride-through is a positive step",
+      "stance": "support",
+      "description": "Supports PJM's voltage and frequency ride-through requirements and asks that Manual development be comprehensive and integrated.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Add reactive power and black start",
+      "stance": "mixed",
+      "description": "Asks PJM to evaluate reactive power and voltage characteristics of large loads and consider backup generation as a black start resource.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Define the 25 MW threshold",
+      "stance": "mixed",
+      "description": "Supports using electrical characteristics rather than end use and asks for objective measurement criteria.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Customer responsibility for compliance",
+      "stance": "mixed",
+      "description": "Asks that the Eligible Customer's responsibility be clear even where it does not own or operate the facility.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Name loads in annual reports",
+      "stance": "mixed",
+      "description": "Supports the annual reporting requirement and asks for names, locations, bus identification and requested, approved and actual service.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM's ride-through filing",
+      "stance": "support",
+      "description": "Generally supports the filing and asks for more.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5261",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5261_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "registry",
+      "retail"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

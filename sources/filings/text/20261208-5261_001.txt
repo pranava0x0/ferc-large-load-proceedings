@@ -1,0 +1,190 @@
+--- PAGE 1 ---
+1 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+PJM Interconnection, L.L.C. 
+) 
+) 
+) 
+ 
+ 
+Docket No. ER27-522-000 
+COMMENTS OF THE INDEPENDENT MARKET MONITOR FOR PJM 
+Pursuant to Rule 211 of the Commission’s Rules and Regulations1 Monitoring 
+Analytics, LLC, acting in its capacity as the Independent Market Monitor (“Market 
+Monitor”) for PJM Interconnection, L.L.C. (“PJM”),2 submits these comments responding to 
+the filing submitted by PJM Interconnection, L.L.C. (“PJM”) on November 16, 2026 
+(“November 16th Filing”).  
+The November 16th Filing proposes revisions to the OATT to establish disturbance 
+ride through requirements applicable to Eligible Customers taking transmission service on 
+behalf of Large Computational Loads (i.e. data centers). The November 16th Filing 
+recognizes (at 2) that such loads “may pose heightened operational risks to the Bulk Electric 
+System and PJM Transmission System during grid disturbances.” The November 16th Filing 
+also proposes revisions to address ramp rates and other “ongoing operational 
+requirements” as described in the June 18, 2026, Show Cause Order, and, on compliance, an 
+annual transmission service reporting requirement.3 
+ 
+1 
+18 CFR § 385.211 (2025). 
+2 
+Capitalized terms used herein and not otherwise defined have the meaning used in the PJM Open 
+Access Transmission Tariff (“OATT”), the PJM Operating Agreement (“OA”) or the PJM Reliability 
+Assurance Agreement (“RAA”). 
+3  
+PJM Interconnection, L.L.C., et al., 195 FERC ¶ 61,211 at P 64 (2026) (“Show Cause Order”).
+--- PAGE 2 ---
+- 2 - 
+I. COMMENTS 
+A. PJM’s Proposal Is a Positive Step But More Should Be Added. 
+The Market Monitor generally supports PJM's November 16, 2026, proposal to 
+establish voltage and frequency ride through requirements for Large Computational Loads 
+and to provide a framework for developing additional operational requirements through 
+revisions to the PJM Manuals. The July 22, 2026, load transfer event, together with the other 
+events identified in the November 16th Filing, demonstrates that the sudden and 
+coordinated disconnection of computational load can materially affect transmission system 
+voltages, frequency, power flows, and generator performance. As explained in the 
+declaration of David Egan, the magnitude and concentration of these load transfers can 
+amplify system disturbances and complicate the restoration of stable system conditions.4 
+With the large amount of computational load already online, and the rapid growth of such 
+load forecasted in the next few years, establishing enforceable ride through and other 
+operational requirements is therefore an important and necessary step toward addressing 
+the reliability risks associated with the increasing levels and concentration of Large 
+Computational Loads in the PJM region. 
+The Market Monitor encourages PJM, however, to ensure that the subsequent 
+development of Manual requirements establishes a comprehensive and integrated 
+operational framework rather than addressing individual operational characteristics in 
+isolation. In particular, the Manual requirements should expressly address the potential 
+effects of computational load on transmission system reactive power requirements and 
+voltage stability. The concentration of substantial computational load in particular 
+geographic areas can create significant localized demands on transmission system voltage 
+support and reactive power resources. Ride through requirements that prevent unnecessary 
+ 
+4  
+Attachment C - Declaration of David Egan on Behalf of PJM Interconnection, L.LC (“Egan 
+Declaration”).
+--- PAGE 3 ---
+- 3 - 
+load disconnections are important, but they do not, by themselves, ensure that the 
+transmission system has sufficient reactive power resources and voltage control capabilities 
+to reliably serve these loads under normal and contingency conditions. PJM should 
+therefore evaluate the reactive power characteristics of Large Computational Loads, 
+including their power factor, dynamic reactive power requirements, voltage control 
+behavior, and response during system disturbances, and incorporate appropriate 
+requirements for these loads into the Manuals to limit or minimize the impacts of these 
+characteristics of Large Computational Loads on the transmission system.  
+The Manual development process should address the interrelationships among ride 
+through performance, ramp rates, protection systems, remote disconnection capabilities, 
+telemetry, power factor, reactive power, voltage support and the need for black start 
+capability. Ramping considerations should consider both increases and decreases in 
+demand and the restoration of load following a disturbance. A facility’s ability to remain 
+connected during a disturbance does not eliminate the potential for reliability impacts if 
+substantial load is restored rapidly or if multiple facilities change demand at the same time. 
+The requirements should provide PJM and Transmission Owners with sufficient 
+information, visibility, and operational control to assess and manage the aggregate effects 
+of concentrated computational load on the transmission system, including under stressed 
+system conditions. The requirements should also include specific characteristics of the 
+computational load that limit the impact of the load on the grid. The requirements could 
+include the obligation to ensure that data center backup generation is a black start resource 
+for PJM. The Market Monitor supports PJM’s proposed tariff revisions and encourages PJM 
+to use subsequent stakeholder and Manual development processes to establish sufficiently 
+specific, enforceable, and coordinated operational requirements that address not only the 
+ability of Large Computational Loads to remain connected during system disturbances, but 
+also requirements to limit their effects on reactive power availability, voltage stability, and 
+the reliable operation of the transmission system and potentially to bring a benefit in the 
+form of significant black start capability based on backup generation.
+--- PAGE 4 ---
+- 4 - 
+B. PJM Must Clarify the Application of the 25 MW Threshold and Treatment of 
+Facility Modifications. 
+The Market Monitor supports PJM's use of the electrical characteristics of a facility, 
+rather than its particular end use, to identify Large Computational Loads subject to 
+additional operational requirements. The Market Monitor recommends, however, that PJM 
+establish clear and objective Manual criteria for measuring the 25 MW threshold, including 
+the treatment of phased development, multiple points of interconnection, changes in the 
+composition of facility load, and material modifications. The requirements should ensure 
+that computational facilities with materially similar electrical characteristics and reliability 
+impacts are treated consistently, regardless of their ownership or configuration. PJM should 
+also provide for periodic reassessment where changes in facility equipment or operating 
+characteristics may cause a facility to meet the Large Computational Load definition. 
+Finally, PJM should clearly the define the basis for the 25 MW threshold and continue to 
+consider whether it is appropriate to further reduce the size threshold for these 
+requirements. 
+C. PJM Must Ensure That Compliance Obligations Cannot Be Avoided Through 
+the Identity of the Transmission Customer. 
+The Market Monitor supports applying the requirements to the Eligible Customers 
+taking transmission service on behalf of Large Computational Loads. PJM should ensure, 
+however, that the implementing provisions clearly establish the Eligible Customer’s 
+responsibility for ensuring compliance, including where the Eligible Customer does not 
+own or operate the underlying facility. The identity of the facility owner, operator, or other 
+contractual counterparty should not create uncertainty regarding responsibility for 
+compliance or permit a Large Computational Load to avoid applicable requirements.  The 
+requirements must not become ineffective because the transmission customer, load owner, 
+facility operator, and other contractual parties are different entities. The Tariff and manuals 
+must establish clear obligations for obtaining the information, securing the necessary 
+facility capabilities, and demonstrating compliance with PJM’s requirements.
+--- PAGE 5 ---
+- 5 - 
+D. PJM Must Establish a Transparent and Meaningful Annual Transmission 
+Service Reporting Requirement. 
+The Market Monitor supports PJM’s proposed annual transmission service reporting 
+requirement but recommends that PJM develop reporting criteria that provides meaningful 
+transparency regarding the demand for and use of the various forms of transmission 
+service, including the names, locations and bus identification for each of the relevant 
+computational loads. The report should distinguish among requested, approved, and actual 
+transmission service and identify changes in the use of Network Integrated Transmission 
+Service and the transmission services established for Large Loads.  Reporting that provides 
+only aggregated service totals will not permit the Commission and stakeholders to evaluate 
+how the new transmission service arrangements are being used or whether they are 
+achieving their intended purpose.  PJM should develop consistent reporting definitions and 
+the significant detail necessary to permit meaningful year over year comparisons. 
+II. CONCLUSION 
+The Market Monitor respectfully requests that the Commission afford due 
+consideration to this pleading as the Commission resolves the issues raised in this 
+proceeding. 
+ 
+Joseph E. Bowring 
+Independent Market Monitor for PJM 
+President 
+Monitoring Analytics, LLC 
+2621 Van Buren Avenue, Suite 160 
+Eagleville, Pennsylvania 19403 
+(610) 271‐8051 
+joseph.bowring@monitoringanalytics.com 
+ 
+Respectfully submitted, 
+ 
+Jeffrey W. Mayes 
+ 
+General Counsel 
+Monitoring Analytics, LLC 
+2621 Van Buren Avenue, Suite 160 
+Eagleville, Pennsylvania 19403 
+(610) 271‐8053 
+jeffrey.mayes@monitoringanalytics.com
+--- PAGE 6 ---
+- 6 - 
+Paul G. Scheidecker 
+Senior Analyst 
+Monitoring Analytics, LLC 
+2621 Van Buren Avenue, Suite 160 
+Eagleville, Pennsylvania 19403 
+(610) 271‐8050 
+paul.scheidecker@monitoringanalytics.com 
+ 
+Dated:  December 8, 2026
+--- PAGE 7 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served the foregoing document upon each 
+person designated on the official service list compiled by the Secretary in this proceeding. 
+Dated at Eagleville, Pennsylvania, 
+this 8th day of December, 2026. 
+ 
+Jeffrey W. Mayes 
+General Counsel 
+Monitoring Analytics, LLC 
+2621 Van Buren Avenue, Suite 160 
+Eagleville, Pennsylvania 19403 
+(610)271‐8053 
+jeffrey.mayes@monitoringanalytics.com

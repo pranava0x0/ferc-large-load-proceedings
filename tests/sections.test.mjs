@@ -176,3 +176,11 @@ test("a route left before its data loads is not replayed later", () => {
   const rec = app.slice(app.indexOf("function showRecord() {"), app.indexOf("function activate(name, focus) {"));
   assert.match(rec, /if \(!rendered\.comments\) pendingCommentsRoute = null;/, "showRecord() drops a pending Comments route");
 });
+
+test("Now's helpers are declared at the top level of the app, not inside another function", () => {
+  // A merge once left newsFold() nested in marketHead(); renderOverview() threw and the home page was empty.
+  for (const fn of ["ledger", "marketHead", "newsFold", "fpStory", "fpQuote", "fpCite", "stageTrack", "marketState"]) {
+    assert.match(app, new RegExp("\\n  function " + fn + "\\("), fn + "() is declared at the IIFE's own indent");
+  }
+  assert.match(app, /newsFold\(\) \+/, "renderOverview() draws the news fold");
+});

@@ -1,0 +1,127 @@
+{
+  "accession": "20261204-5023",
+  "filer": "Svolgere Group LLC",
+  "org_type": "other",
+  "target": "SPP's Load Safe Harbor Limit on delivery point costs (ER27-577)",
+  "overall_summary": "Svolgere moves to intervene and supports an allocation that protects other customers and gives the requester a clear obligation. It asks SPP to report per-study cost data annually, to clarify how the limit applies to phases and related requests, and to spell out security and payment terms before adoption.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support an allocation of large-load project costs that protects other transmission customers and gives the requesting customer a clear financial obligation.",
+      "concern": "Supports cost protection with a clear obligation.",
+      "bins": [
+        "pr:cost",
+        "rg:spp"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "the annual filing should report requested load in MW, total upgrade cost, cost per MW and the upgrade's in-service date.",
+      "concern": "Annual filing should report per-study cost data.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "SPP should also set forth a criterion to determine which requests would be considered individually, and which would be considered part of the same overall project.",
+      "concern": "Set a rule against splitting requests.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "I favor these provisions and would specify the information needed to use them.",
+      "concern": "Favors security reduction and waiver, with defined information.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "Any change to the limits should be considered prospectively through the applicable filing process.",
+      "concern": "Limit changes should apply prospectively.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Clear cost split with prospective changes",
+      "stance": "support",
+      "description": "Supports the limit's boundary between Base Plan allocation and direct assignment and asks that changes apply prospectively after review of the data.",
+      "quote_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Report study costs annually",
+      "stance": "neutral",
+      "description": "Accepts SPP's offer to add average costs to its annual filing and asks for estimated and actual figures by study.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Define a single project",
+      "stance": "neutral",
+      "description": "Asks for a criterion on which requests count as one project and a worked multi-phase example.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Specify security terms",
+      "stance": "support",
+      "description": "Favors yearly security reductions and waivers and asks for annual listings, written decisions and non-overlapping instruments.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "SPP's safe harbor limit",
+      "stance": "support",
+      "description": "Backs the limit and asks for defined procedures before adoption.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5023",
+  "proceeding": "spp-large-load",
+  "docket": "ER27-577-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5023_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "credit",
+      "registry"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

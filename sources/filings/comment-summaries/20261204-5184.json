@@ -1,0 +1,127 @@
+{
+  "accession": "20261204-5184",
+  "filer": "Edison Electric Institute",
+  "org_type": "trade_assoc",
+  "target": "the large-load filings answering FERC's show cause orders (ER27-484)",
+  "overall_summary": "EEI moves to intervene and supports FERC's effort to reform large-load transmission service. It asks FERC to judge each filing on whether it meets the orders' objectives and not on a single template, to keep security tools flexible while protecting cost recovery, and to respect federal-state jurisdictional lines.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the Commission should evaluate each filing on whether it achieves the objectives of the show cause orders, rather than on whether it conforms to a single template.",
+      "concern": "Judge filings on objectives and allow regional variation.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "EEI supports this principle.",
+      "concern": "Large loads should pay their share and give financial protection.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Importantly, the principle does not require a one-size-fits-all mechanism for achieving those protections.",
+      "concern": "No single mechanism is needed for customer protection.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "transmission owners financing critical infrastructure must retain an adequate pathway to recover their prudently incurred costs and a reasonable return on their investment.",
+      "concern": "Transmission owners need cost recovery and a return.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "The Commission should continue to respect federal-state jurisdictional lines.",
+      "concern": "Keep the federal and state split intact.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 2
+    },
+    {
+      "id": 6,
+      "text": "Cooperative federalism is both the most legally durable path and the fastest path to bringing large loads online reliably and affordably.",
+      "concern": "Cooperation with states is the durable path.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Evaluate filings on objectives",
+      "stance": "support",
+      "description": "Supports the show cause orders' balance and asks FERC to encourage regional innovation and honor working agreements and processes.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Fair share plus owner cost recovery",
+      "stance": "support",
+      "description": "Agrees large loads should pay their fair share and asks that transmission owners keep a path to recover prudent costs and a return.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Flexible security tools",
+      "stance": "support",
+      "description": "Backs a range of tools, including security, minimum terms, exit fees and direct assignment, fitted to each system.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Respect federal-state lines",
+      "stance": "support",
+      "description": "Asks FERC to keep state authority over retail service and treat state-approved large-load tariffs as complementary.",
+      "quote_ids": [
+        5,
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5184",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5184_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit",
+      "procedure",
+      "retail"
+    ],
+    "rg": []
+  }
+}

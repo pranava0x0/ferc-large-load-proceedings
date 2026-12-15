@@ -1,0 +1,86 @@
+{
+  "accession": "20261207-5262",
+  "filer": "American Public Power Association and 2 others",
+  "org_type": "trade_assoc",
+  "target": "NERC's proposed registration of computational load owners and operators (RR27-1)",
+  "overall_summary": "APPA, LPPC and TAPS answer commenters who suggest reliability duties could be imposed through utility tariffs. They ask FERC to approve NERC's registration petition without remand or further proceedings, because registration lets enforceable duties reach the entities that control load performance.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Federal Energy Regulatory Commission (Commission) should approve the North American Electric Reliability Corporation's (NERC) proposed criteria for registering owners and operators of computational load sites.",
+      "concern": "Approve NERC's registration criteria.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "they should be directly accountable for taking them rather than leaving their serving utilities to secure and enforce that performance.",
+      "concern": "Load owners should answer directly for reliability duties.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "registration allows enforceable obligations to directly reach the entities able to control that performance.",
+      "concern": "Registration reaches the entity that controls the load.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "NERC already considered utility-administered requirements as an alternative to direct registration",
+      "concern": "The tariff alternative was already weighed.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Register computational load operators",
+      "stance": "support",
+      "description": "Supports direct NERC registration so that load owners and operators are accountable, and not their serving utilities.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "No remand or further proceedings",
+      "stance": "support",
+      "description": "Says NERC already considered utility-administered requirements and that neither remand nor more proceedings is needed.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261207-5262",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-12-07",
+  "source_text": "sources/filings/text/20261207-5262_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "retail"
+    ],
+    "rg": []
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "accession": "20261204-5228",
+  "filer": "Plus Power",
+  "org_type": "generator_ipp",
+  "target": "ISO-NE's large-load filing and response to the show cause order (ER27-484, EL26-72)",
+  "overall_summary": "Plus Power supports ISO-NE's proposal to study large loads with their supporting generation and asks FERC to preserve it. It asks for three targeted changes for battery storage and objects to ending the section 206 proceeding in full.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Plus Power supports ISO New England's (ISO-NE) proposal to study large loads and their supporting generation together and to let eligible generation meet a load's redispatch instruction.",
+      "concern": "Supports joint study of load and generation.",
+      "bins": [
+        "pr:study",
+        "rg:isone"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The Commission should preserve those provisions but decline the ISO's and the Participating Transmission Owners' request to terminate the section 206 proceeding in full.",
+      "concern": "Keep the 206 proceeding open.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "study charging and discharging on the same timeline, offer a duration limited transmission service, and make storage accreditation transparent before large load customers commit to firm service.",
+      "concern": "Three changes would help storage work for large loads.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "Separating timely, complete paired applications into sequential studies solely because a battery charges would penalize storage without identifying the reliability problem a joint study would miss.",
+      "concern": "Study charging and discharging together.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Support joint load and generation study",
+      "stance": "support",
+      "description": "Supports studying large loads and supporting generation together and letting generation meet a redispatch instruction.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Study battery charging with discharging",
+      "stance": "mixed",
+      "description": "Asks FERC to require both operating modes in the same 90-day study so storage is not pushed into a later cluster.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Offer duration-limited service",
+      "stance": "mixed",
+      "description": "Asks for a duration-limited transmission service and transparent storage accreditation before customers commit to firm service.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Do not terminate the 206 proceeding",
+      "stance": "oppose",
+      "description": "Asks FERC to decline the request to end the show cause proceeding in full.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "ISO-NE's large-load proposal",
+      "stance": "mixed",
+      "description": "Supports key provisions with targeted modifications.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-11",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261204-5228",
+  "proceeding": "sc-isone",
+  "docket": "EL26-72-000",
+  "filed": "2026-12-04",
+  "source_text": "sources/filings/text/20261204-5228_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}
