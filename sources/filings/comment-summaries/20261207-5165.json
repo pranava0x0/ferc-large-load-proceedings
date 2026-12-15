@@ -1,130 +1,72 @@
 {
   "accession": "20261207-5165",
-  "filer": "North American Electric Reliability Corporation and six Regional Entities",
+  "filer": "North American Electric Reliability Corporation and the Regional Entities",
   "org_type": "reliability",
-  "target": "PJM's large load tariff filings in ER27-522 and ER27-531",
-  "overall_summary": "NERC and six Regional Entities move to intervene and report that the reliability provisions of the grid operators' filings are generally consistent with their computational load work. They urge quick harmonization of reliability procedures and ask FERC to accept the comments.",
+  "target": "PJM's large-load tariff filings (ER27-522 and ER27-531)",
+  "overall_summary": "The ERO Enterprise moves to intervene and comments only on matters under section 215. It finds the reliability aspects of the tariff filings generally consistent with its own work on computational loads, and asks FERC to accept its comments and an update on parallel standards efforts.",
   "quotes": [
     {
       "id": 1,
-      "text": "These comments are focused only on matters as related to section 215 of the FPA.",
-      "concern": "Comments are limited to reliability under section 215.",
-      "bins": [
-        "topic:reliability-scope"
-      ],
-      "page": 1
-    },
-    {
-      "id": 2,
       "text": "From a reliability perspective, the Tariff Filings are generally consistent with ERO Enterprise activities under the NERC Petitions and large load action plan.",
-      "concern": "The filings generally match NERC's reliability work.",
+      "concern": "The filings align with NERC's reliability work.",
       "bins": [
-        "th:registry",
+        "th:retail",
         "rg:pjm"
       ],
       "page": 7
     },
     {
-      "id": 3,
-      "text": "all of the proposed Tariffs would include minimum disturbance performance",
-      "concern": "Every proposed tariff includes ride-through requirements.",
-      "bins": [
-        "topic:ride-through"
-      ],
-      "page": 7
-    },
-    {
-      "id": 4,
-      "text": "inclusion of specifics on operational requirements for computational load in RTO/ISO procedures, manuals, and protocols as reflected in most of the Tariff Filings could support harmonization with NERC Reliability Standards as technical understanding and stakeholder processes progress.",
-      "concern": "Putting operating detail in manuals can ease alignment with NERC standards.",
-      "bins": [
-        "topic:harmonization"
-      ],
-      "page": 8
-    },
-    {
-      "id": 5,
+      "id": 2,
       "text": "The ERO Enterprise underscores the value of expeditious harmonization among reliability related procedures as parallel efforts increase the risk of divergence and potential confusion.",
-      "concern": "Harmonize quickly to avoid divergence.",
+      "concern": "Tariff and NERC requirements should be harmonized quickly.",
       "bins": [
-        "topic:harmonization",
         "th:procedure"
       ],
       "page": 8
     },
     {
-      "id": 6,
-      "text": "the drafting teams include representatives employed on computational load matters at the Electric Reliability Council of Texas, ISO-NE, and PJM.",
-      "concern": "PJM staff take part in NERC drafting.",
+      "id": 3,
+      "text": "the ERO Enterprise respectfully requests that the Commission accept the comments herein.",
+      "concern": "Asks FERC to accept the comments.",
       "bins": [
-        "topic:ride-through",
-        "rg:pjm"
+        "th:procedure"
       ],
-      "page": 8
+      "page": 9
     }
   ],
   "bins": [
     {
-      "key": "topic:reliability-scope",
-      "name": "Comments confined to section 215",
-      "stance": "neutral",
-      "description": "The reliability organizations limit their comments to section 215 matters.",
+      "key": "th:retail",
+      "name": "Tariff reliability terms align with NERC",
+      "stance": "support",
+      "description": "Finds the reliability provisions generally consistent with the ERO Enterprise's petitions and large load action plan, within section 215.",
       "quote_ids": [
         1
       ]
     },
     {
-      "key": "th:registry",
-      "name": "Filings match computational load work",
-      "stance": "support",
-      "description": "They find the reliability provisions generally consistent with NERC's petitions and action plan.",
+      "key": "th:procedure",
+      "name": "Harmonize parallel efforts",
+      "stance": "neutral",
+      "description": "Stresses expeditious harmonization between RTO and ISO procedures and NERC standards and reports on its coordination and ride-through project.",
       "quote_ids": [
-        2
+        2,
+        3
       ]
     },
     {
       "key": "rg:pjm",
-      "name": "PJM reliability terms broadly consistent",
+      "name": "Filing consistent with NERC activities",
       "stance": "support",
-      "description": "Their consistency finding covers PJM's filings and they note PJM's part in NERC drafting.",
+      "description": "Reliability aspects of this region's filing are generally consistent with ERO Enterprise activities.",
       "quote_ids": [
-        2,
-        6
-      ]
-    },
-    {
-      "key": "topic:ride-through",
-      "name": "Ride-through work continues",
-      "stance": "neutral",
-      "description": "They note ride-through requirements in all proposed tariffs and PJM's role in NERC drafting teams.",
-      "quote_ids": [
-        3,
-        6
-      ]
-    },
-    {
-      "key": "topic:harmonization",
-      "name": "Harmonize reliability procedures quickly",
-      "stance": "support",
-      "description": "They say detail in procedures and prompt alignment reduce the risk of divergence.",
-      "quote_ids": [
-        4,
-        5
-      ]
-    },
-    {
-      "key": "th:procedure",
-      "name": "Parallel processes risk divergence",
-      "stance": "neutral",
-      "description": "They say parallel efforts increase the risk of divergence and confusion.",
-      "quote_ids": [
-        5
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -137,7 +79,7 @@
     "pr": [],
     "th": [
       "procedure",
-      "registry"
+      "retail"
     ],
     "rg": [
       "pjm"

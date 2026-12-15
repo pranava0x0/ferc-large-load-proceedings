@@ -45,13 +45,10 @@ test("every response to MISO's LARS filing shows which side it takes", () => {
   // MISO is the applicant. Its later answers arrive from eLibrary under its full name.
   const responses = g.docs.filter((d) => !/^(?:MISO$|Midcontinent Independent System Operator)/.test(d.filer) && !/^Individual/i.test(d.filer) && d.kind !== "filing");
   assert.ok(responses.length >= 20, `only ${responses.length} LARS responses`);
-  // A motion to consolidate dockets takes no side on LARS; its row shows what it asks instead.
-  const consolidation = (d) => d.kind === "motion" && /\bto consolidate proceedings\b/i.test(d.title);
-  for (const d of responses.filter(consolidation)) assert.ok(d.position, `${d.filer} (${d.accession}) shows nothing read`);
-  for (const d of responses.filter((d) => !consolidation(d))) assert.ok(d.side || d.stance, `${d.filer} (${d.accession}) shows no side`);
+  for (const d of responses) assert.ok(d.side || d.stance, `${d.filer} (${d.accession}) shows no side`);
   // A party's own comments or protest carries a stance read from its text, so the list reads one way.
   // (An answer to another party's motion can be labeled by its title instead.)
-  const own = responses.filter((d) => !/answer/i.test(d.kind) && !consolidation(d));
+  const own = responses.filter((d) => !/answer/i.test(d.kind));
   assert.ok(own.length >= 18, `only ${own.length} LARS comments and protests`);
   for (const d of own) assert.ok(d.position && /LARS/.test(d.stance || ""), `${d.filer} (${d.accession}): "${d.stance || d.side}" is not a read stance on LARS`);
   const nipsco = g.docs.find((d) => d.accession === "20261022-5130");
@@ -72,8 +69,8 @@ test("the discussion page leads with positions and drops procedure-only dockets"
   const cards = html.slice(html.indexOf('id="positions"'), html.indexOf("</section>", html.indexOf('id="positions"'))).match(/<article /g) || [];
   assert.ok(cards.length >= 9, `only ${cards.length} positions on the LARS page`);
   assert.doesNotMatch(html, /<p class="meta">\s*·| · · /, "a position card has an empty label");
-  // ER27-526 now has read replies; the motion for more time that once made its whole page stays off it.
-  assert.doesNotMatch(read("docs", "reading", "discussion-er27-526.html"), /20261118-5011/, "an extension motion reached a discussion page");
+  // ER27-526 had only an extension motion until Dec 2026 replies were read, so it had no page. It now has real positions.
+  assert.match(read("docs", "reading", "discussion-er27-526.html"), /<h2>Positions read for this site<\/h2>/, "a discussion page leads with positions, never an extension motion alone");
   assert.match(execFileSync(process.execPath, ["tools/build-filing-readers.mjs", "--check"], { cwd: ROOT, encoding: "utf8" }), /Readers verified/);
 });
 

@@ -1,226 +1,70 @@
 {
   "accession": "20261203-5115",
-  "filer": "Base Power, Inc.",
-  "org_type": "demand_flex",
-  "target": "the NYISO and New York Transmission Owners large load filings (ER27-517 and ER27-529)",
-  "overall_summary": "Base supports the NYISO and Transmission Owner filings subject to three changes: study utility-grade battery fleets alongside network upgrades, model them at the transmission node where they give relief, and credit the relief and capacity value to the large load that pays for them.",
+  "filer": "Base Power Company",
+  "org_type": "generator_ipp",
+  "target": "NYISO's and the New York transmission owners' large-load filings (ER27-517, ER27-529)",
+  "overall_summary": "Base Power moves to intervene and supports the effort to speed large load interconnection while protecting other customers. It asks the operator to study distribution-connected battery fleets as alternatives to network upgrades, model them at the nodes where they deliver relief, and credit the relief to a large load that funds them.",
   "quotes": [
     {
       "id": 1,
-      "text": "Base supports the Commission’s effort through its June 18, 2026 Order,4 and NYISO’s and the NYTOs’ proposals to establish clear procedures for interconnecting large loads while protecting other customers from cost shifting",
-      "concern": "Base supports the proposals to set clear procedures and protect customers.",
+      "text": "Base supports the Commission's effort",
+      "concern": "Supports the show cause effort and the region's proposals.",
       "bins": [
-        "pr:study",
-        "pr:cost",
         "rg:nyiso"
       ],
       "page": 1
     },
     {
       "id": 2,
-      "text": "While curtailable service may let a large load connect sooner, it does not create additional network capacity, and the underlying constraint must still be addressed by conventional transmission network investments on conventional timelines.",
-      "concern": "Curtailable service speeds connection but adds no network capacity.",
+      "text": "First, NYISO and the NYTOs should evaluate existing and planned utility-grade battery fleets in large load transmission studies on equal footing with conventional network upgrades, alternative transmission technologies, and generation resources that obviate or defer the need for a network upgrade.",
+      "concern": "Study battery fleets on equal footing with network upgrades.",
       "bins": [
-        "pr:flex",
-        "topic:battery-fleets-as-transmission-solutions"
+        "pr:study"
       ],
-      "page": 3
+      "page": 2
     },
     {
       "id": 3,
-      "text": "That list consists of wires and hardware technologies and does not name utility-grade battery fleets.",
-      "concern": "NYISO's list of alternative technologies omits battery fleets.",
-      "bins": [
-        "pr:study",
-        "topic:battery-fleets-as-transmission-solutions",
-        "rg:nyiso"
-      ],
-      "page": 6
-    },
-    {
-      "id": 4,
-      "text": "Base therefore requests that existing and planned utility-grade battery fleets be evaluated in large load transmission studies on equal footing with conventional network upgrades and generation resources",
-      "concern": "Battery fleets should be studied on equal footing.",
-      "bins": [
-        "pr:study",
-        "topic:battery-fleets-as-transmission-solutions"
-      ],
-      "page": 6
-    },
-    {
-      "id": 5,
-      "text": "Utility-grade battery fleets should therefore be represented in large load interconnection and planning studies at the transmission nodes they sit behind, on a shift factor basis, rather than as a single zonal load reduction.",
-      "concern": "Model battery fleets node by node.",
-      "bins": [
-        "pr:study",
-        "topic:nodal-modeling-of-batteries"
-      ],
-      "page": 7
-    },
-    {
-      "id": 6,
-      "text": "A resource should be evaluated by what it can do, not by how it connects.",
-      "concern": "Judge resources by capability.",
-      "bins": [
-        "topic:battery-fleets-as-transmission-solutions"
-      ],
-      "page": 8
-    },
-    {
-      "id": 7,
-      "text": "When a large load funds utility-grade battery fleets that relieve a transmission constraint, the benefit should accrue to the load that paid for them.",
-      "concern": "The funding load should get the benefit.",
-      "bins": [
-        "pr:cost",
-        "pr:proximate",
-        "topic:credit-funded-battery-relief"
-      ],
-      "page": 9
-    },
-    {
-      "id": 8,
-      "text": "Base encourages NYISO to ensure the framework works for aggregated utility-grade battery fleets.",
-      "concern": "Partner Resource Arrangements should work for battery fleets.",
-      "bins": [
-        "pr:colo",
-        "topic:credit-funded-battery-relief"
-      ],
-      "page": 10
-    },
-    {
-      "id": 9,
-      "text": "And because the relief can avoid or defer a network upgrade, it avoids costs that could otherwise be recovered from all customers.",
-      "concern": "Battery relief can spare all customers upgrade costs.",
+      "text": "Third, when a large load funds utility-grade battery fleets, the resulting transmission relief and capacity delivered by those fleets should be attributable to that large load, even if a third party operates them.",
+      "concern": "Relief from a load-funded fleet should be credited to that load.",
       "bins": [
         "pr:cost"
       ],
-      "page": 11
-    },
-    {
-      "id": 10,
-      "text": "Treatment of this kind should therefore be tied to enforceable performance commitments, including telemetry at the nodes the study relied on, periodic testing of delivered relief, and a defined consequence if a resource underperforms",
-      "concern": "Credit should carry enforceable performance conditions.",
-      "bins": [
-        "topic:battery-performance-commitments",
-        "th:adequacy"
-      ],
-      "page": 11
+      "page": 2
     }
   ],
   "bins": [
     {
+      "key": "rg:nyiso",
+      "name": "Supports the filing's aims",
+      "stance": "support",
+      "description": "Supports the effort to speed large load interconnection while protecting other customers from cost shifting.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
       "key": "pr:study",
-      "name": "Study battery fleets like network upgrades",
+      "name": "Study battery fleets as alternatives",
       "stance": "mixed",
-      "description": "Base asks that fleets be named among the alternatives Transmission Owners must evaluate and be modeled at their transmission nodes.",
-      "quote_ids": [
-        1,
-        3,
-        4,
-        5
-      ]
-    },
-    {
-      "key": "pr:cost",
-      "name": "Credit relief to the funding load",
-      "stance": "mixed",
-      "description": "Base supports protection from cost shifting and asks that load-funded relief reduce that load's upgrade cost or curtailment.",
-      "quote_ids": [
-        1,
-        7,
-        9
-      ]
-    },
-    {
-      "key": "pr:flex",
-      "name": "Batteries can reduce curtailment exposure",
-      "stance": "mixed",
-      "description": "Base says curtailable service adds no network capacity and that funded fleets should lower a load's curtailment exposure.",
+      "description": "Asks that existing and planned utility-grade battery fleets be evaluated in large load studies on equal footing with network upgrades and modeled at the nodes where they deliver relief.",
       "quote_ids": [
         2
       ]
     },
     {
-      "key": "pr:colo",
-      "name": "Partner resources should include battery fleets",
-      "stance": "support",
-      "description": "Base supports NYISO's Partner Resource Arrangement and wants battery fleets to qualify.",
-      "quote_ids": [
-        8
-      ]
-    },
-    {
-      "key": "pr:proximate",
-      "name": "Funded resources need not sit onsite",
-      "stance": "neutral",
-      "description": "Base describes third-party fleets funded by a load whose relief should be attributed to that load.",
-      "quote_ids": [
-        7
-      ]
-    },
-    {
-      "key": "topic:battery-fleets-as-transmission-solutions",
-      "name": "Treat battery fleets as transmission solutions",
-      "stance": "support",
-      "description": "Base says fleets can relieve constraints in months and should be judged by capability.",
-      "quote_ids": [
-        2,
-        3,
-        4,
-        6
-      ]
-    },
-    {
-      "key": "topic:nodal-modeling-of-batteries",
-      "name": "Model battery fleets at each node",
-      "stance": "support",
-      "description": "Base asks for shift factor modeling in place of a single zonal reduction.",
-      "quote_ids": [
-        5
-      ]
-    },
-    {
-      "key": "topic:credit-funded-battery-relief",
-      "name": "Attribute value to load that pays",
-      "stance": "support",
-      "description": "Base asks that transmission relief and capacity value follow the load that funds the fleet.",
-      "quote_ids": [
-        7,
-        8
-      ]
-    },
-    {
-      "key": "topic:battery-performance-commitments",
-      "name": "Tie credit to enforceable performance",
-      "stance": "support",
-      "description": "Base proposes telemetry, testing and consequences for underperformance.",
-      "quote_ids": [
-        10
-      ]
-    },
-    {
-      "key": "th:adequacy",
-      "name": "Count battery capacity when it delivers",
-      "stance": "support",
-      "description": "Base says capacity from fleets should count for a load's needs when it performs.",
-      "quote_ids": [
-        10
-      ]
-    },
-    {
-      "key": "rg:nyiso",
-      "name": "Support New York filings with changes",
+      "key": "pr:cost",
+      "name": "Credit load-funded battery relief",
       "stance": "mixed",
-      "description": "Base asks FERC to accept the NYISO and Transmission Owner filings with three modifications.",
+      "description": "Asks that transmission relief from battery fleets a large load funds be attributable to that load, even if a third party operates them.",
       "quote_ids": [
-        1,
         3
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -231,15 +75,10 @@
   "source_text": "sources/filings/text/20261203-5115_001.txt",
   "lenses": {
     "pr": [
-      "colo",
       "cost",
-      "flex",
-      "proximate",
       "study"
     ],
-    "th": [
-      "adequacy"
-    ],
+    "th": [],
     "rg": [
       "nyiso"
     ]

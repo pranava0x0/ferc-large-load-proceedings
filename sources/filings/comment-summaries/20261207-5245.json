@@ -1,14 +1,14 @@
 {
   "accession": "20261207-5245",
   "filer": "Bloom Energy Corporation",
-  "org_type": "other",
-  "target": "MISO's proposed Grid Responsive Integration Transmission Service (ER27-527)",
-  "overall_summary": "Bloom protests one issue: under GRITS a large load with its own co-located generation must reserve transmission service for energy that does not use the grid, and the generator's accreditation is capped at the firm quantity bought. Bloom asks FERC to let such loads elect any firm quantity from zero to gross load and to cap accreditation at the load's forecast demand.",
+  "org_type": "generator_ipp",
+  "target": "MISO's Grid Responsive Integration Transmission Service, GRITS (ER27-527)",
+  "overall_summary": "Bloom Energy files a limited protest on one issue. It asks FERC to direct MISO to let a large load served partly by its own generation elect any firm GRITS quantity from zero to gross load, without reserving transmission for energy its generator delivers at the same substation, and to cap the generator's accreditation at the associated load's forecast demand.",
   "quotes": [
     {
       "id": 1,
-      "text": "A large load that brings its own generation to the grid should be able to take firm service for the portion of its demand the grid serves, pay only for that service, and receive full capacity credit for the generation it owns. GRITS does not allow that.",
-      "concern": "Self-supplying loads should pay only for grid service and keep capacity credit.",
+      "text": "A large load that brings its own generation to the grid should be able to take firm service for the portion of its demand the grid serves, pay only for that service, and receive full capacity credit for the generation it owns.",
+      "concern": "Firm service should cover only what the grid serves.",
       "bins": [
         "pr:colo",
         "rg:miso"
@@ -17,122 +17,78 @@
     },
     {
       "id": 2,
-      "text": "The customer must therefore either pay for firm service it does not need or accept interruption of the load its own generation is serving, and it loses capacity credit for generation it already owns.",
-      "concern": "Customers face paying for unneeded service or interruption, and lose capacity credit.",
+      "text": "GRITS does not allow that.",
+      "concern": "MISO's proposal does not allow this.",
       "bins": [
-        "pr:colo",
-        "pr:cost"
+        "pr:colo"
       ],
       "page": 1
     },
     {
       "id": 3,
-      "text": "For a large load served by a ZG Resource at the same substation, these rules require the customer to reserve transmission service for energy that does not flow over the Transmission System.",
-      "concern": "Reservations are required for energy that never crosses the grid.",
+      "text": "The customer must therefore either pay for firm service it does not need or accept interruption of the load its own generation is serving, and it loses capacity credit for generation it already owns.",
+      "concern": "Customers pay for unneeded firm service or lose load and capacity credit.",
       "bins": [
         "pr:colo",
-        "pr:cost"
+        "th:adequacy"
       ],
-      "page": 2
+      "page": 1
     },
     {
       "id": 4,
-      "text": "That concern does not require a transmission reservation or an interruption for energy a co-located generator delivers at the same substation.",
-      "concern": "Gross billing concerns do not justify reservations or interruption.",
+      "text": "The Commission should direct MISO to allow a Large Load Transmission Customer whose load is served in part by a ZG Resource to elect any Firm GRITS quantity from zero to its gross load",
+      "concern": "Let customers choose any firm quantity from zero to gross load.",
       "bins": [
-        "pr:cost"
+        "pr:flex"
       ],
       "page": 3
     },
     {
       "id": 5,
-      "text": "MISO should not make that choice for the customer.",
-      "concern": "The customer should decide how its own generation is treated.",
+      "text": "The ZG Resource's accreditation should therefore be capped at the portion of the Coincident Peak Demand forecast attributable to the ZG Associated Load",
+      "concern": "Cap accreditation at the associated load's forecast peak.",
       "bins": [
-        "pr:colo",
-        "pr:flex"
-      ],
-      "page": 3
-    },
-    {
-      "id": 6,
-      "text": "The ZG Resource’s accreditation should therefore be capped at the portion of the Coincident Peak Demand forecast attributable to the ZG Associated Load",
-      "concern": "Accreditation should be capped at the associated load's forecast demand.",
-      "bins": [
-        "th:adequacy",
-        "topic:capacity-accreditation"
+        "th:adequacy"
       ],
       "page": 4
-    },
-    {
-      "id": 7,
-      "text": "The Commission should direct MISO to allow a Large Load Transmission Customer whose load is served in part by a ZG Resource to elect any Firm GRITS quantity from zero to its gross load, without reserving transmission service for energy the ZG Resource delivers at the same substation.",
-      "concern": "Let co-located loads choose any firm quantity from zero to gross load.",
-      "bins": [
-        "pr:colo",
-        "pr:flex"
-      ],
-      "page": 3
     }
   ],
   "bins": [
     {
       "key": "pr:colo",
-      "name": "Treat self-supplied load on net basis",
+      "name": "Co-located generation penalized under GRITS",
       "stance": "oppose",
-      "description": "Bloom opposes GRITS rules that require transmission reservations for energy co-located generation delivers at the same substation.",
+      "description": "Argues GRITS forces a co-located customer to buy firm service for energy that never uses the transmission system or accept interruption of load its own generator serves.",
       "quote_ids": [
         1,
         2,
-        3,
-        5,
-        7
-      ]
-    },
-    {
-      "key": "pr:cost",
-      "name": "Charge only for grid service used",
-      "stance": "oppose",
-      "description": "Bloom objects to paying for firm service it says is not needed, while accepting gross billing for regulation and black start.",
-      "quote_ids": [
-        2,
-        3,
-        4
+        3
       ]
     },
     {
       "key": "pr:flex",
-      "name": "Let customers choose firm quantity",
+      "name": "Let customers elect firm quantity",
       "stance": "oppose",
-      "description": "Bloom says the customer should pick its firm quantity, from zero to gross load.",
+      "description": "Asks FERC to direct a compliance filing letting customers elect any firm quantity from zero to gross load.",
       "quote_ids": [
-        5,
-        7
+        4
       ]
     },
     {
       "key": "th:adequacy",
-      "name": "Cap accreditation at associated load demand",
+      "name": "Accredit own generation fully",
       "stance": "oppose",
-      "description": "Bloom asks that accreditation follow the associated load's peak forecast instead of the firm quantity bought.",
+      "description": "Objects to capping accreditation at the firm GRITS quantity and asks for a cap at the associated load's forecast demand.",
       "quote_ids": [
-        6
-      ]
-    },
-    {
-      "key": "topic:capacity-accreditation",
-      "name": "Full capacity credit for owned generation",
-      "stance": "oppose",
-      "description": "Bloom says capping accreditation at the firm quantity strips credit from generation the customer owns.",
-      "quote_ids": [
-        6
+        3,
+        5
       ]
     },
     {
       "key": "rg:miso",
-      "name": "Change MISO's GRITS co-location rules",
-      "stance": "oppose",
-      "description": "Bloom protests MISO's rules for co-located generation serving GRITS load.",
+      "name": "MISO's GRITS proposal",
+      "stance": "mixed",
+      "description": "Limited protest on one issue, and does not contest MISO's gross billing for regulation and black start charges.",
       "quote_ids": [
         1
       ]
@@ -140,7 +96,7 @@
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -152,7 +108,6 @@
   "lenses": {
     "pr": [
       "colo",
-      "cost",
       "flex"
     ],
     "th": [

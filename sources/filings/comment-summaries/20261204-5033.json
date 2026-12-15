@@ -2,189 +2,79 @@
   "accession": "20261204-5033",
   "filer": "North American Electric Reliability Corporation",
   "org_type": "reliability",
-  "target": "NERC's petition to register computational load entities (RR27-1) and the comments of EdgeConneX, Electricity Customer Alliance, QTS and the Data Center Coalition",
-  "overall_summary": "NERC asks leave to answer four commenters and asks FERC to approve its computational load registry criteria on an expedited basis without directing changes. It says the criteria are within section 215, give notice and appeal rights, are justified by reliability gaps and are clear for multi-tenant sites.",
+  "target": "NERC's computational load registry criteria petition (RR27-1)",
+  "overall_summary": "NERC moves for leave to answer comments by EdgeConneX, Electricity Customer Alliance, QTS and the Data Center Coalition. It maintains the registry criteria are within the Federal Power Act, supported by its registration framework and clear, and asks FERC to approve the revisions without directing more changes.",
   "quotes": [
     {
       "id": 1,
-      "text": "The plain language of section 215 of the Federal Power Act20 does not exclude all “end users” from “user[s] of the Bulk Power System”",
-      "concern": "Section 215 can reach end users.",
+      "text": "NERC respectfully requests that the Commission approve the proposed revisions to the NERC Rules of Procedure",
+      "concern": "Approve the registry criteria.",
       "bins": [
-        "th:retail",
-        "topic:section-215-user-definition"
+        "th:retail"
       ],
-      "page": 6
+      "page": 22
     },
     {
       "id": 2,
-      "text": "An “end user” is simply one category of “user” subject to FERC’s and the ERO’s jurisdiction",
-      "concern": "End users are a kind of user.",
+      "text": "The NERC Registry Criteria Petition provides an accurate and complete record for the Commission's decision-making",
+      "concern": "The petition record is complete.",
       "bins": [
-        "topic:section-215-user-definition"
+        "th:procedure"
       ],
-      "page": 8
+      "page": 4
     },
     {
       "id": 3,
-      "text": "Therefore, Commission precedent preserved FERC’s ability to regulate users with an “indirect” connection to the Bulk Power System",
-      "concern": "Indirectly connected customers can be users.",
-      "bins": [
-        "th:retail",
-        "topic:section-215-user-definition"
-      ],
-      "page": 9
-    },
-    {
-      "id": 4,
-      "text": "the electrical behavior of computational loads causes direct impacts on the stability40 of the Bulk Power System that, at scale, can lead to the very events Congress enacted section 215 to prevent.",
-      "concern": "Computational loads threaten grid stability at scale.",
-      "bins": [
-        "th:registry",
-        "topic:computational-load-reliability-risk"
-      ],
-      "page": 11
-    },
-    {
-      "id": 5,
-      "text": "entities are not responsible for compliance prior to going through the registration process to determine whether they should be added to the NERC Compliance Registry.",
-      "concern": "Duties start only after registration.",
-      "bins": [
-        "topic:registration-due-process"
-      ],
-      "page": 14
-    },
-    {
-      "id": 6,
-      "text": "NERC’s processes provide ample due process for those entities who do not believe the criteria was applied appropriately or consistently to their circumstances.",
-      "concern": "Appeals give adequate due process.",
-      "bins": [
-        "topic:registration-due-process"
-      ],
-      "page": 16
-    },
-    {
-      "id": 7,
-      "text": "all proposed requirements addressing computational load assign responsibility to either an existing registered entity or a proposed functional entity type.",
-      "concern": "Each requirement has a responsible entity.",
-      "bins": [
-        "th:registry",
-        "topic:computational-load-reliability-risk"
-      ],
-      "page": 17
-    },
-    {
-      "id": 8,
-      "text": "multiple tenants operating a Computational Load Site could meet the definition of Computational Load Operator",
-      "concern": "Tenants can be operators and may designate one.",
-      "bins": [
-        "topic:tenant-responsibility"
-      ],
-      "page": 20
-    },
-    {
-      "id": 9,
-      "text": "NERC notes that it lacks authority to require entities to modify existing agreements or to enter into a new agreement to explicitly assign Reliability Standards compliance responsibilities",
-      "concern": "NERC cannot force tenants and owners to allocate duties.",
-      "bins": [
-        "topic:tenant-responsibility"
-      ],
-      "page": 20
-    },
-    {
-      "id": 10,
-      "text": "NERC appreciates QTS supporting approval of the proposed registry criteria but disagrees that the Commission should direct further revisions.",
-      "concern": "No further revisions should be directed.",
+      "text": "NERC does not need to further revise the proposed registry criteria",
+      "concern": "No further revisions are needed.",
       "bins": [
         "th:procedure"
       ],
       "page": 22
     },
     {
-      "id": 11,
-      "text": "NERC also respectfully requests the Commission grant the motion for leave to answer as it assists the Commission in its decision-making.",
-      "concern": "Leave to answer and expedited treatment.",
+      "id": 4,
+      "text": "NERC will continue to monitor computational total connected Load and connection voltage with respect to the aggregate risks",
+      "concern": "NERC will keep watching aggregate risk.",
       "bins": [
-        "th:procedure"
+        "th:registry"
       ],
-      "page": 23
+      "page": 22
     }
   ],
   "bins": [
     {
       "key": "th:retail",
-      "name": "Section 215 reaches large end users",
+      "name": "Registry criteria are within FPA authority",
       "stance": "support",
-      "description": "NERC says the statute covers all users, including end users with indirect connections, within the limits of its reliability purpose.",
+      "description": "Defends the registration criteria as within the Federal Power Act and asks FERC to approve the Rules of Procedure revisions.",
       "quote_ids": [
-        1,
-        3
+        1
       ]
     },
     {
-      "key": "topic:section-215-user-definition",
-      "name": "Do not narrow who is a user",
+      "key": "th:procedure",
+      "name": "Record complete, no added revisions",
       "stance": "support",
-      "description": "NERC rejects readings that exclude end users or require a direct connection.",
+      "description": "Says the petition gives a complete record and the Commission need not direct additional revisions.",
       "quote_ids": [
-        1,
         2,
         3
       ]
     },
     {
       "key": "th:registry",
-      "name": "Register computational loads to close gaps",
-      "stance": "support",
-      "description": "NERC says load behavior can destabilize the grid and each proposed requirement needs a responsible registered entity.",
+      "name": "Monitor connected load and voltage",
+      "stance": "neutral",
+      "description": "Reserves the right to propose further registry criteria changes after monitoring aggregate risks.",
       "quote_ids": [
-        4,
-        7
-      ]
-    },
-    {
-      "key": "topic:computational-load-reliability-risk",
-      "name": "Load behavior creates reliability risk",
-      "stance": "support",
-      "description": "NERC ties registration to the stability effects of computational loads and the gaps it identified.",
-      "quote_ids": [
-        4,
-        7
-      ]
-    },
-    {
-      "key": "topic:registration-due-process",
-      "name": "Existing registration process gives certainty",
-      "stance": "support",
-      "description": "NERC says duties attach only after registration and that review panels, board appeals and Commission appeals are available.",
-      "quote_ids": [
-        5,
-        6
-      ]
-    },
-    {
-      "key": "topic:tenant-responsibility",
-      "name": "Owner and operator roles handle tenants",
-      "stance": "support",
-      "description": "NERC says tenants can be operators and may agree on one responsible entity, though NERC cannot require such agreements.",
-      "quote_ids": [
-        8,
-        9
-      ]
-    },
-    {
-      "key": "th:procedure",
-      "name": "Approve quickly without further revisions",
-      "stance": "support",
-      "description": "NERC asks for leave to answer, expedited approval and no directed revisions.",
-      "quote_ids": [
-        10,
-        11
+        4
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },

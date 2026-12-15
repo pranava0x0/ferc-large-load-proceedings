@@ -1,14 +1,14 @@
 {
   "accession": "20261204-5255",
   "filer": "Data Center Coalition",
-  "org_type": "trade_assoc",
-  "target": "ISO-NE's large-load tariff filing",
-  "overall_summary": "The Data Center Coalition protests ISO-NE's large load framework as discriminatory and an intrusion on state retail authority. It asks the Commission to reject the bring-your-own-new-capacity requirement and the price-based curtailment mechanism and to order changes on non-firm rates, grandfathering, the cost recovery agreement, security and operating requirements.",
+  "org_type": "data_center",
+  "target": "ISO-NE's large-load integration filing (ER27-484)",
+  "overall_summary": "DCC commends ISO-NE for its effort and for the defined study process and cost posting, but protests that the framework would undermine the show cause order's objectives. It argues the filing denies large loads comparable transmission access, imposes a bring-your-own-capacity rule and price-based curtailment, and intrudes on state retail authority, and asks FERC to issue an order consistent with its protest.",
   "quotes": [
     {
       "id": 1,
-      "text": "the Filing would erect new barriers to entry for Large Loads, introduce significant new uncertainty about the terms on which they may obtain service",
-      "concern": "The framework creates barriers and uncertainty.",
+      "text": "DCC commends ISO-NE and the PTOs for the substantial effort reflected in the Filing.",
+      "concern": "Credits the effort in the filing.",
       "bins": [
         "rg:isone"
       ],
@@ -16,305 +16,109 @@
     },
     {
       "id": 2,
-      "text": "DCC respectfully requests that the Commission reject the proposed BYONC requirement and mandatory price-based curtailment mechanism",
-      "concern": "Reject the capacity requirement and price curtailment.",
+      "text": "DCC is concerned that the framework outlined in the Filing would undermine the very objectives that the Show Cause Order sought to advance.",
+      "concern": "The framework works against the order's goals.",
       "bins": [
-        "th:adequacy",
-        "pr:flex",
-        "rg:isone"
+        "pr:study"
       ],
-      "page": 9
+      "page": 6
     },
     {
       "id": 3,
-      "text": "RNS and other legacy transmission services and would be limited to a more restrictive, inferior, set of transmission service products",
-      "concern": "Large loads would lose ordinary transmission service.",
+      "text": "transmission customers serving Large Loads should no longer have access to transmission service comparable to the transmission service that is available to serve every other load in New England.",
+      "concern": "The filing denies large loads comparable access.",
       "bins": [
-        "topic:comparable-transmission-access"
+        "pr:flex"
       ],
-      "page": 11
+      "page": 6
     },
     {
       "id": 4,
-      "text": "It simply reallocates access to the existing grid and markets away from transmission customers serving Large Loads and toward everyone else",
-      "concern": "Restricting access adds no capacity.",
+      "text": "ISO-NE's BYONC Requirement And Curtailment Framework Unlawfully Intrude On State Authority Over Retail Service",
+      "concern": "Capacity and curtailment rules intrude on state retail authority.",
       "bins": [
-        "th:adequacy",
-        "topic:comparable-transmission-access"
+        "th:retail"
       ],
-      "page": 12
+      "page": 2
     },
     {
       "id": 5,
-      "text": "mandates that require retail customers to procure new generation resources to cover their demand",
-      "concern": "A procurement mandate on retail buyers is a state matter.",
+      "text": "ISO-NE Has Not Demonstrated That Its Proposed BYONC Requirement Is Just And Reasonable",
+      "concern": "The capacity requirement is not shown just and reasonable.",
       "bins": [
-        "th:retail",
         "th:adequacy"
       ],
-      "page": 27
+      "page": 2
     },
     {
       "id": 6,
-      "text": "ISO-NE’s BYONC requirement is inconsistent with the pro forma OATT and must be rejected.",
-      "concern": "The capacity requirement departs from the open access tariff.",
-      "bins": [
-        "th:adequacy"
-      ],
-      "page": 20
-    },
-    {
-      "id": 7,
-      "text": "But the requirement itself has not yet been defined.",
-      "concern": "The new capacity requirement is undefined.",
-      "bins": [
-        "th:adequacy"
-      ],
-      "page": 32
-    },
-    {
-      "id": 8,
-      "text": "Curtailing non-firm service to Eligible Customers serving Large Loads on economic considerations alone",
-      "concern": "Curtailing on price alone is discriminatory.",
-      "bins": [
-        "pr:flex",
-        "topic:curtailment-price"
-      ],
-      "page": 21
-    },
-    {
-      "id": 9,
-      "text": "ISO-NE has offered no comparable record evidence to support its $250/MWh curtailment price.",
-      "concern": "No record evidence supports the $250 price.",
-      "bins": [
-        "topic:curtailment-price"
-      ],
-      "page": 38
-    },
-    {
-      "id": 10,
-      "text": "Transitioning ICDS customers to permanent non-firm service regardless of the reasons they have not achieved the requirements necessary for FCDS serves only to penalize a customer for delays it did not cause.",
-      "concern": "Permanent conversion punishes delays outside the customer's control.",
-      "bins": [
-        "pr:flex",
-        "topic:interim-service-conversion"
-      ],
-      "page": 41
-    },
-    {
-      "id": 11,
-      "text": "customers willing to accept a lower-quality service in order to reduce their impact on the grid will be required to pay the same rate as customers receiving the highest level of service.",
-      "concern": "Non-firm service should not cost the same as firm.",
-      "bins": [
-        "pr:cost",
-        "pr:flex"
-      ],
-      "page": 43
-    },
-    {
-      "id": 12,
-      "text": "The current proposal would require security for the same Large Load Network Upgrades to be posted twice",
-      "concern": "Upgrade security would be posted twice.",
-      "bins": [
-        "th:credit"
-      ],
-      "page": 48
-    },
-    {
-      "id": 13,
-      "text": "The Commission should not accept ISO-NE’s grandfathering proposal as filed.",
-      "concern": "Rewrite the grandfathering terms.",
-      "bins": [
-        "topic:grandfathering",
-        "th:procedure"
-      ],
-      "page": 56
-    },
-    {
-      "id": 14,
-      "text": "The proposal to require the Large Load Entity to enter the CRA intrudes on the states’ authority to determine the allocation of transmission costs among retail customers.",
-      "concern": "Making the retail customer a party intrudes on states.",
-      "bins": [
-        "th:retail",
-        "pr:cost"
-      ],
-      "page": 64
-    },
-    {
-      "id": 15,
-      "text": "the total recovery is limited to an amount reflecting the total cost of the upgrades required for the customer.",
-      "concern": "Cap the recovery charge at upgrade cost.",
+      "text": "Charging The RNS Rate For Inferior Service Is Unjust And Unreasonable",
+      "concern": "Charging the full network rate for lesser service is unjust.",
       "bins": [
         "pr:cost"
       ],
-      "page": 73
-    },
-    {
-      "id": 16,
-      "text": "state expressly that the Exit Fee is reduced by all amounts paid by the customer under the CRA",
-      "concern": "Credit prior payments against the exit fee.",
-      "bins": [
-        "th:credit"
-      ],
-      "page": 75
-    },
-    {
-      "id": 17,
-      "text": "the Commission should require ISO-NE to place the substantive operational requirements and compliance standards in the Tariff",
-      "concern": "Put operating requirements in the tariff.",
-      "bins": [
-        "topic:operating-requirements-in-tariff"
-      ],
-      "page": 77
-    },
-    {
-      "id": 18,
-      "text": "Ideally, where NERC has adopted, or is in the process of adopting, requirements applicable to large loads, ISO-NE and the PTOs would adopt those requirements",
-      "concern": "Align technical requirements with NERC.",
-      "bins": [
-        "topic:operating-requirements-in-tariff",
-        "th:registry"
-      ],
-      "page": 79
+      "page": 2
     }
   ],
   "bins": [
     {
-      "key": "rg:isone",
-      "name": "Reject key parts of ISO-NE's framework",
+      "key": "pr:study",
+      "name": "Framework erects barriers to entry",
       "stance": "oppose",
-      "description": "DCC says the framework creates barriers and uncertainty and asks the Commission to reject two central features and order other changes.",
+      "description": "Says the filing would create new barriers and uncertainty for large loads, though it credits the defined application and study process.",
       "quote_ids": [
-        1,
         2
       ]
     },
     {
-      "key": "th:adequacy",
-      "name": "Reject the bring-your-own-capacity requirement",
+      "key": "pr:flex",
+      "name": "Comparable access and curtailment",
       "stance": "oppose",
-      "description": "The requirement is undefined, adds no capacity, departs from the open access tariff and reaches retail customers, which DCC calls a state matter.",
+      "description": "Argues large loads are denied access to legacy transmission services and that market-price curtailment of non-firm service is discriminatory.",
       "quote_ids": [
-        2,
-        4,
-        5,
-        6,
-        7
-      ]
-    },
-    {
-      "key": "topic:comparable-transmission-access",
-      "name": "Keep ordinary transmission service available",
-      "stance": "oppose",
-      "description": "Large loads would be limited to inferior new services while other customers keep regional network service.",
-      "quote_ids": [
-        3,
-        4
+        3
       ]
     },
     {
       "key": "th:retail",
-      "name": "Leave retail terms to the states",
+      "name": "Intrusion on state retail authority",
       "stance": "oppose",
-      "description": "DCC says the capacity requirement and the cost recovery agreement intrude on state authority over retail service.",
+      "description": "Argues the capacity requirement and the curtailment framework regulate retail service beyond FERC's jurisdiction.",
       "quote_ids": [
-        5,
-        14
+        4
       ]
     },
     {
-      "key": "pr:flex",
-      "name": "Curtail non-firm load only for reliability",
+      "key": "th:adequacy",
+      "name": "Capacity requirement not justified",
       "stance": "oppose",
-      "description": "DCC objects to price-based curtailment, permanent conversion of interim service and a firm-level rate for non-firm service.",
+      "description": "Says ISO-NE has not demonstrated that its bring-your-own-capacity requirement is just and reasonable.",
       "quote_ids": [
-        2,
-        8,
-        10,
-        11
-      ]
-    },
-    {
-      "key": "topic:curtailment-price",
-      "name": "Reject the $250 curtailment price",
-      "stance": "oppose",
-      "description": "Price curtailment is untied to grid conditions, distorts market prices and lacks record support.",
-      "quote_ids": [
-        8,
-        9
-      ]
-    },
-    {
-      "key": "topic:interim-service-conversion",
-      "name": "Extend interim service for outside delays",
-      "stance": "oppose",
-      "description": "Interim service should not become permanently non-firm when delays are beyond the customer's control.",
-      "quote_ids": [
-        10
+        5
       ]
     },
     {
       "key": "pr:cost",
-      "name": "Narrow the cost recovery charge",
-      "stance": "mixed",
-      "description": "DCC supports protecting others from cost shifts but says non-firm rates should be lower, the charge should stop at cost recovery and retail buyers should not sign.",
-      "quote_ids": [
-        11,
-        14,
-        15
-      ]
-    },
-    {
-      "key": "th:credit",
-      "name": "Avoid duplicate security and credit payments",
+      "name": "Network rate charged for inferior service",
       "stance": "oppose",
-      "description": "Security should be posted once and payments should reduce the exit fee.",
+      "description": "Objects to charging the Regional Network Service rate for the new non-firm and interim services.",
       "quote_ids": [
-        12,
-        16
+        6
       ]
     },
     {
-      "key": "topic:grandfathering",
-      "name": "Protect projects already committed",
+      "key": "rg:isone",
+      "name": "ISO-NE's large-load filing",
       "stance": "oppose",
-      "description": "The construction cutoff of June 18, 2026 is too narrow and exempt demand should stay exempt.",
+      "description": "Protests the filing while commending the effort behind it.",
       "quote_ids": [
-        13
-      ]
-    },
-    {
-      "key": "th:procedure",
-      "name": "Apply new rules prospectively",
-      "stance": "oppose",
-      "description": "DCC asks for prospective application and a reasonable implementation period.",
-      "quote_ids": [
-        13
-      ]
-    },
-    {
-      "key": "topic:operating-requirements-in-tariff",
-      "name": "File operating requirements in the tariff",
-      "stance": "mixed",
-      "description": "Ride-through, ramp and other requirements should be in the tariff and aligned with NERC standards.",
-      "quote_ids": [
-        17,
-        18
-      ]
-    },
-    {
-      "key": "th:registry",
-      "name": "Align large load requirements with NERC",
-      "stance": "neutral",
-      "description": "DCC wants regional requirements that differ from NERC justified by a demonstrated need.",
-      "quote_ids": [
-        18
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -326,13 +130,11 @@
   "lenses": {
     "pr": [
       "cost",
-      "flex"
+      "flex",
+      "study"
     ],
     "th": [
       "adequacy",
-      "credit",
-      "procedure",
-      "registry",
       "retail"
     ],
     "rg": [

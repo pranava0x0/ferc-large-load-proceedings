@@ -2,81 +2,73 @@
   "accession": "20261209-5021",
   "filer": "Loudoun Data Center Watch",
   "org_type": "other",
-  "target": "PJM's proposed operational requirements and annual reporting for large loads",
-  "overall_summary": "The founder of Loudoun Data Center Watch asks FERC to require PJM to publish a summary within 30 days of major events in which large computing loads switch to backup power, saying the proposed annual report would not give agencies or residents the timeline they need.",
+  "target": "PJM's ride-through proposal (ER27-522)",
+  "overall_summary": "Loudoun Data Center Watch asks FERC to require PJM to propose a threshold for reporting significant large-load transfers to backup power and to publish a summary within 30 days. It does not ask FERC to set air-quality standards.",
   "quotes": [
     {
       "id": 1,
-      "text": "I’m asking the Commission to require PJM to report publicly after major events in which large computing loads disconnect from the grid and switch to backup power.",
-      "concern": "Require public reports after major load transfers.",
+      "text": "I'm asking the Commission to require PJM to report publicly after major events in which large computing loads disconnect from the grid and switch to backup power.",
+      "concern": "Wants public reporting after large loads drop to backup power.",
       "bins": [
-        "topic:event-reporting",
+        "th:registry",
         "rg:pjm"
       ],
       "page": 1
     },
     {
       "id": 2,
-      "text": "It would not give state agencies or residents the timeline they need after an event like this.",
-      "concern": "The annual report would not give the needed timeline.",
+      "text": "PJM's proposed annual report covers demand for and use of certain transmission services.",
+      "concern": "The annual report in the filing does not cover these events.",
       "bins": [
-        "topic:event-reporting"
+        "th:registry"
       ],
       "page": 1
     },
     {
       "id": 3,
       "text": "I ask the Commission to require PJM to propose a threshold for reporting significant transfers and to publish a summary within 30 days",
-      "concern": "Set a threshold and publish within 30 days.",
+      "concern": "Asks for a reporting threshold and a 30-day summary.",
       "bins": [
-        "topic:event-reporting"
+        "th:registry"
       ],
       "page": 1
     },
     {
       "id": 4,
-      "text": "I’m not asking FERC to set air-quality standards.",
-      "concern": "The request is limited to grid records.",
+      "text": "Protect sensitive infrastructure details while making the basic event timeline public.",
+      "concern": "Public timeline with sensitive details protected.",
       "bins": [
-        "th:retail"
+        "th:registry"
       ],
       "page": 1
     }
   ],
   "bins": [
     {
-      "key": "topic:event-reporting",
-      "name": "Require prompt public event reports",
+      "key": "th:registry",
+      "name": "Publish post-event transfer reports",
       "stance": "mixed",
-      "description": "The comment says an annual report on service use would not show what happened and asks for event summaries within 30 days.",
+      "description": "Finds the proposed annual report too thin and asks for an event threshold and a 30-day summary of timing, load transferred and backup generation use.",
       "quote_ids": [
         1,
         2,
-        3
+        3,
+        4
       ]
     },
     {
       "key": "rg:pjm",
-      "name": "PJM should report load transfers",
+      "name": "PJM reporting falls short",
       "stance": "mixed",
-      "description": "The comment asks FERC to require new reporting from PJM.",
+      "description": "Seeks added public reporting from PJM after events like July 22, 2026.",
       "quote_ids": [
         1
-      ]
-    },
-    {
-      "key": "th:retail",
-      "name": "No air quality standards sought",
-      "stance": "neutral",
-      "description": "The comment limits its request to grid records that Virginia can use.",
-      "quote_ids": [
-        4
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -88,7 +80,7 @@
   "lenses": {
     "pr": [],
     "th": [
-      "retail"
+      "registry"
     ],
     "rg": [
       "pjm"

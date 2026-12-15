@@ -2,197 +2,109 @@
   "accession": "20261208-5005",
   "filer": "Monitoring Analytics, LLC",
   "org_type": "market_monitor",
-  "target": "The PJM Transmission Owners' large load and co-located load tariff filing",
-  "overall_summary": "PJM's Independent Market Monitor asks FERC to reject the Transmission Owners' filing. It says the cost recovery agreement and allocation method do not make large loads and generators pay the costs they cause, notably by shifting costs to all customers after 15 years.",
+  "target": "The PJM Transmission Owners' large-load cost recovery and cost allocation proposal (ER27-520)",
+  "overall_summary": "The Independent Market Monitor for PJM says the filing protects transmission owner revenue and not other customers, and asks FERC to reject it. It objects to the minimum revenue commitment, to shifting interconnection costs to all customers after 15 years, to deferring wholesale customer protections, and to the lack of a showing that cost shifting is prevented.",
   "quotes": [
     {
       "id": 1,
-      "text": "The Market Monitor supports the principle that Large Loads should make financially secured commitments before their requested transmission service results in significant transmission investment.",
-      "concern": "Large loads should give secured commitments first.",
+      "text": "The PJM Transmission Owners have not demonstrated that these changes are just and reasonable and the changes should be rejected as a result.",
+      "concern": "Reject the filing.",
       "bins": [
-        "th:credit",
-        "pr:cost"
+        "pr:cost",
+        "rg:pjm"
       ],
       "page": 2
     },
     {
       "id": 2,
-      "text": "A Large Load could satisfy its minimum revenue commitment while the PJM Transmission Owner continues to recover a substantial portion of the costs of facilities constructed to serve that Large Load from other transmission customers.",
-      "concern": "Meeting the minimum can still leave others paying.",
+      "text": "The Market Monitor supports the principle that Large Loads should make financially secured commitments before their requested transmission service results in significant transmission investment.",
+      "concern": "Supports secured commitments in principle.",
       "bins": [
-        "pr:cost",
-        "topic:minimum-revenue-contribution"
+        "th:credit"
       ],
-      "page": 3
+      "page": 2
     },
     {
       "id": 3,
       "text": "A commitment to pay for 10 years of a 50 year revenue requirement does not accomplish the stated task.",
-      "concern": "A ten year term is too short.",
+      "concern": "A 10-year term covers too little of the cost.",
       "bins": [
-        "pr:cost",
-        "topic:minimum-revenue-contribution"
+        "th:credit"
       ],
       "page": 4
     },
     {
       "id": 4,
-      "text": "Permitting each Transmission Owner to determine the appropriate alternative agreement, minimum contribution, financial security, and related protections ensures the perpetuation of the inconsistent treatment across PJM",
-      "concern": "Owner specific agreements keep treatment inconsistent.",
+      "text": "the Commission requires a single pro forma CRA that applies to all.",
+      "concern": "Require one pro forma agreement for all owners.",
       "bins": [
-        "pr:cost",
-        "topic:single-pro-forma-agreement"
+        "pr:cost"
       ],
       "page": 4
     },
     {
       "id": 5,
-      "text": "the Commission requires a single pro forma CRA that applies to all.",
-      "concern": "Require one pro forma agreement.",
+      "text": "The costs were caused by generators and Large Loads and that does not change after 15 years.",
+      "concern": "Interconnection costs should not shift to all customers after 15 years.",
       "bins": [
-        "topic:single-pro-forma-agreement",
-        "th:procedure"
-      ],
-      "page": 4
-    },
-    {
-      "id": 6,
-      "text": "The proposed Schedule 12 method would assign interconnection costs to all PJM customers after an arbitrary period of 15 years.",
-      "concern": "Interconnection costs move to all customers after 15 years.",
-      "bins": [
-        "pr:cost",
-        "topic:fifteen-year-cost-shift"
+        "pr:cost"
       ],
       "page": 5
     },
     {
-      "id": 7,
-      "text": "It is not up to the PJM Transmission Owners to provide subsidies to generators.",
-      "concern": "Owners should not subsidize generators.",
+      "id": 6,
+      "text": "The Commission should condition acceptance on the submission and approval of specific mechanisms that provide consistent, enforceable protections across the PJM region.",
+      "concern": "Wholesale customer protections cannot wait for compliance filings.",
       "bins": [
-        "topic:fifteen-year-cost-shift"
+        "th:retail"
       ],
-      "page": 6
-    },
-    {
-      "id": 8,
-      "text": "The November 16th Filing does not establish the method for determining disproportionate costs",
-      "concern": "Wholesale customer protections are undefined.",
-      "bins": [
-        "pr:cost",
-        "topic:wholesale-customer-protections"
-      ],
-      "page": 7
-    },
-    {
-      "id": 9,
-      "text": "The Commission should require a comprehensive demonstration that addresses the interaction of these mechanisms over the relevant life of the transmission facilities.",
-      "concern": "Require proof the pieces together stop cost shifts.",
-      "bins": [
-        "pr:cost",
-        "th:procedure"
-      ],
-      "page": 9
-    },
-    {
-      "id": 10,
-      "text": "The PJM Transmission Owners have not demonstrated that these changes are just and reasonable and the changes should be rejected as a result.",
-      "concern": "Reject the changes as unsupported.",
-      "bins": [
-        "th:procedure",
-        "rg:pjm"
-      ],
-      "page": 2
+      "page": 8
     }
   ],
   "bins": [
     {
-      "key": "th:credit",
-      "name": "Secured commitments before investment",
-      "stance": "support",
-      "description": "The Monitor supports the principle of financially secured commitments from large loads.",
-      "quote_ids": [
-        1
-      ]
-    },
-    {
       "key": "pr:cost",
-      "name": "Filing shifts costs to other customers",
+      "name": "Large loads would not bear actual costs",
       "stance": "oppose",
-      "description": "The Monitor says the agreement, allocation method and fee do not make large loads and generators bear actual costs.",
+      "description": "Argues the filing shifts interconnection costs to all customers after 15 years and allows differing alternative agreements, and asks for one pro forma agreement.",
       "quote_ids": [
         1,
-        2,
-        3,
         4,
-        6,
-        8,
-        9
+        5
       ]
     },
     {
-      "key": "topic:minimum-revenue-contribution",
-      "name": "Minimum contribution is not enough",
-      "stance": "oppose",
-      "description": "The Monitor says an 80 to 100 percent minimum over ten years does not track the cost of facilities.",
+      "key": "th:credit",
+      "name": "Minimum commitment is too short",
+      "stance": "mixed",
+      "description": "Supports secured commitments but finds a 10-year, 80 to 100 percent minimum contribution inadequate against a 50-year revenue requirement.",
       "quote_ids": [
         2,
         3
       ]
     },
     {
-      "key": "topic:single-pro-forma-agreement",
-      "name": "Require one agreement for all",
+      "key": "th:retail",
+      "name": "Do not defer wholesale customer protections",
       "stance": "oppose",
-      "description": "The Monitor opposes owner specific alternative agreements without objective criteria.",
+      "description": "Asks FERC to condition acceptance on specific, enforceable protections for direct wholesale customers and not on future compliance filings.",
       "quote_ids": [
-        4,
-        5
-      ]
-    },
-    {
-      "key": "topic:fifteen-year-cost-shift",
-      "name": "Reject cost shift after 15 years",
-      "stance": "oppose",
-      "description": "The Monitor says moving costs to all customers after 15 years is an unsupported subsidy.",
-      "quote_ids": [
-        6,
-        7
-      ]
-    },
-    {
-      "key": "topic:wholesale-customer-protections",
-      "name": "Wholesale protections are undefined",
-      "stance": "oppose",
-      "description": "The Monitor supports the aim and says acceptance should wait on specific, consistent mechanisms.",
-      "quote_ids": [
-        8
-      ]
-    },
-    {
-      "key": "th:procedure",
-      "name": "Reject and require full demonstration",
-      "stance": "oppose",
-      "description": "The Monitor asks for rejection and a demonstration of how the mechanisms work together.",
-      "quote_ids": [
-        5,
-        9,
-        10
+        6
       ]
     },
     {
       "key": "rg:pjm",
-      "name": "PJM owners' proposal unsupported",
+      "name": "PJM transmission owners' proposal",
       "stance": "oppose",
-      "description": "The Monitor says the PJM owners have not shown the changes are just and reasonable.",
+      "description": "Finds the filing protects owners' revenue requirements more than other PJM customers.",
       "quote_ids": [
-        10
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -207,7 +119,7 @@
     ],
     "th": [
       "credit",
-      "procedure"
+      "retail"
     ],
     "rg": [
       "pjm"

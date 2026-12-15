@@ -1,152 +1,70 @@
 {
   "accession": "20261203-5018",
   "filer": "Base Power, Inc.",
-  "org_type": "demand_flex",
-  "target": "ISO-NE's large-load tariff filing",
-  "overall_summary": "Base Power supports ISO-NE's aim of faster large load interconnection with protection for other customers, and asks that the filing be accepted with changes. It wants distributed battery fleets studied alongside network upgrades, modeled by transmission node, credited to the large load that pays for them, and allowed to meet re-dispatch requirements.",
+  "org_type": "generator_ipp",
+  "target": "ISO-NE's large-load filing (ER27-484)",
+  "overall_summary": "Base Power moves to intervene and supports the effort to speed large load interconnection while protecting other customers. It asks the operator to study distribution-connected battery fleets as alternatives to network upgrades, model them at the nodes where they deliver relief, and credit the relief to a large load that funds them.",
   "quotes": [
     {
       "id": 1,
-      "text": "ISO-NE should evaluate existing and planned utility-grade battery fleets in large load transmission studies on equal footing with conventional network upgrades, alternative transmission technologies, and generation resources that obviate or defer the need for a network upgrade.",
-      "concern": "Study battery fleets on equal footing with upgrades.",
+      "text": "Base supports the Commission's effort",
+      "concern": "Supports the show cause effort and the region's proposals.",
       "bins": [
-        "pr:study",
-        "topic:distributed-battery-fleets",
         "rg:isone"
       ],
       "page": 2
     },
     {
       "id": 2,
-      "text": "but that list does not include storage, such as utility-grade battery fleets.",
-      "concern": "ISO-NE's list of study technologies omits storage.",
+      "text": "First, ISO-NE should evaluate existing and planned utility-grade battery fleets in large load transmission studies on equal footing with conventional network upgrades, alternative transmission technologies, and generation resources that obviate or defer the need for a network upgrade.",
+      "concern": "Study battery fleets on equal footing with network upgrades.",
       "bins": [
         "pr:study"
       ],
-      "page": 6
+      "page": 2
     },
     {
       "id": 3,
-      "text": "A zonal representation cannot tell these cases apart, so a study that lumps these resources into one zonal number will either understate or overstate their effect",
-      "concern": "Zonal modeling misstates battery effects.",
-      "bins": [
-        "pr:study",
-        "topic:distributed-battery-fleets"
-      ],
-      "page": 8
-    },
-    {
-      "id": 4,
-      "text": "A large load that funds a utility-grade battery fleet solution that relieves the same constraint should be credited in the same way.",
-      "concern": "Credit a load for battery relief it funds.",
-      "bins": [
-        "pr:cost"
-      ],
-      "page": 9
-    },
-    {
-      "id": 5,
-      "text": "where a large load contracts for utility-grade battery fleets and bears their cost, the resulting capacity value should be attributable to that load",
-      "concern": "Capacity value should follow the paying load.",
-      "bins": [
-        "th:adequacy",
-        "topic:distributed-battery-fleets"
-      ],
-      "page": 9
-    },
-    {
-      "id": 6,
-      "text": "Utility-grade battery fleets should be included as a resource to meet that bring your own new capacity requirement.",
-      "concern": "Batteries should count toward bring-your-own capacity.",
-      "bins": [
-        "th:adequacy"
-      ],
-      "page": 10
-    },
-    {
-      "id": 7,
-      "text": "Treatment of this kind should therefore be tied to enforceable performance commitments, including telemetry at the nodes the study relied on, periodic testing of delivered relief",
-      "concern": "Credit should depend on enforceable performance.",
-      "bins": [
-        "topic:distributed-battery-fleets"
-      ],
-      "page": 10
-    },
-    {
-      "id": 8,
-      "text": "Base therefore requests that ISO-NE clarify whether, and under what conditions, electric storage resources—including aggregated or distributed battery fleets—may qualify to supply energy for re-dispatch of large loads taking interim or non-firm service.",
-      "concern": "Clarify whether storage can meet re-dispatch.",
+      "text": "Fourth, when ISO-NE's new re-dispatch trigger is met, utility-grade battery fleets should be eligible to satisfy re-dispatch of part or all of a large load's re-dispatch requirement.",
+      "concern": "Battery fleets should be eligible to meet re-dispatch.",
       "bins": [
         "pr:flex"
       ],
-      "page": 12
+      "page": 3
     }
   ],
   "bins": [
     {
+      "key": "rg:isone",
+      "name": "Supports the filing's aims",
+      "stance": "support",
+      "description": "Supports the effort to speed large load interconnection while protecting other customers from cost shifting.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
       "key": "pr:study",
-      "name": "Study battery fleets like network upgrades",
+      "name": "Study battery fleets as alternatives",
       "stance": "mixed",
-      "description": "Base asks that existing and planned fleets be studied equally with upgrades and modeled by node, noting that ISO-NE's technology list omits storage.",
+      "description": "Asks that existing and planned utility-grade battery fleets be evaluated in large load studies on equal footing with network upgrades and modeled at the nodes where they deliver relief.",
       "quote_ids": [
-        1,
-        2,
-        3
-      ]
-    },
-    {
-      "key": "topic:distributed-battery-fleets",
-      "name": "Battery fleets can relieve grid constraints",
-      "stance": "neutral",
-      "description": "Base asks for nodal modeling of distributed batteries and ties any credit to telemetry and testing.",
-      "quote_ids": [
-        1,
-        3,
-        5,
-        7
-      ]
-    },
-    {
-      "key": "pr:cost",
-      "name": "Give funding loads the upgrade benefit",
-      "stance": "mixed",
-      "description": "A load that pays for battery relief should be credited like one that funds an upgrade.",
-      "quote_ids": [
-        4
-      ]
-    },
-    {
-      "key": "th:adequacy",
-      "name": "Count funded batteries toward capacity",
-      "stance": "mixed",
-      "description": "Capacity value should follow the load that pays, and batteries should count toward ISO-NE's requirement to bring new capacity.",
-      "quote_ids": [
-        5,
-        6
+        2
       ]
     },
     {
       "key": "pr:flex",
-      "name": "Let storage satisfy re-dispatch requirements",
+      "name": "Let batteries meet re-dispatch",
       "stance": "mixed",
-      "description": "ISO-NE should say whether storage can meet re-dispatch for interim and non-firm loads and provide a technology-neutral path.",
+      "description": "Asks that battery fleets be eligible to satisfy part or all of a large load's re-dispatch requirement.",
       "quote_ids": [
-        8
-      ]
-    },
-    {
-      "key": "rg:isone",
-      "name": "Accept ISO-NE's filing with changes",
-      "stance": "mixed",
-      "description": "Base supports the aim of the filing and asks for four modifications.",
-      "quote_ids": [
-        1
+        3
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -157,13 +75,10 @@
   "source_text": "sources/filings/text/20261203-5018_001.txt",
   "lenses": {
     "pr": [
-      "cost",
       "flex",
       "study"
     ],
-    "th": [
-      "adequacy"
-    ],
+    "th": [],
     "rg": [
       "isone"
     ]

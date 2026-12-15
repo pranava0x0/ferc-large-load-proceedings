@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-10",
+ "asOf": "2026-12-11",
  "note": "Per-video contents and timestamped commissioner quotes from original English YouTube captions. The video manifest identifies publisher tracks. Checked by tools/verify-record.mjs.",
  "videos": [
   {
@@ -2189,6 +2189,104 @@
      "at": "00:22:48",
      "q": "I believe that GETS and new transmission go hand in hand.",
      "tenet": "Grid technology can complement new transmission lines."
+    }
+   ]
+  },
+  {
+   "id": "lC9v-RxvIpY",
+   "event": "FERC November 2026 open meeting",
+   "speakers": [
+    "swett",
+    "rosner",
+    "see",
+    "chang",
+    "lacerte"
+   ],
+   "chapters": [
+    {
+     "at": "00:05:10",
+     "title": "Swett: 28 pending §205 proceedings",
+     "who": "swett"
+    },
+    {
+     "at": "00:10:19",
+     "title": "Rosner: five of six RTO filings in, SPP tomorrow",
+     "who": "rosner"
+    },
+    {
+     "at": "00:12:22",
+     "title": "Rosner: state tariffs and curtailment order",
+     "who": "rosner"
+    },
+    {
+     "at": "00:18:39",
+     "title": "See: affordability and infrastructure",
+     "who": "see"
+    },
+    {
+     "at": "00:23:15",
+     "title": "Chang: partnership with the states",
+     "who": "chang"
+    },
+    {
+     "at": "00:26:19",
+     "title": "LaCerte: state retail tariffs are lagging",
+     "who": "lacerte"
+    },
+    {
+     "at": "00:32:34",
+     "title": "LaCerte: several thousand pages over Thanksgiving",
+     "who": "lacerte"
+    }
+   ],
+   "quotes": [
+    {
+     "who": "swett",
+     "at": "00:05:10",
+     "q": "As of this morning, the commission has received 28 pending section 205 proceedings related to those show cause orders.",
+     "tenet": "The June orders produced 28 pending §205 proceedings by Nov 19."
+    },
+    {
+     "who": "rosner",
+     "at": "00:10:19",
+     "q": "This week we have so far received five of the six RTO ISO 205 filings in response to our large load orders to show cause. The last one SPP is coming tomorrow.",
+     "tenet": "Five of six operators had filed by Nov 19; SPP was due next."
+    },
+    {
+     "who": "rosner",
+     "at": "00:12:22",
+     "q": "I think we have 35 states now that have large load tariffs either completed or in flight. I hope we get that number up to up up to 50.",
+     "tenet": "Retail large-load tariffs are a state job running alongside FERC's."
+    },
+    {
+     "who": "rosner",
+     "at": "00:12:53",
+     "q": "data centers that aren't serving critical loads should should probably be turned off before homes, schools, hospitals, and police stations",
+     "tenet": "In an emergency, non-critical data centers should be curtailed first."
+    },
+    {
+     "who": "chang",
+     "at": "00:24:18",
+     "q": "engaging on the large load questions, it really truly requires the partnership between us and the states",
+     "tenet": "Large-load policy needs FERC and the states together."
+    },
+    {
+     "who": "lacerte",
+     "at": "00:26:19",
+     "q": "many states are really taking the mantle here on large load retail tariffs, but many are also lagging behind",
+     "tenet": "Every state needs a retail large-load tariff."
+    },
+    {
+     "who": "lacerte",
+     "at": "00:26:51",
+     "q": "we're going to come out of our large load show cause orders here very shortly",
+     "tenet": "Orders on the show cause filings are coming soon."
+    },
+    {
+     "who": "lacerte",
+     "at": "00:32:34",
+     "q": "It's a large volume of work, several thousand pages, which I look forward to pouring into over our Thanksgiving holiday.",
+     "tenet": "The filings run to several thousand pages."
     }
    ]
   }

@@ -1,15 +1,16 @@
 {
   "accession": "20261204-0001",
-  "filer": "Tech4biz Solutions Private Limited",
+  "filer": "Tech4Biz Solutions Private Limited",
   "org_type": "other",
-  "target": "PJM's ride-through requirements for large computational loads",
-  "overall_summary": "Tech4Biz, an India-based maker of a ride-through grading tool, asks FERC to accept PJM's proposal. It suggests PJM's Manual state how voltage time is counted, publish reference cases and dated values, and post Transmission Owner requirements in one place.",
+  "target": "PJM's ride-through requirements for large computational loads (ER27-522)",
+  "overall_summary": "Tech4Biz supports acceptance of PJM's proposal and offers three suggestions for the Manual: state how ride-through time is counted across voltage bands and repeated sags, publish reference cases and dated parameter values, and post transmission owner requirements in one place.",
   "quotes": [
     {
       "id": 1,
       "text": "Tech4Biz supports the Commission's acceptance of PJM's proposal.",
-      "concern": "Supports acceptance of PJM's proposal.",
+      "concern": "Supports acceptance.",
       "bins": [
+        "pr:flex",
         "rg:pjm"
       ],
       "page": 2
@@ -17,112 +18,75 @@
     {
       "id": 2,
       "text": "The voltage requirements have no matching sentence.",
-      "concern": "The draft Manual does not say how voltage durations add up.",
+      "concern": "The draft says how frequency time is counted but not voltage time.",
       "bins": [
-        "topic:ride-through-time-counting"
+        "pr:flex"
       ],
       "page": 3
     },
     {
       "id": 3,
-      "text": "Tech4Biz asks that Attachment D-2 state whether voltage durations are counted",
-      "concern": "State how voltage durations are counted.",
+      "text": "Tech4Biz asks that Attachment D-2 state whether voltage durations are counted per band, as total time below each band's upper edge, or by another method.",
+      "concern": "Asks PJM to state the counting method.",
       "bins": [
-        "topic:ride-through-time-counting"
+        "pr:flex"
       ],
       "page": 4
     },
     {
       "id": 4,
-      "text": "It would help to clarify whether the 90 seconds is fixed by PJM or set by each Transmission Owner.",
-      "concern": "Clarify who sets the 90 second window.",
+      "text": "A small set of reference voltage and frequency profiles, including multi-band and repeated-sag cases like those above, each with the result the Manual requires",
+      "concern": "Publish reference cases with required results.",
       "bins": [
-        "topic:ride-through-time-counting"
+        "th:registry"
       ],
       "page": 5
     },
     {
       "id": 5,
-      "text": "Tech4Biz agrees that this flexibility is valuable while computational load grows quickly.",
-      "concern": "Flexibility to change parameters has value.",
-      "bins": [
-        "topic:reference-cases-and-dated-values"
-      ],
-      "page": 5
-    },
-    {
-      "id": 6,
       "text": "Tech4Biz suggests that PJM post every Transmission Owner's additional requirements on one PJM web page",
-      "concern": "Post all Transmission Owner requirements in one place.",
+      "concern": "Post owner-specific requirements in one place.",
       "bins": [
-        "topic:transmission-owner-requirements"
-      ],
-      "page": 6
-    },
-    {
-      "id": 7,
-      "text": "Tech4Biz respectfully asks the Commission to accept PJM's proposal and to encourage PJM to address the points above as it finalizes Manual 14B, Attachment D-2.",
-      "concern": "Accept the proposal and encourage the Manual points.",
-      "bins": [
-        "th:procedure",
-        "rg:pjm"
+        "th:registry"
       ],
       "page": 6
     }
   ],
   "bins": [
     {
-      "key": "rg:pjm",
-      "name": "Accept PJM's ride-through proposal",
+      "key": "pr:flex",
+      "name": "Specify how ride-through time counts",
       "stance": "support",
-      "description": "Tech4Biz asks FERC to accept PJM's operational requirements filing.",
+      "description": "Supports PJM's proposal and asks the Manual to state whether durations count per band or cumulatively across repeated sags.",
       "quote_ids": [
         1,
-        7
-      ]
-    },
-    {
-      "key": "topic:ride-through-time-counting",
-      "name": "Manual should define time counting",
-      "stance": "mixed",
-      "description": "Tech4Biz says the draft states how frequency time adds up but not voltage time, and asks for a rule.",
-      "quote_ids": [
         2,
-        3,
-        4
+        3
       ]
     },
     {
-      "key": "topic:reference-cases-and-dated-values",
-      "name": "Publish reference cases and dated values",
-      "stance": "support",
-      "description": "Tech4Biz values PJM's flexibility and says users need to see which values apply.",
+      "key": "th:registry",
+      "name": "Publish reference cases and owner rules",
+      "stance": "neutral",
+      "description": "Asks PJM to publish reference profiles, dated parameter values and all transmission owner requirements in one place.",
       "quote_ids": [
+        4,
         5
       ]
     },
     {
-      "key": "topic:transmission-owner-requirements",
-      "name": "Post owner requirements in one place",
-      "stance": "mixed",
-      "description": "Tech4Biz suggests one PJM page for every Transmission Owner's added requirements.",
-      "quote_ids": [
-        6
-      ]
-    },
-    {
-      "key": "th:procedure",
-      "name": "Encourage PJM to finish details",
+      "key": "rg:pjm",
+      "name": "PJM's ride-through proposal",
       "stance": "support",
-      "description": "Tech4Biz asks FERC to encourage PJM to address its points while finalizing the Manual.",
+      "description": "Urges acceptance and asks PJM to address the points while finalizing Manual 14B, Attachment D-2.",
       "quote_ids": [
-        7
+        1
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -132,9 +96,11 @@
   "filed": "2026-12-03",
   "source_text": "sources/filings/text/20261204-0001_001.txt",
   "lenses": {
-    "pr": [],
+    "pr": [
+      "flex"
+    ],
     "th": [
-      "procedure"
+      "registry"
     ],
     "rg": [
       "pjm"

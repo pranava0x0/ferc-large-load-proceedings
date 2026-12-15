@@ -2,13 +2,22 @@
   "accession": "20261207-5168",
   "filer": "CTC Global Corporation",
   "org_type": "other",
-  "target": "NYISO's large load tariff filing (ER27-517, EL26-69)",
-  "overall_summary": "CTC Global, an advanced conductor maker, protests that NYISO's proposed technology review falls short of the show cause order. It asks for all nine technologies with capable models, screening in the System Impact Study, a demonstration when they are rejected, a conductor performance standard, public results, more time for customers and an open section 206 proceeding.",
+  "target": "NYISO's large-load filing (ER27-517)",
+  "overall_summary": "CTC Global, an advanced conductor manufacturer, moves to intervene and protests that NYISO's treatment of alternative transmission technologies falls short of the show cause order. It asks FERC to direct revisions, including a performance definition of advanced conductor, early screening and public reporting, and to keep the section 206 proceeding open.",
   "quotes": [
     {
       "id": 1,
-      "text": "is a step forward but does not meet the Order's requirements.",
-      "concern": "NYISO's technology provision is incomplete.",
+      "text": "The lowest-cost way to build new transmission can be to design it around an advanced conductor from the start.",
+      "concern": "Advanced conductors can lower the cost of new lines.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "CTC Global asks the Commission to direct NYISO to:",
+      "concern": "Asks FERC to direct specific revisions.",
       "bins": [
         "pr:study",
         "rg:nyiso"
@@ -16,107 +25,18 @@
       "page": 5
     },
     {
-      "id": 2,
-      "text": "First, § 44.12.1.7 lists eight technologies, not the Order's nine, omitting dynamic line ratings.",
-      "concern": "The list omits dynamic line ratings.",
-      "bins": [
-        "topic:dynamic-line-ratings",
-        "rg:nyiso"
-      ],
-      "page": 6
-    },
-    {
       "id": 3,
-      "text": "a threshold the TO sets for itself.",
-      "concern": "Transmission owners set their own consideration threshold.",
+      "text": "Screen ATTs, with capable models, in the first study that names upgrades or sets deposits, and before a conventional design is set",
+      "concern": "Alternative technology screening should be mandatory and early.",
       "bins": [
-        "pr:study",
-        "topic:att-capable-models"
+        "pr:study"
       ],
-      "page": 6
+      "page": 5
     },
     {
       "id": 4,
-      "text": "it is problematic that NYISO did not discuss its ATT modeling process.",
-      "concern": "NYISO did not explain how technologies are modeled.",
-      "bins": [
-        "topic:att-capable-models"
-      ],
-      "page": 7
-    },
-    {
-      "id": 5,
-      "text": "Under NYISO's design, ATT consideration occurs only in the Facilities Study.",
-      "concern": "Technologies are considered only at the last study.",
-      "bins": [
-        "pr:study",
-        "topic:att-evaluation-timing",
-        "rg:nyiso"
-      ],
-      "page": 7
-    },
-    {
-      "id": 6,
-      "text": "An inflated estimate that drives off a viable project or sets an excessive deposit is never revisited.",
-      "concern": "Conventional-only estimates can drive off projects or inflate deposits.",
-      "bins": [
-        "topic:att-evaluation-timing",
-        "th:credit"
-      ],
-      "page": 7
-    },
-    {
-      "id": 7,
-      "text": "An explanation is not a demonstration.",
-      "concern": "An explanation falls short of the required demonstration.",
-      "bins": [
-        "topic:att-rejection-demonstration"
-      ],
-      "page": 11
-    },
-    {
-      "id": 8,
-      "text": "NYISO’s tariff should list all nine technologies the Order identifies and define advanced conductors by performance.",
-      "concern": "List all nine technologies and define advanced conductors.",
-      "bins": [
-        "topic:advanced-conductor-standard",
-        "rg:nyiso"
-      ],
-      "page": 12
-    },
-    {
-      "id": 9,
-      "text": "A performance standard works only if it is the first step in planning, not the last.",
-      "concern": "Apply the conductor standard first.",
-      "bins": [
-        "topic:advanced-conductor-standard",
-        "pr:study"
-      ],
-      "page": 15
-    },
-    {
-      "id": 10,
-      "text": "Nothing in that posting shows whether ATTs were evaluated or why they were rejected.",
-      "concern": "Public posting omits technology results.",
-      "bins": [
-        "topic:att-results-posting"
-      ],
-      "page": 17
-    },
-    {
-      "id": 11,
-      "text": "That brief timeline leaves the customer two weeks to review the TO’s ATT explanation, test any alternative the study missed or dismissed, and commit what may be tens of millions of dollars in security.",
-      "concern": "Customers get too little time to test the result.",
-      "bins": [
-        "pr:study",
-        "topic:customer-review-deadline"
-      ],
-      "page": 17
-    },
-    {
-      "id": 12,
-      "text": "The Commission should keep the section 206 proceeding active as to ATTs.",
-      "concern": "Keep the 206 case open on these technologies.",
+      "text": "CTC Global respectfully requests that the Commission direct NYISO to revise proposed Attachment LL as described in Part III",
+      "concern": "Asks FERC to direct revisions and keep the 206 docket open.",
       "bins": [
         "th:procedure"
       ],
@@ -126,117 +46,37 @@
   "bins": [
     {
       "key": "pr:study",
-      "name": "Meet the order's technology study requirements",
+      "name": "Strengthen alternative technology evaluation",
       "stance": "oppose",
-      "description": "CTC says NYISO's provision has a self-set threshold, late timing and short customer review.",
+      "description": "Argues the tariff's evaluation of alternative transmission technologies falls short and asks for mandatory early screening, a performance definition of advanced conductor and public reporting.",
       "quote_ids": [
         1,
-        3,
-        5,
-        9,
-        11
-      ]
-    },
-    {
-      "key": "topic:dynamic-line-ratings",
-      "name": "Add dynamic line ratings",
-      "stance": "oppose",
-      "description": "CTC says NYISO lists eight technologies and omits dynamic line ratings.",
-      "quote_ids": [
-        2
-      ]
-    },
-    {
-      "key": "topic:att-capable-models",
-      "name": "Require capable study models",
-      "stance": "oppose",
-      "description": "CTC says NYISO sets no modeling requirement and leaves the threshold to owners.",
-      "quote_ids": [
-        3,
-        4
-      ]
-    },
-    {
-      "key": "topic:att-evaluation-timing",
-      "name": "Screen technologies in the first study",
-      "stance": "oppose",
-      "description": "CTC says waiting for the Facilities Study locks in conventional estimates and designs.",
-      "quote_ids": [
-        5,
-        6
-      ]
-    },
-    {
-      "key": "topic:att-rejection-demonstration",
-      "name": "Require demonstration when technologies rejected",
-      "stance": "oppose",
-      "description": "CTC asks that rejections be demonstrated with cost and timing comparisons.",
-      "quote_ids": [
-        7
-      ]
-    },
-    {
-      "key": "topic:advanced-conductor-standard",
-      "name": "Set performance standard for conductors",
-      "stance": "support",
-      "description": "CTC asks for the new statutory four-part standard, applied first.",
-      "quote_ids": [
-        8,
-        9
-      ]
-    },
-    {
-      "key": "topic:att-results-posting",
-      "name": "Publish technology evaluation results",
-      "stance": "oppose",
-      "description": "CTC asks that postings show which technologies were evaluated and why any were rejected.",
-      "quote_ids": [
-        10
-      ]
-    },
-    {
-      "key": "topic:customer-review-deadline",
-      "name": "Extend the post-study deadline",
-      "stance": "oppose",
-      "description": "CTC asks for up to 30 extra days when a customer identifies an alternative.",
-      "quote_ids": [
-        11
-      ]
-    },
-    {
-      "key": "th:credit",
-      "name": "Deposits rest on conventional estimates",
-      "stance": "oppose",
-      "description": "CTC says deposits set on conventional-only estimates can be excessive.",
-      "quote_ids": [
-        6
+        2,
+        3
       ]
     },
     {
       "key": "th:procedure",
-      "name": "Keep the section 206 case open",
+      "name": "Keep the 206 proceeding open",
       "stance": "oppose",
-      "description": "CTC asks FERC to direct fixes under section 206 where the filing falls short.",
+      "description": "Asks FERC to direct the revisions under section 206 to the extent the section 205 filing does not adopt them.",
       "quote_ids": [
-        12
+        4
       ]
     },
     {
       "key": "rg:nyiso",
-      "name": "Revise NYISO's proposed Attachment LL",
+      "name": "NYISO's technology evaluation terms",
       "stance": "oppose",
-      "description": "CTC asks FERC to direct revisions to NYISO's proposal.",
+      "description": "Protests the region's filing as short of the show cause order on alternative transmission technologies.",
       "quote_ids": [
-        1,
-        2,
-        5,
-        8
+        2
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -250,7 +90,6 @@
       "study"
     ],
     "th": [
-      "credit",
       "procedure"
     ],
     "rg": [

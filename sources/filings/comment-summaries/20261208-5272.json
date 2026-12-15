@@ -2,111 +2,41 @@
   "accession": "20261208-5272",
   "filer": "CTC Global Corporation",
   "org_type": "other",
-  "target": "CAISO and transmission owner large load filings on alternative transmission technologies",
-  "overall_summary": "CTC Global, an advanced conductor maker, intervenes and protests. It says only PG&E commits to show why alternative technologies were rejected, and asks FERC to require one evaluation standard, a statutory conductor definition, capable models and fuller posting, keeping EL26-71 open.",
+  "target": "CAISO's and the participating owners' large-load filings (ER27-532)",
+  "overall_summary": "CTC Global, an advanced conductor manufacturer, moves to intervene and protests that CAISO's treatment of alternative transmission technologies falls short of the show cause order. It asks FERC to direct revisions, including a performance definition of advanced conductor, early screening and public reporting, and to keep the section 206 proceeding open.",
   "quotes": [
     {
       "id": 1,
-      "text": "PG&E commits to a demonstration; SCE and SDG&E do not.",
-      "concern": "Only one utility commits to explain rejections.",
+      "text": "The lowest-cost way to build new transmission can be to design it around an advanced conductor from the start.",
+      "concern": "Advanced conductors can lower the cost of new lines.",
       "bins": [
-        "pr:study",
-        "topic:consistent-att-standard",
-        "rg:caiso"
+        "pr:study"
       ],
-      "page": 6
+      "page": 3
     },
     {
       "id": 2,
-      "text": "But an expectation is not a Tariff requirement, and the Filings show it has not been met.",
-      "concern": "CAISO's expectation of consistency is not binding.",
+      "text": "CTC Global asks the Commission to direct CAISO and the PTOs to:",
+      "concern": "Asks FERC to direct specific revisions.",
       "bins": [
-        "topic:consistent-att-standard",
+        "pr:study",
         "rg:caiso"
       ],
-      "page": 8
+      "page": 7
     },
     {
       "id": 3,
-      "text": "adopt a single, consistent standard requiring evaluation of all nine technologies listed in footnote 154 of the Show Cause Order in every large load System Impact Study, without a customer request",
-      "concern": "Evaluate all nine technologies in every study.",
+      "text": "Adopt one consistent standard: ATT evaluation of all nine technologies in every large load study, by every PTO",
+      "concern": "Alternative technology screening should be mandatory and early.",
       "bins": [
-        "pr:study",
-        "topic:consistent-att-standard"
+        "pr:study"
       ],
-      "page": 9
+      "page": 7
     },
     {
       "id": 4,
-      "text": "CTC Global supports the use of these now-statutory performance criteria.",
-      "concern": "Use the new statutory conductor criteria.",
-      "bins": [
-        "topic:conductor-performance-standard"
-      ],
-      "page": 9
-    },
-    {
-      "id": 5,
-      "text": "It does not ask whether an ATT could meet the same need at lower cost or sooner.",
-      "concern": "CAISO's monthly review screens only reliability.",
-      "bins": [
-        "topic:caiso-monthly-review",
-        "rg:caiso"
-      ],
-      "page": 13
-    },
-    {
-      "id": 6,
-      "text": "The Commission should direct SCE and SDG&E to adopt a demonstration requirement equivalent to PG&E's",
-      "concern": "Require the demonstration from SCE and SDG&E.",
-      "bins": [
-        "pr:study",
-        "topic:rejection-demonstration"
-      ],
-      "page": 15
-    },
-    {
-      "id": 7,
-      "text": "An evaluation is only as good as the model behind it.",
-      "concern": "Studies need models that can evaluate these technologies.",
-      "bins": [
-        "topic:capable-models"
-      ],
-      "page": 19
-    },
-    {
-      "id": 8,
-      "text": "Its Tariff language does less.",
-      "concern": "CAISO's tariff text falls short of its posting commitment.",
-      "bins": [
-        "topic:public-posting",
-        "th:procedure"
-      ],
-      "page": 20
-    },
-    {
-      "id": 9,
-      "text": "to apply the ATT evaluation described above to any grandfathered large load request whose interconnection study has not been completed by the effective date of the tariff revisions",
-      "concern": "Cover grandfathered requests not yet studied.",
-      "bins": [
-        "topic:grandfathered-requests"
-      ],
-      "page": 21
-    },
-    {
-      "id": 10,
-      "text": "Only one of the three PTOs adopts the Commission's demonstration standard, and none of the Filings requires ATT-capable models.",
-      "concern": "The filings leave the technology findings unresolved.",
-      "bins": [
-        "th:procedure",
-        "rg:caiso"
-      ],
-      "page": 22
-    },
-    {
-      "id": 11,
-      "text": "keep Docket No. EL26-71-000 open as to those findings",
-      "concern": "Keep the section 206 proceeding open.",
+      "text": "CTC Global respectfully requests that the Commission grant its motion to intervene with full party status, direct CAISO and the PTOs to revise their tariffs as described in Part III",
+      "concern": "Asks FERC to direct revisions and keep the 206 docket open.",
       "bins": [
         "th:procedure"
       ],
@@ -115,33 +45,10 @@
   ],
   "bins": [
     {
-      "key": "rg:caiso",
-      "name": "CAISO filings leave gaps",
-      "stance": "mixed",
-      "description": "CTC Global credits progress and says the CAISO and utility tariffs are inconsistent.",
-      "quote_ids": [
-        1,
-        2,
-        5,
-        10
-      ]
-    },
-    {
       "key": "pr:study",
-      "name": "Evaluate technologies in every study",
-      "stance": "support",
-      "description": "CTC Global asks for evaluation without a customer request and a reasoned demonstration when rejected.",
-      "quote_ids": [
-        1,
-        3,
-        6
-      ]
-    },
-    {
-      "key": "topic:consistent-att-standard",
-      "name": "One evaluation standard for all",
-      "stance": "mixed",
-      "description": "CTC Global says protection now depends on which utility serves the customer.",
+      "name": "Strengthen alternative technology evaluation",
+      "stance": "oppose",
+      "description": "Argues the tariff's evaluation of alternative transmission technologies falls short and asks for mandatory early screening, a performance definition of advanced conductor and public reporting.",
       "quote_ids": [
         1,
         2,
@@ -149,74 +56,27 @@
       ]
     },
     {
-      "key": "topic:conductor-performance-standard",
-      "name": "Apply statutory conductor performance test",
-      "stance": "support",
-      "description": "CTC Global asks FERC to apply the four element definition it says Congress enacted.",
+      "key": "th:procedure",
+      "name": "Keep the 206 proceeding open",
+      "stance": "oppose",
+      "description": "Asks FERC to direct the revisions under section 206 to the extent the section 205 filing does not adopt them.",
       "quote_ids": [
         4
       ]
     },
     {
-      "key": "topic:caiso-monthly-review",
-      "name": "Add technology check to review",
-      "stance": "mixed",
-      "description": "CTC Global says CAISO's review screens for reliability and should also confirm technology evaluation.",
-      "quote_ids": [
-        5
-      ]
-    },
-    {
-      "key": "topic:rejection-demonstration",
-      "name": "Require reasons for rejecting technologies",
-      "stance": "support",
-      "description": "CTC Global asks that SCE and SDG&E match PG&E's demonstration requirement.",
-      "quote_ids": [
-        6
-      ]
-    },
-    {
-      "key": "topic:capable-models",
-      "name": "Require models that evaluate technologies",
-      "stance": "mixed",
-      "description": "CTC Global says none of the filings requires capable models.",
-      "quote_ids": [
-        7
-      ]
-    },
-    {
-      "key": "topic:public-posting",
-      "name": "Post upgrades for each request",
-      "stance": "mixed",
-      "description": "CTC Global says the tariff text omits request level posting and technology outcomes.",
-      "quote_ids": [
-        8
-      ]
-    },
-    {
-      "key": "topic:grandfathered-requests",
-      "name": "Study grandfathered requests the same way",
-      "stance": "support",
-      "description": "CTC Global asks that unstudied grandfathered requests get the evaluation.",
-      "quote_ids": [
-        9
-      ]
-    },
-    {
-      "key": "th:procedure",
-      "name": "Keep EL26-71 open",
+      "key": "rg:caiso",
+      "name": "CAISO's technology evaluation terms",
       "stance": "oppose",
-      "description": "CTC Global opposes CAISO's and SDG&E's requests to end the proceeding on these findings.",
+      "description": "Protests the region's filing as short of the show cause order on alternative transmission technologies.",
       "quote_ids": [
-        8,
-        10,
-        11
+        2
       ]
     }
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },

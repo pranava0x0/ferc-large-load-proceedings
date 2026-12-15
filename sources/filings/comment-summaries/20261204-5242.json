@@ -2,233 +2,71 @@
   "accession": "20261204-5242",
   "filer": "Advanced Energy United",
   "org_type": "clean_energy",
-  "target": "ISO New England's large load tariff filing",
-  "overall_summary": "Advanced Energy United says the filing is incomplete because the bring your own new capacity rule that gates the new transmission services is not yet written. It asks FERC to issue a deficiency letter, or failing that to reject the filing without prejudice, and seeks changes on curtailment, flexibility options, co-located generators and netting.",
+  "target": "ISO-NE's large-load integration filing (ER27-484)",
+  "overall_summary": "Advanced Energy United supports FERC's effort and finds many positive elements in ISO-NE's filing, but calls it incomplete because the bring-your-own-new-capacity requirement is not yet developed. It asks FERC to issue a deficiency letter on that requirement and to allow ISO-NE to propose targeted refinements.",
   "quotes": [
     {
       "id": 1,
-      "text": "ISO-NE’s filing is incomplete, and FERC should further develop the record through the issuance of a deficiency letter to ensure that it can meaningfully evaluate the interrelated elements of ISO-NE’s proposal before acting on the filing.",
-      "concern": "Issue a deficiency letter before acting.",
+      "text": "ISO-NE's filing contains many positive elements that are directly responsive to the Commission's directives",
+      "concern": "The filing has many positive elements.",
       "bins": [
-        "th:procedure",
         "rg:isone"
       ],
       "page": 2
     },
     {
       "id": 2,
-      "text": "United respectfully requests that the Commission reject ISO-NE’s filing without prejudice and continue to hold the show cause proceeding in abeyance.",
-      "concern": "Absent a deficiency letter, reject without prejudice.",
+      "text": "ISO-NE's filing is incomplete, and FERC should further develop the record through the issuance of a deficiency letter",
+      "concern": "The filing is incomplete and needs a deficiency letter.",
       "bins": [
         "th:procedure"
       ],
-      "page": 4
+      "page": 2
     },
     {
       "id": 3,
-      "text": "Large load rules should reflect the fact that large loads may have impact on both the transmission system and resource adequacy.",
-      "concern": "Rules should cover both transmission and adequacy effects.",
+      "text": "United supports this effort in concept, and looks forward to engaging with ISO-NE and stakeholders in its design and implementation.",
+      "concern": "Supports the capacity requirement in concept.",
       "bins": [
         "th:adequacy"
       ],
-      "page": 6
+      "page": 2
     },
     {
       "id": 4,
-      "text": "any BYONC requirement should be technology neutral and should accommodate a range of solutions, from grid-connected generation and storage to demand response and distributed energy resources",
-      "concern": "Capacity rules should be technology neutral.",
+      "text": "Without a more fulsome understanding of the interaction between the resource adequacy and transmission components of ISO-NE's approach to addressing large load additions, it is impossible to gauge the justness and reasonableness of ISO-NE's proposal as it stands today.",
+      "concern": "Capacity and transmission terms cannot be judged separately.",
       "bins": [
-        "th:adequacy",
-        "topic:byonc-design"
+        "th:adequacy"
       ],
-      "page": 8
-    },
-    {
-      "id": 5,
-      "text": "Without more information about how eligible large loads can satisfy this binding requirement, the proposed transmission service offerings are incomplete, and therefore should not be deemed just and reasonable.",
-      "concern": "Service offerings cannot be judged without the capacity rule.",
-      "bins": [
-        "topic:byonc-design",
-        "pr:flex"
-      ],
-      "page": 10
-    },
-    {
-      "id": 6,
-      "text": "The result of combining transmission and capacity constraints into a single set of transmission service offerings with a single curtailment trigger will be to reduce flexibility and optionality for large loads",
-      "concern": "One curtailment trigger for two constraints cuts flexibility.",
-      "bins": [
-        "pr:flex",
-        "topic:curtailment-trigger"
-      ],
-      "page": 12
-    },
-    {
-      "id": 7,
-      "text": "it has not adequately justified the proposed $250/MWh price trigger as the correct level to reflect transmission security constraints",
-      "concern": "The $250 per MWh trigger is not justified.",
-      "bins": [
-        "pr:flex",
-        "topic:curtailment-trigger"
-      ],
-      "page": 13
-    },
-    {
-      "id": 8,
-      "text": "The tariff should explicitly but flexibly accommodate these developments to avoid a situation where a load qualifies under a state requirement yet still finds ISO-NE’s tariff too narrow to recognize what it brings.",
-      "concern": "Accept storage, demand response and distributed resources as solutions.",
-      "bins": [
-        "pr:flex",
-        "pr:study",
-        "topic:flexibility-definition"
-      ],
-      "page": 15
-    },
-    {
-      "id": 9,
-      "text": "ISO-NE should clarify that the explanation in the study report will meet the directives set out in the Show Cause Order.",
-      "concern": "Explain clearly why alternative transmission technologies are not chosen.",
-      "bins": [
-        "pr:study",
-        "topic:alternative-transmission-technologies"
-      ],
-      "page": 17
-    },
-    {
-      "id": 10,
-      "text": "ISO-NE’s proposal lacks a transition mechanism in the event of departure or other change to the large load that impacts the generator, creating stranded asset risk for the interconnection customer",
-      "concern": "Co-located generators need a transition path if the load leaves.",
-      "bins": [
-        "pr:proximate",
-        "pr:colo"
-      ],
-      "page": 18
-    },
-    {
-      "id": 11,
-      "text": "ISO-NE has not justified 0 MW as a just and reasonable materiality threshold.",
-      "concern": "The zero MW netting threshold is not justified.",
-      "bins": [
-        "pr:colo",
-        "topic:btm-netting-threshold"
-      ],
-      "page": 20
+      "page": 2
     }
   ],
   "bins": [
     {
       "key": "th:procedure",
-      "name": "Deficiency letter before FERC acts",
+      "name": "Issue a deficiency letter",
       "stance": "oppose",
-      "description": "United asks for a deficiency letter and, if FERC declines, rejection without prejudice with the show cause proceeding held in abeyance.",
+      "description": "Asks FERC to issue a deficiency letter on the substantive capacity requirement before acting, noting limited large load growth in the region makes the delay modest.",
       "quote_ids": [
-        1,
         2
       ]
     },
     {
       "key": "th:adequacy",
-      "name": "Capacity and transmission effects differ",
+      "name": "Capacity requirement is unfinished",
       "stance": "mixed",
-      "description": "United supports bring your own capacity in concept and asks that it be technology neutral and that adequacy be addressed.",
+      "description": "Supports bring-your-own-new-capacity in concept but says its interaction with the transmission services must be understood to judge the filing.",
       "quote_ids": [
         3,
         4
       ]
     },
     {
-      "key": "topic:byonc-design",
-      "name": "Unwritten capacity rule leaves gap",
-      "stance": "oppose",
-      "description": "United says the service offerings depend on a capacity requirement that has not been defined.",
-      "quote_ids": [
-        4,
-        5
-      ]
-    },
-    {
-      "key": "pr:flex",
-      "name": "Give large loads more flexibility",
-      "stance": "oppose",
-      "description": "United says the service terms restrict solutions and need a justified trigger and broader definition of flexibility.",
-      "quote_ids": [
-        5,
-        6,
-        7,
-        8
-      ]
-    },
-    {
-      "key": "topic:curtailment-trigger",
-      "name": "Single price trigger is unjustified",
-      "stance": "oppose",
-      "description": "United says one $250 per MWh trigger for two constraints is not justified and may exclude limited-duration resources.",
-      "quote_ids": [
-        6,
-        7
-      ]
-    },
-    {
-      "key": "pr:study",
-      "name": "Study more solutions and explain rejections",
-      "stance": "mixed",
-      "description": "United asks that storage and demand response be considered and that ISO-NE clearly explain rejected transmission technologies.",
-      "quote_ids": [
-        8,
-        9
-      ]
-    },
-    {
-      "key": "topic:flexibility-definition",
-      "name": "Adopt technology neutral flexibility",
-      "stance": "oppose",
-      "description": "United asks for a definition that admits other verified solutions that limit a load's transmission effects.",
-      "quote_ids": [
-        8
-      ]
-    },
-    {
-      "key": "topic:alternative-transmission-technologies",
-      "name": "Clarify technology rejection explanations",
-      "stance": "mixed",
-      "description": "United says the filing may fall short of the documentation FERC required.",
-      "quote_ids": [
-        9
-      ]
-    },
-    {
-      "key": "pr:proximate",
-      "name": "Protect proximate generators from stranding",
-      "stance": "oppose",
-      "description": "United says the generator pathway lacks a transition if the associated load changes or leaves.",
-      "quote_ids": [
-        10
-      ]
-    },
-    {
-      "key": "pr:colo",
-      "name": "Justify co-location and netting limits",
-      "stance": "oppose",
-      "description": "United says co-located generators face stranded asset risk and the zero MW netting threshold lacks justification.",
-      "quote_ids": [
-        10,
-        11
-      ]
-    },
-    {
-      "key": "topic:btm-netting-threshold",
-      "name": "Zero MW netting is too strict",
-      "stance": "oppose",
-      "description": "United asks ISO-NE to explain the threshold or adopt the 50 MW level FERC accepted in PJM.",
-      "quote_ids": [
-        11
-      ]
-    },
-    {
       "key": "rg:isone",
-      "name": "ISO-NE record needs more development",
-      "stance": "oppose",
-      "description": "United says ISO-NE cannot yet meet its burden on this filing.",
+      "name": "ISO-NE's large-load filing",
+      "stance": "mixed",
+      "description": "Finds many positive elements and an incomplete record.",
       "quote_ids": [
         1
       ]
@@ -236,7 +74,7 @@
   ],
   "provenance": {
     "model": "claude-sonnet-5-5",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-11",
     "method": "subagent, body text only",
     "verified": false
   },
@@ -246,12 +84,7 @@
   "filed": "2026-12-04",
   "source_text": "sources/filings/text/20261204-5242_001.txt",
   "lenses": {
-    "pr": [
-      "colo",
-      "flex",
-      "proximate",
-      "study"
-    ],
+    "pr": [],
     "th": [
       "adequacy",
       "procedure"
