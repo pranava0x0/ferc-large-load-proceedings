@@ -829,6 +829,26 @@ Main loop (Claude Opus 5.5): re-sweep, ingest, board and timeline edits, the Per
 summary, UX check of the comment-date board at desktop and 375 px.
 
 
+### 2026-12-13 · Dec 13 refresh
+
+No subagents. Main loop (Claude Fable 5.2), one session that hit the usage limit once and was resumed: sweep of
+all 70 sheets on the first pass, capture and ingest of 101 documents, five FERC notices read from committed
+text, the auction complaint's docket found by web search and read from PJM's PDF and the eLibrary notice, board
+and timeline edits, date bump to Dec 13. The session's own token count was not available to it.
+
+Not done: the reading. 72 replies in watched proceedings and 79 comment summaries are queued, about 380K body
+tokens. The Nov 29 chunk cost 707,101 tokens for 36 filings (about 85K body tokens), so this queue is roughly
+2 to 3 million tokens with two Sonnet readers. It was left for a go-ahead.
+
+## 2026-12-14: Dec 13 reading queue
+| Chunk | Model | Filings | Positions | Tokens | Tool calls | Time |
+|---|---|---|---|---|---|---|
+| 1 | Sonnet 5.5 | 18 | 16 | 112,315 | 38 | 4.8 min |
+| 2 | Sonnet 5.5 | 20 | 18 | 192,249 | 47 | 5.3 min |
+| 3 | Sonnet 5.5 | 20 | 20 | 232,739 | 56 | 7.9 min |
+| 4 | Sonnet 5.5 | 21 | 18 | 195,160 | 49 | 6.2 min |
+
+Total 732,463 reader tokens, two at a time, no audit pass (quote, page, vocabulary and copy rules gated by script). Main-loop tokens not observable. Stances are model-read and not reviewed by a person.
 ### 2026-12-11 · Dec 11 refresh and front page
 
 | Agent | Model | Task | Tokens | Tool uses | Outcome |

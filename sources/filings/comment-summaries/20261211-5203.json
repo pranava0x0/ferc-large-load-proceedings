@@ -1,0 +1,193 @@
+{
+  "accession": "20261211-5203",
+  "filer": "Type 3 Inc.",
+  "org_type": "demand_flex",
+  "target": "the SCE, PG&E and SDG&E transmission owner tariff filings (ER27-508, ER27-513, ER27-521)",
+  "overall_summary": "Type 3 supports the three California utility filings but says their flexible service agreements differ on counterparty, naming and how service ends, and none estimates annual curtailment. It asks for common end-of-service terms, a stated duration and expected curtailment, and CAISO as a party where it sets the limit.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Every provision we ask for is already written by one of these three utilities, and in most cases by two of them.",
+      "concern": "The requested terms already appear in the filings.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "These three dockets are the result. A customer evaluating California now compares three instruments rather than one tariff.",
+      "concern": "Customers face three different instruments for one service.",
+      "bins": [
+        "pr:flex",
+        "topic:inconsistent-utility-agreements"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Where the question was how the utility gets paid, the Participating Transmission Owners converged on identical language. Where the question was what the customer is agreeing to accept, they diverged.",
+      "concern": "Utilities align on payment terms and diverge on what customers accept.",
+      "bins": [
+        "pr:cost",
+        "topic:inconsistent-utility-agreements"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "None of the three bounds the obligation",
+      "concern": "None of the filings limits curtailment.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "SDG&E makes the choice we regard as the most financeable of the three.",
+      "concern": "SDG&E's study-based withdrawal limits are the most financeable.",
+      "bins": [
+        "pr:flex",
+        "pr:study"
+      ],
+      "page": 4
+    },
+    {
+      "id": 6,
+      "text": "A limit set in a study and written into the agreement is a limit a lender can read.",
+      "concern": "Study-based limits written into agreements help lenders.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 4
+    },
+    {
+      "id": 7,
+      "text": "The customer’s payment is quantified for fifteen years. The customer’s exposure is not quantified at all.",
+      "concern": "Payment is fixed for fifteen years while curtailment exposure is unstated.",
+      "bins": [
+        "pr:cost",
+        "pr:flex"
+      ],
+      "page": 5
+    },
+    {
+      "id": 8,
+      "text": "Direct each Participating Transmission Owner to provide in its flexible service agreement that the service terminates when the facilities required for full service are complete and full service commences",
+      "concern": "All agreements should say when interim service ends.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 5
+    },
+    {
+      "id": 9,
+      "text": "Direct each Participating Transmission Owner to provide that the study report and the executed agreement state the expected annual quantity of curtailment associated with the limits being imposed, expressed in hours or as a percentage of the year",
+      "concern": "Studies and agreements should state expected annual curtailment.",
+      "bins": [
+        "pr:flex",
+        "pr:study"
+      ],
+      "page": 5
+    },
+    {
+      "id": 10,
+      "text": "Direct that where a withdrawal limit is established or administered by CAISO under its own flexible interim service provisions, the agreement be executed by the Participating Transmission Owner, CAISO and the customer.",
+      "concern": "CAISO should sign where it sets the limit.",
+      "bins": [
+        "pr:flex",
+        "topic:caiso-as-agreement-party"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "State end terms and expected curtailment",
+      "stance": "mixed",
+      "description": "The filer supports flexible service but asks that each utility agreement state how service ends, how long it lasts and how much curtailment to expect each year.",
+      "quote_ids": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Carry study results into agreements",
+      "stance": "mixed",
+      "description": "The filer asks that study estimates of duration and annual curtailment be stated in executed agreements and supports SDG&E's study-based limits.",
+      "quote_ids": [
+        5,
+        6,
+        9
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Payment is defined, exposure is not",
+      "stance": "mixed",
+      "description": "The filer notes the revenue obligation is fixed for fifteen years while curtailment exposure is left unstated.",
+      "quote_ids": [
+        3,
+        7
+      ]
+    },
+    {
+      "key": "topic:inconsistent-utility-agreements",
+      "name": "Three utilities diverge on service terms",
+      "stance": "oppose",
+      "description": "The filer says one CAISO service is documented in three different instruments that differ on terms.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:caiso-as-agreement-party",
+      "name": "CAISO should sign limit agreements",
+      "stance": "support",
+      "description": "The filer asks that CAISO be a party where it establishes or administers the withdrawal limit.",
+      "quote_ids": [
+        10
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "Accept California utility filings with alignment",
+      "stance": "mixed",
+      "description": "The filer urges acceptance and says each requested provision is already in one of the filings.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261211-5203",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-508-000",
+  "filed": "2026-12-11",
+  "source_text": "sources/filings/text/20261211-5203_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

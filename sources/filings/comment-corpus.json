@@ -89,6 +89,28 @@
   "tokens": 985
  },
  {
+  "accession": "20261211-5073",
+  "slug": "rec-20261211-5073",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-506-000",
+  "filer": "North American Electric Reliability Corporation and 5 others",
+  "filed": "2026-12-11",
+  "title": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. on Regional Transmission Organization and Independent System…",
+  "source_text": "sources/filings/text/20261211-5073_001.txt",
+  "tokens": 3090
+ },
+ {
+  "accession": "20261211-5203",
+  "slug": "rec-20261211-5203",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-508-000",
+  "filer": "Type 3 Inc.",
+  "filed": "2026-12-11",
+  "title": "Comments of Type 3 Inc. on the 11/16/2026 filings of Southern California Edison Company, et al",
+  "source_text": "sources/filings/text/20261211-5203_001.txt",
+  "tokens": 2980
+ },
+ {
   "accession": "20261125-5185",
   "slug": "rec-20261125-5185",
   "proceeding": "isone-large-load",
@@ -329,6 +351,17 @@
   "title": "Motion of Clean Energy Advocates and Community Organizations to Consolidate Proceedings and Establish Paper Hearing Proceedings, or in the Alternative, to…",
   "source_text": "sources/filings/text/20261208-5085_001.txt",
   "tokens": 2611
+ },
+ {
+  "accession": "20261211-5199",
+  "slug": "rec-20261211-5199",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filer": "Type 3 Inc.",
+  "filed": "2026-12-11",
+  "title": "Comments of Type 3 Inc. on the Midcontinent Independent System Operator, Inc. and the MISO Transmission Owner’s 11/16/2026 Large Load filing et al",
+  "source_text": "sources/filings/text/20261211-5199_001.txt",
+  "tokens": 2872
  },
  {
   "accession": "20261102-5143",
@@ -591,8 +624,8 @@
   "filer": "Aiontracks, Inc.",
   "filed": "2026-12-07",
   "title": "Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing",
-  "source_text": "sources/filings/text/20261207-5196_002.txt",
-  "tokens": 1291
+  "source_text": "sources/filings/text/20261207-5196_001.txt",
+  "tokens": 2287
  },
  {
   "accession": "20261207-5236",
@@ -683,6 +716,17 @@
   "tokens": 1090
  },
  {
+  "accession": "20261211-5020",
+  "slug": "rec-20261211-5020",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filer": "Type 3 Inc.",
+  "filed": "2026-12-11",
+  "title": "Comments of Type 3 Inc. re PJM Interconnection, L.L.C.’s 11/16/2026 filings",
+  "source_text": "sources/filings/text/20261211-5020_001.txt",
+  "tokens": 2816
+ },
+ {
   "accession": "20261202-5030",
   "slug": "rec-20261202-5030",
   "proceeding": "pjm-tos-large-load",
@@ -714,6 +758,17 @@
   "title": "Comments of the Independent Market Monitor for PJM on the 11/16/2026 filing filed by PJM Interconnection, L.L.C. o/b/o Exelon Corporation, et al",
   "source_text": "sources/filings/text/20261208-5005_001.txt",
   "tokens": 2844
+ },
+ {
+  "accession": "20261211-5024",
+  "slug": "rec-20261211-5024",
+  "proceeding": "pjm-tos-large-load",
+  "docket": "ER27-520-000",
+  "filer": "Type 3 Inc.",
+  "filed": "2026-12-11",
+  "title": "Comments of Type 3 Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261211-5024_001.txt",
+  "tokens": 2223
  },
  {
   "accession": "20261113-5103",

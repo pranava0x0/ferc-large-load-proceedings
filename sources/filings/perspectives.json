@@ -3606,18 +3606,18 @@
       "filing-er27-522-pjm-ride-through",
       "rec-20261207-5196"
     ],
-    "theme": "Reliability",
-    "title": "Aiontracks backs PJM’s ride-through rules and offers GPU software that rides through voltage sags",
+    "theme": "Reliability standards",
+    "title": "Aiontracks asks FERC to accept PJM's ride-through rules with existing facilities covered",
     "speaker": "Aiontracks, Inc.",
     "kind": "party",
     "relation": "direct",
-    "text": "Aiontracks supports PJM’s filing and presents a software method for GPU clusters to reduce power during voltage sags so a data center can meet ride-through requirements without added electrical equipment. It reports tests on several GPU models.",
+    "text": "Aiontracks, a load-control software company with a stated commercial interest, supports PJM's proposal and keeping existing computing load in scope. It asks FERC to encourage PJM to address five manual points, including accepting software-controlled ramping as compliance and adding a staged process for noncompliance.",
     "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5196",
-    "locator": "PDF p. 15",
+    "locator": "PDF pp. 1 to 6; Exhibit A not reviewed",
     "stance": "supports",
-    "quote": "Validated on NVIDIA A100, H100, GH200 and AMD MI300X",
-    "target": "PJM’s ride-through filing",
-    "quote_page": 15
+    "quote": "AIONTRACKS respectfully asks the Commission to accept PJM's filing with existing facilities",
+    "quote_page": 6,
+    "target": "PJM's large computational load filing"
   },
   {
     "slugs": [
@@ -4469,5 +4469,95 @@
     "quote": "(2) establish paper hearing procedures so that the filings may be considered together on a consolidated record",
     "target": "LARS",
     "quote_page": 2
+  },
+  {
+    "slugs": [
+      "rec-20261116-5210",
+      "rec-20261211-5203"
+    ],
+    "theme": "Curtailment",
+    "title": "Type 3 asks FERC to align California utilities' flexible service agreements",
+    "speaker": "Type 3 Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Type 3 supports the SCE filing and the related PG&E (ER27-513) and SDG&E (ER27-521) filings. It asks that each agreement state that interim service ends automatically once full service starts, give the estimated duration and expected annual curtailment, and include CAISO as a party where CAISO sets the limit.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5203",
+    "locator": "PDF pp. 1 to 6",
+    "stance": "supports with changes",
+    "quote": "Type 3 supports these filings and urges the Commission to accept them, subject to a requirement",
+    "quote_page": 6,
+    "target": "the California utilities' large load filings"
+  },
+  {
+    "slugs": [
+      "filing-er27-522-pjm-ride-through",
+      "rec-20261211-5020"
+    ],
+    "theme": "Reliability standards",
+    "title": "Type 3 asks FERC to keep PJM's requirements from binding before they are written",
+    "speaker": "Type 3 Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Type 3 supports PJM's ride-through filing and its large load tariff filing (ER27-531). It asks that no operational requirement bind until its manual language is posted, that suspension and disqualification not apply before then, and that stricter later requirements come with a compliance period.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5020",
+    "locator": "PDF pp. 1 to 6",
+    "stance": "supports with changes",
+    "quote": "Type 3 supports both filings and urges the Commission to accept them, subject to a requirement",
+    "quote_page": 6,
+    "target": "PJM's large load and ride-through filings"
+  },
+  {
+    "slugs": [
+      "filing-er27-526-miso-large-loads",
+      "rec-20261211-5199"
+    ],
+    "theme": "Curtailment",
+    "title": "Type 3 asks FERC to put limits on MISO interim service",
+    "speaker": "Type 3 Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Type 3 supports MISO's filing and asks FERC to accept it with additions. The tariff should say what the interim service end date means, continue the service when upgrades are late through no fault of the customer, end it when firm service starts, and give written notice of each counted curtailment failure.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5199",
+    "locator": "PDF pp. 1 to 6",
+    "stance": "supports with changes",
+    "quote": "Type 3 supports the filing and urges the Commission to accept it, subject to a requirement",
+    "quote_page": 6,
+    "target": "MISO's large-load filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-520-pjm-tos-large-loads",
+      "rec-20261211-5024"
+    ],
+    "theme": "Cost recovery",
+    "title": "Type 3 asks FERC to defer commitments when service is late",
+    "speaker": "Type 3 Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Type 3 supports the Transmission Owners' filing and asks for conditions. The revenue commitment should be deferred when firm service is unavailable on the scheduled date for reasons outside the customer's control, non-firm rate inputs should be published in advance, and the owners should say whether curtailment affects the rate.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5024",
+    "locator": "PDF pp. 1 to 5",
+    "stance": "supports with changes",
+    "quote": "Type 3 supports the filing and urges the Commission to accept it, subject to a requirement",
+    "quote_page": 5,
+    "target": "PJM Transmission Owners' large-load rate filing"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5343",
+      "rec-20261211-5073"
+    ],
+    "theme": "Reliability standards",
+    "title": "NERC asks FERC to accept reliability comments on CAISO's filing",
+    "speaker": "North American Electric Reliability Corporation, Midwest Reliability Organization, Northeast Power Coordinating Council, Inc., ReliabilityFirst Corporation, SERC Reliability Corporation, Texas Reliability Entity, Inc. and Western Electricity Coordinating Council",
+    "kind": "party",
+    "relation": "direct",
+    "text": "NERC and the Regional Entities move to intervene and say the reliability terms in the grid operators' large load filings are generally consistent with NERC's computational load work. They urge quick harmonization and take no position on approving CAISO's tariff.",
+    "locator": "PDF pp. 1 to 9",
+    "stance": "procedural",
+    "quote": "From a reliability perspective, the Tariff Filings are generally consistent with ERO Enterprise activities under the NERC Petitions and large load action plan.",
+    "quote_page": 7,
+    "target": "CAISO's large load tariff filings",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5073"
   }
 ]

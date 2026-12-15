@@ -1,0 +1,209 @@
+{
+  "accession": "20261211-5020",
+  "filer": "Type 3 Inc.",
+  "org_type": "demand_flex",
+  "target": "PJM's large load tariff and operational requirements filings (ER27-531 and ER27-522)",
+  "overall_summary": "Type 3 supports both PJM filings and asks for three additions: no operational requirement should bind until its manual language is posted, penalties should not attach to requirements not yet in force, and customers should get a set period to meet any stricter requirement.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "PJM wrote the conversion to firm service into the tariff.",
+      "concern": "Automatic conversion to firm service is written into the tariff.",
+      "bins": [
+        "pr:flex",
+        "rg:pjm"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The Fast Energization Process studies the load and the generator together.",
+      "concern": "Studying load and generation together is the right answer.",
+      "bins": [
+        "pr:study",
+        "pr:colo",
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "There is no number anywhere in section 28.2. Not a voltage band, a frequency band, a ramp rate, a response time, or a forecast interval.",
+      "concern": "The operational requirements have no numbers in the tariff.",
+      "bins": [
+        "topic:requirements-before-enforcement"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Ride-through is urgent and ride-through is nearly written. Neither is yet true of the other seven subsections.",
+      "concern": "Only ride-through is near ready; other requirements are not.",
+      "bins": [
+        "topic:requirements-before-enforcement"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "the tariff as proposed would permit a requirement to take effect on the day the Manual language is posted.",
+      "concern": "A requirement could take effect the day its manual is posted.",
+      "bins": [
+        "topic:requirements-before-enforcement"
+      ],
+      "page": 4
+    },
+    {
+      "id": 6,
+      "text": "The obligation is defined by a manual and may be changed at intervals; the consequence is fixed in the Tariff.",
+      "concern": "Obligations can change while penalties are fixed.",
+      "bins": [
+        "pr:flex",
+        "topic:curtailment-noncompliance-penalties"
+      ],
+      "page": 5
+    },
+    {
+      "id": 7,
+      "text": "For a load financed against expected output, four months without power is not a penalty. It is a default.",
+      "concern": "A 120 day bar would amount to default for a financed load.",
+      "bins": [
+        "topic:curtailment-noncompliance-penalties",
+        "th:credit"
+      ],
+      "page": 5
+    },
+    {
+      "id": 8,
+      "text": "Add to proposed Part III, section 28.2 a provision that a requirement established under subsections B through I has no force or effect with respect to any Eligible Customer until the corresponding Manual language has been developed and posted.",
+      "concern": "No requirement should bind before its manual is posted.",
+      "bins": [
+        "topic:requirements-before-enforcement"
+      ],
+      "page": 5
+    },
+    {
+      "id": 9,
+      "text": "Direct PJM to provide that the consequences in Part XI, Subpart C, section 719.5 do not attach to a failure to comply with a requirement that is not yet in force under section 28.2.",
+      "concern": "Penalties should wait until a requirement is in force.",
+      "bins": [
+        "topic:curtailment-noncompliance-penalties"
+      ],
+      "page": 6
+    },
+    {
+      "id": 10,
+      "text": "that customer has a stated period to achieve compliance, on the same basis PJM has already proposed for Transitional Large Computational Load.",
+      "concern": "Stricter later requirements need a compliance period.",
+      "bins": [
+        "topic:compliance-period-for-stricter-rules"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:requirements-before-enforcement",
+      "name": "Bind only once manual language posted",
+      "stance": "mixed",
+      "description": "Type 3 supports the filings but says requirements left to the manuals should not bind until their text is posted.",
+      "quote_ids": [
+        3,
+        4,
+        5,
+        8
+      ]
+    },
+    {
+      "key": "topic:curtailment-noncompliance-penalties",
+      "name": "Limit penalties to requirements in force",
+      "stance": "mixed",
+      "description": "Type 3 says the 120 day bar and disqualification are severe and should not apply to unwritten standards.",
+      "quote_ids": [
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "key": "topic:compliance-period-for-stricter-rules",
+      "name": "Give time to meet stricter rules",
+      "stance": "support",
+      "description": "Type 3 asks for a stated compliance period when a requirement is made more stringent.",
+      "quote_ids": [
+        10
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Support interim service conversion to firm",
+      "stance": "support",
+      "description": "Type 3 praises the automatic conversion to firm service and the five minute response figure.",
+      "quote_ids": [
+        1,
+        6
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study load and generation together",
+      "stance": "support",
+      "description": "Type 3 supports the Fast Energization Process.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Joint study of load and generators",
+      "stance": "support",
+      "description": "Type 3 supports considering new service and interconnection requests in one study.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Long suspensions threaten project financing",
+      "stance": "oppose",
+      "description": "Type 3 says months without power would be a default for a financed load.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "Accept PJM filings with additions",
+      "stance": "mixed",
+      "description": "Type 3 urges acceptance of both PJM filings subject to three additions.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261211-5020",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-522-000",
+  "filed": "2026-12-11",
+  "source_text": "sources/filings/text/20261211-5020_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

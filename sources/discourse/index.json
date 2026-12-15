@@ -8029,13 +8029,13 @@
    "themes": []
   },
   {
-   "id": "filed-13c7b29645",
+   "id": "filed-4c3e8606f2",
    "kind": "filed",
    "who": "Aiontracks, Inc.",
-   "title": "Aiontracks backs PJM’s ride-through rules and offers GPU software that rides through voltage sags",
-   "text": "Aiontracks supports PJM’s filing and presents a software method for GPU clusters to reduce power during voltage sags so a data center can meet ride-through requirements without added electrical equipment. It reports tests on several GPU models.",
+   "title": "Aiontracks asks FERC to accept PJM's ride-through rules with existing facilities covered",
+   "text": "Aiontracks, a load-control software company with a stated commercial interest, supports PJM's proposal and keeping existing computing load in scope. It asks FERC to encourage PJM to address five manual points, including accepting software-controlled ramping as compliance and adding a staged process for noncompliance.",
    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5196",
-   "locator": "PDF p. 15",
+   "locator": "PDF pp. 1 to 6; Exhibit A not reviewed",
    "docs": [
     {
      "slug": "filing-er27-522-pjm-ride-through",
@@ -9278,6 +9278,139 @@
    ],
    "date": null,
    "themes": []
+  },
+  {
+   "id": "filed-3911460519",
+   "kind": "filed",
+   "who": "Type 3 Inc.",
+   "title": "Type 3 asks FERC to align California utilities' flexible service agreements",
+   "text": "Type 3 supports the SCE filing and the related PG&E (ER27-513) and SDG&E (ER27-521) filings. It asks that each agreement state that interim service ends automatically once full service starts, give the estimated duration and expected annual curtailment, and include CAISO as a party where CAISO sets the limit.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5203",
+   "locator": "PDF pp. 1 to 6",
+   "docs": [
+    {
+     "slug": "rec-20261116-5210",
+     "group": "caiso-large-load"
+    },
+    {
+     "slug": "rec-20261211-5203",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load",
+    "sc-caiso"
+   ],
+   "date": null,
+   "themes": [
+    "flex",
+    "retail"
+   ]
+  },
+  {
+   "id": "filed-457124ada3",
+   "kind": "filed",
+   "who": "Type 3 Inc.",
+   "title": "Type 3 asks FERC to keep PJM's requirements from binding before they are written",
+   "text": "Type 3 supports PJM's ride-through filing and its large load tariff filing (ER27-531). It asks that no operational requirement bind until its manual language is posted, that suspension and disqualification not apply before then, and that stricter later requirements come with a compliance period.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5020",
+   "locator": "PDF pp. 1 to 6",
+   "docs": [
+    {
+     "slug": "filing-er27-522-pjm-ride-through",
+     "group": "pjm-large-load"
+    },
+    {
+     "slug": "rec-20261211-5020",
+     "group": "pjm-large-load"
+    }
+   ],
+   "groups": [
+    "pjm-large-load",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-8ecef4eb87",
+   "kind": "filed",
+   "who": "Type 3 Inc.",
+   "title": "Type 3 asks FERC to put limits on MISO interim service",
+   "text": "Type 3 supports MISO's filing and asks FERC to accept it with additions. The tariff should say what the interim service end date means, continue the service when upgrades are late through no fault of the customer, end it when firm service starts, and give written notice of each counted curtailment failure.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5199",
+   "locator": "PDF pp. 1 to 6",
+   "docs": [
+    {
+     "slug": "filing-er27-526-miso-large-loads",
+     "group": "miso-large-load"
+    },
+    {
+     "slug": "rec-20261211-5199",
+     "group": "miso-large-load"
+    }
+   ],
+   "groups": [
+    "miso-large-load",
+    "sc-miso"
+   ],
+   "date": null,
+   "themes": [
+    "flex"
+   ]
+  },
+  {
+   "id": "filed-a863ad2023",
+   "kind": "filed",
+   "who": "Type 3 Inc.",
+   "title": "Type 3 asks FERC to defer commitments when service is late",
+   "text": "Type 3 supports the Transmission Owners' filing and asks for conditions. The revenue commitment should be deferred when firm service is unavailable on the scheduled date for reasons outside the customer's control, non-firm rate inputs should be published in advance, and the owners should say whether curtailment affects the rate.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5024",
+   "locator": "PDF pp. 1 to 5",
+   "docs": [
+    {
+     "slug": "filing-er27-520-pjm-tos-large-loads",
+     "group": "pjm-tos-large-load"
+    },
+    {
+     "slug": "rec-20261211-5024",
+     "group": "pjm-tos-large-load"
+    }
+   ],
+   "groups": [
+    "pjm-tos-large-load"
+   ],
+   "date": null,
+   "themes": [
+    "flex"
+   ]
+  },
+  {
+   "id": "filed-582d8189bb",
+   "kind": "filed",
+   "who": "North American Electric Reliability Corporation, Midwest Reliability Organization, Northeast Power Coordinating Council, Inc., ReliabilityFirst Corporation, SERC Reliability Corporation, Texas Reliability Entity, Inc. and Western Electricity Coordinating Council",
+   "title": "NERC asks FERC to accept reliability comments on CAISO's filing",
+   "text": "NERC and the Regional Entities move to intervene and say the reliability terms in the grid operators' large load filings are generally consistent with NERC's computational load work. They urge quick harmonization and take no position on approving CAISO's tariff.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5073",
+   "locator": "PDF pp. 1 to 9",
+   "docs": [
+    {
+     "slug": "rec-20261116-5343",
+     "group": "caiso-large-load"
+    },
+    {
+     "slug": "rec-20261211-5073",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load",
+    "sc-caiso"
+   ],
+   "date": null,
+   "themes": [
+    "adequacy"
+   ]
   }
  ]
 }

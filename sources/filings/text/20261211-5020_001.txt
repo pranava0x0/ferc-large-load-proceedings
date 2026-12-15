@@ -1,0 +1,243 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA BEFORE THE FEDERAL ENERGY REGULATORY 
+COMMISSION
+PJM Interconnection, L.L.C. — Docket Nos. ER27-531-000 and ER27-522-000
+COMMENTS OF TYPE 3 INC.
+Pursuant to Rule 211 of the Commission’s Rules of Practice and Procedure, 18 C.F.R. § 
+385.211, Type 3 Inc. (“Type 3”), a Delaware corporation, respectfully submits these 
+comments on two filings made by PJM Interconnection, L.L.C. (“PJM”) on November 16, 
+2026 under section 205 of the Federal Power Act: the Proposed Tariff Revisions for Large 
+Loads in Docket No. ER27-531-000, and the Proposal to Address Operational Requirements 
+for Large Computational Load and Establish an Annual Transmission Service Reporting 
+Requirement in Docket No. ER27-522-000.
+We address them together because PJM did. At footnote 4 of its transmittal letter in Docket 
+No. ER27-531-000, PJM states that the operational requirements filing “and all evidence 
+submitted in support thereof, is incorporated by reference into this filing.”
+I. Interest of the commenter
+Type 3 originates large electrical load built to be curtailable, and evaluates where to site 
+that load against the flexible service each region offers. We read these tariffs the way a 
+lender reads them, and that is the perspective we bring here.
+We have no present interest in the outcome of these dockets. We are not a party to any PJM 
+proceeding, we have no pending transmission service request or interconnection request in 
+the PJM region, we hold no service agreement there, and we do not represent any party 
+that does. We comment because we expect to be a customer of services of this kind, and we 
+would like them to work.
+These are our third and fourth comments in this round of proceedings. We filed on 
+December 10, 2026 in Docket No. ER27-578-000 on Southwest Power Pool’s Price Adaptive 
+Load Service (Accession No. 20261210-5035), and on the same date in Docket No. ER27-
+532-000 on the California Independent System Operator’s Flexible Interim Load 
+Interconnection (Accession No. 20261210-5244). Our position has been the same in each: a 
+flexibility obligation that cannot be bounded cannot be financed. SPP set a bound that can 
+move. CAISO required no bound to be set. PJM has written the consequences of breaching 
+the obligation before writing the obligation.
+II. Type 3 supports these filings
+Four features deserve the Commission’s support, and two of them are better than anything 
+else we have seen in this round.
+PJM wrote the conversion to firm service into the tariff. Proposed Part XI, Subpart A, 
+section 702.4(a) provides that once the required upgrades “are completed and placed in
+--- PAGE 2 ---
+service,” and PJM has confirmed the system can support firm load, Interim Network 
+Integration Transmission Service “will terminate and automatically be converted to 
+Network Integration Transmission Service.” We asked the Commission to require the 
+analogous provision of CAISO. PJM did it without being asked twice.
+The response time is a number in the tariff. Proposed section 719.1 requires that 
+“Eligible Customers must respond to any real time instruction to curtail or otherwise 
+reduce load within five (5) minutes.” A developer can engineer to that figure and price it 
+before committing capital.
+The annual report has a date and a discipline. Proposed Part III, section 28.2.A requires 
+PJM to post the report beginning March 15, 2028, to reflect the information described in 
+Paragraph 580 of the Co-Location Order, and to “provide an explanation in this annual 
+report if its contents deviate” from that paragraph, together with the reasons. The explain-
+your-deviations requirement is a genuine improvement on a bare reporting obligation, and 
+it should be a model.
+The Fast Energization Process studies the load and the generator together. A single 
+twelve-month process that considers new service requests and interconnection requests in 
+one study is the right structural answer to a queue problem.
+III. Proposed section 28.2 is a framework with no content in it yet
+Proposed Part III, section 28.2 contains eight subsections of operational requirements for 
+Large Computational Load, which the filing defines as a Large Load “containing 25 MW or 
+greater of maximum load served through power electronic conversion equipment.”
+Every one of the eight delegates its content. Subsection B provides that PJM “shall establish 
+minimum voltage ride-through and frequency ride-through requirements with which 
+Eligible Customers taking transmission service on behalf of Large Computational Load 
+must comply, which shall be set forth in the PJM Manuals.” Subsection C uses the same 
+formula for ramp rate requirements. So do subsections D through I, covering 
+electromagnetic transient performance, auxiliary equipment and protection systems, 
+maintenance outage procedures, remote disconnection, necessary control technologies, 
+and data and communication requirements.
+There is no number anywhere in section 28.2. Not a voltage band, a frequency band, a ramp 
+rate, a response time, or a forecast interval.
+PJM states the position plainly in Attachment D to its ER27-531-000 filing, where the entry 
+against several of these directives reads “Manual language to be developed.”
+PJM is also candid about where the work stands. On ride-through, it says it “is at an 
+advanced stage of the process for developing Manual language.” On everything else, it 
+“plans to commence stakeholder engagement in early 2027.”
+Its witness is more candid still. Addressing ramp rate and design envelope, Mr. Choi states 
+that “Future revisions may address ramp-rate limit and design-envelope requirements as 
+reliability needs and system impacts become better understood,” and that “PJM is not
+--- PAGE 3 ---
+proposing specific requirements at this time because further analysis is needed to define 
+appropriate performance expectations, verify implementation feasibility, and assess 
+potential impacts on existing and planned facilities.”
+We take PJM at its word on all of this. The difficulty is that proposed section 28.2.C is 
+nonetheless a tariff provision requiring compliance with a ramp rate requirement, and Part 
+XI attaches consequences to non-compliance.
+IV. The precedent PJM relies on supports part of this and not the rest
+PJM defends the approach by reference to the Commission’s own recent practice, and the 
+argument deserves to be met rather than ignored. PJM states that “establishing the core 
+ride-through requirement in the Tariff and the technical criteria in the manual” is 
+“consistent with the approach recently proposed by the Southwest Power Pool, Inc. (‘SPP’) 
+and accepted by the Commission,” citing an order in which SPP’s ride-through 
+requirements were set out in “a non-Tariff document that was separately approved by SPP 
+stakeholder working groups.”
+Type 3 accepts that precedent and does not ask the Commission to disturb it. Technical 
+criteria of this kind are revised as equipment and reliability standards change, and a tariff 
+is a poor place to keep them.
+The distinction is one of sequence rather than of principle. In the SPP matter the non-Tariff 
+document existed and had been approved through the working groups when the filing was 
+made. A customer could read it. Here that is true of ride-through, by PJM’s own description, 
+and it is not yet true of the other seven subsections, for which stakeholder engagement has 
+not begun.
+PJM itself draws the same line, and gives both halves of it. It consents to the Commission 
+severing “the ride-through requirements from Tariff revisions proposed herein that pertain 
+to other operational requirements,” first because “recent large load transfer events have 
+made it abundantly clear that PJM already faces the serious reliability concerns that are 
+driving the need for the ride-through requirements in the short term,” and second because, 
+as PJM puts it, “the Manual language for the ride-through requirements are in an advanced 
+stage of development.”
+We agree with PJM on both counts. Ride-through is urgent and ride-through is nearly 
+written. Neither is yet true of the other seven subsections.
+V. The assurance that protects the customer is in the transmittal letter and not 
+in the Tariff
+PJM has already given the commitment that answers this concern. At page 22 of its ER27-
+522-000 transmittal letter it states that it “will work with stakeholders to develop the 
+particular requirements necessary to implement each of these provisions through vetted 
+Manual language, with due consideration for implementation dates, before these 
+requirements can be of any force and effect.”
+--- PAGE 4 ---
+That is the right commitment, and we do not question that PJM means it. It appears 
+nowhere in proposed section 28.2. It appears nowhere in Part XI. The tariff is what will 
+bind the parties, and the tariff as proposed would permit a requirement to take effect on 
+the day the Manual language is posted.
+We also do not ask the Commission to slow PJM down. Mr. Choi explains why PJM wants 
+room to move: ride-through parameters may need to change as operating experience 
+accumulates, and PJM “should have the flexibility to adjust the voltage and frequency ride-
+through parameters in a timely manner, without having to rely on a lengthy stakeholder 
+process and subsequent FERC approval, which could delay implementation of necessary 
+reliability improvements by months.” After an event in which roughly four thousand 
+megawatts of load transferred, that is a reasonable thing to ask for, and we do not oppose 
+it.
+Our difficulty is one of sequence rather than of speed. A customer deciding whether to 
+develop load in the PJM region, and a lender deciding whether to fund it, must reach that 
+decision on the tariff as it stands. Nothing we ask for below would delay PJM in adopting a 
+requirement, or in changing one. It would establish only that a requirement binds a 
+customer once the customer can read it, and that a customer already in service gets time to 
+meet a requirement that changes after it was built.
+VI. The consequences are written with a precision the obligation does not yet 
+have
+Proposed Part XI, Subpart C, section 719.5 is exact. A first failure to follow established load 
+shedding and curtailment procedures bars the customer from taking service or otherwise 
+withdrawing energy “for a period of up to one hundred and twenty (120) days.” A second 
+failure terminates the Transmission Service Agreement and disqualifies the customer from 
+service under Part XI for that load. The same schedule applies where a necessary control 
+technology or protection system misoperates.
+For the misoperation case PJM gives a reason we accept: the pause is consistent with NERC 
+requirements for investigating the operation of remedial action schemes, and it cites PRC-
+004-6 and PRC-012-2. An investigation period of that kind is defensible.
+PJM then extends the identical consequence to a failure to respond with a single word. Its 
+transmittal states that “Similarly, Eligible Customers that fail to respond to established 
+Load Shedding and Curtailment procedures shall be prohibited from taking service under 
+the relevant Transmission Service Agreement for a period of up to 120 days.” No separate 
+justification is offered, and the NERC investigation rationale does not reach it, because a 
+missed instruction is not a protection system misoperation requiring a standards-based 
+investigation.
+The asymmetry does not depend on reading the two dockets together. It is complete within 
+the ER27-531-000 filing alone. Proposed section 717 provides that PJM, the affected 
+Transmission Owners and the Eligible Customer “shall establish necessary control 
+technologies and fully redundant protection schemes in accordance with the PJM Manuals,” 
+that those technologies “must be developed in accordance with the PJM Manuals” and be
+--- PAGE 5 ---
+approved by PJM, and that they “may be functionally modified from time to time.” Section 
+719.5(b) then imposes a hundred and twenty days without service for the misoperation of 
+those technologies, and termination on the second occasion. The obligation is defined by a 
+manual and may be changed at intervals; the consequence is fixed in the Tariff. Proposed 
+section 28.2 extends the same pattern across seven further categories.
+Nor does the qualifier “up to” answer the point. The Tariff states a ceiling of a hundred and 
+twenty days and no floor, no criteria for choosing a period within it, and no process for 
+contesting one. Relief is available under section 719.5(c), but only where PJM determines, 
+“in its sole discretion and on a prospective basis only,” that the customer was not at fault. A 
+no-fault determination therefore keeps the event from counting toward disqualification. It 
+does not return the days the customer has already lost.
+For a load financed against expected output, four months without power is not a penalty. It 
+is a default.
+VII. The requirement can also be raised after the customer has built to it
+Proposed section 28.2.B does two further things. It permits an Eligible Customer or 
+Transmission Owner to “establish requirements that are more stringent than the minimum 
+requirements established by Transmission Provider,” and it provides that “Nothing in this 
+section shall preclude an Eligible Customer (or Transmission Owner) from modifying its 
+voltage ride-through or frequency ride-through requirements” as necessary to address 
+changing conditions.
+Both are reasonable as reliability matters and we do not ask the Commission to remove 
+either. But section 28.2 states no implementation period for a requirement that is made 
+more stringent after a customer has designed, financed and built to the previous one. This 
+is the same difficulty we identified in SPP’s filing, where a tariff parameter the customer 
+had relied on could be revised during the term of an executed agreement.
+PJM has already written the answer into this very filing. For Transitional Large 
+Computational Load, section 28.2.B gives the customer until one year after the effective 
+date, or one year after its commercial operation date, whichever is later, to achieve 
+compliance. PJM understood that a load already built needs a runway. The same logic 
+applies to a load that was built to a requirement which is later raised.
+VIII. What Type 3 asks the Commission to require
+We ask the Commission to accept both filings with three narrow additions. None of them 
+changes a reliability requirement, and none of them asks PJM to do anything it has not 
+already said it will do.
+First, put PJM’s own commitment into the Tariff. Add to proposed Part III, section 28.2 a 
+provision that a requirement established under subsections B through I has no force or 
+effect with respect to any Eligible Customer until the corresponding Manual language has 
+been developed and posted. We do not propose that the Tariff condition this on the 
+stakeholder process, because Mr. Choi has explained why PJM needs to be able to act
+--- PAGE 6 ---
+without waiting for it. Posting is enough for our purpose. A customer should be able to read 
+the requirement before it is bound by it.
+Second, conform section 719.5 to that provision. Direct PJM to provide that the 
+consequences in Part XI, Subpart C, section 719.5 do not attach to a failure to comply with a 
+requirement that is not yet in force under section 28.2. A customer should not face a 
+hundred and twenty days without service, or disqualification, for failing a standard that has 
+not been written.
+Third, state an implementation period for requirements that are later made more 
+stringent. Direct PJM to provide in section 28.2.B that where a requirement applicable to 
+an Eligible Customer is modified so as to be more stringent, that customer has a stated 
+period to achieve compliance, on the same basis PJM has already proposed for Transitional 
+Large Computational Load. PJM retains every power it asked for, including the power to act 
+faster where reliability requires it, provided the Tariff says so.
+IX. Conclusion
+PJM has done the two hardest things in this round better than its peers. It wrote the 
+automatic conversion to firm service that makes an interim product worth taking, and it 
+committed to publishing what actually happens to these customers and explaining any gap 
+between that report and what the Commission asked for. Those provisions deserve to be 
+accepted.
+What remains is a question of order. A load of fifty megawatts or more, with twenty-five 
+megawatts behind power electronics, is a capital project at a fixed location, financed 
+against expected output and against a schedule of what it must be able to do. PJM has told 
+that customer with precision what will happen if it fails, and has told it that what it must do 
+will be settled during 2027. The customer has to raise the money now.
+Type 3 supports both filings and urges the Commission to accept them, subject to a 
+requirement that no obligation established under proposed Part III, section 28.2.B through 
+I have force or effect until its Manual language has been developed and posted, that the 
+consequences in Part XI, Subpart C, section 719.5 not attach to an obligation that is not yet 
+in force, and that the Tariff state an implementation period for a customer already in 
+service when a requirement applicable to it is made more stringent.
+Respectfully submitted,
+ 
+/s/ Qmarth Ghaemi
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Qmarth Ghaemi
+Chief Commercial Officer and Co-Founder
+Type 3 Inc.
+PO Box 19759
+San Diego, CA 92159
+--- PAGE 7 ---
+(310) 507-5404
+q@type3.xyz
+ 
+Dated: December 10, 2026

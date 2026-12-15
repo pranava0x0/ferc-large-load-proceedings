@@ -1,111 +1,103 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing · full text | FERC Large Load Proceedings</title><meta name="description" content="Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing"><link rel="canonical" href="https://pranava0x0.github.io/ferc-large-load-proceedings/reading/rec-20261207-5196/text.html"><meta property="og:title" content="Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing · full text"><meta property="og:description" content="Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing"><link rel="stylesheet" href="../../css/reading.css?v=79b3386b7f"></head><body><a class="skip" href="#main">Skip to content</a><header><nav aria-label="Site"><a href="../../">FERC Large Load Proceedings</a><a href="../../#filings">Filings</a><a href="../">Documents</a></nav></header><main id="main"><p class="meta">ER27-522-000 · 2026-12-07 · Aiontracks, Inc</p><h1>Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing</h1><nav class="tools" aria-label="Source material"><a href="./">Back to sections and commentary</a><a href="https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5196">Official source (FERC eLibrary)</a></nav><section id="p-1"><h2>PDF page 1</h2><pre><span id="section-1"></span>AIONTRACKS
-Linking data centers to stranded electrons™
-AionLink: Meeting NOGRR282 ride-through with computational load modification “You don’t have to swing hard to hit a home run. If you’ve got the timing, it’ll go.”
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing · full text | FERC Large Load Proceedings</title><meta name="description" content="Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing"><link rel="canonical" href="https://pranava0x0.github.io/ferc-large-load-proceedings/reading/rec-20261207-5196/text.html"><meta property="og:title" content="Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing · full text"><meta property="og:description" content="Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing"><link rel="stylesheet" href="../../css/reading.css?v=79b3386b7f"></head><body><a class="skip" href="#main">Skip to content</a><header><nav aria-label="Site"><a href="../../">FERC Large Load Proceedings</a><a href="../../#filings">Filings</a><a href="../">Documents</a></nav></header><main id="main"><p class="meta">ER27-522-000 · 2026-12-07 · Aiontracks, Inc</p><h1>Comments of Aiontracks, Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 tariff filing</h1><nav class="tools" aria-label="Source material"><a href="./">Back to sections and commentary</a><a href="https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5196">Official source (FERC eLibrary)</a></nav><section id="p-1"><h2>PDF page 1</h2><pre><span id="section-1"></span>UNITED STATES OF AMERICA
+BEFORE THE
+FEDERAL ENERGY REGULATORY COMMISSION
+PJM Interconnection, L.L.C.
+Docket No. ER27-522-000
+COMMENTS OF AIONTRACKS, INC.
+AIONTRACKS, Inc. submits these comments on the 16 November 2026 filing by PJM Interconnection, L.L.C. (PJM) proposing operational requirements for Large Computational Load.
 
-— Yogi Berra
-ERCOT Large Load Working Group  ·  21 August 2026  ·  Praneet Sharma, M.D., Founder &amp; CEO</pre></section><section id="p-2"><h2>PDF page 2</h2><pre>How AI compute behaves when voltage falls
-A GPU rack holds its power constant, so the current it draws rises as voltage drops.
-A load that holds its power constant reaches 150% of normal current at 0.667 retained voltage. Below that, an unmodified load exceeds any 150% limit.</pre></section><section id="p-3"><h2>PDF page 3</h2><pre>This is already happening in ERCOT
-NERC reviewed 26 large-load ride-through events on this system in under three years. What the review found
+<span id="section-2"></span>I. Summary
+1. AIONTRACKS supports PJM&#39;s proposal, and particularly its application to facilities already in service, “Transitional Large Computational Load” as defined in the filing.
 
-Constant-power supplies raise current as
-voltage falls — some facilities tripped their own
-breakers on overcurrent during a 50 ms dip
-Current reached 150–160% of pre-fault at
-facilities studied
-One event lost 19% of load from a dip to only
-0.844 pu
-Recovery ranged from five minutes to nearly
-two hours
-NERC Event Analysis, Incident Review: Voltage-Sensitive Crypto Load Reductions, 9 January 2026. The facilities reviewed largely lack UPS; AI data centers typically have it, and that stored energy is what load-side control complements.</pre></section><section id="p-4"><h2>PDF page 4</h2><pre>What NOGRR282 §2.15 asks of a large computational load
-In force since 1 August 2026, as a condition of electrical service.
-During a voltage sag
-1.  Stay connected and consuming for a set time — 2 seconds at 0.85, down to 150 milliseconds below 0.35
-2.  Keep current at or below 150% of the facility’s normal current draw, measured at the point of interconnection
-3.  Return to at least 90% of normal within 2 seconds of the voltage recovering
-4.  Withstand at least six sags in 90 seconds
-The rest of this presentation walks the evidence against this list.
-ERCOT Nodal Operating Guide §2.15, established by NOGRR282, approved by the PUCT 9 July 2026.</pre></section><section id="p-5"><h2>PDF page 5</h2><pre><span id="section-2"></span>What AionLink does, and what we tested
-Software that lowers computational power when the voltage drops, and brings it back when the voltage returns. Tested on
-production workloads through seventy voltage sags.
-Responding to the sag
-Recovering after it clears
-Two MI300X GPUs running a BERT training job and a Qwen2.5-7B inference-serving job together — standard reference implementations. Seven depths, ten repetitions each, control off vs on.</pre></section><section id="p-6"><h2>PDF page 6</h2><pre>How the electrical results were produced
-The measured load data was applied to an independent model of a 9 MW facility.
-AIONTRACKS supplied the measured load response. An independent engineer produced the electrical results using the open-source Data Center Model Library for PSCAD, modelling a 9 megawatt facility on a 69 kilovolt bus.
+2.  An anticipated objection in the docket to covering Transitional Large Computational Load is that no practical retrofit exists. This objection would be based on the long timeline required to install new hardware. A second path dependent on only software is available: controlled ramping of the computing load during disturbances while staying connected to the grid, working with the power equipment a facility already has. AIONTRACKS is a provider of a software solution. We offer evidence on that path below.
 
-measured GPU load  →  independent 9 MW facility model  →  grid-side voltage, current, and internal supply behaviour
+3. AIONTRACKS asks the Commission to accept the filing with existing facilities, so-called “Transitional Large Computational Load,” in scope. PJM&#39;s filing would place the technical requirements in the PJM Manuals. AIONTRACKS therefore also identifies five points that should be included in the PJM Manuals. They are listed in Section V.
 
-Model library: Data Center Model Library for Electromagnetic Transient Analysis (PSCAD) · ieee-dataport.org The author thanks Brett Ross of Pacific Northwest National Laboratory (PNNL) for providing advice on electromagnetic transient modeling and power electronics.
+<span id="section-3"></span>II. About AIONTRACKS
+4. AIONTRACKS is a software company based in Phoenix, Arizona. Its product ramps down and up  the power drawn by computing equipment within milliseconds in response to grid conditions, without complete disconnection of the equipment and its load from the bulk power system. AIONTRACKS presented measured ride-through results to the ERCOT Large Load Working Group on 21 August 2026 and to the Texas Reliability Entity on 4 November 2026. AIONTRACKS has a commercial interest in ride-through requirements and states that explicitly. The evidence below is public and can be checked.
 
-The model reports what the electrical quantities do. Its protection elements were disabled by design, so it does not report whether a supply trips.</pre></section><section id="p-7"><h2>PDF page 7</h2><pre>The result at a moderate sag
-Voltage at 51% for half a second — the depth-class where most real events live.
-The uncontrolled trace flattens near 2.0 because each power supply limits its own current there. Left alone the load would demand 2.8 to 4.2 at deeper sags — the supply’s limiter caps what reaches the grid, but well above the 150% the rule allows.</pre></section><section id="p-8"><h2>PDF page 8</h2><pre>The deepest sag, inside the power supply
-Where the supply’s own limiter binds both cases, the internal voltage is what separates them. What this shows
+1</pre></section><section id="p-2"><h2>PDF page 2</h2><pre><span id="section-4"></span>III. Transitional Large Computational Load should remain in scope
+5. The recorded events came from operating facilities. PJM reports three large load disconnection  events caused by inadequate voltage ride-through performance: approximately 1,500 megawatts on 10 July 2024, 1,800 megawatts on 17 February 2025, and 3,900 megawatts on 22 July 2026.1 In the July 2026 event the fault on a 230 kilovolt line cleared properly.<a class="fnref" id="fnref-2-2" href="#fn-2-2" aria-label="Footnote 2"><sup>2</sup></a> The authorization request for the national ride-through standard observes that every documented event of this kind involved facilities already in operation, and that a tariff framework limited to future facilities would leave the existing risk unaddressed.<a class="fnref" id="fnref-2-3" href="#fn-2-3" aria-label="Footnote 3"><sup>3</sup></a>
 
-•
-Internal voltage floor lifted from 0.54 to 0.66
-•
-The controlled supply turns upward and
-recovers while the fault is still on the system
-•
-The uncontrolled supply is still falling when the
-sag ends — it has no equilibrium, only a clock
-•
-Whether either trips depends on the supply’s
-protection threshold and delay, which this model
-does not contain
-The controlled supply reaches its floor and begins recovering about 50 ms later, during the sag. This is the quantity that determines whether a power supply stays up.</pre></section><section id="p-9"><h2>PDF page 9</h2><pre><span id="section-3"></span>The surge when the sag clears
-This is the mechanism that has actually been tripping facilities in ERCOT.
-NERC’s January 2026 review records facilities tripping their own distribution breakers on overcurrent, during the fault and on the inrush when it clears. Reducing the load reduces this surge at every depth.</pre></section><section id="p-10"><h2>PDF page 10</h2><pre>Returning after the sag
-Consumption comes back well inside the requirement, on a bounded ramp.
-90% of normal consumption restored in 0.41 s median, 0.49 s worst case, across all seventy sags — and the load never disconnected. ERCOT’s January 2026 study found better system performance when large loads reconnect within 2 seconds of voltage recovery.</pre></section><section id="p-11"><h2>PDF page 11</h2><pre>The criteria, so far
-✓
-Ride-through duration (Table A)
-met at all seven depths — the load stayed connected and consuming throughout ✓
+6. The loss cascades. PJM&#39;s review found that  a transmission fault followed by data center disconnections  on 22 July raised system voltage, and that the high voltage triggered the disconnection of additional data center load.<a class="fnref" id="fnref-2-4" href="#fn-2-4" aria-label="Footnote 4"><sup>4</sup></a> Facilities that might have remained connected through the fault and its resolution were overwhelmed by the response of their neighbors. A requirement limited to new facilities with computing load cannot contain an effect that starts in existing ones.
 
-Current ≤ 150% (§2.15(3)(d))
-met to 0.45 retained voltage
-✓
-Return to 90% within 2 s
-0.49 s worst case — met at every depth
-✓
-Withstand 6 sags in 90 s
-7 sags in 64 s — met
-Deep-sag behaviour — below 0.45 retained voltage — on the next slide.</pre></section><section id="p-12"><h2>PDF page 12</h2><pre>How much stored energy the requirement needs And how much less of it when the load takes part. What this means
+7. The exposure is concentrated. PJM states that it has approximately 10 gigawatts of existing computational load.<a class="fnref" id="fnref-2-5" href="#fn-2-5" aria-label="Footnote 5"><sup>5</sup></a> Its forecast predicts 32 gigawatts of peak load growth from 2024 to 2030, of which 30 gigawatts is attributable to data centers.<a class="fnref" id="fnref-2-6" href="#fn-2-6" aria-label="Footnote 6"><sup>6</sup></a> New load will connect to the same transmission system that serves the existing facilities.
 
-•
-44% less at the deepest sag — the case a
-facility sizes storage for
-•
-385 kJ avoided on a 9 MW facility at that depth •
+8. A facility outlives its equipment. Buildings and electrical infrastructure operate for decades. Computing equipment is replaced every few years. An exemption attached to an Eligible Customer’s facility for its life would give a free pass to  several generations of equipment that should have met the ride-through requirement.
 
-85 to 94% less across the moderate depths,
-which are most real events
-•
-Stored energy does not lower the current
-drawn at the meter — transferring to battery lowers it by dropping off, which is what the rule forbids
+9. There is precedent. The Commission addressed the same issue with legacy equipment during rulemaking for  inverter-based generation that tripped during routine disturbances. Ride-through 1 PJM Interconnection, L.L.C., Tariff Filing, Docket No. ER27-522-000 (filed Nov. 16, 2026) (PJM Filing), Attachment D, Declaration of Byoungkon Choi (Choi Declaration) at P 8; PJM Filing, Transmittal Letter at 6.
 
-Integral of demand above the compliant draw (1.5 × V) over each depth’s required ride-through window, scaled to a 9 MW facility. Storage is sized for the deepest event a facility must ride through, so the design case governs a capital figure.</pre></section><section id="p-13"><h2>PDF page 13</h2><pre><span id="section-4"></span>How often these events happen
-Four out of five sags fall in the range software alone covered. The unmet region is a minority of a minority.
-EPRI DPQ survey, US distribution average per site, one-minute aggregation, 1993–95 — the only US survey with a published magnitude histogram; site-to-site variance is large and a transmission-served load generally sees fewer events. NERC’s January 2026 review confirms shallow sags still cause real load loss today: one ERCOT event lost 19% of a facility at 0.844 pu.</pre></section><section id="p-14"><h2>PDF page 14</h2><pre>What this costs in compute
-Roughly fifty events a year, each lasting well under a second including the ramp back.
-Through eight sags in a sealed test run, 21,907 inference requests were served with a median response time of 47.9 milliseconds. Service never stopped. Work is deferred by a fraction of a second, not lost.
+<span class="fn" id="fn-2-2"><a class="fnback" href="#fnref-2-2" aria-label="Back to footnote 2 mark">2</a> PJM Operating Committee, &quot;Dominion July Loss of Load Event,&quot; 6 August 2026, <a href="https://www.pjm.com/-/media/DotCom/committees-groups/committees/oc/2026/20260806/20260806-item-05---">https://www.pjm.com/-/media/DotCom/committees-groups/committees/oc/2026/20260806/20260806-item-05---</a> dominion-july-loss-of-load-event---presentation.pdf; PJM System Operations Subcommittee, &quot;July 22 Dominion Load Transfer Event,&quot; 30 July 2026, <a href="https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/">https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/</a> sos/2026/20260730/20260730-item-06---july-22-dominion-load-transfer-event---presentation.pdf.</span>
+<span class="fn" id="fn-2-3"><a class="fnback" href="#fnref-2-3" aria-label="Back to footnote 3 mark">3</a> North American Electric Reliability Corporation, Standard Authorization Request, Computational Load Disturbance Performance, <a href="https://www.nerc.com/globalassets/initiatives/large-loads-action-plan/">https://www.nerc.com/globalassets/initiatives/large-loads-action-plan/</a> draft_sar_computational_load_disturbance_performance-1.pdf.</span>
+<span class="fn" id="fn-2-4"><a class="fnback" href="#fnref-2-4" aria-label="Back to footnote 4 mark">4</a> PJM Operating Committee, &quot;Dominion July Loss of Load Event,&quot; 6 August 2026.</span>
+<span class="fn" id="fn-2-5"><a class="fnback" href="#fnref-2-5" aria-label="Back to footnote 5 mark">5</a> PJM Filing, Transmittal Letter at 18; Choi Declaration at P 8.</span>
+<span class="fn" id="fn-2-6"><a class="fnback" href="#fnref-2-6" aria-label="Back to footnote 6 mark">6</a> PJM Filing, Transmittal Letter at 7. 2</span></pre></section><section id="p-3"><h2>PDF page 3</h2><pre>standards for those resources apply to the installed fleet, with exemptions limited to documented equipment limitations. PJM staff proposes a similar solution.<a class="fnref" id="fnref-3-7" href="#fn-3-7" aria-label="Footnote 7"><sup>7</sup></a>
 
-About 50 sag events per year per site, each producing reduced power for the fault duration plus a recovery ramp of roughly 0.4 seconds.</pre></section><section id="p-15"><h2>PDF page 15</h2><pre>For the data center operator
-Cost in compute
-About 25 seconds of reduced power per year — under 0.0001% of operating time Capital avoided
+10. PJM&#39;s own record supports this. PJM states that exempting Transitional Large Computational Load would exempt a substantial portion of the current reliability risk, and that, unlike regions where the installed base is small, it cannot exempt existing computational load that would be covered as Transitional Large Computational Load.<a class="fnref" id="fnref-3-8" href="#fn-3-8" aria-label="Footnote 8"><sup>8</sup></a> PJM&#39;s witness states that most of the tripping in the 22 July 2026 event occurred within the proposed voltage ride-through envelope.<a class="fnref" id="fnref-3-9" href="#fn-3-9" aria-label="Footnote 9"><sup>9</sup></a> The requirement would therefore have addressed much of that event, but only if it applies to the existing facilities that caused it.
 
-Less stored energy to install, and existing supplies carry more of the requirement Workloads preserved
+IV. A retrofit path exists that does not depend on new hardware
+11.  An anticipated objection in the docket. A specification published through the Open Compute Project by engineers from four large operators and suppliers proposes that existing facilities (Transitional Large Computational Load as defined under the proposed tariff) be exempt for the life of the facility. It judges that adding a medium-voltage uninterruptible power supply to an existing facility, a hardware solution, is too costly and disruptive to be practical, and that firmware changes cannot be implemented globally because they differ by manufacturer and model.<a class="fnref" id="fnref-3-10" href="#fn-3-10" aria-label="Footnote 10"><sup>10</sup></a> AIONTRACKS agrees that large hardware retrofits are costly and slow. The Open Compute Project specification does not evaluate controlled ramping of the computing load by means of software.
 
-21,907 inference requests served through eight sags, median response 47.9 ms, service never stopped Broad hardware support
+12. Why controlled ramping of load  addresses the requirement. Computing equipment draws constant power. When voltage initially falls during a transmission line fault, the computing equipment draws more current. PJM&#39;s draft manual language limits that current to 150 percent of normal maximum, for no longer than 0.5 seconds.<a class="fnref" id="fnref-3-11" href="#fn-3-11" aria-label="Footnote 11"><sup>11</sup></a> Stored energy inside a facility does not lower the current drawn at the point of interconnection. Using software to ramp up and down computing load while maintaining grid connection does.
 
-Validated on NVIDIA A100, H100, GH200 and AMD MI300X
-Fast to deploy
-Software on existing GPUs — no electrical work, no procurement lead time
-Works with your UPS
-An oversized UPS has the same current problem; reducing the load is what brings it within limit</pre></section><section id="p-16"><h2>PDF page 16</h2><pre>Thank you
-“If you ask me anything I don’t know, I’m not going to answer.”
-— Yogi Berra
-Praneet Sharma, M.D.  ·  praneet@aiontracks.com  ·  AIONTRACKS, Inc., Phoenix</pre></section></main><footer>Independent analysis of public records. <a href="https://pranavaraparla.com" target="_blank" rel="noopener noreferrer">Pranava Raparla</a> · <a href="https://github.com/pranava0x0/ferc-large-load-proceedings" target="_blank" rel="noopener noreferrer">Source repository</a></footer></body></html>
+<span class="fn" id="fn-3-7"><a class="fnback" href="#fnref-3-7" aria-label="Back to footnote 7 mark">7</a> FERC Order No. 901; Reliability Standard PRC-029; PJM Inside Lines, &quot;PJM, Dominion Review Large Load Transfer Event,&quot; <a href="https://insidelines.pjm.com/pjm-dominion-review-large-load-transfer-event/">https://insidelines.pjm.com/pjm-dominion-review-large-load-transfer-event/</a>.</span>
+<span class="fn" id="fn-3-8"><a class="fnback" href="#fnref-3-8" aria-label="Back to footnote 8 mark">8</a> PJM Filing, Transmittal Letter at 20-21.</span>
+<span class="fn" id="fn-3-9"><a class="fnback" href="#fnref-3-9" aria-label="Back to footnote 9 mark">9</a> Choi Declaration at P 9.</span>
+<span class="fn" id="fn-3-10"><a class="fnback" href="#fnref-3-10" aria-label="Back to footnote 10 mark">10</a> Open Compute Project, base specification on the interface between hyperscale facilities and the utility grid for disturbance performance, <a href="https://www.opencompute.org/documents/ocp-base-spec-interface-specification-between-">https://www.opencompute.org/documents/ocp-base-spec-interface-specification-between-</a> hyperscalers-and-utility-grid-for-disturbance-performance-pdf/.</span>
+<span class="fn" id="fn-3-11"><a class="fnback" href="#fnref-3-11" aria-label="Back to footnote 11 mark">11</a> PJM Planning Committee, &quot;LCL Ride-Through Requirements Solution,&quot; 6 October 2026, <a href="https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2026/20261006/20261006-item-07-b---1-">https://www.pjm.com/-/media/DotCom/committees-groups/committees/pc/2026/20261006/20261006-item-07-b---1-</a> lcl-ride-through-requirements-solution---presentation.pdf. The filed tariff provides that the technical requirements shall be set forth in the PJM Manuals. PJM Filing, Transmittal Letter at 21. 3</span></pre></section><section id="p-4"><h2>PDF page 4</h2><pre>13. Evidence. AIONTRACKS measured the power response of GPU accelerators running one training job and one inference job, both standard reference implementations, across seven sag depths with ten repetitions each. The measured response was applied in an independent electromagnetic transient evaluation to an open model of a 9 megawatt facility on a 69 kilovolt bus.<a class="fnref" id="fnref-4-12" href="#fn-4-12" aria-label="Footnote 12"><sup>12</sup></a> The results, against requirements that match those PJM now proposes:
+
+Requirement
+Result with load reduction
+Remain connected and consuming for the
+required duration
+Met at all seven depths
+Current at or below 150 percent, per phase
+Met down to 0.45 per unit retained voltage. Without
+load reduction the limit was exceeded below 0.667
+per unit
+Restore at least 90 percent within 2 seconds of
+voltage recovery
+0.41 seconds median, 0.49 seconds at worst
+Withstand at least six sags in 90 seconds
+Seven sags in 64 seconds
+14. Limits of this evidence. The model&#39;s protection elements were disabled by design. Our study reports what the current does. It does not report whether equipment would trip, meaning completely disconnect from the grid. Below about 0.45 per unit, load reduction did not hold the current limit by itself, and ride-through at those depths relies on the battery of the uninterruptible power supply already installed. Cooling equipment is outside the computing load and needs separate attention. Controller hardware-in-the-loop testing at an independent laboratory is under way, and AIONTRACKS will submit the results to PJM and to the Commission when complete.
+
+15. Corroboration. Independent academic work published in 2025 and 2026 treats computing load as a ride-through resource and reports that coordinated use of installed batteries and load control achieves ride-through across the tested range.<a class="fnref" id="fnref-4-13" href="#fn-4-13" aria-label="Footnote 13"><sup>13</sup></a> Dominion Energy has reported that in the 22 July 2026 event 3 data centers rode through, while 17 showed transient load transfer to backup sources.<a class="fnref" id="fnref-4-14" href="#fn-4-14" aria-label="Footnote 14"><sup>14</sup></a> This real-world evidence shows that most existing data centers do not ride through today, and that some already do.
+
+<span class="fn" id="fn-4-12"><a class="fnback" href="#fnref-4-12" aria-label="Back to footnote 12 mark">12</a> AIONTRACKS, presentation to the ERCOT Large Load Working Group, 21 August 2026, <a href="https://www.ercot.com/files/docs/2026/08/14/AIONTRACKS_LLWG_2026-08-21_FINAL_v3.pdf">https://www.ercot.com/files/docs/2026/08/14/AIONTRACKS_LLWG_2026-08-21_FINAL_v3.pdf</a>, attached as Exhibit A.</span>
+<span class="fn" id="fn-4-13"><a class="fnback" href="#fnref-4-13" aria-label="Back to footnote 13 mark">13</a> Wang and co-authors, &quot;Low-Voltage Ride-Through in AI Data Centers via Coordinated Battery and Computing Load Control,&quot; November 2026, <a href="https://arxiv.org/abs/2611.19667">https://arxiv.org/abs/2611.19667</a>; Xie, Cui and Wierman, &quot;Enhancing Data Center Low-Voltage Ride-Through,&quot; October 2025, <a href="https://arxiv.org/pdf/2510.03867">https://arxiv.org/pdf/2510.03867</a>.</span>
+<span class="fn" id="fn-4-14"><a class="fnback" href="#fnref-4-14" aria-label="Back to footnote 14 mark">14</a> Dominion Energy, presentation to the ERCOT Large Load Working Group, 14 October 2026, slide 14, <a href="https://www.ercot.com/files/docs/2026/10/14/03.-Ext_ERCOT_Oct15.pdf">https://www.ercot.com/files/docs/2026/10/14/03.-Ext_ERCOT_Oct15.pdf</a>. 4</span></pre></section><section id="p-5"><h2>PDF page 5</h2><pre><span id="section-5"></span>V. Requests
+16. Keep Transitional Large Computational Load in scope and define the exception narrowly. The filed tariff language contains no exception for Transitional Large Computational Load other than an implementation period of one year, and AIONTRACKS supports that. In its stakeholder process PJM has indicated that limited exceptions may be considered where it is demonstrated that requirements cannot be met.<a class="fnref" id="fnref-5-15" href="#fn-5-15" aria-label="Footnote 15"><sup>15</sup></a> If the manual language includes such an exception, AIONTRACKS asks that the justification for any such exception be documented, that it show the facility evaluated changes to protection settings and controlled ramping of computing load with software as well as hardware solutions, and that the evidence for any exception  be reviewed when computing equipment is replaced.
+
+17. Clarify how far consumption may be reduced. PJM&#39;s draft manual language permits consumption to be reduced in proportion to voltage. The ride-through rule in force in Texas also permits a load, below 0.80 per unit, to reduce load as much as necessary to remain connected, with recovery to 90 percent within 2 seconds.<a class="fnref" id="fnref-5-16" href="#fn-5-16" aria-label="Footnote 16"><sup>16</sup></a> AIONTRACKS asks that the manual state whether deeper reduction is permitted in the bands below 0.80 per unit, and to state that proportionality is measured for the facility as a whole at the point of interconnection.
+
+18. State that controlled ramping of computing load is an accepted means of compliance. PJM has said that ride-through by the load itself is the primary objective. Load-side control is consistent with that objective. A plain statement would let facility owners and their engineers rely on it.
+
+19. Account for the chain between the obligation and the load. Under the proposed tariff the obligation rests on the Eligible Customer taking transmission service on behalf of the load, and each Eligible Customer or Transmission Owner may set requirements stricter than PJM&#39;s minimum.<a class="fnref" id="fnref-5-17" href="#fn-5-17" aria-label="Footnote 17"><sup>17</sup></a> In many data centers, one company owns the building and electrical plant and another owns and operates the computing equipment. The ride-through obligation therefore passes through as many as three parties before it reaches the equipment that must respond. The capability to reduce load rests with the operator of the computing equipment. AIONTRACKS asks that the manual provisions on demonstrating compliance allow these parties to deliver it together, for example through a validated model of the facility&#39;s load response.
+
+20. Define the consequences of non-compliance as a process. PJM states that the consequences of failing to comply include referrals to the Market Monitoring Unit and to the
+
+<span class="fn" id="fn-5-15"><a class="fnback" href="#fnref-5-15" aria-label="Back to footnote 15 mark">15</a> PJM Planning Committee, &quot;LCL Ride-Through Requirements Solution,&quot; 6 October 2026.</span>
+<span class="fn" id="fn-5-16"><a class="fnback" href="#fnref-5-16" aria-label="Back to footnote 16 mark">16</a> ERCOT Nodal Operating Guide, section 2.15, as approved by the Public Utility Commission of Texas on 9 July 2026.</span>
+<span class="fn" id="fn-5-17"><a class="fnback" href="#fnref-5-17" aria-label="Back to footnote 17 mark">17</a> PJM Filing, Transmittal Letter at 12; proposed Tariff, Part III, section 28.2.B. 5</span></pre></section><section id="p-6"><h2>PDF page 6</h2><pre>North American Electric Reliability Corporation and its Regional Entities, and action before the Commission.<a class="fnref" id="fnref-6-18" href="#fn-6-18" aria-label="Footnote 18"><sup>18</sup></a> AIONTRACKS asks that the manuals add a staged process ahead of those steps. A staged process with a root-cause report, a corrective plan and an implementation period, as Texas adopted, would give Transitional Large Computational Load a path to comply and keeps disconnection for cases of imminent risk.
+
+<span id="section-6"></span>VI. Conclusion
+21. AIONTRACKS respectfully asks the Commission to accept PJM&#39;s filing with existing facilities, defined as Transitional Large Computational Load, in scope, and to encourage PJM to address the points in Section V in its manual process. AIONTRACKS would welcome the opportunity to present its results to PJM staff and stakeholders.
+
+Respectfully submitted,
+Praneet Sharma, MD
+Founder and Chief Executive Officer
+AIONTRACKS, Inc.
+Phoenix, Arizona
+ceo@aiontracks.com
+Dated: December 7, 2026
+Exhibit A. AIONTRACKS presentation to the ERCOT Large Load Working Group, 21 August 2026.
+
+<span class="fn" id="fn-6-18"><a class="fnback" href="#fnref-6-18" aria-label="Back to footnote 18 mark">18</a> PJM Filing, Transmittal Letter at 16. 6</span></pre></section><section id="p-7"><h2>PDF page 7</h2><pre><span id="section-7"></span>CERTIFICATE OF SERVICE
+I hereby certify that I have this day served the foregoing document upon the applicant in this proceeding, in accordance with the requirements of Rule 2010 of the Commission&#39;s Rules of Practice and Procedure.
+
+Dated at Phoenix, Arizona, this 7th day of December, 2026.
+Praneet Sharma
+AIONTRACKS, Inc.
+7</pre></section></main><footer>Independent analysis of public records. <a href="https://pranavaraparla.com" target="_blank" rel="noopener noreferrer">Pranava Raparla</a> · <a href="https://github.com/pranava0x0/ferc-large-load-proceedings" target="_blank" rel="noopener noreferrer">Source repository</a></footer></body></html>
