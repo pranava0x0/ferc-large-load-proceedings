@@ -1,5 +1,11 @@
 # backlog.md
 
+- **Collect RM26-4 comments filed after June 24 (2026-09-24, medium; carried from closed PR #21).** The analyzed
+  corpus ends June 24. September accessions `20260908-5076` and `20260914-0001` were seen on the docket sheet
+  and are not in `sources/`. Reconcile the whole period since, download bodies, assign manifest buckets, then
+  extract in batches of at most five. Keep new unreviewed records out of the existing stance denominator.
+- **Human review of RM26-4 comment summaries (2026-09-24, medium; carried from closed PR #21).** Quote and style
+  checks cannot prove completeness or stance. Start with conditions and objections that would change policy.
 - **Comment analysis, next chunks (2026-11-29, medium).** Chunk 1 is done: 36 filings across the six show cause
   dockets, three response dockets and NERC RR27-1, about 707K agent tokens. Sized and waiting for a go-ahead:
   MISO LARS (24 filings, 107K body tokens), MISO ZGIA (11, 45K), MISO IRR (14, 76K), ATC (5, 19K); then the PJM
