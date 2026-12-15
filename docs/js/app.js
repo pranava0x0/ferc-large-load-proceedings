@@ -509,25 +509,65 @@
       '<figcaption id="tg-cap">Circles are actions; diamonds are deadlines. Months before June 2026 are compressed.</figcaption></figure>';
   }
 
-  // One card per order: the operator, where its filing stands, its next date, and the filing itself.
-  // The status line is the filing matrix's own observation, so the two never disagree.
-  function operatorTable() {
-    var ps = procStatus(), today = todayISO();
-    var STATUS = { "signaled": "Said it will file", "filed-verified": "Filed", "filed-reported": "Reported filed", "upcoming": "Not yet due", "none-observed": "Nothing observed" };
-    var cards = (D.dockets || []).map(function (d) {
-      var c = filingCell(d.docket, "showcause", ps), nx = d.next && d.next.iso && d.next.iso.slice(0, 10) >= today ? d.next : null;
-      var n = nx ? daysUntil(nx.iso) : NaN;
-      var go = "#filings/sc-" + esc(d.rto.toLowerCase().replace(/[^a-z]/g, "")) + (c.obs && c.obs.reader ? "/" + esc(c.obs.reader) : "");
-      return '<li class="oc"><div class="oc-head"><a class="oc-name" href="#dockets/' + esc(docketKey(d.docket)) + '">' + esc(d.rto) + '</a>' +
-        '<span class="ot-status st-' + esc(c.status) + '">' + esc(STATUS[c.status] || c.status) + "</span></div>" +
-        (nx ? '<p class="oc-next"><span class="mono">' + esc(fmtISO(nx.iso).replace(/, \d{4}$/, "")) + '</span> <span class="ot-days">' + inDays(n) + "</span> " + esc(firstSentence(nx.what)) + "</p>"
-          : '<p class="oc-next none">' + esc(d.next && d.next.what ? firstSentence(d.next.what) : "No date set") + "</p>") +
-        '<a class="oc-go" href="' + go + '">' + (c.obs && c.obs.reader ? "Read the filing" : "Filings") + "</a></li>";
+  // The home ledger: one line per operator, soonest date first. Stage and next date are read from the
+  // comment-date board, so a date that passes drops off its row without an edit, and an operator with no
+  // open date reads "Awaiting FERC". The one-line description is the board's own text for the lead filing.
+  var STAGES = ["June order", "Filed", "Comments", "FERC ruling"];
+  var STAGE_NOW = ["", "Filing due", "Comments open", "Awaiting FERC"];
+  function mkSlug(rto) { return String(rto).toLowerCase().replace(/[^a-z]/g, ""); }
+  function noYear(iso) { return fmtISO(iso).replace(/, \d{4}$/, ""); }
+  function marketState(d, ps) {
+    var today = todayISO(), B = D.procedural && D.procedural.commentDates;
+    var rows = ((B && B.rows) || []).filter(function (r) { return r.rto === d.rto; });
+    var open = rows.map(function (r) { return { r: r, due: cdDue(r) }; }).filter(function (x) { return x.due >= today; })
+      .sort(function (a, b) { return a.due < b.due ? -1 : a.due > b.due ? 1 : 0; });
+    var c = filingCell(d.docket, "showcause", ps), filed = /^filed/.test(c.status);
+    var reader = c.obs && c.obs.reader;
+    // The lead filing is the one the status cell reads, unless the board says it was withdrawn (CAISO refiled
+    // ER27-506 as ER27-532 the same day); then the first live filing on the board stands in.
+    var live = rows.filter(function (r) { return r.doc && !/withdrawn|moved to withdraw/i.test(r.what); });
+    var lead = live.filter(function (r) { return reader && r.doc.split("/")[1] === reader; })[0] || live[0] || rows.filter(function (r) { return r.doc; })[0];
+    return { cell: c, open: open, lead: lead, stage: !filed ? 1 : open.length ? 2 : 3 };
+  }
+  function stageTrack(stage) {
+    return '<span class="stg" role="img" aria-label="Stage ' + (stage + 1) + " of " + STAGES.length + ": " + STAGE_NOW[stage] + '">' +
+      STAGES.map(function (s, i) { return '<i class="' + (i < stage ? "on" : i === stage ? "now" : "") + '" title="' + s + '"></i>'; }).join("") + "</span>";
+  }
+  function dueLabel(r) { return (/^Answers/.test(r.what) ? "Answers due" : "Comments due") + ", " + (r.docket || r.dockets.length + " dockets"); }
+  function ledger() {
+    var ps = procStatus();
+    var rows = (D.dockets || []).map(function (d) { return { d: d, s: marketState(d, ps) }; }).sort(function (a, b) {
+      var x = a.s.open[0] ? a.s.open[0].due : "9", y = b.s.open[0] ? b.s.open[0].due : "9";
+      return x < y ? -1 : x > y ? 1 : 0;
+    });
+    return '<ol class="lg">' + rows.map(function (x, i) {
+      var d = x.d, s = x.s, nx = s.open[0];
+      return '<li class="lg-row"><a class="lg-op" href="#markets/' + mkSlug(d.rto) + '">' + esc(d.rto) + "</a>" +
+        '<span class="lg-mid">' + stageTrack(s.stage) + '<span class="lg-stage">' + STAGE_NOW[s.stage] + "</span>" +
+        (s.lead ? '<span class="lg-what">' + esc(s.lead.what) + "</span>" : "") + "</span>" +
+        '<span class="lg-next' + (i === 0 && nx ? " lg-soon" : "") + '">' + (nx
+          ? '<span class="mono lg-date">' + esc(noYear(nx.due)) + '</span> <span class="lg-days">' + inDays(daysUntil(nx.due)) + '</span><span class="lg-nl">' + esc(dueLabel(nx.r)) + "</span>"
+          : '<span class="lg-nl">No open comment date</span>') + "</span></li>";
+    }).join("") + "</ol>";
+  }
+  // The top of a market page: the order, what the operator proposed, and the dates still open. The
+  // proceedings and every document follow it in the same pane.
+  function marketHead(slug) {
+    var d = (D.dockets || []).filter(function (x) { return mkSlug(x.rto) === slug; })[0];
+    if (!d) return "";
+    var s = marketState(d, procStatus()), gist = s.cell.obs ? s.cell.obs.gist : "";
+    var dates = s.open.slice(0, 4).map(function (x) {
+      return '<li><span class="mono">' + esc(noYear(x.due)) + "</span> " + esc(dueLabel(x.r)) + (/^Answers/.test(x.r.what) ? "" : ": " + esc(x.r.what)) + "</li>";
     }).join("");
-    return '<ul class="ot">' + cards + "</ul>";
+    return '<section class="mk-head" aria-labelledby="mk-h-' + slug + '"><h2 class="mk-h" id="mk-h-' + slug + '">' + esc(d.rtoFull || d.rto) + " " + stageTrack(s.stage) +
+      ' <span class="lg-stage">' + STAGE_NOW[s.stage] + "</span></h2>" +
+      '<dl class="mk-dl"><div><dt>Ordered</dt><dd>June 18 order ' + esc(d.item) + ", " + esc(d.docket.replace(/-000$/, "")) + '. <a href="#dockets/' + esc(docketKey(d.docket)) + '">What it required</a></dd></div>' +
+      (gist ? "<div><dt>Proposed</dt><dd>" + esc(firstSentence(gist)) + ' <a href="#compare">Compare by reform</a></dd></div>' : "") +
+      "<div><dt>Next</dt><dd>" + (dates ? '<ul class="mk-dates">' + dates + "</ul>" : "No open comment date. The filings wait on FERC. ") + '<a href="#timeline/dates">Every comment date</a></dd></div>' +
+      "<div><dt>Record</dt><dd>The proceedings below hold the responses and every document.</dd></div></dl></section>";
   }
 
-  // A front-page quote: the words, who said them, and a link to the page or the second they were said.
+  // A news quote: the words, who said them, and a link to the page or the second they were said.
   function fpCite(q) {
     var who = q.who ? (D.commissioners || []).filter(function (c) { return c.key === q.who; })[0] : null;
     var name = who ? (who.role === "Chairman" ? "Chairman " : "Commissioner ") + who.name.replace(/\s[A-Z]\.\s/, " ") : (q.by || "");
@@ -543,24 +583,16 @@
     return '<article class="fp-story' + (lead ? " fp-lead" : "") + '"><' + h + ' class="fp-hl"><a href="' + esc(s.href) + '">' + esc(s.head) + "</a></" + h + ">" +
       (s.deck ? '<p class="fp-deck">' + esc(s.deck) + "</p>" : "") + fpQuote(s.quote) + "</article>";
   }
-  function frontPage() {
-    var F = D.meta.front, today = todayISO();
-    var next = (D.timeline || []).filter(function (e) { return e.kind === "deadline" && /^\d{4}-\d{2}-\d{2}/.test(e.iso || "") && isoOf(e) >= today; })
-      .sort(function (a, b) { return a.iso < b.iso ? -1 : 1; }).slice(0, 5);
-    var dates = '<ol class="fp-dates">' + next.map(function (e) {
-      var n = daysUntil(e.iso);
-      return '<li><a href="#timeline/at/' + esc(e.iso) + '"><span class="fd-d mono">' + esc(fmtISO(isoOf(e)).replace(/, \d{4}$/, "")) +
-        '</span><span class="fd-n">' + inDays(n) + '</span><span class="fd-t">' + esc(e.title) + "</span></a></li>";
-    }).join("") + "</ol>";
+  // The stories and dais quotes written for the Dec 11 front page, kept on Now as one folded section. The
+  // ledger above it already gives each operator's status and the next dates, so those two parts are not repeated.
+  function newsFold() {
+    var F = D.meta.front;
+    if (!F || !F.lead) return "";
+    var stories = [F.lead].concat(F.stories || []);
     var voices = (F.voices || []).map(function (q) { return fpQuote(q, "fp-voice"); }).join("");
-    return '<div class="front">' +
-      '<div class="fp-top">' + fpStory(F.lead, true) +
-      '<aside class="fp-rail" aria-labelledby="fp-next-h"><h2 id="fp-next-h">Coming up</h2>' + dates +
-      '<a class="fp-more" href="#timeline">Every date</a></aside></div>' +
-      '<section class="fp-ops" aria-labelledby="ops-h"><h2 id="ops-h">Status by operator</h2>' + operatorTable() + "</section>" +
-      '<section class="fp-stories" aria-labelledby="fp-more-h"><h2 id="fp-more-h">More news</h2>' + F.stories.map(function (s) { return fpStory(s); }).join("") + "</section>" +
-      (voices ? '<section class="fp-voices" aria-labelledby="fp-v-h"><h2 id="fp-v-h">From the dais</h2><div class="fp-vgrid">' + voices + '</div><a class="fp-more" href="#commissioners">Every appearance</a></section>' : "") +
-      "</div>";
+    var body = '<div class="front">' + stories.map(function (s) { return fpStory(s); }).join("") +
+      (voices ? '<h3 class="fp-vh">From the dais</h3><div class="fp-vgrid">' + voices + '</div><a class="fp-more" href="#commissioners">Every appearance</a>' : "") + "</div>";
+    return accSection("In the news", "", body, false, stories.length, "acc-news");
   }
 
   /* ---- Asked and answered: DOE's ANOPR principle -> the June order's words -> what each operator filed ---- */
@@ -651,7 +683,8 @@
         '<span class="xw-sub">' + esc(c.ferc) + "</span></span>" + xwSummaryDots(c.key) + '<span class="acc-chev" aria-hidden="true">›</span></summary>' +
         '<div class="xw-body">' + xwBody(c) + "</div></details>";
     }).join("");
-    if (xwPending) { var k = xwPending; xwPending = null; openAt("xw-" + k); }
+    // The answers can arrive after the reader has moved on; open the row only while Compare is still showing.
+    if (xwPending) { var k = xwPending; xwPending = null; if (!panelFor("filings").hidden && subtabPick.filings === "compare") openAt("xw-" + k); }
   }
   document.addEventListener("click", function (ev) {
     var b = ev.target.closest && ev.target.closest(".xw-retry");
@@ -675,7 +708,28 @@
     });
   }
 
+  // The curated answer in D.meta.spotlight sits at the top of Compare as a closed disclosure: its question is
+  // one line, so the comparison table keeps its place (drawn open, the answer pushed the table down 0.56 to
+  // 0.94 screens and failed the navigation budget). Each link opens a filing in its own proceeding.
+  // build-seo.mjs and build-llms.mjs bake the same entry, so the crawlable copy repeats what the app holds.
+  function spotlightBrief() {
+    var f = D.meta.spotlight;
+    if (!f) return "";
+    return '<details class="filing-brief"><summary class="fb-sum"><span class="fb-q" role="heading" aria-level="2" id="latest-filing">' + esc(f.title) + "</span></summary><p>" + esc(f.answer) + '</p><p class="fb-links">' +
+      f.links.map(function (l) { return '<a href="#filings/' + esc(l.group) + (l.doc ? "/" + esc(l.doc) : "") + '">' + esc(l.label) + "</a>"; }).join("") + "</p></details>";
+  }
+
   function renderOverview() {
+    var today = todayISO();
+    var dated = (D.timeline || []).filter(function (e) { return /^\d{4}-\d{2}-\d{2}/.test(e.iso || ""); });
+    var next = dated.filter(function (e) { return e.kind === "deadline" && isoOf(e) >= today; })
+      .sort(function (a, b) { return a.iso < b.iso ? -1 : 1; }).slice(0, 4);
+    var pill = function (e) { var t = D.tracks[e.track]; return t ? '<a class="trackpill" href="#timeline/track/' + esc(e.track) + '">' + esc(t.short) + "</a>" : ""; };
+    var nextList = '<ol class="now-next">' + next.map(function (e) {
+      var n = daysUntil(e.iso);
+      return '<li><span class="nn-date"><span class="mono">' + esc(fmtISO(isoOf(e)).replace(/, \d{4}$/, "")) + '</span><span class="nn-days">' + inDays(n) + "</span></span>" +
+        '<span class="nn-t">' + esc(e.title) + " " + pill(e) + "</span></li>";
+    }).join("") + "</ol>";
     var m = D.meta;
     var glance = '<dl class="glance">' +
       "<div><dt>Authority</dt><dd>" + esc(m.authority) + "</dd></div>" +
@@ -684,10 +738,17 @@
       "<div><dt>Commission</dt><dd>" + esc(m.commissioners) + "</dd></div>" +
       '<div><dt>Order record as of</dt><dd class="mono">' + esc(m.capture) + "</dd></div>" +
       "</dl>";
-    return frontPage() +
-      '<section class="xw" aria-labelledby="xw-h"><h2 class="now-h" id="xw-h">Filings by reform</h2>' +
-      '<div class="xw-compare"></div>' +
-      '<div id="xwalk"><p class="cm-loading" role="status">Loading the comparison…</p></div></section>' +
+    var ps = procStatus(), B = D.procedural && D.procedural.commentDates;
+    var states = (D.dockets || []).map(function (d) { return marketState(d, ps); });
+    var filedN = states.filter(function (s) { return s.stage > 1; }).length, total = states.length;
+    var last = states.reduce(function (mx, s) { var l = s.open.length ? s.open[s.open.length - 1].due : ""; return l > mx ? l : mx; }, "");
+    var lede = (filedN === total ? "All " + (total === 6 ? "six" : total) : filedN + " of " + total) + " grid operators have answered FERC’s June 18 orders with tariff filings. " +
+      (last ? "Comment windows stay open to " + fmtISO(last) + ". After that, each filing waits on FERC." : "Every comment window has closed. Each filing waits on FERC.");
+    var asOf = B && /^\d{4}-\d{2}-\d{2}/.test(B.asOf || "") ? "Dates are from FERC’s notices, read " + fmtISO(B.asOf) + ". " : "";
+    return '<section class="lg-sec" aria-labelledby="ops-h"><h2 class="sr-only" id="ops-h">Status by operator</h2><p class="lg-lede">' + esc(lede) + "</p>" + ledger() +
+      '<p class="lg-key">Stage marks: June order, filed, comments, FERC ruling. ' + esc(asOf) + '<a href="#timeline/dates">Every comment date</a></p></section>' +
+      '<section class="now-card now-next-card" aria-labelledby="now-next-h"><h2 id="now-next-h">Deadlines</h2>' + nextList + "</section>" +
+      newsFold() +
       accSection("Status by proceeding", "", renderStandStrip(), false, Object.keys(D.tracks || {}).length) +
       accSection("The 60-day clock and who has filed", "", renderProcedural(), false, null, "acc-clock") +
       accSection("Background: from the DOE directive to the June orders", "", paras(m.summary) + glance, false, null);
@@ -2232,10 +2293,12 @@
       "") +
       // Filings land in batches, so a "newest" list says little; the full list is one link away.
       '<p class="reader-entry"><a href="reading/">Full document list</a></p>' + find + chips +
-      '<section class="cmp-sec" aria-labelledby="cmp-h"><h2 class="now-h" id="cmp-h">Responses to the June orders, by reform</h2><div class="xw-compare"><p class="cm-loading" role="status">Loading the comparison…</p></div></section>' +
+      '<section class="cmp-sec" aria-labelledby="cmp-h">' + spotlightBrief() + '<h2 class="now-h" id="cmp-h">Responses to the June orders, by reform</h2><div class="xw-compare"><p class="cm-loading" role="status">Loading the comparison…</p></div>' +
+      '<h2 class="now-h" id="xw-h">Asked and answered, reform by reform</h2>' +
+      '<div id="xwalk"><p class="cm-loading" role="status">Loading the comparison…</p></div></section>' +
       FG_MARKETS.map(function (m) {
         var gs = sc.concat(rel).filter(function (g) { return marketOf(g) === m[0]; });
-        return gs.length ? '<h3 class="fg-sec fg-mkt" data-mkt="' + m[0] + '" hidden>' + esc(m[1]) + "</h3>" + gs.map(group).join("") : "";
+        return gs.length ? '<h3 class="fg-sec fg-mkt" data-mkt="' + m[0] + '" hidden>' + esc(m[1]) + "</h3>" + marketHead(m[0]) + gs.map(group).join("") : "";
       }).join("") +
       '<p class="fg-none" hidden>No document matches. Clear the filter to see every proceeding.</p>' +
       figureChart(R);
@@ -2265,7 +2328,11 @@
     if (!filingTheme) filingKw = false;
     var q = filingQuery.length >= FQ_MIN ? filingQuery : "", active = !!(filingTheme || q), shown = 0, groupsShown = 0;
     // Filtering shows the matches per proceeding, without each proceeding's intro text.
+    panel.classList.toggle("fg-themed", !!filingTheme);   // the chips show under Markets only for a theme
     panel.classList.toggle("fg-filtering", active);
+    // A filter address can arrive before any market is picked (a shared search, a Discourse theme link).
+    // The filter is applied after activate() has chosen a section, so the section is set again here.
+    if (!panel.hidden) setSection(active ? "markets" : paneSection(subtabPick.filings || SUBTABS.filings[0][0]));
     var box = panel.querySelector("#fg-q");
     if (box && box.value.trim().toLowerCase() !== filingQuery) box.value = filingQuery;
     // Every typed word must appear: "google lars" finds Google's filing in the LARS proceeding. A word
@@ -2339,7 +2406,7 @@
       applyTheme(panel, "");
       filingHash = filingQueryHash();
       var findBox = panel.querySelector(".fg-find"); if (findBox) show(findBox, { block: "start" });
-      if (history.replaceState) history.replaceState(null, "", "#filings" + (filingHash ? "/" + filingHash : ""));
+      if (history.replaceState) history.replaceState(null, "", filingsAddr());
       return;
     }
     if (bits[0] === "theme") {
@@ -2349,7 +2416,7 @@
       // An unknown theme shows everything, so the address says so too.
       filingHash = filingTheme ? "theme/" + filingTheme + (filingKw ? "/all" : "") : "";
       var top = panel.querySelector(".fg-themes"); if (top) show(top, { block: "start" });
-      if (history.replaceState) history.replaceState(null, "", "#filings" + (filingHash ? "/" + filingHash : ""));
+      if (history.replaceState) history.replaceState(null, "", filingsAddr());
       return;
     }
     var grp = document.getElementById("fg-" + bits[0]);
@@ -2386,7 +2453,7 @@
       else { var b = t && t.closest(".th-chips .who-chip"); if (!b) return; filingKw = false; k = b.getAttribute("data-theme"); }
       applyTheme(panel, k);
       filingHash = filingTheme ? "theme/" + filingTheme + (filingKw ? "/all" : "") : filingQueryHash();
-      if (history.replaceState) history.replaceState(null, "", "#filings" + (filingHash ? "/" + filingHash : ""));
+      if (history.replaceState) history.replaceState(null, "", filingsAddr());
     });
     var box = panel.querySelector("#fg-q"), qTimer = null;
     if (box) box.addEventListener("input", function () {
@@ -2396,7 +2463,7 @@
         // A theme keeps its own address; a search on its own gets one, so a filtered list can be shared.
         if (filingTheme) return;
         filingHash = filingQueryHash();
-        if (history.replaceState) history.replaceState(null, "", "#filings" + (filingHash ? "/" + filingHash : ""));
+        if (history.replaceState) history.replaceState(null, "", filingsAddr());
       }, 120);
     });
     // Opening a proceeding or document writes its address, so the URL and the trail always match the page.
@@ -2411,7 +2478,7 @@
         var gid = g.id.slice(3), here = el === g ? gid : gid + "/" + el.id.slice(3);
         if (filingHash === here || (el === g && filingHash.indexOf(gid + "/") === 0)) {
           filingHash = el === g ? "" : gid;
-          if (history.replaceState) history.replaceState(null, "", "#filings" + (filingHash ? "/" + filingHash : ""));
+          if (history.replaceState) history.replaceState(null, "", filingsAddr());
           setCrumbs("filings", filingHash);
         }
         return;
@@ -2530,7 +2597,7 @@
   // Reforms has no tab of its own: the five reform categories open the Orders (dockets) tab. "#reforms" still routes there.
   var TABS = ["overview", "comments", "dockets", "filings", "timeline", "news", "commissioners"];
   var renderers = { overview: renderOverview, timeline: renderTimeline, dockets: function () { return renderReforms() + renderDockets(); }, filings: renderFilings, commissioners: renderCommissioners, comments: renderComments, news: renderNews };
-  var afterRender = { overview: loadCrosswalk, news: wireNews, comments: wireComments, timeline: wireTimeline, filings: wireFilings, commissioners: wireCommissioners };
+  var afterRender = { news: wireNews, comments: wireComments, timeline: wireTimeline, filings: wireFilings, commissioners: wireCommissioners };
   // Overview jump row: delegated once, so it works whichever render pass drew the buttons. Buttons, not
   // hash links, because the router owns location.hash and would read "#fm-h" as a tab name.
   document.addEventListener("click", function (ev) {
@@ -2605,6 +2672,24 @@
   }
   // Switch tabs from the hash/router, routing the Comments sub-state through the comments module.
   function goTab(tab, rest, focus) {
+    xwPending = null;   // a new route supersedes a reform row still waiting on its data
+    // The reform rows moved from Now to Compare; the old address still opens them.
+    if (tab === "overview" && /^reform\/[a-z]+$/.test(rest || "")) tab = "compare";
+    if (tab === "record" && rest !== "other") { showRecord(); return; }
+    // Markets, Compare and Record's "Other proceedings" are three views of the filings panel.
+    if (tab === "markets" || tab === "compare" || tab === "record") {
+      var rf = tab === "compare" && /^reform\/([a-z]+)$/.exec(rest || "");
+      var key = tab === "record" ? "other" : tab === "compare" ? (rest === "mw" ? "mw" : "compare")
+        : isMarketPane(rest) ? rest : isMarketPane(subtabPick.filings) ? subtabPick.filings : FG_MARKETS[0][0];
+      filingHash = ""; pendingFiling = null;
+      if (rendered.filings && (filingTheme || filingQuery)) { filingQuery = ""; applyTheme(panelFor("filings"), ""); }
+      subtabPick.filings = key;
+      if (rf) xwPending = rf[1];
+      activate("filings", focus);
+      if (rendered.filings) { pickSubtab("filings", key); if (rf && xwAnswers) renderCrosswalk(); }
+      if (!rf) scrollToTabsTop();
+      return;
+    }
     if (tab === "reforms") { activate("dockets", focus); pickSubtab("dockets", "reforms"); var rh = document.querySelector("#stp-dockets-reforms > *"); if (rh) show(rh, { block: "start" }); setCrumbs("dockets", ""); return; }
     if (TABS.indexOf(tab) < 0) tab = "overview";
     if (tab === "comments") {
@@ -2653,7 +2738,7 @@
       // "#dockets/EL26-67" opens that order card; "#overview/clock" opens the procedural board.
       var landed = tab === "dockets" && rest ? openAt("dk-" + docketKey(rest))
         : tab === "overview" && rest === "clock" ? openAt("acc-clock")
-        : tab === "overview" && /^reform\/[a-z]+$/.test(rest) ? (xwAnswers ? openAt("xw-" + rest.slice(7)) : (xwPending = rest.slice(7), true)) : false;
+        : false;
       if (!landed) scrollToTabsTop();
     }
   }
@@ -2687,9 +2772,6 @@
   // element (a direct child of the panel, [selector, index among matches]) to the next pane's start;
   // anything before the first pane stays visible above the bar. Comments has its own bar already.
   var SUBTABS = {
-    // Overview: the front page (lead, coming up, operators, news, commissioners), then reforms, then background.
-    overview: [["overview", "Front page", ".front"],
-      ["reforms", "By reform", ".xw"], ["background", "Background", "details.acc"]],
     dockets: [["june", "June 18 orders", "#reforms-h"], ["reforms", "Five reforms", "details.acc"], ["dockets", "Dockets", ".section-head", 1], ["follow", "File or follow", ".section-head", 2]],
     filings: [["compare", "Compare", ".cmp-sec"], ["pjm", "PJM", ".fg-mkt[data-mkt=pjm]"], ["miso", "MISO", ".fg-mkt[data-mkt=miso]"], ["spp", "SPP", ".fg-mkt[data-mkt=spp]"], ["caiso", "CAISO", ".fg-mkt[data-mkt=caiso]"],
       ["isone", "ISO-NE", ".fg-mkt[data-mkt=isone]"], ["nyiso", "NYISO", ".fg-mkt[data-mkt=nyiso]"], ["other", "Other", ".fg-mkt[data-mkt=other]"], ["mw", "Megawatts", ".fc-sec"]],
@@ -2728,7 +2810,11 @@
       b.addEventListener("keydown", function (e) {
         var j = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : e.key === "Home" ? 0 : e.key === "End" ? defs.length - 1 : null;
         if (j === null) return;
-        e.preventDefault(); j = (j + defs.length) % defs.length; pickSubtab(name, defs[j][0]); document.getElementById("st-" + name + "-" + defs[j][0]).focus();
+        e.preventDefault(); j = (j + defs.length) % defs.length;
+        // A section shows only some of the bar (Markets hides Compare), so step past hidden buttons.
+        var dir = e.key === "ArrowLeft" || e.key === "End" ? -1 : 1;
+        for (var g = 0; g < defs.length && document.getElementById("st-" + name + "-" + defs[j][0]).offsetParent === null; g++) j = (j + dir + defs.length) % defs.length;
+        pickSubtab(name, defs[j][0]); document.getElementById("st-" + name + "-" + defs[j][0]).focus();
       });
       bar.appendChild(b);
     });
@@ -2743,7 +2829,7 @@
       var held = document.getElementById("fg-" + filingHash.split("/")[0]);
       if (!held || !held.closest("#stp-filings-" + key)) {
         filingHash = "";
-        if (history.replaceState) history.replaceState(null, "", "#filings");
+        if (history.replaceState) history.replaceState(null, "", filingsHash());
         setCrumbs("filings", "");
       }
     }
@@ -2751,6 +2837,12 @@
     panel.querySelectorAll(".st-pane").forEach(function (p) { p.hidden = p.id !== "stp-" + name + "-" + key; });
     if (name === "timeline") syncTrackChips(panel, key);
     if (name === "timeline" && !panel.hidden) writeTimelineHash(timelineTrack);   // the board's pane is part of the address
+    // The pane decides the section: a market pane is Markets, the comparison is Compare.
+    if (name === "filings" && !panel.hidden) {
+      setSection(filingsSection(key));
+      if (!filingHash && !pendingFiling && history.replaceState) history.replaceState(null, "", filingsHash());
+      setCrumbs("filings", filingHash);
+    }
   }
   // Anything that scrolls to or opens an element first shows the pane holding it.
   function show(el, opts) {
@@ -2796,7 +2888,14 @@
   function setCrumbs(name, rest) {
     var el = document.getElementById("crumbs");
     if (!el) return;
-    var parts = [['#' + name, TAB_LABEL[name] || name]];
+    // Below the four sections: a reference panel hangs off Record, a proceeding off its market.
+    var pane = subtabPick.filings || SUBTABS.filings[0][0];
+    // A filter is shown under Markets while the selected pane can still be Compare, so the market is optional.
+    var mk = FG_MARKETS.filter(function (m) { return m[0] === pane; })[0];
+    var parts = name === "overview" || name === "record" ? [["#" + name, ""]]
+      : name !== "filings" ? [["#record", "Record"], ["#" + name, TAB_LABEL[name] || name]]
+      : section === "markets" ? [mk ? ["#markets/" + pane, mk[1]] : ["#markets", "Markets"]]
+      : section === "compare" ? [["#compare", "Compare"]] : [["#record", "Record"], ["#record/other", "Other proceedings"]];
     var R = window.FERC_RECORD;
     if (name === "filings" && rest && R && R.groups) {
       var bits = String(rest).split("/"), g = R.groups.filter(function (x) { return x.id === bits[0]; })[0];
@@ -2816,7 +2915,45 @@
     }).join("") + "</ol>";
   }
 
+  // Four sections sit above the seven panels. Now is the overview panel. Markets and Compare are views of
+  // the filings panel, chosen by its pane. Record is the index page plus the reference panels in the bar.
+  var section = "now", SECTIONS = ["markets", "compare", "record"];
+  function isMarketPane(k) { return k !== "other" && FG_MARKETS.some(function (m) { return m[0] === k; }); }
+  function paneSection(k) { return isMarketPane(k) ? "markets" : k === "other" ? "record" : "compare"; }
+  // A theme or a search filters every market at once. It is shown under Markets, where the find box and the
+  // Clear control are drawn; Compare hides both.
+  function filingsSection(k) { return panelFor("filings").classList.contains("fg-filtering") ? "markets" : paneSection(k || subtabPick.filings || SUBTABS.filings[0][0]); }
+  // The address of the filings panel as it stands: the proceeding, document or filter if one is addressed,
+  // else the section's own address. Every replaceState on this panel writes this, so a reload lands where
+  // the reader was.
+  function filingsAddr() { return filingHash ? "#filings/" + filingHash : filingsHash(); }
+  function filingsHash() {
+    var k = subtabPick.filings || SUBTABS.filings[0][0];
+    return k === "other" ? "#record/other" : k === "compare" ? "#compare" : k === "mw" ? "#compare/mw" : "#markets/" + k;
+  }
+  function setSection(s) {
+    section = s;
+    document.body.setAttribute("data-section", s);
+    document.querySelectorAll(".topnav a").forEach(function (a) {
+      if (a.getAttribute("data-sec") === s) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+    var rp = document.getElementById("panel-record");
+    if (rp) rp.hidden = true;
+  }
+  // The Record index is a page of its own: no reference panel is selected until the reader picks one.
+  function showRecord() {
+    TABS.forEach(function (t) { var tab = tabFor(t); tab.setAttribute("aria-selected", "false"); tab.tabIndex = -1; panelFor(t).hidden = true; });
+    tabFor("comments").tabIndex = 0;
+    if (!rendered.comments) pendingCommentsRoute = null;   // as activate() does: a link left before its data loaded is dropped
+    setSection("record");
+    document.getElementById("panel-record").hidden = false;
+    if (history.replaceState) history.replaceState(null, "", "#record");
+    setCrumbs("record", "");
+    window.scrollTo(0, 0);   // the index is short; start it under the masthead, clear of the sticky bar
+  }
+
   function activate(name, focus) {
+    setSection(name === "overview" ? "now" : name === "filings" ? filingsSection() : "record");
     TABS.forEach(function (t) {
       var sel = t === name;
       var tab = tabFor(t), panel = panelFor(t);
@@ -2839,7 +2976,7 @@
     // value outvote the live filter, and the URL then disagreed with the rail.
     if (name === "timeline") writeTimelineHash(timelineTrack);
     else if (name === "filings") {
-      var fb = "#filings" + ((pendingFiling || filingHash) ? "/" + (pendingFiling || filingHash) : "");
+      var fb = (pendingFiling || filingHash) ? "#filings/" + (pendingFiling || filingHash) : filingsHash();
       if (history.replaceState) history.replaceState(null, "", fb); else location.hash = fb.slice(1);
     }
     else if (name === "commissioners") {
@@ -2863,6 +3000,9 @@
     else if (e.key === "End") next = TABS.length - 1;
     if (next !== null) {
       e.preventDefault();
+      // The bar under Record shows the reference panels only; step past the buttons it hides.
+      var dir = e.key === "ArrowLeft" || e.key === "ArrowUp" || e.key === "End" ? -1 : 1;
+      for (var g = 0; g < TABS.length && tabFor(TABS[next]).offsetParent === null; g++) next = (next + dir + TABS.length) % TABS.length;
       var nm = TABS[next];
       activate(nm, true);
       scrollToTabsTop();
@@ -2901,10 +3041,10 @@
     // in-page links and shared permalinks switch tabs (and Comments sub-state) via the hash
     window.addEventListener("hashchange", function () {
       var p = parseHash();
-      if (TABS.indexOf(p.tab) >= 0 || p.tab === "reforms") goTab(p.tab, p.rest, false);
+      if (TABS.indexOf(p.tab) >= 0 || p.tab === "reforms" || SECTIONS.indexOf(p.tab) >= 0) goTab(p.tab, p.rest, false);
     });
     var p = parseHash();
-    goTab(TABS.indexOf(p.tab) >= 0 || p.tab === "reforms" ? p.tab : "overview", p.rest, false);
+    goTab(TABS.indexOf(p.tab) >= 0 || p.tab === "reforms" || SECTIONS.indexOf(p.tab) >= 0 ? p.tab : "overview", p.rest, false);
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
