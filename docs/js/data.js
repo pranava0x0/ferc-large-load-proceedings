@@ -1626,7 +1626,7 @@ window.FERC_DATA = (function () {
       "Rather than run a multi-year rulemaking, FERC answered on June 18, 2026 with six tailored § 206 show cause orders, one to each RTO/ISO. Each makes a threshold finding that the region’s tariff may be unjust and unreasonable for lack of clear, consistent large-load rules, then puts the market on a 30/60-day clock to defend the status quo or file a fix across the same five reform categories.",
       "The through-line is cost causation made visible: the large load that triggers a network upgrade should bear its cost and spare ordinary ratepayers, with new transparency into how those costs are identified and allocated. The same morning, FERC issued Item E-2 (EL25-49-002), the order on rehearing that finalizes the rates and terms for the three new transmission services its PJM co-location proceeding created, the same services the six orders extend to every other region.",
       "Where it stands on December 11, 2026: all six respondents have filed tariffs they say answer their orders, each in a new section 205 docket rather than the show cause docket: ISO-NE in ER27-484-000; PJM in ER27-531-000 and ER27-522-000; the PJM Transmission Owners in ER27-520-000; MISO in ER27-526-000 and ER27-527-000; CAISO in ER27-532-000; NYISO in ER27-517-000; and SPP in ER27-559-000, ER27-577-000 and ER27-578-000. Comments have closed on ISO-NE’s filing (Dec 4) and PJM’s ride-through filing (Dec 7). Still due: Dec 14 on NYISO’s and the New York Transmission Owners’ filings; Dec 16 on MISO’s ER27-526, CAISO’s ER27-532 and the SCE, PG&E and SDG&E filings; Jan 5, 2027 on SPP’s three; and Jan 15, 2027 on PJM’s ER27-531, the PJM Transmission Owners’ ER27-520 and MISO’s GRITS (ER27-527). FERC’s next open meeting is Dec 17.",
-      "The Timeline tab holds the dated record: the August 3 and August 9 answer periods, the August 14 abeyance orders, the August 17 partial co-location compliance, the August 21 governance comments and backstop protests, and everything since. Each entry cites the document it was read from.",
+      "The Timeline holds the dated record: the August 3 and August 9 answer periods, the August 14 abeyance orders, the August 17 partial co-location compliance, the August 21 governance comments and backstop protests, and everything since. Each entry cites the document it was read from.",
     ],
   };
 
@@ -1699,7 +1699,7 @@ window.FERC_DATA = (function () {
       venue: "FERC Docket RM26-4-000 (the DOE §403 rulemaking)",
       what: "The rulemaking DOE’s §403 directive opened, and the 3,500-plus pages of comment the orders were built on.",
       whySeparate: "Still open. Everything the six orders left unaddressed stays live here, which is what the record-to-rule crosswalk tracks.",
-      status: { asOf: "2026-10-19", line: "Open with no dated next step, and nothing new on it since the June 18 orders. FERC answered the directive with the six §206 orders rather than a rule, and its Oct 15 open meeting agenda carried no RM26-4 item. The record's substance now moves through the regional §205 filings the orders invited; the crosswalk on the Comments tab tracks which of the record's issues each order reached." },
+      status: { asOf: "2026-10-19", line: "Open with no dated next step, and nothing new on it since the June 18 orders. FERC answered the directive with the six §206 orders rather than a rule, and its Oct 15 open meeting agenda carried no RM26-4 item. The record's substance now moves through the regional §205 filings the orders invited; the crosswalk in the ANOPR comments tracks which of the record's issues each order reached." },
       next: { date: null, label: "No dated step" },
       src: ["fercRM264", "doe403", "fr1014"],
     },
@@ -2130,7 +2130,7 @@ window.FERC_DATA = (function () {
     {
       date: "Nov 3, 2026", iso: "2026-11-03", kind: "milestone", track: "context",
       title: "Exelon asks FERC to replace PJM's three-year-forward capacity auction with a prompt one",
-      body: "A fast-track §206 complaint in a new docket, EL27-11. Exelon asks FERC to find the three-year forward period of PJM's Reliability Pricing Model unjust and unreasonable and to run each auction two months before its delivery year, starting with 2030/31, with an order by Jan 31, 2027. That would push the 2030/31 auction from May 2027 to about March 2030. Exelon says the request does not touch the December 2026 auction or the backstop procurement. Its key positions are quoted on the Filings tab.",
+      body: "A fast-track §206 complaint in a new docket, EL27-11. Exelon asks FERC to find the three-year forward period of PJM's Reliability Pricing Model unjust and unreasonable and to run each auction two months before its delivery year, starting with 2030/31, with an order by Jan 31, 2027. That would push the 2030/31 auction from May 2027 to about March 2030. Exelon says the request does not touch the December 2026 auction or the backstop procurement. Its key positions are quoted under Markets, on the PJM page.",
       src: ["exelon1103", "elibrary1109"],
     },
     {

@@ -840,3 +840,20 @@ summary, UX check of the comment-date board at desktop and 375 px.
 Main loop (Claude Opus 5.5): eLibrary sweep (70 sheets; EL25-49 on the third try), 93 of 95 documents captured and
 ingested, Nov 19 open-meeting captions and quotes, the Dec 17 meeting, timeline and track updates, the front page,
 DESIGN.md rewrite, quote-gate extensions, nav-budget at three sizes.
+
+### 2026-12-13 · Four sections: redesign leftovers
+
+No subagents and no web search. One session started from the redesign session, main loop on Claude Fable 5.2:
+footer sitemap and `llms.txt` copy for the four sections, the docket page masthead, the UAT harness rewrite
+(77 of 78 goal paths were failing), `DESIGN.md` section 8.11, three link tests. Token use was not read from the
+session. What was worth it: running the old harness first, which listed every dead path in one pass, and probing
+the live DOM for a batch of selectors per route before writing paths. The harness run found one thing no test
+had: docket pages requesting `/favicon.ico`. The browser check found one more, a doubled period under each
+docket title. A second commit on 2026-12-14 drew `D.meta.spotlight` on Compare; the navigation budget rejected
+the first placement (open, above the table), which no test would have caught.
+
+
+**2026-12-14, review of the four-section redesign.** One Sonnet reviewer, read-only, given the code diff
+(about 184K tokens). Nine findings: three confirmed and fixed, one plausible and fixed (touch targets), three
+sent to `backlog.md`, one skipped (it needs a malformed link), one pre-existing broken gate logged. Worth it: all three confirmed bugs were in paths
+the 233 tests did not reach. The browser check after the first fix found a fourth bug the fix had exposed.

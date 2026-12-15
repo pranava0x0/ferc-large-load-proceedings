@@ -3,7 +3,7 @@
 //   node tools/build-docket-pages.mjs          # regenerate all seven
 //   node tools/build-docket-pages.mjs --check  # exit non-zero if any is stale
 //
-// WHY: the app is a single URL. Its six tabs are hash routes, and a fragment is not a separate URL to
+// WHY: the app is a single URL. Its sections and panels are hash routes, and a fragment is not a separate URL to
 // a search engine, so every docket competed for one result and nothing could rank for its own docket
 // number. These pages give each order a real URL with genuinely unique content: its own directives
 // (verbatim, page-cited), its own region-specific findings, its own respondent roster. No two pages
@@ -25,6 +25,29 @@ export function loadData(root = ROOT) {
   vm.createContext(ctx);
   vm.runInContext(readFileSync(join(root, "docs", "js", "data.js"), "utf8"), ctx, { filename: "data.js" });
   return ctx.window.FERC_DATA;
+}
+
+// The four section links, copied from the app's own masthead so a section added there reaches these
+// pages on the next build and --check fails until it does. No link is marked current: a docket page is
+// none of the four, and its breadcrumb says where it sits.
+// A name such as "PJM Interconnection, L.L.C." already ends in a period; a sentence gets exactly one.
+const sentence = (t) => `${String(t).replace(/\.+$/, "")}.`;
+
+export function siteNav(root = ROOT) {
+  const html = readFileSync(join(root, "docs", "index.html"), "utf8");
+  const nav = html.match(/<nav class="topnav"[\s\S]*?<\/nav>/);
+  if (!nav) throw new Error("docs/index.html has no .topnav to copy onto the docket pages");
+  const links = [...nav[0].matchAll(/<a href="(#[a-z/]+)"[^>]*>([^<]+)<\/a>/g)];
+  if (links.length < 4) throw new Error(`docs/index.html .topnav has ${links.length} links; expected the four sections`);
+  return links.map((m) => `        <a href="../../${m[1]}">${m[2]}</a>`).join("\n");
+}
+
+// The app's icon is a data: URI in its <head>. Without the same line a docket page asks the host for
+// /favicon.ico, which is a 404 on a GitHub Pages project site.
+export function siteIcon(root = ROOT) {
+  const icon = readFileSync(join(root, "docs", "index.html"), "utf8").match(/^ *<link rel="icon" href="data:[^"]+" \/>$/m);
+  if (!icon) throw new Error("docs/index.html has no data: icon link to copy onto the docket pages");
+  return icon[0];
 }
 
 // "2026-11-16" -> "November 16, 2026". These pages are prose for a human and a crawler, not a data grid.
@@ -224,6 +247,7 @@ export function buildDocketPage(d, D, root = ROOT) {
   <meta property="og:image" content="${SITE}og-card.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="${SITE}og-card.png" />
+${siteIcon(root)}
   <link rel="stylesheet" href="../../css/styles.css" />
 ${jsonLd(d, D)}
 </head>
@@ -233,18 +257,23 @@ ${jsonLd(d, D)}
   <header class="masthead" role="banner">
     <div class="wrap masthead-inner">
       <div class="masthead-text">
-        <h1>${esc(d.item)} · ${esc(d.rto)} · Docket ${esc(d.docket)}</h1>
-        <p class="masthead-sub">${esc(d.rtoFull || d.rto)} — ${esc(d.cite)}, ${d.pages} pages. ${esc(d.status)}.</p>
+        <p class="masthead-home"><a href="../../">FERC Large Load Proceedings</a></p>
       </div>
+      <nav class="topnav" aria-label="Site">
+${siteNav(root)}
+      </nav>
     </div>
   </header>
 
   <main id="main" role="main" class="wrap dk-page">
     <nav class="dk-nav" aria-label="Breadcrumb">
-      <a href="../../">FERC Large Load Proceedings</a> <span aria-hidden="true">›</span>
-      <a href="../../#dockets">Dockets</a> <span aria-hidden="true">›</span>
+      <a href="../../#record">Record</a> <span aria-hidden="true">›</span>
+      <a href="../../#dockets">Show cause orders</a> <span aria-hidden="true">›</span>
       <span aria-current="page">${esc(d.item)} ${esc(d.rto)}</span>
     </nav>
+
+    <h1 class="dk-h1">${esc(d.item)} · ${esc(d.rto)} · Docket ${esc(d.docket)}</h1>
+    <p class="dk-sub">${esc(sentence(d.rtoFull || d.rto))} ${esc(d.cite)}, ${d.pages} pages. ${esc(sentence(d.status))}</p>
 
     <dl class="dk-facts">
       <div><dt>Docket</dt><dd class="mono">${esc(d.docket)}</dd></div>

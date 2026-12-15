@@ -330,3 +330,34 @@ Recommended next steps, in order:
   new accessions, positions, checks). A script could fill it from the worklist, the diff stat and the refresh log.
 - **Position packets on pleading paper** (low). `position-packet.mjs` keeps line numbers from numbered-line PDFs
   (Tesla, 20261130-5296) and splits their paragraphs poorly; strip the margin numbers when most lines start with one.
+
+## From the 2026-12-13 redesign (four sections)
+
+- ~~**Decide what happens to `D.meta.spotlight`**~~ Done 2026-12-14: drawn at the top of Compare as a closed
+  disclosure (`details.filing-brief`). Drawn open it failed the navigation budget.
+- **Reading room header** (medium). `docs/reading/` pages carry their own header with a "Filings" link to
+  `../#filings`. Give them the four section links the docket pages now copy from `docs/index.html`.
+- **Compare is 9.2 screens on a phone** (medium). Reaching DOE's proposal on flexible service costs 8.79 from Now
+  at 375 px, against 5.73 through Record, Orders, Five reforms (UAT goal y, 2026-12-13). A jump row or closed
+  reform rows would shorten it.
+- **Theme chips on a cross-market page** (low). They show only at `#record/other` and filter every market; UAT goal
+  s reaches them in 4 steps on a phone.
+- **A newest-documents list** (low). The redesign removed the Newest documents list from the filings panel, so UAT
+  goal v (the newest document in two taps) was retired. The Record index could carry one.
+
+
+## From the 2026-12-14 review of the four-section redesign
+
+- **Overdue filing reads "Filing due" (low).** `marketState()` has no overdue state, and a market whose
+  only open row is an answer deadline reads "Comments open". All six have filed, so nothing shows it today.
+- **Spotlight heading inside a `summary` (low).** Some screen readers drop `role="heading"` on a child of
+  a summary. Move the heading outside the disclosure or drop the role.
+- **`tools/uat-filing-readers.mjs` cannot pass (medium).** It waits for `#panel-overview .reader-leads a`,
+  which nothing draws on `main` either. Fix the selector or retire the script; REFRESH.md still lists it.
+- **`#compare/reform/<key>` drops the key from the address (low).** The row opens, the URL becomes
+  `#compare`, so the opened row cannot be shared.
+- **Section tests read the source text (low).** Two tests in `tests/sections.test.mjs` assert that a
+  rule or redirect is written, not that it works; `tools/uat-playwright.mjs` is the working check.
+- **First-load weight is 224 KB gzip against a cap raised to 228 KB (high).** `core-data.js` is 122 KB of it.
+  Move a table that only one lazy panel reads (the filing matrix, the comment-date board's history, or the
+  commissioner statements) into its own deferred script, as `news-data.js` already is, then lower the cap.
