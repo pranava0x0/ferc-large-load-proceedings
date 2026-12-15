@@ -1,0 +1,180 @@
+{
+  "accession": "20261211-5024",
+  "filer": "Type 3 Inc.",
+  "org_type": "demand_flex",
+  "target": "The PJM Transmission Owners' rate and cost recovery agreement filing",
+  "overall_summary": "Type 3 supports the PJM Transmission Owners' non-firm rate formula and single cost recovery agreement and asks FERC to accept the filing with three changes. It wants the customer's commitment deferred when firm service is late, rate inputs published ahead, and a statement of whether curtailment affects the non-firm rate.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "We do not ask the Commission to reduce what a large load owes.",
+      "concern": "The filer does not seek to lower what loads owe.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "A customer can reproduce that arithmetic. That is a real improvement",
+      "concern": "The non-firm discount formula is transparent.",
+      "bins": [
+        "topic:non-firm-rate-discount",
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "A single pro forma agreement is better than a negotiation.",
+      "concern": "One standard agreement is preferable.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "The consequence is a customer that takes the flexible services this round of proceedings was convened to create pays for them, and separately pays a Shortfall Amount on the firm commitment it did not use.",
+      "concern": "Flexible service users may also pay a shortfall.",
+      "bins": [
+        "pr:flex",
+        "th:credit"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "As drafted, the customer holds all of it, and holds it in a form that converts directly into a Shortfall Amount.",
+      "concern": "The customer alone bears construction delay risk.",
+      "bins": [
+        "topic:service-date-risk",
+        "th:credit"
+      ],
+      "page": 3
+    },
+    {
+      "id": 6,
+      "text": "The discount is one minus the zonal load factor.",
+      "concern": "The discount depends on zonal load factor, which large loads raise.",
+      "bins": [
+        "topic:non-firm-rate-discount"
+      ],
+      "page": 4
+    },
+    {
+      "id": 7,
+      "text": "the Committed Revenue Contribution attributable to that load level is deferred until the service is available",
+      "concern": "Defer the commitment when service is unavailable.",
+      "bins": [
+        "topic:service-date-risk",
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 8,
+      "text": "Direct the Transmission Owners to post annually, in advance of the period in which the rate applies, each zone’s load factor and the peak and energy figures used to derive it",
+      "concern": "Publish rate inputs ahead of each year.",
+      "bins": [
+        "topic:non-firm-rate-discount"
+      ],
+      "page": 4
+    },
+    {
+      "id": 9,
+      "text": "Type 3 supports the filing and urges the Commission to accept it, subject to a requirement",
+      "concern": "Accept the filing with conditions.",
+      "bins": [
+        "rg:pjm"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:pjm",
+      "name": "Accept the owners' filing with conditions",
+      "stance": "support",
+      "description": "Type 3 credits the filing as the first serious attempt to price flexible large load service and asks for acceptance subject to changes.",
+      "quote_ids": [
+        2,
+        9
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Keep amounts owed, adjust their timing",
+      "stance": "mixed",
+      "description": "The filer seeks deferral of the revenue commitment, with no reduction in the total paid.",
+      "quote_ids": [
+        1,
+        7
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Keep one agreement but fix commitment timing",
+      "stance": "mixed",
+      "description": "A single agreement is better than negotiation, but the firm commitment can produce shortfall charges when service is missing.",
+      "quote_ids": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Flexible users should not face double charges",
+      "stance": "mixed",
+      "description": "Customers taking interim or non-firm service still owe shortfalls on unused firm commitments.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:service-date-risk",
+      "name": "Defer commitments when facilities run late",
+      "stance": "oppose",
+      "description": "The agreement binds the customer to dates while the owner promises none.",
+      "quote_ids": [
+        5,
+        7
+      ]
+    },
+    {
+      "key": "topic:non-firm-rate-discount",
+      "name": "Publish inputs and explain curtailment's role",
+      "stance": "mixed",
+      "description": "The formula is welcome, but inputs should be posted in advance and the owners should say whether actual curtailment will affect the rate.",
+      "quote_ids": [
+        2,
+        6,
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-14",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261211-5024",
+  "proceeding": "pjm-tos-large-load",
+  "docket": "ER27-520-000",
+  "filed": "2026-12-11",
+  "source_text": "sources/filings/text/20261211-5024_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

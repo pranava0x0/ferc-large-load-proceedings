@@ -330,6 +330,17 @@ Recommended next steps, in order:
   new accessions, positions, checks). A script could fill it from the worklist, the diff stat and the refresh log.
 - **Position packets on pleading paper** (low). `position-packet.mjs` keeps line numbers from numbered-line PDFs
   (Tesla, 20261130-5296) and splits their paragraphs poorly; strip the margin numbers when most lines start with one.
+- **Add EL27-21 to the swept dockets (2026-12-13, medium).** The consumer advocates' auction complaint against
+  PJM. It needs a key in `sheet-baseline.json`, a `dockets` entry in `refresh-coverage.json` and a `match` in
+  `proceedings.json`, then a first full sweep (39 rows on Dec 13). The complaint and FERC's Dec 3 notice are
+  cited from pjm.com and eLibrary for now; PJM's Nov 30 preliminary answer (20261130-5432) is unread.
+- **Read the Dec 8 consolidation motion (2026-12-13, low).** The motion to consolidate ER27-25, ER27-526 and
+  ER26-3552 is in the reading room and not on the Timeline. (The two court petitions on the backstop order are
+  on the Timeline since the Dec 11 refresh.)
+- **First-load budget headroom (2026-12-14, medium).** `tests/page-weight.test.mjs` caps index, styles, core
+  data, route and app at 220 KB gzip. Main reached 219.7 KB on Dec 11 and the Dec 13 merge sits under it by
+  well under 1 KB after trimming new copy. Each refresh adds timeline text to `core-data.js`; move older
+  timeline events or source notes out of the first-load file, or raise the budget on purpose with a note.
 
 ## From the 2026-12-13 redesign (four sections)
 

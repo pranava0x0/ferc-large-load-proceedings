@@ -14820,15 +14820,18 @@
   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5196",
   "files": [
    {
+    "label": "AIONTRACKS_Comments_ER27-522_FINAL.pdf",
+    "bytes": 88225,
+    "sha256": "adc2cd205b2e60ab279126380d1738351bb720017a6cea8e97df1becd0e8fc6a",
+    "text": "sources/filings/text/20261207-5196_001.txt",
+    "pages": 7
+   },
+   {
     "label": "Exhibit A.pdf",
     "bytes": 989763,
     "sha256": "2beb7dd1bb30843e15baad9bfec5055a8659d163245ac92a4b8faa33785a51d5",
     "text": "sources/filings/text/20261207-5196_002.txt",
     "pages": 16
-   },
-   {
-    "label": "AIONTRACKS_Comments_ER27-522_FINAL.pdf",
-    "skipped": "failed"
    }
   ]
  },
@@ -15847,6 +15850,7 @@
   "accession": "20261210-5062",
   "dockets": [
    "AD26-7-000",
+   "EL25-49-000",
    "EL26-108-000",
    "EL26-67-000",
    "EL26-70-000"
@@ -15863,6 +15867,30 @@
     "bytes": 152620,
     "sha256": "9ab68ef626c5cac7ec2cad9188911ed00b2f96b70a304da63142ca4dff211cdd",
     "text": "sources/filings/text/20261210-5062_001.txt",
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261210-5087",
+  "dockets": [
+   "ER26-1479-000",
+   "ER26-3380-000",
+   "ER26-3515-000",
+   "ER26-3650-000"
+  ],
+  "filed": "2026-12-10",
+  "filer": "Illinois Municipal Electric Agency",
+  "description": "Illinois Municipal Electric Agency submits request to update the service list under ER26-5 et al.",
+  "title": "Illinois Municipal Electric Agency submits request to update the service list",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5087",
+  "files": [
+   {
+    "label": "IMEA_Request to Update Service List_Withdrawal_12-9-26.pdf",
+    "bytes": 152620,
+    "sha256": "9ab68ef626c5cac7ec2cad9188911ed00b2f96b70a304da63142ca4dff211cdd",
+    "text": "sources/filings/text/20261210-5087_001.txt",
     "pages": 3
    }
   ]
@@ -15984,6 +16012,160 @@
     "sha256": "a7ae43d3468135dfa42abe4ea591ae3408390029bdd90d2083d076c868957ba8",
     "text": "sources/filings/text/20261210-5297_002.txt",
     "pages": 123
+   }
+  ]
+ },
+ {
+  "accession": "20261211-0010",
+  "dockets": [
+   "EL26-108-000",
+   "ER26-3380-000",
+   "ER26-3380-001"
+  ],
+  "filed": "2026-12-10",
+  "filer": "EAST KENTUCKY POWER COOPERATIVE, INC.",
+  "description": "Petition for Review filed in the U.S. Court of Appeals for the Sixth Circuit of East Kentucky Power Cooperative, Inc. re Order issued 09/29/2026 and Denial Notice issue 11/30/2026, under ER26-3380, et al. (Case No. 26-4108).",
+  "title": "Petition for Review filed in the U.S. Court of Appeals for the Sixth Circuit of East Kentucky Power Cooperative, Inc. re Order issued 09/29/2026 and Denial…",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-0010",
+  "files": [
+   {
+    "label": "DocBatch261211-0009.pdf",
+    "bytes": 38217891,
+    "sha256": "4471945c741bc3106320d282e4bc9c153b5bff0c1c455bd89f96e6b54f57a4a5",
+    "text": "sources/filings/text/20261211-0010_001.txt",
+    "pages": 119
+   }
+  ]
+ },
+ {
+  "accession": "20261211-5020",
+  "dockets": [
+   "ER27-522-000",
+   "ER27-531-000"
+  ],
+  "filed": "2026-12-11",
+  "filer": "Type 3 Inc.",
+  "description": "Comments of Type 3 Inc. re PJM Interconnection, L.L.C.’s 11/16/2026 filings under ER27-531, et al.",
+  "title": "Comments of Type 3 Inc. re PJM Interconnection, L.L.C.’s 11/16/2026 filings",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5020",
+  "files": [
+   {
+    "label": "Type3_Comments_PJM_ER27-531_ER27-522.pdf",
+    "bytes": 65197,
+    "sha256": "549b7bfd0dff0a89927960bca4566dec9ea0e75f31d09ca2f2fdebb9491f01b1",
+    "text": "sources/filings/text/20261211-5020_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261211-5024",
+  "dockets": [
+   "ER27-520-000"
+  ],
+  "filed": "2026-12-11",
+  "filer": "Type 3 Inc.",
+  "description": "Comments of Type 3 Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 filing under ER27-520.",
+  "title": "Comments of Type 3 Inc. in support of PJM Interconnection, L.L.C.’s 11/16/2026 filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5024",
+  "files": [
+   {
+    "label": "Type3_Comments_PJM_ER27-520-000.pdf",
+    "bytes": 56823,
+    "sha256": "d576d111f1025d995f71bcc0700aceac3020921a8105597f1effa989eb07dd1c",
+    "text": "sources/filings/text/20261211-5024_001.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261211-5073",
+  "dockets": [
+   "ER27-506-000",
+   "ER27-506-001",
+   "ER27-532-000"
+  ],
+  "filed": "2026-12-11",
+  "filer": "North American Electric Reliability CorporationMidwest Reliability OrganizationNortheast Power Coordinating Council, Inc. ,ReliabilityFirst Corporation ,SERC Reliability Corporation ,Texas Reliability Entity, Inc. ,Western Electricity Coordinating Council ,",
+  "description": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. on Regional Transmission Organization and Independent System Operator Large Load Tariff Filings under ER27-506, et al.",
+  "title": "Motion to Intervene and Comments of North American Electric Reliability Corporation, et al. on Regional Transmission Organization and Independent System…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5073",
+  "files": [
+   {
+    "label": "CAISO Motion to Intervene and Comment Nov LL Tariff Filing.pdf",
+    "bytes": 166561,
+    "sha256": "37e76bf706434cb341bd951adf1d0e5237c7913673d646531b04802771f81b73",
+    "text": "sources/filings/text/20261211-5073_001.txt",
+    "pages": 11
+   }
+  ]
+ },
+ {
+  "accession": "20261211-5199",
+  "dockets": [
+   "ER27-526-000"
+  ],
+  "filed": "2026-12-11",
+  "filer": "Type 3 Inc.",
+  "description": "Comments of Type 3 Inc. on the Midcontinent Independent System Operator, Inc. and the MISO Transmission Owner’s 11/16/2026 Large Load filing et al. under ER27-526.",
+  "title": "Comments of Type 3 Inc. on the Midcontinent Independent System Operator, Inc. and the MISO Transmission Owner’s 11/16/2026 Large Load filing et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5199",
+  "files": [
+   {
+    "label": "Type3_Comments_MISO_ER27-526-000.pdf",
+    "bytes": 67592,
+    "sha256": "174f2d6c96a78f4197cf52ebc08e63bbf24e083c0faf3e69614438569cc5a0dd",
+    "text": "sources/filings/text/20261211-5199_001.txt",
+    "pages": 6
+   }
+  ]
+ },
+ {
+  "accession": "20261211-5203",
+  "dockets": [
+   "ER27-508-000",
+   "ER27-513-000",
+   "ER27-521-000"
+  ],
+  "filed": "2026-12-11",
+  "filer": "Type 3 Inc.",
+  "description": "Comments of Type 3 Inc. on the 11/16/2026 filings of Southern California Edison Company, et al. under ER27-508, et al.",
+  "title": "Comments of Type 3 Inc. on the 11/16/2026 filings of Southern California Edison Company, et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5203",
+  "files": [
+   {
+    "label": "Type3_Comments_CAISO_ER27-508_ER27-513_ER27-521.pdf",
+    "bytes": 62151,
+    "sha256": "cf0efa121b041c7adafd1019dd103da490f4d46a63746e8395729a0e7bb5afb3",
+    "text": "sources/filings/text/20261211-5203_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261211-5216",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-12-11",
+  "filer": "New Jersey Board of Public Utilities",
+  "description": "Motion for Leave to Answer and Answer of New Jersey Board of Public Utilities to the protests of Calibrant Energy, et al. filed on 11/30/2026 under ER27-454.",
+  "title": "Motion for Leave to Answer and Answer of New Jersey Board of Public Utilities to the protests of Calibrant Energy, et al. filed on 11/30/2026",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5216",
+  "files": [
+   {
+    "label": "ER27-454 NJBPU Motion for Leave to Answer and Answer.pdf",
+    "bytes": 220033,
+    "sha256": "f38f8fa5fa11c60f54ff126a98e6d9427908ef85d00e5715660afceb80d058b6",
+    "text": "sources/filings/text/20261211-5216_001.txt",
+    "pages": 7
    }
   ]
  }
