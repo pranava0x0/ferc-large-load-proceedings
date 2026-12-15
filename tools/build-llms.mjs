@@ -23,6 +23,9 @@ export function loadData() {
   return context.window.FERC_DATA;
 }
 
+// "ISO-NE" -> "isone": the market's address under #markets/, the same key as FG_MARKETS in app.js.
+export const marketSlug = (d) => d.rto.toLowerCase().replace(/[^a-z]/g, "");
+
 export function buildLlmsTxt(D) {
   const m = D.meta;
   const out = [];
@@ -127,7 +130,7 @@ export function buildLlmsTxt(D) {
     out.push("");
   }
 
-  // Same lanes, titles and capture dates as the Discourse tab (app.js waveLane); a theme added to an
+  // Same lanes, titles and capture dates as the Discourse panel (app.js waveLane); a theme added to an
   // older lane later carries its own `captured` date, which wins over the lane's.
   const WAVES = {
     1: ["reaction to the June 18 orders", m.discourseCapture],
@@ -150,13 +153,20 @@ export function buildLlmsTxt(D) {
 
   out.push("## The RM26-4 public comments (corpus)", "");
   out.push(`- ${D.comments.total} public comments (of ${D.comments.filings} total eLibrary filings) on the DOE ANOPR (Docket RM26-4-000) were scraped from FERC eLibrary. Each text-extracted comment carries a quote-centric, auditable summary built the PNNL "CommentNEPA" way: verbatim quotes pulled from the filing, binned to the five reform principles / eight ANOPR questions / six regions (plus emergent topics), each bin with the filer's stance. AI-generated and provisional (not yet human-verified).`);
-  out.push("- Per-comment summaries: `sources/comments/summaries-v2/<accession>.json`. Compiled for the site: `docs/js/comments-data.js` (`window.FERC_COMMENTS`). Method + schema: `sources/comments/summarization-spec.md`. Explore on the Comments tab (a stance map + per-comment audited analysis).");
+  out.push("- Per-comment summaries: `sources/comments/summaries-v2/<accession>.json`. Compiled for the site: `docs/js/comments-data.js` (`window.FERC_COMMENTS`). Method + schema: `sources/comments/summarization-spec.md`. Explore under Record, in the ANOPR comments (a stance map + per-comment audited analysis).");
   out.push("");
 
   out.push("## Read the site", "");
-  out.push(`- [${m.title}](${SITE}): Overview, Timeline, Reforms and Dockets.`);
-  out.push(`- [Filings](${SITE}#filings): page-cited arguments and orders. [Commissioners](${SITE}#commissioners): timestamped remarks and June concurrences.`);
-  out.push(`- [Comments](${SITE}#comments): the RM26-4 public record. [Discourse](${SITE}#news): outside commentary.`);
+  // The four sections of docs/index.html. Market addresses come from the dockets, so a seventh order
+  // cannot be added and left out; tests/sections.test.mjs checks each one against the router.
+  const link = (label, hash) => `[${label}](${SITE}${hash})`;
+  out.push(`- ${link("Now", "#overview")}: where each of the six operators stands, its next date and the deadlines ahead.`);
+  out.push(`- ${link("Markets", "#markets")}: one page per operator, with what FERC ordered, what the operator proposed, and its proceedings and documents. ` +
+    D.dockets.map((d) => link(d.rto, "#markets/" + marketSlug(d))).join(" · "));
+  out.push(`- ${link("Compare", "#compare")}: each reform across the six markets, asked and answered. ${link("Megawatts in the filings", "#compare/mw")}`);
+  out.push(`- ${link("Record", "#record")}: everything the site holds, by kind. ` +
+    [["Show cause orders", "#dockets"], ["ANOPR comments", "#comments"], ["Commissioners", "#commissioners"], ["Timeline", "#timeline"],
+      ["Discourse", "#news"], ["Other proceedings", "#record/other"], ["Every document", "reading/"]].map((l) => link(l[0], l[1])).join(" · "));
 
   return out.join("\n") + "\n";
 }

@@ -3,11 +3,80 @@
 Learned-pathways log for the `ferc-uat` skill (`~/.claude/skills/ferc-uat/SKILL.md`). Do not
 delete the "Learned pathways log" section below — it's the skill's memory across runs.
 
-_Last run: 2026-11-11_
+_Last run: 2026-12-13_
 
 ---
 
 ## Learned pathways log
+
+### Run 2026-12-13 (four sections: Now, Markets, Compare, Record)
+
+63 panel checks, 21 docket page checks and 78 goal measurements at 375x812, 768x1024 and 1280x800: zero failures,
+zero console errors, zero failed requests, no horizontal overflow. The same harness run before its paths were
+rewritten failed 77 of 78 goals. Cost is clicks + typed fields + horizontal swipes + scroll in viewport heights;
+phone / tablet / desktop. "Before" is the 2026-11-18 run on the seven-tab layout.
+
+**How a reader moves now.** Every path starts on Now. Four kinds of step replace "tap a tab":
+
+| Step | Selector | Leads to |
+|---|---|---|
+| A section in the masthead | `.topnav a[data-sec="markets"]` (also `compare`, `record`) | Markets opens on the last market read; Compare on the reform table; Record on its index |
+| An operator in the home ledger | `#panel-overview .lg-op[href="#markets/pjm"]` | That market's page: summary (`.mk-head`), then its proceedings |
+| An entry in the Record index | `#panel-record .rec-index a[href="#timeline"]` | A reference panel, or `#record/other`, `#overview/clock`, `reading/` |
+| A button in the bar under Record | `#tab-timeline` and the other `#tab-*` | The same panels. `#tab-overview` and `#tab-filings` are hidden at every width |
+
+| Goal | Before | Now | Path |
+|---|---|---|---|
+| a · where each operator stands | 0 | 0 / 0 / 0 | on load: the ledger |
+| b · next deadline | 0 | 0 / 0 / 0 | on load: the first ledger row |
+| o · what PJM proposed | 0 (spotlight) | 0 / 0 / 0 | on load: the gist in PJM's ledger row |
+| x · how PJM answered on who pays | 2.64 / 2 / 2 | 1.51 / 1.15 / 1.12 | Compare: the reform by market table |
+| f · the EL26-67 order PDF | 2.37 / 1.37 / 1 | 2 / 2 / 2 | ledger PJM, "What it required" |
+| t · what the orders require, by reform | 1 | 2 / 2 / 2 | Record, Show cause orders |
+| j · newest spoken commissioner quote | 1 | 2 / 2 / 2 | Record, Commissioners |
+| z · megawatt figures in the filings | new | 2 / 2 / 2 | Compare, Megawatts |
+| c · the 60-day clock | 2.18 / 1.16 / 1.17 | 3.51 / 2.1 / 2.14 | Record, "The 60-day clock" (opening the folded section on Now costs more scroll) |
+| d · June 18 statements | 1 to 2 | 3 / 3 / 3 | Record, Commissioners, June 18 statements |
+| e · newest timeline event | 0 (Latest in the record) | 3.08 / 3 / 3 | Record, Timeline, So far |
+| g · ANOPR policy map | 2 | 3 / 2.82 / 3 | Record, ANOPR comments, By issue |
+| h · a commenter by name | 4 / 4 / 4 | 4 / 4 / 4 | Record, ANOPR comments, "Find a commenter", type |
+| i · latest Discourse item | 2 | 3.22 / 3 / 3 | Record, Discourse, By date |
+| k · everything Rosner said | 2 | 3 / 3 / 3 | Record, Commissioners, chip |
+| l · contents of the Oct 21 video | 2 to 3 | 4.77 / 3.65 / 3.63 | Record, Commissioners, open Contents |
+| m · Google's protest with its page | 7.84 phone | 3.75 / 3 / 3 | Markets, type "Google LARS" in the document filter |
+| q · what Valley Electric asked for | 2.22 / 1.19 / 1 | 4.18 / 3.17 / 3.02 | Markets, type "Valley Electric" |
+| u · a filer by name | 3.51 / 3.12 / 3 | 5.01 / 3.73 / 3.57 | Markets, type "google" |
+| s · every filing on one theme | 2 | 4 / 3 / 3 | Record, Other proceedings, theme chip |
+| w · a one-document proceeding | 5 / 3.46 / 3.53 | 3.92 / 3.34 / 3.17 | Record, Other proceedings, open it |
+| n · FERC's Oct 9 holding | 7.15 phone | 5.18 / 3.63 / 3.55 | ledger PJM, open the registry proceeding, open the order |
+| r · the directive a filing bears on | 8.27 phone | 5.36 / 3.66 / 3.58 | ledger MISO, open MISO LARS, open the filing |
+| p · PJM's Nov 16 filing with a page | 1.62 / 1 / 1 | 6.63 / 4.33 / 4 | ledger PJM, open the proceeding, open the filing |
+| p2 · ISO-NE's filing with a page | 3.42 / 2 / 1.49 | 6.04 / 4.05 / 3.69 | ledger ISO-NE, open the proceeding, open the filing |
+| y · DOE's proposal on flexible service | 2.27 / 2 / 2 | 5.73 / 5 / 5 | Record, Orders, Five reforms, open the card (through Compare: 8.79 / 6.76 / 6.26) |
+
+- **Cheaper:** the three questions a first visit asks (a, b, o) cost nothing, the cross-market answer (x) is one
+  tap, and the long browse paths on a phone (m, n, r) dropped by 2 to 4.
+- **Dearer:** a filing's page citation (p, p2) went from 1 to 3 taps to 4 to 7. The spotlight and the operator
+  table's "Read the filing" link opened the document directly; the market summary has no such link. The newest
+  dated event (e) lost its place on the home page. DOE's proposal (y) sits deep in Compare, which is 9.2 screens on
+  a phone. All three are in `backlog.md` or noted in `plan-2026-12-13-redesign.md`.
+- **Found and fixed:** docket pages asked the host for `/favicon.ico` and logged a 404; they now carry the app's
+  icon line. Docket pages also had the old masthead; they carry the four section links, checked on all seven.
+  A look at the PJM docket page at 375 px found "L.L.C.. 195 FERC" under the title; the harness did not catch
+  it, so `tests/sections.test.mjs` now fails on a doubled period there.
+- **Harness changes:** paths rebuilt on the four step kinds above (`SEC`, `LEDGER`, `INDEX`, `BAR`). The sweep
+  adds each `#markets/<slug>` from the ledger, `#compare`, `#compare/mw`, `#record` and `#record/other`, and
+  fails when `body[data-section]` or the masthead's current link disagree with the route. A bare `#filings` opens
+  Compare. Docket pages are read from `sitemap.xml`. Goal v (first row of Newest documents) is retired: the list
+  is gone. New goal z. `V()` picks the first visible match, because every market's pane stays in the DOM.
+  "Newest event" uses the local date. A `title` that quotes a data sentence containing "undefined" is excused.
+- **Added 2026-12-14, the spotlight on Compare:** `D.meta.spotlight` is drawn at the top of Compare as a closed
+  disclosure. Goal p (PJM's Nov 16 filing with a page citation) has a second path through it, Compare, open
+  the spotlight, PJM, at 3.7 / 3 / 3 against 4 to 7 through the ledger. Drawn open, the brief failed
+  `tools/nav-budget.mjs --check` on seven routes. The sweep fails when the brief shows outside the Compare pane,
+  when its link count differs from the data, or when a link names a document the filings panel lacks.
+- **Carry over:** keyboard-only pass through the masthead links and the ledger; the docket pages at 768 px with
+  a long docket title; the theme chips' reach from a market page.
 
 ### Run 2026-11-18 (FERC identity, tab order, asked-and-answered crosswalk, Overview jumps)
 
