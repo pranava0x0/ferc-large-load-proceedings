@@ -1,0 +1,99 @@
+{
+  "accession": "20261216-5183",
+  "filer": "ENGIE North America Inc.",
+  "org_type": "generator_ipp",
+  "target": "MISO's large load filing",
+  "overall_summary": "ENGIE supports the effort to interconnect large loads and advances five principles for MISO and FERC. They include lowering a load's capacity obligation when on-site resources reduce grid draw, rewarding peak reduction in billing, allowing net metering, and letting batteries serve on-site load and wholesale markets without double counting.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ENGIE supports the continued efforts of the Commission, MISO, and regional stakeholders to meet the challenges presented by the urgent need to interconnect large loads to the transmission system.",
+      "concern": "Supports the effort to interconnect large loads.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "If on-site generation or storage reliably reduces grid demand during peak periods, the load’s capacity obligation should be reduced accordingly.",
+      "concern": "Capacity obligation should fall with lower grid draw.",
+      "bins": [
+        "pr:colo",
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Allowing large loads and co-located generation to net meter is the most efficient way to interconnect large loads.",
+      "concern": "Allow net metering of co-located generation.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "Serving load is not akin to selling to the market.",
+      "concern": "Batteries should serve on-site load without double counting.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Supports the effort with principles",
+      "stance": "mixed",
+      "description": "Supports the effort to interconnect large loads and urges FERC to consider five principles in reviewing MISO's proposal.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "On-site resources and net metering",
+      "stance": "support",
+      "description": "Asks that on-site generation, storage and netting reduce capacity obligations and upgrade needs.",
+      "quote_ids": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Capacity obligation reflects grid draw",
+      "stance": "support",
+      "description": "Says a load's capacity obligation should be reduced when on-site resources reliably cut peak grid demand.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5183",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5183_001.txt",
+  "lenses": {
+    "pr": [
+      "colo"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

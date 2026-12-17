@@ -1036,3 +1036,8 @@ Root cause is a code bug in all five. Status: Fixed, in the review-fixes commit 
 - **Page weight · together the two branches measure 224 KB gzip against the 220 KB cap,** though each
   stayed under it alone. Cap raised to 228 KB with a dated note in `tests/page-weight.test.mjs`; the work to
   bring it back down is in `backlog.md`.
+
+## 2026-12-17 (scheduled sweep)
+
+- **Retrieval · eLibrary outage on 25 of 70 sheets and 17 of 112 downloads** (environment, not code). All sheets read on retry; one download (20261214-5160, Svolgere Group comments on ER27-531) still times out. Status: Open for that one filing.
+- **Staleness · two deadline events carry suffixed ISO dates (`2026-12-17c`, `2026-12-21b`) that `check-staleness` cannot parse** (code limitation, pre-existing). They are reported as "not checked". Status: Open.

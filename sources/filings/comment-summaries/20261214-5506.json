@@ -1,0 +1,79 @@
+{
+  "accession": "20261214-5506",
+  "filer": "Long Island Power Authority",
+  "org_type": "other",
+  "target": "the New York Transmission Owners' large load filing",
+  "overall_summary": "LIPA says the transmission owners' filing appropriately recognizes its non-jurisdictional status and keeps its Board of Trustees in charge of its own rates and service classifications. It asks FERC to let transmission owners keep the flexibility to operate their systems safely while meeting the show cause goals.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "While LIPA remains non-jurisdictional, it recognizes that the development of rules governing large load interconnections and transmission service cannot occur in a vacuum.",
+      "concern": "Non-jurisdictional but engaged in the rules.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "To that end, the NYTO Filing has appropriately taken care to recognize LIPA’s non- jurisdictional status.",
+      "concern": "The filing recognizes LIPA's status.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "LIPA appreciates the opportunity to comment on the NYTO Filing and urges the Commission to ensure that transmission owners and operators retain the flexibility necessary to safely operate their systems, while also ensuring that the United States is able to meet the goals spelled out in the Show Cause Order.",
+      "concern": "Keep operators' flexibility to run their systems safely.",
+      "bins": [
+        "th:retail",
+        "pr:colo"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Recognize LIPA's non-jurisdictional status",
+      "stance": "support",
+      "description": "Says the filing appropriately recognizes LIPA's status and that its Board sets its own rates and charges.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Operators need operating flexibility",
+      "stance": "mixed",
+      "description": "Urges FERC to let transmission owners retain the flexibility needed to operate their systems safely.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5506",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-529-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5506_001.txt",
+  "lenses": {
+    "pr": [
+      "colo"
+    ],
+    "th": [
+      "retail"
+    ],
+    "rg": []
+  }
+}

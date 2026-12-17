@@ -1,0 +1,97 @@
+{
+  "accession": "20261214-5511",
+  "filer": "Corporate Energy Buyers Association",
+  "org_type": "trade_assoc",
+  "target": "NYISO's large load filing",
+  "overall_summary": "CEBA files a limited protest of NYISO's filing. It says the resource adequacy impact standard and associated resource requirement exceed FERC's jurisdiction and discriminate among customers, and that the $200 per MWh curtailment cap is unjust, while it supports non-firm transmission services in principle.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Two aspects of NYISO’s proposal violate the Federal Power Act (“FPA”).",
+      "concern": "Two aspects violate the Federal Power Act.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "CEBA also strongly supports the creation of non-firm transmission services, which can allow flexible loads to make the most efficient use of the existing transmission system.",
+      "concern": "Supports non-firm transmission service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Second, and no less important, the $200/MWh bid cap that NYISO would use to curtail Non-Firm Withdrawal Service is unjust and unreasonable.",
+      "concern": "The $200 per MWh curtailment cap is unjust.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "CEBA urges the Commission to either reject NYISO’s filing and bring the show cause proceeding out of abeyance or direct NYISO to modify its proposal pursuant to Western Resources.",
+      "concern": "Reject the filing or direct modifications.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 13
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Reject or modify the filing",
+      "stance": "oppose",
+      "description": "Asks FERC to reject the filing and lift the abeyance, or to direct modifications.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Standard exceeds FERC jurisdiction",
+      "stance": "oppose",
+      "description": "Says conditioning firm transmission service on retail customer characteristics and contracts intrudes on state jurisdiction and discriminates among customers.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Support non-firm service, oppose price cap",
+      "stance": "mixed",
+      "description": "Supports non-firm service but says curtailing on a $200 per MWh price curtails customers even when transmission capacity is available.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5511",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5511_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "retail"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

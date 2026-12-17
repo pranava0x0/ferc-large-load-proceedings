@@ -1,0 +1,96 @@
+{
+  "accession": "20261214-5514",
+  "filer": "Voltus, Inc.",
+  "org_type": "demand_flex",
+  "target": "NYISO's large load filing",
+  "overall_summary": "Voltus supports NYISO's use of demand-side resources as partner resources but says the filing limits them. It asks FERC to accept the filing only with modifications that count partner resources in transmission security evaluations, include them in the alternatives studied, and fix the newness and composition rules for aggregations.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Voltus supports the filing’s use of demand-side resources.",
+      "concern": "Supports demand-side partner resources.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The Commission should accept the NYISO Filing only subject to the following modifications, which NYISO can agree to, and otherwise reject the provisions NYISO has not shown to be just and reasonable",
+      "concern": "Accept only with modifications.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The Commission should require NYISO to state in its Tariff that a Partner Resource, including an Aggregation, counts in the transmission security evaluation when it is located and controlled to relieve the identified violation",
+      "concern": "Count partner resources in transmission security studies.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 15
+    },
+    {
+      "id": 4,
+      "text": "The Commission should require NYISO to add contracted, verified demand-side flexibility, including Partner Resources, to that list.",
+      "concern": "Add demand-side flexibility to the alternatives list.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 16
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Accept only with modifications",
+      "stance": "mixed",
+      "description": "Asks FERC to accept the filing subject to changes NYISO can agree to and reject provisions not shown to be just and reasonable.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Partner resources need workable rules",
+      "stance": "mixed",
+      "description": "Supports demand-side partner resources but says newness and 15-year composition rules would make aggregated demand response hard to use.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study demand-side alternatives",
+      "stance": "mixed",
+      "description": "Asks that partner resources count in transmission security evaluations and be listed among alternatives transmission owners must study.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5514",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5514_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

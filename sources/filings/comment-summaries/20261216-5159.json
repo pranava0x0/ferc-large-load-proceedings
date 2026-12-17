@@ -1,0 +1,77 @@
+{
+  "accession": "20261216-5159",
+  "filer": "Northern California Power Agency",
+  "org_type": "other",
+  "target": "CAISO's large load tariff amendment",
+  "overall_summary": "NCPA supports many aspects of CAISO's proposal and files a limited protest on two issues. It asks FERC to direct CAISO to stop penalizing scheduling coordinators for operating information they cannot reasonably obtain, and to report large load additions and related upgrade costs monthly or as often as feasible.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NCPA supports many aspects of the CAISO’s proposal, which is tailored, as it should be, to California’s unique transmission access framework.",
+      "concern": "Supports many aspects of CAISO's proposal.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The Commission should direct the CAISO to revise this tariff section to eliminate any unavoidable tariff compliance and penalty exposure, and to require large load customers to timely provide the needed information.",
+      "concern": "Remove scheduling coordinators' unavoidable penalty exposure.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "The Commission should direct the CAISO to report large load data on a monthly basis, or as frequently as is feasible.",
+      "concern": "Report large load data monthly.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Support with two limited protests",
+      "stance": "mixed",
+      "description": "Supports many aspects of CAISO's proposal and protests two narrow issues.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Reporting duties and frequency",
+      "stance": "mixed",
+      "description": "Asks that large loads, not scheduling coordinators, supply operational data, and that CAISO report large load additions and upgrade costs monthly or more often.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5159",
+  "proceeding": "sc-caiso",
+  "docket": "EL26-71-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5159_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

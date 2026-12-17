@@ -1,0 +1,102 @@
+{
+  "accession": "20261214-5487",
+  "filer": "New York State Public Service Commission",
+  "org_type": "state_commission",
+  "target": "NYISO's large load filing",
+  "overall_summary": "The New York Public Service Commission intervenes and files a limited protest. It supports parts of NYISO's filing that follow cooperative federalism but says other parts intrude on its authority over resource adequacy and retail service, and asks FERC to reject those parts as it did with PJM's rejected interim service.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "As discussed below, the NYSPSC supports certain aspects of the NYISO’s proposed amendments to the OATT that adhere to the well-established principle of cooperative federalism and allocation of jurisdictional responsibilities under the FPA.",
+      "concern": "Supports parts that respect cooperative federalism.",
+      "bins": [
+        "rg:nyiso",
+        "th:retail"
+      ],
+      "page": null
+    },
+    {
+      "id": 2,
+      "text": "However, any such revisions must maintain the appropriate State jurisdiction over resource adequacy and end-use/retail sales.",
+      "concern": "Revisions must keep state jurisdiction over adequacy and retail sales.",
+      "bins": [
+        "th:retail",
+        "th:adequacy"
+      ],
+      "page": null
+    },
+    {
+      "id": 3,
+      "text": "The NYSPSC therefore requests that the Commission reject such matters that should be reserved to the State, similar to how the Commission addressed such provisions proposed by PJM Interconnection LLC",
+      "concern": "Reject the matters reserved to the State, as with PJM.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": null
+    },
+    {
+      "id": 4,
+      "text": "Accordingly, the Commission should reject the limited aspects of the NYISO’s filing that should be reserved to the State and provide an opportunity for the NYSPSC to work with the NYISO and stakeholders to develop procedures that allow for the appropriate balance of NYSPSC jurisdiction over matters integrally reserved to the States.",
+      "concern": "Reject the limited aspects reserved to the State.",
+      "bins": [
+        "rg:nyiso",
+        "th:retail"
+      ],
+      "page": null
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Reject only the aspects reserved to the State",
+      "stance": "mixed",
+      "description": "Supports aspects of the filing that follow cooperative federalism and asks FERC to reject the limited aspects that belong to the State.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "State jurisdiction over retail service",
+      "stance": "oppose",
+      "description": "Says resource adequacy measures and firm or non-firm service terms for end-use customers fall within the State's authority, as FERC found for PJM.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "State responsibility for resource adequacy",
+      "stance": "oppose",
+      "description": "Affirms that the State is the primary entity responsible for ensuring generation adequacy in New York.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5487-2",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5487_002.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "adequacy",
+      "retail"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}
