@@ -1,0 +1,915 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA
+BEFORE THE
+FEDERAL ENERGY REGULATORY COMMISSION
+)
+Midcontinent Independent System Operator,
+Inc.
+)
+)
+)
+Docket Nos. ER27-526-000
+Docket Nos. ER27-527-000
+Docket Nos. EL26-70-000
+)
+LIMITED PROTEST OF VERRUS LLC
+Pursuant to Rule 211 of the Federal Energy Regulatory Commission’s (Commission)
+Rules of Practice and Procedure,1 Verrus LLC (Verrus) respectfully submits this limited protest
+of Midcontinent Independent System Operator, Inc.’s (MISO) proposed filings in Docket Nos.
+ER27-526-000 (Omnibus Filing) and ER27-527-000 (Grid Responsive Integration Transmission
+Service (GRITS) Filing) revising MISO’s Open Access Transmission, Energy and Operating
+Reserve Markets Tariff (Tariff) to establish temporary and permanent non-firm service and study
+processes, among other revisions.
+Verrus supports MISO’s proposal to establish non-firm transmission services for Large
+Loads: Interim NITS, which provides non-firm service while the upgrades are built, and GRITS,
+which provides permanent service with firm and non-firm components. Verrus largely supports
+MISO’s proposed approach, especially MISO’s representation that it will account for the
+curtailment capability of flexible Large Loads.
+MISO’s proposed Tariff revisions, however, do not consistently reflect this commitment.
+MISO has not provided adequate detail in its Tariff proposal to ensure that the curtailment
+capability of flexible Large Loads is appropriately modeled. In addition, several discrete
+elements of MISO’s proposed Tariff revisions are unjust and unreasonable, inconsistent with the
+1 18 C.F.R. § 385.211.
+1
+--- PAGE 2 ---
+requirements of the Show Cause Order,2 and otherwise would discourage non-firm service
+enrollment, and therefore forgo the system benefits that flexible load can create.
+MISO submits that compliance directives in these Federal Power Act (FPA) section 205
+dockets “would be the most efficient and appropriate vehicle for further action” if the
+Commission determines that MISO has not completely addressed the issues identified in the
+Show Cause Order.3 The Commission should therefore condition acceptance of MISO’s filings
+on further compliance to address these deficiencies. To the extent that the Commission
+determines that it may not direct further compliance in these FPA section 205 dockets, it should
+address these deficiencies through the show cause proceeding in Docket No. EL26-70 (which
+remains open, and in which these comments are also submitted), consistent with its caution in
+granting MISO’s show cause proceeding abeyance motion.4
+Specifically, the Commission should further direct MISO to revise its Tariff to:
+1. Require non-firm service request studies (including the Transmission Owner’s study and
+local planning criteria) to reflect the customer’s curtailment obligations and
+commitments;
+2. Replace the $100/MWh GRITS Offer Cap with curtailment based on actual constraints;
+3. Specifically allow GRITS to be requested and studied beginning with the first Large
+Load Project Review cycle;
+4. Allow a customer to increase the non-firm share of its request after receiving its Large
+Load Project Review results, in order to avoid the need for network upgrades;
+5. Extend the maximum Non-Firm GRITS reservation term to a duration that provides
+permanent service that customers can contract around, and clarify that constraints
+4 Midcontinent Indep. Sys. Operator, Inc., 196 FERC ¶ 61,133, at P 9 (2026) (Abeyance Order).
+3 Omnibus Filing, Tab F at 1.
+2 Midcontinent Indep. Sys. Operator, Inc., 195 FERC ¶ 61,212 (2026) (Show Cause Order).
+2
+--- PAGE 3 ---
+identified in subsequent periodic studies will be addressed by curtailment obligations
+rather than potential post-energization network upgrade cost assignment;
+6. Provide for termination of non-firm service only upon unauthorized withdrawals for
+which the customer is at fault; and
+7. Ensure that MISO’s GRITS rates do not charge for reserved service in hours when the
+customer is interrupted.
+I.
+VERRUS’S INTEREST IN THE PROCEEDINGS
+Verrus is a developer, owner, and operator of a first-of-its-kind fleet of purpose-built,
+load-flexible hyperscale data centers. Verrus designs facilities from the ground up to function not
+only as digital infrastructure but also as grid assets—a new class of large customer capable of
+dynamically adjusting electricity consumption to support reliability, efficiency, and affordability.
+Verrus’s facilities can provide these system benefits without disrupting the critical computing
+workloads that increasingly underpin the modern economy. Each Verrus campus integrates on-
+site utility-scale battery energy storage, advanced load-management controls, and grid-aware
+automation that collectively enable real-time coordination with utilities and regional
+transmission operators. Verrus filed motions to intervene in Docket Nos. ER27-526-000 and
+ER27-527-000 on December 4, 2026, and in Docket No. EL26-70-000 on July 8, 2026.
+II.
+BACKGROUND
+On June 18, 2026, the Commission issued an Order to Show Cause under FPA section
+206 in Docket No. EL26-70-000, preliminarily finding MISO’s Tariff to be unjust, unreasonable,
+or unduly discriminatory or preferential. The Commission directed MISO and the MISO
+Transmission Owners to either (1) show cause why the Tariff remains just and reasonable
+without provisions addressing, among other things, transmission services for flexible large loads
+that are willing and able to limit their use of the transmission system under certain conditions, or
+3
+--- PAGE 4 ---
+(2) explain what Tariff changes would remedy the Commission’s concerns. 5 On August 3, 2026,
+MISO and the MISO Transmission Owners moved to hold the show cause proceeding in
+abeyance to allow MISO to submit a series of FPA section 205 filings addressing the
+Commission’s Show Cause Order concerns.6 On August 14, 2026, the Commission granted that
+motion and held the proceeding in abeyance for 90 days, providing that, if MISO made an FPA
+section 205 filing addressing the Show Cause Order’s preliminary findings by November 16,
+2026, the proceeding would continue to be held in abeyance “pending further Commission
+directive in this proceeding.”7 The Commission emphasized, however, that “should [MISO and
+the MISO Transmission Owners’] FPA section 205 filings not address all of the Commission’s
+preliminary findings in the Show Cause Order, the Commission will address those issues through
+the show cause proceeding.”8
+On November 16, 2026, MISO and the MISO Transmission Owners submitted the
+Omnibus Filing and GRITS Filing, proposing, among other things, respectively (1) MISO’s
+Large Load Project Review process, cost recovery agreements, Firm Service Step Up, and
+Interim NITS, with a requested effective date of February 14, 2027, 9 and (2) a “permanent firm
+and non-firm contract demand-based” transmission service option for Large Loads “willing and
+able to limit their withdrawals under specified price and reliability conditions,” with a requested
+effective date of March 16, 2027.10 MISO states that its large load filings, taken together, address
+all of the concerns identified in the Show Cause Order, and that it does not intend to file a
+separate answer to the Show Cause Order in the show cause proceeding. 11
+11 Omnibus Filing, Tab F at 1.
+10 GRITS Transmittal at 1.
+9 Omnibus Transmittal.
+8 Id. P 9.
+7 Abeyance Order, 196 FERC ¶ 61,133 at PP 2, 10.
+6 MISO and the MISO Transmission Owners, Motion to Hold Proceeding in Abeyance, Docket No. EL26-70-000
+(filed Aug. 3, 2026) (Abeyance Motion); see also Abeyance Order, 196 FERC ¶ 61,133 at PP 2, 4–5.
+5 Show Cause Order, 195 FERC ¶ 61,212 at P 3; see also Abeyance Order, 196 FERC ¶ 61,133 at P 1.
+4
+--- PAGE 5 ---
+III.
+LIMITED PROTEST
+A.
+MISO’s Tariff Must Require Non-Firm Service Request Studies to Reflect
+Flexibility Obligations.
+1.
+MISO’s Filings Describe Treatment of Non-Firm Service
+Commitments in Studies that Would Comply with the Show Cause Order.
+In the Show Cause Order, the Commission preliminarily found MISO’s Tariff unjust and
+unreasonable because it “lacks appropriate provisions recognizing within the transmission
+service request study process the unique operational characteristics of large loads that are willing
+and able to limit their energy withdrawals under certain conditions, which may thereby lessen or
+potentially avoid the need for certain Network Upgrades.”12 The Commission also found that
+“load flexibility can avoid inefficient and costly transmission system build-out.”13
+MISO’s description of its filings suggests that MISO intends to address these concerns. In
+the Omnibus Transmittal, MISO explains that it will “evaluate[] the service requested,” 14 and
+distinguish “the firm and non-firm components so that the same service election is reflected
+consistently in planning, operations, and settlements,”15 and that its proposal will “tailor[] studies
+to the type of transmission service requested.”16 Further, MISO’s witness suggests that taking
+non-firm service can allow customers to avoid upgrades, explaining that taking a firm quantity
+below full demand “reduces the amount of firm capability, and the associated Upgrades, that
+must be built to serve that Large Load”;17 that a customer taking Non-Firm GRITS limits its
+17 GRITS Filing, Tab C (Testimony of Zhaoxia Xie) at 21 (Xie GRITS Test.).
+16 Omnibus Transmittal at 62.
+15 Id. at 46; see also GRITS Transmittal at 9 (“The firm component of GRITS Load is included in ongoing MISO
+Transmission Expansion Plan (‘MTEP’) planning, while the total GRITS Load remains subject to applicable
+Interconnection Reliability Requirements (‘IRR’) and stability review.”); id. at 9-10 (in the Large Load Project
+Review, “requests for Firm GRITS will be subject to the analysis for ongoing firm service, which reflects the Firm
+GRITS quantity, while total GRITS Load remains subject to reliability and stability assessment.”).
+14 Omnibus Transmittal at 42; see also id. at 40 (noting that the Large Load Project Review “identifies what the
+customer must submit and how the requested service is studied” (emphasis added)).
+13 Id. P 104.
+12 Show Cause Order, 195 FERC ¶ 61,212 at P 60.
+5
+--- PAGE 6 ---
+withdrawals “in exchange for committing to fewer Upgrades”;18 and that taking Interim NITS
+allows customers to “begin operating within an approved, curtailable operating limit while
+upgrades proceed on their ordinary planning and construction timeline.” 19
+Verrus supports MISO’s stated approach. Load flexibility’s value depends in significant
+part upon recognition of its ability to eliminate or reduce the need for network upgrades. MISO’s
+study process therefore must enable non-firm service requests to reduce the amount of network
+upgrades identified in transmission service request studies.
+2.
+The Proposed Tariff Does Not Describe How Non-Firm Service Will
+Be Assessed Differently from Firm Service in Transmission Service Request
+Studies.
+Despite the statements in its transmittals and testimony, MISO’s Tariff does not expressly
+affirm that studies will account for non-firm service curtailment obligations and thereby ensure
+that the non-firm services reduce the need for network upgrades. To comply with the Show
+Cause Order, the filed rate must state this crucial point explicitly.
+While the proposed Tariff confirms that, for MISO Transmission Expansion Plan (MTEP)
+purposes, MISO shall have “no obligation under this Tariff to plan the Transmission System in
+order to have sufficient capacity for Non-Firm GRITS,”20 the MTEP provisions do not directly
+govern how the Large Load Project Review identifies and assigns upgrades for a specific
+request. The Large Load Project Review study provisions, unlike the MTEP, provide only that
+the Large Load Project Review study “shall consist of an analysis of the impacts of the Large
+Load on the Transmission System”21 and that the resulting report will identify “any thermal
+overload or voltage limit violations resulting from the interconnection.” 22 Nothing in the Tariff
+22 Id., Att. FF-10 § 4.0.
+21 Omnibus Proposed Tariff, Att. FF § I.D.1.c.iii.e.
+20 GRITS Proposed Tariff § 37B.19(a).
+19 Omnibus Filing, Tab D (Testimony of Zhaoxia Xie) at 22 (Xie Omnibus Test.).
+18 Id. at 13.
+6
+--- PAGE 7 ---
+ties the identification of upgrades to the type or amount of firm and non-firm service requested,
+or requires the study to distinguish between the impacts of firm and non-firm load.23 And the
+Large Load Project Review study agreement, which must be completed by any Large Load
+Transmission Customer “seeking Transmission Service to serve a Large Load,” 24 does not even
+list GRITS among the services to be studied.25 If customers are unable to designate the non-firm
+nature of their service in study requests, it is unclear how that non-firm service would be
+accurately reflected in the study process.
+MISO’s proposed Tariff provisions in some places appear to contemplate that Non-Firm
+GRITS service will receive different study treatment, but never require this different treatment
+expressly. The proposed Tariff encouragingly includes new provisions within the “Non-Firm
+GRITS” section titled “Non-Firm Study Procedures” and “Non-Firm GRITS study,”
+respectively.26 The GRITS study section refers to upgrades “identified as necessary to support
+Firm GRITS Load and if identified Non-Firm GRITS Load,” and MISO’s witness testifies that
+Large Load Project Review will identify upgrades needed for the firm load “and if necessary
+Non-Firm GRITS Load,” all of which must be complete before the load operates. 27 But again,
+these provisions neither affirmatively require that curtailment capability be reflected in the study
+procedures, nor specify when an upgrade is “necessary” for curtailable load.
+This omission also runs through the Transmission Owner’s study provisions, which then
+flow into the Large Load Project Review. The Transmission Owner’s own study precedes
+MISO’s Large Load Project Review, which applies the Transmission Owner’s local planning
+27 Id.; Xie GRITS Test. at 6.
+26 GRITS Proposed Tariff § 37B.11.
+25 Id., Att. FF-10 § 2.0 (listing NITS, Interim NITS, Firm Service Step Up, and an optional EMT study, but not
+GRITS); GRITS Transmittal at 12-15 (table of Tariff revisions) (showing that the GRITS Filing proposes no change
+to Attachment FF).
+24 Id., Att. FF § I.D.1.c.ii.a.
+23 Id., Att. FF § I.D.1.c.iii.e; id., Att. FF-10 § 4.0.
+7
+--- PAGE 8 ---
+criteria.28 The Tariff does not require the Transmission Owner’s study or its local planning
+criteria to reflect a customer’s non-firm election, either.29 Because local planning criteria flow
+into the Large Load Project Review, the Tariff must require Transmission Owner studies to
+reflect the impacts of non-firm service elections alongside the Large Load Project Review to
+realize the full purpose of the Show Cause Order.
+The Interim NITS provisions suffer from the same omission. Because an Interim NITS
+customer will ultimately transition to full NITS, Large Load Project Review appropriately
+studies the full load as firm and identifies the upgrades needed to serve it. 30 But until that
+transition takes place, MISO must determine the level of non-firm service the customer is
+permitted to take while upgrades are being built. That determination is made as part of the Firm
+Service Step Up study and “an initial screening study as provided for in the Business Practices
+for Transmission Planning to determine eligibility for Interim NITS.” 31 The resulting report
+identifies “the amount of any non-firm Interim NITS for which the Large Load Transmission
+Customer is eligible.”32 But the Tariff does not explicitly require the eligibility screening study to
+account for the customer’s obligation and ability to curtail. In leaving the more precise study
+procedures to a Business Practices Manual, MISO’s Tariff fails to clarify, even at a high level,
+that the study must account for curtailment capabilities.33
+Proposed section 31.7 adds further uncertainty. That section would allow MISO to defer
+provision of Interim NITS “if, in its sole determination,” MISO determines that “providing that
+service would impair or degrade the reliability of any existing Firm Transmission Service
+irrespective of compliance with the Curtailment or Interruption obligations applicable under
+33 Omnibus Proposed Tariff § 31.7; id., Att. FF § I.D.3.
+32 Id., Att. FF-10 § 7.0.
+31 Omnibus Proposed Tariff, Att. FF § I.D.3.
+30 Omnibus Transmittal at 38; Omnibus Filing, Tab F at 2 (response to Question 2).
+29 Id.
+28 Omnibus Proposed Tariff, Att. FF § I.D.1.c.iii.e.
+8
+--- PAGE 9 ---
+Exhibit F of Attachment G.”34 Verrus reads this language to permit MISO to defer the provision
+of Interim NITS only where firm service would be impaired even if the customer complies with
+its curtailment obligations, which means the determination must take those obligations into
+account. That would be the right standard. But the provision leaves the matter to MISO’s “sole
+determination,” and the Tariff does not require the determination to be made based on the
+eligibility screening study in Att. FF section I.D.3 of MISO’s Omnibus Tariff proposal, nor does
+it provide any other details on how that discretion would be exercised. MISO’s Tariff should
+state expressly that MISO will defer provision of Interim NITS only where it finds, based on the
+screening study, that firm service to others would be impaired even if the new customer complies
+with its curtailment obligations.
+3.
+The Study Treatment Must Be Included in the Tariff to Remedy the
+Deficiencies that the Commission Identified in the Show Cause Order.
+The Commission preliminarily found in the Show Cause Order that MISO’s Tariff
+appeared to be unjust and unreasonable for lacking “provisions” recognizing load flexibility
+“within the transmission service request study process.”35 As such, proposals to address the
+Commission’s concern must enshrine a process to ensure that a load’s curtailment capability is
+appropriately reflected in transmission service studies in the Tariff.
+Under the rule of reason, practices that significantly affect rates, terms, and conditions of
+service must be included in tariffs rather than business practice manuals or transmittal letters. 36
+Whether a customer’s curtailment capability is reflected in its study determines which upgrades
+36 See Midcontinent Indep. Sys. Operator, Inc., 169 FERC ¶ 61,221, at P 67 (2019).
+35 Show Cause Order, 195 FERC ¶ 61,212 at P 60.
+34 Id. § 31.7.
+9
+--- PAGE 10 ---
+it must pay for37 and when it may take service. That significantly affects rates, terms, and
+conditions.
+MISO can appropriately leave detailed study procedures to its Business Practices
+Manuals. But consistent with the Commission’s Show Cause Order direction, the Tariff itself
+must specify that a load’s curtailment obligations will be reflected in the study. Customers are
+making siting, procurement, and financing decisions now on the basis of how they will be
+studied. Tariff provisions give them, and their lenders, a firmer basis on which to rely.
+4.
+The Commission Should Reject MISO’s Study Provisions and,
+Through the Show Cause Proceeding, Direct MISO to Reflect Non-Firm
+Service Curtailment Obligations in those Sections (see Appendix 1).
+The Commission should condition acceptance of MISO’s filings on further revisions to
+address these concerns and comply with the requirements of the Show Cause Order, or else
+direct further revisions in the Docket No. EL26-70 show cause proceeding. 38 Verrus proposes in
+Appendix 1 model Tariff revisions to reflect curtailment obligations in study processes. The
+Commission should direct MISO to adopt those or comparable revisions providing that:
+●
+For a GRITS request:
+o
+Large Load Project Review will identify upgrades on the basis of the Firm GRITS
+quantity; the full GRITS Load Limit will be evaluated only for stability and for
+compliance with the Interconnection Reliability Requirements; and the study
+report must explain why any upgrade identified is necessary in light of
+curtailment commitments for the portion of the load taking Non-Firm GRITS, and
+38 Omnibus Filing, Tab F at 1 (compliance directives in its section 205 dockets “would be the most efficient and
+appropriate vehicle for further action”).
+37 See Bipartisan American Affordability and Jobs Act of 2026, Pub. L. No. 119-155, § 2107 (directing the
+Commission to require public utilities to charge computational loads a reasonable assessment of the incremental
+cost of transmission service alongside the embedded cost).
+10
+--- PAGE 11 ---
+how much non-firm service could be provided without the upgrade. (Appendix 1
+§ A.)
+o
+The Transmission Owner’s study and local planning criteria will apply the same
+distinction between Firm and Non-Firm GRITS, and likewise recognize the
+curtailment obligations of a load taking Interim NITS in determining whether, and
+to what extent, upgrades must be built before non-firm service may commence,
+pending any additional upgrades needed for the customer to transition to full
+NITS. (Appendix 1 §§ B and C.)
+o
+The Large Load Project Review System Impact Study Agreement will expressly
+list GRITS as a service that may be requested and studied. (Appendix 1 § D.)
+●
+For Interim NITS:
+o
+Upgrades will continue to be identified in Large Load Project Review on the basis
+of full firm service, but the study that determines eligibility for interim service
+will reflect the load’s curtailment obligations and capability. The customer may
+take service pending construction of upgrades needed to transition to NITS to the
+extent that the existing system can accommodate it. As with GRITS,
+commencement of Interim NITS will not be conditioned on completion of an
+upgrade unless the upgrade is required for stability or for compliance with the
+Interconnection Reliability Requirements. (Appendix 1 § C.)
+B.
+MISO’s Proposed $100/MWh Non-Firm GRITS Curtailment Trigger Is Not
+Based on System Constraints.
+MISO proposes to interrupt Non-Firm GRITS whenever the Locational Marginal Price
+(LMP) at the load’s Commercial Pricing Node exceeds a fixed $100/MWh “GRITS Offer Cap”
+in the day-ahead or real-time market, enforced through a mandatory price-sensitive demand
+11
+--- PAGE 12 ---
+bid.39 While MISO states that Non-Firm GRITS will be curtailed in Transmission Emergencies
+and whenever a Capacity Advisory is declared,40 the Capacity Advisory condition does not
+appear in the Tariff, which instead provides for curtailment when an Emergency or other
+unforeseen condition threatens reliability and for interruption for economic reasons, including
+“economic curtailment provided for by the GRITS Offer Cap.”41 The $100/MWh curtailment
+trigger neither makes transmission service available during normal operations nor limits
+curtailment to times of real reliability constraint, and is therefore not just and reasonable.
+In the Show Cause Order, the Commission preliminarily found MISO’s Tariff to be unjust
+and unreasonable and required it to “explain whether the Tariff remains just and reasonable
+without the transmission services described by the Commission in the PJM [December 2025]
+Co-Location Order.”42 The PJM December 2025 Co-Location Order required Non-Firm Contract
+Demand transmission service to “be available during normal operations and curtailed during
+emergency operations.”43 The Commission ultimately accepted PJM’s proposed Non-Firm
+Contract Demand curtailment triggers as “just and reasonable because it is consistent with how
+Non-Firm [point-to-point service] is curtailed” in “curtail[ing] Interim NITS and [Non-Firm
+Contract Demand] transmission service prior to deployment of its Pre-Emergency Load
+Response Program, or in response to a transfer capability shortage as a result of system
+reliability conditions.”44 MISO’s non-firm transmission service options therefore should also be
+“available during normal operations” and subject to “curtail[ment] during emergency operations”
+44 PJM Interconnection, L.L.C., 195 FERC ¶ 61,209, at P 551 (2026) (PJM June 2026 Co-Location Order).
+43 PJM Interconnection, L.L.C., 193 FERC ¶ 61,217, at P 215 (2025) (PJM December 2025 Co-Location Order).
+42 Show Cause Order, 195 FERC ¶ 61,212 at P 102.
+41 GRITS Proposed Tariff §§ 37B.17, 37B.21.
+40 GRITS Transmittal at 7; Xie GRITS Test. at 4, 16.
+39 GRITS Proposed Tariff § 37B.22 (“The GRITS Offer Cap shall be $100 /MWh.”); GRITS Transmittal at 6-7.
+12
+--- PAGE 13 ---
+only.45 This curtailment should be “consistent with how Non-Firm [point-to-point service] is
+curtailed.”46
+MISO’s proposed $100/MWh curtailment trigger, to the contrary, would require Non-
+Firm GRITS customer curtailment outside of emergency operations. It allows curtailment even
+absent any identified shortage of reserves or capacity. This overbroad curtailment trigger
+deprives customers of service during normal conditions, and is inconsistent with curtailment
+requirements faced by Non-Firm point-to-point customers.
+As an initial matter, MISO fails to carry its burden to establish that its proposed
+curtailment trigger is just and reasonable.47 MISO’s only justification for the cap concerns
+operating reserves and resource adequacy, not transmission. MISO states that the cap is set at
+“the first non-zero step of the Market-Wide Short-Term Reserve Demand Curve” so that the load
+“is offline before a shortfall of operating reserves occurs,”48 which MISO asserts would permit
+operation in more than 95% of hours.49 MISO does not describe analysis of alternative trigger
+levels, and settled on the $100/MWh figure only after the last stakeholder round of
+consultation.50 This does not constitute a demonstration that MISO’s proposed curtailment trigger
+is just and reasonable.
+Nor could MISO make that showing. The $100/MWh step does not indicate a capacity
+shortfall or a significant reliability threat. MISO established the $100/MWh step in Docket No.
+ER20-42 as a placeholder, single-step curve adopted “[f]or simplicity.” This conspicuously round
+number was not the product of analysis indicating when reliability might be threatened; rather, as
+50 GRITS Transmittal at 16 (reporting that MISO was still evaluating whether to use a price- based trigger and, if so,
+where to set it at the October 29, 2026 Large Load Working Group meeting).
+49 Xie GRITS Test. at 10; GRITS Transmittal at 6.
+48 GRITS Transmittal at 7; Xie GRITS Test. at 9-10, 16–17.
+47 See 16 U.S.C. § 824d(e) (placing on the public utility the burden of establishing that proposed rates are just and
+reasonable).
+46 PJM June 2026 Co-Location Order, 195 FERC ¶ 61,209 at P 551.
+45 PJM December 2025 Co-Location Order, 193 FERC ¶ 61,217 at P 215.
+13
+--- PAGE 14 ---
+MISO explained, it was set low enough to allow available capacity to be used for energy when
+needed.51 In Docket No. ER22-2891, MISO itself placed the onset of emergency conditions at the
+point where reserves fall below 3,000 MW, where MISO’s demand curve provides for prices to
+rise to $393/MWh based on the cost of violating reliability requirements ($3500/MWh) and the
+probability of such violation.52 Even accepting MISO’s premise that Non-Firm GRITS should be
+curtailed at the onset of an operating reserve shortfall, MISO’s own record places that onset
+where reserves fall below 3,000 MW, not at the first non-zero step of the demand curve.
+The $100/MWh trigger does not approximate reserve scarcity. Nodal LMPs can exceed
+$100/MWh because of fuel prices or congestion, while reserves remain plentiful. The trigger
+would therefore curtail Non-Firm GRITS for economic reasons, which MISO expressly rules out
+for Interim NITS.53 Any trigger keyed to the load’s nodal LMP would share this flaw at any price
+level; if MISO retains a resource adequacy backstop beyond Capacity Advisory curtailment, that
+backstop should be tied to reserve conditions themselves rather than to the price at the load’s
+node.
+Moreover, MISO’s proposal is unjust and unreasonable because it would curtail
+transmission service based on an economic threshold that in no way relates to transmission
+system conditions. The Show Cause Order sought to establish non-firm service because “load
+flexibility can avoid inefficient and costly transmission system build-out.”54 “Curtailment” under
+54 Show Cause Order, 195 FERC ¶ 61,212 at P 104.
+53 Xie Omnibus Test. at 11, 24 (Interim NITS “will not be curtailed solely to mitigate economic congestion”);
+Omnibus Transmittal at 38.
+52 MISO, Transmittal Letter, Docket No. ER22-2891-000, at 5 (“demand curves essentially are the product of the
+cost of violating reliability requirements and the probability of such violation”), 12 (value of lost load was, at the
+time, $3500/MWh), 20-22, 25 (filed Sept. 20, 2022) (explaining that the 3,000 MW threshold “is based on the
+margin threshold for triggering a Maximum Generation Emergency Alert” and that the price begins to escalate at
+“the initial occurrence of emergency conditions reflected by the 3000 MW threshold”); MISO, FERC Electric
+Tariff, SCHEDULE 28, Demand Curves for Operating Reserve, Regulating and Spinning (46.0.0), § VIII.v.
+51 MISO, Transmittal Letter, Docket No. ER20-42-000, at 23 (filed Oct. 4, 2019) (proposing, “[f]or simplicity,” a
+single-step $100/MWh Market-Wide Short-Term Reserve Demand Curve and explaining that the Demand Curve
+“should be low enough to allow the available Capacity to be used for Energy when needed”).
+14
+--- PAGE 15 ---
+the Tariff is defined as a reduction in service “in response to a transfer capability shortage as a
+result of system reliability conditions,”55 and MISO’s witness describes Interim NITS curtailment
+as tied to “the reliability-based limitations inherent in its interim, non-firm status.”56 And yet
+MISO’s $100/MWh curtailment trigger is in no way designed to tailor curtailment to
+transmission capacity shortages.
+Commission precedent also supports a transmission constraint-based curtailment trigger.
+As an initial matter, MISO’s Commission-accepted curtailment rules for point-to-point service
+limit curtailment to: (1) reliability reasons when an Emergency or other unforeseen condition
+threatens to impair or degrade the reliability of the Transmission System; (2) when it’s needed to
+accommodate higher-priority transmission service requests; or (3) if deliveries for transmission
+are discontinued or reduced at the Point(s) of Receipt.57 The Commission accepted PJM’s Non-
+Firm Contract Demand curtailment triggers because they were “consistent with how Non-Firm
+[point-to-point service] is curtailed.”58 The same cannot be said about MISO’s proposed $100/
+MWh Non-Firm GRITS trigger.
+Similarly, in Order No. 890, the Commission required transmission providers offering
+conditional firm service to identify the specific system conditions under which conditional
+curtailment may apply, explaining that “[s]pecified system conditions give certainty to the
+customer that it will only be conditionally curtailed when forecasted reliability problems actually
+occur.”59 The Commission also found that conditional firm service should be “curtailable only to
+59 Preventing Undue Discrimination & Preference in Transmission Serv., Order No. 890, 118 FERC ¶ 61,119, at P
+1065, order on reh’g, Order No. 890-A, 121 FERC ¶ 61,297 (2007), order on reh’g, Order No. 890-B, 123 FERC ¶
+61,299 (2008), order on reh’g, Order No. 890-C, 126 FERC ¶ 61,228, order on clarification, Order No. 890-D, 129
+FERC ¶ 61,126 (2009).
+58 PJM June 2026 Co-Location Order, 195 FERC ¶ 61,209 at P 551.
+57 MISO, FERC Electric Tariff, Module B, 14.7, Curtailment or Interruption of Service (31.0.0).
+56 Xie Omnibus Test. at 24.
+55 MISO, FERC Electric Tariff, Module A, 1.C, Definitions - C (82.0.0) (definition of Curtailment); see also Xie
+GRITS Test. at 4 n.3 (quoting Module A definition).
+15
+--- PAGE 16 ---
+maintain reliable operation of the transmission system,” and that secondary service “cannot be
+interrupted for economic reasons.”60 The Commission rejected use of system load levels alone as
+a basis for conditional curtailment because they “would not be specific to the part of the system
+over which service is requested.”61
+Extending Non-Firm GRITS customers comparable treatment would require curtailment
+based on actual constraints and the load’s own price-responsive bid rather than the arbitrary
+$100/MWh threshold. Therefore, MISO should remove its price-based threshold and curtail
+Non-Firm GRITS only in Transmission Emergencies and whenever a Capacity Advisory is
+declared, as described in the GRITS Transmittal and testimony. 62 This would more closely match
+MISO’s Interim NITS curtailment requirements (although Capacity Advisory curtailment does
+not apply to Interim NITS) and its definition of Curtailment as a reduction “in response to a
+transfer capability shortage.”63
+The Commission should therefore direct MISO to cure its proposal by eliminating the
+price-based trigger, adopting a Capacity Advisory- and Transmission Emergency-based
+curtailment requirement instead. To promote optionality (and therefore non-firm service
+adoption), which would help to avoid the need for more network upgrades consistent with the
+Show Cause Order’s purpose, MISO should also allow Non-Firm GRITS customers to elect to
+provide their own capacity and, in return, be curtailed only for transmission reasons tied to the
+limiting elements identified in the load’s study, consistent with the curtailment framework for
+Interim NITS. Alternatively, if the Commission permits MISO to retain a price-based trigger for
+customers that do not make that election, the Commission should direct MISO to replace the
+63 MISO, FERC Electric Tariff, Module A, 1.C, Definitions - C (82.0.0); Xie GRITS Test. at 4 n.3 (quoting the
+Module A definition of Curtailment); Omnibus Transmittal at 38; Xie Omnibus Test. at 19 (Interim NITS, unlike
+Non-Firm GRITS, is not interrupted upon a Capacity Advisory).
+62 GRITS Transmittal at 7; Xie GRITS Test. at 4, 16.
+61 Id. P 1066.
+60 Id. P 1075.
+16
+--- PAGE 17 ---
+$100/MWh trigger with a $393/MWh trigger that reflects the point at which reserves will fall
+below 3,000 MW and therefore reflects actual emergency conditions.
+C.
+Customers Should Be Able to Request GRITS, and Be Studied for it, in the
+First Large Load Project Review Cycle.
+MISO’s proposed Tariff provisions require customers to request GRITS through the
+Large Load Project Review.64 But the filings do not specify whether GRITS requests may be
+made through this process prior to MISO’s implementation of GRITS. To enable customers to
+access the benefits of GRITS as soon as possible, MISO should clarify that customers may
+request GRITS through the Large Load Project Review process as soon as it becomes effective
+under the Tariff.
+MISO plans to run three Large Load Project Review cycles per year, with the first Large
+Load Application deadline on March 1, 2027.65 Yet while the GRITS Tariff sheets would take
+effect March 16, 2027, MISO does not propose to implement GRITS until January 1, 2029. 66 As
+noted above, the filed Large Load Project Review System Impact Study Agreement does not list
+GRITS among the services that can be elected to be studied. Neither filing addresses whether a
+customer may elect GRITS during the 2027 and 2028 Large Load Project Review cycles.
+MISO should clarify that customers that elect to take GRITS can be studied for that
+service in the Large Load Project Review cycles before GRITS actually becomes available.
+Nothing about MISO’s proposed 2029 GRITS implementation date prevents earlier study. MISO
+proposes to begin providing GRITS in 2029 to allow it time to update its software and processes
+for reservation, scheduling, market systems, and billing.67 The need for these updates does not
+constrain MISO’s ability to begin studying GRITS requests in the interim.
+67 Id. at 2.
+66 GRITS Transmittal at 2, 6.
+65 Omnibus Transmittal at 15 & n.55; Omnibus Filing, Tab C (Testimony of Jeanna Furnish) at 10 & n.3 (Furnish
+Test.).
+64 GRITS Transmittal at 4; GRITS Proposed Tariff §§ 37B.8, 37B.11.
+17
+--- PAGE 18 ---
+Allowing GRITS requests to be studied before GRITS becomes available is necessary to
+allow customers to begin taking GRITS, and the system to benefit from the savings that Non-
+Firm GRITS and the Show Cause Order promise, upon the 2029 implementation date. A
+customer that cannot be studied until GRITS is actually in service would otherwise be unable to
+take GRITS when it initially becomes available. Both the study process and construction of any
+upgrades needed to avoid reliability violations will take time to complete, necessitating lead time
+between a GRITS customer’s study request and the taking of GRITS service. Absent the ability
+to apply to be studied before 2029, a customer that would like to take GRITS would have to
+apply for NITS or Interim NITS, depriving both the customer and the system of the unique
+ability of permanent non-firm service to avoid transmission upgrades—thereby prolonging the
+apparent unjustness and unreasonableness identified in the Show Cause Order.
+MISO should clarify that it will allow GRITS customers to be studied beginning with the
+first Large Load Project Review cycle. Absent this clarification, the Commission should direct
+MISO to revise the Tariff to state that GRITS may be requested in any Large Load Project
+Review cycle—though service would not commence until GRITS is available and the identified
+upgrades are complete. Illustrative Tariff revisions to effectuate this result are available in
+Appendix 1 section E. This revision is needed to timely remedy the unjust and unreasonable
+absence of transmission services reflecting the unique operational characteristics of large loads
+that are willing and able to limit their energy withdrawals under certain conditions, consistent
+with the Show Cause Order.
+D.
+MISO Should Clarify that a Customer May Avoid the Need for Network
+Upgrades by Shifting to Less Firm Service After Seeing Initial Study Results.
+The Show Cause Order stated the Commission’s intention to allow loads “willing and
+able to limit their energy withdrawals under certain conditions” to “lessen or potentially avoid
+18
+--- PAGE 19 ---
+the need for certain Network Upgrades.”68 But customers cannot tailor their flexibility
+commitments to prevent the need for network upgrades without information on the amount of
+transmission capacity available on the system, the amount of firm service that can be provided
+without the need for upgrades, and the cost and timing of upgrades that might enable firm
+service. If forced to elect firm and non-firm service quantities blindly, customers will most often
+either commit to more curtailment than the system needs, or pay for upgrades that a modest
+reduction in firm service could have avoided. To effectuate the goals of the Show Cause Order,
+MISO should clarify, or the Commission should direct, that MISO will provide customers
+electing some portion of firm service the opportunity to avoid identified network upgrades by
+increasing the proportion of non-firm service included in their requests once they receive initial
+results.
+The proposed Tariff already expressly allows customers to seek Interim NITS after they
+receive their Large Load Project Review results through a separate assessment of whether non-
+firm service can be accommodated in the interim.69 In the Firm Service Step Up study, “the
+amount of Firm Service is evaluated and determined first with any remaining Load evaluated for
+Interim NITS eligibility,”70 and the report identifies the amount of non-firm service for which the
+customer is eligible.71 MISO should clarify that GRITS customers are similarly provided
+information on the amount of non-firm service that can be provided without network upgrades
+and the ability to increase their proportion of Non-Firm GRITS service to avoid the need for
+network upgrades after they receive their Large Load Project Review results. Importantly, this
+proposed change would only operate as a one-way ratchet—customers could opt to increase their
+71 Omnibus Proposed Tariff, Att. FF-10 § 7.0.
+70 Xie Omnibus Test. at 5.
+69 Omnibus Proposed Tariff, Att. FF §§ I.D.1.c.ii(b), I.D.3; Furnish Test. at 6 (Firm Service Step Up and Interim
+NITS “may also be selected after the LLPR study is completed”).
+68 Show Cause Order, 195 FERC ¶ 61,212 at P 60; see also id. P 104.
+19
+--- PAGE 20 ---
+non-firm share of service, but could not increase the amount of firm service from the initial
+request. Allowing service conversions to non-firm will therefore not trigger the identification of
+new network upgrades, and, as such, will not impact other customers in the queue any more than
+would a decision by the load to remain in the queue or withdraw. Outside MISO, PJM has
+proposed to permit a similar adjustment after initial results in its own show cause order response:
+at Decision Point I, PJM proposes that a customer “may elect to reduce the MW amount” of its
+request.72
+MISO should therefore clarify that a customer may, after receiving its Large Load Project
+Review results, reduce its firm quantity and request Non-Firm GRITS for the difference, studied
+in the same manner through the Firm Service Step Up process as a request for Interim NITS. 73
+Absent such clarification, the Commission should direct MISO to adopt a Tariff provision
+consistent with the Show Cause Order’s purpose of allowing loads “willing and able to limit
+their energy withdrawals under certain conditions” to “lessen or potentially avoid the need for
+certain Network Upgrades.”74 Verrus proposes illustrative conforming revisions to Attachment
+FF and section 37B.11 to achieve this result in Appendix 1 section F. 75 To avoid upgrades that the
+reduced firm quantity does not need, the election should be available before the cost recovery
+agreements are executed and the upgrades are deemed approved for MTEP purposes.
+75 Appendix 1 § F.
+74 Show Cause Order, 195 FERC ¶ 61,212 at P 60; see also id. P 104.
+73 As proposed, a Firm Service Step Up request may be submitted only after the planning study for full Load
+integration has been approved in MTEP, and MTEP approval follows execution or filing of the cost recovery
+agreements. Omnibus Proposed Tariff, Attachment FF §§ I.D.1.c.iii(f), I.D.3. An election made through the Firm
+Service Step Up process as currently structured would therefore come after the customer has committed to pay for
+upgrades sized to its original firm request.
+72 PJM Interconnection, L.L.C., Large Load and Fast Energization Filing, Docket No. ER27-531-000, Att. A-2,
+Proposed Tariff, pt. VIII, subpt. C, § 406(C)(2) (filed Nov. 16, 2026) (PJM Large Load Filing).
+20
+--- PAGE 21 ---
+E.
+Non-Firm Service Should be Studied and Reservable on a Term That
+Customers Can Contract Around, and Should Not Be Subject to Potential Future
+Network Upgrade Costs Based on Subsequent Studies.
+MISO’s proposal to limit Non-Firm GRITS reservations to a one-month maximum
+duration threatens to render the service commercially unworkable, depriving the region of the
+network upgrade-avoiding benefits of the permanent non-firm service directed in the Show
+Cause Order.
+MISO proposes for Non-Firm GRITS to be reserved through OASIS for periods ranging
+from one day to one month under the existing point-to-point priority framework, which provides
+rules for prioritization among competing requests, including regarding preemption, conditional
+reservation deadlines, rights of first refusal, matching, and resolution of competing requests of
+equal priority.76 The proposed Tariff would allow for reservation of “a sequential term of service
+(such as a sequential monthly term without having to wait for the initial term to expire before
+requesting another monthly term),” subject to the requirements included in the Service
+Agreement,77 which MISO states “does not reserve non-firm service indefinitely.”78
+MISO also proposes to study Non-Firm GRITS “on a periodical basis,” and states that
+“[a] Non-Firm GRITS Load shall be required to obtain updated study results for each period in
+which it intends to operate.”79 The Tariff does not say how long those periods are; it leaves that
+to the Business Practices Manuals. Without valid study results for a period, the load may not
+operate.80
+The Commission in the Show Cause Order directed MISO to establish “permanent firm
+and non-firm contract demand transmission services (transmission service up to a specified MW
+80 Id.
+79 GRITS Proposed Tariff § 37B.11.
+78 GRITS Transmittal at 5.
+77 GRITS Proposed Tariff § 37B.1.
+76 GRITS Transmittal at 5; GRITS Proposed Tariff §§ 37B.1, 37B.2.
+21
+--- PAGE 22 ---
+quantity, i.e., the contract level, on a firm or non-firm basis).”81 A month-to-month entitlement
+that is only granted for short periods, can be preempted, and that must be restudied each period is
+not a contract-level permanent service. Nor can it support project financing: a customer cannot
+commit capital to a facility whose ability to operate turns on the results of a study whose timing
+and outcome it cannot predict. MISO’s approach to Non-Firm GRITS leaves customers subject
+to unknowable potential future costs.
+A Non-Firm GRITS customer also should not be exposed to these unknowable future
+upgrade costs. Section 37B.11 conditions Non-Firm GRITS on completion of any upgrades
+“identified as necessary to support . . . Non-Firm GRITS Load,”82 and the Tariff does not say
+whether a later periodic study may identify new upgrades as a condition of continued service. A
+customer that is not funding upgrades bears the risk of curtailment. If the system becomes more
+constrained, the non-firm customer should be curtailed more often, not assigned new upgrades.
+Periodic studies of non-firm service should update its operating limits and expected curtailment,
+as they do for provisional interconnection service.83 However, allowing such studies to trigger
+Network Upgrades would subject GRITS customers to unknowable risk that would make the
+product commercially unworkable for most customers.
+The Commission should direct MISO to (1) provide a Non-Firm GRITS reservation term
+aligned with MISO’s seasonal periods, or longer, with rollover rights; (2) specify in its Tariff
+how study periods will be defined; and (3) provide that GRITS is granted on a permanent basis,
+with periodic studies setting the terms on which service is provided, and that continued eligibility
+will not be conditioned on significant new network upgrades.
+83 See Joint Co-Location Developers, Reply Brief, Docket Nos. EL25-49-000 et al., Att. A Affidavit of Andrew
+Levitt & Aniruddh Mohan on Behalf of Eolian, L.P., at 19 (filed Mar. 25, 2026) (studies of non- firm load “can
+identify operating limits” and expected curtailment levels, updated periodically “consistent with provisional
+interconnection service to generators”).
+82 GRITS Proposed Tariff § 37B.11.
+81 Show Cause Order, 195 FERC ¶ 61,212 at P 105.
+22
+--- PAGE 23 ---
+F.
+The Penalty Provisions Are Unjust and Unreasonable, and Absent
+Amendment Will Deter Investment.
+MISO’s proposed penalty provisions do not excuse unauthorized withdrawals that are not
+within the control of the Large Load. As a result, these draconian provisions are unjust and
+unreasonable and will discourage loads from enrolling in non-firm service, thereby frustrating
+the Show Cause Order’s purpose and dampening the cost-saving benefits that non-firm service
+can provide to the system.
+MISO proposes to “permanently terminate[]” and “not . . . reinstate[]” Interim NITS or
+GRITS service upon a customer’s second failure to follow a curtailment or interruption directive
+within a rolling 365-day period.84 This penalty provides no exception for a failure that is not the
+customer’s fault, no cure period, and no Commission review before termination. While MISO’s
+expert frames the permanent suspension authority as something that “MISO reserves the right” to
+exercise, no such discretion appears in the proposed Tariff.85 In contrast, PJM’s non-firm service
+penalty proposal now before the Commission provides that a “precipitating event shall not be
+considered toward disqualification” under its own two-strikes scheme if the Transmission
+Provider “determine[s] that the facts and circumstances demonstrate that Eligible Customer was
+not at fault for (i) a failure to implement Load Shedding and Curtailment procedures or (ii) a
+misoperation of the Eligible Customer’s necessary control technology or protection system.” 86
+The consequence of faultless service termination is severe. After termination, the
+customer may not take Firm Service Step Up or full NITS until all required equipment has been
+installed and all additional reliability requirements have been satisfied. 87 As a result, a facility
+that has been constructed and energized while its upgrades are being completed could be forced
+87 Omnibus Proposed Tariff § 33.7.
+86 PJM Large Load Filing, Att. A-1, Proposed Tariff, pt. XI, § 719.5(c).
+85 Compare Xie GRITS Test. at 12 with GRITS Proposed Tariff § 37B.17.
+84 GRITS Proposed Tariff § 37B.17; Omnibus Proposed Tariff § 33.7 (“Interim NITS for the affected Large Load
+shall be permanently terminated and shall not be reinstated”).
+23
+--- PAGE 24 ---
+to shut down and sit idle for years. For an Interim NITS customer, this delay will last the length
+of the remaining time that it takes to complete the upgrades that are already in progress. But for
+GRITS customers, the consequence is harsher still because GRITS customers have not yet been
+studied to identify network upgrades, and customers may not have assessed project viability in
+light of the resulting costs. That is, for a GRITS customer to transition to NITS “once all
+Network Upgrades have been completed”88 after disqualification, the customer would need to
+submit an entirely new service request, starting the process from scratch. In the best case, the
+facility that has already come online would be shuttered for years as the customer’s NITS request
+is evaluated and upgrades are built. At worst, if the network upgrades identified threaten
+commercial viability, the transition to NITS could kill the facility entirely, with significant
+impacts for the customer and local community. Before this severe penalty applies, the customer
+should be able to show it was not at fault.
+The Commission should, at minimum, direct MISO to provide a no-fault exception
+subject to Commission review prior to termination of Interim NITS or GRITS. For example, the
+Commission could build upon MISO witness Xie’s description of service termination as
+something that MISO reserves the right to impose, and limit such imposition to determinations
+that the load was actually at fault for the unauthorized withdrawals. The Commission should also
+direct MISO to provide a cure or probation step before termination and a path to reinstatement.
+In addition, MISO should clarify discrepancies between its proposed Tariff and
+testimony. In addition to the above-noted inconsistency regarding whether service termination is
+automatic, versus something that MISO reserves the right to impose, 89 MISO’s filing is unclear
+about the financial penalties that apply to failures to curtail between 10-20 minutes after directed.
+89 Compare Xie GRITS Test. at 12 with GRITS Proposed Tariff § 37B.17.
+88 GRITS Proposed Tariff § 37B.17; see also Xie GRITS Test. at 12.
+24
+--- PAGE 25 ---
+In the testimony, MISO witness Xie states that loads will face a $10,000/MWh penalty for failure
+to curtail within 20 minutes of a directive and $20,000/MWh for failure to curtail after 20
+minutes of the directive.90 The proposed Tariff, in contrast, provides for a $10/kW penalty if the
+load fails to curtail within 10 minutes of a directive, and $20/kW if the load fails to curtail within
+20 minutes.91 These penalty structures conflict on the penalty applicable to curtailment from
+10-20 minutes after a directive.
+G.
+The Commission Must Require GRITS Rates to Align Charges Paid with
+Benefits Received.
+In the Show Cause Order, the Commission emphasized its prior finding that “Eligible
+Customers taking transmission service on behalf of Eligible Load should be allowed to choose a
+transmission service that aligns with their use of the transmission system and therefore aligns the
+charges for service with the benefits received.”92 But MISO did not file proposed rates for
+GRITS service here. MISO states only that charges will be “reservation-based” and
+“benchmarked to the rates for GRITS service that will be filed in a subsequent FPA section 205
+filing” and that it intends to file rates or a status report before March 16, 2027.93 Without the
+ability to review proposed GRITS rates, the Commission cannot ensure that it will align charges
+for service with the benefits received.
+And it appears, from the incomplete information available, that charges and benefits
+received for non-firm service may not be aligned. MISO’s filing suggests that customers will pay
+93 GRITS Transmittal at 5-6. Notably, MISO states that the instant filings “address all concerns identified in the
+Show Cause Order” despite failure to propose rates for Non-Firm GRITS. Omnibus Filing, Tab F at 1. MISO also
+suggested in its Order to Show Cause abeyance motion that it expected to address transmission service rates within
+its FPA section 205 filing. See Abeyance Motion at 12 n.22 (“To the extent the Commission’s concerns address the
+rates, terms and conditions of Transmission Service and may implicate rate design and Transmission Owner revenue
+requirements, the FPA section 205 filings addressing these issues are expected to be joint filings with the MISO
+Transmission Owners.”).
+92 Show Cause Order, 195 FERC ¶ 61,212 at P 104 (citing PJM December 2025 Co- Location Order, 193 FERC ¶
+61,217 at P 199; PJM June 2026 Co-Location Order, 195 FERC ¶ 61,209 at P 103) (emphasis added).
+91 GRITS Proposed Tariff § 37B.17.
+90 Xie GRITS Test. at 11.
+25
+--- PAGE 26 ---
+for reservations in hours when they are curtailed, providing that a reservation-based charge
+“reflects the amount of Transmission Service reserved, rather than actual consumption alone,” 94
+and if a Non-Firm GRITS load is curtailed for any reason other than its own failure to obtain
+transmission service, its reservation costs “shall not be reimbursed.” 95 Charging customers for
+service that they do not receive when complying with curtailment instructions paradigmatically
+does not align charges to the benefits customers receive.
+Through the show cause proceeding, the Commission should direct MISO to file its
+GRITS rates by a date certain, and ensure that the rates reflect the non-firm character of the
+service and impose no charge for reserved service in hours the customer is interrupted.
+IV.
+CONCLUSION
+For the foregoing reasons, Verrus respectfully requests that the Commission condition
+acceptance of MISO’s Omnibus Filing and GRITS Filing on compliance revisions to address the
+above-described deficiencies, or direct further compliance through the show cause proceeding in
+Docket No. EL26-70-000.
+Respectfully submitted,
+/s/ Gabe Tabak
+/s/ Sam Walsh
+Gabe Tabak
+Sam Walsh
+Head of Energy Policy
+Miles Farmer
+Jeff Bladen
+Nathan Lobel
+Head of Energy and Policy
+Roselle LLP
+Verrus LLC
+300 New Jersey Ave. NW, Suite 300
+gabe@verrusdata.com
+Washington, DC 20001
+bladen@verrusdata.com
+sam.walsh@rosellellp.com
+miles.farmer@rosellellp.com
+nathan.lobel@rosellellp.com
+95 GRITS Proposed Tariff § 37B.11.
+94 GRITS Transmittal at 6.
+26
+--- PAGE 27 ---
+CERTIFICATE OF SERVICE
+I hereby certify that I have this day served the foregoing document upon each person
+designated on the official service list compiled by the Secretary of the Commission in these
+proceedings.
+Dated: December 16, 2026
+/s/ Gabe Tabak
+Gabe Tabak
+Head of Energy Policy
+Verrus LLC
+gabe@verrusdata.com
+27
+--- PAGE 28 ---
+Appendix 1 
+ 
+Suggested Tariff Revisions
+--- PAGE 29 ---
+1 
+Suggested additions are bold and underlined (like this) and deletions are struck through. 
+Existing text is from the clean Tariff sheets in Tab B of each filing. Sections A through D largely 
+put the study treatment MISO describes into the Tariff. Sections E and F go further.  
+A. Module B, Section 37B.11 (GRITS Study Procedures), first paragraph (Docket 
+No. ER27-527) 
+All GRITS Load requests shall first enter the Large Load Project Review (LLPR) 
+process. In the LLPR System Impact Study of a GRITS Load request, the 
+Transmission Provider shall identify Network Upgrades, Large Load Network 
+Upgrades, and/or ITO Large Load Network Upgrades needed to meet applicable 
+planning criteria on the basis of the requested Firm GRITS quantity, and shall 
+treat the remainder of the GRITS Load Limit as Load that will be Curtailed or 
+Interrupted in accordance with this Section 37B. The Transmission Provider shall 
+evaluate the full GRITS Load Limit only for stability and for compliance with the 
+Interconnection Reliability Requirements in Section 37A of Module B of this 
+Tariff. An upgrade may be identified as necessary to support Non-Firm GRITS 
+Load only where that evaluation requires it, and the LLPR Study Report shall 
+state the criterion that requires the upgrade and why Curtailment of the Non-
+Firm GRITS Load would not resolve the issue, and shall identify the Non-Firm 
+GRITS quantity that could be served without the upgrade. Network Upgrades, 
+Large Load Network Upgrades, and/or ITO-Large Load Network Upgrades identified 
+through the LLPR process must be completed prior to the commencement of any Firm 
+GRITS service. Firm GRITS Load requests shall not be eligible for Firm Service Step 
+Up (FSSU) analysis. 
+Non-Firm GRITS Load request may proceed to the next phase of the planning process 
+granted that all required Network Upgrades, Large Load Network Upgrades, and/or 
+ITO Large Load Network Upgrades identified as necessary to support Firm GRITS 
+Load and if identified Non-Firm GRITS Load any upgrade identified in accordance 
+with this Section as necessary to support Non-Firm GRITS Load have been 
+completed or the in service date aligns with Service Commencement Date of the Non-
+Firm GRITS Load. 
+Basis: GRITS Transmittal at 9–10; Xie GRITS Test. at 21. MISO should be asked to confirm that 
+“reliability and stability assessment” of the total GRITS Load means IRR compliance and 
+stability review and does not include thermal and voltage analysis of the full Load Limit. 
+B. Attachment FF, Section I.D.1.c.iii.e (LLPR System Impact Study) (Docket No. 
+ER27-526) 
+This study shall consist of an analysis of the impacts of the Large Load on the 
+Transmission System as further described in Attachment FF-10 to the Tariff and based 
+on any applicable planning criteria, including accepted NERC reliability standards and 
+reliability standards adopted by Regional Entities, local planning reliability criteria of 
+the Transmission Owner, or required by a State Regulatory Authority or local 
+regulatory authority, any other planning criteria or metrics defined in this Attachment 
+FF, and any Applicable Laws and Regulations. Where a Large Load Application 
+requests Grid Responsive Integration Transmission Service, the LLPR System 
+Impact Study shall reflect the level of firm and non-firm Transmission Service
+--- PAGE 30 ---
+2 
+requested, and Transmission Issues shall be identified, including under the local 
+planning reliability criteria of a Transmission Owner, in accordance with Section 
+37B.11 of Module B of this Tariff. The Transmission Owner’s Interconnection 
+Study Report submitted with the Large Load Application shall identify upgrades 
+on the same basis. 
+Basis: Omnibus Transmittal at 40, 42, 62; GRITS Transmittal at 9–10. 
+C. Attachment FF, Section I.D.3, and Module B, Section 31.7  (Interim NITS study) 
+(Docket No. ER27-526) 
+1. The Transmission Provider will perform an initial screening study as provided for in 
+the Business Practices for Transmission Planning to determine eligibility for Interim 
+NITS. In that study, and in any other study used to determine eligibility for 
+Interim NITS, the Transmission Provider shall reflect the Large Load’s obligation 
+and capability to Curtail or Interrupt under Exhibit F of Attachment G, and shall 
+determine on that basis the amount of Interim NITS that the Transmission System 
+can accommodate pending completion of the upgrades identified for full Load 
+integration. The local planning reliability criteria of a Transmission Owner shall 
+be applied on the same basis. Commencement of Interim NITS shall not be 
+conditioned on completion of an upgrade unless the upgrade is required for 
+stability or for compliance with the Interconnection Reliability Requirements in 
+Section 37A of Module B of this Tariff. Where the Large Load will be served by a 
+resource described in Section 33.7 of Module B of this Tariff, the study shall reflect 
+that resource and shall treat the Large Load as Curtailed upon the loss of the 
+resource. 
+Basis: Xie Omnibus Test. at 5, 22; Omnibus Transmittal at 38; Omnibus Proposed Tariff, Att. FF-
+10 § 7.0. Upgrades for full NITS continue to be identified in LLPR on the basis of full firm 
+service. This language addresses only the study that determines how much interim service the 
+customer may take in the meantime. 
+D. Attachment FF-10, Section 2.0 (Docket No. ER27-526) 
+2.0 . . . ____ Network Integration Transmission Service (NITS) ____ Interim Network 
+Integration Transmission Service (Interim NITS) ____ Firm Service Step Up (FSSU) 
+ Grid Responsive Integration Transmission Service (GRITS): GRITS Load 
+Limit 
+ MW; Firm GRITS 
+ MW ____ Optional EMT Study 
+Basis: GRITS Transmittal at 4 (customer “must request GRITS through the applicable LLPR 
+process”). The GRITS filing adds no separate LLPR study agreement. Section 37B.11 refers to a 
+study agreement for the recurring Non-Firm GRITS study, to be described in the Transmission 
+Services Business Practice Manuals.  
+E. Attachment FF, Section I.D.1.c.ii.b: GRITS requests in the first LLPR cycles 
+(Docket No. ER27-526) 
+A Large Load Application submitted for any LLPR study cycle, including the 
+first, may request Grid Responsive Integration Transmission Service. The 
+Transmission Provider shall study the request in accordance with Section 37B.11 
+of Module B of this Tariff, and service shall commence no earlier than the date on
+--- PAGE 31 ---
+3 
+which Grid Responsive Integration Transmission Service is available under this 
+Tariff.  
+Basis: GRITS Transmittal at 4 (GRITS must be requested through LLPR); Omnibus Transmittal 
+at 15 n.55 (first application deadline March 1, 2027); GRITS Transmittal at 6 (requested effective 
+date March 16, 2027).  
+F. Attachment FF, Sections I.D.1.c.ii.b and I.D.3, and Module B, Section 37B.11: election to 
+convert firm service to Non-Firm GRITS after LLPR results (Docket Nos. ER27-526 and 
+ER27-527) 
+The Large Load Transmission Customer may not change the requested service study process, 
+or the amount of MW identified once the Large Load Application is submitted, except as 
+provided in Section I.D.3. 
+After the Transmission Provider tenders the final LLPR Study Report, a Large Load 
+Transmission Customer may make a one-time request to reduce the amount of firm 
+Transmission Service requested in its Large Load Application and to take Non-Firm 
+GRITS for all or part of the reduction. The Transmission Provider shall study the request 
+through the Firm Service Step Up process, in the same manner as a request for Interim 
+NITS, and shall identify (i) the amount of Non-Firm GRITS that the Transmission System 
+can accommodate and (ii) any upgrades identified in the LLPR Study Report that are not 
+required at the reduced level of firm service. 
+Firm GRITS Load requests shall not be eligible for Firm Service Step Up (FSSU) analysis, 
+except that a request under Section I.D.3 of Attachment FF to convert requested firm 
+service to Non-Firm GRITS shall be studied through that process. 
+Basis: Xie Omnibus Test. at 5, 8; Furnish Test. at 6; Omnibus Proposed Tariff, Att. FF § I.D.3; id., 
+Att. FF-10 § 7.0. The first passage is from Attachment FF § I.D.1.c.ii.b, the second would be 
+added to § I.D.3, and the third is from proposed Section 37B.11. As filed, a Firm Service Step Up 
+request may be made only after the full-load study is approved in MTEP, and studies run 
+quarterly. The timing of this request relative to execution of the cost recovery agreement and 
+MTEP approval needs to be settled. A conforming change to Section 37B.4 may be needed so that 
+a pre-service reduction in the Firm GRITS quantity does not require a new application.

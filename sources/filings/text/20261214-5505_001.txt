@@ -1,0 +1,2412 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+New York Independent System Operator, Inc. 
+) 
+) 
+) 
+Docket No. ER27-517-000
+ 
+PROTEST OF THE DATA CENTER COALITION
+--- PAGE 2 ---
+i 
+TABLE OF CONTENTS 
+I. 
+INTRODUCTION ...............................................................................................................1 
+II. 
+PROTEST ............................................................................................................................6 
+A. 
+Conditioning Firm Transmission Service On Resource Adequacy 
+Obligations For Large Loads Is Unduly Discriminatory, Contrary To Open 
+Access, And Inconsistent With The Show Cause Order..........................................6 
+1. 
+Limiting Firm Withdrawal Service To Projects That Have No 
+Adverse Resource Adequacy Impact Or Bring New Capacity Is 
+Inconsistent With The Pro Forma OATT And Open Access....................10 
+2. 
+NYISO’s Proposal To Restrict Large Loads’ Access To Firm 
+Transmission Service Is Unduly Discriminatory .......................................14 
+B. 
+NYISO’s Restrictions On Firm Service And Price-Based Curtailment 
+Framework Are Inconsistent With The FPA’s Jurisdictional Limits ....................20 
+1. 
+NYISO’s Resource Adequacy Impact Standard And New Capacity 
+Requirement Intrude On State Authority Over Resource Adequacy .........21 
+2. 
+FERC Lacks Jurisdiction To Impose A New Capacity Procurement 
+Obligation As A Condition Of Firm Service .............................................25 
+3. 
+NYISO’s Proposal To Curtail Customers Based On Their Retail 
+Characteristics Is Inconsistent With The FPA ...........................................28 
+C. 
+NYISO’s Proposed Economic Curtailment Of Non-Firm Withdrawal 
+Service Should Be Rejected ...................................................................................33 
+1. 
+Curtailing Non-Firm Transmission Service Based On Price Is 
+Inconsistent With The Pro Forma OATT .................................................34 
+2. 
+NYISO Has Not Demonstrated That The $200/MWh Curtailment 
+Price Is Just And Reasonable And Not Unduly Discriminatory ................39 
+3. 
+Price-Based Curtailment Diminishes The Value Of Non-Firm 
+Service Contrary To The Show Cause Order ............................................42 
+D. 
+NYISO’s Proposed Study Process Has Not Been Shown To Be Just And 
+Reasonable Or Consistent With The Show Cause Order .......................................46 
+1. 
+The Proposed Study Cycle Timeline Is Inconsistent With The 
+Show Cause Order And Unjust And Unreasonable ...................................46 
+2. 
+The Physical Infeasibility Screening Gives Transmission Owners 
+Significant Discretion Over Whether A Large Load May 
+Interconnect................................................................................................51 
+E. 
+NYISO’s Proposed System Reliability Benefit Fee Has Not Been Shown 
+To Be Just And Reasonable Or Consistent With Cost Causation ..........................53 
+F. 
+NYISO Has Not Justified Excluding The Firm Portion Of Partial-Firm 
+Large Loads From Demand Response Participation .............................................59 
+G. 
+NYISO’s Transition Rules Do Not Adequately Protect Existing 
+Commercial Arrangements ....................................................................................60 
+1. 
+NYISO Has Not Demonstrated That Its Proposed Transition 
+Groups Will Adequately Mitigate Disruption To Commercial 
+Arrangements .............................................................................................61
+--- PAGE 3 ---
+ii 
+2. 
+NYISO Has Not Justified The Triggers Or Consequences Of 
+Material Modifications...............................................................................64 
+H. 
+Relegating Operational Requirements To Unfiled Procedures Is 
+Inconsistent With The Requirements Of The FPA ................................................66 
+1. 
+Operational Requirements Must Be Included In The OATT.....................66 
+2. 
+NYISO Has Not Justified Excluding Computational Loads From 
+Technical Exemptions ................................................................................69 
+3. 
+The Commission Should Require NYISO To Provide A 
+Compliance Period For Complying With New Operational 
+Requirements .............................................................................................71 
+4. 
+Disparate Standards Have The Potential To Make Compliance 
+More Difficult And Undermine Reliability ...............................................74 
+I. 
+NYISO’s Approach To Aggregating Facilities Is Unjust And 
+Unreasonable..........................................................................................................76 
+III. 
+CORRESPONDENCE AND COMMUNICATIONS .......................................................78 
+IV. 
+CONCLUSION ..................................................................................................................79
+--- PAGE 4 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+New York Independent System Operator, Inc. 
+) 
+) 
+) 
+Docket No. ER27-517-000
+ 
+PROTEST OF THE DATA CENTER COALITION 
+ 
+Pursuant to Rule 211 of the Rules of Practice and Procedure of the Federal Energy 
+Regulatory Commission (“FERC” or the “Commission”)1 and the Commission’s November 18, 
+2026 Errata Notice Extending Comment Period,2 the Data Center Coalition (“DCC”)3 hereby 
+submits this protest of the New York Independent System Operator, Inc.’s (“NYISO”) proposed 
+revisions to its Open Access Transmission Tariff (“OATT”) and Market Administration and 
+Control Area Services Tariff (“Services Tariff”) to establish new Large Load Integration 
+Procedures (“LLIP”) and related market participation provisions in response to the Commission’s 
+Show Cause Order.4 
+I. 
+INTRODUCTION 
+DCC is the membership organization for the U.S. data center industry, representing leading 
+data center owners and operators that develop, operate, and maintain data center infrastructure 
+across the U.S.  DCC members operate data centers that constitute significant loads across the 
+country and DCC has been an active stakeholder in regional efforts to ensure reliability, enable 
+ 
+1 18 C.F.R. § 385.211.  
+2 N.Y. Indep. Sys. Operator, Inc., Docket No. ER27-517-000, Errata Notice Extending Comment Period (Nov. 
+18, 2026). 
+3 DCC is the membership organization of leading data center owners and operators.  Public testimony and 
+written comments submitted by DCC do not necessarily reflect the views of each individual DCC member.  A list of 
+current DCC members is accessible at https://www.datacentercoalition.org/members.  DCC filed a doc-less motion to 
+intervene in this proceeding on December 3, 2026. 
+4 N.Y. Indep. Sys. Operator, Inc., Proposed Tariff Revisions to Establish New Large Load Integration 
+Procedures and Related Market Participation Provisions, Docket No. ER27-517-000 (Nov. 16, 2026) (“Filing”); N.Y. 
+Indep. Sys. Operator, Inc., 195 FERC ¶ 61,216 (2026) (“Show Cause Order”).
+--- PAGE 5 ---
+2 
+new generation, and discipline load forecasts.  DCC members have joined governors, utilities, and 
+other data center developers in support of the Ratepayer Protection Pledge,5 and DCC has worked 
+alongside state regulators to develop programs that facilitate the integration of new large loads 
+while protecting retail customers. 
+In the Show Cause Order, the Commission recognized an urgent need for reforms to ensure 
+that large loads are “able to connect to the transmission system in a timely, orderly, and non-
+discriminatory manner.”6  To that end, the Commission preliminarily found that NYISO’s OATT 
+lacks clear and consistent provisions addressing how NYISO and the NYISO Transmission 
+Owners will timely study—within 60 to 90 days—the provision of transmission service on behalf 
+of large loads.7  The Commission also preliminarily found that the OATT lacks transmission 
+services reflecting the willingness and ability of flexible large loads to limit their use of the 
+transmission system under certain conditions, while expressly confirming that NYISO’s existing 
+transmission services “remain just and reasonable options” for Eligible Customers serving such 
+loads.8  At the same time, the Commission sought to protect existing customers from the risk of 
+cost shifting,9 directed NYISO to avoid reforms that disrupt existing commercial arrangements,10 
+and encouraged NYISO to address the resource adequacy challenges presented by load growth by 
+adopting measures to increase the pace at which new generating capacity is added in New York.11  
+DCC shares each of these objectives.   
+ 
+5 Ratepayer Protection Pledge, Proclamation No. 11014, 91 Fed. Reg. 11,439 (Mar. 4, 2026). 
+6 Show Cause Order at P 7. 
+7 Id. at P 44. 
+8 Id. at P 112. 
+9 Id. at PP 38, 72. 
+10 Id. at PP 5, 130. 
+11 Id. at PP 37, 129.
+--- PAGE 6 ---
+3 
+DCC recognizes the difficulty of the task before NYISO.  Developing an entirely new 
+framework governing the study, interconnection, and market participation of Large Loads while 
+implementing new transmission service offerings is a complex undertaking.  DCC appreciates 
+NYISO’s good-faith efforts to respond to the Commission’s directives and implement a framework 
+for integrating Large Loads in a condensed time frame.  
+DCC is nevertheless concerned that the framework NYISO has proposed would undermine 
+the objectives the Show Cause Order sought to advance.  The Commission asked NYISO to add 
+transmission service options that would allow flexible large loads to connect more quickly and 
+avoid inefficient and costly transmission build-out.  But NYISO has used its response to the Show 
+Cause Order as an opportunity to restrict the transmission service options available to Eligible 
+Customers serving Large Loads.  Under NYISO’s proposal, Large Loads would lose access to the 
+legacy transmission services—financial firm point-to-point transmission service and Network 
+Integration Transmission Service (“NITS”)—that are available to every other load in New York.  
+And NYISO’s new Firm Withdrawal Service would be available in full only to a Large Load that 
+NYISO determines will not degrade resource adequacy by more than 25 megawatts (“MW”) or 
+that brings its own new capacity, committed for 15 years, to offset its impact.  A Large Load that 
+does neither would receive only the partial amount of firm service that NYISO determines returns 
+loss of load expectation to its pre-project level, with the remainder relegated to Non-Firm 
+Withdrawal Service that is subject to economic curtailment any time the Large Load’s nodal 
+Locational Based Marginal Price (“LBMP”) reaches $200/MWh—regardless of whether 
+transmission capacity is available to serve it.  
+The result is a framework in which access to firm transmission service turns not on the 
+capability of the transmission system, but on the identity of the retail customer being served,
+--- PAGE 7 ---
+4 
+NYISO’s assessment of whether there is enough generation to serve it, and a static price that may 
+bear no relation to system capability.  That is not how the pro forma OATT was designed and it is 
+not how NYISO serves any other load today.  Since Order No. 888, the Commission has required 
+transmission providers to grant firm service based on the physical capability of the transmission 
+system and objective priority rules, and it has made clear that transmission providers should not 
+use access to transmission service to impose resource adequacy requirements.  Consistent with that 
+framework, NYISO makes its financial firm point-to-point service available to any customer 
+willing to pay congestion charges, without a resource adequacy evaluation, while resource 
+adequacy is addressed separately through the installed capacity market, in which each load-serving 
+entity (“LSE”) must procure capacity to cover all of the firm load it serves.  NYISO’s proposal 
+collapses that distinction for Large Loads alone, severing the link between transmission 
+availability and firm service in a manner that is inconsistent with the pro forma OATT and will 
+deny Eligible Customers representing Large Loads comparable access to the NYISO system and 
+markets.  This inflexible and limiting framework is not consistent with the goals of the Show Cause 
+Order.   
+DCC does not dispute that new load must be planned for and served reliably.  DCC supports 
+LSEs having a plan to serve new load, including Large Loads, and supports efforts to accelerate 
+the entry of new capacity in New York.  But that responsibility already rests with LSEs under 
+NYISO’s capacity market rules, and it is not a reason to deny Large Loads comparable access to 
+the firm transmission service other NYISO customers use today.  If NYISO is concerned that its 
+existing reliability planning processes or capacity market rules will not procure sufficient capacity 
+to keep pace with load growth, the appropriate solution is for NYISO to propose revisions to those 
+rules under Section 205 of the Federal Power Act (“FPA”)—revisions that would apply to all
+--- PAGE 8 ---
+5 
+load—rather than to ration firm transmission service to a single class of customers. 
+The Filing also oversteps the jurisdictional lines drawn by the FPA, which reserves to the 
+states authority over resource adequacy and the curtailment priority of retail customers.  NYISO’s 
+proposal limits firm service for a defined class of retail customers that do not meet a federally-
+imposed Resource Adequacy Impact Standard unless those customers procure new capacity, and 
+relegates the remaining demand of retail customers that do not procure capacity to a non-firm 
+transmission service under which NYISO may direct their curtailment.  NYISO characterizes that 
+non-firm service as voluntary, but where the Resource Adequacy Impact Standard caps the amount 
+of firm service a Large Load may receive, non-firm service for the remaining demand of a Large 
+Load is not a choice; it is the consequence of failing a resource adequacy test or declining a 
+federally prescribed procurement obligation.  FERC-jurisdictional resource procurement mandates 
+and curtailment schemes based on customers’ retail characteristics are the same defects that led 
+the Commission to reject PJM Interconnection, L.L.C.’s (“PJM”) Interim Resource Adequacy 
+Service (“IRAS”) proposal.  
+NYISO’s proposed 18 to 24 month study process—the LLIP—is also unresponsive to the 
+Show Cause Order’s call for a process that timely studies Large Loads and provides “clear and 
+consistent provisions governing how … loads interconnecting to the transmission system will be 
+studied.”12  NYISO’s proposed 18 to 24 month LLIP is far longer than both the 60 to 90 days 
+contemplated in the Show Cause Order and than any other regional transmission organization 
+(“RTO”) or independent system operator (“ISO”) has proposed.  The LLIP also has no mechanism 
+to enforce the limited deadlines NYISO and Transmission Owners have set for their completion 
+of the study process.  Moreover, NYISO’s proposed Physical Infeasibility Screening and multiple-
+ 
+12 Id. at P 50.
+--- PAGE 9 ---
+6 
+round Resource Adequacy Impact Standard evaluation injects uncertainty into the process by 
+incorporating multiple veto points that could doom a project’s progress and viability.  
+  The Filing raises several additional concerns.  NYISO proposes to assess a capacity-based 
+System Reliability Benefit Fee (“SRBF”) associated with customers taking Non-Firm Withdrawal 
+Service on behalf of a Large Load that it procures no capacity for and on Zero Withdrawal Service 
+Loads that are prohibited from ever withdrawing energy from the grid.  NYISO’s transition rules 
+rely on a retroactive June 18, 2026 cutoff that does not reasonably protect the commercial 
+arrangements the Commission directed NYISO to preserve.  And NYISO would leave the 
+substance of its ride-through, ramp-rate, and other operational requirements to ISO procedures that 
+have not yet been issued and will not be filed with the Commission, without providing any period 
+for customers to come into compliance. 
+DCC remains committed to working with NYISO, the NYISO Transmission Owners, the 
+State of New York, and other stakeholders to develop a durable framework that timely integrates 
+Large Loads, protects existing customers from inappropriate cost shifts, and preserves reliability 
+in the region.  But the framework outlined in the Filing will not achieve these objectives, is 
+inconsistent with the directives of the Show Cause Order, and is ultimately at odds with the FPA.  
+DCC respectfully requests that the Commission reject NYISO’s proposal for the reasons set forth 
+below.   
+II. 
+PROTEST 
+A. 
+Conditioning Firm Transmission Service On Resource Adequacy Obligations 
+For Large Loads Is Unduly Discriminatory, Contrary To Open Access, And 
+Inconsistent With The Show Cause Order 
+NYISO currently administers a “financial reservation” transmission model under which it 
+provides a “bid-based, financial rights version of Point-to-Point Transmission Service” in which 
+customers do not “make express, physical reservations of transmission service such as those
+--- PAGE 10 ---
+7 
+contemplated by NITS” but “schedule transmission service implicitly when they submit spot 
+market energy schedules or arrange for bilateral transactions.”13  In effect, “[a]ll desired uses of 
+the transmission system are scheduled to the extent that customers are willing to pay congestion 
+charges, which can be hedged using financial rights.”14  NYISO has explained that its financial-
+based firm point-to-point transmission service is superior to pro forma NITS because “[t]he 
+universe of Resources available for economic commitment and dispatch by the NYISO is larger 
+and more diverse than an individual Transmission Customer’s set of designated network resources 
+under the pro forma OATT.”15  The NYISO OATT also permits customers to request NITS, but 
+NYISO states that it has never received a formal request for NITS.16  
+In the Show Cause Order, the Commission preliminarily found that NYISO’s OATT 
+appears to be unjust and unreasonable because it does not include transmission services that reflect 
+that Eligible Customers taking transmission service on behalf of flexible large loads are willing 
+and able to limit their use of the transmission system under certain conditions.17  The Show Cause 
+Order expressly recognized that the transmission services available to Eligible Customers in 
+NYISO—NITS and firm point-to-point transmission service—“remain just and reasonable options 
+for an Eligible Customer to take on behalf of a flexible large load,” but it preliminarily found that 
+new transmission services should be available to large loads that “are willing and able to limit their 
+withdrawals from the transmission system” to help “avoid inefficient and costly transmission 
+system build-out” and provide more expeditious paths to interconnection.18 
+ 
+13 N.Y. Indep. Sys. Operator, Inc., Docket No. ER25-2680-000, NAESB Compliance Filing and Request for 
+Waivers, Transmittal Letter at 3-4 (June 27, 2025). 
+14 Id. at 4. 
+15 Filing, Transmittal Letter at 119.  
+16 Id. at 118. 
+17 Show Cause Order at P 112. 
+18 Id.
+--- PAGE 11 ---
+8 
+NYISO’s Filing responds to the Show Cause Order by proposing to require that Large 
+Loads be served exclusively through two new transmission services—“Firm Withdrawal Service” 
+and “Non-Firm Withdrawal Service.”19  NYISO proposes to determine a Large Load Project’s 
+eligibility for Firm Withdrawal Service through two separate evaluations: the Resource Adequacy 
+Impact Standard and the Transmission Security Standard.20  Under the Resource Adequacy Impact 
+Standard, a Large Load Project that NYISO determines will not degrade resource adequacy by 
+more than 25 MW, net of any offset by an Associated Resource, is eligible for Firm Withdrawal 
+Service in its full requested amount, subject to resolving any transmission security violations.21  A 
+Large Load Project that exceeds that threshold may obtain the full Firm Withdrawal Service only 
+by bringing a new Associated Resource,22 committed for a 15-year term, to offset its resource 
+adequacy impact.  Otherwise it is limited to whatever amount of firm service allows the Loss of 
+Load Expectation to return to the pre-project level, and the remainder is relegated to Non-Firm 
+Withdrawal Service, which would be subject to price-based curtailment based on a $200/MWh bid 
+cap.23  Separately, if NYISO determines under its Transmission Security Standard that a Large 
+Load Project causes a transmission security violation, the project may either take Non-Firm 
+Withdrawal Service or fund Network Upgrades that mitigate the violation.24    
+ 
+19 NYISO also proposes to establish a “Zero Withdrawal Service Load” which is a Large Load, or portion 
+thereof, that “is not authorized under the ISO OATT to withdraw Energy from the NYS Transmission System” and is 
+served exclusively by co-located, behind-the-meter generation. Filing, Proposed Services Tariff § 2.26; id., 
+Transmittal Letter at 12-13.  
+20 Id., Transmittal Letter at 43-48; id., Proposed OATT, Att. LL §§ 44.8.1.4, 44.8.2. 
+21 Id., Proposed OATT, Att. LL §§ 44.8.1.4.1, 44.8.1.4.1.1, 44.8.1.4.1.2. 
+22 NYISO states that if a “Large Load Project degrades resource adequacy by more than 25 MW, the Large 
+Load Project will be eligible for a partial amount of Firm Withdrawal Service.”  Id., Transmittal Letter at 45.  In 
+practice, this may only be a fraction of the amount of Firm Withdrawal Service requested.  
+23 Id., Proposed OATT, Att. LL §§ 44.6.4.1, 44.6.4.2, 44.6.4.3, 44.8.3.3; id., Att. III, Aff. of James Ross 
+Altman at P 10 (“Altman Affidavit”). 
+24 Id., Transmittal Letter at 42.
+--- PAGE 12 ---
+9 
+The net effect of this framework would be to deny Large Loads comparable access to the 
+financial firm point-to-point service and NITS that is made available to other customers throughout 
+the NYISO markets.  While other customers are granted access to firm service through the NYISO 
+markets as a matter of course, Large Loads only would be given an equivalent level of service if 
+they passed a resource adequacy evaluation that would not be applied to any other customers or 
+brought their own new capacity.  Additionally, while other NYISO customers are provided access 
+to transmission service subject to their willingness to pay congestion charges, Large Loads would 
+be subject to curtailment once prices hit $200/MWh regardless of their willingness to pay.  
+The Show Cause Order did not direct, invite, or contemplate this result.  The Commission’s 
+concern in the Show Cause Order was that NYISO lacked transmission services reflecting the 
+willingness of certain large loads to limit their withdrawals and its proposed remedy was to make 
+additional options available—not to restrict the access of Large Loads to the grid.  While it may 
+be true that NYISO’s new transmission services are specifically intended to accommodate “the 
+unique operational and reliability challenges that providing transmission service to Large Loads 
+presents to the NYISO system,”25 that observation does not justify foreclosing Large Loads from 
+taking the legacy transmission services currently offered under the NYISO OATT.  Indeed, other 
+than generic observations regarding the unique operational characteristics of Large Loads, any 
+explanation of why Large Loads should be denied access to the legacy transmission service 
+available under NYISO’s existing financial reservation model is absent from NYISO’s Filing.  
+As discussed further below, NYISO has not demonstrated that its proposed framework is 
+just and reasonable, not unduly discriminatory, and consistent with the pro forma OATT and open 
+ 
+25 Id., Transmittal Letter at 11.
+--- PAGE 13 ---
+10 
+access principles.26  The Commission has already rejected a similar proposal made by PJM to tie 
+the firmness of service to large loads based on their willingness to meet a federally imposed 
+procurement obligation.27  It should reach the same conclusion with respect to NYISO’s proposal.    
+1. 
+Limiting Firm Withdrawal Service To Projects That Have No Adverse 
+Resource Adequacy Impact Or Bring New Capacity Is Inconsistent 
+With The Pro Forma OATT And Open Access 
+The Commission’s pro forma OATT is intended to ensure that all customers have a 
+comparable opportunity to obtain the firm transmission service necessary to meet their load-
+serving obligations by requiring transmission providers to grant service based on the physical 
+capability of the transmission system and objective priority rules.28  Where existing capability is 
+insufficient, the transmission provider must expand or upgrade its system, or redispatch other 
+customers, to provide the requested service.29  The pro forma OATT does not, however, permit 
+transmission providers to condition firm transmission service on the customer’s procurement of 
+generating capacity.30  To the contrary, under the pro forma OATT, a network customer designates 
+the resources it owns or has committed to purchase so that the transmission provider can plan and 
+operate its system to deliver them.  A firm point-to-point customer need only specify its points of 
+receipt and delivery and the capacity it requests.31  The transmission provider does not judge 
+ 
+26 Promoting Wholesale Competition Through Open Access Non-discriminatory Transmission Services by 
+Public Utilities; Recovery of Stranded Costs by Public Utilities and Transmitting Utilities, Order No. 888, FERC 
+Stats. & Regs. ¶ 31,036, 61 Fed. Reg. 21,540 (1996), order on reh’g, Order No. 888-A, FERC Stats. & Regs. ¶ 31,048, 
+62 Fed. Reg. 12,274 (1997) (“Order No. 888-A”), order on reh'g, Order No. 888-B, 81 FERC ¶ 61,248 (1997), order 
+on reh'g, Order No. 888-C, 82 FERC ¶ 61,046 (1998), aff’d in relevant part sub nom. Transmission Access Pol’y 
+Study Grp. v. FERC, 225 F.3d 667 (D.C. Cir. 2000), aff’d sub nom. New York v. FERC, 535 U.S. 1 (2002); Preventing 
+Undue Discrimination and Preference in Transmission Service, Order No. 890, 118 FERC ¶ 61,119 (2007) (“Order 
+No. 890”), order on reh’g, Order No. 890-A, 121 FERC ¶ 61,297 (2007), order on reh’g, Order No. 890-B, 123 FERC 
+¶ 61,299 (2008) (“Order No. 890-B”). 
+27 PJM Interconnection, L.L.C., 197 FERC ¶ 61,019, at P 94 (2026) (“IRAS Order”).  
+28 See Order No. 888-A, 62 Fed. Reg. 12,274, at 12,469 (pro forma OATT § 13.2), 12,472 (pro forma OATT 
+§§ 15.1-15.2), 12,477 (pro forma OATT § 29.2) (Mar. 14, 1997); Order No. 890 at PP 2, 86. 
+29 Order No. 890 at P 901. 
+30 See Order No. 890-B at PP 172, 175. 
+31 See, e.g., NYISO OATT § 3.1.5.
+--- PAGE 14 ---
+11 
+whether those resources are sufficient to serve the customer’s load, much less condition service on 
+the customer’s procurement of new generation.32   
+The existing NYISO OATT employs these same concepts in the context of NYISO’s 
+financial reservation transmission model.  An Eligible Customer may request firm point-to-point 
+transmission service or NITS.  Neither firm point-to-point transmission service nor NITS requires 
+a study unless specifically requested by the customer or where the requesting customer is a 
+transmission owner that proposes certain upgrades or expansions.33  Firm point-to-point 
+transmission service and NITS are available to any Eligible Customer that is willing to pay 
+congestion costs.34  Under this framework, “NYISO continuously redispatches the transmission 
+system to meet load and support requests for firm transmission service using its bid-based, 
+security-constrained economic dispatch/redispatch process[.]”35  Additionally, an Eligible 
+Customer seeking to interconnect new load to the NYS Power System is subject to a separate study 
+process that evaluates whether the interconnection may degrade the reliability of the transmission 
+system.36  If the study identifies adverse impacts to the transmission system, then NYISO and the 
+Connecting Transmission Owner will identify alternatives to eliminate the impact, including the 
+construction of Network Upgrades or changes to the project.37  
+NYISO’s proposal up-ends this framework.  Under NYISO’s proposed Resource 
+Adequacy Impact Standard, a Large Load whose interconnection will not adversely affect 
+transmission system reliability—as assessed by its Transmission Security Standard—may 
+ 
+32 See Order No. 890-B at PP 172, 175; Order No. 888-A, 62 Fed. Reg. 12,274, at 12,477-78 (pro forma 
+OATT §§ 29.2, 30.1). 
+33 Show Cause Order at PP 21, 26. 
+34 Id. at P 20.  
+35 N.Y. Indep. Sys. Operator, Inc., 151 FERC ¶ 61,157, at P 22 (2015). 
+36 NYISO OATT §§ 3.9, 4.5.8. 
+37 Show Cause Order at P 29.
+--- PAGE 15 ---
+12 
+nevertheless be denied firm service if NYISO determines that its demand would degrade resource 
+adequacy by more than 25 MW.38  The only alternative NYISO provides for a Large Load that is 
+found to have a resource adequacy impact to obtain firm transmission service is for such Large 
+Load or the Eligible Customer that serves it to obtain new capacity to offset the Large Load’s 
+resource adequacy impact.39   
+NYISO’s proposal blurs the line between transmission service and resource adequacy in a 
+manner inconsistent with Commission precedent.40  In particular, the Commission has made clear 
+that transmission providers should not use access to transmission service to impose resource 
+adequacy requirements.  The Commission has explained that “it is not the responsibility of the 
+transmission provider to ensure that the network customer has sufficient resources to meet its 
+load,”41 has declined to require network customers to obtain reserves or backup resources as a 
+condition of transmission service,42 and has made clear that the OATT’s network resource 
+designation requirements “are not intended to replace or replicate resource adequacy 
+requirements.”43  Conditioning access to firm transmission service based on the results of a 
+Resource Adequacy Impact Standard ignores this guidance and transforms NYISO’s framework 
+for interconnecting Large Loads into a resource adequacy program.   
+NYISO has not conditioned access to its other firm transmission services on resource 
+adequacy requirements.  Instead, the installed capacity (“ICAP”) market requires LSEs to procure 
+ 
+38 Filing, Proposed OATT, Att. LL §§ 44.8.1.4, 44.8.2.4; id., Transmittal Letter at 43-45. 
+39 Id., Proposed OATT, Att. LL §§ 44.6.4.1, 44.6.4.2, 44.6.4.3; id., Proposed Services Tariff § 4.1.12; id., 
+Transmittal Letter at 41-42, 107-08. 
+40 See Order No. 890-B at P 172. 
+41 Id. at P 175. 
+42 Id. at P 172. 
+43 Id. at P 175.
+--- PAGE 16 ---
+13 
+capacity to meet all firm load.44  NYISO submits monthly bids on behalf of all LSEs in the ICAP 
+Spot Market Auction, which sets each entity’s obligation and accounts for the capacity it has 
+already certified.45  NYISO’s proposed Resource Adequacy Impact Standard would add a project-
+specific condition on firm transmission service, allowing NYISO to limit the amount of firm 
+service available to a Large Load Project based on its modeled resource adequacy impact even 
+where the transmission system can reliably serve the full request.   
+To the extent that NYISO believes that its existing reliability planning and capacity 
+procurement processes are inadequate to address projected resource adequacy needs, it should 
+propose revisions to these processes under Section 205 of the FPA.  Indeed, “[i]f NYISO 
+determines that its capacity markets are not procuring sufficient capacity to ensure resource 
+adequacy,” the Commission has explained that it “expect[s] that NYISO will first seek to make 
+market rule changes before pursuing” alternatives.46  NYISO has not demonstrated that 
+conditioning access to firm service based on a resource adequacy assessment is just, reasonable, 
+and consistent with Commission open access requirements.  Accordingly, the Commission should 
+reject the proposed restrictions and affirm that Eligible Customers serving Large Loads may take 
+existing firm transmission service on a basis comparable to other Eligible Customers. 
+ 
+44 Filing, Att. II, Affidavit of Zachary T. Smith at PP 16-17 (“Smith Affidavit”); Services Tariff § 5.11. 
+45 Services Tariff §§ 5.11.2, 5.14.1.1. 
+46 N.Y. Indep. Sys. Operator, Inc., 161 FERC ¶ 61,189, at P 63 (2017).  See also N.Y. Indep. Sys. Operator, 
+Inc., et al., Docket No. EL26-69-000, Informational Report Regarding Resource Adequacy Measures and Proposal at 
+4 (July 20, 2026) (explaining to the Commission that “NYISO’s wholesale capacity market is designed to provide 
+sufficient resources required to meet resource adequacy needs and are an important aspect to maintaining reliability 
+of the grid” and that “NYISO’s existing processes, however, continue to provide a strong foundation to attract and 
+retain resources, including in response to the NYISO’s identification of resource deficiencies or reliability needs due 
+to changing system conditions or additions of large loads.”).
+--- PAGE 17 ---
+14 
+2. 
+NYISO’s Proposal To Restrict Large Loads’ Access To Firm 
+Transmission Service Is Unduly Discriminatory  
+a. 
+NYISO’s Proposal Is Unduly Discriminatory Amongst Large 
+Loads And Other Customers 
+Undue discrimination occurs when similarly situated customers are treated differently “for 
+no good reason.”47  A utility proposing disparate treatment must identify factual differences 
+between the customer classes that are “material to the inquiry at hand” and that justify “the specific 
+rate differences” proposed.48  The relevant inquiry here is the terms on which a transmission 
+customer may obtain firm transmission service to serve load.  NYISO has not identified any 
+characteristic of Large Loads that justifies conditioning access to firm transmission service on a 
+resource adequacy test or requirement to bring new capacity. 
+NYISO’s justification for limiting Large Loads’ access to firm transmission service rests 
+primarily on generalized observations about Large Loads and the state of resource adequacy in 
+New York.  NYISO says that New York faces resource adequacy needs beginning in 2033, that 
+large load growth contributes to those resource adequacy deficiencies, and that the speed at which 
+large loads can be integrated outpaces the development of new resources.49  But NYISO’s own 
+resource adequacy analysis attributes New York’s projected deficiency to “the convergence of 
+several trends,” including “growing electricity demand, greater uncertainty and limitations 
+regarding assistance from neighboring regions, and significant reductions in available in-state 
+energy supply.”50  And, while Large Loads may contribute to resource adequacy needs, they do 
+not contribute to such deficiencies any more than other load.  After all, every MW of demand 
+ 
+47 Consol. Edison Co. of N.Y., Inc. v. FERC, 45 F.4th 265, 282 (D.C. Cir. 2022). 
+48 N.Y. Indep. Sys. Operator, Inc., 162 FERC ¶ 61,124, at P 10 (2018); Pub. Serv. Co. of Ind. v. FERC, 575 
+F.2d 1204, 1212 (7th Cir. 1978). 
+49 Filing, Altman Affidavit at PP 11-18; id., Transmittal Letter at 45. 
+50 Id., Altman Affidavit at P 14.
+--- PAGE 18 ---
+15 
+contributes equally to the need for capacity, whether it is consumed by a 60 MW data center or by 
+sixty 1 MW commercial customers.51  NYISO’s Filing does not adequately explain why Large 
+Loads are singled out and subject to conditions on their service that no other customer is. 
+A simple example illustrates the unduly discriminatory nature of NYISO’s proposal.  
+Suppose two Eligible Customers each seek service for new demand that contributes 200 MW of 
+coincident peak demand in the same Capacity Region.  The first Eligible Customer serves many 
+commercial and residential customers, none of which individually reaches 50 MW or meets 
+NYISO’s proposed definition of Large Load.  The second serves two 100 MW data centers.  
+Assuming that the load the two Eligible Customers serve has comparable load profiles, the 
+resource adequacy impact of the two requests is identical.  Yet under NYISO’s proposal, the first 
+Eligible Customer receives firm service for its demand as a matter of course by simply 
+participating in the NYISO markets.  The second must either demonstrate that its load will not 
+degrade resource adequacy by more than 25 MW or enter into a 15-year commitment that brings 
+a new resource online unless it is willing to accept non-firm transmission service.  The 
+distinguishing factor between the two Eligible Customers is not the impact on resource adequacy 
+of the loads they will respectively serve, but the identity and characteristics of the retail customer 
+being served. 
+In short, under NYISO’s proposal, the terms and conditions of firm transmission service 
+differ based on the characteristics of the retail customers being served.  A commercial or industrial 
+facility of 50 MW or more must satisfy a resource adequacy test, bring its own new capacity, or 
+accept non-firm service.  An equal quantity of demand from smaller customers receives firm 
+service without condition.  Those distinctions track the characteristics of retail customers, not any 
+ 
+51 See BNP Paribas Energy Trading GP v. FERC, 743 F.3d 264, 268-69 (D.C. Cir. 2014).
+--- PAGE 19 ---
+16 
+difference in the service they receive from the transmission system or in their contribution to the 
+need for capacity.  Differences of that kind are not “material to the inquiry at hand” and cannot 
+justify the disparate treatment NYISO proposes.52 
+NYISO’s justifications for its disparate treatment of Large Loads echo the sort of “generic 
+references to . . . retail customer characteristics” that the Commission found lacking in PJM’s 
+attempt to impose similar restrictions on large loads’ ability to obtain firm transmission service as 
+part of its IRAS proposal.53  In that proceeding, PJM proposed to require LSEs serving new large 
+loads to bring new capacity in an amount at least equal to the load’s peak demand or have that load 
+be subject to curtailment.54  The Commission found that PJM had not justified treating LSEs 
+“differently in the resource adequacy context based on the characteristics of their retail customers,” 
+emphasizing that PJM’s capacity construct “has treated all load taking NITS comparably, 
+procuring capacity on its behalf regardless of retail customer class or whether the load is new or 
+existing.”55  The same can be said for NYISO: each NYISO load serving entity must procure 
+unforced capacity in an amount equal to its unforced capacity obligation regardless of the type of 
+load that contributes to its capacity obligation;56 yet, it proposes to impose more restrictive terms 
+and conditions for access to transmission service based on the characteristics of the retail 
+customers being served.     
+NYISO attempts to characterize its proposal as “much closer” to Southwest Power Pool, 
+Inc.’s (“SPP”) Conditional High Impact Large Load Service (“CHILLS”) than PJM’s IRAS.57  But 
+ 
+52 N.Y. Indep. Sys. Operator, Inc., 162 FERC ¶ 61,124, at P 10 (2018); Dynegy Midwest Generation, Inc. v. 
+FERC, 633 F.3d 1122, 1127 (D.C. Cir. 2011). 
+53 IRAS Order at P 94. 
+54 Id. at PP 1, 12, 54. 
+55 Id. at P 94. 
+56 Services Tariff § 5.11.2. 
+57 See Filing, Transmittal Letter at 92; id., Smith Affidavit at P 31.
+--- PAGE 20 ---
+17 
+NYISO’s contention overlooks that CHILLS is an interim, as-available service that supplements 
+SPP’s existing firm services, allowing large loads to take service before sufficient designated 
+resources or Network Upgrades are in place to support long-term firm service through existing 
+tariff processes.58  CHILLS does not deny large loads access to SPP’s existing firm services or 
+condition those services on criteria that do not apply to other loads.  NYISO, by contrast, proposes 
+to replace firm transmission service for Large Loads with a single firm transmission service 
+offering that’s availability is conditioned on a resource adequacy test and new capacity 
+requirements that apply to no other customers in NYISO.  SPP’s offering of firm transmission is 
+not so limited. 
+b. 
+NYISO’s Proposal Discriminates Amongst Large Loads    
+NYISO’s proposal to condition firm transmission service on satisfaction of the Resource 
+Adequacy Impact Standard or obtaining new capacity is also unduly discriminatory amongst Large 
+Loads.  Specifically, NYISO’s proposal to allow the New York Department of Public Service 
+(“NYDPS”) to exempt selected Large Load Projects from satisfying the Resource Adequacy 
+Impact Standard will result in certain Large Loads having access to Firm Withdrawal Service while 
+other Large Loads that have the same or even less impact on resource adequacy would be required 
+to obtain new capacity to receive the same firm service.59  NYISO’s proposal to grant certain state-
+preferred Large Loads access to firm transmission service without the conditions it will impose on 
+non-exempt Large Loads is inconsistent with open access requirements and unduly discriminatory.   
+The Commission has repeatedly rejected proposals to grant priority access to FERC-
+jurisdictional service based on a state or retail regulator’s preference.  For instance, in Xcel, the 
+Commission rejected a proposal to allow resources selected through a state resource solicitation 
+ 
+58 Show Cause Order at PP 18-19 (citing Sw. Power Pool, Inc., 195 FERC ¶ 61,196 (2026)). 
+59 Filing, Proposed OATT, Att. LL § 44.1 (definition of State Exempt Large Load Project); id. § 44.8.1.5.
+--- PAGE 21 ---
+18 
+process to “jump ahead in the queue,” finding that it would unduly discriminate against customers 
+“that are not part of the state-sponsored bidding process,” which “must be allowed to compete in 
+the wholesale energy market on an equal footing,” and stating that it “cannot endorse this type of 
+discriminatory treatment.”60  Additionally, in 2024, the Commission rejected the Midcontinent 
+Independent System Operator, Inc.’s (“MISO”) proposed exemption from its interconnection 
+queue cap for requests designated by a Relevant Electric Retail Regulatory Authority (“RERRA”), 
+finding that the exemption had “not been shown to be consistent with the Commission’s … open 
+access requirements” because it would “create priority access to the generator interconnection 
+process for the exempted classes.”61  And, in 2025, the Commission rejected MISO’s Expedited 
+Resource Addition Study (“ERAS”), which would have expedited the interconnection of projects 
+accompanied by a RERRA certification, finding that MISO had not shown the process to be 
+“sufficiently targeted” to the resources needed to meet the identified need and that, while it is 
+appropriate for state regulators to communicate their resource adequacy needs, MISO “must ensure 
+that this proposal is aligned with the Commission’s open access principles in an objective and 
+transparent manner.”62  As the Commission has explained, “[s]tate support for specific resources 
+does not necessarily equate with a resource’s ability to meet . . . identified near-term resource 
+adequacy needs.”63 
+NYISO’s State Exempt Large Load Project mechanism has the same defects the 
+Commission identified in these proceedings.  Like MISO’s queue cap exemption and ERAS, the 
+State Exempt Large Load Project mechanism confers superior access to jurisdictional service on 
+ 
+60 Xcel Energy Operating Co., 106 FERC ¶ 61,260, at PP 22-23 (2004).  See also Xcel Energy Operating 
+Co., 107 FERC ¶ 61,313, at PP 23, 26 (2004). 
+61 Midcontinent Indep. Sys. Operator, Inc., 186 FERC ¶ 61,054, at PP 170, 176, 177 & n.413 (2024), order 
+on reh’g, 187 FERC ¶ 61,031 (2024). 
+62 Midcontinent Indep. Sys. Operator, Inc., 191 FERC ¶ 61,131, at PP 201, 203 (2025) (“ERAS Order”). 
+63 PJM Interconnection, L.L.C., 190 FERC ¶ 61,084, at P 128 (2025).
+--- PAGE 22 ---
+19 
+customers selected by a state regulator and contains no tariff criteria tying the selection to any 
+reliability need.  NYDPS’s criteria for selecting State Exempt Large Load Projects will be 
+established, if at all, in a state proceeding and will not be on file with the Commission.64  And, like 
+the queue cap exemption, it is not bounded by any limit other than the reliability criterion itself.   
+Indeed, NYISO’s proposal goes even further than MISO’s ERAS in certain respects.  
+ERAS would have affected only the order and speed with which projects were studied, but projects 
+that did not receive a RERRA certification remained eligible for the same interconnection service 
+through MISO’s standard interconnection process.  Additionally, customers that participated in 
+ERAS were only given access to interconnection service on an expedited basis subject to agreeing 
+to more restrictive terms and conditions of service.65  Under NYISO’s proposal, the State Exempt 
+designation will allow Large Loads selected by the state to obtain access to firm service on 
+decidedly better terms and conditions than other Large Loads.  Allowing state preferences to 
+dictate the terms of jurisdictional service is inconsistent with the FPA.  As Commissioner See 
+explained in rejecting ERAS, a proposal that “outsources the … selection process altogether” 
+leaves the Commission unable to perform its statutory role, because “the Commission cannot 
+evaluate criteria that do not yet exist….”66 
+NYISO’s invocation of cooperative federalism does not change this analysis.67  
+Cooperative federalism describes a framework in which states and the federal government work 
+together on areas where their interests and jurisdictional mandates overlap.  But the provision of 
+ 
+64 Filing, Transmittal Letter at 45; id., Altman Affidavit at P 38. 
+65 ERAS Order at P 10 (recognizing that requests proceeding through ERAS were subject to “certain 
+requirements and obligations . . . that would not apply to other interconnection requests, including commercial 
+operation date requirements, greater site control requirements, a greater application fee and milestone payments, and 
+a requirement to pay for all network upgrades documented in the [generator interconnection agreement] even if the 
+interconnection customer withdraws its request”). 
+66 Id. (Comm’r See, concurring at PP 6-7). 
+67 See Filing, Transmittal Letter at 47-48.
+--- PAGE 23 ---
+20 
+interstate transmission service is not such an area.  Congress has made clear that the terms of 
+interstate transmission service are committed to the Commission’s exclusive jurisdiction.68  And 
+whatever authority New York has over retail service and resource planning, NYISO may not allow 
+that authority to dictate unduly discriminatory and preferential terms of FERC-jurisdictional 
+transmission service.69  The Commission should reject NYISO’s State Exempt Large Load Project 
+mechanism as unduly discriminatory and preferential and inconsistent with the requirements of 
+the FPA.  
+B. 
+NYISO’s Restrictions On Firm Service And Price-Based Curtailment 
+Framework Are Inconsistent With The FPA’s Jurisdictional Limits 
+The FPA grants the Commission jurisdiction over the transmission of electric energy in 
+interstate commerce and wholesale sales of electric energy in interstate commerce, but it “limits 
+FERC’s regulatory reach, and thereby maintains a zone of exclusive state jurisdiction” by 
+reserving to the states authority over “any other sale”—most notably, any retail sale—and over 
+facilities used for the generation of electric energy.70  Although the wholesale and retail markets 
+are “inextricably linked,” the Commission may not approve a rule that “specifies terms of sale at 
+retail,” “no matter how direct, or dramatic,” its impact on wholesale rates.71  Nor may the 
+Commission approve tariff provisions that “target” matters reserved to the states or permit a utility 
+to accomplish indirectly through a jurisdictional tariff what it could not accomplish directly.72   The 
+Show Cause Order itself recognized these limits, acknowledging that states will continue to 
+ 
+68 New York v. FERC, 535 U.S. 1, 20 (2002). 
+69 Hughes v. Talen Energy Mktg., LLC, 578 U.S. 150, 164 (2016). 
+70 16 U.S.C. § 824(b)(1); FERC v. Elec. Power Supply Ass’n, 577 U.S. 260, 264-66 (2016) (“EPSA”). 
+71 EPSA, 577 U.S. at 265, 280. 
+72 Oneok, Inc. v. Learjet, Inc., 575 U.S. 373, 385 (2015); Hughes v. Talen Energy Mktg., LLC, 578 U.S. 150, 
+163-64 (2016).
+--- PAGE 24 ---
+21 
+regulate “the specific terms of retail sales to large load” and that states have “exclusive authority 
+over resource planning and the generation mix within their boundaries.”73 
+NYISO’s proposal fails to remain within the jurisdictional bounds of the FPA.  NYISO 
+itself acknowledges that its proposal raises jurisdictional questions in light of the Commission’s 
+rejection of PJM’s similar IRAS proposal.74  NYISO thus attempts to distinguish IRAS on the 
+grounds that NYISO does not propose a mandatory load reduction service or compensation for 
+curtailment, but merely offers a voluntary non-firm transmission service to “differently situated 
+loads.”75  NYISO’s characterization does not withstand scrutiny.  As explained below, NYISO’s 
+proposal conditions the availability of firm service to a class of retail customers on those 
+customers’ resource adequacy impacts and their procurement of new capacity—matters reserved 
+to the states—and subjects the retail customers that do not satisfy those conditions to curtailment 
+based on their retail characteristics.  The jurisdictional defects the Commission identified in PJM’s 
+IRAS proposal are thus equally present in NYISO’s proposal in this proceeding. 
+1. 
+NYISO’s Resource Adequacy Impact Standard And New Capacity 
+Requirement Intrude On State Authority Over Resource Adequacy 
+Under the FPA, states “retain the right to regulate the facilities responsible for the 
+generation of electric energy,”76 and “it is up to the states to make sure that enough electricity is 
+generated to safely and reliably meet users’ needs.”77  Courts have thus explained that states “are 
+largely responsible for meeting the core policy goal of achieving ‘resource adequacy.’”78  FERC 
+itself has concurred, noting that “[r]esource adequacy is a matter that has traditionally rested with 
+ 
+73 Show Cause Order at PP 48, 53, 100, 119. 
+74 Filing, Transmittal Letter at 91 (“The NYISO is mindful that there [are] questions [that] may be raised 
+regarding the jurisdictional status of its curtailment proposal.”). 
+75 Id. at 91-92. 
+76 New England Power Generators Ass’n, Inc. v. FERC, 757 F.3d 283, 285 (D.C. Cir. 2014). 
+77 Michigan v. Dep’t. of Energy, 191 F.4th 677, 682 (D.C. Cir. 2026). 
+78 Id.
+--- PAGE 25 ---
+22 
+the states, and it should continue to rest there.”79  Consistent with this framework, the New York 
+State Public Service Commission responded to the Show Cause Order by noting that the FPA gives 
+it “the primary role in ensuring the adequacy of generation resources in New York,” and that “any 
+proposals to address the issue of resource adequacy … would concern [its] fundamental 
+responsibilities and jurisdiction.”80 
+NYISO’s proposal to condition access to firm transmission service on Large Loads’ ability 
+to satisfy a Resource Adequacy Impact Standard invades the role the FPA has reserved for states 
+as the entity ultimately responsible for resource adequacy.  Under NYISO’s proposal, it will 
+measure the extent to which a Large Load Project “degrades resource adequacy” over a ten-year 
+study horizon, net of “any offset by an Associated Resource.”81  If that degradation exceeds 25 
+MW, the project is limited to a partial amount of firm service, with the remainder relegated to Non-
+Firm Withdrawal Service in whatever amount is needed “to bring the Loss of Load Expectation to 
+the pre-project level.”82  The only way for such load to obtain firm service is to bring new capacity 
+onto the system by contracting with a new Associated Resource for a 15-year term to offset its 
+resource adequacy impact.83  In effect, under its Resource Adequacy Impact Standard, NYISO 
+alone would decide whether there is sufficient generation supply in New York to serve a given 
+Large Load and, if not, limit the level of service that a Large Load may receive or require it to 
+procure new capacity.   
+ 
+79 Devon Power, LLC, 109 FERC ¶ 61,154, at P 47 (2004). 
+80 N.Y. Indep. Sys. Operator, Inc., Docket No. EL26-69-000, Notice of Intervention and Preliminary 
+Comment of the New York State Public Service Commission at 2-5 (July 9, 2026) (internal citations omitted). 
+81 Filing, Proposed OATT, Att. LL § 44.8.1.4.1.  A “Large Load Project” is defined as an “Eligible 
+Customer’s proposed Load.”  Id. § 44.1.  A “Load,” in turn, is defined as a “consumer of Energy or the amount of 
+Energy . . . or demand . . . consumed by certain customers.”  OATT § 1.12 (defining Load). 
+82 Filing, Proposed OATT, Att. LL §§ 44.8.1.4.1.1, 44.8.1.4.1.2. 
+83 Id. §§ 44.6.4.1.1, 44.6.4.3.1, 44.8.3.3; id., Transmittal Letter at 41-42.
+--- PAGE 26 ---
+23 
+The FPA does not permit NYISO to direct New York’s resource adequacy requirements in 
+this manner.  As the D.C. Circuit recently explained, the FPA “contemplates incidental federal 
+control of only those generation practices that ‘directly affect’” the Commission’s authority over 
+wholesale rates or interstate transmission while “[i]t is the states—informed by federal, regional, 
+and load-serving entities’ assessments of available supply and reliability needs—that bear the 
+responsibility to plan for and avert reliability risks on an ongoing basis.”84  RTOs and ISOs support 
+that state function by modeling resource needs and administering capacity markets, but those tools 
+“provide an additional benchmark, not a substitute, for state reliability requirements.”85  NYISO’s 
+Resource Adequacy Impact Standard would not merely inform the State of New York’s resource 
+adequacy determinations.  It would make determinations, on a project-by-project basis, whether 
+there are sufficient resources in New York to serve a particular new retail load and, if there is not, 
+require that new generation must be built before that load may receive firm service.   
+NYISO’s Filing confirms that the Resource Adequacy Impact Standard intrudes into 
+resource adequacy matters the FPA reserves to the states.  NYISO, for instance, explains that the 
+Resource Adequacy Impact Standard’s purpose is to prevent Large Loads “from adversely 
+impacting resource adequacy”86 and NYISO justifies it as necessary to address a projected 
+statewide resource deficiency.87  But it is not NYISO’s role to determine whether the state needs 
+additional resources and to require that additional generation be built.  As the D.C. Circuit recently 
+made clear, “it is up to the states to make sure that enough electricity is generated to safely and 
+reliably meet users’ needs,” not NYISO’s.88   
+ 
+84 Michigan v. Dep’t. of Energy, 191 F.4th 677, 681 (D.C. Cir. 2026) (citing EPSA, 577 U.S. at 278). 
+85 Id. at 685. 
+86 Filing, Altman Affidavit at P 10. 
+87 Id., Transmittal Letter at 43-48; id., Altman Affidavit at PP 10-18. 
+88 Michigan v. Dep’t. of Energy, 191 F.4th 677, 682 (D.C. Cir. 2026).
+--- PAGE 27 ---
+24 
+NYISO’s State Exempt Large Load Project mechanism does not remedy its proposal’s 
+intrusion on matters the FPA leaves to the states.  NYISO asserts that the mechanism “would 
+preserve state authority by enabling the NYDPS to determine that certain Large Loads should be 
+allowed to receive firm service even if they would otherwise individually exceed the NYISO’s 
+Resource Adequacy Impact Standard.”89  But authority over resource adequacy belongs to New 
+York under the FPA.  The fact that NYISO may allocate a role to the State to select a limited 
+number of projects that will not be subject to the Resource Adequacy Impact Standard does not 
+make the whole of the proposal permissible.  If anything, the State Exempt Large Load Project 
+mechanism confirms that for every non-exempt project it is NYISO that is exceeding the 
+jurisdictional bounds drawn by the FPA by imposing resource adequacy requirements on them.  In 
+short, the State Exempt Large Load Project mechanism provides New York the option to select a 
+subset of projects that will not be subject to NYISO’s resource adequacy requirements, but it does 
+not demonstrate that imposing NYISO’s Resource Adequacy Impact Standard on non-exempt 
+Large Loads is consistent with the role the FPA reserves to states over resource adequacy. 
+NYISO’s reliance on the Supreme Court’s observation in EPSA that “the wholesale and 
+retail markets in electricity . . . are not hermetically sealed from each other” also does not cure the 
+jurisdictional defects of its Resource Adequacy Impact Standard.90  The Commission’s demand 
+response rule that the Court upheld in EPSA did not intrude on state jurisdiction because it 
+governed only what wholesale market operators would pay for wholesale demand response bids 
+while preserving state authority by allowing states to prohibit their retail customers from 
+participating.91  NYISO’s Resource Adequacy Impact Standard does neither of these things.  It 
+ 
+89 Filing, Transmittal Letter at 47. 
+90 Id. at 48 (quoting EPSA, 577 U.S. at 281). 
+91 See EPSA, 577 U.S. at 278-81.
+--- PAGE 28 ---
+25 
+does not set any wholesale rate or market rule; it decides whether a particular retail customer’s 
+demand will receive firm transmission service based on the state of resource adequacy in New 
+York.  And it affords the State no ability to categorically remove itself and the Large Loads it 
+regulates from the Resource Adequacy Impact Standard’s reach.   
+2. 
+FERC Lacks Jurisdiction To Impose A New Capacity Procurement 
+Obligation As A Condition Of Firm Service  
+Conditioning access to firm transmission service on a Large Load procuring capacity to 
+meet its load oversteps the jurisdictional boundaries established by Congress. Courts have 
+previously found that requiring retail customers to obtain their own power supply is an obligation 
+that the Commission has no jurisdiction to impose.  For instance, in EPSA, the Supreme Court 
+explained that a federally imposed retail procurement obligation would run afoul of the FPA’s 
+jurisdictional limits.  Specifically, the Court explained that a Commission rule “compelling every 
+consumer to buy a certain amount of electricity on the retail market” would exceed FERC’s 
+authority, even though it would “necessarily determine the load purchased on the wholesale market 
+too,” because “it specifies terms of sale at retail—which is a job for the States alone.”92  A 
+requirement that a retail customer procure a specified quantity of new generating capacity as a 
+condition of being granted access to firm service is a requirement of precisely that kind: it dictates 
+what a retail customer must buy and in what amount, before it may receive firm service.   
+The Commission applied the principles articulated in EPSA in finding that PJM’s IRAS 
+proposal “appear[ed] to place obligations directly on Eligible New Large Loads, which are, for the 
+most part, retail customers,” and that it dictated “which retail customers taking retail service will 
+be curtailed.”93  NYISO’s proposal shares both defects.  It places a procurement obligation on a 
+ 
+92 EPSA, 577 U.S. at 280. 
+93 IRAS Order at P 77.
+--- PAGE 29 ---
+26 
+defined class of retail customers and it specifies that the retail customers that fail to satisfy that 
+obligation will be served on a curtailable basis.  NYISO’s argument that a Large Load may 
+“voluntarily” elect Non-Firm Withdrawal Service rather than procure new capacity does not 
+change the analysis.94  PJM’s IRAS proposal offered the same choice—bring new capacity or be 
+subject to load reduction—and the Commission nevertheless found that it impermissibly imposed 
+obligations on retail customers.95  A choice between complying with a federally prescribed 
+procurement mandate and accepting interruptible service is not the kind of voluntary participation 
+the Supreme Court found preserved state authority in EPSA, where state regulators retained the 
+ability to prohibit their retail customers from participating altogether. 
+Since EPSA, Congress has further confirmed that conditioning service to load on the 
+procurement of new generation is a matter for the states.  Specifically, the Bipartisan American 
+Affordability and Jobs Act of 2026 (“BAAJA”) expressly provides that “a State may, with respect 
+to retail electric service to computational load owners and computational load operators,” 
+condition the provision of retail service “on the procurement, construction, or contracting by the 
+computational load owner or computational load operator for new generation resources sufficient 
+to serve the demand of the computational load site.”96  BAAJA thus makes clear that imposing 
+requirements on retail customers to procure new capacity is something that falls within the 
+jurisdiction of state authorities. 
+That NYISO’s proposal imposes a resource procurement obligation on certain retail 
+customers should be clear from the consequences a Large Load incurs if it has an adverse resource 
+ 
+94 See Filing, Transmittal Letter at 91; id., Smith Affidavit at PP 29-30. 
+95 IRAS Order at PP 12, 77, 81. 
+96 Bipartisan American Affordability and Jobs Act of 2026, Pub. L. No. 119-155 § 2107(c)(1)(D), 140 Stat. 
+1142 (enacted Dec. 3, 2026).
+--- PAGE 30 ---
+27 
+adequacy impact and does not bring its own new capacity.  Under NYISO’s Resource Adequacy 
+Impact Standard, if a Large Load Project that has been found to have an adverse resource adequacy 
+impact does not obtain new capacity, its only option for the portion of its project deemed to 
+adversely affect resource adequacy would be to take Non-Firm Withdrawal Service.  Non-Firm 
+Withdrawal Service is subject to curtailment whenever a Large Load’s nodal LBMP reaches 
+$200/MWh and subject to a lower priority than NYISO’s other transmission services.97  This 
+means that the only practical option for a Large Load Project with a resource adequacy impact to 
+avoid price-based and other curtailment of transmission service is to obtain new capacity to offset 
+its resource adequacy impact.   
+NYISO’s primary response to the concern that its proposal imposes obligations directly on 
+retail customers is that no obligation has been imposed on a Large Load because it can always 
+elect to take Non-Firm Withdrawal Service.98  In support, NYISO relies on the Commission’s 
+statement in the IRAS Order that a non-firm service similar to PJM’s non-firm contract demand 
+transmission service “might be considered as a potential avenue” to achieve some of IRAS’s aims 
+and notes that it is not proposing “to mandate any load reduction service of the kind presented [in] 
+IRAS.”99  But under NYISO’s proposal, Non-Firm Withdrawal Service is effectively a mandatory 
+load reduction service that a Large Load is assigned when it fails the Resource Adequacy Impact 
+Standard and does not bring its own new capacity.  Non-Firm Withdrawal Service is not an option 
+a Large Load elects in exchange for faster or less costly service.  NYISO’s own tariff reflects this 
+in defining Non-Firm Withdrawal Service as the service offered to Large Loads “that have 
+ 
+97 Filing, Transmittal Letter at 88. 
+98 Id. at 91 (“Instead, the NYISO is proposing a new category of service to differently situated loads (i.e., 
+loads voluntarily choosing to be served via Non-Firm Withdrawal Service instead of Firm Withdrawal Service).”). 
+99 Id. (quoting IRAS Order at P 111).
+--- PAGE 31 ---
+28 
+exceeded the permissible impact on the resource adequacy and/or transmission security 
+evaluations,” and states that NYISO will provide Non-Firm Withdrawal Service if the Large Load 
+“is determined not to be eligible for Firm Withdrawal Service.”100   
+Finally, although NYISO suggests that references in its Filing to Large Loads “are meant 
+to encompass instances where a Transmission Customer is taking the services on a Large Load’s 
+behalf” and thus “should not be construed as indicating that Firm or Non-Firm Withdrawal 
+Services are not Commission-jurisdictional forms of transmission service,” 101 there should be little 
+question that the obligation to procure new capacity in order to obtain Firm Withdrawal Service 
+falls directly on the Large Load under NYISO’s proposal.  The plain language of NYISO’s Filing 
+makes clear that it is imposing an obligation directly on certain retail customers to procure new 
+capacity.  For instance, NYISO’s transmittal letter explains that the Resource Adequacy Impact 
+Standard “places responsibility for the Large Load Project’s impacts to the transmission system 
+with the Large Load.”102  More significantly, NYISO’s Associated Resource Attestation Form, 
+which must be submitted with an application to obtain Firm Withdrawal Service for projects that 
+are determined to have an adverse resource adequacy impact, must be executed by “representatives 
+of the Large Load Project.”103  And the Large Load itself is a party to the Transmission Service 
+Agreement when it is not its own LSE.104   
+3. 
+NYISO’s Proposal To Curtail Customers Based On Their Retail 
+Characteristics Is Inconsistent With The FPA 
+NYISO’s proposal establishes a curtailment framework that differentiates among retail 
+customers based on their retail characteristics.  NYISO’s proposed LLIP applies only to 
+ 
+100 Id., Proposed OATT §§ 3A (Preamble), 3A.1.2. 
+101 Id., Transmittal Letter at 12. 
+102 Id. at 44. 
+103 Id., Proposed OATT, Att. LL § 44.6.3.5. 
+104  Id., Att. B § 1.0.
+--- PAGE 32 ---
+29 
+“commercial or industrial Load” with a peak of 50 MW or more, and it excludes entire categories 
+of retail customers—including public safety facilities, providers of essential services such as 
+emergency medical services and public water supply and treatment—regardless of their size.105  
+The class of retail customers that is encompassed in NYISO’s proposed definition of Large Load 
+is, in turn, singled out, prohibited from taking legacy transmission services, and ultimately required 
+to take Non-Firm Withdrawal Service unless a Large Load can pass NYISO’s Resource Adequacy 
+Impact Standard or obtains new capacity to meet its demand.  Taken together, this framework 
+ensures that, all else being equal, retail customers that are defined as Large Load will receive an 
+inferior level of transmission service and be subject to federally prescribed curtailment before retail 
+customers that NYISO has excluded from the definition of Large Load.106  The FPA does not 
+permit NYISO to target a subset of retail customers in this manner.  
+Courts and the Commission have recognized that both the curtailment of retail customers 
+and the establishment of curtailment priorities among them are matters that fall outside the 
+Commission’s jurisdiction.107  Although courts have found that programs that are carefully crafted 
+to preserve the ability for states to regulate their retail customers—such as the Commission’s 
+wholesale demand response program that allowed states to prohibit retail customers from offering 
+demand response into wholesale markets—are consistent with the FPA’s jurisdictional limits, 
+NYISO’s proposal is not so carefully crafted.  Rather, NYISO’s proposal will curtail retail 
+customers that meet the definition of Large Load, if those customers are found to have a resource 
+adequacy impact or do not bring their own new capacity, earlier than other customers.  The State 
+ 
+105 Id., Att. LL §§ 44.3.1.1, 44.3.1.2. 
+106 Id. § 3A.1.2; id., Proposed Services Tariff § 21.4.7; id., Smith Affidavit at P 57. 
+107 N. States Power Co. v. FERC, 176 F.3d 1090, 1096 (8th Cir. 1999); IRAS Order at PP 77, 81, 95; Tri-
+State Generation & Transmission Ass’n, 193 FERC ¶ 61,070, at PP 49-50 (2025).
+--- PAGE 33 ---
+30 
+of New York has no ability, outside of the limited State Exempt Large Load Project mechanism, 
+to establish a different curtailment priority than what NYISO has included in its tariff.      
+The extent to which NYISO’s proposal overrides state authority over retail curtailment 
+priorities is clear from NYISO’s proposed tariff language.  Specifically, NYISO’s proposed OATT 
+revisions state that: 
+• “Non-Firm Withdrawal Service is a service offered to controllable Large Loads that 
+have exceeded the permissible impact on the resource adequacy and/or 
+transmission security evaluations (without having completed the identified 
+mitigation).”108 
+ 
+• “Large Loads taking Non-Firm Withdrawal Service are eligible to withdraw Energy 
+subject to a mandatory bid cap of $200/MWh.”109 
+ 
+• “Non-Firm Withdrawal Service shall have a lower Curtailment priority than a 
+Resource taking Firm Transmission Service, including Firm Withdrawal Service. 
+Large Loads that are not subject to the Large Load Integration Procedures set forth 
+in Section 44.3.1 of this ISO OATT are not eligible for Non-Firm Withdrawal 
+Service.”110 
+ 
+The collective effect of this tariff language is that NYISO has (1) identified a subset of retail 
+customers, (2) established conditions under which those retail customers will be curtailed, and (3) 
+set the curtailment priority of retail customers relative to other customers.  There should thus be 
+little question that what NYISO has proposed is a retail curtailment scheme which results in the 
+“curtailment of electrical transmission on native/retail consumers …. [and] falls outside of the 
+FPA’s specific grant of authority to FERC.”111     
+The extent to which NYISO’s curtailment framework intrudes on matters that the FPA has 
+reserved to the states should be clear from a cursory review of New York laws establishing 
+ 
+108 Filing, Proposed OATT § 3A.1.2. 
+109 Id. 
+110 Id. 
+111 N. States Power Co. v. FERC, 176 F.3d 1090, 1096 (8th Cir. 1999).
+--- PAGE 34 ---
+31 
+curtailment priorities.  For instance, N.Y. Energy Law § 5-117(1)(a) provides the President of the 
+New York State Energy Research and Development Authority (“NYSERDA”) with the ability, 
+when there is an energy or fuel supply emergency, to “[a]llocate available supplies of energy or 
+energy resources among areas, users, persons or categories of persons or users,” while giving 
+“priority to energy and energy resources use essential to public health and safety,” and “thereafter 
+attempt to allocate the remaining supply equitably and in a manner designed to avoid undue 
+hardship.”112  NYISO’s proposed curtailment priority would override the NYSERDA President’s 
+discretion over how remaining supplies of energy are allocated equitably in times of energy supply 
+emergencies by curtailing Large Loads taking Non-Firm Withdrawal Service regardless of any 
+curtailment order set by the President.  
+The fact that NYISO’s proposal will allow the NYDPS to exempt a subset of Large Loads 
+from New York’s curtailment scheme does not cure the proposal’s jurisdictional defect.  If 
+anything, NYISO’s State Exempt Large Load Project mechanism merely confirms that the 
+decision as to which retail customers will receive firm service and which will be curtailable is one 
+in which the state has a legitimate and primary interest.113  If, as NYISO concedes, New York has 
+authority to decide that particular Large Loads should receive firm service notwithstanding their 
+resource adequacy impacts,114 then the default rule NYISO imposes on every other Large Load is 
+a federal determination of the same retail question.  NYISO cannot simultaneously maintain that 
+the State has authority to decide which Large Loads receive firm service and that NYISO may 
+make that decision, through its own tariff, for every other Large Load the state has not designated. 
+ 
+112 N.Y. Energy Law § 5-117(1)(a). 
+113 See Filing, Transmittal Letter at 47; id., Altman Affidavit at PP 37-38. 
+114 Id., Transmittal Letter at 47 (“[T]he NYISO’s proposal would preserve state authority by enabling the 
+NYDPS to determine that certain Large Loads should be allowed to receive firm service even if they would otherwise 
+individually exceed the NYISO’s Resource Adequacy Impact Standard.”).
+--- PAGE 35 ---
+32 
+Nor does the State Exempt Large Load Project mechanism leave the state free to exercise 
+its authority.  State Exempt Large Load Projects remain subject to a NYISO-administered 
+collective resource adequacy test, and if their aggregate impact would violate the years 1 through 
+5 reliability criterion, NYDPS may revoke exemptions within 60 days with potentially every 
+exempt project losing its status and being relegated to Non-Firm Withdrawal Service.115  Even 
+state-selected loads are therefore subject to non-firm service and price-based curtailment if 
+NYISO’s cumulative test is not satisfied.  The state’s choice is thus reduced to deciding which of 
+its preferred retail customers NYISO will not curtail.  That is neither cooperative federalism nor 
+consistent with the FPA.  It is a federal framework that conscripts state regulators into 
+administering a NYISO-designed curtailment priority.116 
+NYISO argues that its proposal is FERC-jurisdictional because the tariff obligation “runs 
+to the [Co-Located and Limited Load Configuration (“CLLC”)] (or a Transmission Customer 
+taking service on its behalf) as a wholesale market participant,” and “the wholesale market dictates 
+whether the Large Load will be curtailed.”117  But, as identified above, NYISO’s own proposed 
+tariff language belies that characterization.  Additionally, NYISO’s proposed Transmission 
+Service Agreement makes the Large Load itself a party whenever the Large Load is not the LSE, 
+and requires the Large Load to acknowledge and agree that it is subject to the $200/MWh 
+curtailment mechanism and to “additional curtailment requirements.”118  Indeed, NYISO’s 
+proposed tariff language more clearly places the obligation to curtail directly on the Large Load 
+than the tariff language PJM proposed and that the Commission found “specifie[d] the class of 
+ 
+115 Id., Proposed OATT, Att. LL § 44.8.1.5.3; id., Altman Affidavit at P 36. 
+116 New York v. United States, 505 U.S. 144, 168-69 (1992). 
+117 Filing, Transmittal Letter at 92. 
+118 Id., Proposed OATT, Att. B §§ 13.0, 14.0; id., Att. LL § 44.14.3.2; id., Smith Affidavit at PP 52-54.  See 
+also id., Transmittal Letter at 21, 75.
+--- PAGE 36 ---
+33 
+retail customers that should be curtailed” and rejected in its IRAS Order.119  NYISO’s OATT does 
+not merely specify the class of retail customers to be curtailed, but requires each such customer to 
+agree to it. 
+DCC supports efforts to ensure that Large Loads facilitate the entry of new capacity and 
+DCC has worked with state regulators to develop retail frameworks, including interruptible tariffs 
+and emergency load-reduction programs, through which states can address the integration of large 
+loads while protecting existing customers.  But the appropriate role for the Commission to play in 
+this framework is to accommodate state choices—for example, by providing operational signals 
+that allow state-established interruptible tariffs to be implemented—not to prescribe through a 
+Commission-jurisdictional tariff which retail customers must bring capacity or be curtailed.  The 
+Commission should reject NYISO’s proposal to condition firm service on the Resource Adequacy 
+Impact Standard and bring-your-own-new-capacity requirements and direct NYISO to work with 
+the NYDPS and stakeholders to develop a framework that respects the jurisdictional lines drawn 
+by Congress. 
+C. 
+NYISO’s Proposed Economic Curtailment Of Non-Firm Withdrawal Service 
+Should Be Rejected 
+Under NYISO’s proposal, Large Loads taking Non-Firm Withdrawal Service “are eligible 
+to withdraw Energy subject to a mandatory bid cap of $200/MWh, which is the mechanism by 
+which these Large Loads are Curtailed….”120  To implement the cap, NYISO will model non-firm 
+Large Loads as negative generation and require them to submit Energy withdrawal bids in each 
+interval in which they seek to consume energy; because the bids may not exceed $200/MWh, the 
+market optimization will automatically curtail the load whenever its nodal LBMP reaches that 
+ 
+119 IRAS Order at P 81. 
+ 120 Filing, Proposed OATT § 3A.1.2.  See also id., Proposed Services Tariff § 21.4.7.
+--- PAGE 37 ---
+34 
+level.121  NYISO is explicit that, at that point, the Large Load’s service “shall be subject to 
+mandatory, automatic curtailment,” and that “such Large Loads shall not be able to consume 
+Energy during such times.”122  The economic curtailment mechanism is supplemented by out-of-
+merit requirements under which non-firm Large Loads must respond to instructions to reduce 
+withdrawals or disconnect.123 
+NYISO’s price-based curtailment mechanism converts Non-Firm Withdrawal Service 
+from a transmission service that is interrupted when transmission capacity is unavailable into a 
+service that is interrupted whenever energy prices rise above $200/MWh, for any reason, at the 
+Large Load’s node.  NYISO’s economic curtailment mechanism is not tied to transmission 
+availability or to reliability needs, singles out a subset of retail customers for curtailment based on 
+prices to which all load contributes, and undermines the value of the non-firm service the Show 
+Cause Order sought to promote.   
+1. 
+Curtailing Non-Firm Transmission Service Based On Price Is 
+Inconsistent With The Pro Forma OATT  
+Under the pro forma OATT, non-firm transmission service is provided on an as-available 
+basis and may be interrupted or curtailed when transmission capacity is needed for reliability or to 
+accommodate service with a higher priority.124  However, where transmission capacity is available, 
+the pro forma OATT mandates that the transmission provider make it available on a non-firm basis 
+to support the efficient use of the transmission system.125  The Commission’s new non-firm 
+ 
+121 Id., Transmittal Letter at 89-90; id., Smith Affidavit at P 28. 
+122 Id., Smith Affidavit at PP 20, 34. 
+123 Id. at P 26; id., Proposed OATT § 3A.1.2. 
+124 Pro forma OATT § 14.2.   
+125 See Order No. 888-A, 62 Fed. Reg. at 12,469 (pro forma OATT § 13.2), 12,472 (pro forma OATT §§ 
+15.1-15.2), 12,477 (pro forma OATT § 29.2); Order No. 890 at PP 2, 86, 389.  See also Sw. Power Pool, Inc., 190 
+FERC ¶ 61,030, at P 96 (2025) (noting that the pro forma OATT imposes obligation on transmission providers to 
+“offer for sale, reserved, but otherwise unscheduled, transmission capability on a non-firm basis”).
+--- PAGE 38 ---
+35 
+services for large and co-located loads reflect the same principle: they are intended to allow loads 
+that are “willing and able to limit their energy withdrawals from the transmission system under 
+certain conditions” to use available capacity while Network Upgrades are constructed or in lieu of 
+upgrades that would otherwise be required.126   
+NYISO’s other transmission services follow this model.  No other transmission service 
+NYISO provides is subject to a mandatory, administratively set price at which the customer’s 
+withdrawals are curtailed when transmission capability is otherwise available.127  Other customers 
+may voluntarily submit price-capped bids at prices they choose, up to $2,000/MWh, or decline to 
+cap their bids at all.128  Firm load is otherwise served “regardless of price”129 and curtailed “only 
+for reliability emergencies.”130  SPP’s CHILLS, on which NYISO relies, similarly permits 
+curtailment “for reliability reasons” and due to transmission constraints.131 
+NYISO’s $200/MWh curtailment mechanism represents a significant departure from how 
+transmission service is provided under the pro forma OATT, NYISO’s existing OATT, and in 
+nearly every other region over which the Commission has jurisdiction.  NYISO’s bid cap will 
+result in non-firm transmission service being provided not based on transmission system 
+capability, but nodal prices that, by their very nature, reflect supply and system conditions.  A 
+nodal LBMP of $200/MWh may result from high natural gas prices, a generator outage, reserve 
+ 
+126 Show Cause Order at PP 108-109, 112-113; PJM Interconnection, L.L.C., 193 FERC ¶ 61,217, at PP 199, 
+201, 205 (2025). 
+127 See Filing, Proposed Services Tariff § 21.4.7 (the $200/MWh maximum Bid Price is “the mechanism by 
+which these Large Loads are interruptible/curtailed”); id., Transmittal Letter at 87 (Large Loads taking Firm 
+Withdrawal Service “will not be subject to the proposed bid cap”). 
+128 Id., Proposed Services Tariff § 21.1 (definition of Price Cap Load Bid); id. §§ 21.4.2, 21.4.6 ($2,000/MWh 
+maximum for Decremental Bids to Import and Sink Price Cap Bids); id., Smith Affidavit at P 17 (a Large Load’s LSE 
+“may submit Fixed or Price Capped Load Bids” or take real-time service). 
+129 Id., Smith Affidavit at P 17; id., Transmittal Letter at 86. 
+130 Id., Transmittal Letter at 87. 
+131 See id., Att. V, Aff. of Scott Harvey at PP 56-57 (“Harvey Affidavit”) (describing SPP tariff sections 48.1, 
+48.2, and 48.6).
+--- PAGE 39 ---
+36 
+scarcity, or congestion on facilities to which the Large Load contributes nothing at all.  Conversely, 
+because LBMP includes energy, loss, and congestion components that can offset one another, a 
+Large Load taking Non-Firm Withdrawal Service that is in fact exacerbating a binding constraint 
+may not be curtailed at all—a deficiency NYISO’s own witness acknowledges.132 
+NYISO confirms that the $200/MWh curtailment cap is designed to curtail non-firm Large 
+Loads for reasons that have nothing to do with transmission availability.  For instance, NYISO 
+explains that curtailment at $200/MWh “would in many cases be associated with a shortage of 30 
+minute reserves,” that it “could also be triggered by high energy prices, such as those due to very 
+high gas prices,” and that it would allow storage and fuel-limited resources to avoid serving non-
+firm Large Loads “by offering their supply at prices above the $200/MWh curtailment trigger.”133  
+But whatever the merits of managing fuel and storage constraints, those are energy supply and 
+resource adequacy considerations that are unrelated to whether transmission capacity is available 
+to serve a Large Load.  A non-firm transmission service that is curtailed whenever generators 
+choose to offer above $200/MWh is nothing more than a mechanism for excluding a class of load 
+from the energy market during high-priced intervals. 
+NYISO does not contend that curtailment at $200/MWh is necessary to avoid shedding 
+firm load.  Rather, NYISO explains that “[u]nder the proposed NYISO price-based curtailment 
+trigger, [N]on-Firm [W]ithdrawal [S]ervice would be curtailed at prices that are much lower than 
+those that would be associated with extreme reserve shortages that would trigger load shedding,” 
+and that “[t]he proposed price trigger is also below the level at which the NYISO would generally 
+ 
+132 Id., Smith Affidavit at P 26 (agreeing that “the Bid price cap may not be sufficient to guarantee the 
+curtailment of Large Loads taking Non-Firm Withdrawal Service during times of grid stress, especially when 
+components of a [sic] such Large Load’s nodal LBMP are negative”). 
+133 Id., Harvey Affidavit at PP 64, 67, 70.
+--- PAGE 40 ---
+37 
+activate capacity market Special Case Resources or emergency demand response.”134  NYISO 
+further explains that Large Loads taking Non-Firm Withdrawal Service will be curtailed in the 
+Day-Ahead Market “before NYISO grid operators assess whether [day-ahead market] conditions 
+necessitate an SCR Event to be declared.”135  And NYISO touts that its trigger is “forward 
+looking,” identifying the need to reduce non-firm load “not just immediately before shedding of 
+firm load is necessary” but to help assure that shedding of firm load will not become necessary in 
+future hours.136 
+These concessions undermine NYISO’s claim that the economic curtailment mechanism is 
+“necessary to protect reliability.”137  A trigger that is reached well before reserve shortages severe 
+enough to require load shedding, before NYISO would call on demand response resources that are 
+paid to curtail, and before operators even assess whether emergency conditions exist, is not a 
+reliability mechanism.  It is an economic dispatch rule that removes non-firm Large Loads from 
+the market whenever prices are elevated.  In the IRAS Order, the Commission expressed concern 
+that PJM’s proposal would curtail certain loads involuntarily at the earliest stages of an emergency, 
+before voluntary demand response, in a manner that appeared inconsistent with the curtailment 
+priorities reflected in the mandatory reliability standards.138  NYISO proposes to curtail non-firm 
+Large Loads even earlier—in ordinary market intervals when no emergency has been declared at 
+all.  
+NYISO also does not explain why the cap is warranted given that it is not NYISO’s only 
+means of curtailing these loads when reliability requires it.  NYISO has proposed to supplement 
+ 
+134  Id. at P 55. 
+135 Id., Smith Affidavit at P 57. 
+136 Id., Harvey Affidavit at P 58; id., Transmittal Letter at 90. 
+137 Id., Transmittal Letter at 89. 
+138 IRAS Order at P 107; id. (Comm’r Rosner, concurring at PP 1-5).
+--- PAGE 41 ---
+38 
+the cap with out-of-merit requirements pursuant to which a Large Load taking Non-Firm 
+Withdrawal Service must “timely respond to ISO or Transmission Owner Out-of-Merit 
+instructions, including instructions to reduce withdrawals or disconnect when necessary to 
+maintain system reliability.”139  NYISO’s emergency software also would fully curtail non-firm 
+withdrawals in a targeted area during maximum generation pickup.140  These mechanisms ensure 
+that reliability-driven curtailment of Large Loads taking Non-Firm Withdrawal Service will occur 
+when system conditions warrant regardless of whether NYISO applies an economic curtailment 
+mechanism.  
+NYISO defends its economic curtailment mechanism on the ground that the Large Loads 
+subject to it have “voluntarily elected non-firm service, which is a lower level of service compared 
+to firm service.”141  NYISO also dismisses as “irrelevant” stakeholder concerns that the economic 
+curtailment mechanism is set below the load’s true cost of curtailment “because the Large Load 
+has voluntarily elected non-firm service.”142  But referring to Non-Firm Withdrawal Service as 
+voluntary is a mischaracterization.  While there may be circumstances where a Large Load has no 
+need for Firm Withdrawal Service and elects Non-Firm Withdrawal Service entirely voluntarily, 
+in most cases it will be the results of NYISO’s resource adequacy and transmission security 
+analysis that will dictate the quantity of Non-Firm Withdrawal Service that will be provided to a 
+customer.143   
+ 
+139 Filing, Transmittal Letter at 87-88 (quoting Proposed OATT § 3A.1.2). 
+140 Id. at 103; id., Proposed Services Tariff § 4.4.3.1.2. 
+141 Id., Transmittal Letter at 89, 91; id., Smith Affidavit at PP 30, 35. 
+142 Id., Smith Affidavit at P 27. 
+143 Id., Transmittal Letter at 45 (“The NYISO will determine the partial amount based on how much of the 
+Withdrawal Service must be Non-Firm Withdrawal Service to bring the Loss of Load Expectation to the pre-project 
+level.”).
+--- PAGE 42 ---
+39 
+DCC does not dispute that non-firm service may need to be interrupted when the 
+transmission system cannot accommodate it or that Large Loads taking Non-Firm Withdrawal 
+Service should be subject to reliability-based redispatch and emergency procedures.  But those 
+curtailment scenarios are based on transmission system capability and NYISO already has such 
+tools.144  Curtailing Large Loads taking Non-Firm Withdrawal Service based on a static price when 
+the system is fully capable of serving them represents a fundamentally different proposal that has 
+no basis in the Commission’s pro forma OATT, NYISO’s current OATT, or the transmission 
+service offerings in other regions.   
+2. 
+NYISO Has Not Demonstrated That The $200/MWh Curtailment Price 
+Is Just And Reasonable And Not Unduly Discriminatory 
+NYISO justifies the $200/MWh price at which it will curtail Large Loads taking Non-Firm 
+Withdrawal Service principally by detailing how it derived the $200/MWh figure.  NYISO says 
+that it derives the $200/MWh figure by reasoning backward from its constraint-specific shortage 
+pricing construct: when a transmission facility reaches 100% utilization of its constraint reliability 
+margin, the transmission demand curve produces a shadow price of $4,000/MWh, and a load with 
+a 5% shift factor on that constraint—the de minimis threshold used in the North American Electric 
+Reliability Corporation’s (“NERC”) Transmission Loading Relief process—would, “except in rare 
+cases,” see a $200/MWh contribution to its nodal price.145  A bid cap at $200/MWh therefore 
+would cause the market software to curtail the load automatically when the margin is exhausted, 
+before the load worsens the constraint.146   
+But NYISO’s calculations do not demonstrate that a uniform $200/MWh cap is just and 
+reasonable.  To begin with, the 5% shift factor appears only in NYISO’s explanation of how it 
+ 
+144 Id., Proposed OATT § 3A.1.2; id., Att. LL § 44.14.3.2; id., Smith Affidavit at PP 52-54. 
+145 Id., Transmittal Letter at 88; id., Smith Affidavit at PP 21-23; id., Proposed Services Tariff § 17.1.4. 
+146 Id., Transmittal Letter at 88-89; id., Smith Affidavit at P 23.
+--- PAGE 43 ---
+40 
+selected the number; the cap itself is not determined based on whether any given non-firm Large 
+Load has any shift factor on a particular constrained facility.  Rather the cap applies whenever the 
+Large Load’s nodal LBMP reaches $200/MWh.147  But, as noted above, there are multiple factors 
+that can contribute to market prices, including resource costs, generation outages, transmission 
+constraints, and transmission losses.  Indeed, NYISO’s own testimony confirms that the cap will 
+bind for conditions other than transmission system constraints.  NYISO explains that curtailment 
+at $200/MWh would occur during operating reserve shortages and that curtailment also would 
+occur when nodal prices rise because of high natural gas prices.148  Yet the cap applies to every 
+Non-Firm Withdrawal Service Large Load and binds whenever nodal prices exceed $200/MWh 
+regardless of the reason.  The result is that Large Loads taking Non-Firm Withdrawal Service will 
+be curtailed even when transmission system conditions do not require it and when they would 
+otherwise be willing to pay for continued service. 
+NYISO contends that the bid cap “will benefit customers by helping to prevent Large 
+Loads from driving up LBMPs.”149  But NYISO’s argument assumes that non-firm Large Loads 
+are responsible for high prices whenever LBMPs exceed $200/MWh.  This is not the case.  Every 
+MW of demand on the system contributes equally to the marginal cost of serving load.150  Load 
+growth of 200 MW from a large number of smaller commercial and residential customers raises 
+prices during tight conditions to the same extent as 200 MW of data center load, yet only the data 
+center load would be curtailed.  And high prices are often driven by factors unrelated to demand 
+ 
+147 Id., Proposed OATT § 3A.1.2; id., Smith Affidavit at P 20. 
+148 Id., Harvey Affidavit at PP 64-65, 67. 
+149 Id., Transmittal Letter at 89. 
+150 See Nat'l Ass’n of Regul. Util. Comm'rs v. FERC, 475 F.3d 1277, 1285 (D.C. Cir. 2007) (noting that “for 
+purposes of marginal cost pricing, all customers cause the incurrence of the costs associated with coincident peak load, 
+whether by adding or merely continuing their usage”); BNP Paribas Energy Trading GP v. FERC, 743 F.3d 264, 268-
+69 (D.C. Cir. 2014); Se. Mich. Gas Co. v. FERC, 133 F.3d 34, 41 (D.C. Cir. 1998).
+--- PAGE 44 ---
+41 
+altogether—such as generator and transmission outages or fuel price spikes.  Rather than 
+preventing a particular class of customers from “driving up” prices, NYISO’s proposal simply 
+shuts that class of customers out of the energy market whenever prices exceed a threshold, so that 
+other customers may continue to consume.   
+NYISO’s $200/MWh curtailment mechanism also unduly discriminates against Eligible 
+Customers taking Non-Firm Withdrawal Service by treating them differently from other similarly 
+situated customers.  For instance, for Large Loads taking Firm Withdrawal Service or loads being 
+served using the legacy transmission services, NYISO proposes to follow its existing load bidding 
+rules and allow load bids on the load’s behalf up to a $2,000/MWh limit that generally applies to 
+price cap load bids.151  But for NYISO’s proposed Non-Firm Withdrawal Service, NYISO imposes 
+a mandatory, administratively set ceiling on the bid that the Market Participant may submit on the 
+load’s behalf and makes that ceiling “the mechanism by which these Large Loads are 
+interruptible/curtailed.”152  NYISO attempts to justify this disparate treatment on the grounds that 
+Non-Firm Withdrawal Service is a new category of service for differently situated loads that have 
+voluntarily elected a lower level of service.153   
+But those explanations do not demonstrate that the characteristics of Non-Firm Withdrawal 
+Service warrant economic curtailment when other loads are not subject to the $200/MWh 
+curtailment trigger.  The fact that Large Loads taking Non-Firm Withdrawal Service have been 
+assigned to take such service should only mean that they will be curtailed, when transmission 
+capability requires it, earlier than similarly situated customers taking NYISO’s legacy firm 
+ 
+151 Filing, Transmittal Letter at 86; id., Smith Affidavit at P 17; id., Proposed Services Tariff §§ 4.2.1.9, 
+21.4.6. 
+152 Id., Proposed Services Tariff § 21.4.7; id., Transmittal Letter at 89.  See also id., Smith Affidavit at P 28. 
+153 Id., Transmittal Letter at 88-89, 91.
+--- PAGE 45 ---
+42 
+transmission services or Firm Withdrawal Service.  It does not justify subjecting only these 
+customers to a $200/MWh cap where system conditions would otherwise allow them to continue 
+to be served.   
+NYISO’s preference for automatic curtailment similarly does not justify a uniform cap or 
+the disparate treatment it will apply to Large Loads taking Non-Firm Withdrawal Service.  NYISO 
+explains that it wants a non-firm load that materially contributes to a transmission constraint to be 
+removed automatically by the market software, rather than to remain on the system until an 
+operator issues an instruction, and it contends that higher caps would require “ad hoc” curtailments 
+outside the market software.154  But that preference does not show that a uniform $200/MWh cap 
+produces curtailment only under the system conditions that warrant it.  The FPA’s prohibition on 
+undue discrimination cannot be ignored merely to accommodate NYISO’s administrative 
+preferences.  The Commission should reject NYISO’s proposal to establish the $200/MWh bid 
+cap as the mechanism for curtailing Non-Firm Withdrawal Service, together with the provisions 
+that incorporate that cap.155   
+3. 
+Price-Based Curtailment Diminishes The Value Of Non-Firm Service 
+Contrary To The Show Cause Order 
+NYISO’s economic curtailment of Large Loads taking Non-Firm Withdrawal Service also 
+undermines the objectives of the Show Cause Order.  The Show Cause Order envisioned non-firm 
+services that would allow flexible large loads to connect more quickly and avoid inefficient 
+transmission build-out by accepting limits on their withdrawals “under certain conditions.”156  
+ 
+154 Id. at 88-89; id., Smith Affidavit at PP 23, 27. 
+155 Id., Proposed Services Tariff §§ 4.2.1.9.1, 4.4.1.2, 21.4.7; id., Proposed OATT § 3A.1.2; id., Att. B § 13.0.  
+See also id., Transmittal Letter at 75, 102-03.  The cap and the Services Tariff provisions that implement it would not 
+take effect until June 1, 2028, a date NYISO selected because it does not expect any Large Load to complete the LLIP 
+before then.  Id., Transmittal Letter at 127.  Proposed Section 3A.1.2 of the OATT and the pro forma Transmission 
+Service Agreement, however, would take effect on February 1, 2027. 
+156 Show Cause Order at PP 112-113.
+--- PAGE 46 ---
+43 
+Commissioner Rosner explained that such services can “speed interconnection, avoid constructing 
+unnecessary transmission upgrades, reduce strain on the grid, and make power bills cheaper for 
+everyone.”157  Those benefits, however, depend on non-firm service being a workable product—
+one a large load can plan its operations, backup resources, and commercial commitments around. 
+NYISO’s price-based curtailment mechanism undermines that objective.  Data centers and 
+other Large Loads that take non-firm service can and do commit to reduce withdrawals when the 
+transmission system lacks capacity.  But they must be able to anticipate when that will occur.  
+Curtailment tied to nodal energy prices that may move above and below $200/MWh from one five-
+minute real-time dispatch interval to the next, for reasons unrelated to any constraint on the 
+transmission facilities serving the load, is inherently unpredictable.  NYISO suggests that day-
+ahead and advisory real-time prices will provide “transparency,”158 but a forecast of when energy 
+prices may spike is not a substitute for a defined, reliability-based curtailment condition.  A Large 
+Load that must be prepared to cease withdrawing on short notice whenever its nodal price crosses 
+an administratively set threshold will be forced either to oversize backup and storage resources at 
+substantial cost or to forgo service it would otherwise be willing to take.  Either result diminishes 
+the value of non-firm service and discourages its use, inviting the very inefficient build-out the 
+Show Cause Order sought to avoid. 
+NYISO’s economic curtailment mechanism may also deprive a Large Load of the ability 
+to use the new capacity it has obtained in order to eventually take Firm Withdrawal Service.  Under 
+NYISO’s proposal, a customer will not be permitted to take Firm Withdrawal Service, even if it 
+has no resource adequacy impact or brings its own new capacity, until the Network Upgrades 
+ 
+157 Id. (Comm’r Rosner, concurring at P 12). 
+158 Filing, Harvey Affidavit at P 59.
+--- PAGE 47 ---
+44 
+necessary to serve it are complete and have been placed in service.159  This means that a customer 
+that is taking Non-Firm Withdrawal Service during the period when its Network Upgrades are 
+being constructed may have already brought new capacity online, yet it will remain subject to the 
+$200/MWh curtailment price as if it had brought no capacity at all.  The result is to curtail a 
+customer based on high prices that has brought new capacity to market to help lower those prices, 
+while other customers that have not contributed new capacity continue to receive firm service.   
+NYISO’s proposal to impose overwithdrawal and underwithdrawal charges on Large 
+Loads taking Non-Firm Withdrawal Service that participate in the NYISO markets through the 
+CLLC model will further undermine the value of Non-Firm Withdrawal Service.160  Under 
+NYISO’s proposal, a CLLC whose actual withdrawals exceed or fall short of its scheduled 
+withdrawals by more than a tolerance of 5% of the Large Load’s withdrawal scheduling limit in 
+any real-time dispatch interval will be assessed an overwithdrawal or underwithdrawal charge 
+equal to the deviation multiplied by the higher of the day-ahead or real-time Regulation Capacity 
+Market Price.161  NYISO justifies these charges on the grounds that deviations from basepoints 
+require NYISO to dispatch additional regulation capacity.162 
+When taken together with the economic curtailment mechanism, however, these charges 
+place non-firm Large Loads in an untenable position.  Under the $200/MWh economic curtailment 
+trigger, a non-firm Large Load’s withdrawal schedule may be reduced, potentially to zero, in any 
+interval in which its nodal price reaches $200/MWh and restored when prices fall.  The Large Load 
+ 
+159 Id., Transmittal Letter at 42 (“If a violation is identified under the Transmission Security Standard, a Large 
+Load Project may either take Non-Firm Withdrawal Service or may proceed with Network Upgrades that mitigate the 
+violation.  In such case, the Large Load Project will obtain Non-Firm Withdrawal Service until the Network Upgrades 
+are complete and in service, after which the Large Load Project will obtain Firm Withdrawal Service.”). 
+160  Id. at 84-86; id., Proposed OATT, Att. LL § 44.6.4.2.3.  See also id., Transmittal Letter at 105-06. 
+161 Id., Proposed Services Tariff §§ 15.3B.1, 15.3B.2; id., Transmittal Letter at 105-06. 
+162 Id., Transmittal Letter at 105; id., Smith Affidavit at P 80.
+--- PAGE 48 ---
+45 
+must then track those changes within a narrow tolerance or pay a charge for each deviation.  In 
+short, NYISO’s overwithdrawal or underwithdrawal charges introduce further uncertainty for 
+Large Loads taking Non-Firm Withdrawal Service. 
+NYISO justifies these charges by analogizing them to the overgeneration and 
+undergeneration charges it assesses on generators and argues that a deviation by a CLLC “yields 
+the same end result” because NYISO must dispatch additional Regulation.163  But NYISO itself 
+recognizes that loads “may not be able to modulate Load as precisely as a Generator can modulate 
+supply.”164  And deviations from expected consumption are not unique to Large Loads: every load 
+on the system may consume more or less than forecast in any given interval.  Yet NYISO manages 
+those deviations through regulation procured on behalf of all load without assessing interval-by-
+interval deviation charges on any other load.165  NYISO has not explained why regulation costs 
+attributable to Large Loads taking Non-Firm Withdrawal Service alone should be assigned to them 
+through penalty-style charges when the same costs caused by all other load are socialized. 
+The Commission should direct NYISO to remove the mandatory $200/MWh mechanism 
+for curtailing Non-Firm Withdrawal Service and to revise its tariff so that non-firm Large Loads 
+may withdraw energy whenever transmission service is available, subject to non-discriminatory, 
+reliability-based redispatch and curtailment.  At a minimum, the Commission should require 
+NYISO to tie any curtailment of Non-Firm Withdrawal Service to the non-firm Large Load’s 
+actual contribution to a binding transmission constraint and to reconsider the application of 
+ 
+163 Id., Transmittal Letter at 105-06. 
+164 Id. at 106; id., Smith Affidavit at P 81. 
+165 Under the OATT, LSEs “pay a charge for [Regulation Service] on all withdrawals to serve Load in the 
+NYCA” and the hourly charge “shall be calculated as the Regulation Service Rate . . . multiplied by the LSE’s Load 
+for the hour.” NYISO OATT §§ 6.3.2.1, 6.3.2.2.
+--- PAGE 49 ---
+46 
+overwithdrawal and underwithdrawal charges to schedule changes driven by economic 
+curtailment. 
+D. 
+NYISO’s Proposed Study Process Has Not Been Shown To Be Just And 
+Reasonable Or Consistent With The Show Cause Order 
+1. 
+The Proposed Study Cycle Timeline Is Inconsistent With The Show 
+Cause Order And Unjust And Unreasonable 
+The Show Cause Order preliminarily found NYISO’s OATT unjust and unreasonable 
+because it lacks provisions that address “how NYISO and/or the Transmission Owners will timely 
+study (i.e., within 60-90 days of receiving the request) the provision of transmission service to 
+Eligible Customers on behalf of large loads.”166  The Commission directed NYISO to explain 
+whether its Tariff remains just and reasonable without “a study deadline of no more than 60-90 
+calendar days.”167  In response, NYISO has proposed “a timeframe of between approximately one 
+year and six months and two years for the performance of the Large Load Integration Study Process 
+cycle, which includes a 90-day time period to perform the System Impact Study.”168  NYISO has 
+not justified this significant departure from the directives of the Show Cause Order or 
+demonstrated that it is just and reasonable for a Large Load to have to wait at least 18 to 24 months 
+for NYISO to complete its study process.  
+NYISO’s proposed timeline is not merely longer than the Show Cause Order 
+contemplated—it is an extreme outlier among the study timelines proposed by other RTOs and 
+ISOs.  For instance:  
+• MISO’s Large Load Project Review is “designed to be completed in approximately 
+five months”169 and will be completed “three times in each 365-day period[.]”170  
+ 
+166 Show Cause Order at P 44. 
+167 Id. at P 69. 
+168 Filing, Transmittal Letter at 27. 
+169 Midcontinent Indep. Sys. Operator, Inc., Docket No. ER27-526-000, Large Load Review, Cost Recovery 
+and Transmission Services Filing, Transmittal Letter at 15 (Nov. 16, 2026). 
+170 Id. at 17.
+--- PAGE 50 ---
+47 
+ 
+• SPP’s Commission-accepted High Impact Large Load process calls for it to, 
+“[w]ithin 90 calendar days of receiving an executed [HILL Delivery Point Study 
+(“HDPS”)] Agreement, the study data, and deposit, … complete the HDPS and 
+issue a study report.”171   
+ 
+• ISO New England Inc. (“ISO-NE”) has proposed that it and the interconnecting 
+transmission owner complete ISO-NE’s Large Load System Impact Study “within 
+90 days of the execution of the Large Load System Impact Study Agreement,” with 
+any additional study to be performed “within 120 days” after the study report 
+review meeting.172   
+ 
+• The California Independent System Operator Corporation (“CAISO”) expects its 
+participating transmission owners to “develop consistent study procedures to be 
+completed within 60 to 90 days, as required by the Commission.”173  
+  
+• And PJM would study large loads and generation together in a single cycle in 
+approximately one year.174    
+ 
+NYISO’s proposal to grant itself 18 to 24 months to complete the LLIP—15 to 21 months longer 
+than the Commission contemplated—is significantly longer than any other ISO/RTO and 
+fundamentally at odds with the Show Cause Order.  
+NYISO “acknowledges that the proposed timeframe is longer than the process duration 
+contemplated by the Show Cause Order,”175 yet offers almost nothing to justify its divergence from 
+the Commission’s directive that the study process “should take no more than 60-90 [] calendar 
+days to complete.”176  NYISO asserts that its proposed timeframe “constitutes a just and reasonable 
+period of time in light of the scope of the Large Load Integration Study Process,” and says that 
+ 
+171 Sw. Power Pool, Inc., 194 FERC ¶ 61,031, at P 15 (2026). 
+172 ISO New England Inc., Docket No. ER27-484-000, Revisions to ISO New England Inc. Transmission, 
+Markets and Services Tariff Related to the Integration of Large Loads to the Transmission System, Transmittal Letter 
+at 36 (Nov. 13, 2026). 
+173 Cal. Indep. Sys. Operator Corp., Docket No. ER27-532-000, Large Loads Tariff Amendment and 
+Response to Order to Show Cause, Transmittal Letter at 16 (Nov. 16, 2026). 
+174 See PJM Interconnection, L.L.C., Docket No. ER27-531-000, Proposed Tariff Revisions for Large Loads 
+and Additional Compliance with Co-Location Order and Request for Extended 60-Day Comment Period, Transmittal 
+Letter at 12 (Nov. 16, 2026) (proposing “key reforms to the existing process to complete studies in 12 months”). 
+175 Filing, Transmittal Letter at 27. 
+176 Show Cause Order at P 69.
+--- PAGE 51 ---
+48 
+“assessing projects on a group basis increases the complexity in preparing the studies and the 
+technical analyses with a resulting increase on the time required to perform the studies.”177  DCC 
+acknowledges that studying the interconnection of Large Load projects involves technical analysis 
+and that studying projects in clusters may increase the complexity of the study process, but other 
+ISOs/RTOs face the same or even greater complexities and are nevertheless prepared to implement 
+their large load study processes on significantly faster timelines.  NYISO’s references to the sorts 
+of general complexities that characterize nearly all study processes do not justify its extended study 
+timeline.  
+Nor do NYISO’s descriptions of the discrete time periods it will use to complete different 
+steps in its LLIP support the elongated study period it has proposed.  NYISO allots 90 days to 
+completing its System Impact Study, the core analysis that identifies required Network Upgrades 
+and preliminary Withdrawal Service eligibility.178  The rest of the study cycle consists of two 
+sequential Initial Study Phase rounds “which require approximately six months each,” followed 
+by an Assessment of Load Integration (“ALI”) and Facilities Study that “require approximately 
+one year.”179  NYISO never explains why those phases must run in sequence or why each phase 
+takes as long as it does.  NYISO states only that the timeframes reflect NYISO’s and the 
+Transmission Owners’ “extensive experience” and “reasonable estimates,” without any supporting 
+data.180   
+NYISO also relies on SPP’s comments submitted in response to the Department of 
+Energy’s Advance Notice of Proposed Rulemaking regarding the interconnection of Large Loads 
+ 
+177 Filing, Transmittal Letter at 27-28. 
+178 Id. at 19-21, 27. 
+179 Id. at 27. 
+180 Id., Att. I, Affidavit of Thinh T. Nguyen at P 14 (“Nguyen Affidavit”).
+--- PAGE 52 ---
+49 
+in which SPP noted “that cluster studies may be needed if the volume of large loads becomes large 
+and that such cluster studies will take longer than 90 days.”181  However, the fact that SPP 
+acknowledged that a cluster study may take longer than 90 days does not justify NYISO’s 18 to 
+24 month timeline.  Moreover, SPP’s Commission-accepted large load study process proposes to 
+study loads within 90 days and, for its generation assessment process, completes any restudy 
+caused by the withdrawal of a higher-queued request within 60 days of notice.182 
+NYISO’s 18 to 24 month timeline is also unbounded.  If NYISO or a Transmission Owner 
+“is unable to complete an individual component of the process in accordance with that 
+component’s timeframe established in Attachment LL,” NYISO proposes that the responsible 
+entity “will complete it as soon as practicable” and that NYISO “will notify Eligible Customers of 
+any anticipated resulting delay in the overall timeframe of the study process.”183  An open-ended 
+timeline that could extend over two years is plainly inconsistent with the Show Cause Order’s 
+objective of “ensuring the timely, efficient, and reliable integration of large and co-located loads 
+onto the transmission system.”184  
+NYISO’s process is also structured in such a way that it will be unworkable for many Large 
+Loads that seek to mitigate their resource adequacy impact by bringing new capacity.  NYISO 
+evaluates a Large Load’s resource adequacy impact once on a preliminary basis in its Resource 
+Adequacy and Modeling Period (“RAMP”) Part 1 and again in the ALI when it sets a project’s 
+ 
+181 Id., Transmittal Letter at 27 & n.82 (citing Interconnection of Large Loads to the Interstate Transmission 
+System, Docket No. RM26-4-000, Comments of Southwest Power Pool, Inc. at 18 (Nov. 21, 2025)). 
+182 Sw. Power Pool, Inc., 194 FERC ¶ 61,031, at PP 15, 28 (describing SPP’s proposal to complete High 
+Impact Large Load Generation Assessment system impact studies within 90 days and any restudy within 60 days after 
+notification). 
+183 Filing, Transmittal Letter at 28 (describing Proposed OATT, Att. LL § 44.6.1.3). 
+184 Show Cause Order at P 2.
+--- PAGE 53 ---
+50 
+final Firm and Non-Firm Withdrawal Service.185  As a result, a Large Load that may have been 
+eligible for full Firm Withdrawal Service (and thus with no reason to bring new capacity) in RAMP 
+Part 1 could see that firm amount reduced when NYISO updates its determination in the ALI.  An 
+Eligible Customer may add new capacity during the limited seven-day ALI Entry Decision Period, 
+but that window closes before the ALI begins so the customer must decide whether to commit to 
+financing and constructing a new resource based only on the preliminary withdrawal service limits 
+assigned to its project in the Initial Study Phase.186  Any later change would constitute a Material 
+Modification.187  It is unrealistic to expect a Large Load to obtain new capacity midway through 
+an interconnection process based on preliminary study results.  Large Loads need to know whether 
+they will have to bring new capacity when they enter the study process, or shortly thereafter, so 
+that they can arrange supply or elect non-firm service before committing additional deposits.   
+NYISO’s proposed study process is far slower and less certain than the large load study 
+process the Show Cause Order envisioned.188  The Commission should direct NYISO to 
+meaningfully condense its study cycle timeline, establish enforceable deadlines for its completion, 
+and, to the extent the Commission accepts NYISO’s Resource Adequacy Impact Standard, require 
+NYISO to provide a binding resource adequacy determination at the outset of the process that will 
+provide Large Loads with certainty as to their new capacity obligations. 
+ 
+185 Filing, Proposed OATT, Att. LL §§ 44.8.1.2, 44.9.3.2, 44.11.2.1, 44.11.2.3.  See also id. § 44.2.2 (NYISO 
+“will designate the final amounts of Firm Withdrawal Service and Non-Firm Withdrawal Service” in the ALI Part 2 
+Study). 
+186 Id. §§ 44.7.2.2.1(iii), 44.10.4.1, 44.10.4.3(iii), 44.11.2.3. 
+187 Id. § 44.7.2.2.1(iii). 
+188 See Show Cause Order at P 61 (expressing concern over “study timelines and delays” and “the lack of 
+transparency in how studies are performed and how decisions will be made”).
+--- PAGE 54 ---
+51 
+2. 
+The Physical Infeasibility Screening Gives Transmission Owners 
+Significant Discretion Over Whether A Large Load May Interconnect 
+NYISO proposes a Physical Infeasibility Screening in which the Connecting Transmission 
+Owner and any affected Transmission Owner review whether a Large Load Project’s proposed 
+Point of Interconnection is “Physically Infeasible.”189  If NYISO, in consultation with the 
+Transmission Owner, determines “as a result of the Physical Infeasibility Screening or at any time 
+in the Large Load Integration Study Process” that the interconnection is Physically Infeasible, 
+NYISO “shall withdraw the Large Load Integration Request.”190  NYISO describes the screening 
+as a way to identify early those projects that cannot interconnect so that they can “withdraw without 
+incurring or causing significant costs, time, and resources.”191  But, in practice, the screening works 
+less like a screen than a veto.  The Transmission Owner largely controls the standards, the finding 
+of infeasibility may be made at any time, and the specified consequence of an infeasibility finding 
+is withdrawal unless the Transmission Owner agrees to an alternative Point of Interconnection. 
+Several of the triggers require no objective determination and are instead left to the 
+Transmission Owner’s discretion. For instance, a substation may be found to be Physically 
+Infeasible if, among other things, “the selected point of interconnection does not have any available 
+bus positions . . . is not expandable electrically or within the existing substation footprint” and “the 
+Transmission Owner has determined that adjacent usable vacant land is not available.”192  An 
+equipment-rating constraint renders a project Physically Infeasible if adequately rated replacement 
+equipment is not “commercially available,” which Attachment LL defines as equipment 
+“manufactured by an approved supplier of a particular Connecting Transmission Owner and/or 
+ 
+189 Filing, Proposed OATT, Att. LL § 44.9.3.4.1. 
+190 Id. § 44.9.3.4.3; id., Transmittal Letter at 54. 
+191 Id., Transmittal Letter at 18, 53. 
+192 Id., Proposed OATT, Att. LL § 44.9.3.4.2(1).
+--- PAGE 55 ---
+52 
+Affected Transmission Owner(s) and conforming with engineering specifications and procedures 
+of” that Transmission Owner.193  And a request is deemed Physically Infeasible whenever 
+“proposals by Eligible Customer are inconsistent with Good Utility Practice”—a term that is both 
+broad and ambiguous.194   
+NYISO’s proposal also allows Transmission Owners to make a Physically Infeasible 
+determination without explaining their findings, providing supporting data, or identifying the 
+alternatives they considered.  The Commission found NYISO’s existing OATT deficient in part 
+because disputes “may arise from the lack of transparency in how studies are performed and how 
+decisions will be made.”195  Yet NYISO’s proposal requires only a “written assessment” to NYISO 
+and the “results” to the Eligible Customer of a Physically Infeasible determination—the results of 
+which could result in the withdrawal of the project.196  Without a requirement that the Transmission 
+Owner explain to the Eligible Customer why a particular Point of Interconnection is physically 
+infeasible, NYISO’s OATT continues to lack the transparency flagged by the Commission in the 
+Show Cause Order and could lead to the sort of disputes the Commission sought to avoid. 
+NYISO has also not justified withdrawing a project as a consequence of a Transmission 
+Owner’s finding a Point of Interconnection is physically infeasible.  Withdrawal costs the Eligible 
+Customer its Load Queue Position and leaves it liable for the costs NYISO and the Transmission 
+Owners incurred.197  The only way a Large Load may remain in the process following a Physically 
+Infeasible determination is to change its Point of Interconnection and have such change be “agreed 
+upon by the Connecting Transmission Owner,” along with a finding that the change does not alter 
+ 
+193 Id. § 44.9.3.4.2(4). 
+194 Id. § 44.9.3.4.2(2). 
+195 Show Cause Order at P 61. 
+196 Filing, Proposed OATT, Att. LL §§ 44.9.3, 44.9.3.4.1. 
+197 Id. § 44.7.3.2.
+--- PAGE 56 ---
+53 
+the project’s electrical characteristics.198  Even if a Transmission Owner agrees to a change, the 
+project’s queue priority is nevertheless reset to the date NYISO receives the modification 
+request.199    
+DCC’s members frequently work with transmission-owning utilities as part of a 
+collaborative process to identify points of interconnection that respect the physical realities of 
+transmission owners’ systems while accommodating land use and site control restrictions that 
+drive a project’s interconnection location.  NYISO’s Physical Infeasibility Screening will, 
+however, transform this collaborative process into one in which the Transmission Owner has 
+significant discretion to specify a project’s point of interconnection.  Accordingly, the Commission 
+should reject NYISO’s proposed Physical Infeasibility Screening provisions. 
+E. 
+NYISO’s Proposed System Reliability Benefit Fee Has Not Been Shown To Be 
+Just And Reasonable Or Consistent With Cost Causation 
+NYISO proposes to assess a new monthly SRBF to LSEs associated with the portion of a 
+Large Load taking Non-Firm Withdrawal Service or Zero Withdrawal Service Load.200  NYISO 
+argues that the SRBF is necessary despite the fact “[n]o entity will procure ICAP on behalf of” 
+these loads, because these loads “still benefit from the stability provided by Capacity Resources in 
+hours in which the Large Load is eligible to withdraw Energy from the transmission system.”201  
+NYISO adds that the SRBF will create for these loads “an incentive . . . to acquire full Firm 
+Withdrawal Service rights.”202 
+ 
+198 Id. §§ 44.9.4.4, 44.10.4.3(ii). 
+199 Id. §§ 44.9.4.4, 44.10.4.3(ii).  Projects in Transition Group B cannot change their Point of Interconnection 
+at all unless the Connecting Transmission Owner had agreed to the change before the Large Load Integration Request 
+was submitted.  Id. § 44.4.1.3.2. 
+200 Id., Transmittal Letter at 96-97. 
+201 Id. at 87. 
+202 Id. at 96-97.
+--- PAGE 57 ---
+54 
+Even though Non-Firm Withdrawal Service and Zero Withdrawal Service Load are outside 
+of NYISO’s capacity construct, NYISO still proposes to charge the LSEs serving these loads a 
+capacity-based fee.  NYISO’s proposed SRBF formula will multiply these loads’ capacity by the 
+Installed Reserve Margin (translated into unforced capacity terms) plus any capacity NYISO 
+procured above its minimum requirement, and then by the ICAP Spot Market Auction Clearing 
+Price for the load’s Capacity Region.203  A non-firm load incurs the SRBF every month whether 
+or not it ever withdraws energy when capacity is scarce, and Zero Withdrawal Service Load incurs 
+the SRBF every month even though it is never permitted to withdraw energy from the grid.  
+Because NYISO procures no capacity for Non-Firm Withdrawal Service or Zero Withdrawal 
+Service Load, the SRBF does not recover any cost that NYISO incurs to serve those loads.  Instead, 
+as NYISO acknowledges, the SRBF “will generate residual rents,”204 which “shall be allocated to 
+LSEs based on their share of the applicable NYCA Minimum Unforced Capacity Requirement.”205 
+NYISO has not demonstrated that imposing a capacity-based fee on loads that do not take capacity 
+service is just and reasonable or consistent with cost causation.  
+The cost causation principle requires that rates “reflect to some degree the costs actually 
+caused by the customer who must pay them,” which courts evaluate “by comparing the costs 
+assessed against a party to the burdens imposed or benefits drawn by that party.”206  The 
+Commission “is not authorized to approve a pricing scheme that requires a group of utilities to pay 
+for facilities from which its members derive no benefits, or benefits that are trivial in relation to 
+ 
+203 Id. at 97; id., Proposed OATT § 6.24.1. 
+204 Id., Transmittal Letter at 97. 
+205 Id., Proposed OATT § 6.24.1. 
+206 Midwest ISO Transmission Owners v. FERC, 373 F.3d 1361, 1368-69 (D.C. Cir. 2004) (internal quotation 
+marks omitted).
+--- PAGE 58 ---
+55 
+the costs sought to be shifted to its members.”207  Instead, the Commission must have “an 
+articulable and plausible reason to believe that the benefits are at least roughly commensurate” 
+with the costs allocated.208  And while the Commission may balance competing policies, “[n]o 
+amount of emphasizing other competing interests permits FERC to sacrifice the foundational 
+principle of cost-causation by refusing to allocate costs ‘to those who cause the costs to be incurred 
+and who reap the resulting benefits.’”209   
+The D.C. Circuit has recognized that loads subject to curtailment are not the cause of 
+capacity costs incurred to serve firm load.  As the court explained in La. Pub. Serv. Comm’n v. 
+FERC, “interruptible customers do not cause the utility to incur capacity costs; by definition, the 
+utility can curtail such service when load exceeds capacity.”210  Charging such customers for 
+capacity “creates an uneconomic disincentive to the use of interruptible service,” while relieving 
+firm customers of “capacity costs that they do cause the utility to incur” and “signal[ing] to the 
+utility more need for adding capacity than really exists.”211  By assessing capacity-related reserve 
+costs on Non-Firm Withdrawal Service Loads (which NYISO acknowledges have no right to 
+consume at peak and that NYISO excludes from its forecasts),212 the SRBF imposes the costs of 
+serving firm load on LSEs of non-firm customers, contrary to cost causation principles and the 
+Commission’s directive in the Show Cause Order that Eligible Customers “should be allowed to 
+ 
+207 Ill. Com. Comm’n v. FERC, 576 F.3d 470, 476 (7th Cir. 2009). 
+208 Id. at 477. 
+209 El Paso Elec. Co. v. FERC, 76 F.4th 352, 363 (5th Cir. 2023) (quoting Nat’l Ass’n of Regul. Util. Comm’rs 
+v. FERC, 475 F.3d 1277, 1285 (D.C. Cir. 2007)). 
+210 La. Pub. Serv. Comm’n v. FERC, 883 F.3d 929, 931-32 (D.C. Cir. 2018) (citing La. Pub. Serv. Comm'n 
+v. FERC, 184 F.3d 892, 896–97 (D.C. Cir. 1999)). 
+211 Id. 
+212 Filing, Transmittal Letter at 87.
+--- PAGE 59 ---
+56 
+choose a transmission service that aligns with their use of the transmission system and therefore 
+aligns the charges for service with the benefits received.”213 
+The Commission has previously rejected similar charges that fail to reflect the costs that 
+utilities incur in providing service to non-firm loads.  For instance, the Commission rejected a 
+proposal by PJM transmission owners to establish a “Grid Reliance Charge” that would primarily 
+apply to non-firm contract demand customers based on the “inherent benefit that all customers 
+receive through their synchronization to and reliance on the transmission system.”214  In rejecting 
+the proposed Grid Reliance Charge, the Commission explained that for a co-located load not 
+drawing energy from the system it was not clear what benefits would accrue to such load or what 
+costs transmission owners would incur in providing such loads service.215   
+NYISO similarly has not provided sufficient evidence to demonstrate what benefits will 
+accrue to a Large Load taking Non-Firm Withdrawal Service or what costs LSEs will incur that 
+justifies the SRBF.  NYISO defends its proposal, arguing that these non-firm loads “still benefit 
+from the stability provided by Capacity Resources in hours in which the Large Load is eligible to 
+withdraw Energy from the transmission system,”216 and that they “benefit from LSEs’ procurement 
+of capacity and the associated obligations of Installed Capacity Supplier that are used to maintain 
+grid reliability, such as the requirement to bid into the Day-Ahead Market.”217  But these general 
+assertions are insufficient to satisfy the cost causation standard.  Moreover, the relevant hours for 
+which NYISO says these Large Loads withdraw energy are “periods of low demand and low 
+ 
+213 Show Cause Order at P 112 (citing PJM Interconnection, L.L.C., 193 FERC ¶ 61,217, at P 199 (2025)). 
+214 PJM Interconnection, L.L.C., 195 FERC ¶ 61,209, at P 433 (2026).  
+215 Id. at P 455. 
+216 Filing, Transmittal Letter at 87. 
+217 Id., Smith Affidavit at P 48.
+--- PAGE 60 ---
+57 
+Energy prices,”218 where capacity is abundant and provides little reliability benefit.  NYISO also 
+does not explain how the energy withdrawal benefits it cites bear any relationship to the SRBF. 
+It is even less appropriate to impose the SRBF on LSEs serving a Zero Withdrawal Service 
+Load.  Zero Withdrawal Service Loads are not entitled to withdraw energy from the transmission 
+system at any time.219  A load that cannot withdraw energy from the grid cannot benefit from 
+capacity procured to ensure that energy is available for withdrawal.  Moreover, NYISO already 
+proposes to “assess fees and charges to all Large Loads on a gross Load basis,” including 
+“Operating Reserves Charges, Black Start Charges, Voltage Support Service Charges, and 
+Regulation Service Charges,” to ensure that Large Loads pay for the wholesale services that 
+support stable system operations.220  Adding a capacity-based fee on top of those charges would 
+require Zero Withdrawal Service Load to pay for a service it is prohibited from using and would 
+charge it twice for the same asserted benefit of system stability. 
+Even if some capacity-related charge for Non-Firm Withdrawal Service and Zero 
+Withdrawal Service were warranted—which, to be clear, it is not—NYISO has not tied the SRBF 
+formula to any measured benefit that those loads receive.  Although NYISO states that the purpose 
+of the SRBF is to allocate ICAP market costs “in an amount roughly commensurate to the benefits 
+they receive from ICAP Resources and the value of the reliability service that they provide during 
+periods of low demand,”221 NYISO’s proposal fails to measure that benefit.  Every component of 
+the formula (the Installed Reserve Margin, the NYCA Capacity Translation Factor, the NYCA 
+excess percentage, and the ICAP Spot Market Auction Clearing Price) reflects the quantity or price 
+ 
+218 Id. at P 51. 
+219 Id. at P 38.  See also id., Transmittal Letter at 94. 
+220 Id., Transmittal Letter at 96.  See also id. at 95 (stating that Zero Withdrawal Service Load in a Co-Located 
+Local Generator Configuration “would be subject to the Gross Load cost allocation methodology described in Part 
+IV.B.ii.f and to the System Reliability Benefit Fee described in Part IV.B.ii.g”). 
+221 Id. at 96.
+--- PAGE 61 ---
+58 
+of capacity procured to meet firm peak demand.  None of these components measure the reliability 
+value that a Non-Firm Withdrawal Service Load or a Zero Withdrawal Service Load derives from 
+capacity during the low-demand hours in which that load consumes energy. 
+NYISO explains that a central purpose of the SRBF is to steer customers toward firm 
+service.  NYISO says that the SRBF and related requirements “help to protect customers by 
+incentivizing these Large Loads to voluntarily take the measures necessary to obtain Full 
+Withdrawal Rights,”222 and that the SRBF “will also create an incentive for Large Loads taking 
+any amount of Non-Firm Withdrawal Service or Zero Withdrawal Service to acquire full Firm 
+Withdrawal Service rights.”223  But whatever the merits of encouraging firm service, a charge that 
+incentivizes customer behavior does not become just and reasonable for that reason alone.  The 
+SRBF must still reflect the costs these loads cause and the benefits they receive. 
+Discouraging non-firm and co-located arrangements is also inconsistent with the Show 
+Cause Order.  The Commission preliminarily found NYISO’s OATT unjust and unreasonable 
+because it did not include transmission services for “flexible large loads that are willing and able 
+to limit their use of the transmission system under certain conditions.”224  NYISO’s own resource 
+adequacy analysis confirms the value of that flexibility.  According to the draft 2026 Reliability 
+Needs Assessment on which NYISO relies, “if the demand from computational large loads was 
+flexible or co-located with dependable generation, the statewide deficiency would not occur until 
+2036”—three years later than otherwise projected.225  Yet by NYISO’s own admission the SRBF 
+seeks to discourage this flexibility.   
+ 
+222 Id. at 87. 
+223 Id. at 97. 
+224 Show Cause Order at P 112. 
+225 Filing, Altman Affidavit at PP 16-17 (quoting id., Exh. A, Draft 2026 Reliability Needs Assessment at 
+17); id., Transmittal Letter at 45.
+--- PAGE 62 ---
+59 
+F. 
+NYISO Has Not Justified Excluding The Firm Portion Of Partial-Firm Large 
+Loads From Demand Response Participation 
+NYISO’s Large Load Integration Procedures may determine that a Large Load is eligible 
+for a combination of Firm Withdrawal Service and Non-Firm Withdrawal Service.226  A Large 
+Load taking any amount of Non-Firm Withdrawal Service is a Limited Withdrawal Service 
+Load.227  NYISO proposes to make every Limited Withdrawal Service Load ineligible to 
+participate as a Demand Resource, including the portion of the Limited Withdrawal Service Load 
+that takes Firm Withdrawal Service.228  NYISO has not justified excluding the portion of a Limited 
+Withdrawal Service Load taking Firm Withdrawal Service from participating as Demand 
+Response.   
+NYISO explains that Large Loads taking Non-Firm Withdrawal Service have voluntarily 
+elected a lower level of transmission service and are not in a position to reduce their consumption 
+voluntarily in exchange for compensation and thus should not be compensated as Demand 
+Response.229  But NYISO’s justification for excluding Large Loads taking Non-Firm Withdrawal 
+Service from participating as Demand Response says nothing about why portions of Large Loads 
+with Firm Withdrawal Service may not participate.  Excluding a portion of a Limited Withdrawal 
+Service Load taking Firm Withdrawal Service makes little sense given that NYISO’s proposed 
+tariff language otherwise distinguishes between the portions of a Limited Withdrawal Service 
+Load taking these different types of transmission services.  For instance, proposed Section 5.11.1 
+of the Services Tariff removes from an LSE’s share of the NYCA Minimum Unforced Capacity 
+ 
+226 Id., Proposed OATT § 3A.1; id., Proposed OATT, Att. LL §§ 44.8.1.4.1.2, 44.8.3.1; id., Transmittal Letter 
+at 86, 94. 
+227 Id., Proposed Services Tariff §§ 2.12 (definition of Limited Withdrawal Service Load), 4.1.12.1; id., 
+Transmittal Letter at 86, 94. 
+228 Id., Proposed OATT § 3A.1.1; id., Proposed Services Tariff § 2.4. 
+229 Id., Transmittal Letter at 93-94; id., Smith Affidavit at P 35.
+--- PAGE 63 ---
+60 
+Requirement only the MWs associated with “the portion of a Limited Withdrawal Service Load(s) 
+that is not taking Firm Withdrawal Service.”230  Similarly, NYISO would assess LSEs associated 
+with Limited Withdrawal Service Loads the SRBF only on the non-firm MWs authorized in the 
+LLIP.231  NYISO does not explain why it can exempt a portion of a Large Load from the Minimum 
+Unforced Capacity Requirement and SRBF, but not allow the portion of a Large Load taking Firm 
+Withdrawal Service to participate as Demand Response.  
+A comparison of two Large Loads illustrates the arbitrariness of NYISO’s treatment.  
+Customer A’s Large Load takes 300 MW of Firm Withdrawal Service.  Customer B’s 500 MW 
+Large Load takes the same 300 MW of Firm Withdrawal Service plus 200 MW of Non-Firm 
+Withdrawal Service.  Under NYISO’s proposal, only Customer A would be eligible to seek to 
+participate as Demand Response.232  Yet the only difference between the two customers is that 
+Customer B’s Large Load has additional demand that is served through Non-Firm Withdrawal 
+Service.  NYISO has not explained why Customer B’s additional non-firm MWs justify excluding 
+otherwise qualifying reductions in the same quantity of firm demand.  The Commission should 
+direct NYISO to revise its proposed tariff language so the portion of a Limited Withdrawal Service 
+Load taking Firm Withdrawal Service may participate as Demand Response.  
+G. 
+NYISO’s Transition Rules Do Not Adequately Protect Existing Commercial 
+Arrangements 
+In the Show Cause Order, the Commission recognized that large loads, including data 
+centers, are actively working to interconnect to and take service from the transmission system, that 
+they are at different stages of that process, and that large loads and the Eligible Customers serving 
+ 
+230 Id., Proposed Services Tariff § 5.11.1; id., Transmittal Letter at 86-87; id., Smith Affidavit at PP 17, 47. 
+231 Id., Proposed OATT § 6.24; id., Transmittal Letter at 96; id., Smith Affidavit at P 50. 
+232 Id., Proposed OATT § 3A.1.1; id., Proposed Services Tariff § 2.4.
+--- PAGE 64 ---
+61 
+them are negotiating, entering into, or have executed agreements related to interconnection and 
+transmission service.233  The Commission made clear that its Show Cause Order was “not intended 
+to disrupt existing commercial arrangements, but rather to establish prospective reforms.”234  It 
+therefore directed NYISO to ensure that any tariff revisions “(a) propose a reasonable 
+implementation period to ensure minimal disruption to such existing commercial arrangements, 
+and (b) allow a reasonable amount of time to finalize ongoing agreements that are nearing 
+completion as of the date such Tariff provisions are filed with the Commission.”235  And it required 
+any section 205 filing to “provide a reasoned explanation for how the proposal will avoid 
+disrupting existing commercial arrangements.”236 NYISO’s transition framework is not consistent 
+with these directives.  
+1. 
+NYISO Has Not Demonstrated That Its Proposed Transition Groups 
+Will Adequately Mitigate Disruption To Commercial Arrangements  
+NYISO proposes that, upon the requested February 1, 2027 effective date of the LLIP, 
+existing load projects in its queue will be withdrawn unless they have completed NYISO’s legacy 
+study process or qualify for one of two transition groups.237  To qualify for Transition Group A, 
+the customer must meet the following requirements: (i) submitted an interconnection request 
+before June 18, 2026, (ii) received Operating Committee approval of the scope of its system impact 
+study before June 18, 2026, (iii) received Operating Committee approval of the report of its system 
+impact study before March 1, 2027, (iv) obtained one or more Qualifying Agreements before 
+November 16, 2026, (v) have an ongoing or completed facilities study before November 16, 2026 
+ 
+233 Show Cause Order at P 5. 
+234 Id. 
+235 Id.  See also Filing, Transmittal Letter at 22. 
+236 Show Cause Order at P 41.  See also id. at P 130 (directing further briefing on how to protect existing 
+commercial arrangements). 
+237 Filing, Transmittal Letter at 22-23; id., Proposed OATT, Att. LL §§ 44.2.1, 44.4.
+--- PAGE 65 ---
+62 
+(unless a facilities study is not required), and (vi) posted security or made a milestone payment by 
+March 1, 2027.238  Projects in Transition Group A will have the option of electing to complete the 
+facilities study and proceed in accordance with existing study requirements except that NYISO 
+will withdraw the customer from the queue if it has not received Operating Committee approval 
+of the report of its system impact study and posted security or made a milestone payment before 
+March 1, 2027 (except if it qualifies for Transition Group B).239 
+To qualify for Transition Group B, a customer must meet the following conditions: (i) 
+submitted an interconnection request before June 18, 2026, (ii) received Operating Committee 
+approval of the scope of its system impact study before November 16, 2026, (iii) received 
+Operating Committee approval of the report of its system impact study before June 1, 2027, (iv) 
+obtained one or more fully executed Qualifying Agreements before June 1, 2027, and (v) does not 
+satisfy the requirements to enter Transition Group A (or has elected not to proceed under Transition 
+Group A).240  A customer that qualifies for Transition Group B will be eligible to participate in a 
+Transition Large Load Integration Study and will receive a new queue position if it submits a Large 
+Load Integration Request; provided, however, that a customer’s request will be fully withdrawn 
+from the queue if the customer has not received Operating Committee approval of its system 
+impact study report or not met the Qualifying Agreement requirement by June 1, 2027.241   
+The criteria that NYISO has proposed will largely decide a customer’s fate based on where 
+the project happens to sit in NYISO’s and the Transmission Owners’ study schedule: whether the 
+Operating Committee approved the scope of its system impact study before June 18, 2026, whether 
+ 
+238 Id., Proposed OATT, Att. LL § 44.4.1.2; id., Transmittal Letter at 23. 
+239 Id., Proposed OATT, Att. LL § 44.4.1.2. 
+240 Id. § 44.4.1.3; id., Transmittal Letter at 24. 
+241 Id., Proposed OATT, Att. LL § 44.4.1.3.
+--- PAGE 66 ---
+63 
+the Operating Committee approves the study report before March 1, 2027, and whether a facilities 
+study was underway by November 16, 2026.  A project that clears those process milestones may 
+finish the study process under the existing OATT process and keep its queue position.242  A project 
+with the same Qualifying Agreements, the same construction and financing arrangements, and that 
+stands ready to post the same security, but whose study scope was approved after June 18, 2026 
+or whose facilities study had not yet begun, is pushed into Transition Group B where it will be 
+required to submit a new request, receive a new queue position, meet new financial requirements, 
+and agree to new restrictions.243  A project whose report is not approved by June 1, 2027 is 
+withdrawn from the queue altogether regardless of how advanced its commercial arrangements for 
+the development of its project may be.244  Two projects in the same commercial position can 
+therefore receive very different treatment because of the date of a committee vote. 
+The problem with this approach is that the dates that will define a customer’s treatment are 
+largely outside the customer’s control.  The timing of Operating Committee approval depends on 
+the study work completed by NYISO and the Transmission Owners and the Operating 
+Committee’s meeting calendar.  A customer has no control over these dates.  The same is true of 
+the timing of the facilities study.  Even the date on which security is due will depend in part on the 
+timing of studies for a customer.   
+NYISO does not explain why a project that has executed a Qualifying Agreement should 
+lose its queue position or should be steered into a particular study path because of the timing of 
+Operating Committee action.  Nor does it demonstrate that the date of Operating Committee action 
+ 
+242 Id. § 44.4.1.2; id., Transmittal Letter at 23. 
+243 Id., Proposed OATT, Att. LL §§ 44.4.1.3, 44.4.1.3.1, 44.4.1.3.2, 44.6.3.3, 44.10.4.2, 44.11.1.2; id., 
+Transmittal Letter at 24. 
+244 Id., Proposed OATT, Att. LL § 44.4.1.3.
+--- PAGE 67 ---
+64 
+is a better measure of disruption to commercial arrangements than the arrangements themselves.  
+A criterion that sorts load by administrative timing, rather than by commercial commitment, is not 
+the “minimal disruption” the Commission required.245  For the same reason, it would treat similarly 
+situated customers differently. 
+Disruption here has concrete consequences.  Large Load projects under development have 
+been designed, financed, and sequenced around a defined set of interconnection requirements and 
+an expected in-service date.  Lenders and equity investors underwrite those projects based on their 
+expected transmission service, interconnection costs, and schedule, and developers’ commitments 
+to their own customers often depend on delivering capacity by a specified date.  When a project 
+that has made the same commitments as a Transition Group A project is reassigned to a new queue 
+position, subjected to a new study, and denied any change to its load, the commercial arrangements 
+a developer entered into in reliance on its existing schedule are put at risk.  That disruption comes 
+from the timing of NYISO’s own process, not from any steps the customer did or did not take. 
+2. 
+NYISO Has Not Justified The Triggers Or Consequences Of Material 
+Modifications 
+NYISO’s proposed Material Modification rules will introduce significant uncertainty for 
+existing and under-development Large Load Projects.  Under NYISO’s proposal, an existing load 
+in service before June 18, 2026 must submit a new Large Load Integration Request if it increases 
+its peak gross load by 50 MW or more, or by only 10 MW or more if it “is seeking to modify the 
+type of load.”246  NYISO does not define what constitutes a change in the “type of load” and it 
+leaves the determination as to what constitutes the “baseline MW value” for certain triggers to ISO 
+ 
+245 Show Cause Order at P 5. 
+246 Filing, Proposed OATT, Att. LL § 44.7.2.1.1.
+--- PAGE 68 ---
+65 
+Procedures.247  NYISO also reserves the ability to determine that any other modification is material 
+based on criteria “further detailed in ISO Procedures.”248   
+Even where a Material Modification has clearly occurred, the tariff does not state the result.  
+NYISO’s proposal does not specify whether a Material Modification subjects only the incremental 
+demand or the entire existing facility, to the requirements imposed through the LLIP.  While 
+NYISO’s proposed tariff language applies the new performance, protection and control, and 
+monitoring requirements to “[a] Large Load that was subject to the Large Load Integration 
+Procedures,”249 it is unclear whether a 55 MW increase for an existing 300 MW facility would 
+make the existing 300 MW subject to the LLIP and require it to meet the new ride-through, ramp-
+rate, and other requirements or whether those requirements would reach only the incremental 55 
+MW addition. 
+If NYISO intends to apply the LLIP and its requirements, including operational 
+requirements, to the entire facility rather than just the increment that was added or modified, the 
+disruption caused would be severe.  The existing facility’s ride-through and ramping performance 
+is a function of equipment, such as its uninterruptible power supply systems, protection settings, 
+and control systems, that were selected and installed to meet the requirements in effect at the time 
+it was constructed.  To bring that equipment into compliance with NYISO’s new operational 
+requirements could require replacing or reconfiguring systems throughout the facility, with 
+associated outages, testing, and commissioning.   
+The Commission should require NYISO to clarify both the trigger and the consequences 
+of a Material Modification.  As to the trigger, NYISO should specify in the OATT what constitutes 
+ 
+247 Id. (“[T]he ‘baseline MW value’ will be determined as set forth in ISO Procedures.”). 
+248 Id. §§ 44.7.2.1.2, 44.7.2.4. 
+249 Id. § 44.14.3.
+--- PAGE 69 ---
+66 
+a change in the “type of load,” the baseline from which a load increase is measured, and any other 
+objective criteria it will apply in determining whether a modification is material.  The Commission 
+should also direct NYISO to specify in its OATT that a Material Modification would subject only 
+the incremental demand to its new study, resource adequacy, and operational requirements.   
+H. 
+Relegating Operational Requirements To Unfiled Procedures Is Inconsistent 
+With The Requirements Of The FPA 
+1. 
+Operational Requirements Must Be Included In The OATT 
+In the Show Cause Order, the Commission explained that the unique nature of large loads 
+“creates challenges for operation of the transmission system and necessitates greater visibility and 
+operational control” when transmission service is provided on their behalf.250  It preliminarily 
+found that NYISO’s OATT lacks provisions addressing ongoing operational requirements and, in 
+particular, that it “does not specify ramp rate or ride-through requirements with which the 
+transmission customer taking transmission service on behalf of the large load must comply” or the 
+control technologies and protection systems that may be needed to limit withdrawals.251  The 
+Commission also found that, without pro forma provisions memorializing these terms in a 
+transmission service agreement, NYISO “may be unable to enforce ongoing operational 
+requirements.”252  The Commission framed these concerns as a need for “sufficiently clear and 
+consistent Tariff provisions establishing ongoing operational requirements.”253 
+In response NYISO proposes to require each Large Load subject to the LLIP to satisfy ten 
+categories of performance requirements, three protection and control requirements, minimum 
+telemetry requirements, and to memorialize those obligations in the Transmission Service 
+ 
+250 Show Cause Order at P 70. 
+251 Id. 
+252 Id. at P 71. 
+253 Id. at P 55.
+--- PAGE 70 ---
+67 
+Agreement.254  NYISO states that its operational requirements, protection and control 
+requirements, and minimum telemetry standards (collectively, “Operational Requirements”) “will 
+be included in the OATT and further detailed in the NYISO’s procedures.”255  But NYISO’s 
+proposed tariff language does not in fact include the substantive Operational Requirements set out 
+in Attachment LL.256  Instead, NYISO’s proposed tariff language does nothing more than apprise 
+customers that they “must satisfy” operational and protection and control requirements and “must 
+possess” certain minimum telemetry requirements.257  What those Operational Requirements 
+actually are and when customers will be required to comply with them is left to NYISO’s unfiled 
+procedures.  Cross-references to procedures that have not yet been developed, much less filed with 
+the Commission, neither cure the deficiency the Show Cause Order identified with NYISO’s 
+OATT nor satisfy the requirements of the FPA.258 
+Section 205 of the FPA requires public utilities to file the rates, terms, and conditions of 
+service, including “classifications, practices, and regulations affecting such rates and charges.”259 
+ 
+254 Filing, Transmittal Letter at 75–76; id., Proposed OATT, Att. LL §§ 44.14.3.1, 44.14.3.2, 44.14.3.3; id., 
+Att. B §§ 10.0, 12.0. 
+255 Id., Transmittal Letter at 75. 
+256 DCC notes that NYISO proposes to add Section 4.2.1.9 to the Services Tariff, which would subject all 
+Large Loads, “regardless of Withdrawal Service classification,” to a maximum ramp rate of 20 MW/min, subject only 
+to NYISO’s discretion to instruct a Large Load to deviate from that limit to protect reliability.  See id. at 101–03. 
+NYISO does not explain how this limit relates to the “[a]ctive power ramp rate” performance requirement in Section 
+44.14.3.1 of proposed Attachment LL, which carries no numerical value, leaves the requirement to be “detailed in ISO 
+Procedures,” and is among the requirements from which a Non-Computational Large Load may seek an exemption.  
+See id., Proposed OATT, Att. LL §§ 44.14.3.1, 44.14.3.4.  Because the Services Tariff limit applies to every Large 
+Load and contains no comparable exemption, it is unclear whether the Attachment LL requirement is the same limit, 
+a separate and potentially more stringent standard, or a requirement whose exemption the Services Tariff renders 
+meaningless.  Nor has NYISO justified the 20 MW/min limit.  One of NYISO’s witnesses states that he “agrees with 
+the Commission’s suggestion that an individual Large Load ramp rate limit of 20 MW/min may be appropriate to 
+ensure reliable operation of the NYS Transmission System.”  Id., Smith Affidavit at P 56.  But the “suggestion” that 
+NYISO points to is a footnote from the Show Cause Order that merely describes the ramp limit adopted in SPP rather 
+than a determination by the Commission that a 20 MW/min ramp limit is appropriate for NYISO or inherently just 
+and reasonable.  Show Cause Order at P 16, n.53.  Because NYISO has not justified the 20 MW/min limit or applying 
+the limit to all Large Loads, the Commission should reject the proposed revisions to Section 4.2.1.9 as unsupported. 
+257 Filing, Proposed OATT, Att. LL §§ 44.14.3.1, 44.14.3.2, 44.14.3.3. 
+258 See Show Cause Order at PP 63, 71.  See also Filing, Transmittal Letter at 75-76. 
+259 16 U.S.C. § 824d(c).
+--- PAGE 71 ---
+68 
+Under the rule of reason, a practice must be included in the tariff if it (1) significantly affects rates 
+and service, (2) is realistically susceptible of specification, and (3) is not so generally understood 
+as to render recitation superfluous.260 NYISO’s Operational Requirements, protection and control 
+requirements, and minimum telemetry standards satisfy each element of the test. 
+The operational requirements NYISO proposes to apply to Large Loads will significantly 
+affect service because compliance with these standards will be a condition of a Large Load 
+receiving transmission service.  Specifically, NYISO proposes to require in each transmission 
+service agreement—i.e., the agreement specifying the terms of service a Large Load is to receive—
+that a Large Load must comply with these performance, protection and control, and monitoring 
+requirements that NYISO includes in its procedures.261  NYISO’s standards will thus determine 
+whether a Large Load may obtain and continue to take service.  These standards will also drive 
+facility design.  A ride-through envelope or ramp limit determines the uninterruptible power supply 
+systems, power electronics, protection settings, and energy storage a facility must install, and those 
+choices are made, and the equipment ordered, long before the facility is energized.   
+NYISO’s proposed operational requirements are also realistically susceptible of 
+specification.  Ramp limits and ride-through parameters are numerical standards of the kind courts 
+have found must be stated in the tariff.262  Indeed, the CAISO has proposed to include detailed 
+ride-through and other operational requirements applicable to large loads in its tariff.263   NYISO 
+has not explained why its performance requirements cannot similarly be stated in its OATT.   
+ 
+260 City of Cleveland v. FERC, 773 F.2d 1368, 1376 (D.C. Cir. 1985). 
+261 Filing, Transmittal Letter at 75–76. 
+262 See City & Cnty. of San Francisco v. FERC, 24 F.4th 652, 661 (D.C. Cir. 2022) (explaining that a 
+numerical threshold must be stated in the tariff because it is “realistically susceptible of specification”) (quoting 
+Keyspan-Ravenswood, LLC v. FERC, 474 F.3d 804, 811 (D.C. Cir. 2007)). 
+263 Cal. Indep. Sys. Operator Corp., Docket No. ER27-532-000, Response to Show Cause Order, Proposed 
+Tariff §§ 25.7.1.1, 25.7.1.2, 25.7.1.3, 25.7.1.4 (Nov. 16, 2026).
+--- PAGE 72 ---
+69 
+Nor are these standards so generally understood that reciting them would be superfluous.  
+Industry practices and NERC’s proposed standards for computational loads may provide a general 
+indication as to what sort of operational requirements may apply to a Large Load Project’s 
+facilities.264  But none of those sources tells a customer what specific ramp limit, ride-through 
+envelope, or other parameter NYISO will require of a Large Load in New York.   
+NYISO has provided no explanation as to why it is appropriate to relegate these core terms 
+of service that Eligible Customers will take on behalf of Large Loads to its procedures.   Requiring 
+that NYISO place its substantive operational requirements in its OATT will ensure that public 
+notice of its requirements is provided and that Commission approval has been secured before a 
+standard that shapes a customer’s facility design and capital expenditures is adopted or changed.  
+This is exactly the sort of protection the FPA’s filing requirements are designed to provide.265  The 
+Commission should therefore require NYISO to state in its tariff the substantive standards for each 
+of its operational requirements, including the voltage and frequency ranges and durations for ride-
+through, along with the criteria NYISO will use to determine compliance.   
+2. 
+NYISO Has Not Justified Excluding Computational Loads From 
+Technical Exemptions 
+NYISO proposes that only an Eligible Customer for a “Non-Computational Large Load” 
+may request an exemption from certain performance and protection and control requirements.266  
+But NYISO categorically excludes computational loads from even requesting an exemption.  
+NYISO’s stated rationale for unilaterally prohibiting an entire class of customers from so much as 
+ 
+264 N. Am. Elec. Reliability Corp., Docket No. RR27-1-000, Petition for Approval of Revisions to the NERC 
+Rules of Procedure Regarding Computational Load and Request for Expedited Action (Oct. 21, 2026); N. Am. Elec. 
+Reliability Corp., Docket No. RD27-3-000, Petition for Approval of Reliability Standards to Support the Integration 
+of Computational Load and Request for Expedited Action (Nov. 17, 2026). 
+265 See W. Deptford Energy, LLC v. FERC, 766 F.3d 10, 12 (D.C. Cir. 2014) (filing requirements ensure 
+“evenhandedness, fairness, stability, and predictability”). 
+266 Filing, Proposed OATT, Att. LL § 44.14.3.4.  See also id., Transmittal Letter at 33.
+--- PAGE 73 ---
+70 
+requesting an exemption is that exemptions are warranted for certain loads “[d]ue to the physical 
+attributes of such loads, … [that] cannot reasonably meet certain of the performance or protection 
+and control requirements (e.g., ramp rates that do not align with a reasonable operation of the 
+facility).”267  But that explanation only addresses why large loads in general should be allowed to 
+request an exemption.  It does not address why computational loads may not request an exemption.   
+DCC recognizes that computational and non-computational loads are not alike in every 
+respect and there may be reasons that a given computational Large Load would not receive an 
+exemption while another Large Load would.  But NYISO’s proposal would prohibit it from even 
+considering the relative merits of a computational Large Load’s exemption request.  The result is 
+that a computational Large Load that may need to seek an exemption which, if granted, would 
+have no reliability impact would be prohibited from doing so while non-computational loads for 
+which an exemption may have a significant grid impact would nevertheless be allowed to request 
+one.  Treating these customers differently “for no good reason” is textbook undue 
+discrimination.268 
+Additionally, prohibiting computational Large Loads from obtaining exemptions is 
+inconsistent with the Commission’s objective of minimizing disruption to existing commercial 
+arrangements.  The practical reality is that computational Large Loads that are under development 
+may have completed project design, procurement of major equipment, financing, and other 
+activities without consideration of the types of operational requirements that are being proposed 
+in this proceeding.  This is not due to any failure on the part of computational Large Loads to abide 
+by applicable regulatory requirements; it reflects that these requirements only recently have been 
+ 
+267 Id., Nguyen Affidavit at P 41. 
+268 Consol. Edison Co. of N.Y., Inc. v. FERC, 45 F.4th at 265, 282 (D.C. Cir. 2022).
+--- PAGE 74 ---
+71 
+proposed and, thus, customers did not have notice of the requirements that they would eventually 
+be called upon to meet.  In some cases, installing the equipment necessary to meet the requirements 
+adopted by NYISO may be infeasible due to design limitations or may add hundreds of millions 
+of dollars to costs and years onto a project schedule.  Computational Large Loads should be granted 
+a comparable opportunity to demonstrate that they are unable to meet these requirements. 
+This treatment of computational Large Loads is particularly unwarranted given that 
+NYISO’s exemption process already contains safeguards necessary to ensure that a computational 
+Large Load is not granted an exemption that may adversely impact reliability.  Specifically, an 
+applicant requesting an exemption from certain of NYISO’s operational requirements must 
+identify the requirement, explain why it cannot be met, and propose an alternative.269  Where an 
+exemption request is made through a modification request, the applicant also must provide a 
+technical rationale showing that the alternative would not adversely affect reliability.270  NYISO 
+is not required to grant an exemption request that creates reliability concerns or a reliability 
+violation.271  Those safeguards work equally well regardless of the end user requesting an 
+exemption.  The Commission should direct NYISO to permit any Large Load to request an 
+exemption from an exemptible requirement and require NYISO to evaluate such exemption 
+request based on the same standard it applies to all other loads. 
+3. 
+The Commission Should Require NYISO To Provide A Compliance 
+Period For Complying With New Operational Requirements 
+The Show Cause Order directed that any tariff revisions “propose a reasonable 
+implementation period to ensure minimal disruption to such existing commercial 
+ 
+269 Filing, Proposed OATT, Att. LL § 44.14.3.4. 
+270 Id. 
+271 Id. §§ 44.14.3.4, 44.16.1 (App. 1, Large Load Integration Request, item 19), 44.16.3 (App. 3, Load 
+Modification Request, item 8); id., Nguyen Affidavit at P 41.
+--- PAGE 75 ---
+72 
+arrangements.”272  NYISO proposes transition rules for its study process, but it does not specify 
+any compliance period, phase-in, or retrofit schedule for its substantive Operational Requirements.  
+Nor does NYISO explain why no such period is needed.  The apparent effect of NYISO’s failure 
+to propose an implementation period for its Operational Requirements is that such requirements 
+will take effect February 1, 2027273—even though NYISO has not yet proposed substantive 
+Operational Requirements.  
+A compliance period is necessary to ensure that customers are provided sufficient time to 
+take the steps necessary to comply with new Operational Requirements.  For a Large Load to meet 
+new ride-through and ramp-rate requirements it may require facility redesign and the procurement 
+of equipment such as uninterruptible power supply systems and battery storage, which may entail 
+significant procurement lead times, installation work, testing, and commissioning, as well as 
+substantial capital costs.  These are not capabilities that can be added in a matter of weeks or 
+months.  For instance, the uninterruptible power supply systems necessary to comply with ride-
+through requirements currently have an 18-month lead time—which is likely to only grow as the 
+demand for such equipment increases.   
+NYISO’s failure to specify the substantive requirements that customers will be required to 
+meet only amplifies the defects in its proposal.  In practice, the work to bring a facility into 
+compliance cannot be commenced until the substantive requirements actually are established and 
+known.  Yet, NYISO’s Filing does not include the ISO Procedures that will contain the substantive 
+ 
+272 Show Cause Order at P 5. 
+273 Filing, Transmittal Letter at 127.
+--- PAGE 76 ---
+73 
+performance standards.  Nor does it identify when NYISO will publish draft procedures or finalize 
+them.274   
+This creates uncertainty for projects entering the LLIP.  The LLIP would take effect on 
+February 1, 2027, NYISO would begin accepting Large Load Integration Requests for its first 
+regular study cycle on April 1, 2027, and the transition study and first regular study would begin 
+on June 1 and July 1, 2027, respectively.275  This means that every Large Load in those cycles may 
+need to design its facility and order equipment before it knows the standards that its facility and 
+equipment will be required to meet.   
+Consistent with the Commission’s directive in the Show Cause Order,276 NYISO should 
+be required to adopt a reasonable compliance period that takes into account the following two 
+distinctions.  The first is between new projects and existing facilities.  A project that is in the initial 
+design stages may be able to incorporate a new performance standard into its equipment 
+specifications, provided the standard is known before procurement.  An operating facility, or a 
+project whose equipment is already on order, is in a different boat.  Operating or under-
+development facilities with equipment on order can comply only by retrofitting or replacing 
+equipment, which entails outages, re-testing, and recommissioning—all at significant time and 
+expense.   
+The second distinction the Commission should require that NYISO’s implementation 
+period recognize is between requirements stated in the tariff when it is accepted and requirements 
+ 
+274 Filing, Nguyen Affidavit at P 38.  See also id., Transmittal Letter at 75-76; Prasad Shinde and Francesco 
+Biancardi, FERC Show Cause Order on Large and Co-Located Loads at 91 (Oct. 21, 2026), available at: 
+https://www.nyiso.com/business-issues-committee-bic (stating that “[p]erformance requirement details will be 
+documented in NYISO procedures” and that “[t]he specific criteria listed in this section are preliminary and subject 
+to change”). 
+275 Filing, Transmittal Letter at 26-27, 29, 127; id., Proposed OATT, Att. LL §§ 44.6.1.1, 44.6.1.2. 
+276 Show Cause Order at P 5.
+--- PAGE 77 ---
+74 
+NYISO will develop later in its procedures (to the extent it allows NYISO to include its substantive 
+Operational Requirements in its procedures, which, as addressed above, it should not).  If the 
+substance of NYISO Operational Requirements is left to NYISO procedures, many customers will 
+not know what requirements they must meet until those procedures are issued, potentially well 
+after the tariff provisions requiring their compliance take effect.  A compliance period measured 
+from tariff acceptance would therefore offer little time or protection to customers with operating 
+or under-development projects.  The compliance period should thus run from the date the specific 
+requirement applicable to the customer is finalized.   
+Even with a reasonable compliance period, some Large Loads, particularly those whose 
+equipment is already in service or on order, may be unable to meet a requirement even after a 
+reasonable period.  NYISO therefore should also be required to establish a process under which 
+any customer subject to the Operational Requirements, whether new or existing, could obtain an 
+exemption from, or an extension of the time to comply with, a requirement upon a demonstration 
+that compliance would be technically infeasible, cost prohibitive, or unachievable within the 
+applicable timeline.  Imposing Operational Requirements on Large Loads for which they do not 
+have time to come into compliance does nothing to enhance reliability.  
+4. 
+Disparate Standards Have The Potential To Make Compliance More 
+Difficult And Undermine Reliability 
+Placing the substance of NYISO’s Operational Requirements in the OATT is important for 
+another reason.  Commission review is the means of ensuring that the requirements applied to 
+Large Loads are technically sound, address actual reliability needs, and fit coherently with the 
+other requirements those loads must meet.  The Commission elected to proceed through individual 
+show cause orders directed to each RTO and ISO, an approach that, as Chairman Swett explained,
+--- PAGE 78 ---
+75 
+leaves “room for each market to tailor operational requirements for large loads that are particular 
+to their region.”277   
+At the same time, the Commission has directed NERC to develop Reliability Standards 
+and registration criteria for computational loads.  NERC’s proposed registry criteria and its initial 
+computational load Reliability Standards are now pending before the Commission and NERC has 
+begun separate work on standards that would establish ride-through and related disturbance 
+performance requirements for computational loads.278  The framework that appears to be emerging 
+based on these disparate proceedings is one in which each region, and in some cases each 
+transmission owner, adopts its own ride-through, ramp-rate, and other technical requirements 
+alongside national standards.  
+This framework—under which a single Large Load may be subject to NERC requirements, 
+NYISO requirements, and the requirements of NYISO Transmission Districts—has the potential 
+to lead to fragmentation that will make compliance more difficult and studies more complex.  
+Large load developers operating nationally rely on standardized electrical designs, equipment 
+specifications, controls, procurement strategies, and vendor support.  If materially different ride-
+through, post-fault recovery, ramp-rate, or modeling requirements require different equipment or 
+control configurations from region to region, or from one Transmission Owner’s zone to the next, 
+ 
+277 Show Cause Order (Chairman Swett, concurring at P 6). 
+278 Reliability Standard(s) Pertaining to Computational Load Integration, 196 FERC ¶ 61,031, at P 1 (2026); 
+N. Am. Elec. Reliability Corp., Docket No. RR27-1-000, Petition for Approval of Revisions to the NERC Rules of 
+Procedure Regarding Computational Load and Request for Expedited Action (Oct. 21, 2026); N. Am. Elec. Reliability 
+Corp., Docket No. RD27-3-000, Petition for Approval of Reliability Standards to Support the Integration of 
+Computational Load and Request for Expedited Action (Nov. 17, 2026) (proposing Reliability Standards CLO-001-
+1, CLO-002-1, and CLO-003-1); N. Am. Elec. Reliability Corp., Standard Authorization Request, Reliability 
+Standards to Address Computational Load Disturbance Performance (Project 2026-03) at 4, 7 (Oct. 5, 2026), 
+https://www.nerc.com/globalassets/standards/projects/2026-03/informal-comment-period--sar/2026-03-
+sar_computational_load_disturbance_performance.pdf (proposing Reliability Standards establishing voltage and 
+frequency ride-through and post-fault active power recovery requirements for computational load sites, with tiered 
+effective dates and an exemption process for existing sites).
+--- PAGE 79 ---
+76 
+equipment manufacturers will lack a common set of standards to design to, and fragmentation 
+becomes a procurement and compliance problem.  Materially divergent requirements also may 
+limit the availability of commercially available equipment and manufacturer-supported models 
+capable of demonstrating compliance. And a customer that designs and procures equipment to 
+satisfy the standards applicable when its project is developed could later be required to redesign 
+or replace that equipment if NYISO or a Transmission District adopts materially different 
+requirements.   
+DCC recognizes that demonstrated regional reliability needs may warrant technical 
+requirements that are tailored to NYISO.  But materially different requirements should be adopted 
+only where they are justified by need.  Ideally, where NERC has adopted, or is in the process of 
+adopting, requirements applicable to large loads, NYISO and Transmission Districts would adopt 
+those requirements.  Any incremental technical requirements required by NYISO would be 
+justified by a demonstrated regional or local reliability need in a filing with the Commission.   
+Commission review is the mechanism for ensuring that this occurs.  If the substance of 
+these requirements is left to procedures and Transmission District requirements that are not filed 
+with the Commission, neither the Commission nor customers will have an opportunity to evaluate 
+whether a region- or zone-specific requirement is necessary or whether it unnecessarily diverges 
+from NERC standards and the requirements that apply elsewhere.  These operating procedures are 
+too important to the reliability of the grid for them to be relegated to ISO procedures.  
+I. 
+NYISO’s Approach To Aggregating Facilities Is Unjust And Unreasonable 
+NYISO proposes to define a Large Load as “a commercial or industrial Load located at a 
+single site or in close proximity, behind one or more Points of Interconnection, that has a peak
+--- PAGE 80 ---
+77 
+Load of 50 MW or greater connected to the New York State Transmission System….”279  Under 
+the proposal, load is “in close proximity” if it “(i) is located within 2 miles and 2 electrical buses 
+and (ii) is electrically located in the same Capacity Region.”280  As drafted, aggregation turns 
+entirely on geographic and electrical proximity.   
+Nothing in NYISO’s definition requires that aggregated loads share an owner, an operator, 
+or any physical infrastructure.  As a result, the definition could sweep together independently 
+owned and operated facilities simply because they sit near one another—a situation which is 
+common when developers cluster around available transmission capacity.  The Show Cause 
+Order’s proposed definition, by contrast, focused on a single customer “located at a single site 
+behind one or more points of interconnection.”281  Similarly, PJM’s proposed definition clarified 
+that smaller loads must be affiliated with one another such that they are under common control.282  
+NYISO’s sweeping approach to defining a Large Load may have significant consequences, 
+including subjecting facilities that are individually below the 50 MW threshold to the LLIP, 
+limiting their access to legacy transmission services, and combining distinct projects for purposes 
+of the 25 MW Resource Adequacy Impact Standard threshold.283   
+The Commission's aggregation rules under its regulations implementing the Public Utility 
+Regulatory Policies Act of 1978 (“PURPA”) take the opposite approach.  Under these regulations, 
+the Commission aggregates facilities when they “use the same energy resource, are owned by the 
+same person(s) or its affiliates, and are located at the same site.”284  Proximity comes into play 
+ 
+279 Filing, Transmittal Letter at 10 (quoting Proposed OATT, Att. LL § 44.1). 
+280 Id.  See also id., Proposed OATT, Att. LL § 44.3.1.1. 
+281 Show Cause Order at P 64. 
+282 IRAS Order at PP 18, 31, & n.54.  
+283 See Filing, Proposed OATT, Att. LL § 44.8.1.4.1. 
+284 18 C.F.R. § 292.204(a)(1).
+--- PAGE 81 ---
+78 
+under the PURPA regulations only after common ownership is established.  Nearby facilities that 
+are not under common ownership are not aggregated, even where they are geographically and 
+electrically proximate.  NYISO’s proposal, by contrast, would aggregate loads within two miles 
+regardless of ownership, operation, or shared infrastructure, and would provide no opportunity to 
+demonstrate that nearby facilities are in fact separate projects.  The Commission should direct 
+NYISO to revise the definition so that separately sited loads are aggregated only where they share 
+common ownership or control, common operational control, or shared interconnection 
+infrastructure, or, at a minimum, to treat proximity as a rebuttable presumption. 
+III. 
+CORRESPONDENCE AND COMMUNICATIONS 
+DCC requests that the following names be placed on the official service list for this 
+proceeding by the Commission and that all correspondence and communications with respect to 
+this proceeding be addressed to the following:285 
+Morgan A. Sipple 
+Director, Energy Policy – FERC and RTOs 
+DATA CENTER COALITION 
+1250 H Street, NW 
+Washington, DC  20005 
+morgan@datacentercoalition.org  
+ 
+ 
+Stephen J. Hug 
+Ben N. Reiter 
+Corban A. Coffman 
+Christopher Hargett 
+AKIN GUMP STRAUSS HAUER & FELD LLP 
+2001 K Street, N.W. 
+Washington, D.C.  20006 
+Tel: (202) 887-4000 
+shug@akingump.com 
+breiter@akingump.com  
+ccoffman@akingump.com 
+chargett@akingump.com 
+ 
+285 DCC respectfully requests waiver of Rule 203(b)(3) of the Commission’s regulations, 18 C.F.R. § 
+385.203(b)(3), in order to permit designation of more than two persons for service in this proceeding.
+--- PAGE 82 ---
+79 
+IV. 
+CONCLUSION 
+For the reasons set out above, DCC respectfully requests that the Commission issue an 
+order consistent with this protest.  
+ 
+Respectfully submitted, 
+ 
+ 
+ 
+/s/ Stephen J. Hug 
+Morgan A. Sipple 
+Director, Energy Policy – FERC and RTOs 
+DATA CENTER COALITION 
+1250 H Street, NW 
+Washington, DC  20005 
+morgan@datacentercoalition.org  
+ 
+Data Center Coalition 
+Stephen J. Hug 
+Ben N. Reiter 
+Corban A. Coffman 
+Christopher Hargett 
+AKIN GUMP STRAUSS HAUER & FELD LLP 
+2001 K Street, N.W. 
+Washington, D.C.  20006 
+Tel: (202) 887-4000 
+shug@akingump.com 
+breiter@akingump.com  
+ccoffman@akingump.com  
+chargett@akingump.com  
+ 
+ 
+ 
+ 
+ 
+Dated: December 14, 2026 
+ 
+ 
+Counsel for the Data Center Coalition
+--- PAGE 83 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served a copy of the foregoing document on the persons 
+designated on the official service list compiled by the Secretary in this proceeding. 
+ 
+Dated at Washington, D.C., this 14th day of December 2026. 
+/s/ Stephen J. Hug 
+ 
+ 
+ 
+Stephen J. Hug

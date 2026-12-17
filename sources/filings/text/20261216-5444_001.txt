@@ -1,0 +1,2980 @@
+--- PAGE 1 ---
+1 
+135886083 
+UNITED STATES OF AMERICA  
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+  
+Midcontinent Independent System             ) 
+Operator, Inc.                                              ) 
+Docket No. ER27-526-000
+                      
+COMMENTS OF GOOGLE LLC 
+  
+Pursuant to Rule 211 of the Rules of Practice and Procedure of the Federal Energy 
+Regulatory Commission (“Commission”),1 Google LLC (“Google”) submits these comments to 
+the Midcontinent Independent System Operator Inc.’s (“MISO”) and the MISO Transmission 
+Owners’ omnibus large load filing.2  In important respects, MISO’s proposed approach—which 
+includes creation of a Large Load Project Review (“LLPR”) process and incorporation of a Cost 
+Recovery Agreement (“CRA”), among other elements—advances the Commission’s objectives 
+identified in the Large Load Show Cause Order3 by providing a balanced framework for quickly 
+interconnecting new large loads without undermining the reliability of the bulk power system and 
+ensuring that large loads pay the cost of interconnecting and serving them.  That framework is the 
+culmination of MISO’s successful and collaborative stakeholder process, reflecting the efforts of 
+MISO leadership and staff, the MISO Transmission Owners, and MISO’s stakeholders to develop 
+a regional solution to the opportunities and challenges presented by growing large-load demand.  
+Notably, the omnibus proposal aligns with the core objectives of the Ratepayer Protection Pledge 
+and Google’s framework for powering data centers the right way, the core objectives of which 
+ 
+1 18 C.F.R. § 385.211 (2026).  
+2 Midcontinent Indep. Sys. Operator, Inc., Large Load Review, Cost Recovery and Transmission Services 
+Filing, Docket No. ER27-526-000 (filed Nov. 16, 2026) (“Transmittal”); id., Tab A (“Proposed Tariff”).  
+3 Midcontinent Indep. Sys. Operator, Inc., 195 FERC ¶ 61,212 (2026) (“Show Cause Order”).
+--- PAGE 2 ---
+2 
+135886083 
+include: (1) ensuring that Google pays for 100% of the electricity that its data centers use, (2) 
+investing in shared grid infrastructure to strengthen the transmission system, (3) developing new 
+capacity to help lower electricity costs, and (4) accelerating emerging technologies that benefit the 
+whole energy system and bring down costs.4   
+MISO’s filing in this proceeding has provided a package of reforms that largely responds 
+to the Commission’s preliminary findings in the Show Cause Order, at least with respect to those 
+relevant to this filing.  First, MISO has created a CRA with teeth: a Load-Serving Entity (“LSE”) 
+(the Transmission Customer) taking service on behalf of the large load (the “Large Load 
+Transmission Customer”) must, among other things, (i) execute a CRA before the upgrades needed 
+to serve the large load are included in the MISO Transmission Expansion Plan (“MTEP”), (ii) “[i]n 
+addition to any Transmission Service Charges . . ., [be] responsible for the costs of the Large Load 
+Upgrades (“Minimum Contribution”) pursuant to the cost recovery rate mechanisms”5 in the CRA, 
+(iii) post financial security equal to their full estimated capital cost of the associated Network 
+Upgrades, and (iv) remain responsible for those costs even if the large load is never built or its 
+service is terminated.  The CRA will thus facilitate Google’s ability to develop data centers in 
+MISO while continuing to meet its core commitment to ensure that other retail customers do not 
+cross-subsidize those data centers, including through the Ratepayer Protection Pledge and 
+Google’s customer protection commitments.6  Equally important, by keeping Large Load billing 
+ 
+4 See The White House, Ratepayer Protection Pledge (Mar. 4, 2026), 
+https://www.whitehouse.gov/releases/2026/03/ratepayer-protection-pledge/ (last visited Dec. 14, 2026); 
+Amanda Peterson Corio, Supporting the White House Ratepayer Protection Pledge: Google’s Approach 
+for Responsible Energy Growth, Google: The Keyword (Mar. 4, 2026), https://blog.google/innovation-
+and-ai/infrastructure-and-cloud/global-network/affordability-pledge-responsible-energy-growth/ (last 
+visited Dec. 14, 2026); Google Data Centers, Powering Our Data Centers the Right Way, 
+https://datacenters.google/energy/ (last visited Dec. 2, 2026).  
+5 Transmittal at p. 30.  
+6 See The White House, Ratepayer Protection Pledge (Mar. 4, 2026), 
+https://www.whitehouse.gov/releases/2026/03/ratepayer-protection-pledge/ (last visited Dec. 14, 2026);
+--- PAGE 3 ---
+3 
+135886083 
+demand and upgrades within MISO’s rolled-in rate framework while backstopping 100 percent of 
+incremental upgrade costs through the CRA, MISO’s design delivers the best of both worlds for 
+existing customers: it fully shields them from any risk of rate increases caused by large load 
+growth, while potentially driving down rates for existing customers by spreading embedded system 
+costs across a larger billing base.  
+Second, MISO’s commercial readiness and attestation requirements, especially the 
+requirement that the Large Load Transmission Customer have a commercial agreement with the 
+large load’s owner before it may enter the LLPR process, will help filter out speculative projects 
+that would otherwise trigger time-consuming restudies and inflate forecasted load.  This will pave 
+the way to interconnect the most shovel-ready large loads while ensuring that other customers are 
+not at risk of footing the bill for projects that have done little more than make it off the drawing 
+board.  
+Nevertheless, Google is filing these comments to flag a limited number of concerns and 
+request clarification regarding discrete aspects of MISO’s filing.  As discussed in more detail 
+below, certain elements of MISO’s proposal give the MISO Transmission Owners too much 
+discretion over core aspects of the processes for studying and allocating costs to large loads and 
+serving Large Load Transmission Customers.7  For example, MISO leaves critical questions about 
+its study methods and cost allocation rules unanswered, depriving customers of the transparency 
+ 
+Amanda Peterson Corio, Supporting the White House Ratepayer Protection Pledge: Google’s Approach 
+for Responsible Energy Growth, Google: The Keyword (Mar. 4, 2026), https://blog.google/innovation-
+and-ai/infrastructure-and-cloud/global-network/affordability-pledge-responsible-energy-growth/ (last 
+visited Dec. 14, 2026).  
+7 See Sw. Power Pool, Inc., 175 FERC ¶ 61,198, at PP 1, 38-39 (2021) (rejecting proposal to allow SPP’s 
+Board of Directors to approve case-by-case reallocations of transmission costs because the “proposal 
+grant[ed] the [board] too much discretion” without clear standards guiding its decisions, creating a risk 
+that its decisions could result in unjust and unreasonable or unduly discriminatory or preferential cost 
+reallocations).
+--- PAGE 4 ---
+4 
+135886083 
+and certainty needed to plan projects and evaluate their cost responsibility.  The proposal also 
+exposes Large Load Transmission Customers to the risk of removal from the LLPR study cycle, 
+and potentially lost months of progress and delayed access to transmission service, when 
+Transmission Owners fail to resolve study issues for reasons outside the customers’ control.  At 
+the same time, Transmission Owners retain broad discretion to select the rate treatment for network 
+upgrades, without clear standards or consistent cost recovery terms to guard against preferential 
+treatment.  Finally, the proposed terms governing the curtailment, termination, and duration of 
+Interim Network Integration Transmission Service (“Interim NITS”) risk undermining its 
+usefulness as a reliable bridge to firm service.  MISO should require a documented technical basis 
+and an expedited review path for service deferrals,8 require documented evaluation of alternative 
+transmission technologies (“ATTs”), including instant-response storage and controllable load,9 
+and recognize enforceable joint withdrawal limits for load paired with storage.10 
+Additionally, Google requests that the Commission direct MISO to adopt certain 
+safeguards to ensure cost transparency, accountability, and meaningful cost containment 
+throughout the LLPR process.  Protecting existing customers requires not only ensuring that large 
+loads bear the costs attributable to serving them, but also ensuring that those costs are reasonably 
+incurred in the first instance.  Establishing clear and enforceable cost transparency and cost 
+containment safeguards would promote efficient transmission investment and ensure that 
+customers benefit from a transmission system that is expanded in a cost-effective and transparent 
+ 
+8 See Attach. A, Joint Affidavit of Andrew Levitt and John Michael Hagerty, at 19:4-21:19 (“Levitt and 
+Hagerty Aff.”). 
+9 Id. at 13:13-19:3. 
+10 Id. at 21:20-24:6.
+--- PAGE 5 ---
+5 
+135886083 
+manner. Google’s concerns on these issues are supported by the joint affidavit of Mr. Andrew 
+Levitt and Mr. John Michael Hagerty, who attest to their analysis regarding MISO’s proposal.11 
+Notwithstanding these shortcomings, the Commission can and should still accept the 
+majority of MISO’s filing while using one of multiple procedural options to ensure that the entire 
+MISO large load framework is just and reasonable and not unduly discriminatory or preferential.  
+Specifically, the Commission can: (1) accept the proposal in part and reject in part only those 
+aspects of the proposal that present the potential for undue discrimination, including with guidance 
+for MISO to consider prior to refiling the rejected aspects;12 (2) conditionally accept the proposal 
+with direction to MISO to make such changes as are necessary to address the potential for undue 
+discrimination and consistent with NRG Power Marketing, LLC v. FERC;13 or (3) accept the 
+proposal and suspend the aspects of the proposal that raise undue discrimination concerns and then 
+act pursuant to sections 205 and 206 of the Federal Power Act (“FPA”), as set forth in Western 
+Resources,14 to make the necessary changes, using either the docket established in the June Show 
+Cause Order or a new section 206 proceeding for any additional hearing that the Commission 
+deems necessary.  Any of those pathways would allow the Commission to ensure that MISO’s 
+large load regime is legally durable and can be implemented on the timeline that the Commission 
+envisioned when it established the show cause proceeding in June. 
+ 
+11 See Attach. A., Levitt and Hagerty Affidavit. 
+12 See El Paso Nat. Gas Co., L.L.C. v. FERC, 966 F.3d 842, 863 (D.C. Cir. 2020) (explaining that “FERC 
+can alter a proposed rate and remain in a [Natural Gas Act] Section 4 proceeding as long as its change 
+represents at least partial approval of the change for which the pipeline itself petitioned”) (quoting Pub. 
+Serv. Comm’n of N.Y. v. FERC, 642 F.2d 1335, 1345 (D.C. Cir. 1980); Sea Robin Pipeline Co. v. FERC, 
+795 F.2d 182, 183 (D.C. Cir. 1986) (interpreting analogous sections of the Natural Gas Act and finding 
+that they contemplate acceptance in whole or in part of pipeline proposals).   
+13 862 F.3d 108 (D.C. Cir. 2017).  
+14 W. Res., Inc. v. FERC, 9 F.3d 1568, 1579 (D.C. Cir. 1993); see also Monongahela Power Co., 164 
+FERC ¶ 61,217, at P 17 (2018) (applying Western Resources in a proceeding that was initiated under FPA 
+section 205).
+--- PAGE 6 ---
+6 
+135886083 
+I. 
+WHO WE ARE  
+Google is a direct, wholly-owned subsidiary of Alphabet, Inc.  Google’s mission is to 
+organize the world’s information and make it universally accessible and useful.  AI is critical to 
+that mission.  That is why Google has worked with communities around the globe for more than 
+20 years to build data centers15 – the infrastructure that makes AI possible – and electricity is the 
+fuel that powers them.  To serve Google’s customers, data center infrastructure consumes a large 
+amount of electricity and requires reliable electric service to operate.  As Google’s business grows, 
+so too does its demand for reliable, affordable, and clean electricity.   
+As a signatory to the Ratepayer Protection Pledge, Google is fully committed to “pay for 
+all new power delivery infrastructure upgrades required to service [] data centers, including 
+adequate network upgrade costs to ensure that these expenses are not passed on to the ordinary 
+household.”16 Google’s Capacity Commitment Framework advances that objective through long-
+term financial commitments, minimum payment obligations, and other customer-backed 
+assurances to ensure that large load customers, rather than existing ratepayers, bear the risks 
+associated with infrastructure investments made on their behalf.17 
+II. 
+COMMENTS  
+A. GOOGLE SUPPORTS MANY ASPECTS OF MISO’S PROPOSAL  
+As a threshold matter, Google commends MISO for the overall Large Loads Working 
+Group process, including its stakeholder engagement and responsiveness to stakeholder feedback 
+ 
+15 Google Data Centers, https://datacenters.google/our-approach/ (last visited Nov. 14, 2026).  
+16 The White House, Ratepayer Protection Pledge (Mar. 4, 2026), 
+https://www.whitehouse.gov/releases/2026/03/ratepayer-protection-pledge/ (last visited Dec. 14, 2026).  
+17 Google, LLC, The Capacity Commitment Framework, https://www.gstatic.com/marketing-
+cms/44/6b/dbb3456040b486886bb8aff87588/the-capacity-commitment-framework-ccf-jan.pdf (last 
+visited Dec. 14, 2026).
+--- PAGE 7 ---
+7 
+135886083 
+during that process.  MISO’s approach is particularly commendable given the breadth and 
+complexity of the issues raised by the Commission’s Show Cause Order.  By addressing these 
+issues together, MISO provided stakeholders with meaningful visibility into the full suite of 
+proposals under development and, importantly, an opportunity to evaluate how those proposals 
+would interact and operate as a cohesive framework. Throughout the process, MISO afforded 
+stakeholders multiple opportunities to submit formal written, public feedback and demonstrated a 
+willingness to consider and respond to that input as its proposals evolved. The result is a coherent 
+approach to addressing large load integration and the panoply of potential issues that large loads 
+bring to the table.  
+Against this backdrop, Google highlights below several aspects of MISO’s proposal that 
+would, among other things, protect residential and other existing customers, weed out speculative 
+projects, and enhance reliability.   
+1.  The Core Aspects of the Cost Recovery Agreement Framework Are Just 
+and Reasonable and Will Protect Residential and Other Existing 
+Customers from Cost Shifts. 
+Google supports many of the core features of the CRA framework, which will help ensure 
+that new large loads pay the full cost of the infrastructure needed to serve them and, by the same 
+token, that residential and other existing customers will not be forced to bear those costs.  Beyond 
+merely protecting consumers from cost increases, MISO indicates that the CRA’s innovative 
+structure will help reduce the costs of electricity, particularly when network upgrade costs are 
+recovered via rolled-in rate treatment.18  Those outcomes should be foundational to large load 
+ 
+18 Transmittal, Tab E, Testimony of Greg M. Gudeman, Exh. No. MTO-0001 (“Gudeman Testimony”), at 
+p. 17, and Exh. MTO-0006 (illustrating that, once the large load reaches full service, “the Zonal NITS 
+rate drops by over 7% in the outer years”).
+--- PAGE 8 ---
+8 
+135886083 
+integration and are consistent with Google’s core customer protection commitments.19  Four 
+elements of the CRA framework are worth highlighting.  
+First, consumer protections must be in place before MISO takes consequential actions in 
+reliance on a large load.  The goal of the CRAs is to protect existing customers from cost shifts 
+and stranded costs over a large load project’s entire lifecycle, including if the large load fails to 
+come online or takes less service than it requested.  MISO will not include large load upgrades in 
+the MTEP unless the relevant parties have executed the required CRAs or filed them unexecuted 
+with the Commission, and MISO will not commence transmission service to the large load under 
+an unexecuted or non-conforming CRA until the Commission has accepted it.20  
+Second, under the CRA, the Large Load Transmission Customer must make a minimum 
+financial contribution toward the costs of those upgrades, backed by irrevocable security.21  If a 
+large load triggers upgrades but never reaches commercial operations, ceases operating, or takes 
+less service than initially requested, the Large Load Transmission Customer remains liable for the 
+costs caused by the large load and those costs are not shifted to other customers.22  Third, by 
+ 
+19 See Interconnection of Large Loads to the Interstate Transmission System, Comments of Google LLC, 
+Docket No. RM26-4-000, at 12-14 (filed Nov. 21, 2025) (urging the Commission to ensure that new large 
+loads “make appropriate and meaningful financial commitments and pay their full cost of service,” 
+including through minimum charges and upfront collateral); Midcontinent Indep. Sys. Operator, Inc., 
+Limited Protest of Google LLC, Docket No. ER27-25-000, at 2-3 (filed Oct. 23, 2026) (describing 
+Google’s “foundational commitment to ensuring that other retail customers do not bear the costs of 
+serving its data centers, including through the Ratepayer Protection Pledge”); PJM Interconnection, 
+L.L.C., Protest of Google LLC, Docket No. ER26-3515-000, at 14 (filed Sept. 3, 2026) (supporting 
+“unequivocally” the aim of ensuring that residential and other existing customers’ rates do not increase 
+when new large loads connect to the grid); PJM Interconnection, L.L.C., Answer of Google LLC, Docket 
+No. ER26-3515-000, at 2 (filed Sept. 30, 2026); Midcontinent Indep. Sys. Operator, Inc., Comments of 
+Google LLC, Docket No. ER26-3552-000, at 6 (filed Sept. 8, 2026).  
+20 Transmittal at pp. 20-22; Proposed Tariff, Attach. FF § I.D.1.c.iii.f.  
+21 Transmittal at pp. 12, 30-31; Proposed Tariff, Attach. FF § I.D.1.c.iii.i; Proposed Tariff, Attach. LLL § 
+4.1.  
+22 Transmittal at pp. 22, 24; Proposed Tariff, Attach. LLL § 3.3.
+--- PAGE 9 ---
+9 
+135886083 
+proposing two pro forma CRAs—one covering upgrades inside the transmission pricing zone 
+where the large load is located and one covering upgrades outside of the transmission pricing 
+zone23—MISO can hold Large Load Transmission Customers responsible for the costs of all 
+upgrades needed to serve a large load, no matter where on the MISO system those upgrades are 
+built. 
+Fourth, where the costs of upgrades are rolled into the zonal rates charged to a large load, 
+the CRA protects existing customers from rate increases and could help reduce other customers’ 
+rates.  Each year, MISO compares the transmission service revenue attributable to the large load 
+against the yearly minimum required under the CRA, and if that revenue falls short, the Large 
+Load Transmission Customer must pay the difference, which is credited against the Transmission 
+Owner’s revenue requirement.24  In other words, the large load pays for its use of the transmission 
+system and upgrades through ordinary Network Integration Transmission Service (“NITS”) 
+charges, and if those charges do not cover the cost of its upgrades, the large load—not other 
+customers—makes up the difference, holding existing ratepayers harmless.25  Further, to the extent 
+the large load’s NITS charges exceed the cost of its upgrades (which is illustratively shown in 
+MISO and the MISO Transmission Owner’s example to overwhelmingly be the case, as is 
+discussed further below), the additional NITS revenue would spread the cost of the existing system 
+ 
+23 Transmittal at pp. 30, 33-34; Proposed Tariff, Attach. FF § I.D.1.c.iii.i(1)-(2); id., Attachs. LLL, MMM.  
+24 Transmittal at pp. 31-32; Proposed Tariff, Attach. LLL §§ 3.3.5.4, 3.3.5.8.  
+25 Transmittal at pp. 32-33 (explaining that the mechanism is “specifically designed to offset in rates the 
+costs of the Large Load Network Upgrades so that the end result is that those costs are not shifted to other 
+Transmission Customers” and that, “with all else being equal,” “the zonal rate charged to other customers 
+will not increase as a result of the Large Load Network Upgrades”).
+--- PAGE 10 ---
+10 
+135886083 
+over a larger base of load (i.e., one that now includes the large load), putting downward pressure 
+on transmission rates for every customer in the zone.26 
+Google’s support for MISO’s core CRA framework reflects the consistent position Google 
+has advanced throughout the LLWG process. In formal written feedback submitted throughout 
+MISO’s robust stakeholder process, Google emphasized that large load customers must pay their 
+own way so other customers’ bills are not adversely affected, urged MISO to scope its wholesale 
+reforms to the transmission-service-driven Network Upgrades identified in the Show Cause Order 
+while respecting state retail ratemaking authority, and supported transparent public reporting of 
+large-load-driven MTEP upgrades and costs.27  Notably, MISO’s filed proposal incorporates 
+several key refinements Google recommended.  Google’s targeted recommendations in Section B 
+below build constructively on this foundation—seeking Tariff-level clarity on study and cost-
+attribution mechanics that Google similarly flagged in the LLWG—rather than seeking to undo 
+MISO’s core cost-recovery architecture.  
+Perhaps most importantly, MISO’s proposed rolled-in Schedule 9 and Supplemental 
+Payment structure offers existing customers the “best of both worlds”—eliminating downside risk 
+of rate increases from large load additions while preserving full upside in the form of lower zonal 
+transmission rates.  Under MISO’s Attachment O formula rate and Schedule 9, zonal Network 
+Integration Transmission Service (“NITS”) rates equal total zonal transmission revenue 
+ 
+26 Gudeman Testimony at p. 17, Exh. No. MTO-0006.  
+27 See, e.g., Google LLC, Stakeholder Feedback on LLWG: Cost Transparency and Cost Shifting 
+(LLWG-2026-8) (20260827) (posted Sept. 3, 2026), available at 
+https://www.misoenergy.org/engage/stakeholder-feedback/2026/llwg-cost-transparency-and-cost-shifting-
+llwg-2026-8-20260827/#accordion2 (last visited Dec. 14, 2026); and see Submitted Feedback, Google 
+LLC, Response to MISO Large Load Working Group’s Cost Shifting Pro Forma Cost Recovery 
+Agreement (LLWG-2026-8) (20261008) (dated Oct. 15, 2026; posted Oct. 16, 2026), available at 
+https://www.misoenergy.org/engage/stakeholder-feedback/2026/llwg-cost-shifting-risk-pro-forma-cost-
+recovery-agreement-llwg-2026-8-20261008/#accordion10 (last visited Dec. 14, 2026).
+--- PAGE 11 ---
+11 
+135886083 
+requirements divided by total zonal network load.  By keeping Large Load Network Upgrades and 
+Large Load billing demand within Schedule 9 while imposing a binding twenty-year revenue 
+commitment (Total Required Revenue Commitment) enforced through annual Supplemental 
+Payments, MISO’s framework guarantees two asymmetric outcomes that work exclusively in all 
+non-large load customers’ favor: 
+●   
+Zero Upward Rate Risk During Ramp, Under-Utilization, or High-
+Upgrade Scenarios: In any calendar year in which the Large Load Transmission 
+Customer’s attributable Schedule 9 NITS revenues are less than its Yearly Required 
+Revenue Commitment—covering full return on and of capital, depreciation, 
+operations and maintenance, and taxes for all in-service Large Load Network 
+Upgrades—the customer must pay the exact shortfall as a Supplemental Payment, 
+which is credited directly against the Transmission Owner’s Attachment O revenue 
+requirement and documented in an annual informational workpaper.  Likewise, 
+where upgrades are required outside the host pricing zone, the pro forma Large 
+Load Impacted Transmission Owner Cost Recovery Agreement requires direct 
+monthly payments covering 100 percent of the out-of-zone upgrade’s revenue 
+requirement over 240 months, credited against the impacted Transmission Owner’s 
+revenue requirement. 
+●   
+Substantial Rate Decreases for Existing Customers as Large Loads 
+Ramp: Conversely, whenever the Large Load’s Schedule 9 NITS payments exceed 
+its Yearly Required Revenue Commitment, every dollar of surplus revenue directly 
+offsets the existing embedded transmission system—lowering Schedule 9 rates for 
+residential, commercial, and industrial customers across the pricing zone.
+--- PAGE 12 ---
+12 
+135886083 
+         MISO and the Transmission Owners’ own illustrative analysis in Witness Greg M. 
+Gudeman’s testimony demonstrates this “best of both worlds” result quantitatively.  Over the 
+illustrative twenty-year period from 2028 through 2047, the 500 MW Large Load contributes 
+$543.83 million in cumulative Schedule 9 NITS revenues plus $6.70 million in Supplemental 
+Payments  ($550.53 million total—more than double its $274.05 million Total Required Revenue 
+Commitment and 5.5 times the $100 million capital cost of the upgrades), driving the zonal NITS 
+rate down 6.9% to $60,500/MW-year by 2047 and yielding approximately $348.4 million in 
+cumulative transmission rate savings for existing zonal customers.28 As the facilities continue 
+depreciating through 2066 while the Large Load continues paying standard Schedule 9 rates, the 
+zonal rate declines further to $59,874/MW-year—a 7.9% reduction—bringing cumulative savings 
+for existing customers over 2028–2066 to approximately $807.2 million.29  
+This structure also reflects sound cost-causation principles. By requiring Large Load 
+Transmission Customers to fund any shortfall between the revenues they contribute through 
+Schedule 9 and the full revenue requirement associated with Large Load Network Upgrades, 
+MISO’s proposal helps ensure that existing customers are insulated from the risk that large-load-
+driven transmission investments will increase their rates. At the same time, because the upgrades 
+become integrated into the transmission system and the resulting load contributes ongoing 
+Schedule 9 revenues, existing customers retain the benefit of any surplus revenues that reduce 
+zonal transmission rates.  The result is a framework that protects existing customers from adverse 
+ 
+28  Gudeman Testimony at Exh. MTO-0007, Cols. (7), (11) (showing $543,829,050 cumulative NITS 
+Revenue Contribution and $6,700,321 cumulative Supplemental Payments through 2047); id. at Exh. 
+MTO-0006, Cols. (9)–(10) (Zonal Rate declining from $65,000 to 60,500/MW-year by 2047; summing 
+annual existing-load savings (65,000 − Zonal Rate) × 5,000 MW across 2028–2047 yields $348,405,000).  
+29 Id. at Exh. MTO-0006, Cols. (9)–(10) (showing zonal rate declining to $59,874/MW-year, or −7.9%, in 
+2066; summing annual existing-load savings across 2028–2066 yields $807,205,000); id. at p. 17.
+--- PAGE 13 ---
+13 
+135886083 
+cost shifts while preserving the economic efficiencies associated with integrating new transmission 
+facilities into the regional grid.  It also aligns with the Commission’s longstanding recognition that 
+network upgrades integrated into the interstate transmission grid provide broad reliability and 
+system-wide benefits.30  Together, these features of the CRAs provide robust protections against 
+cost shifting and stranded costs, thus giving effect to some of the core concerns underlying the 
+Show Cause Order.31  
+Under this proposal, Google and other large loads will pay its share of system costs to 
+protect existing consumers and will also support the critically necessary build-out of the 
+transmission grid. The Commission has long recognized that an integrated network brings 
+system-wide benefits to all consumers.32 Further, recent events including extreme weather and 
+excessive congestion highlight the critical need for transmission infrastructure.33 With a strong, 
+just and reasonable, and not unduly discriminatory cost allocation methodology in place, Google 
+looks forward to contributing to generational infrastructure development. 
+2.  The Commercial Readiness and Attestation Requirements Are a Just and 
+Reasonable Way to Deter Speculative Projects. 
+ 
+30 See W. Mass. Elec. Co. v. FERC, 165 F.3d 922, 927 (D.C. Cir. 1999), citing Maine Pub. Serv. Co. v. 
+FERC, 964 F.2d 5, 8-9 (D.C. Cir. 1992); City of Holyoke Gas & Elec. Dep’t v. FERC, 954 F.2d 740, 742-
+43 (D.C. Cir. 1992) (“When a system is integrated, any system enhancements are presumed to benefit the 
+entire system.”); see also Duke Energy Carolinas, LLC, 197 FERC ¶ 61,020, at P 30 (2026); Building for 
+the Future Through Electric Regional Transmission Planning and Cost Allocation, Order No. 1920, 187 
+FERC ¶ 61,068, at P 108 n.270 (2024) (“Order No. 1920”), aff’d in part, vacated in part, clarified in part, 
+reh’g granted in part, Order No. 1920-A, 189 FERC ¶ 61,126 (2024), reh’g denied 190 FERC ¶ 62,048 
+(2025).  
+31 See Show Cause Order at PP 66, 78, 82; Transmittal at pp. 28-29.  
+32 Order No. 1920, at P 108 n.270; see also City of Holyoke Gas & Elec. Dep’t v. FERC, 954 F.2d 740, 
+742-43 (D.C. Cir. 1992) (“When a system is integrated, any system enhancements are presumed to benefit 
+the entire system.”); W. Mass. Elec. Co. v. FERC, 165 F.3d 922, 927 (D.C. Cir. 1999), citing  Maine Pub. 
+Serv. Co. v. FERC, 964 F.2d 5, 8-9 (D.C. Cir. 1992). 
+33 Adria E. Brooks, Alison Silverstein & Rob Gramlich, Grid Strategies LLC, Resource Adequacy Value 
+of Interregional Transmission, at 42-45 (June 2025), https://cleanenergygrid.org/wp-
+content/uploads/2025/06/250610_RAValueInterregionalTx_Corrections.pdf (last visited Dec. 16, 2026).
+--- PAGE 14 ---
+14 
+135886083 
+The commercial readiness and attestation requirements are another just and reasonable 
+aspect of MISO’s proposal and will help minimize withdrawals from the LLPR study process that 
+could trigger cascading restudies and lengthy interconnection delays.  Under MISO’s proposal, the 
+Large Load Transmission Customer must attest, among other things, that it “has a commercial 
+agreement with the entity that owns the Large Load providing for Large Load Transmission 
+Customer to procure or request Transmission Service on behalf of the Large Load,” and that it has 
+no other pending request for transmission service to serve the same large load.34  The Large Load 
+Transmission Customer must also pay a $250,000 non-refundable application fee and a $100,000 
+study deposit, identify the requested transmission service and MW quantity upon application 
+without later changing them, and provide technical information and study materials.35  These 
+requirements give MISO more than an expression of interest: they reduce the uncertainty 
+associated with studying projects that may never materialize by establishing an identified 
+commercial relationship, a financial commitment to the study process, and a sufficiently developed 
+request for MISO to evaluate.  
+By requiring a firm commercial and financial commitment at the outset of the LLPR study 
+process, MISO will reduce the number of speculative requests in each study cycle, which will 
+produce more accurate study results for every applicant, reduce the risk of restudies, and give 
+MISO and its stakeholders a more reliable picture of the load that will actually materialize. That 
+certainty reduces the risk that MISO will not overbuild the transmission system to serve phantom 
+projects and developers will have greater confidence that the costs identified for their projects will 
+not change later if other projects drop out.  MISO’s proposed readiness requirements, which 
+ 
+34 Transmittal at pp. 16-17; Proposed Tariff, Attach. FF § I.D.1.c.iii.b.3.   
+35 Transmittal at pp. 14-18, 25-27.
+--- PAGE 15 ---
+15 
+135886083 
+resemble those that Google has previously supported,36 are appropriate in light of MISO’s 
+longstanding experience with its Expedited Project Review process and the relatively expedited 
+and predictable study timelines contemplated under the LLPR framework.  It is precisely this 
+combination of meaningful commercial readiness requirements and a predictable, expedited study 
+process that will provide commercial certainty to developers and give system planners the 
+information they need to safely, reliably, and expeditiously provide transmission service to Large 
+Load Transmission Customers. 
+3.  The Twenty-Year Term of the CRA Protects Existing Customers While 
+Promoting Grid Reliability. 
+Finally, Google supports MISO’s proposal that each CRA remain in effect for up to twenty 
+years after the upgrades enter service.37  A twenty-year CRA term protects residential and other 
+existing customers from sharing the costs of transmission investments undertaken to accommodate 
+large loads by providing a long-term financial back-stop against the risk that anticipated loads fail 
+to materialize or are subsequently reduced or terminated.  For facilities subject to rolled-in rate 
+treatment,38 the Large Load Transmission Customer will pay off the upgrades needed to serve the 
+large load during the term of the agreement.  Further, a twenty-year obligation is consistent with 
+ 
+36 See, e.g., Interconnection of Large Loads to the Interstate Transmission System, Comments of Google 
+LLC, Docket No. RM26-4-000, at pp. 12-15 (filed Nov. 21, 2025) (supporting “standardized study 
+deposits, readiness requirements, and withdrawal penalties to deter speculative projects” and explaining 
+that load forecasts should include large loads only where developers have made “appropriate and 
+verifiable financial commitments commensurate with their stage in the development process”); see also 
+id. at p. 13 (explaining how the Capacity Commitment Frameworks that Google has long supported are 
+geared to accomplishing the same goal expressed in the DOE ANOPR, namely deterring speculative 
+investment while providing concrete actionable information to system planners that reflects actual actions 
+taken by the large loads in question).  
+37 Transmittal at p. 33; Proposed Tariff, Attachs. LLL §§ 2.2, 4.2.2; id. at Attach. MMM §§ II, VI.  
+38 As discussed in section II.B.3, infra, the cost recovery terms of the CRA only apply to facilities subject 
+to rolled-in rate treatment. See Proposed Tariff, Attach. LLL §§ 3.3.2; see Transmittal at pp. 31, 43.
+--- PAGE 16 ---
+16 
+135886083 
+the time horizon on which developers plan large-scale infrastructure projects.  Google therefore 
+urges the Commission to accept the twenty-year CRA term as just and reasonable.   
+MISO and the MISO Transmission Owner’s illustrative math answers concerns surfaced 
+during the stakeholder process related to the term of the CRA directly.  MISO’s 13.7024% Fixed 
+Charge Rate is specifically levelized over a twenty-year recovery period (RP = 20),39 compressing 
+100 percent of the present worth of the capital investment, full return on and of capital, income 
+taxes, and allocated expenses into twenty years rather than forty. If the 500 MW Large Load 
+continues operating past Year 20—as MISO models through 2066 in Exhibit No. MTO-0006—it 
+continues paying standard Schedule 9 NITS rates (roughly $30.2 million/year at 500 MW) while 
+actual depreciating upgrade revenue requirements fall from $7.57 million in 2048 to $4.31 million 
+in 2066, deepening existing customers’ zonal rate reduction to 7.9%.40  And even if such Large 
+Load were to cease service after Year 20, it already will have satisfied 100 percent of the twenty-
+year present-worth revenue requirement (and in MISO’s example, over $550 million in total 
+payments), leaving the integrated transmission system with fully paid-for capacity that enhances 
+regional reliability and accommodates future growth. 
+Contractual certainty allows customers and LSEs to responsibly make the binding, 
+financial commitments required to enable grid upgrades and expand well-planned load growth. 
+Ensuring obligations on Large Load Transmission Customers are commercially durable and align 
+with energy service agreements enable LSEs to reliably backstop the full cost of upgrades over a 
+predictable and reasonable planning horizon. 
+B. ASPECTS OF MISO’S PROPOSAL SHOULD BE CLARIFIED OR 
+REVISITED 
+  
+ 
+39 Gudeman Testimony at pp. 6–7, 9–10, Ex. MTO-0005, Lines 39-48. 
+40Id. at Exh. MTO-0006, Cols. (4), (9)–(10); id. at Exh. MTO-0007, Cols. (6)–(7).
+--- PAGE 17 ---
+17 
+135886083 
+In the balance of this pleading, Google addresses the parts of MISO’s proposal that risk 
+undermining much needed investment in the region’s electrical infrastructure or limit the 
+commercial feasibility of options designed to enable large loads to interconnect without costly 
+infrastructure upgrades.  While MISO’s proposal makes significant positive steps as highlighted 
+above, certain elements of the proposal cannot be accepted as filed and require further 
+consideration.  First, MISO needs to add additional provisions to flesh out its LLPR process, 
+particularly related to the missing study and cost allocation rules that MISO asserts will come at a 
+later date.  Second, MISO’s provisions regarding the withdrawal or termination of a Large Load 
+Application raise the potential for a large load to be removed from the LLPR study process for 
+reasons entirely out of its control, thus resulting in lost time and money.  Third, permitting 
+vertically integrated utilities to decide whether network upgrade costs are rolled in or directly 
+assigned opens the door to potential undue discrimination.  Fourth, flaws in the Interim NITS 
+proposal decrease this service’s usefulness to large loads.  Finally, the Commission must 
+implement cost controls to protect existing customers, support timely energization, and help ensure 
+that transmission investment associated with large-load growth is efficient and accountable.  
+Given these infirmities, MISO’s proposal cannot be accepted in its entirety as filed without 
+significant revision.  The Commission should therefore consider one of the procedural pathways 
+available to it in the section 205 and 206 context to address procedurally and substantively infirm 
+proposals: (1) accept the proposal in part and reject in part only those aspects of the proposal that 
+present the potential for undue discrimination, including with guidance for MISO to consider prior 
+to refiling the rejected aspects;41 (2) conditionally accept the proposal with direction to MISO to 
+ 
+41 See El Paso Nat. Gas Co., 966 F.3d at 863 (explaining that “FERC can alter a proposed rate and remain 
+in a [Natural Gas Act] Section 4 proceeding as long as its change represents at least partial approval of the 
+change for which the pipeline itself petitioned”) (quoting Pub. Serv. Comm’n of N.Y. v. FERC, 642 F.2d
+--- PAGE 18 ---
+18 
+135886083 
+make such changes as are necessary to address the potential for undue discrimination and 
+consistent with NRG Power Marketing, LLC v. FERC;42 or (3) accept the proposal and suspend 
+the aspects of the proposal that raise undue discrimination concerns and then act pursuant to 
+sections 205 and 206 of the Federal Power Act (“FPA”), as set forth in Western Resources,43 to 
+make the necessary changes, using either the docket established in the June Show Cause Order or 
+a new section 206 proceeding for any additional hearing that the Commission deems necessary.  
+Any of those pathways would allow the Commission to remedy the infirmities addressed below. 
+1. MISO Must Include Sufficient Cumulative Study and Cost Allocation 
+Rules in Its Tariff. 
+  
+The principal problem with MISO’s proposal is that there are multiple unanswered 
+questions regarding how MISO will conduct the LLPR study and how it will allocate the costs of 
+the network upgrades needed to serve large loads.  The Commission’s rule of reason requires that 
+practices that (1) significantly affect rates, terms, and conditions of service, (2) are realistically 
+susceptible of specification, and (3) are not so generally understood in a contractual arrangement 
+as to render recitation superfluous must be included in a tariff on file with the Commission.44  
+MISO’s study procedures and cost allocation requirements meet all three criteria and therefore 
+must be included in the Tariff.  The uncertainty caused by these open questions is particularly 
+problematic here because it will discourage or delay investment in electrical infrastructure required 
+ 
+1335, 1345 (D.C. Cir. 1980); Sea Robin Pipeline, 795 F.2d at 183 (interpreting analogous sections of the 
+Natural Gas Act and finding that they contemplate acceptance in whole or in part of pipeline proposals).   
+42 862 F.3d 108 (D.C. Cir. 2017).  
+43 W. Res., Inc. v. FERC, 9 F.3d 1568, 1579 (D.C. Cir. 1993); see also Monongahela Power Co., 164 
+FERC ¶ 61,217, at P 17 (2018) (applying Western Resources in a proceeding that was initiated under FPA 
+section 205).  
+44 See Midcontinent Indep. Sys. Operator, Inc., 189 FERC ¶ 61,065, at P 254 (2024) (citing, inter alia, 
+City of Cleveland v. FERC, 773 F.2d 1368, 1376 (D.C. Cir. 1985), order on reh’g, 190 FERC ¶ 61,147, at 
+PP 9, 16 (2025)).
+--- PAGE 19 ---
+19 
+135886083 
+to reliably serve all customers, including new large loads. That result would be inconsistent with 
+Google’s framework for powering its data centers the right way, a central pillar of which is 
+investing in shared grid infrastructure to strengthen the transmission system. 
+As a threshold matter, MISO’s explanation regarding  how it will actually study large loads 
+in the LLPR study is vague and fails to satisfy its burden under section 205.45  MISO describes the 
+LLPR System Impact Study as an analysis of “the impacts of each Large Load on the Transmission 
+System,” conducted using “cumulative models coordinated with MTEP.”46  But the proposed 
+Tariff says little more than the study “shall consist of an analysis of the impacts of the Large Load 
+on the Transmission System as further described in Attachment FF-10,” the pro forma LLPR 
+System Impact Study Agreement, “and based on any applicable planning criteria.”47 Attachment 
+FF-10 fails to include even basic information about MISO’s study methodology.  Indeed, MISO 
+fails to explain how it will evaluate each load within a cycle, determine beneficiaries of upgrades, 
+or allocate the costs of those upgrades.  At best, MISO states only that large loads in LLRP would 
+be studied in a “cumulative study.”48  But even that insight is incomplete – whether MISO will 
+study large loads in clusters or serially remains to be seen.  This uncertainty will make it more 
+challenging for developers to plan projects and predict the costs that they will incur. 
+At a minimum, MISO should explain:  how MISO will study multiple Large Loads within 
+90 days; what the term “cumulative study” means; if MISO intends for the “cumulative study” to 
+mirror either the Expedited Review Process or MISO Transmission Expansion Plan process, and, 
+ 
+45 See Winnfield v. FERC, 744 F.2d 871, 877 (D.C. Cir. 1984) (holding that the party submitting tariff 
+revisions has the burden of proving they are just and reasonable, and not unduly discriminatory or 
+preferential).  
+46 Transmittal at pp. 26, 42.  
+47 Proposed Tariff, Attach. FF § I.D.1.c.iii.e.  
+48 See, e.g., Transmittal at pp. 42, 44.
+--- PAGE 20 ---
+20 
+135886083 
+if it does, to say as much in the tariff; the component studies that the “cumulative study will include 
+(e.g., stability, thermal, short-circuit, etc.); the methodology it will use to assign the network 
+upgrades identified in the LLPR study (e.g., in proportion to each load’s impact);49 and how MISO 
+will assign responsibility for “shared network upgrades” akin to the generator queue process.  Until 
+MISO provides those explanations, the Commission cannot ensure that the costs for large load 
+network upgrades will be allocated in a manner that is at least roughly commensurate with 
+benefits,50 especially in cases where multiple large loads in the same area may affect the same 
+transmission facilities.   
+In addition, MISO should clarify how its study models account for large loads paired with 
+on-site energy storage. MISO’s proposed Tariff carves out load “used exclusively for charging an 
+Electric Storage Resource,”51 but it does not address a data center paired with a battery or provide 
+a mechanism for a customer to commit to an enforceable joint withdrawal limit.  Modeling a paired 
+facility as though it will simultaneously withdraw its full process load and full battery charging 
+demand risks identifying unnecessary transmission upgrades, contrary to the Commission's 
+recognition in the Show Cause Order and the PJM Co-Location Rehearing Order that studies 
+should reflect how a load actually uses the transmission system. The Commission should direct 
+MISO to allow customers to nominate an enforceable joint withdrawal limit for load paired with 
+ 
+49 The Commission has required that information in analogous contexts. See, e.g., Improvements to 
+Generator Interconnection Procs. & Agreements, Order No. 2023, 184 FERC ¶ 61,054, at P 453 (2023) 
+(requiring transmission providers to allocate network upgrade costs among the interconnection customers 
+in a cluster using a proportional impact method) (“Order No. 2023”), order on reh’g, 185 FERC ¶ 61,063 
+(2023), order on reh’g, Order No. 2023-A, 186 FERC ¶ 61,199 (2024) (“Order No. 2023-A”); MISO, 
+FERC Electric Tariff, Attach. X (Generator Interconnection Procedures) (194.0.0), § 4.2.1 (Cost 
+Allocation for Interconnection Facilities and Network Upgrades). 
+50 See Coal. of MISO Transmission Customers v. FERC, 45 F.4th 1004, 1009 (D.C. Cir. 2022); Old 
+Dominion Elec. Coop. v. FERC, 898 F.3d 1254, 1260-62 (D.C. Cir. 2018); Ill. Commerce Comm’n v. 
+FERC, 576 F.3d 470, 476-77 (7th Cir. 2009).  
+51 Proposed Tariff, Module A, 1.L – Definitions - L, “Large Load.”
+--- PAGE 21 ---
+21 
+135886083 
+storage and to honor that limit consistently across LLPR, Firm Service Step Up, any separate 
+storage-charging studies, and the operating agreement. As explained in the Levitt and Hagerty 
+Affidavit, studying load and battery charging without recognizing an enforceable joint withdrawal 
+limit can lead to “studied overloads and identification of unnecessary transmission upgrades.”52 
+Finally, the Tariff does not address what happens to cost responsibility for an upgrade 
+identified for several large loads when one of those loads withdraws from the study cycle.  While 
+withdrawals are less likely given the commercial readiness provisions discussed above, they are 
+still a possibility.  Further, because a withdrawal can shift the full cost of a shared upgrade onto 
+the loads that remain, the treatment of withdrawals significantly affects rates and belongs in the 
+Tariff.53 
+2. The Commission Must Protect Large Load Transmission Customers if 
+They Are Withdrawn From the LLPR due to Transmission Owner 
+Inaction. 
+  
+Google appreciates and very much shares the urgency reflected by MISO’s tight mitigation 
+deadlines in the LLPR study process.  Nevertheless, as proposed, a Large Load Transmission 
+Customer can be knocked out of the study cycle for reasons entirely outside its control and within 
+that of the interconnecting Transmission Owner.  If that happens, the Large Load Transmission 
+Customer—not the Transmission Owner—loses months of progress, and timely access to 
+transmission service.  That is not a just and reasonable result.  
+ 
+52 Levitt and Hagerty Aff. at 22:9-14. 
+53 See, e.g., Order No. 2023 at PP 780-81; City of Cleveland v. FERC, 773 F.2d 1368, 1376 (D.C. Cir. 
+1985) (under the rule of reason, a utility must file those practices that “affect rates and service 
+significantly, that are realistically susceptible of specification, and that are not so generally understood in 
+any contractual arrangement as to render recitation superfluous.”).
+--- PAGE 22 ---
+22 
+135886083 
+In the LLPR System Impact Study, if MISO identifies transmission issues, it will 
+“collaborate with Transmission Owners on the development of possible solutions.”54 The 
+transmission owner then has fifteen business days to propose solutions, and MISO has ten business 
+days to review and test them. If MISO identifies further issues, the transmission owner has ten 
+more business days to propose solutions, and MISO has five business days to test them. At that 
+point, “if the Transmission Issues are not resolved the Large Load Application will be withdrawn 
+and the project will be removed from the LLPR study.”55 A withdrawn applicant loses its place in 
+the queue and must begin again in a later study cycle.56 
+Google supports tight study deadlines (and consequences for missing them) that will help 
+ensure that studies do not become the bottleneck to building critical energy and digital 
+infrastructure.  But, under MISO’s proposal, the penalty for missing those deadlines falls entirely 
+on the Large Load Transmission Customer and the large load it serves, neither of which has any 
+defined role in developing mitigation under the Tariff.  This means that a Transmission Owner 
+could miss a deadline or propose an unworkable fix, and the customer would bear the 
+consequences.  Meanwhile, the Transmission Customer could have done everything the Tariff asks 
+of it, and it would still lose its place in the study process and access to timely transmission service 
+because of a failure wholly outside its control.  It is easy to see that such a result is not just and 
+reasonable and would undermine the very certainty that MISO’s readiness requirements are meant 
+to provide. 
+ 
+54 Proposed Tariff, Attach. FF § I.D.1.c.iii.e.  
+55 Id.; Transmittal at p. 20.  
+56 Id. at pp. 18, 22-23; Proposed Tariff, Attach. FF § I.D.1.c.iii.g.
+--- PAGE 23 ---
+23 
+135886083 
+The Commission should therefore direct MISO to revise its Tariff so that, if a Large Load 
+Application is withdrawn because the transmission owner failed to timely respond to identified 
+transmission issues or propose workable mitigations, MISO will credit the application fee and any 
+unused deposits to the Large Load Transmission Customer’s subsequent application, while 
+automatically enrolling the large load in the next cycle.57 Refunding the fee in these narrow 
+circumstances would not undermine MISO’s and the Commission’s goal in deterring speculative 
+applications, as the withdrawal would stem from the transmission owner’s inaction, not from any 
+lack of commitment by the customer.  Further, that remedy would not slow the study process, 
+require MISO to hold a study cycle open, or relieve any party of its deadlines.  Rather, the remedy 
+would strike an appropriate balance between ensuring fairness on the one hand and the integrity 
+and speed of the study process on the other. 
+3. The CRA Opens the Door to Undue Discrimination by Letting 
+Transmission Owners Elect the Rate Treatment for Large Load Network 
+Upgrades and Applying Different Terms to Rolled-In and Directly 
+Assigned Facilities. 
+ 
+MISO’s proposal presents the potential for undue discrimination because it would allow 
+each transmission owner to decide, at its sole election, whether to roll in or directly assign upgrade 
+costs,58 meaning that transmission owners could elect the lower-cost rate treatment when serving 
+ 
+57 It appears that the transmission customer would be refunded any unused study deposits even if it is 
+withdrawn out of the LLPR study process.  See Proposed Tariff, Attach. FF-10 § 9 (“Any difference 
+between the deposit and the actual cost of the Studies shall be paid by or refunded to the Large Load 
+Transmission Customer, as appropriate.”); see also id. at Attach. FF § I.D.1.c.iii.e (stating only that “the 
+Large Load Application will be withdrawn, and the project will be removed from the LLPR study”).  To 
+the extent that is not MISO’s intent, any unused deposits should be credited to the Large Load 
+Transmission Customer’s future application to the extent its application is withdrawn from the LLPR 
+process because the transmission owner failed to timely respond to identified transmission issues or 
+propose workable mitigations.  
+58 Transmittal at pp. 30-31, 33-34; Proposed Tariff, Attach. FF § I.D.1.c.iii.i(1); see also Proposed Tariff, 
+Attach. § I.D.1.c.iii.i(2); Proposed Tariff, Attach. LLL §§ 3.1-3.4; Proposed Tariff, Attach. MMM §§ III-
+V.
+--- PAGE 24 ---
+24 
+135886083 
+affiliated LSEs (e.g., rolled-in rates, which come with a guaranteed return on equity, not just a 
+return of capital) and the more expensive rate treatment when serving an unaffiliated LSE.  The 
+risk of undue discrimination is particularly pronounced because many of the states within MISO’s 
+footprint are vertically integrated, giving them a structural incentive to give favorable rate 
+treatment to affiliated Large Load Transmission Customers over those Eligible Customers that are 
+unaffiliated with the incumbent utility, including co-ops, public power entities, and Transmission-
+Dependent Utilities.59  Nevertheless, the Tariff contains no criteria governing the Transmission 
+Owner’s choice, and nothing requires a Transmission Owner to make the same choice for every 
+customer it serves, thus ensuring no undue discrimination.60  Such criteria are essential for 
+guarding against the potential for undue discrimination and for protecting residential and other 
+existing retail customers should a utility seek to benefit itself at the expense of its ratepayers. 
+Google understands that choosing appropriate cost recovery method—i.e., rolled-in or 
+incremental rate treatment—can depend on factors unique to the project and parties involved and 
+appreciates MISO creating multiple pathways to recover the costs of transmission facilities needed 
+to serve large loads.  One way to narrow the scope of Transmission Owner discretion when it 
+comes to selecting the rate treatment for upgrades would be to give the LSE, rather than the 
+Transmission Owner, discretion to directly assign the costs for new transmission facilities.  This 
+would be especially useful when the costs of an upgrade are minor and, rather than recovering 
+those over 20 years, it might be more prudent and efficient for the large load to directly pay the 
+ 
+59 Cf. Am. Clean Power Ass’n v. FERC, 54 F.4th 722, 728 (D.C. Cir. 2022) (explaining that “a majority of 
+MISO-region transmission owners also own generation facilities,” which gives rise to a risk that those 
+vertically integrated transmission owners could engage in undue discrimination).  
+60 See E.ON Climate & Renewables N. Am., 137 FERC ¶ 61,076, at P 38 (2011) (explaining that 
+transmission owner discretion “creates unacceptable opportunities for undue discrimination by affording a 
+transmission owner the discretion to increase the costs of interconnection service”).
+--- PAGE 25 ---
+25 
+135886083 
+incremental amount immediately. Placing the LSE, not the Transmission Owner, in the driver’s 
+seat when it comes to selecting the appropriate rate treatment would also mitigate the risk of the 
+Transmission Owner acting in an unduly discriminatory fashion when determining how to recover 
+the costs of transmission investment. Where the LSE and Transmission Owner are affiliated, 
+additional protections may be necessary to ensure no undue discrimination against an unaffiliated 
+large load customer.  
+In addition, MISO proposes pro forma cost repayment terms that apply when Transmission 
+Owners elect rolled-in treatment but not for directly assigned facilities.  While the CRA includes 
+considerable detail about how cost recovery works for rolled-in rates, it is silent for directly 
+assigned facilities and defers those details to “a separate agreement between Transmission Owner 
+and Large Load Transmission Customer to be filed with the Commission.”61  
+Despite the risks of undue discrimination posed by these issues, MISO has not adequately 
+justified (1) giving Transmission Owners absolute authority over which rate treatment to use, or 
+(2) forgoing pro forma cost recovery terms for directly assigned facilities.  On the first question, 
+MISO explains only that the flexibility to choose rolled-in or incremental rate treatment ensures 
+that “cost recovery does not unnecessarily conflict with these various Transmission Owner 
+business models.”62 But the differences in Transmission Owner business models are not a 
+justification for potential undue discrimination among customers who might be similarly situated.  
+ 
+61 Proposed Tariff, Attach. LLL § 3.4.1.  
+62 Transmittal at p. 31.
+--- PAGE 26 ---
+26 
+135886083 
+On the second question, MISO simply does not address, much less carry its burden to justify,63 its 
+decision to omit pro forma cost recovery terms for directly assigned facilities.64 
+To remedy these concerns, the Commission should require each Transmission Owner to 
+make a single election regarding the rate treatment it will use, apply that election to every Large 
+Load Transmission Customer in its transmission pricing zone, and require MISO to report each 
+Transmission Owner’s election on its large load dashboard.  Further, the Commission should 
+require MISO to file pro forma cost recovery provisions that would apply if the costs for the large 
+load facilities are recovered through direct assignment.   
+4. MISO Has Not Shown that the Terms and Conditions Governing Interim 
+NITS Are Just and Reasonable and Not Unduly Discriminatory. 
+  
+While Google strongly supports Interim NITS in concept as an important tool for 
+expeditiously serving large loads while the transmission system is built out to enable firm service, 
+there are several shortcomings with MISO’s proposal that, if left unresolved, will stymie 
+customers’ ability to utilize this important service.  These shortcomings, in turn, make it less likely 
+that large loads will opt to use Interim NITS and will undermine flexible load participation while 
+large loads that do opt for Interim NITS wait for full NITS service.  At a time when it is essential 
+to both get the most out of our existing electrical infrastructure and build new transmission 
+facilities, that result should be a nonstarter. 
+ 
+63 See, e.g., Advanced Energy Mgmt. All. v. FERC, 860 F.3d 656, 662 (D.C. Cir. 2017) (“The utility bears 
+‘the burden of proof to show that the increased rate . . . is just and reasonable . . . .’” (quoting 16 U.S.C. § 
+824d(e)).  
+64 Not requiring pro forma cost recovery terms for directly assigned transmission facilities would be a 
+departure from Commission practice in the generator interconnection context where the pro forma Large 
+Generator Interconnection Procedures includes cost recovery terms for facilities directly assigned to the 
+interconnection customer.  See, e.g., Order No. 2023-A at App. C § 4.2.1(2); Order No. 2023 at App. D, § 
+11.3.
+--- PAGE 27 ---
+27 
+135886083 
+First, MISO has not justified curtailing loads receiving Interim NITS based on when they 
+entered service.  Under MISO’s proposal, when a transmission constraint arises “[a]mong 
+transactions serving Large Loads under Interim NITS that effectively relieve the constraint,” 
+MISO would curtail or interrupt loads “beginning with the Large Load having the most recent 
+Service Commencement Date.”65 While MISO starts off on the right track by first limiting 
+curtailments to those Interim NITS loads that “effectively relieve the constraint,”66 its decision to 
+trigger subsequent curtailments based on the date on which a Large Load Transmission Customer 
+began taking Interim NITS has nothing to do with the constraint that curtailment is meant to 
+relieve.  Customers’ relative effectiveness in relieving a constraint depends on their shift factors, 
+not their service commencement dates,67 and curtailing Interim NITS customers solely based on 
+the vintage of their service would be unjust and unreasonable and unduly discriminatory.68  Within 
+a group of large loads whose curtailment would relieve a transmission constraint, the only other 
+consideration tied to reliability is each load’s contribution to the constraint.  As explained in the 
+Levitt and Hagerty Affidavit, “[c]urtailing the latest entrant first can therefore require more total 
+load reduction than necessary to achieve the same reliability result.”69As such, curtailing loads 
+within the Interim NITS category based on their in-service dates is unduly discriminatory and 
+penalizes the newest projects for reasons unrelated to the reliability concerns that trigger 
+ 
+65 Proposed Tariff, Module B § 33.5.A. Curtailing Interim NITS loads in this way stands in stark contrast 
+to MISO’s method for curtailing Network Load, which is done “in proportion to [the customers’] 
+respective Load Ratio Shares.” Proposed Tariff, Module B § 33.5.B.  
+66Id. at Module B § 33.5.A.  
+67 See Levitt and Hagerty Aff. at 24:13-18. 
+68  See BNP Paribas Energy Trading GP v. FERC, 743 F.3d 264, 268-69 (D.C. Cir. 2014) (citations 
+omitted); see also N.Y. Indep. Sys. Operator, 162 FERC ¶ 61,124, at P 10 (2018) (“To say that entities are 
+similarly situated does not mean that there are no differences between them; rather, it means that there are 
+no differences that are material to the inquiry at hand.”).  
+69 Levitt and Hagerty Aff. at 24:16-18.
+--- PAGE 28 ---
+28 
+135886083 
+curtailment in the first place. The Commission should therefore require MISO to curtail Interim 
+NITS loads that effectively relieve a constraint in proportion to their contribution to the constraint.  
+Next, MISO has not shown that it is just and reasonable to permanently cut off Interim 
+NITS service to customers who fail to curtail twice, given that some failures may be wholly outside 
+of the Transmission Customer’s and large load’s control. MISO proposes that if a Large Load 
+Transmission Customer fails to cease or reduce service in response to a curtailment directive “on 
+two (2) separate occasions within any rolling 365-day period, Interim NITS for the affected Large 
+Load shall be permanently terminated and shall not be reinstated.”70  That sanction applies 
+regardless of the reason for the failure even though Transmission Owners may be solely 
+responsible for the curtailment failure.  Indeed, it is the Transmission Owner who determines the 
+control technologies and protection systems the customer must install. Further, MISO may not 
+even communicate curtailment directives directly to the Large Load Transmission Customer; it 
+may communicate with the Transmission Owner or LSE and rely on these entities to communicate 
+the curtailment to the large load.71  Such communication could include latency delays or even 
+miscommunications, resulting in a failure to curtail or to curtail in a timely manner.  Thus, if a 
+control technology chosen by the Transmission Owner fails or the large load never receives a 
+curtailment directive from MISO, it could still permanently lose its service even though the reasons 
+for that failure are outside its control.  To address this potential inequity, the Commission should 
+require MISO to excuse failures to curtail when those failures are outside the customer’s control.  
+The Commission should also require both MISO and the Transmission Owner to include all 
+relevant parties on communications regarding curtailments. 
+ 
+70 Proposed Tariff, Module B § 33.7.  
+71 Transmittal at p. 39 (stating that MISO “communicates directives through the relevant parties”).
+--- PAGE 29 ---
+29 
+135886083 
+Even where a failure to curtail is attributable to the Large Load Transmission Customer or 
+the underlying large load, permanently foreclosing access to Interim NITS after only two 
+violations is an unnecessarily punitive response that MISO has not demonstrated is needed to 
+protect system reliability.  Google recognizes that compliance with curtailment directives is 
+essential to the safe and reliable provision of Interim NITS and that repeated failures to comply 
+may warrant suspension or termination of an existing service arrangement.  But there is a 
+meaningful distinction between terminating service in response to demonstrated noncompliance 
+and permanently prohibiting a customer from obtaining that service again, even after the 
+underlying deficiencies have been corrected.  Permanent termination may further undermine 
+customers’ willingness to provide reliable flexibility to MISO and send negative commercial 
+signals.72  The Commission’s recognition in the PJM Co-Located Load proceeding that 
+termination of a service agreement may be just and reasonable in response to misoperation does 
+not establish that permanently denying access to the service, without any opportunity to 
+demonstrate corrective action, is similarly justified.73 
+A more reasonable approach would permit MISO to suspend Interim NITS following 
+repeated curtailment failures until the Large Load Transmission Customer demonstrates that the 
+deficiencies responsible for those failures have been remedied.  Such a framework could require 
+the customer to implement appropriate corrective measures, successfully complete testing 
+demonstrating that its systems can respond to curtailment directives, and, where necessary, execute 
+a new or amended service agreement before Interim NITS resumes.  Subsequent failures should 
+trigger heightened review and, where appropriate, longer suspension or stricter operating limits, 
+ 
+72 Levitt and Hagerty Aff. at 10:12-22.  
+73 See PJM Interconnection, L.L.C., 195 FERC ¶ 61,209, at P 516 (2026) (“Co-Located Load Rehearing 
+Order”), reh’g denied 196 FERC ¶ 62,089 (2026).
+--- PAGE 30 ---
+30 
+135886083 
+while termination remains available for deliberate noncompliance, failure to implement 
+corrections, or inability to demonstrate reliable performance.  These requirements would preserve 
+MISO’s ability to protect system reliability while providing a defined pathway for customers to 
+restore service after demonstrating their ability to comply with applicable curtailment obligations.  
+As explained in the Levitt and Hagerty Affidavit, “[a] customer that can restore and verify its 
+capability should have a defined route to resume Interim NITS; a customer that cannot do so should 
+be terminated.”74  This approach would also be consistent with the broader availability of 
+conditional transmission service arrangements, including SPP’s FERC-approved CHILLS 
+framework, which does not impose the same categorical prohibition on future service following 
+two curtailment failures.75  Accordingly, the Commission should require MISO to replace its 
+permanent termination provision with a suspension and reinstatement framework that 
+appropriately balances reliability concerns with the need to avoid unnecessarily punitive 
+consequences for large loads. 
+This approach also aligns with Commission precedent, under which the cause of a 
+curtailment failure is an important factor in determining its consequences.  In the PJM Co-Located 
+Load Rehearing Order, the Commission rejected PJM’s proposal to disqualify a customer after its 
+first failure to curtail as “unnecessarily strict,” citing the need “to allow Eligible Customers taking 
+transmission service on behalf of Eligible Load to adapt to a new transmission service paradigm.”76  
+For misoperation of necessary control technologies or protection systems, the Commission 
+adopted “suspension in service for a period of up to 120 days,” after which “service may resume 
+ 
+74 Levitt and Hagerty Aff. at 11:24-12:1. 
+75 Id. at 12:6-18.  
+76 Co-Located Load Rehearing Order at P 519.
+--- PAGE 31 ---
+31 
+135886083 
+following PJM’s approval,” reserving termination for a second misoperation.77  Unlike the PJM 
+framework, which treats a misoperation of control technologies as a distinct event warranting 
+suspension and review of its cause before service resumes, MISO counts every failure, including 
+a failure of controls the Transmission Owner specified, toward the same two strikes, with no 
+review of cause.  Moreover, the PJM framework was built for co-located loads, which can often 
+satisfy a curtailment directive by reducing their net withdrawals, whereas MISO applies the same 
+sanction to standalone loads that must reduce gross load, without explaining why that sanction 
+remains appropriate.  And the Show Cause Order framed disconnection as a reliability tool, 
+directing MISO to specify “the terms and conditions under which MISO may remotely disconnect 
+the large load (e.g., emergency conditions, so that transmission equipment is not harmed),” not as 
+a permanent penalty.78 
+Further, MISO should also explain (or remove) its proposal to interrupt Interim NITS “for 
+economic reasons.”  MISO describes Interim NITS as subject to curtailment “when required by 
+transmission conditions” and states that it “is not curtailed solely to mitigate economic 
+congestion.”79  At the same time, MISO also proposes to give itself the ability to interrupt Interim 
+NITS “for economic reasons in order to accommodate (i) a request for Firm Transmission Service; 
+[or] (ii) Transmission Service for Network Customers, other than Network Customers served under 
+Interim NITS, from non-designated Resources.”80  MISO does not say, however, what would 
+trigger an economic interruption, how often one could occur, or how much notice the customer 
+would receive. Because those answers will determine whether Interim NITS can serve as a reliable 
+ 
+77 Id. at PP 516, 523. 
+78 Show Cause Order at P 64. 
+79 Transmittal at p. 38.  
+80 Proposed Tariff, Module B § 33.7.
+--- PAGE 32 ---
+32 
+135886083 
+bridge to firm service, the Commission should direct MISO either to limit interruption of Interim 
+NITS to reliability conditions or to provide greater specificity in the Tariff. 
+MISO should also clarify the technical basis and review process for deferring Firm Service 
+Step-Up  or Interim NITS under Proposed Tariff Module B Section 31.7. Section 31.7 permits 
+MISO to defer firm service during the step-up period and to defer Interim NITS “if, in its sole 
+determination, providing that service would impair or degrade the reliability of any existing Firm 
+Transmission Service,” yet it requires no written report, no identification of the limiting facility or 
+contingency, and no reconsideration process.  Google does not ask the Commission to limit 
+MISO’s engineering judgment, only to ensure customers have the technical information needed to 
+evaluate whether added controls, storage, or a smaller firm or interim quantity would resolve the 
+constraint.  Consistent with the Show Cause Order’s focus on transparent study results, the 
+Commission should direct MISO to support any Section 31.7 deferral with a written technical 
+determination identifying the limiting condition and potential mitigation, along with an expedited 
+review path and a process for reassessment when the customer proposes mitigation or system 
+conditions change.  As explained in the Levitt and Hagerty Affidavit, “Stating only that reliability 
+would be impaired, without identifying the assumptions and system constraints supporting that 
+conclusion does not allow the customer to assess or remedy the problem . . . .”81 
+Finally, MISO should confirm that Interim NITS cannot expire before the upgrades needed 
+for firm service enter service.  Under the proposed Tariff, Interim NITS is available “pending 
+completion of the Large Load Network Upgrades necessary to commence NITS for the entire 
+Load,”82 and the Tariff suggests that it terminates when firm NITS begins for the entire large 
+ 
+81 Levitt and Hagerty Aff. at 19:17-20:2. 
+82 Proposed Tariff, Module A § 1.I (definition of “Interim Network Integration Transmission Service”).
+--- PAGE 33 ---
+33 
+135886083 
+load.83  Under the pro forma agreements, however, Interim NITS would terminate on a mutually 
+agreed date or “the termination date of the transaction,”84 and nothing in MISO’s filing appears to 
+explain whether the Tariff or the pro forma provision controls if construction of necessary 
+upgrades slips past the termination date of the transaction.  But firm service cannot begin until the 
+upgrades are complete,85 creating a risk that a large load could be left without any transmission 
+service—i.e., neither Interim NITS nor firm service—due to a construction delay that is entirely 
+outside of the customer’s control.  The Commission should direct MISO to reconcile these 
+provisions by clarifying that Interim NITS continues until full-integration service commences, 
+with the transaction end date extended to account for any delay in completing the required 
+upgrades. 
+5. The Commission Should Require Enforceable Cost Controls.  
+ 
+ 
+Google’s support for MISO’s CRA framework rests on Google’s commitment to protect 
+residential and other existing customers from cost shifts.  But assigning responsibility for upgrade 
+costs is only part of the task. The Commission should also ensure that large load customers have 
+meaningful tools to verify whether proposed transmission facilities are necessary and evaluate less 
+costly and faster alternatives, including ATTs.86  A binding obligation to fund upgrades should be 
+paired with enforceable rights to examine, scrutinize, and challenge the engineering need, scope, 
+timing, alternatives, and costs underlying those obligations before consequential financial and 
+ 
+83 See id. at Attach. FF § I.D.3 (explaining that Interim NITS “will terminate upon the Service 
+Commencement Date for the full Load integration”).  This is consistent with how MISO describes Interim 
+NITS in the Transmittal.  See Transmittal at 39 (describing Interim NITS as “time-limited” and a “bridge 
+to full firm service”).  That is also consistent with the Show Cause Order, where the Commission 
+described Interim NITS as non-firm service provided “while Network Upgrades to provide full NITS 
+service are constructed.” Show Cause Order at P 15.  
+84 Transmittal at p. 53; Proposed Tariff, Attach. F, Exh. 4 § 3.0(d); Proposed Tariff, Attach. G § 5.0.  
+85 Id. at Attach. F § 4.0.  
+86 See Show Cause Order at PP 61-62.
+--- PAGE 34 ---
+34 
+135886083 
+commercial commitments are made.87  These safeguards would complement, rather than displace, 
+MISO’s core cost-recovery framework.  Pairing cost responsibility with meaningful cost controls 
+would protect existing customers, support timely energization, and help ensure that transmission 
+investment associated with large-load growth is efficient and accountable. 
+Indeed, cost allocation and cost verification are complementary components of a just and 
+reasonable transmission pricing framework.88  In the context of transmission formula rates, the 
+Commission has long recognized that ensuring just and reasonable rates requires not only 
+appropriate cost recovery mechanisms, but also sufficient transparency and meaningful 
+opportunities for customers to review and challenge the costs they are required to bear.89  Equally 
+important is the opportunity to exercise those rights before consequential decisions become 
+effectively irreversible.  As the D.C. Circuit explained, the just-and-reasonable requirement must 
+include a feasible means to challenge project-specific cost allocation “before the horse has left the 
+barn—that is, while the transmission owner assigned to the project and the distribution of costs 
+can still be altered.”90  These principles are particularly relevant to MISO’s proposed cost 
+allocation framework for large loads.  In the Show Cause Order, the Commission explained that 
+Network Upgrade costs are inputs to jurisdictional transmission rates and that its responsibility 
+extends to the process used to evaluate the facilities needed to provide transmission service and 
+their associated costs.91  The Commission also preliminarily found that clear, timely, and detailed 
+ 
+87 See Coal. of MISO Transmission Customers v. FERC, 45 F.4th 1004, 1022 (D.C. Cir. 2022). 
+88  See id.    
+89 See Midwest Indep. Transmission Sys. Operator, Inc., 143 FERC ¶ 61,149, at PP 17-18 (2013) (finding 
+that, to be just and reasonable, transmission formula rates and inputs must provide sufficient information 
+for customers to review and evaluate the implementation of the formula rate, including the correctness of 
+inputs and calculations and the reasonableness of costs to be recovered).  
+90  See Coal. of MISO Transmission Customers, 45 F.4th at 1022.  
+91 Show Cause Order at P 68.
+--- PAGE 35 ---
+35 
+135886083 
+information about large-load-driven Network Upgrades and their costs is necessary.92  Building 
+on those findings, Google requests that the Commission ensure that MISO’s Tariff and applicable 
+CRAs provide the following cost-control protections for Commission-jurisdictional facilities 
+needed to serve large loads. 
+First, customers need timely access to the engineering and cost information necessary to 
+evaluate the proposed work.  MISO and the relevant Transmission Owner should provide the Large 
+Load Transmission Customer and its authorized technical representatives with the supporting 
+power-flow models, relevant study assumptions and results, contingency lists, itemized equipment 
+and unit-cost estimates, and anticipated construction milestones within ten business days after each 
+study is completed.  Critical Energy/Electric Infrastructure Information and commercially 
+sensitive information can be protected through appropriate non-disclosure agreements, 
+confidentiality arrangements and secure access that permits meaningful independent analysis.  The 
+Commission itself invited consideration of ways to mitigate confidentiality concerns while 
+providing necessary transparency.93  While MISO’s proposed public dashboard is valuable,94 high-
+level project descriptions and aggregate estimates cannot substitute for the underlying information 
+needed to evaluate a particular customer’s cost responsibility.  Customers need detailed and 
+actionable information about the analysis underlying their specific project.  
+Second, Google supports MISO’s incorporation of ATTs, also known as grid-enhancing 
+technologies (“GETs”), into the LLPR process,95 but believes additional safeguards are necessary 
+ 
+92 Id. at P 75. 
+93 Id. at P 77. 
+94 Transmittal at pp. 35-36.  
+95 Id. at pp. 43-44; Proposed Tariff, Attachment FF, Section I.D.1.c.iii.b.2 (requiring Large Load 
+Transmission Customers to submit the applicable Transmission Owner’s Interconnection Study Report 
+identifying the ATTs and GETs considered and the outcome of that determination).
+--- PAGE 36 ---
+36 
+135886083 
+to ensure that this consideration is timely and meaningful.  Consistent with the Show Cause 
+Order,96 MISO’s proposal builds ATT consideration into the required study for every Large Load, 
+and expressly provides that such evaluation is not dependent on a customer’s ability to request 
+consideration of an alternative.97  The proposal also provides opportunities for additional 
+alternatives to be identified during the LLPR process and contemplates collaboration between 
+MISO and Transmission Owners in developing solutions to identified transmission issues, 
+including ATTs and GETs.98  These provisions represent important steps toward ensuring that 
+potentially more cost-effective and expeditious transmission solutions are considered in 
+connection with large-load interconnections. 
+Nevertheless, the Commission should require additional safeguards to ensure that the 
+consideration of ATTs and GETs contemplated by MISO’s proposal results in a meaningful 
+evaluation of technically feasible alternatives.99  Importantly, the Tariff neither identifies which 
+technologies must be evaluated or how the scope of that evaluation would evolve to account for 
+additional technically feasible alternatives identified by stakeholders, nor specifies the standards 
+governing that evaluation to ensure that potentially beneficial alternatives receive appropriate 
+consideration before conventional upgrades are selected.  The Commission should require greater 
+transparency and accountability concerning decisions not to pursue technically feasible ATTs or 
+GETs by requiring a documented, study-supported explanation when a Transmission Owner 
+recommends conventional construction over an ATT or GET.  That explanation should identify 
+ 
+96 Show Cause Order at PP 61-62 (preliminarily finding MISO’s Tariff deficient for lacking clear and 
+consistent ATT evaluation provisions and recognizing that these technologies can mitigate or defer 
+traditional Network Upgrades, often at lower cost and on a faster timeline). 
+97 Transmittal at pp. 43-44; Proposed Tariff, Attachment FF, Section I.D.1.c.iii.b.2. 
+98 Transmittal at p. 23; Proposed Tariff, Attach. FF, § I.D.1.c.iii.h.  
+99 Levitt and Hagerty Aff. at 14:18-16:9.
+--- PAGE 37 ---
+37 
+135886083 
+the technical, cost, or timing considerations supporting the recommended solution.  Such a 
+requirement would be consistent with the Commission’s approach to generator interconnection 
+under Order No. 2023, which requires transmission providers to document their evaluation of 
+ATTs in interconnection study reports, including their feasibility and potential cost and time 
+savings.100  The ATT evaluation should also compare technically feasible alternatives based on 
+not only cost, but also time to service, recognizing earlier in-service dates as a distinct benefit, 
+including where an ATT could provide an interim solution while longer-term upgrades are 
+constructed. These considerations are particularly important in the large-load context, where the 
+ability to deploy transmission solutions more quickly can materially affect project development 
+timelines.   
+Moreover, MISO’s Firm Service Step Up study, which determines supportable firm NITS 
+and eligible Interim NITS quantities, does not address ATTs or GETs at all, and MISO’s 
+commitment to a standardized evaluation report appears only in testimony rather than in the Tariff. 
+The Commission should therefore direct MISO to codify this standardized evaluation and 
+reporting requirement in the Tariff for both LLPR and Firm Service Step Up studies. As explained 
+in the Levitt and Hagerty Affidavit, “[s]tating that a technology was considered does not reveal 
+the modeled performance, constraints, costs, implementation time, or reason it was rejected.”101 
+Additionally, MISO should independently review the explanation as part of the LLPR process to 
+ensure that potentially more cost-effective or expeditious alternatives have received meaningful 
+consideration. These additional safeguards would complement MISO’s proposed framework while 
+ 
+100 Order No. 2023 at PP 1578-81.  
+101 Levitt and Hagerty Aff. at 14:20-22.
+--- PAGE 38 ---
+38 
+135886083 
+providing greater assurance that the transmission solutions ultimately selected are necessary, 
+reasonable, and appropriately tailored to identified system needs. 
+Google’s own work to bring ATTs onto the grid illustrates why these evaluation 
+requirements matter.  Consistent with its commitment to accelerating emerging technologies that 
+benefit the whole energy system, Google has partnered with CTC Global to expand the deployment 
+of advanced conductors.102  In Ohio, for example, Google and Ohio Power Company (AEP Ohio) 
+have jointly proposed an arrangement under which Google would fund the full incremental cost of 
+using advanced conductors on an already-planned transmission project, allowing 24 MW of 
+contracted capacity to be delivered about two years early without shifting that incremental cost to 
+other customers.103  As that proposal illustrates, an ATT’s value may derive as much from added 
+increased capacity and earlier in-service dates as from lower up-front costs, and an ATT may 
+enhance a planned upgrade rather than replace it. Requiring documented, study-supported 
+evaluation of ATTs—both as alternatives to and as enhancements of conventional upgrades—in 
+the LLPR and Firm Service Step Up studies would help ensure those benefits are identified before 
+Large Load Transmission Customers are committed under their CRAs to fund conventional 
+upgrades that may cost more or take longer.104 
+ 
+102 See Google, We’re Partnering with CTC Global to Increase and Improve U.S. Electrical Grid 
+Capacity, Google: The Keyword (June 17, 2025), https://blog.google/feed/ctc-global-partnership-us-
+electrical-grid-capacity/ (last visited Dec. 15, 2026). 
+103 See In re Application of Ohio Power Co. & Cardinal Power LLC for Approval of a Reasonable 
+Arrangement Under R.C. 4905.31 & Ohio Admin. Code Chapter 4901:1-38, Joint Application, Case No. 
+26-1140-EL-AEC, at pp. 1, 6-9 (Pub. Utils. Comm’n of Ohio filed Nov. 19, 2026); see also Google LLC 
+& Ohio Power Co., Google and Ohio Power Company Announce New Initiative to Unlock New Capacity 
+with Advanced Transmission Technology (Nov. 19, 2026), 
+https://www.googlecloudpresscorner.com/2026-11-19-Google-and-Ohio-Power-Company-Announce-
+New-Initiative-to-Unlock-New-Capacity-with-Advanced-Transmission-Technology (last visited Dec. 15, 
+2026). Cardinal Power LLC is an affiliate of Google.  
+104 See Show Cause Order at P 62 (requiring “a sufficiently clear demonstration of why alternative 
+transmission technologies are not feasible . . . or would not result in lower costs or a faster timeline for 
+accommodating the transmission service request”); see id. (LaCerte, Comm’r, concurring at P 1)
+--- PAGE 39 ---
+39 
+135886083 
+In particular, MISO’s ATT evaluation framework should expressly include instant-
+response on-site battery storage and instant-response post-contingency controllable load, subject 
+to demonstrated compliance with applicable reliability criteria.105  Section 1223 of the Energy 
+Policy Act of 2005 expressly includes both energy storage devices and controllable load within its 
+definition of ATTs, and the Commission has similarly recognized storage within its broader GETs 
+framework.  As explained in the Levitt and Hagerty Affidavit, on-site batteries can discharge 
+within seconds of a contingency to reduce net grid withdrawals while the load continues operating. 
+Because the battery responds only after a contingency rather than continuously beforehand, 
+duration limits are less constraining, and its rapid output can bridge the gap until slower load 
+curtailment or generator startup takes over, as demonstrated in operating deployments in 
+Australia.106  Similarly, instant-response post-contingency controllable load pairs a customer's 
+requested service with a defined, enforceable reduction at the same connection point following 
+identified contingencies.107  Even where the underlying controls qualify as a remedial action 
+scheme, MISO should evaluate and credit demonstrated response magnitude, speed, duration, and 
+availability in both LLPR and Firm Service Step Up studies rather than assuming full withdrawal 
+persists after a contingency. 
+Third, the Large Load Transmission Customer should have an express Tariff right to 
+propose alternative facility designs and engineering solutions at the outset of the LLPR process, 
+rather than having that opportunity relegated to the stakeholder forum process, which occurs after 
+ 
+(supporting the use of ATTs transmission technologies “to unlock every megawatt of existing capacity 
+from our current transmission system” to “enable faster interconnection of large loads, lower costs to 
+customers, and help prevent cost shifting”).  
+105 See Levitt and Hagerty Aff. at 15-19. 
+106 Id. at 17:14-15, 18:3-19:3. 
+107 Id. at 16:12-14.
+--- PAGE 40 ---
+40 
+135886083 
+proposed transmission solutions have already been identified.108  Deferring consideration of 
+customer-proposed alternatives until that stage risks foreclosing opportunities to identify more 
+cost-effective solutions before significant planning and engineering decisions have been made.109  
+MISO should evaluate those proposals using the same reliability and planning criteria applied to 
+transmission-owner proposals.  Any rejection should include a written technical explanation 
+identifying the criteria the alternative fails to satisfy, with access to an expedited MISO-
+administered dispute resolution process. 
+Finally, the Commission should require MISO to provide Large Load Transmission 
+Customers with an option to build and finance Commission-jurisdictional Direct Assignment 
+Facilities and stand-alone Network Upgrades.  The Commission has long recognized the benefits 
+of providing interconnection customers with greater control over the construction of facilities for 
+which they bear financial responsibility.110  In Order No. 845, the Commission expanded the 
+generator interconnection option to build, finding that it would provide customers greater control 
+and certainty during the design and construction phases and recognizing that, without such an 
+option, customers may pay more or wait longer for required facilities.111  Importantly, the 
+Commission eliminated the prior limitation that permitted customers to exercise the option only 
+when the transmission provider could not meet the requested construction schedule, recognizing 
+that customer construction may offer cost savings even where the transmission provider can 
+ 
+108 Transmittal at p. 23; Proposed Tariff, Attach. FF, § I.D.1.c.iii.h.  
+109 Transmittal at p. 23; Proposed Tariff, Attach. FF, § I.D.1.c.iii.h.  
+110 See Standardization of Generator Interconnection Agreements and Procedures, Order No. 2003, 104 
+FERC ¶ 61,103, at P 364 (2003). 
+111 Reform of Generator Interconnection Procedures and Agreements, Order No. 845, 163 FERC ¶ 
+61,043, at P 85 (2018) (“Order No. 845”).
+--- PAGE 41 ---
+41 
+135886083 
+complete the facilities on time.112  These considerations apply with similar force to Large Load 
+Transmission Customers paying the costs for the transmission facilities necessary to accommodate 
+their loads.  Large Load Transmission Customers should have a meaningful opportunity to manage 
+these costs, including by undertaking construction through qualified developers and contractors 
+where doing so can reduce costs, accelerate completion, or provide greater certainty regarding 
+construction schedules. 
+An option to build for Large Load Transmission Customers is within the scope of this 
+proceeding.  The Show Cause Order recognizes that Network Upgrade costs “are inputs to 
+jurisdictional transmission rates,”113 that the Commission must therefore address the process used 
+to evaluate those facilities and their costs, and that large loads often need service “faster than 
+traditional Network Upgrades can be built.”114  It also invites proposals on “what changes to the 
+Tariff should be implemented as a replacement rate.”115  And the Show Cause Order builds on the 
+Secretary of Energy’s Advanced Notice of Proposed Rulemaking, which proposed that load 
+customers have an option to build interconnection facilities and network upgrades, paired with 
+responsibility for 100 percent of their assigned network upgrade costs.116   
+MISO’s proposal adopts only the cost-responsibility half of that principle. The CRA makes 
+Large Load Transmission Customers responsible for the full cost of the upgrades needed to serve 
+them, and MISO modeled the LLPR study agreement on its generator interconnection study 
+ 
+112 Id.  
+113 Show Cause Order at P 68. 
+114 Id. at P 61. 
+115 Id. at Ordering Paragraph E; see also id. at P 62. 
+116 Interconnection of Large Loads to the Interstate Transmission System, Proposed Advanced Notice of 
+Proposed Rulemaking, Docket No. RM26-4-000, at P 26 (issued Oct. 23, 2025); see also Show Cause 
+Order (Swett, Comm’r, concurring at P 4) (describing the show cause orders as “the most productive way 
+to ‘build upon the[] principles’ in the [Advanced Notice of Proposed Rulemaking]”).
+--- PAGE 42 ---
+42 
+135886083 
+agreement.117  Yet MISO offers Large Load Transmission Customers nothing comparable to the 
+option-to-build that generator interconnection customers have,118 and MISO does not explain the 
+difference.  MISO bears the burden of justifying that disparity.119 
+An option-to-build would complement MISO’s CRA framework by providing customers 
+that accept responsibility for transmission upgrade costs with a practical means of managing those 
+costs and associated construction risks.  Such an option can be implemented without compromising 
+transmission-system reliability or displacing Transmission Owner responsibilities.  In Order No. 
+845, the Commission rejected concerns that expanding the generator option to build would 
+undermine reliability, emphasizing that existing safeguards require compliance with good utility 
+practice and transmission provider standards and specifications, while preserving the transmission 
+provider’s authority to approve engineering designs, equipment acceptance tests, and 
+construction.120  Comparable safeguards should govern any option extended to Large Load 
+Transmission Customers.  Facilities would remain subject to applicable Transmission Owner 
+technical standards, engineering approval, inspection, testing, and construction oversight.  At the 
+same time, any determination that a customer-proposed design or construction arrangement would 
+adversely affect transmission-system reliability should be supported by a documented, technically 
+substantiated explanation identifying the specific reliability concern and the basis for that 
+ 
+117 Transmittal at p. 21.  
+118 See MISO, FERC Electric Tariff, Attach. X, App. 6, art. 5.1.3 (providing generators an option to build 
+certain Interconnection Facilities and Stand Alone Network Upgrades).  
+119 Midcontinent Indep. Sys. Operator, Inc, 154 FERC ¶ 61,247, at P 76 (2016) (“MISO has not shown 
+that the proposed [reforms] will not create barriers to entry for smaller developers, and in doing so could 
+inadvertently negatively impact resource adequacy.”); Kansas Gas & Electric Co. v. FERC, 758 F.2d 713, 
+719–20 (D.C. Cir. 1985) (utility proposing rate clause that departs from previous status quo bears burden 
+of proof). 
+120 Order No. 845 at PP 40, 91.
+--- PAGE 43 ---
+43 
+135886083 
+determination. Generalized assertions of potential reliability impacts should not suffice to restrict 
+or deny a Large Load Transmission Customer’s exercise of the option to build.  
+IV.  CONCLUSION 
+MISO’s proposed Tariff changes are a meaningful step forward in the region’s efforts to 
+develop and implement a framework for interconnecting new large loads without undermining the 
+reliability of the bulk power system or while protecting residential and other commercial customers 
+from subsidizing those large loads.  Google strongly supports MISO’s foundational framework 
+and many of its implementing provisions, which align with the Ratepayer Protection Pledge and 
+Google’s broader customer protection commitments.  Nevertheless, Google also urges the 
+Commission to consider the foregoing suggestions to revise MISO’s proposal to more effectively 
+address the concerns that animated the Commission’s Show Cause Orders, which are essential to 
+ensuring that MISO’s overall framework, as a whole, produces a just and reasonable result.
+--- PAGE 44 ---
+44 
+135886083 
+Respectfully submitted, 
+ 
+/s/ Rebecca Kennedy       
+            
+/s/ Chimera Thompson 
+Rebecca Kennedy 
+Corporate Counsel 
+Ellen Zuckerman 
+North and South America Head,  
+Energy Market Development 
+Brian George 
+Sr. Lead, US Energy Markets 
+Stephen Lindeman 
+Lead, Energy Market Development             
+Google LLC 
+1600 Amphitheatre Parkway 
+Mountain View, CA 94043 
+United States 
+kennedyre@google.com 
+ezuckerman@google.com 
+briangeorge@google.com 
+lindemans@google.com 
+Chimera Thompson 
+Ruta Skucas 
+White & Case LLP 
+701 13th St NW 
+Washington, DC 20005 
+(202) 626-3600 
+Chimera.thompson@whitecase.com 
+Ruta.Skucas@whitecase.com 
+ 
+ 
+Counsel for Google LLC 
+  
+  
+  
+  
+  
+  
+  
+ 
+  
+Dated:  December 16, 2026
+--- PAGE 45 ---
+45 
+135886083 
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served the foregoing document upon each person 
+designated on the official service lists compiled by the Secretary of the Commission in these 
+proceedings. 
+  
+Dated:  December 16, 2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+/s/ Chimera Thompson 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Chimera Thompson
+--- PAGE 46 ---
+ATTACHMENT A
+--- PAGE 47 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 1 of 26 
+135884065 
+UNITED STATES OF AMERICA  
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+Midcontinent Independent 
+ 
+ 
+) 
+ 
+ 
+Docket Nos.  ER27-526-000 
+System Operator, Inc.  
+ 
+ 
+) 
+ 
+ 
+ 
+ 
+EL26-70-000 
+ 
+JOINT AFFIDAVIT OF 
+ANDREW LEVITT AND JOHN MICHAEL HAGERTY 
+ON BEHALF OF 
+GOOGLE LLC 
+December 16, 2026
+--- PAGE 48 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 2 of 26 
+135884065 
+I. QUALIFICATIONS 
+1 
+Our names are Andrew Levitt and John Michael Hagerty. Mr. Levitt is a Senior Consultant and 
+2 
+Mr. Hagerty is a Principal at The Brattle Group (Brattle). We submit this joint affidavit on behalf 
+3 
+of Google LLC (Google).  
+4 
+Mr. Levitt specializes in wholesale electricity market design and the reliability implications of 
+5 
+changes in the power system. He has consulted for MISO, the New York Independent System 
+6 
+Operator, the Alberta Electric System Operator, and the Independent Electricity System Operator 
+7 
+of Ontario. Before joining Brattle in 2022, he spent seven years at PJM Interconnection, L.L.C. 
+8 
+(PJM), most recently as Lead Market Designer, developing reforms to integrate new resource 
+9 
+types. He holds an MMP from the University of Delaware and a B.Sc. in Physics from the 
+10 
+University of Toronto. Mr. Levitt is the lead author of the report Solutions for Timely 
+11 
+Interconnection of Large Loads: Enabling Non-Firm Transmission Service, prepared for Google 
+12 
+(Brattle Report).1 He also authored and co-authored prior affidavits submitted to the Commission 
+13 
+concerning co-located generation and load, including in the present docket.2 
+14 
+Mr. Hagerty specializes in transmission planning, utility regulation, and energy policy. He joined 
+15 
+Brattle in 2012 and has advised utilities, regional transmission organizations, developers, and 
+16 
+other stakeholders on transmission investment, generator interconnection, resource adequacy, 
+17 
+and generation and storage planning. He holds an M.S. in Technology and Policy from the 
+18 
+Massachusetts Institute of Technology and a B.S. in Chemical Engineering from the University 
+19 
+of Notre Dame. Mr. Hagerty submitted testimony and regulatory filings to this Commission and 
+20 
+state commissions on transmission planning, transmission benefits and costs, resource planning, 
+21 
+and wholesale market design. His relevant work includes testimony to the Commission on 
+22 
+MISO's long-range transmission planning, a report filed with the Commission on MISO's 
+23 
+ 
+1 Andrew Levitt, Johannes P. Pfeifenberger, Joe DeLosa III, and Nathan Felmus, Solutions for Timely Interconnection 
+of Large Loads: Enabling Non-Firm Transmission Service, prepared for Google, The Brattle Group (Sep. 15, 2026) 
+(“Brattle Report”).  
+2 See PJM Interconnection, L.L.C., et al., Eolian, L.P.'s Request for Clarification or Rehearing, Docket Nos. EL26-
+67-000, EL26-69-000, EL26-70-000, EL26-71-000, and EL26-72-000, Att. A (Levitt Aff.), (July 20, 2026); Large 
+Loads Co-Located at Generating Facilities, Eolian, L.P.’s Second Reply Brief, Docket No. EL25-49-000 et al., Att. 
+A (Levitt & Mohan Supp. Aff.) (April 24, 2026); Large Loads Co-Located at Generating Facilities, Reply Brief of 
+Joint Co-Location Developers, Docket No. EL25-49-000 et al., Att. A (Levitt & Mohan Aff.) (Mar. 25, 2026); 
+Interconnection of Large Loads to the Interstate Transmission System, Comments of Eolian, L.P., Docket No. RM26-
+4-000, Att. A. (Levitt, Mohan, Quint, & Tanneeru Aff.) (Nov. 21, 2025).
+--- PAGE 49 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 3 of 26 
+135884065 
+Expedited Resource Addition Study, and other testimony on transmission planning and 
+1 
+interconnection.  
+2 
+II. OVERVIEW AND SUMMARY OF RECOMMENDATIONS  
+3 
+Google asked us to assess MISO's proposed large-load study framework and Interim Network 
+4 
+Integration Transmission Service (“Interim NITS”) filed on November 16, 2026, in Docket No. 
+5 
+ER27-526-0003 for their effect on reliability, efficiency, and practical workability e (“MISO’s 
+6 
+Omnibus Filing”).  By “practical workability,” we mean whether the filing supports and does not 
+7 
+unduly deter the participation of customers capable of meeting the service’s reliability 
+8 
+obligations, and thus allows the intended system benefits to be realized. We also developed 
+9 
+recommendations for the Commission to consider that will preserve enforceable reliability 
+10 
+obligations and improve efficiency while addressing provisions that could unnecessarily 
+11 
+discourage participation or prevent customers from demonstrating that they can operate reliably.  
+12 
+We identify five concerns with MISO’s proposal that either limit its reliability and efficiency 
+13 
+benefits or impair its practical workability: (1) permanent termination of Interim NITS following 
+14 
+two curtailment failures without a defined path to demonstrate reliable performance will likely 
+15 
+deter customers capable of providing flexibility from using the service; (2) the lack of a 
+16 
+transparent and consistent evaluation of advanced transmission technologies (ATTs) can leave 
+17 
+more cost-effective, faster alternatives to transmission upgrades or service restrictions 
+18 
+unevaluated; (3) service deferrals without documented findings and a path to mitigation can 
+19 
+prevent customers from identifying a path to reliable service; (4) the lack of an option for a joint 
+20 
+withdrawal limit for a large load and paired storage can impose unnecessary and inefficient 
+21 
+upgrades and delays despite enforceable limits on grid withdrawals; and (5) the last-in, first-out 
+22 
+curtailment rule, which can require more load reduction than necessary when multiple Interim 
+23 
+NITS customers differ in their effectiveness at relieving a constraint. 
+24 
+To address each of these five concerns, we recommend enhancements that improve the 
+25 
+reliability, efficiency, and practical workability of the proposal: 
+26 
+ 
+3 Midcontinent Indep. Sys. Operator, Inc., Transmittal Letter, Large Load Review, Cost Recovery and Transmission 
+Services, Docket No. ER27-526-000 (Nov. 16, 2026) (“MISO Transmittal”); id. at Tab A (“Proposed Tariff”) 
+(collectively “MISO’s Omnibus Filing”).
+--- PAGE 50 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 4 of 26 
+135884065 
+1. For curtailment-failure penalties, MISO should replace permanent termination of 
+1 
+Interim NITS after two curtailment failures with graduated consequences that reflect the 
+2 
+magnitude and cause of each failure. A customer that corrects the cause and 
+3 
+demonstrates through retesting that it can reliably curtail should have a defined path to 
+4 
+resume service, while termination should remain available for deliberate noncompliance 
+5 
+or an inability to demonstrate reliable performance.  
+6 
+2. For evaluation of ATTs, including instant-response batteries and controllable load, 
+7 
+MISO should establish a documented study and approval path for using these 
+8 
+technologies as alternatives to an otherwise necessary transmission upgrade or service 
+9 
+restriction, including a technical explanation when an alternative is rejected.  
+10 
+3. With respect to service deferrals, MISO should document deferral of NITS and Interim 
+11 
+NITS with a written technical determination that identifies the limiting condition, 
+12 
+explains why the proposed mitigations—including curtailment obligations and controls 
+13 
+for Interim NITS—do not sufficiently address it, and identifies additional mitigations 
+14 
+that could avoid or limit deferral. MISO should also provide an expedited review path 
+15 
+for deferral determinations and a process for reassessment when the customer provides 
+16 
+new evidence or system conditions materially change.  
+17 
+4. For a joint withdrawal limit for a large load and paired storage, MISO should allow a 
+18 
+customer to request an enforceable joint withdrawal limit reflected in its studies and 
+19 
+operating agreement. Where load and paired storage are studied via separate processes, 
+20 
+MISO should represent both the large load and paired storage together with the 
+21 
+applicable operating limit in the relevant planning models. 
+22 
+5. For improving curtailment priority amongst Interim NITS customers, MISO should 
+23 
+account for constraint-relief effectiveness and response capability, using the service 
+24 
+date as a tie-breaker among otherwise equally effective and reliable responses. 
+25 
+III. BACKGROUND  
+26 
+The Commission's June 18, 2026, show-cause order addressed potential deficiencies in MISO's 
+27 
+treatment of large loads, including study processes, cost transparency, transmission service, and 
+28 
+generation serving associated load.4 MISO responded to the Commission’s order in its 
+29 
+ 
+4 Midcontinent Indep. Sys. Operator, Inc., 196 FERC ¶ 61,123 (2026) (“Show Cause Order”).
+--- PAGE 51 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 5 of 26 
+135884065 
+November 16 Omnibus Filing and in a separate filing on its proposed Grid Responsive 
+1 
+Integration Transmission Service (GRITS). In addition to Interim NITS, the MISO Omnibus 
+2 
+Filing proposes a Large Load Project Review (LLPR) process and a Firm Service Step Up 
+3 
+(FSSU) process.5 
+4 
+MISO proposes to define Interim NITS as a service available to Large Load Transmission 
+5 
+Customers "pending completion of the Large Load Network Upgrades necessary to commence 
+6 
+NITS for the entire Load."6 Interim NITS allows an approved amount of load to begin operating 
+7 
+with curtailable transmission service until all upgrades or other mitigations needed to provide 
+8 
+full NITS are completed. It does not eliminate the ultimate need to complete all mitigations 
+9 
+identified during the LLPR study process before granting NITS for the full load. 
+10 
+The LLPR process identifies the transmission upgrades needed to provide NITS for the 
+11 
+customer’s entire requested load. Before a complete LLPR application is submitted, the 
+12 
+Transmission Owner must perform initial study work. Required application materials include the 
+13 
+Transmission Owner's interconnection study report, identified upgrades, technical models, and 
+14 
+the size of requested firm and non-firm service reservations. The large load customer must also 
+15 
+identify whether the load is bringing generation with it.7 (MISO describes a “Zero Injection 
+16 
+Generation” (ZG) co-location pathway for generation paired with a new large load in which an 
+17 
+appropriate generator interconnection agreement, known as a ZGIA, must already be executed 
+18 
+prior to submitting an LLPR application.) LLPR then evaluates the loads in a cumulative study 
+19 
+cycle alongside previously approved projects. MISO proposes three LLPR cycles per 365-day 
+20 
+period and provides for stakeholder review and cost-recovery agreements before final approval. 
+21 
+The filing offers a more structured schedule than currently exists, but the 90-day target is not an 
+22 
+end-to-end commitment from the customer's initial request to energization.8 
+23 
+FSSU is a subsequent process following LLPR that identifies candidates for near-term access to 
+24 
+non-firm Interim NITS and firm NITS before the completion of all upgrades or other mitigations 
+25 
+ 
+5 MISO Transmittal at pp. 7-8, 37-39.    
+6 Proposed Tariff at Module A, § 1.I (definition of Interim Network Integration Transmission Service); Proposed 
+Tariff at Module B, § 31.7. 
+7 MISO Omnibus Filing, Tab C at pp. 6-7 (Furnish Testimony); Proposed Tariff, Attachment FF, § I.D.1.c.iii.b; MISO 
+Transmittal at p. 15 (executed generator interconnection agreement for co-location). 
+8 Furnish Testimony at pp. 10–15, especially p. 12 on the approximately 90-day study segment and excluded stages; 
+Proposed Tariff, Attachment FF, § I.D.1.c.iii.c–f.
+--- PAGE 52 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 6 of 26 
+135884065 
+needed to provide NITS for the entire requested load. The proposed Attachment FF requires the 
+1 
+LLPR study to have been completed and approved in MISO's Transmission Expansion Plan 
+2 
+(MTEP) process before an FSSU request is submitted. The FSSU study determines the amount 
+3 
+of firm load supportable without additional upgrades and the eligible Interim NITS quantity for 
+4 
+the requested period. Studies occur quarterly, with a one-time study for each requested load 
+5 
+block. The proposal allows an FSSU request to contain both firm and interim quantities and 
+6 
+multiple annual load blocks. Firm service eligibility begins in the following Planning Year after 
+7 
+approval and resource assessment inclusion. A customer may begin taking Interim NITS in the 
+8 
+current Planning Year, subject to the required forecast and resource adequacy inclusion and 
+9 
+approvals.9 
+10 
+Once in operation, large loads with Interim NITS are included in MISO's resource adequacy 
+11 
+framework. A large load taking Interim NITS must procure Zonal Resource Credits in the 
+12 
+Planning Resource Auction, and its demand remains in the applicable load forecast. Due to its 
+13 
+procurement of Zonal Resource Credits, the load with Interim NITS has the same curtailment 
+14 
+priority as other Load with Firm Transmission Service during Capacity Emergencies, subject to 
+15 
+its separate transmission limitations. The new large load can provide capacity as a Load 
+16 
+Modifying Resource if it chooses, subject to that program's requirements.10 For service during 
+17 
+Transmission Emergencies, Interim NITS has higher curtailment priority than non-firm Point-to-
+18 
+Point service and Non-Firm GRITS in the curtailment order, but lower priority than firm NITS, 
+19 
+firm Point-to-Point service, and Firm GRITS. Interim NITS will not be curtailed solely to 
+20 
+mitigate economic congestion, but the proposed Section 33.7 retains interruption authority for 
+21 
+economic reasons to accommodate requests for firm service and certain Network Customer 
+22 
+service from non-designated resources.11 
+23 
+ 
+9 Proposed Tariff, Attachment FF, § I.D.3; Zhaoxia Xie, Prepared Direct Testimony, Docket No. ER27-526-000, Tab 
+D, pp. 8–9 (Nov. 16, 2026) (Xie Testimony). The request may include multiple annual load additions, with one load-
+commencement block per year and requested in-service dates within 36 months. 
+10 Xie Testimony, pp. 15–16 (Zonal Resource Credit procurement, forecast inclusion, Load Modifying Resource 
+participation, and capacity-emergency priority); see also p. 25 (restrictions on other supply-side participation). 
+11 Xie Testimony, p. 11; Proposed Tariff, Module B, § 33.5.A (curtailment priority) and Proposed Tariff, § 33.7. 
+Section 33.7 separately reserves economic interruption authority to accommodate the specified higher-priority 
+services.
+--- PAGE 53 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 7 of 26 
+135884065 
+IV. LLPR, FSSU, AND INTERIM NITS PROVIDE A STRONG FOUNDATION FOR 
+1 
+ACCELERATED LARGE LOAD INTERCONNECTION 
+2 
+MISO's central design choices for LLPR, FSSU, and Interim NITS support reliability, efficiency, 
+3 
+and practical workability by allowing a large load to use available transmission capability prior 
+4 
+to the completion of the necessary upgrades to provide NITS for its full load. In exchange, the 
+5 
+large load is obligated to dependably limit its withdrawals under specific and narrow 
+6 
+circumstances. MISO’s proposed approach maintains reliability as the amount of transmission 
+7 
+capability available to serve a customer changes with demand, generation dispatch, and 
+8 
+equipment availability. Respective studies by MISO and the Transmission Owner utilize specific 
+9 
+operating conditions to identify impacts of new load on the system and the necessary mitigations 
+10 
+to avoid adverse impacts. However, those assumed conditions do not establish whether the 
+11 
+existing system is sufficient to support the full requested amount of withdrawals based on the 
+12 
+operating conditions that occur throughout the year. The proposed FSSU process therefore 
+13 
+identifies what portion of the load can be served as NITS and Interim NITS and then 
+14 
+appropriately allows the large load customer to decide whether the amount of available capacity 
+15 
+prior to the completion of upgrades and other mitigations is sufficient to meet its needs.  
+16 
+MISO's recognition of co-located generation and storage that qualify as ZG in the LLPR study 
+17 
+also supports reliable service and practical use of available transmission capability. Because 
+18 
+these resources can produce power that meets the customer's consumption needs on site or 
+19 
+nearby, the customer does not always need to rely on the broader transmission system and can 
+20 
+therefore operate without increasing power flow on a transmission system that may not have 
+21 
+been fully upgraded yet. Thus, MISO can more dependably serve the large load and enable it to 
+22 
+participate in the market while meeting its reliability-driven withdrawal limits. MISO also 
+23 
+recognizes generation and demand-side alternatives in Attachment FF, including contractual 
+24 
+commitments for qualifying as ZG Associated Load.12 
+25 
+Finally, MISO’s approach to separating transmission security from resource adequacy treatment 
+26 
+for new large loads with Interim NITS supports reliability, efficiency, and practical workability. 
+27 
+A transmission limitation for serving a large load at a particular location is a different problem 
+28 
+ 
+12 Proposed Tariff, Attachment FF, §§ I.D.1.b and I.D.1.d.i. The ZG-associated-load provision requires an executed 
+load–generation agreement spanning at least the five-year planning horizon and timely commercial operation of the 
+generator; it does not prescribe an automatic MW credit in FSSU.
+--- PAGE 54 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 8 of 26 
+135884065 
+from an insufficient supply of capacity across the system to serve all load. Including Interim 
+1 
+NITS demand in capacity procurement supports comparable treatment with other capacity-
+2 
+backed load during capacity emergencies such that curtailments are limited to those events when 
+3 
+firm load is also curtailed. However, procuring a capacity obligation does not eliminate 
+4 
+transmission-driven reliability concerns. MISO appropriately retains separate transmission limits 
+5 
+for the purposes of Interim NITS curtailment rather than treating capacity procurement as a 
+6 
+substitute for a reliable connection.13 To make efficient use of limited available transmission 
+7 
+capability, MISO limits curtailments due to transmission security based on a priority order that 
+8 
+ranks Interim NITS below Firm Transmission Service and network service from non-designated 
+9 
+resources, and above non-firm Point-to-Point service. Because MISO reserves curtailment for 
+10 
+Transmission Emergencies after non-firm Point-to-Point service has been curtailed and does not 
+11 
+curtail Interim NITS solely to mitigate economic congestion, MISO correctly effectively 
+12 
+exhausts all economic options for solving a transmission constraint prior to curtailing an Interim 
+13 
+NITS customer (including presumably co-located generation).    
+14 
+V. FIVE ENHANCEMENTS NECESSARY TO IMPROVE THE MISO STUDY 
+15 
+FRAMEWORK AND INTERIM NITS 
+16 
+Our assessment finds that, for the reasons provided below, MISO’s tariff provisions and 
+17 
+omissions concerning LLPR, FSSU, and Interim NITS raise serious concerns. We are 
+18 
+particularly concerned that some of the proposed designs will not be commercially feasible. We 
+19 
+therefore recommend that MISO address the identified concerns with five enhancements that 
+20 
+preserve the foundations of the study framework and Interim NITS proposed by MISO while 
+21 
+improving on key aspects of the proposal that otherwise would impact system efficiency and 
+22 
+reliability and/or dissuade new large loads from requesting firm NITS or Interim NITS through 
+23 
+those processes. The recommendations addressing ATT/GETS, service deferrals, and joint 
+24 
+withdrawal limit apply to both standard NITS and Interim NITS service, while the 
+25 
+recommendations regarding curtailment-failure penalties and curtailment priority address Interim 
+26 
+NITS specifically. 
+27 
+ 
+13 Xie Testimony, pp. 15–16; Brattle Report at pp. 59–60 (different reliability functions warrant different performance 
+treatment).
+--- PAGE 55 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 9 of 26 
+135884065 
+V.A. Replace permanent termination after two failures to curtail with a proportionate 
+1 
+performance framework 
+2 
+V.A.1. Background 
+3 
+Proposed Section 33.7 specifies a $10/kW penalty if a customer fails to curtail or interrupt within 
+4 
+ten minutes and a $20/kW penalty if it fails to do so within twenty minutes. These monetary 
+5 
+penalties apply only to the portion of service the customer fails to curtail or interrupt. More 
+6 
+consequentially, after failures on two separate occasions within a rolling 365-day period, a 
+7 
+customer’s Interim NITS "shall be permanently terminated and shall not be reinstated." The 
+8 
+consequence is permanent loss of Interim NITS.14 
+9 
+V.A.2. Assessment 
+10 
+Dependable curtailment or service disconnection is essential to Interim NITS given that the large 
+11 
+load customer knowingly takes service from the grid prior to the completion of all mitigations 
+12 
+prerequisite to receiving NITS. If a load continues to withdraw beyond its approved level during 
+13 
+a curtailment event, it may expose the system (and other customers) to a reliability risk. For that 
+14 
+reason, specifying penalties, corrective action, and the ability for MISO to interrupt or suspend 
+15 
+service is appropriate. However, a rule that makes termination permanent after the second failure 
+16 
+within 365 days without expressly considering its magnitude, cause, or remediation creates a 
+17 
+disconnect between the penalty and the ongoing risk that remains to the system after further 
+18 
+correction.  
+19 
+While we agree that MISO should implement an enforceable response when Interim NITS 
+20 
+customers fail to comply with curtailment directives, MISO does not justify why specifically two 
+21 
+failures to comply with curtailment directives must permanently terminate Interim NITS, nor 
+22 
+why it is appropriate to reset the counter after 365 days. It also does not consider the magnitude 
+23 
+and cause of the failures, the effectiveness of any corrective action to resolve the failure, or how 
+24 
+the customer has performed in response to curtailment directives after the initial corrective 
+25 
+ 
+14 Proposed Tariff, Module B, § 33.7, including the single-directive counting rule and requirements for subsequent 
+Firm Service Step Up or full NITS.
+--- PAGE 56 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 10 of 26 
+135884065 
+action. MISO also does not justify why permanent termination of service is necessary where 
+1 
+suspension, correction, and retesting can just as adequately address future reliability risk.15 
+2 
+MISO’s filing cites precedent set in the PJM Co-Location Proceeding (195 FERC ¶ 61,209) in 
+3 
+support of its Interim NITS framework. In that order, the Commission expressly approved 
+4 
+termination of the affected transmission service agreement after a second failure to follow a 
+5 
+curtailment or load-shedding directive, concluding that financial penalties alone were 
+6 
+insufficient. However, MISO does not explain why that approach for co-located load and 
+7 
+generation in PJM is applicable in the present MISO context, which is focused on standalone 
+8 
+large load customers (although co-location is indirectly allowed via ZG). The presence of co-
+9 
+located generation in PJM provides customers with the ability to reduce their net withdrawals 
+10 
+when directed to curtail and potentially provides them with recourse to self-supply in an islanded 
+11 
+configuration in case transmission service is terminated. In the MISO context, curtailing gross 
+12 
+load to zero (as required under MISO’s proposal regardless of whether co-located generation is 
+13 
+present) presents a significantly different challenge for large loads than curtailing their net load 
+14 
+to zero via co-located generation (as allowed under many circumstances in PJM’s proposed 
+15 
+Interim NITS and Non-Firm Contract Demand Service). This is because a standalone load 
+16 
+reduction cannot be achieved through increasing the output of offsetting co-located generation. 
+17 
+Instead, it must take the much more       costly action of cutting its consumption. Furthermore, a 
+18 
+standalone Interim NITS customer in MISO definitionally lacks the recourse to continue 
+19 
+operation via self-supply of islanded co-located generation in the event its transmission service is 
+20 
+disconnected. For this reason, the circumstances of MISO’s proposal are distinct from the PJM 
+21 
+precedent, and MISO’s rationale is therefore insufficient to justify that its approach is just and 
+22 
+reasonable.  
+23 
+Permanent termination of service after remediable curtailment failures can undermine the 
+24 
+participation of customers willing and able to provide reliable flexibility. Customers deciding 
+25 
+whether to invest in facilities, controls, and operating arrangements for Interim NITS as currently 
+26 
+proposed must account for the possibility of losing service for years while awaiting full NITS or 
+27 
+islanded alternatives, even after correcting any underlying defect and demonstrating reliable 
+28 
+performance. That risk (which is substantial, considering that a 1 GW data center can cost 
+29 
+ 
+15 Proposed Tariff, Module B, § 33.7; Xie Testimony, pp. 23–24; Brattle Report at pp. 59–60. Our assessment concerns 
+the justification for permanent termination of Interim NITS, while preserving reliable curtailment enforcement.
+--- PAGE 57 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 11 of 26 
+135884065 
+upwards of $40 billion) can lead customers capable of meeting curtailment obligations to decline 
+1 
+Interim NITS.16  The resulting loss of participation would forgo opportunities for MISO to serve 
+2 
+load earlier through better use of available transmission capability. A defined correction-and-
+3 
+retesting path would instead preserve those opportunities while allowing MISO to terminate 
+4 
+service whenever necessary if reliable performance cannot be demonstrated.  
+5 
+The severity of a performance obligation should also reflect its function. A failed response that is 
+6 
+required in the 30-minute timeframe can be mitigated via MISO or Transmission Owner 
+7 
+interruption under the remote-disconnection procedures that MISO’s proposed operating 
+8 
+framework already provides for.17 If the response time required of an Interim NITS customer is 
+9 
+comparable to the response time of a MISO control room operator (e.g., tens of minutes), then 
+10 
+the remote disconnection procedure is always an available operational remedy to preserve 
+11 
+reliability in the face of a failed curtailment, and the severity of that failure is therefore 
+12 
+inherently limited. On the other hand, a control needed to arrest a post-contingency violation 
+13 
+within seconds cannot be replaced by a manual override. For this reason, a minor deviation from 
+14 
+a slower operating directive should not automatically be equated with the failure of a critical 
+15 
+automatic protection scheme. The Brattle Report recommends "Tailoring performance penalties 
+16 
+to the type of reliability failure—dispatch for resource adequacy vs. dispatch for transmission 
+17 
+security vs. RAS."18 It also cautions that operator-initiated disconnection taking several minutes 
+18 
+cannot be a substitute for the immediate response expected from a RAS.19 
+19 
+V.A.3. Recommendation 
+20 
+MISO’s approach to penalty termination of Interim NITS is disproportionate to the potential 
+21 
+impact of failed performance. Therefore, we recommend that the Commission require MISO to 
+22 
+refine its approach to suspension, remediation, retesting, and ultimate termination. A customer 
+23 
+that can restore and verify its capability should have a defined route to resume Interim NITS; a 
+24 
+ 
+16 NVIDIA Corporation, Q2 Fiscal Year 2027 Earnings Call (August 26, 2026), remarks of Jensen Huang, President 
+and Chief Executive Officer (“So each gigawatt of data center increased from, say, $30 billion about 5 years ago to 
+now 
+$60 
+billion 
+today.”), 
+transcript 
+published 
+by 
+The 
+Motley 
+Fool 
+(August 
+31, 
+2026), 
+https://www.fool.com/earnings/call-transcripts/2026/08/31/nvidia-nvda-q2-2027-earnings-call-transcript/.  
+17 MISO Transmittal at p. 39 (“The proposed operating framework provides for remote-disconnection procedures, 
+applicable unreserved-use consequences, and potential service termination when the customer does not comply with 
+a required restriction.”). 
+18 Brattle Report at p. 60. 
+19 Brattle Report at pp. 36, 60.
+--- PAGE 58 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 12 of 26 
+135884065 
+customer that has experienced repeated failures and cannot restore its curtailment capability       
+1 
+should be terminated. Therefore, the objective of this refinement is a dependable demonstration 
+2 
+of capability to comply with curtailment orders, with increased scrutiny and testing required after 
+3 
+each subsequent failure. Such a framework can reliably protect the transmission system without 
+4 
+unnecessarily discouraging investments in the flexibility on which the service depends. 
+5 
+Following multiple failures to comply with curtailment orders, MISO should retain the authority 
+6 
+to reduce or suspend Interim NITS immediately where necessary to protect reliability, especially 
+7 
+when the failure cannot be remedied in operations via remote disconnection. Reinstatement of 
+8 
+service should require a root-cause assessment, a corrective-action plan, and a successful 
+9 
+demonstration or retest of the relevant control. Subsequent failures should trigger heightened 
+10 
+review and, where appropriate, a longer suspension or stricter operating limit. Termination 
+11 
+should remain available for deliberate noncompliance, failure to implement required corrections, 
+12 
+or an inability to demonstrate reliable performance. This approach preserves strong 
+13 
+consequences while allowing a remediable defect to be corrected. 
+14 
+Comparable regional frameworks demonstrate that alternatives exist to MISO’s PJM-modeled 
+15 
+approach to enforcing curtailment obligations. SPP’s FERC-approved Conditional High Impact 
+16 
+Large Load Service (CHILLS) framework, for example, imposes only monetary consequences 
+17 
+tied to the magnitude and duration of unauthorized withdrawals and does not prescribe automatic 
+18 
+and permanent service termination after two failed responses.20 Rather, repeated noncompliance 
+19 
+increases the applicable billing duration from daily to weekly or monthly periods. SPP also 
+20 
+preserves immediate reliability protections via remote disconnection, as in MISO. Its CHILLS 
+21 
+Operating Agreement permits SPP or the host transmission owner to discontinue transmission 
+22 
+service during an emergency until the power-quality or interfering condition has been corrected, 
+23 
+while requiring reasonable notice and an opportunity to alleviate the condition to the extent 
+24 
+practicable.21  These provisions combine financial incentives with physical enforcement and an 
+25 
+ 
+20 Southwest Power Pool, Inc., 195 FERC ¶ 61,196 at p. 14 (2026) (SPP CHILLS Order) (“SPP proposes that if the 
+transmission customer fails to fully respond to load shedding or curtailment instructions, the transmission customer 
+will be assessed a penalty equal to 100% of the non-firm point-to-point transmission service charges under Schedules 
+8 and 11 for the duration of the period when excess service was used.”). See also id. at pp. 36–37 (finding the penalty 
+structure for use above reserved capacity just and reasonable “because it ensures that CHILLS Customers pay for 
+unreserved use of SPP’s transmission system based on the amount and duration of such unreserved use”). 
+21 SPP CHILLS Order at p. 14 (“repeated daily use of excess capacity within a seven-day period will mean that the 
+penalty will be calculated as though excess capacity was used for the entire week, and multiple instances of excess 
+capacity used during more than one seven-day period during a calendar month will mean that the penalty will be 
+calculated as though excess capacity was used for the entire month.”); Southwest Power Pool, Inc., Proposed Tariff,
+--- PAGE 59 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 13 of 26 
+135884065 
+opportunity to correct the underlying condition, instead of terminating service indefinitely as 
+1 
+proposed by MISO. 
+2 
+NYISO’s proposed Non-Firm Withdrawal Service framework likewise includes both financial 
+3 
+and operational enforcement mechanisms. For Co-Located and Limited Load Configurations, 
+4 
+NYISO proposes charges for deviations from dispatch instructions, subject to a tolerance of 5% 
+5 
+of the load’s maximum registered withdrawal limit, while preserving transmission owners’ 
+6 
+authority to remotely disconnect large loads for reliability.22 The New York transmission owners 
+7 
+separately propose performance enforcement, cost reimbursement, and possible review of 
+8 
+repeated noncompliance through a Load Modification Request. Their proposed interconnection 
+9 
+agreement generally provides written notice and a 30-day opportunity to cure contractual 
+10 
+breaches, subject to specified exceptions and additional cure provisions, and permits termination 
+11 
+for uncured defaults. No cure period applies to a breach creating an Emergency State. 23  
+12 
+V.B. Strengthen evaluation of ATT/GETs, including instant-response controllable load and 
+13 
+batteries 
+14 
+V.B.1. Background 
+15 
+MISO's proposal for the LLPR process contains requirements for evaluating alternatives to 
+16 
+transmission upgrades required to provide firm service. The LLPR application must include the 
+17 
+Transmission Owner's studies informing its submitted solutions, including ATT and Grid-
+18 
+ 
+Attachment BA, Addendum 2 (CHILLS Operating Agreement), § 3.7, Docket No. ER26-1323-000 (Feb. 10, 2026) 
+(“The Transmission Provider or Host Transmission Owner, if applicable, may discontinue transmission service to 
+such CHILLS Customer until the power quality or interfering condition has been corrected. … The Transmission 
+Provider or Host Transmission Owner, if applicable, will provide reasonable notice and an opportunity to alleviate the 
+condition by the CHILLS Customer to the extent practicable.”). See also Southwest Power Pool, Inc., Tariff, 
+Attachment AE, § 2.22, item 3, as shown in the clean tariff filed in Docket No. ER27-578-000 (Nov. 19, 2026), first 
+accepted in Docket No. ER26-247 (High Impact Large Loads must “[h]ave remote capability to disconnect the load 
+from the Transmission System made available to the transmission operator”). 
+22 New York Indep. Sys. Operator, Inc., Filing Letter, at p.106, Docket No. ER27-517-000 (Nov. 16, 2026) (NYISO 
+Filing Letter) (“The CLLC deviation charge that is applied when the CLLC is net withdrawing will have a tolerance 
+threshold of 5% of the Large Load’s maximum registered withdrawal limit”); id at p. 98 (“the NYISO’s proposal will 
+expressly preserve Connecting Transmission Owners’ (‘CTOs’) authority to remotely disconnect Large Loads when 
+necessary to maintain reliability of the transmission system”). 
+23 New York Transmission Owners, Section 205 Filing in Response to the Large Load Show Cause Order, Docket No. 
+ER27-529-000 (Nov. 16, 2026), Transmittal, pp. 28–29; proposed Attachment LL §§ 44.14.3.5.6–44.14.3.5.7; 
+Attachment H, pro forma Large Load Interconnection Agreement, Articles 16.3 and 16.5, accession no. 20261116-
+5335, https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5335. Article 16.3 generally provides 
+30 calendar days to cure a breach, allows additional time for certain non-monetary breaches, and excludes specified 
+breaches, including those creating an Emergency State, from any cure period. Article 16.5 permits termination for an 
+uncured default.
+--- PAGE 60 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 14 of 26 
+135884065 
+Enhancing Technologies (GETs) options considered and the outcome of that determination. 
+1 
+During the System Impact Study, MISO proposes collaborating with the Transmission Owner on 
+2 
+possible solutions (including ATT/GETs) and on selection of the preferred solution. In the 
+3 
+separate GRITS filing, MISO Witness Xie describes the LLPR role in determining control 
+4 
+technologies and protection schemes: “The LLPR will require Transmission Owners to 
+5 
+determine on a case-by-case basis what, if any, control technologies and/or protection schemes 
+6 
+are necessary to ensure Curtailment is achieved. MISO is not the Transmission Operator and will 
+7 
+neither require nor prohibit control technologies and/or protection systems.”24  
+8 
+V.B.2. Assessment 
+9 
+We support the inclusion of provisions on the study of ATT and GET options. However, MISO 
+10 
+has not sufficiently established how credible ATT/GET alternatives will receive a documented, 
+11 
+comparable evaluation in the LLPR and FSSU processes. The proposed tariff leaves too much 
+12 
+uncertain about the level of analysis that will be completed by MISO and the transmission 
+13 
+owners concerning ATT/GETs. Most importantly, the existing consideration and collaboration 
+14 
+provisions do not specify the findings needed to explain rejection of an alternative or its effect on 
+15 
+required upgrades or supportable NITS and Interim NITS quantities. Without those findings, the 
+16 
+proposal can impose avoidable upgrade costs or curtailment without demonstrating why the 
+17 
+restriction is needed to preserve reliability.25 It is unclear based on these provisions whether they 
+18 
+will produce a transparent and consistent decision when a feasible customer-proposed alternative 
+19 
+could replace a transmission upgrade and support earlier access to NITS or Interim NITS. Stating 
+20 
+only that a technology was considered does not reveal the modeled performance, constraints, 
+21 
+costs, implementation time, or reason it was rejected. Likewise, a requirement applicable to an 
+22 
+initial LLPR report does not by itself explain how the same alternative will be evaluated for an 
+23 
+FSSU operating period before the full upgrade plan is complete. 
+24 
+V.B.3. Recommendation 
+25 
+The Commission should order MISO to establish a documented study and approval path for 
+26 
+ATT/GET alternatives to be approved in place of a transmission upgrade when the engineering 
+27 
+ 
+24 Zhaoxia Xie, Prepared Direct Testimony, MISO GRITS Filing, Docket No. ER27-527-000, Tab C (Nov. 16, 2026), 
+p. 6, lines 3–6.  
+25 Proposed Tariff, Attachment FF, § I.D.1.c.iii.b.2.d and § I.D.1.c.iii.e; Attachment FF-10, § 7; Brattle Report at pp. 
+34–40, 50–54.
+--- PAGE 61 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 15 of 26 
+135884065 
+evaluation demonstrates that the alternative approach will maintain reliability, avoid unnecessary 
+1 
+transmission investment, and enable customers to use the service while meeting its operating 
+2 
+requirements. The list of potential ATT/GETs should also include instant-response controllable 
+3 
+load and batteries, as discussed below.  
+4 
+Transparency in LLPR reporting on ATT/GET alternatives will maximize the workability of 
+5 
+ATT/GETs and the commensurate benefits of their utilization. Accordingly, the LLPR reports 
+6 
+should be required to identify limiting facilities and conditions and evaluate technically credible 
+7 
+alternatives proposed by the customer, Transmission Owner, or MISO. The evaluation should 
+8 
+address the service quantity each alternative enables, its required in-service date, expected 
+9 
+implementation schedule, capital and operating costs, and the operating restrictions that remain. 
+10 
+For instant-response controllable load or a battery-backed alternative, including any associated 
+11 
+RAS, it should also state the trigger, response speed, duration, availability, testing, and failure-
+12 
+mode assumptions on which the result depends. 
+13 
+This recommendation is consistent with the proposed reporting structure. Proposed Attachment 
+14 
+FF-10 already requires the FSSU report to identify supportable firm service, eligible Interim 
+15 
+NITS, expected dates, and relevant upgrades and assumptions.26 Those report requirements 
+16 
+should also expressly include the alternatives evaluated and a technical explanation when an 
+17 
+alternative is rejected. A customer should be able to determine whether a rejected alternative was 
+18 
+ineffective, insufficiently developed, too slow, unable to meet the need date, or less appropriate 
+19 
+than the selected solution. A conclusory rejection does not provide that information.27 
+20 
+MISO should retain engineering discretion, exercised against stated criteria and consistent with 
+21 
+Good Utility Practice, and no customer should be able to compel acceptance of an alternative or 
+22 
+protection scheme merely because it offers lower capital cost or faster access to NITS. This 
+23 
+engineering discretion is compatible with transparency. A written assessment allows the 
+24 
+customer to improve a proposal and permits review of whether comparable alternatives received 
+25 
+ 
+26 Proposed Tariff, Attachment FF-10, § 7.0 (the FSSU system impact study report must identify the amount of 
+incremental firm service that available transmission capacity can support and its expected Service Commencement 
+Date, the amount of non-firm Interim NITS for which the customer is eligible and its expected Service Commencement 
+Date, and the transmission upgrades and other relevant assumptions required to support firm service for the 
+incremental load addition). 
+27 Proposed Tariff, Attachment FF-10, § 7, requiring a report on supportable incremental firm service, eligible Interim 
+NITS, expected commencement, and relevant transmission upgrades and assumptions. See also Brattle Report at pp. 
+37–40.
+--- PAGE 62 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 16 of 26 
+135884065 
+comparable treatment. It also distinguishes alternatives that require further testing from those 
+1 
+that cannot reliably address the limiting condition. 
+2 
+The Commission's generator-interconnection reforms provide a useful procedural analogy. Order 
+3 
+No. 2023 requires evaluation of specified ATTs and an explanation of feasibility and cost or 
+4 
+timing advantages, while retaining discretion over selection consistent with reliability 
+5 
+requirements. We recommend adopting the same systematic evaluation and documentation for 
+6 
+the alternatives relevant to the LLPR and FSSU processes.28 
+7 
+The list of ATT/GETs to be assessed should also include controllable load and energy storage. In 
+8 
+the context of large loads, both technologies have meaningful ability to reduce network 
+9 
+upgrades, especially in light of their instantaneous response capability, which allows action to be 
+10 
+taken immediately following a problematic contingency, rather than before it.  
+11 
+Instant-response controllable load entails the automatic reduction of withdrawals within seconds 
+12 
+or less at a large load’s transmission connection point following the realization of identified 
+13 
+contingency events. A utility-operated relay system detects the contingency and immediately 
+14 
+signals the need for the controllable load response. By coupling greater pre-contingency service 
+15 
+with a defined, enforceable post-contingency reduction, this capability can increase secure use of 
+16 
+existing transmission and avoid or defer upgrades.29 Its controls may constitute a RAS, but that 
+17 
+classification should not substitute for evaluating the load’s specific response capability. This 
+18 
+capability is directly observable at a well-determined point on the bulk grid for a single 
+19 
+transmission customer. This makes it unique relative to conventional load-shed RAS, which 
+20 
+covers many retail customers (and potentially many transmission customers), and for which 
+21 
+loads are distributed throughout many feeders which may connect to multiple transmission 
+22 
+points. MISO’s tariff should add an LLPR requirement to evaluate instant-response controllable 
+23 
+large load capability as an ATT alternative to network upgrades, instead of leaving the decision 
+24 
+with the transmission owners on whether to include and implement it. 
+25 
+ 
+28 Improvements to Generator Interconnection Procedures and Agreements, Order No. 2023, 184 FERC ¶ 61,054, PP 
+1578, 1582–1583 (2023), pro forma LGIP § 7.3; see also PJM Interconnection, L.L.C., 195 FERC ¶ 61,031, P 183 
+(2026). The analogy concerns evaluation and reporting; it does not establish a direct requirement for every MISO 
+large-load study. 
+29 For further explanation, see Andrew Levitt and Johannes P. Pfeifenberger, “Remedial Action Schemes (RAS) to 
+Quickly and Affordably Connect New Generation and Large Loads” (June 22, 2026).
+--- PAGE 63 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 17 of 26 
+135884065 
+To enable beneficial use of instant-response controllable load as an ATT, MISO should 
+1 
+recognize it as an acceptable alternative where studies demonstrate reliable performance and 
+2 
+develop planning guidelines for its controls, including any necessary RAS. CAISO’s approach to 
+3 
+RAS provides a useful model for the protection-scheme aspects of this application. CAISO’s 
+4 
+Planning Standards state that “RAS can normally be implemented much more quickly and at a 
+5 
+much lower cost than constructing new infrastructure.” They also describe RAS as a commonly 
+6 
+considered alternative to new infrastructure that can increase utilization of existing transmission 
+7 
+facilities and set standards and guidelines for acceptable RAS. These include keeping RAS 
+8 
+simple and manageable and allowing design standards to be relaxed for a scheme serving as a 
+9 
+temporary bridge to long-term reinforcements.30 The large load operating agreement should 
+10 
+specify what service is available when the RAS is unavailable and the conditions for restoration. 
+11 
+Where the RAS supports only an interim operating configuration, its retirement or modification 
+12 
+should be coordinated with the network upgrades that make it unnecessary. 
+13 
+Like controllable load, instant-response batteries can function as ATTs when their post-
+14 
+contingency injections relieve a transmission constraint and permit greater use of existing 
+15 
+facilities. Batteries can rapidly increase injections, reducing the site's net transmission 
+16 
+withdrawal in seconds (or less) while allowing the customer's load to continue. The transmission 
+17 
+benefit comes from changing post-contingency power flows quickly enough to keep the system 
+18 
+within applicable limits, in some cases allowing actual power to flow up to a line’s physical 
+19 
+rating. Studies should credit that capability where its demonstrated response speed, magnitude, 
+20 
+duration, and availability support greater secure transfers or avoid an otherwise necessary 
+21 
+upgrade. Such post-contingency response is triggered far less often than a pre-contingency 
+22 
+battery dispatch to achieve the same net withdrawal reduction, and so the duration limitations of 
+23 
+ 
+30 California ISO, California ISO Planning Standards (effective October 28, 2026), § III, p. 14, 
+https://www.caiso.com/documents/iso-planning-standards-effective-oct28-2026.pdf (CAISO Planning Standards) 
+(stating the speed and cost advantages quoted above, that RAS can increase utilization of existing transmission 
+facilities, and that RAS is a commonly considered alternative to building new infrastructure). On acceptability, see 
+id., ISO S-RAS2, p. 14 (“RAS should not be proposed to mitigate reliability concerns under normal (Category P0, 
+conditions).”); ISO S-RAS3, p. 15 (a RAS for new generation interconnection should not include involuntary 
+interruption of firm customer load, but voluntary load interruption paid for by the generator is acceptable); ISO G-
+RAS2, pp. 15–17 (RAS must be simple and manageable, including no more than six triggering contingencies, no more 
+than four monitored elements, no overlapping schemes, and no real-time operator action to arm or disarm); and ISO 
+G-RAS4, p. 17 (requirements may be relaxed as a temporary bridge to long-term system reinforcements). The CAISO 
+Planning Standards also identify disadvantages of RAS, including increased exposure to not meeting performance 
+criteria if a scheme fails or inadvertently operates, more difficult outage scheduling, and difficulty assessing 
+interdependencies among numerous schemes. Id., p. 14.
+--- PAGE 64 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 18 of 26 
+135884065 
+the battery are less constraining. Indeed, the battery can serve as a temporary buffer within its 
+1 
+available duration to allow alternative, slower-acting response plans to be executed, such as 
+2 
+slower-acting curtailment of the large load or startup of an offline generator by the system 
+3 
+operator. 
+4 
+Australia features several operating examples of instant-response batteries to address 
+5 
+transmission security. The largest is the Waratah Super Battery in New South Wales, an 
+6 
+850 MW/1,680 MWh facility that reserves 700 MW for an instant-response System Integrity 
+7 
+Protection Scheme.31 The scheme directs the battery to discharge within seconds of a 
+8 
+contingency. The Australian Energy Regulator explains that with this scheme transmission lines 
+9 
+can be operated at a higher flow limit than would normally be the case, allowing existing 
+10 
+generation to deliver more energy to load centers.32 Another example is the Hornsdale Power 
+11 
+Reserve in South Australia. It was designed to reach 100 MW within approximately 250 
+12 
+milliseconds of a control signal under its original scheme, a response that would contribute to 
+13 
+raising the import limit on the Heywood interconnector from 600 MW to 650 MW and avert 
+14 
+approximately 200 MW of load shedding.33 Other examples include the Dalrymple BESS (30 
+15 
+MW, 100% output within 250 milliseconds) and the Victorian Big Battery (300 MW/450 MWh, 
+16 
+ 
+31 Akaysha Energy, “Akaysha Energy welcomes AER approval of modified SIPS agreement as Waratah Super Battery 
+reaches full operations” (October 9, 2026), https://akayshaenergy.com/news/waratah-super-battery-full-operations 
+(Akaysha Waratah Release) (850 MW/1,680 MWh battery fully operational and delivering a 700 MW SIPS service). 
+32 Australian Energy Regulator, Revenue Determination (Contestable): Transgrid – Waratah Super Battery – System 
+Integrity 
+Protection 
+Scheme 
+Service 
+Component 
+(December 
+2022), 
+§ 
+2.2, 
+p. 
+10, 
+https://www.aer.gov.au/system/files/Waratah%20Super%20Battery%20Determination%20%E2%80%93%20SIPS%
+20Service%20component%20%E2%80%93%20December%202022.pdf (the service will allow specific lines into the 
+Sydney, Newcastle, Wollongong region to operate “at a higher thermal rating than would normally be the case,” so 
+that existing generation can transmit more energy; on a contingency the control system directs the battery to discharge 
+and signals paired generators to reduce output); Transgrid, “Transgrid specialists deliver Australian-first control 
+system to support Waratah Super Battery Project” (August 5, 2025), https://www.transgrid.com.au/media-
+publications/news-articles/transgrid-specialists-deliver-australian-first-control-system-to-support-waratah-super-
+battery-project/ (the control system monitors 36 transmission lines, “detecting overloading and responding in 
+seconds”). We have not located a published contractual response deadline or a published account of the scheme 
+operating during a contingency event. 
+33 Aurecon, Hornsdale Power Reserve: Year 1 Technical and Market Impact Case Study (2018), p. 14 (under the 
+original System Integrity Protection Scheme, the battery discharges to 100 MW output within approximately 250 ms 
+of ElectraNet sending the signal; testing showed output within 2% of 100 MW approximately 134 ms after signal 
+receipt; the response could prevent the scheme’s second stage and therefore approximately 200 MW of load shedding, 
+depending on interconnector flow and the size of the contingency); Neoen, “Neoen’s Hornsdale Power Reserve to 
+deliver new and additional cost savings for South Australians from December 2018” (December 20, 2018), 
+https://prwire.com.au/pr/81244/neoen-s-hornsdale-power-reserve-to-deliver-new-and-additional-cost-savings-for-
+south-australians-from-december-2018 (stating that a successful scheme test would contribute to enabling AEMO to 
+raise the Heywood import limit from 600 MW to 650 MW). The facility has since been expanded to 150 MW and the 
+original scheme replaced by a Wide Area Protection Scheme requiring a bidirectional response. Neoen, Hornsdale 
+Power Reserve Expansion: Final Project Report (August 7, 2024), p. 3 and § 4.3.2, p. 16.
+--- PAGE 65 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 19 of 26 
+135884065 
+with up to 250 MW reserved in summer to raise import capability from New South Wales).34 
+1 
+These demonstrate that automatic battery-supported corrective action is an established operating 
+2 
+application that can be studied in MISO as an alternative to a transmission upgrade.35 
+3 
+V.C. Make firm and interim service deferrals reviewable 
+4 
+V.C.1. Background 
+5 
+The first paragraph of proposed Tariff Section 31.7 authorizes MISO to defer service during the 
+6 
+step-up period, including firm NITS, until needed transmission facilities are completed in cases 
+7 
+where providing service without the upgrades would impair MISO’s ability to provide existing 
+8 
+firm service. Its second paragraph permits a customer to request Interim NITS, including for the 
+9 
+deferred portion, but gives MISO authority to defer that service as well “if, in its sole 
+10 
+determination, providing that service would impair or degrade the reliability of any existing Firm 
+11 
+Transmission Service irrespective of compliance with the Curtailment or Interruption 
+12 
+obligations" that are applicable.36 
+13 
+V.C.2. Assessment 
+14 
+The proposed deferral authority for firm and interim service under Section 31.7 lacks a 
+15 
+requirement to provide documentation of the conditions necessitating the delay and the path to 
+16 
+resolving them. Stating only that reliability would be impaired without identifying the 
+17 
+ 
+34 Dalrymple: ElectraNet, ESCRI-SA Battery Energy Storage Project Operational Report #1 (July 2019), p. 7 (30 MW, 
+8 MWh) and § 5.3, p. 37 (testing demonstrated 100% output within 250 ms of a signal from the South East substation, 
+in line with the scheme’s 250 ms design response time). Victorian Big Battery: Australian Energy Market Operator, 
+“Victorian 
+battery 
+ready 
+to 
+deliver 
+energy 
+reserves 
+this 
+summer” 
+(December 
+8, 
+2021), 
+https://www.aemo.com.au/newsroom/media-release/victorian-battery-delivering-energy-reserves-in-summer 
+(AEMO VBB Release) (up to 250 MW of reserve from the 300 MW/450 MWh battery, in a control scheme that 
+increases the capability of the Victoria to New South Wales Interconnector, for outages between November and 
+March); Illuma Energy, “How the Victorian Big Battery helped keep the lights on during the January 2026 bushfires” 
+(August 
+14, 
+2026), 
+https://illuma.com.au/how-the-victorian-big-battery-helped-keep-the-lights-on-during-the-
+january-2026-bushfires/ (operator’s account of five contingency events on January 9, 2026, reporting response in 
+under one second, 250 MW reached within one minute, and all contractual performance criteria met).  
+35 The Australian Energy Market Operator (AEMO) classifies System Integrity Protection Schemes (SIPS), including 
+schemes that instantaneously increase battery output to enable greater transmission utilization, as a type of RAS. See 
+AEMO, Remedial Action Scheme Guidelines (Sept. 27, 2022), § 2.1.3, p. 9. AEMO procured the Victorian Big 
+Battery’s rapid-response service as part of a SIPS and identifies Hornsdale’s participation in a SIPS developed by 
+ElectraNet and reviewed by AEMO. See AEMO, “AEMO Completes System Integrity Protection Scheme 
+Procurement Process” (Nov. 5, 2020); AEMO, Initial Operation of the Hornsdale Power Reserve Battery Energy 
+Storage System (2018), § 1.1.3, p. 4. 
+36 Proposed Tariff, Module B, §§ 31.7 and 29.3. Section 31.7 permits deferral if MISO determines service would 
+impair or degrade existing Firm Transmission Service, irrespective of compliance with Exhibit F curtailment or 
+interruption obligations.
+--- PAGE 66 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 20 of 26 
+135884065 
+assumptions and system constraints supporting that conclusion does not allow the customer to 
+1 
+assess or remedy the problem, leaving them with an idle large load facility and no practicable 
+2 
+next step. The customer would benefit from the opportunity to consider an investment in 
+3 
+additional controls, local supply, storage, or an alternative operating limit in order to avoid the 
+4 
+delay. Doing so would require an understanding of the conditions that prevent reliable service 
+5 
+and how they could be addressed through alternatives to a deferral.  
+6 
+The filing does not demonstrate why it is just and reasonable to omit documentation when 
+7 
+deferring firm or interim service under Section 31.7 for reliability.37 The resulting uncertainty 
+8 
+can prevent efficient corrective investment and leave a customer without a practicable path to 
+9 
+obtaining service.38 
+10 
+V.C.3. Recommendation 
+11 
+To enable customers to identify and implement mitigation that permits reliable firm or interim 
+12 
+service under Section 31.7, MISO should identify and document the circumstances requiring 
+13 
+deferral of service and the conditions under which such deferral could be avoided. This includes 
+14 
+a written technical determination identifying the relevant transmission issue, the modeled 
+15 
+condition or contingency, the requested service quantity, and the operating assumptions. It 
+16 
+should explain why the proposed or studied mitigations do not sufficiently address the issue, 
+17 
+including, for Interim NITS, why the customer’s curtailment obligations and controls are 
+18 
+insufficient. If MISO defers service because the customer has not demonstrated that its proposed 
+19 
+controls can reliably meet the required withdrawal limits, MISO should identify the testing or 
+20 
+model validation needed to demonstrate compliance.  
+21 
+The determination should also address whether a smaller firm or interim quantity, different ramp 
+22 
+schedule, temporary operating configuration, ATT/GET (including instant-response controllable 
+23 
+load or batteries that would constitute a RAS), or other feasible mitigation could enable service 
+24 
+ 
+37 MISO Transmittal at p. 50 (describing proposed Section 31.7 as providing “that the Large Load Transmission 
+Customer may request Interim NITS for the portion of any deferred service, which the Transmission Provider may 
+defer if it determines that providing service would impair existing Firm Transmission Service” without discussion of 
+the justification); Proposed Tariff, Module B, § 31.7 (“The Transmission Provider may defer providing such Interim 
+NITS if, in its sole determination, providing that service would impair or degrade the reliability of any existing Firm 
+Transmission Service irrespective of compliance with the Curtailment or Interruption obligations applicable under 
+Exhibit F of Attachment G.”). The discussions of why Interim NITS is just and reasonable at Transmittal, pp. 38–40, 
+and Xie Testimony, pp. 21–27, do not address this deferral authority. 
+38 Proposed Tariff, Module B, § 31.7; Attachment FF-10, §§ 7, 10. The assessment identifies the absence of an express 
+service-specific explanation and reconsideration requirement, rather than an absence of all general dispute rights.
+--- PAGE 67 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 21 of 26 
+135884065 
+sooner. This need not require an open-ended redesign exercise for every incomplete application. 
+1 
+The customer could provide sufficiently developed proposals, with MISO identifying the 
+2 
+information needed to assess them. The resulting process would make the level of effort 
+3 
+proportional to the reliability issue while avoiding an unexplained all-or-nothing outcome. 
+4 
+Our recommendation builds on the reporting and model-review provisions already proposed for 
+5 
+LLPR and FSSU. In that process, MISO requires a study report, provides an opportunity to 
+6 
+review models and study results, and identifies service quantities and assumptions in the FSSU 
+7 
+report.39 A deferral of firm or interim service under Section 31.7 should be clearly explained, 
+8 
+similar to the requirement in the LLPR and FSSU reports.  In addition, MISO should include in 
+9 
+its proposed tariff an expedited review path for any deferral determination and a process for 
+10 
+reassessment when the customer supplies new evidence or when system conditions materially 
+11 
+change.40 
+12 
+Therefore, we recommend that the Commission direct MISO to modify Section 31.7 and the 
+13 
+associated study procedures to provide this written determination documenting the deferral 
+14 
+decision, its technical basis, mitigation alternatives, and criteria for reconsideration. However, 
+15 
+this is not a guarantee the requested service will become available. A customer can evaluate the 
+16 
+cost of an additional battery, control, or upgrade when it understands the service that investment 
+17 
+would enable. This option does not exist when the reason for a deferral remains unspecified.  
+18 
+V.D. Establish a joint withdrawal limit for a large load and paired storage 
+19 
+V.D.1. Background 
+20 
+Storage is expressly contemplated in the LLPR application requirements. The proposed 
+21 
+Attachment FF requires information about facility composition and major equipment, including 
+22 
+"uninterruptible power supply (UPS)/battery energy storage system (BESS), backup/on-site 
+23 
+ 
+39 Proposed Tariff, Attachment FF, § I.D.1.c.iii.d (“The Transmission Provider shall circulate draft models once 
+prepared to the applicable Transmission Owners and Large Load Transmission Customers that have executed the 
+required nondisclosure agreements, and comments on the models received within five (5) Business Days will be 
+considered.”) and § I.D.1.c.iii.e (“The Large Load Transmission Customer and Transmission Owner(s) shall have five 
+(5) Business Days to review and provide comments on the draft LLPR Study Report.”); Attachment FF-10, § 7.0 (the 
+FSSU system impact study report “shall include” the “amount of incremental firm service that can be supported by 
+the available transmission capacity,” the “amount of any non-firm Interim NITS for which the Large Load 
+Transmission Customer is eligible,” and a “[d]escription of any transmission upgrades and other relevant assumptions 
+required to support firm service for the incremental Load addition”). 
+40 Proposed Tariff, Attachment FF, § I.D.1.c.iii.d–f; Attachment FF-10, §§ 7, 10. Section 10 permits requests for base 
+cases and workpapers, subject to Critical Energy Infrastructure Information requirements.
+--- PAGE 68 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 22 of 26 
+135884065 
+generation," as well as operating and dynamic characteristics. The proposed Attachment FF also 
+1 
+states that storage not proposed as a Storage as Transmission-Only Asset may be considered as 
+2 
+an alternative to transmission assets when participating as a generation or demand-side resource. 
+3 
+Finally, the proposed Large Load definition excludes load used exclusively to charge an Electric 
+4 
+Storage Resource (ESR).41 These provisions establish a basis for planning consideration of the 
+5 
+actual capabilities of storage.42  
+6 
+V.D.2. Assessment 
+7 
+The lack of an explicit joint withdrawal limit for paired storage and large loads creates a practical 
+8 
+study issue. A battery may have the technical ability to charge at its nameplate power while the 
+9 
+data center is at full demand, even though the customer proposes controls that prohibit that 
+10 
+simultaneous grid withdrawal. Studying the unconstrained and inflexible sum of those two 
+11 
+capabilities would thus overstate the maximum withdrawal level sought under that arrangement. 
+12 
+This could lead to studied overloads and identification of unnecessary transmission upgrades. 
+13 
+MISO implicitly proposes studying the unrestricted combination of load and charging for paired 
+14 
+storage because the filing does not specify how an optional joint withdrawal limit will be studied 
+15 
+and applied to process demand and battery charging. This will likely result in unnecessary 
+16 
+upgrades being identified in the process to study either the load withdrawals, the storage 
+17 
+charging, or both. This approach can impose unnecessary transmission costs and delay service 
+18 
+for customers that can reliably operate within an enforceable joint withdrawal limit, reducing the 
+19 
+opportunity to use their flexibility. The omission of an optional joint withdrawal limit creates a 
+20 
+risk of unnecessary upgrades and restrictions based on withdrawals the customer does not wish 
+21 
+to take, while leaving essential compliance requirements unclear.43  
+22 
+V.D.3. Recommendation 
+23 
+We recommend allowing the customer to nominate a joint withdrawal limit for its process load 
+24 
+and paired storage at an identified electrical boundary. In a simple configuration, physical net 
+25 
+withdrawal equals process consumption plus battery charging, less battery discharge and other 
+26 
+ 
+41 Proposed Tariff, Module A, § 1.L, Large Load definition; Module B, §§ 28.1.B and 31.7; Attachment G, Exhibit F. 
+The exclusive-ESR-charging exclusion does not itself define the mixed-use arrangement discussed here. 
+42 Proposed Tariff, Attachment FF, § I.D.1.c.iii.b.1.c and § II.G.3, “Storage as Non-Transmission Alternatives.”  
+43 Proposed Tariff, Attachment FF, § I.D.1.c.iii.b.1.c; Attachment G, Exhibit F; Brattle Report at p. 40 (joint 
+withdrawal limits in interconnection studies).
+--- PAGE 69 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 23 of 26 
+135884065 
+on-site generation, with appropriate treatment of losses and meter locations. The operating 
+1 
+agreement would cap that aggregate withdrawal. Internal allocation between charging and 
+2 
+process consumption could change within the cap, subject to the resource's registration, 
+3 
+interconnection rights, and all other applicable operating requirements. The Brattle Report 
+4 
+recommends that "any joint withdrawal limits nominated between a large load and supporting 
+5 
+generation using energy storage technology should be reflected in interconnection studies."44 
+6 
+This option should be available for customers seeking firm NITS, Interim NITS, or a 
+7 
+combination of the two, with the joint limit reflected consistently in LLPR and FSSU. 
+8 
+For example, consider a hypothetical 300 MW data center paired with a battery capable of 
+9 
+charging at 100 MW. If the customer requests and can enforce a 300 MW joint withdrawal limit, 
+10 
+the grid-facing maximum is 300 MW, not 400 MW. The LLPR can study 300 MW of load (with 
+11 
+no storage charging), and MISO’s existing storage charging study (which is generally not a 
+12 
+transmission service study) can study 100 MW of charging (with load reduced to 200 MW). 
+13 
+However, no study process or model would represent an aggregate 400 MW of withdrawals, 
+14 
+since the pairing has committed to a joint operational limit of no more than 300 MW of 
+15 
+withdrawals.  
+16 
+At 250 MW of process demand in actual operations, the site could charge at up to 50 MW from 
+17 
+the grid under that limit, absent other restrictions. At 300 MW of process demand, it could not 
+18 
+add grid charging unless another co-located generator offset the charging demand. 
+19 
+Now, suppose MISO directs the same site to curtail net withdrawals from 300 MW to 200 MW. 
+20 
+If the initial configuration is 250 MW of process demand and 50 MW of battery charging, 
+21 
+stopping charging provides 50 MW of the reduction. A further 50 MW could come from battery 
+22 
+discharge, other available on-site generation, process-load reduction, or a combination. The grid 
+23 
+would see the required reduction to 200 MW in either case if the arrangement performs as 
+24 
+studied. 
+25 
+The joint limit need not confer a new firm entitlement. If the 300 MW ceiling consists of 200 
+26 
+MW of firm NITS and 100 MW of Interim NITS, the interim portion remains subject to its 
+27 
+applicable restrictions.  
+28 
+ 
+44 Brattle Report at p. 40 (quoted joint-withdrawal recommendation), pp. 37–39 (coordinated modeling), and pp. 50–
+54 (battery-supported response). See also Affidavit of Levitt & Mohan (Mar. 25, 2026), pp. 12–14, addressing joint 
+limits for co-located storage and load.
+--- PAGE 70 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 24 of 26 
+135884065 
+Finally, MISO should specify how the accepted joint withdrawal limit is carried from the 
+1 
+Transmission Owner's preliminary study into LLPR, FSSU, and the operating agreement. An 
+2 
+FSSU report should identify whether and how a storage or a ZG arrangement affected the 
+3 
+approved NITS and Interim NITS quantities, including the charging and outage assumptions. A 
+4 
+transparent process would allow useful flexibility without treating every equipment change as 
+5 
+either immaterial or a wholly new project. 
+6 
+V.E. Base Interim NITS curtailment on effectiveness 
+7 
+V.E.1. Background 
+8 
+Proposed Section 33.5.A prioritizes curtailment among Interim NITS transactions that 
+9 
+“effectively relieve the constraint” beginning with the load having “the most recent Service 
+10 
+Commencement Date,” subject to practicability and Good Utility Practice.45 
+11 
+V.E.2. Assessment 
+12 
+When several Interim NITS customers come online at different grid locations and can relieve the 
+13 
+same constraint, MISO should not select which load to curtail based on its in-service date, as an 
+14 
+earlier entrant may provide greater relief per MW curtailed, as reflected in the relevant shift 
+15 
+factors between the loads and the relevant constraint. Curtailing the latest entrant first can thus 
+16 
+require more total load reduction than necessary to achieve the same reliability result, reducing 
+17 
+the efficiency of the proposed approach for Interim NITS. 
+18 
+V.E.3. Recommendation 
+19 
+MISO should revise Section 33.5.A to account for relative constraint-relief effectiveness and 
+20 
+response capability when selecting curtailments within the Interim NITS priority class, consistent 
+21 
+with reliability requirements and Good Utility Practice. Service commencement date could serve 
+22 
+as a tie-breaker among otherwise equally effective and reliable responses. 
+23 
+ 
+45 Proposed Tariff, Module B, § 33.5.A.
+--- PAGE 71 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 25 of 26 
+135884065 
+VI. CONCLUSION 
+1 
+The LLPR and FSSU study framework, together with Interim NITS, can support reliable large 
+2 
+load interconnection by identifying required mitigations and the firm and interim service 
+3 
+available before all upgrades are complete. This combination of studies, enforceable withdrawal 
+4 
+limits, and continued participation in resource adequacy can support earlier service while 
+5 
+protecting existing customers.  
+6 
+MISO's proposed LLPR and FSSU study framework and Interim NITS provide a sound 
+7 
+foundation, but MISO’s proposal has substantial shortcomings that raise questions about whether 
+8 
+the proposed tariff is just and reasonable in the five respects identified above. The Commission 
+9 
+should require revisions addressing those deficiencies. The proposed study framework and 
+10 
+Interim NITS will be more effective if their rules allow customers to develop, demonstrate, and 
+11 
+maintain the capabilities on which that access depends. 
+12 
+We recommend five targeted enhancements necessary to improve the reliability, efficiency, and 
+13 
+commercial feasibility of the new services: (1) replace permanent loss of Interim NITS after 
+14 
+failed performance with a graduated performance and remediation framework; (2) require a 
+15 
+documented, comparable evaluation of credible ATT/GET alternatives, including instant-
+16 
+response controllable load and batteries with any necessary RAS controls, in LLPR and FSSU; 
+17 
+(3) connect firm and interim service deferrals under Section 31.7 to written technical findings, 
+18 
+mitigation opportunities, and a review and restoration path; (4) permit an enforceable joint 
+19 
+withdrawal limit for qualifying load-plus-storage arrangements, with consistent study and 
+20 
+operating rules; and (5) account for relative constraint-relief effectiveness and response 
+21 
+capability when selecting curtailments within the Interim NITS priority class. 
+22 
+These recommendations preserve MISO's responsibility to maintain reliability and the customer's 
+23 
+responsibility to meet its approved limits. They improve reliability, efficiency, and practical 
+24 
+workability by allowing customers capable of providing the required flexibility to elect and use 
+25 
+Interim NITS. Participation by those customers is necessary to realize the service’s intended 
+26 
+benefits: earlier access to power, better use of existing infrastructure, and economically efficient 
+27 
+investment in the transmission facilities and customer capabilities needed for reliable service. 
+28 
+The study improvements also support firm NITS by recognizing credible alternatives and 
+29 
+enforceable joint withdrawal limits, so that the LLPR and FSSU processes identify the upgrades 
+30 
+and service quantities consistent with customers’ demonstrated capabilities.
+31
+--- PAGE 72 ---
+Affidavit of John Michael Hagerty and Andrew Levitt 
+ 
+ 
+Docket Nos. ER27-526-000 and EL26-70-000 
+Page 26 of 26 
+135884065 
+DECLARATIONS 
+I, John Michael Hagerty, declare under penalty of perjury that I have co-authored the foregoing 
+affidavit and that its statements are true and correct to the best of my knowledge, information, 
+and belief. 
+       /s/ John Michael Hagerty                     . 
+John Michael Hagerty 
+Executed on:         December 16, 2026           . 
+I, Andrew Levitt, declare under penalty of perjury that I have co-authored the foregoing affidavit 
+and that its statements are true and correct to the best of my knowledge, information, and belief. 
+       /s/ Andrew Levitt                     . 
+Andrew Levitt 
+Executed on:          December 16, 2026           .

@@ -1,0 +1,812 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+New York Independent System Operator, Inc. 
+ 
+ 
+) 
+) 
+) 
+ 
+Docket Nos. ER27-517-000 
+ER27-529-000 
+ 
+ 
+ 
+MOTION TO INTERVENE AND LIMITED PROTEST 
+OF VOLTUS, INC. 
+Pursuant to Rules 211, 212, and 214 of the Rules of Practice and Procedure of the Federal 
+Energy Regulatory Commission (“Commission” or “FERC”),1 Voltus, Inc. (“Voltus”) moves to 
+intervene in Docket Nos. ER27-517-000 and ER27-529-000 and submits this limited protest of 
+the November 16, 2026 filing by the New York Independent System Operator, Inc. (“NYISO”) 
+under section 205 of the Federal Power Act (“FPA”).2 NYISO made the filing in response to the 
+Commission’s June 18, 2026 order in Docket No. EL26-69-000.3 Voltus intervened in that 
+proceeding on July 9, 2026.4 Voltus also comments on one part of the related November 16, 2026 
+filing by the New York Transmission Owners (“NYTOs”)  in Docket No. ER27-529-000.5 
+5 N.Y. Transmission Owners, Section 205 Filing in Response to the Large Load Show Cause Order, Docket No. 
+ER27-529-000 (filed Nov. 16, 2026) (“NYTO Filing”). 
+4 Motion to Intervene of Voltus, Inc., Docket Nos. EL26-69-000, EL26-71-000, and EL26-72-000 (filed July 9, 
+2026). 
+3 N.Y. Indep. Sys. Operator, Inc., 195 FERC ¶ 61,216 (2026) (“Show Cause Order”). 
+2 16 U.S.C. § 824d; N.Y. Indep. Sys. Operator, Inc., Proposed Tariff Revisions to Establish New Large Load 
+Integration Procedures and Related Market Participation Provisions, Docket No. ER27-517-000 (filed Nov. 16, 
+2026) ("NYISO Filing"). Voltus cites the NYISO Filing's transmittal letter as "Transmittal Letter"; the Affidavit of 
+Thinh T. Nguyen (Att. I) as "Nguyen Aff."; the Affidavit of Zachary T. Smith (Att. II) as "Smith Aff."; the Affidavit 
+of Scott Harvey (Att. V) as "Harvey Aff."; proposed OATT Attachment LL (Att. IX) as "Att. LL"; the proposed 
+Services Tariff (Atts. X, XI, XIV, and XV) as "Services Tariff"; and the proposed OATT (Atts. XII, XIII, XVI, and 
+XVII) as "OATT." 
+1 18 C.F.R. §§ 385.211, 385.212, 385.214 (2026). 
+1
+--- PAGE 2 ---
+I.​
+INTRODUCTION AND SUMMARY 
+The Show Cause Order preliminarily found that NYISO’s Tariff appears unjust and 
+unreasonable because it “does not include transmission services that reflect Eligible Customers 
+taking transmission service on behalf of flexible large loads that are willing and able to limit 
+their use of the transmission system under certain conditions.”6 It found that the Tariff also 
+appears to lack study provisions that recognize loads willing to limit their withdrawals, “which 
+may thereby lessen or potentially avoid the need for certain Network Upgrades.”7  
+NYISO’s response proposes new Large Load Integration Procedures, Firm and Non-Firm 
+Withdrawal Services, and Partner Resource Arrangements that let a large load reach firm service 
+sooner by bringing new capacity, including new demand response and Aggregations.  
+Voltus supports the filing’s use of demand-side resources. Partner Resource 
+Arrangements are the option Voltus has asked the Commission to recognize since the large load 
+rulemaking. But the filing limits what those resources can do. It does not say when they count 
+toward transmission security, it leaves them out of the alternatives Transmission Owners must 
+study, and its newness and 15-year composition rules would make aggregated demand response 
+hard to use. The filing also changes the DER and Aggregation participation model for all 
+Demand Side Resources, not only Large Loads, in ways that would make aggregated demand 
+response harder to form and measure. 
+The Commission should accept the NYISO Filing only subject to the following 
+modifications, which NYISO can agree to, and otherwise reject the provisions NYISO has not 
+shown to be just and reasonable (Section V.H): 
+7  Id. P 66. 
+6 Show Cause Order P 112. 
+2
+--- PAGE 3 ---
+1.​ State in the Tariff when a Partner Resource, including demand response and 
+Aggregations, counts in the transmission security evaluation, based on its location, 
+response time, and control (Section V.A). 
+2.​ Credit contracted, verified demand-side flexibility in large load studies, consistent 
+with how NYISO’s planning tariff treats demand response, and add it to the 
+alternatives the Transmission Owner must consider in the Facilities Study (Section 
+V.B). 
+3.​ Replace the lifetime newness bar for Partner Resources with a look-back period, and 
+let an Aggregation backing a large load replace a departing facility instead of locking 
+its composition for 15 years (Section V.C). 
+4.​ Make it a Tariff rule that Non-Firm Withdrawal Service is curtailed before Special 
+Case Resources and Emergency Demand Response Program resources, and let the 
+firm portion of a large load participate as a Demand Side Resource (Section V.D). 
+5.​ Let a Demand Side Resource above 20 MW keep aggregating with other DER at a 
+Transmission Node NYISO defines for it, and measure demand response against a 
+single baseline for the full dispatch instead of switching baseline after the first hour 
+(Section V.F). 
+ 
+3
+--- PAGE 4 ---
+II.​
+COMMUNICATIONS 
+Voltus requests that the following persons be included on the official service list in these 
+proceedings and that all communications be directed to: 
+Jon Wellinghoff​
+Lucie Drummond 
+Chief Regulatory Officer​
+Senior Director, Market Policy 
+Voltus, Inc.​
+Voltus, Inc. 
+2443 Fillmore St.​
+2443 Fillmore St. 
+San Francisco, CA 94115​
+San Francisco, CA 94115 
+(202) 664-6633 | jwellinghoff@voltus.co​
+(925) 871-9895 | ldrummond@voltus.co  
+ 
+III.​
+MOTION TO INTERVENE 
+Voltus is a distributed energy resource (“DER”) aggregator that operates aggregations of 
+DERs on behalf of consumers in every RTO/ISO market in the United States, including NYISO.8 
+In NYISO, Voltus enrolls demand response resources in NYISO’s Special Case Resource and 
+Emergency Demand Response programs and participates as an Aggregator under NYISO’s DER 
+and Aggregation participation model. Voltus also offers large load customers a “Bring Your Own 
+Capacity” product that contracts distributed capacity to support data center growth.9 Voltus 
+participated in NYISO’s large load stakeholder process and submitted comments on NYISO’s 
+proposals. 
+The NYISO Filing will determine whether the demand-side flexibility Voltus provides 
+can help large loads take service sooner in New York, and how flexible large loads will be 
+curtailed relative to existing demand response, and how the demand response Voltus aggregates 
+under NYISO’s DER and Aggregation participation model is formed and measured. The New 
+York Transmission Owners’ filing in Docket No. ER27-529-000 sets the scope of the Facilities 
+Study in which demand-side alternatives would be considered. Voltus therefore has a direct and 
+9 Voltus, Voltus Launches “Bring Your Own Capacity” Product to Support Data Center Growth and Grid Resiliency 
+(Sept. 30, 2025), www.voltus.co/press/bring-your-own-capacity-data-centers.  
+8 See Comments of Distributed Capacity Parties at 1 n.1, Docket No. RM26-4-000 (filed Nov. 21, 2025). 
+4
+--- PAGE 5 ---
+substantial interest in these proceedings that no other party can adequately represent. Voltus’s 
+participation is in the public interest, and this motion is timely filed under the Commission’s 
+notices in these dockets.  
+IV.​
+BACKGROUND 
+A.​
+The Show Cause Order 
+On June 18, 2026, the Commission preliminarily found NYISO’s Tariff unjust and 
+unreasonable in five areas: the application process, study procedures, and operating requirements 
+for transmission service to large loads; cost shifting among transmission customers; co-location 
+and load with behind-the-meter generation; transmission services for flexible large loads; and 
+generator interconnection for generation serving electrically proximate or co-located large 
+loads.10 The Commission noted that the transmission services available in NYISO, including 
+transmission services to flexible large loads, “are NITS and firm Point-to-Point Transmission 
+Service.”11 
+For flexible large loads, the Commission directed NYISO to explain whether its Tariff 
+remains just and reasonable without the transmission services described in the PJM Co-Location 
+Order, “with regional variation as appropriate,” including “(1) an interim non-firm network 
+transmission service while Network Upgrades are being constructed (i.e., interim NITS) and (2) 
+permanent firm and non-firm contract demand transmission services.”12 The Commission found 
+that “load flexibility can avoid inefficient and costly transmission system build-out,” that such 
+services “could help timely interconnect flexible large loads,” and that “[e]ntities in the NYISO 
+footprint acknowledge the importance of facilitating load flexibility.”13 The Commission also 
+13 Id. P 112. 
+12 Id.  P 113. 
+11 Id. P 112. 
+10 Show Cause Order PP 44-71 (study process and operating requirements), 72-91 (cost shifting), 92-110 
+(co-location and behind-the-meter generation), 111-113 (flexible large loads), 114-127 (generator interconnection). 
+5
+--- PAGE 6 ---
+directed NYISO to file an informational report on how it will ensure that adequate generation is 
+available to serve existing and new large loads.14 
+The Commission directed further briefing on how the new services would affect 
+transmission planning, asking “what, if any, potential impacts on regional and local transmission 
+planning would arise from the introduction of the new transmission services,” and how 
+transmission providers and planners would account for flexible large loads’ potential preference 
+to take them.15 Voltus responds to that question in Section V.G below. 
+B.​
+The Abeyance Order 
+On August 14, 2026, the Commission granted the motions of NYISO, the New York 
+Transmission Owners (“NYTOs”), and the Non-Incumbent Transmission Owners to hold the 
+proceeding in abeyance for 90 days.16 NYISO stated that it would present its proposal to its 
+Management Committee on October 28, 2026, and then to its Board of Directors, and that, with 
+those approvals, it would file under section 205 on November 16, 2026.17 The NYTOs stated that 
+they would file, jointly with NYISO or separately, on cost allocation and cost recovery, crediting 
+of payments, “rate design issues concerning new transmission services for large loads, co-located 
+loads, and flexible large loads,” the parts of the study process for which they are responsible, and 
+certain operational requirements.18 If NYISO or the Transmission Owners make a section 205 
+filing addressing the preliminary findings by November 16, the filing party’s obligation to 
+respond to the Show Cause Order is suspended, and the proceeding remains in abeyance pending 
+further Commission directive.19 The Commission encouraged NYISO and the Transmission 
+19 Id. P 11. 
+18 Id. P 6. 
+17 Id. P 5. 
+16 N.Y. Indep. Sys. Operator, Inc., 196 FERC ¶ 61,130, PP 2, 9-10 (2026) (“Abeyance Order”). 
+15 Id. P 131. 
+14 Id. PP 128-129. 
+6
+--- PAGE 7 ---
+Owners to “explain, with specificity, which of their proposed Tariff revisions they believe 
+resolve all or some of the Commission’s preliminary findings in the Show Cause Order, and 
+whether the Commission should terminate the Show Cause Order, in full or in part.”20 
+C.​
+NYISO’s Planned Section 205 Filing 
+As the Commission summarized, NYISO explained that it uses “a Commission-approved 
+financial transmission reservation model that differs significantly from the rules and models in 
+the Commission’s pro forma Open Access Transmission Tariff,” and that it began working with 
+stakeholders in February 2026 “to improve the large load integration process, incentivize flexible 
+large loads, and make Tariff changes that generally improve market access.”21 NYISO stated that 
+its proposals would, among other things, “design firm and non-firm transmission services for 
+transmission customers serving large loads.”22 Before the Show Cause Order was issued, NYISO 
+had also begun an initiative focused on “incentivizing large loads to participate in NYISO’s 
+markets as flexible resources via enhancements to NYISO’s existing Distributed Energy 
+Resource and Behind-the-Meter Net Generation programs.”23 
+D.​
+The NYISO Filing 
+NYISO proposes new Large Load Integration Procedures in a new Attachment LL to its 
+OATT, with a requested effective date of February 1, 2027.24 NYISO requests a June 1, 2028 
+effective date for the market participation provisions described in Part IV of its transmittal letter, 
+including the non-firm bid cap, the Demand Side Resource and Aggregation rules for Associated 
+Resources, and the changes to the DER and Aggregation participation model.25 A Large Load is 
+25 Id. at 4, 127.  
+24 Transmittal Letter at 4, 127; Att. LL. 
+23 Show Cause Order P 36. 
+22 Id. 
+21 Id. P 4. 
+20 Id. P 12. 
+7
+--- PAGE 8 ---
+a commercial or industrial load of 50 MW or more at a single site, or at sites in close proximity, 
+that is subject to those procedures.26 NYISO offers large loads Firm Withdrawal Service and 
+Non-Firm Withdrawal Service. Non-Firm Withdrawal Service is subject to a mandatory 
+$200/MWh bid cap, which the Tariff describes as “the mechanism by which these Large Loads 
+are Curtailed,” to NYISO dispatch and emergency operating procedures, and to a lower 
+curtailment priority than firm service.27 A load taking only Firm Withdrawal Service may 
+participate as a Demand Side Resource. A load taking Non-Firm Withdrawal Service, alone or 
+with firm service, may not.28 
+A large load can reach firm service sooner through a Partner Resource or Co-Located 
+Arrangement. A Partner Resource may be an Aggregation, a Special Case Resource, or a 
+standalone Demand Side Resource in the same Capacity Region, and it may mitigate the large 
+load’s impacts on “resource adequacy and/or transmission security.”29 The project takes 
+Non-Firm Withdrawal Service until the Large Load Bilateral Transaction with its Associated 
+Resource is initially certified and/or the needed upgrades are in service, and then takes Firm 
+Withdrawal Service.30 An Associated Resource must be a new ICAP Supplier. A Demand Side 
+Resource qualifies only if it has never participated in a NYISO demand response program, an 
+Aggregation qualifies only if every facility in it is new, and the arrangement must last at least 15 
+years.31 The Aggregation’s composition is then fixed for the full term.32 If the Associated 
+Resource leaves the capacity market, the large load is moved to Non-Firm Withdrawal Service.33 
+In the study process, NYISO tests a Large Load “together with any Associated Resource, as 
+33 Id. P 87. 
+32 Id. P 97. 
+31 Smith Aff. PP 12, 89-91. 
+30 Att. LL § 44.8.3.3. 
+29 Services Tariff § 2.16. 
+28 OATT §§ 3A.1.1, 3A.1.2; Services Tariff § 2.4; Transmittal Letter at 93-94, 109-10; Smith Aff. P 35. 
+27 OATT §§ 3A.1.2, 3A.3; Services Tariff § 21.4.7; Transmittal Letter at 12, 87; Smith Aff. P 20; Harvey Aff. P 3. 
+26 Services Tariff § 2.12. 
+8
+--- PAGE 9 ---
+applicable,” and decides case by case whether Non-Firm Withdrawal Service can resolve a 
+transmission security violation.34 The NYTOs propose to narrow that provision so that Non-Firm 
+Withdrawal Service is available only where thermal constraints on secured facilities under N-1 
+and N-1-1 conditions, or resource adequacy violations, prevent Firm Withdrawal Service, and 
+not for voltage, stability, short-circuit, or other non-thermal concerns.35 In the Facilities Study, 
+the Transmission Owner must consider eight listed alternative transmission technologies.36 
+NYISO also proposes two changes to its DER and Aggregation participation model. A 
+Demand Side Resource with more than 20 MW of Demand Response capability could participate 
+only as an Aggregation of one, modeled at its own Transmission Node. And Demand Side 
+Resources in the model would be measured against a Meter Before/Meter After baseline for the 
+first hour of a dispatch and against the Economic Customer Baseline Load (“ECBL”) after that.37 
+E.​
+Commission Precedent on Load Flexibility 
+The Show Cause Order extends transmission services the Commission first directed in 
+PJM. There, the Commission found that where a co-location arrangement “includes special 
+protection schemes that limit its energy withdrawals,” it is just and reasonable to allow an 
+Eligible Customer serving that load “to take and be charged for new types of transmission 
+service that are alternatives, and not equivalent, to NITS,” and directed PJM to offer Firm and 
+Non-Firm Contract Demand service.38 Commissioner Rosner explained that the order’s pathways 
+for “load flexibility” let large co-located loads “reduce how much they lean on the grid,” and 
+38 PJM Interconnection, L.L.C., 193 FERC ¶ 61,217, PP 205-206 (2025) (“PJM Co-Location Order”). 
+37 Transmittal Letter at 111-12; Smith Aff. PP 98-101; Services Tariff § 4.1.10.1; OATT § 24.2. 
+36 Att. LL § 44.12.1.7. 
+35 NYTO Filing at 27-28 (NYTOs’ proposed revisions to Att. LL § 44.8.2.4.5).  
+34 Att. LL §§ 44.8.2.3, 44.8.2.4.5; Nguyen Aff. PP 33, 35. 
+9
+--- PAGE 10 ---
+that, as a result, “PJM can avoid constructing unnecessary transmission upgrades for large loads, 
+reduce strain on the grid, and make power bills cheaper for everyone.”39 
+The Commission then accepted SPP’s Conditional High Impact Large Load Service 
+(“CHILLS”), an interim, voluntary, non-firm service for High Impact Large Loads (“HILLs”), as 
+“a just and reasonable and not unduly discriminatory or preferential approach to addressing the 
+need to expeditiously interconnect and provide transmission service to new HILLs, while 
+maintaining the reliable operation of SPP’s transmission system.”40 Because CHILLS is “to be 
+used when the SPP transmission system can reliably provide service,” the Commission found 
+that it “will not require the construction of any new network upgrades.”41 
+The Show Cause Order builds on that record. The Commission noted observations from 
+commenters in the large load rulemaking (Docket No. RM26-4-000) that “flexible large loads 
+can quickly and verifiably adjust their consumption in response to system conditions or price 
+signals” and “can potentially defer or reduce the need for Network Upgrades.”42 Commissioner 
+Rosner wrote that customers “willing to embrace flexibility can reduce the need for Network 
+Upgrades and generating capacity,” that extending the services “to large loads that are not 
+co-located but that may also be willing to limit their withdrawals from the grid can unlock even 
+more efficiency,” and that “literal co-location is not the only way to facilitate faster, more 
+efficient, and more cost-effective connections to the grid.”43 Commissioner Chang wrote that the 
+services “have the potential to facilitate more efficient use and build out of the transmission 
+43 Id. (Rosner, Comm’r, concurring PP 11-13). 
+42 Show Cause Order P 111. 
+41 Id. P 90. 
+40 Sw. Power Pool, Inc., 195 FERC ¶ 61,196, P 84 (2026) (“CHILLS Order”); see id. P 103 (“participation in 
+CHILLS is entirely voluntary”). 
+39 Id. (Rosner, Comm’r, concurring P 4). 
+10
+--- PAGE 11 ---
+system,” but “contemplate running the system ‘tighter’ than we have done in the past,” and asked 
+commenters to address their impacts in each region.44 
+F.​
+Demand Response and DER in New York 
+NYISO has long relied on demand response for reliability. Its Special Case Resource 
+program and Emergency Demand Response Program are “designed to reduce power 
+consumption by directing demand response resources to reduce load or to use qualified Local 
+Generators to remove load from the system during grid emergencies or when reserve shortages 
+are anticipated or actually occur.”45 Its Targeted Demand Response Program deploys those 
+resources “in targeted sub-load pockets to solve local reliability problems at the request of a 
+Transmission Owner.”46 
+In 2020, the Commission accepted NYISO’s participation model for aggregations, 
+finding that it “provides a just and reasonable and not unduly discriminatory framework for 
+Aggregations, including DERs, to participate in the NYISO-administered markets.”47 That model 
+groups facilities at a single transmission node. NYISO explained that the node requirement “will 
+enable NYISO to manage transmission constraints and reliability concerns” and “encourage 
+location-specific development of DERs in areas where additional supply will enable it to more 
+effectively manage transmission constraints.”48 
+NYISO’s planning and load interconnection rules also account for demand-side 
+resources. In the Reliability Planning Process, market-based responses to a Reliability Need are 
+open “on a comparable basis to all resources, including generation, demand response providers, 
+48 Id. P 11. 
+47 N.Y. Indep. Sys. Operator, Inc., 170 FERC ¶ 61,033, P 34 (2020) (“DER Order”). 
+46 NYISO, Annual Report on Demand Response Programs, Att. I at 2, Docket No. ER01-3001-000 (filed Jan. 13, 
+2017) (describing the program as available in Load Zone J (New York City)).  
+45 NYISO, Annual Report on Demand Response Programs, Att. I at 1, Docket No. ER01-3001-000 (filed Jan. 15, 
+2019).  
+44 Id. (Chang, Comm’r, concurring PP 10-11). 
+11
+--- PAGE 12 ---
+and merchant transmission Developers.”49 NYISO describes that process as an “all resource 
+type” approach in which “[b]oth market-based and regulated solutions can consist of generation, 
+demand response, and transmission.”50 And NYISO’s existing load interconnection process asks 
+a new load to report “the level of flexibility of the load, including if the load would opt to reduce 
+output during peak load periods and the load’s willingness to participate in NYISO’s Distributed 
+Energy Resource program.”51 
+V.​
+COMMENTS 
+A.​
+NYISO Should State in Its Tariff When a Partner Resource, Including 
+Demand Response, Counts Toward Transmission Security 
+The flexible services the Commission has accepted share one premise: a large load 
+“willing and able to limit [its] use of the transmission system” can be served sooner and with 
+fewer network upgrades.52 What relieves a constrained transmission facility is a verified 
+reduction in net withdrawals at the location of the constraint (which is not necessarily the 
+location of the point of interconnection of the large load). That reduction does the same work 
+whether it comes from the large load itself or from demand-side resources the load contracts with 
+that are located to relieve the same constraint. Commissioner Rosner made a similar point about 
+generation that serves a large load: “literal co-location is not the only way” to get there.53 The 
+same logic applies to demand-side resources. The NYISO Filing moves toward that option but 
+stops short. A Partner Resource may be an Aggregation or another Demand Side Resource, and it 
+may mitigate a large load’s impacts on “resource adequacy and/or transmission security.”54 But 
+54 Services Tariff § 2.16. 
+53 Show Cause Order (Rosner, Comm’r, concurring P 13). 
+52 Show Cause Order P 112; see Section IV.E, supra. 
+51 Show Cause Order P 28. 
+50 NYISO, Informational Report Regarding Resource Adequacy Measures and Proposals at 7, Docket No. 
+EL26-69-000 (filed July 20, 2026) (“Informational Report”). 
+49 NYISO OATT § 31.2.4.5. 
+12
+--- PAGE 13 ---
+NYISO’s witness describes the arrangement as mitigating resource adequacy impacts, 
+“transmission security impacts notwithstanding,”55 and proposed Attachment LL says only that a 
+Large Load will be tested together with any Associated Resource “as applicable.”56 NYISO’s 
+description of the study process points the other way. A Large Load may cure a resource 
+adequacy impact with an Associated Resource, but for a transmission security violation the only 
+options NYISO lists are Network Upgrades or Non-Firm Withdrawal Service.57 And while a 
+change to any Associated Resource triggers a new resource adequacy evaluation, only a change 
+to the load or to a Co-Located Resource triggers a new transmission security evaluation.58 The 
+Tariff does not say when a Partner Resource counts in the transmission security evaluation, or 
+what location, response time, and control it needs to count. Base Power, Inc. (“Base Power”) has 
+asked for the same clarification.59 
+Allowing contracted flexibility would widen the set of large loads that can use flexible 
+service. As Voltus has explained, “[n]ot all large loads will have the appetite to be curtailable, but 
+all large loads will almost certainly be interested in having access to an expedited 
+interconnection process.”60 Voltus’s Bring Your Own Capacity product is built for those loads: it 
+contracts distributed capacity on a large load’s behalf, so the load can bring flexibility to the grid 
+without changing its own operations. That is the gain Commissioner Rosner described in 
+extending the services to more large loads: it “can unlock even more efficiency.”61 
+61 Show Cause Order (Rosner, Comm’r, concurring P 12). 
+60 Joint Comments of the Load Flexibility Parties at 4, Docket No. RM26-4-000 (filed Nov. 21, 2025). 
+59 Motion to Intervene and Comments of Base Power, Inc. at 2, 9-10, Docket Nos. ER27-517-000 and 
+ER27-529-000 (filed Dec. 3, 2026) (“Base Power Comments”). 
+58 Compare id. at 44 (describing Att. LL § 44.8.1.2), with id. at 48 (describing Att. LL § 44.8.2.2). 
+57 Transmittal Letter at 15, 41-43 (describing Att. LL § 44.8.3.3). 
+56 Att. LL § 44.8.2.3; Nguyen Aff. P 33.  
+55 Smith Aff. P 11. 
+13
+--- PAGE 14 ---
+Contracted demand response also answers Commissioner Chang’s concern about running 
+the system “tighter.”62 Load control systems at new large loads will be new to NYISO operators. 
+Demand response is not. NYISO already enrolls, meters, and dispatches demand response 
+through its reliability programs and its DER and Aggregation participation model, and it already 
+deploys demand response to solve local reliability problems in New York City (Section IV.F). 
+Section V.E below explains how the same tools can verify resources a large load contracts with. 
+The Commission has also recognized that the resource adequacy pressure created by 
+large loads can be met with “supply or demand-side resources.”63 NYISO’s planning process 
+already treats demand response as a solution to Reliability Needs on a comparable basis with 
+generation and transmission (Section IV.F). Partner Resource Arrangements are a natural place to 
+apply that principle, as is any other resource adequacy requirement the NYISO Filing attaches to 
+large load service. 
+Voltus has asked the Commission to recognize this option since the large load 
+rulemaking. Capacity supporting a large load “need not be physically co-located at the facility, 
+but can be distributed across the geographic area within which the new load will impact system 
+constraints, provided that the system operator has the requisite level of control to integrate the 
+facility into operations and system planning.”64 Large loads “that enter into arrangements with 
+another appropriately located load aggregation to provide such curtailment” should have the 
+same access to faster service as loads that curtail themselves.65 
+Voltus does not ask the Commission to change who is responsible for the service. The 
+Eligible Customer would remain responsible for the service it takes and for the performance of 
+65 Joint Comments of the Load Flexibility Parties at 4; see also Reply Comments of the Distributed Capacity Parties, 
+Docket No. RM26-4-000 (filed Dec. 5, 2025) (summarizing broad record support). 
+64 Comments of Distributed Capacity Parties at 6-7, Docket No. RM26-4-000 (filed Nov. 21, 2025). 
+63 Show Cause Order P 128. 
+62 Id. (Chang, Comm’r, concurring P 10). 
+14
+--- PAGE 15 ---
+any Partner Resource it relies on, and contracted demand-side resources would be one voluntary 
+way to qualify for Firm Withdrawal Service sooner. That is consistent with the Commission’s 
+long-standing treatment of demand response and DER in wholesale markets.66 It also fits the 
+Commission’s direction that NYISO offer these services “with regional variation as 
+appropriate.”67 The Commission should require NYISO to state in its Tariff that a Partner 
+Resource, including an Aggregation, counts in the transmission security evaluation when it is 
+located and controlled to relieve the identified violation, with response-time and verification 
+details in the ISO Procedures.68 The Tariff should describe a qualifying resource in 
+technology-neutral terms: a Partner Resource or other solution verified by NYISO that 
+equivalently limits the transmission system impacts of the Large Load’s energy withdrawals.  
+B.​
+Large Load Studies Should Credit Contracted, Verified Flexibility, 
+Consistent With How NYISO’s Planning Tariff Treats Demand Response 
+The Commission found that NYISO’s Tariff appears to lack provisions recognizing in the 
+study process “the unique operational characteristics of large loads that are willing and able to 
+limit their energy withdrawals under certain conditions, which may thereby lessen or potentially 
+avoid the need for certain Network Upgrades.”69 It reasoned that alternative transmission 
+technologies deserve evaluation because they “have the potential to mitigate or defer the need for 
+traditional Network Upgrades and often can be deployed both more quickly and at lower cost.”70 
+Contracted, verified demand-side flexibility shares those traits. 
+NYISO’s Tariff already points in this direction. In the Reliability Planning Process, 
+market-based responses to a Reliability Need are open “on a comparable basis to all resources, 
+70 Id. P 67. 
+69 Show Cause Order P 66; see also id. P 69. 
+68 Here and in Sections V.B through V.F, Voltus asks the Commission to condition acceptance of the NYISO Filing 
+on these changes, with NYISO’s agreement, or to reject the deficient provisions. See Section V.H, infra. 
+67 Show Cause Order P 113. 
+66 See Order No. 719, 125 FERC ¶ 61,071 (2008); Order No. 745, 134 FERC ¶ 61,187 (2011); Order No. 2222, 172 
+FERC ¶ 61,247 (2020); FERC v. Elec. Power Supply Ass’n, 577 U.S. 260 (2016). 
+15
+--- PAGE 16 ---
+including generation, demand response providers, and merchant transmission Developers.”71 The 
+Commission has long required that demand-side resources “be treated comparably where 
+appropriate in the transmission planning process,” so that “the transmission provider’s 
+consideration of solutions should be technology neutral.”72 
+Large load studies should follow the same approach. They should credit contracted, 
+verified flexibility located to relieve an identified constraint against the large load’s studied 
+withdrawals, including for transmission security, and report it alongside alternative transmission 
+technologies. What matters is location and control. A demand-side resource at the same 
+transmission node as the constraint, dispatched under the same conditions and within the same 
+time as the large load’s own curtailment, relieves the same facility. NYISO already deploys 
+demand response in targeted sub-load pockets to solve local reliability problems (Section IV.F). 
+Where a resource cannot meet the response time or location a constraint requires, the study can 
+say so. Because the Transmission Owners may be partly responsible for these studies,73 the 
+Commission should also expect the NYTOs’ study procedures to account for contracted 
+flexibility. Proposed section 44.12.1.7 lists eight technologies the Transmission Owner must 
+consider when it identifies Network Upgrades, none of them demand-side.74 Congress has 
+defined “advanced transmission technology” to include energy storage devices, controllable load, 
+and distributed generation, and has directed the Commission to “encourage, as appropriate, the 
+deployment of advanced transmission technologies.”75 The Commission should require NYISO 
+to add contracted, verified demand-side flexibility, including Partner Resources, to that list. The 
+75 Energy Policy Act of 2005, Pub. L. No. 109-58, § 1223, 119 Stat. 594, 953 (codified at 42 U.S.C. § 
+16422(a)(11)-(13), (b)). 
+74 Att. LL § 44.12.1.7. 
+73 Show Cause Order P 58; see also Abeyance Order P 6. 
+72 Preventing Undue Discrimination and Preference in Transmission Service, Order No. 890-A, 121 FERC ¶ 61,297, 
+P 215 (2007). 
+71 NYISO OATT § 31.2.4.5. 
+16
+--- PAGE 17 ---
+NYTOs’ pro forma Facilities Study Agreement, filed in Docket No. ER27-529-000, should carry 
+the same requirement. As filed, the agreement leaves the scope of work to each Transmission 
+Owner, and the NYTOs’ description of it does not mention alternatives to Network Upgrades.76 
+Base Power asks for the same treatment of distribution-connected battery fleets, which it 
+would add to section 44.12.1.7 and to the scope of the Facilities Study Agreement.77 Voltus 
+agrees that distributed resources belong on that list; however, Base Power also argues that 
+demand response typically comes with notification windows, event caps, and baseline 
+measurement that do not fit the contingency assumptions a large load study relies on.78 Those are 
+features of particular program designs, not limits on what demand response can do, and Section 
+V.F addresses one of them, the baseline. Base Power’s own principle answers the point: “A 
+resource should be evaluated by what it can do, not by how it connects.”79 A demand-side 
+resource that is telemetered, located behind the right transmission node, and able to respond 
+within the time the constraint requires relieves the same facility as a battery at that node. The 
+Commission should require NYISO to define the qualifying alternatives by those performance 
+terms, so that batteries, demand response, and other DER qualify on the same basis. 
+C.​
+NYISO Should Narrow Its Lifetime Newness Bar and Let an Aggregation 
+Backing a Large Load Replace Departing Facilities 
+NYISO limits Partner Resource Arrangements to new resources. A Demand Side 
+Resource must “have never participated in a NYISO program allowing Demand Side Resource 
+participation,” and an Aggregation must be made up entirely of DER facilities that have never 
+79 Id.  
+78 Id. at 8.  
+77 Base Power Comments at 6-7.  
+76 NYTO Filing at 30-31; id. Att. G § 3.0 & Ex. B.  
+17
+--- PAGE 18 ---
+participated.80 NYISO then fixes the Aggregation’s composition for the 15-year term, even 
+though its existing rules let an Aggregator change composition monthly.81 
+Voltus does not object to requiring that the capacity behind a large load be additional, 
+rather than capacity already counted toward resource adequacy. Both rules go further. A lifetime 
+bar excludes a customer that enrolled in a NYISO program years ago and has since left, even if it 
+no longer provides capacity to NYISO and would not be interested in doing so absent new large 
+load financial incentives. Meanwhile, a 15-year lock does not fit how demand response works. 
+Commercial and industrial customers close sites, change operations, and switch providers. An 
+Aggregation that loses facilities and cannot replace them will fall short of its commitment, and if 
+the Associated Resource leaves the capacity market, the large load drops to Non-Firm 
+Withdrawal Service.82 Ordinary customer turnover in an Aggregation should not put a large 
+load’s firm service at risk. 
+The Commission should require two changes. First, NYISO should define a new resource 
+by a look-back period, such as a resource that has not participated in a NYISO demand response 
+program in the past three years, instead of a lifetime bar. Second, NYISO should let an 
+Aggregation backing a large load replace a departing facility with a new facility of equal or 
+greater capability at the same Transmission Node, subject to NYISO review, and should continue 
+to bar changes that reduce the Aggregation’s capability. Both changes keep the capacity 
+additional, and both make it practical for aggregated demand response to back a large load for 15 
+years. Base Power also asks NYISO to confirm that aggregated resources can serve as Partner 
+Resources, including under any limits that apply to DER Aggregations.83 
+83 Base Power Comments at 10.  
+82 Smith Aff. P 87. 
+81 Id. P 97; see DER Order P 11. 
+80 Smith Aff. PP 90-91. 
+18
+--- PAGE 19 ---
+D.​
+In System Emergencies, Non-Firm Large Load Should Be Curtailed Before 
+Special Case Resources and Emergency Demand Response, and the Firm 
+Portion of a Large Load Should Be Able to Offer Demand Response 
+NYISO curtails Non-Firm Withdrawal Service through a mandatory $200/MWh bid 
+cap.84 NYISO’s witness states that this trigger is “below the level at which the NYISO would 
+generally activate capacity market Special Case Resources or emergency demand response.”85 
+Voltus agrees that Non-Firm Withdrawal Service should be curtailed first. A large load that elects 
+non-firm service accepts a lower priority in exchange for faster service. It should not be served 
+ahead of the demand response that customers have committed to provide when the system is 
+short. 
+That ordering matches how the Commission has treated non-firm large load service. In 
+PJM, the Commission found that customers taking interim, non-firm service “would avoid 
+paying generator capacity costs in return for their willingness to curtail their withdrawals in 
+advance of emergency conditions.”86 In SPP, the Commission accepted CHILLS at “equal 
+curtailment priority to monthly non-firm point-to-point transmission service,” and found it 
+reasonable for SPP to provide CHILLS using “only the transmission capacity in excess of that 
+which is needed for firm transmission service customers.”87 NYISO should follow that same 
+order. Non-Firm Withdrawal Service should be curtailed first, demand response should be called 
+next, and firm load should be shed last. The Commission has recognized that “firm loads willing 
+to receive a lower curtailment priority, such as demand response resources,” may be curtailed 
+voluntarily before firm load is shed.88 
+88 PJM Interconnection, L.L.C., 197 FERC ¶ 61,019, P 107 (2026) (“IRAS Order”). 
+87 CHILLS Order PP 86, 101. 
+86 PJM Co-Location Order P 201. 
+85 Harvey Aff. P 55. 
+84 OATT § 3A.1.2; Smith Aff. P 20. 
+19
+--- PAGE 20 ---
+Voltus has explained that large loads that interconnect without bringing their own 
+capacity “must be first off the system when there is an impending reserve shortage,” and that 
+“[a]n example of preferential treatment would be a decision to curtail large loads only after the 
+curtailment of other demand response resources.”89 Dispatching existing demand response more 
+often to protect new non-firm load would push some of those customers out of the market when 
+NYISO needs them. NYISO is already calling on these programs often while participation falls. 
+Commission staff reports that participation in NYISO’s reliability-based demand response 
+programs fell by about 282 MW from 2024 to 2025, and that NYISO activated them eight times 
+between January 25 and February 8, 2026 and multiple times between July 1 and July 4, 2026.90 
+NYISO’s witness says the price trigger will “generally” fall below the point at which NYISO 
+activates these programs, but the Tariff does not say so. Non-Firm Withdrawal Service is also 
+subject to NYISO’s emergency operating procedures and Out-of-Merit instructions, which do not 
+depend on price.91 The Commission should require NYISO to state in its Tariff that Non-Firm 
+Withdrawal Service is curtailed before NYISO activates Special Case Resources or the 
+Emergency Demand Response Program, including when a Transmission Owner requests those 
+resources through the Targeted Demand Response Program, however the curtailment of 
+Non-Firm Withdrawal Service is initiated.  
+NYISO should also let the firm portion of a large load that takes both services participate 
+as a Demand Side Resource. A large load taking only Firm Withdrawal Service may participate 
+as a Demand Side Resource, but a load taking any combination of Firm and Non-Firm service 
+may not.92 NYISO reasons that a Demand Side Resource is paid for “giving up its right to be 
+92 OATT § 3A.1.1. 
+91 OATT § 3A.1.2; Harvey Aff. P 55. 
+90 Fed. Energy Regul. Comm’n Staff, 2026 Assessment of Demand Response and Advanced Metering at 16-19 (Dec. 
+2026) (“2026 Staff Report”). 
+89 Joint Comments of the Load Flexibility Parties at 5, Docket No. RM26-4-000 (filed Nov. 21, 2025). 
+20
+--- PAGE 21 ---
+served,” and a load that elects lower service has already given up that right.93 That reasoning 
+covers the non-firm portion only. The firm portion keeps the same right to be served as any other 
+firm load. MISO has proposed to let the firm portion of a large load register as a demand 
+response resource while excluding the rest.94 The Commission should require the same here. It 
+would give NYISO more demand response from loads that are built to be flexible. 
+E.​
+Contracted Flexibility Fits Within State Authority and Can Be Verified With 
+Existing NYISO Tools 
+Voltus’s request stays within the Commission-jurisdictional service. The Show Cause 
+Order recognizes that states will continue to regulate “the specific terms of retail sales to large 
+load,”95 and that the Commission’s objective “is to respect the cooperative federalism approach 
+established under the FPA.”96 In New York, the Public Service Commission (“NYPSC”) is 
+responsible for “planning for resources and the generation mix” and for approving cost allocation 
+for generation and demand response solutions under state law,97 and it has an open proceeding on 
+large load interconnection.98 Contracted demand-side resources supporting a large load can be 
+developed under state oversight and still participate through NYISO’s existing models. The 
+specifics of any arrangement can be set by contract among the distribution utility, the large load, 
+and the resource provider.99 Other states are moving the same way. New Jersey law now directs 
+99 See Comments of Distributed Capacity Parties at 5 n.14, Docket No. RM26-4-000 (filed Nov. 21, 2025). 
+98 See NYPSC Case No. 26-E-0045, Proceeding on Motion of the Commission to Address Interconnection Reforms 
+for Large Loads, Order Instituting Proceeding and Soliciting Comments (Feb. 12, 2026) (cited in Transmittal Letter 
+at 2 n.6). 
+97 Informational Report at 7.  
+96 Id. P 76. 
+95 Show Cause Order P 53; see also id. P 100 (states retain exclusive authority over “the specific terms of retail sales 
+and retail rate design” in co-location arrangements). 
+94 Midcontinent Indep. Sys. Operator, Inc., Transmittal Letter at 52, Docket No. ER27-526-000 (filed Nov. 16, 2026) 
+(proposed Tariff § 38.7.2). 
+93 Smith Aff. P 35. 
+21
+--- PAGE 22 ---
+utilities to create a voluntary program through which large data centers can fund or contract for 
+verified demand flexibility from other customers on the same system.100 
+NYISO can verify contracted resources the way it verifies demand response and 
+Aggregations today: enrollment through a registered market participant, revenue-quality 
+metering through the utility or a Meter Services Entity, telemetry, performance measured at a 
+defined transmission node, and penalties on the Eligible Customer for any shortfall.101 NYISO 
+should also adopt rules that keep the same megawatts from being credited twice. Base Power 
+proposes similar safeguards, including telemetry, periodic testing, and a consequence for 
+underperformance borne by the load or its provider, rather than customers, along with the same 
+bar on double counting.102 
+F.​
+NYISO Should Not Bar Large Demand Side Resources From Aggregating or 
+Adopt Its Proposed Baseline Change 
+​
+NYISO’s filing also changes NYISO’s DER and Aggregation participation model in two 
+ways, both of which affect the Demand Side Resources and Aggregations the filing relies on, 
+including Partner Resources.103 Voltus disagrees with both.  
+​
+First, Voltus disagrees with the proposed change to Aggregation formation to 
+accommodate Large Loads. NYISO would require a Demand Side Resource with more than 20 
+MW of Demand Response capability to participate as an Aggregation of one, modeled at its own 
+Transmission Node.104 The DER and Aggregation participation model allows for aggregation of 
+resources as long as they roll up to a pre-identified list of Transmission Nodes that NYISO 
+defines.105 NYISO has the ability to update this list of Transmission Nodes to better reflect the 
+105 Services Tariff § 4.1.10.2; NYISO, Aggregation Manual (Manual 38) § 2.1.1. 
+104 Services Tariff § 4.1.10.1; Smith Aff. P 98; Transmittal Letter at 111.  
+103 Transmittal Letter at 111-12; Smith Aff. PP 98-101.  
+102 Base Power Comments at 11.  
+101 See DER Order PP 34, 72, 74 (accepting NYISO’s Aggregation participation model, Meter Services Entity 
+process, and telemetry requirements). 
+100 2026 Staff Report at 37 (describing New Jersey’s Data Center Fair Share Act, P.L. 2026, c.32). 
+22
+--- PAGE 23 ---
+impact of distributed resource operations on the transmission system, even requiring that already 
+registered resources update their registration to reflect such a change.106 Under this structure, 
+identification of a new, more granular, Transmission Node should suffice to narrow the scope of 
+the Aggregation and reflect the large load’s operations on the Transmission System without 
+removing the possibility to aggregate resources together. 
+​
+Second, Voltus disagrees with the proposed change to the Economic Customer Baseline 
+Load (“ECBL”) that NYISO proposes. NYISO would measure the first hour of dispatch with a 
+meter before/meter after (“MBMA”) baseline and then return to the ECBL.107 NYISO presents 
+this as a way to make the measurement of load reductions more accurate; however, the change 
+does not solve the problems the ECBL creates for its operators. Rather, it delays them by an hour 
+and keeps the instability the ECBL creates. 
+Through many interactions with NYISO, Voltus has highlighted the different problems 
+that arise from the flawed ECBL design, and proposed solutions to many of them. In order to 
+keep a uniform baseline, and address the stated operational issues, NYISO could have proposed 
+to increase or remove the in-day adjustment in the ECBL, or it could have proposed eliminating 
+the Monthly Net Benefits Threshold from proxy load evaluations in the baseline calculation. The 
+threshold would still affect payment in settlements, but it would no longer affect the estimate of 
+what load would have been absent a market dispatch, because it is a market-wide parameter and 
+not a resource-specific one. NYISO could have proposed to use the MBMA for any dispatch 
+duration, or given a resource the ability to pick which baseline better reflects its load, as other 
+ISOs and RTOs already do,108 so that loads with non-flat loadshape have the option to use the 
+108 See, e.g., Midcontinent Indep. Sys. Operator, Inc., 194 FERC ¶ 61,150, P 1 (2026) (accepting an Hour-Ahead 
+baseline as “an additional option” for Load Modifying Resources); 2026 Staff Report at 28-30. 
+107 OATT § 24.2; Smith Aff. PP 100-01; Transmittal Letter at 112.  
+106 Services Tariff § 4.1.10.2; N.Y. Indep. Sys. Operator, Inc., 179 FERC ¶ 61,198, PP 141, 148 (2022). 
+23
+--- PAGE 24 ---
+ECBL and loads with fairly constant and flat loadshapes have the option to use the MBMA 
+baseline. 
+Instead, the proposed solution creates even more complicated and non-representative 
+market operations. Because the baseline changes after the one-hour mark, a resource could see a 
+significant change to its baseline from one five-minute interval to the next, causing the required 
+level of load shed to change dramatically and very suddenly. This problem already exists with 
+the ECBL and how proxy load is calculated, and will persist at both the switchover from MBMA 
+baseline to ECBL, and thereafter while using the ECBL as defined today. 
+The proposed change has also forced NYISO to tell Aggregators to ignore the baseline 
+when submitting market offers. Proposed additions to section 24.3 of the OATT instruct 
+Aggregators to “offer through their bids an Upper Operating Limit (‘UOL’) in good faith that is 
+achievable through physical Load reduction and movement of other Distributed Energy 
+Resources within the DER Aggregation, regardless of the calculated Demand Reduction 
+potentially achievable.”109 This is contrary to the principle of measuring demand reduction by 
+using a baseline. If this is the intended behavior, NYISO should simply use the MBMA baseline 
+to evaluate any amount of curtailment, as that is what this text suggests doing. 
+​
+The Commission should therefore require NYISO to (1) remove the aggregation-of-one 
+requirement and address its modeling concerns by identifying more granular Transmission 
+Nodes, and (2) keep a uniform baseline for the full dispatch, using one of the alternatives above.  
+G.​
+Response to the Commission’s Briefing Question on Transmission Planning 
+The Commission asked how transmission planners would account for flexible large 
+loads’ potential preference to take the new services, “including potential uncertainties around the 
+109 OATT § 24.3. 
+24
+--- PAGE 25 ---
+type, location, and quantity of such expected loads.”110 Contracted demand-side flexibility 
+reduces that uncertainty. Each contracted resource is registered with NYISO at a known 
+transmission node and size, is dispatched under existing rules, and builds a performance record. 
+NYISO can model it the way its planning process already treats demand response: as a known, 
+location-specific resource that can address a Reliability Need.  
+H.​
+The Commission Can Grant This Relief Under Section 205 
+Voltus’s requests fit within the Commission’s section 205 authority. The Commission 
+may accept a filing subject to modifications the filing utility agrees to, as long as the 
+modifications do not result in an “entirely different rate design.”111 The changes Voltus seeks are 
+narrow. They clarify when a Partner Resource counts toward transmission security (Section V.A), 
+add demand-side flexibility to the alternatives studied in the Facilities Study (Section V.B), 
+adjust two Partner Resource eligibility rules (Section V.C), put NYISO’s own curtailment order 
+in the Tariff while letting the firm portion of a large load offer demand response (Section V.D), 
+and keep the ability to aggregate and a single baseline in the DER and Aggregation participation 
+model (Section V.F). None changes the basic design of what NYISO has proposed, including its 
+financial reservation model. NYISO has consented to Commission modification or severance of 
+any element of its proposed tariff revisions, where the change is consistent with NYISO’s 
+overarching objectives in the filing.112 
+If NYISO does not agree, the Commission should accept the NYISO Filing in part and 
+reject the provisions NYISO has not shown to be just and reasonable, including the lifetime 
+newness bar and 15-year composition lock for Partner Resources and the DER and Aggregation 
+112 Transmittal Letter at 4, 126.  
+111 NRG Power Mktg., LLC v. FERC, 862 F.3d 108, 114-16 (D.C. Cir. 2017). 
+110 Show Cause Order P 131. 
+25
+--- PAGE 26 ---
+participation model changes addressed in Section V.F, to the extent they are severable.113 NYISO 
+could then refile those provisions with the changes described above. 
+VI.​
+CONCLUSION 
+For the foregoing reasons, Voltus respectfully requests that the Commission: 
+1.​ grant Voltus’s motion to intervene in Docket Nos. ER27-517-000 and ER27-529-000; 
+2.​ accept the NYISO Filing subject to NYISO’s agreement to modifications that (a) state 
+when a Partner Resource, including demand response and Aggregations, counts in the 
+transmission security evaluation; (b) add contracted, verified demand-side flexibility to 
+the alternatives considered in the Facilities Study; (c) replace the lifetime newness bar 
+with a look-back period and let an Aggregation replace a departing facility with a new 
+facility of equal or greater capability; (d) state in the Tariff that Non-Firm Withdrawal 
+Service is curtailed before Special Case Resources and Emergency Demand Response 
+Program resources, and let the firm portion of a large load that takes both services 
+participate as a Demand Side Resource; and (e) let a Demand Side Resource above 20 
+MW aggregate with other DER at a Transmission Node NYISO defines for it, and apply 
+a single baseline for the full duration of a dispatch; or 
+3.​ if NYISO does not agree, accept the NYISO Filing in part and reject the provisions 
+identified in Sections V.F and V.H; and 
+4.​ decline to terminate the show cause proceeding in Docket No. EL26-69-000 as to the 
+findings in Show Cause Order PP 66 and 112-113 until these issues are resolved. 
+ 
+ 
+113 See, e.g., IRAS Order PP 2, 13 (accepting two elements of a large load filing and rejecting the rest).  
+26
+--- PAGE 27 ---
+Respectfully submitted, 
+ 
+      /s/ Jon Wellinghoff 
+Jon Wellinghoff 
+​
+Chief Regulatory Officer 
+​
+Voltus, Inc. 
+​
+2443 Fillmore St. 
+​
+San Francisco, CA 94115 
+​
+(202) 664-6633  
+​
+jwellinghoff@voltus.co 
+ 
+​
+ 
+​
+/s/ Lucie Drummond 
+​
+Lucie Drummond 
+​
+Senior Director, Market Policy 
+​
+Voltus, Inc. 
+​
+2443 Fillmore St. 
+​
+San Francisco, CA 94115 
+​
+(925) 871-9895 
+​
+ldrummond@voltus.co  
+ 
+ 
+ 
+ 
+ 
+ 
+27
+--- PAGE 28 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served the foregoing document upon each person 
+designated on the official service list compiled by the Secretary in these proceedings. 
+Dated at New York, NY, this 14th day of December, 2026. 
+ 
+/s/ Kimaya Abreu 
+Kimaya Abreu 
+Voltus, Inc. 
+ 
+28
