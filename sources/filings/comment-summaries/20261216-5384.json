@@ -1,0 +1,97 @@
+{
+  "accession": "20261216-5384",
+  "filer": "Crusoe Technologies LLC",
+  "org_type": "data_center",
+  "target": "MISO's large load filing",
+  "overall_summary": "Crusoe strongly supports MISO's large load review, firm service step up and interim network service proposals and its cost transparency and cost shifting protections. It offers observations and requests for clarification to help the proposals enable timely load interconnection.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Crusoe strongly supports MISO’s Large Load Project Review (LLPR), Firm Service Step Up, and Interim Network Integration Transmission Service (NITS) proposals.",
+      "concern": "Strongly supports the three proposals.",
+      "bins": [
+        "rg:miso",
+        "pr:study"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Crusoe supports requiring large loads to comply with strict and clear grid behavior requirements.",
+      "concern": "Supports clear grid behavior requirements.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Crusoe also supports large load cost transparency and mechanisms that prevent cost shifting.",
+      "concern": "Supports cost transparency and cost shifting protections.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Supports the omnibus proposal",
+      "stance": "support",
+      "description": "Strongly supports MISO's review, firm service step up and interim service proposals.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Clear development pathway",
+      "stance": "support",
+      "description": "Says the large load review gives responsible large loads a clear development pathway.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Clear grid behavior requirements",
+      "stance": "support",
+      "description": "Supports strict and clear grid behavior requirements for large loads.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Cost transparency",
+      "stance": "support",
+      "description": "Supports cost transparency and mechanisms that prevent cost shifting.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5384",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5384_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

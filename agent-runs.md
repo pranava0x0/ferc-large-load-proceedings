@@ -877,3 +877,18 @@ the first placement (open, above the table), which no test would have caught.
 (about 184K tokens). Nine findings: three confirmed and fixed, one plausible and fixed (touch targets), three
 sent to `backlog.md`, one skipped (it needs a malformed link), one pre-existing broken gate logged. Worth it: all three confirmed bugs were in paths
 the 233 tests did not reach. The browser check after the first fix found a fourth bug the fix had exposed.
+
+### 2026-12-17 · Scheduled sweep (Dec 14 and Dec 16 comment dates, FERC's Dec 17 meeting)
+
+| Agent | Model | Task | Tokens | Tool uses | Outcome |
+|---|---|---|---|---|---|
+| general-purpose | Claude Haiku 5.5 | Trade press and analysis, Dec 13 to 17 | 137,931 | 38 | 4 RTO Insider items (3 narration only); missed the states' complaint and BAAJA's text |
+| general-purpose | Claude Haiku 5.5 | Named-person commentary since Nov 12 | 100,711 | 20 | 1 item (Chatterjee, CGEP) |
+| general-purpose | Claude Sonnet 5.5 | Reopen and verify 16 findings | 92,695 | 24 | 12 pass, 1 lead, quotes corrected to page text |
+| general-purpose | Claude Opus 5.5 | Integrate into data.js, evidence, originals | 346,513 (two turns, cumulative) | 214 | Timeline, tracks, 14 sources, 3 originals registered; first-load weight held under 228 KB |
+| general-purpose | Claude Sonnet 5.5 | Read 103 new filings in four chunks | 427,353 (cumulative) | 201 | 105 comment summaries, 97 positions; every quote passed the page gate |
+
+Main loop (Claude Opus 5.5): eLibrary sweep (70 sheets, 25 on retry), 111 of 112 documents captured, phrase
+searches, X searches in Chrome, ferc.gov and congress.gov reads, the position gate script, merges, builds.
+What was worth it: the X search found the day's biggest item (EL27-27) and the BAAJA section numbers; the web
+agents found neither. Gating positions by script let one reader run four chunks with no audit pass.

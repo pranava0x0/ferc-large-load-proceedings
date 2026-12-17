@@ -1,0 +1,96 @@
+{
+  "accession": "20261216-5454",
+  "filer": "American Petroleum Institute",
+  "org_type": "oil_gas",
+  "target": "MISO's large load filing",
+  "overall_summary": "API supports several parts of MISO's filing, including consideration of advanced transmission technologies and firm service step up. It asks FERC to ensure the large load framework fits the planning and operating characteristics driving new demand and does not burden traditional industrial and critical energy infrastructure.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "API supports several constructive elements of MISO’s Filing, including the consideration of alternative transmission and grid-enhancing technologies, and Firm Service Step Up (\"FSSU\") arrangements that can facilitate incremental firm service.",
+      "concern": "Supports technology consideration and firm service step up.",
+      "bins": [
+        "pr:study",
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "API appreciates MISO’s efforts to develop a more transparent and efficient framework for integrating new Large Loads and supports the objectives of reliable service, timely infrastructure development, and appropriately tailored transmission planning.",
+      "concern": "Appreciates MISO's framework.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 11
+    },
+    {
+      "id": 3,
+      "text": "To preserve the constructive elements of the Filing while avoiding unnecessary burdens on traditional industrial and critical energy infrastructure, API respectfully requests that the Commission:",
+      "concern": "Avoid burdens on industrial and energy infrastructure.",
+      "bins": [
+        "topic:non-computational-load-requirements"
+      ],
+      "page": 11
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Support with targeted requests",
+      "stance": "mixed",
+      "description": "Supports several elements of MISO's filing and asks FERC to tailor it.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Consider advanced technologies",
+      "stance": "support",
+      "description": "Supports consideration of alternative transmission and grid-enhancing technologies.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Firm service step up",
+      "stance": "support",
+      "description": "Supports step-up arrangements that can facilitate incremental firm service.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:non-computational-load-requirements",
+      "name": "Tailor to the demand driving the rules",
+      "stance": "mixed",
+      "description": "Asks FERC to avoid unnecessary burdens on traditional industrial and critical energy infrastructure.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5454",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5454_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

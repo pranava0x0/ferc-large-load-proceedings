@@ -1,0 +1,79 @@
+{
+  "accession": "20261216-5435",
+  "filer": "Verrus LLC",
+  "org_type": "demand_flex",
+  "target": "CAISO's large load tariff amendment",
+  "overall_summary": "Verrus supports CAISO's flexible interim load interconnection and asks FERC to accept it, but says it is only an interim service. It asks FERC to deny CAISO's request to conclude the show cause proceeding and to direct CAISO to file a permanent flexible service.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Verrus supports CAISO’s proposal to allow large loads taking FILI to energize before the network upgrades needed for firm service are complete, subject to temporary curtailment based on identified contingencies and operating conditions.",
+      "concern": "Supports the interim service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The Commission should accept it.",
+      "concern": "Accept the interim service.",
+      "bins": [
+        "pr:flex",
+        "rg:caiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "FILI is, however, an interim service only.",
+      "concern": "The service is interim only.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Accept interim service, require permanent service",
+      "stance": "mixed",
+      "description": "Supports CAISO's interim service and says it does not cure the lack of a permanent flexible transmission service.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "Accept the interim service",
+      "stance": "support",
+      "description": "Asks FERC to accept CAISO's flexible interim load interconnection.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5435",
+  "proceeding": "sc-caiso",
+  "docket": "EL26-71-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5435_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

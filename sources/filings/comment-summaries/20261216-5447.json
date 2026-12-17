@@ -1,0 +1,79 @@
+{
+  "accession": "20261216-5447",
+  "filer": "Coalition of Midwest Power Producers, Inc.",
+  "org_type": "generator_ipp",
+  "target": "MISO's large load filing",
+  "overall_summary": "COMPP says successful integration of large loads depends on transparent, predictable and enforceable procedures and that MISO's proposed tariff lacks them. It asks FERC to urge MISO to establish standardized, transparent and enforceable large load study procedures and timelines.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The successful integration of large loads within MISO’s footprint depends upon transparent, predictable, and enforceable procedures.",
+      "concern": "Integration depends on enforceable procedures.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "Without such certainty, large-load developers face significant commercial and regulatory risks that may delay or undermine otherwise viable projects.",
+      "concern": "Uncertainty delays viable projects.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "COMPP respectfully requests that the Commission urge MISO to establish standardized, transparent, and enforceable large load study procedures and timelines as part of its LLPR.",
+      "concern": "Urge enforceable study procedures and timelines.",
+      "bins": [
+        "pr:study",
+        "rg:miso"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Enforceable study procedures and timelines",
+      "stance": "oppose",
+      "description": "Says MISO's tariff leaves study procedures and timelines unenforceable and asks FERC to urge standardized, transparent and enforceable ones.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "Add procedures to the review",
+      "stance": "mixed",
+      "description": "Asks FERC to urge MISO to add enforceable study procedures to its large load review.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5447",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5447_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

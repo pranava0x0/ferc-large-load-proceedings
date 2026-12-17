@@ -1,0 +1,77 @@
+{
+  "accession": "20261216-5400",
+  "filer": "Minnesota Department of Commerce, Iowa Office of Consumer Advocate, Citizens Utility Board of Michigan, Indiana Office of Utility Consumer Counselor, Citizens Utility Board of Wisconsin, Citizens Utility Board of Minnesota, Office of the Illinois Attorney General and Alliance for Affordable Energy",
+  "org_type": "consumer_advocate",
+  "target": "MISO's large load filing",
+  "overall_summary": "The consumer advocates protest MISO's filing. They say MISO has not shown it is just and reasonable and, if FERC does not reject it, ask FERC to condition acceptance on transparency measures, advanced transmission technology modeling, and direct assignment of large load network upgrade costs instead of rolling them into rates.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "As demonstrated below, MISO has failed to demonstrate that the Tariff provisions contained in the Omnibus Filing are just and reasonable and not unduly discriminatory.",
+      "concern": "MISO has not shown the filing is just and reasonable.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "If the Commission does not reject the Omnibus Filing, it should only accept it subject to the following conditions",
+      "concern": "Accept only with conditions.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The Commission should direct MISO to revise Attachment LLL to (1) remove the option for Transmission Owners to roll Large Load Network Upgrade costs into their transmission rates and instead, direct-assign all incremental costs of Network Upgrades.",
+      "concern": "Direct-assign upgrade costs instead of rolling them in.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 15
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Reject or condition acceptance",
+      "stance": "oppose",
+      "description": "Say MISO has not shown its filing is just and reasonable and ask FERC to reject it or accept it only with conditions.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Direct assignment of upgrade costs",
+      "stance": "oppose",
+      "description": "Ask FERC to remove the option to roll large load upgrade costs into transmission rates and to direct-assign incremental costs.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5400",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5400_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

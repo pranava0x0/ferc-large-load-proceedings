@@ -1,0 +1,77 @@
+{
+  "accession": "20261216-5426",
+  "filer": "Data Center Coalition",
+  "org_type": "data_center",
+  "target": "MISO's large load filing",
+  "overall_summary": "The Data Center Coalition generally supports MISO's single study process but says FERC must reject the filing because MISO has not shown it just, reasonable and not unduly discriminatory. If MISO consents to modification or severance, FERC could accept parts, and the coalition asks for tariff rules on transmission owner studies and cost allocation.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "DCC believes that the Commission is required to reject the Filing on the basis that it has not been shown to be just, reasonable, and not unduly discriminatory or preferential.",
+      "concern": "Reject the filing.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "If MISO consents to modification or severance of components of its Filing, then there may be aspects of the current Filing that the Commission could accept as just and reasonable.",
+      "concern": "Some parts could be accepted if severed or modified.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "The Commission should direct MISO to include in its Tariff a method for allocating the costs of Large Load Network Upgrades and ITO-Large Load Network Upgrades.",
+      "concern": "Put a cost allocation method in the tariff.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 15
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Reject, or accept severed parts",
+      "stance": "oppose",
+      "description": "Says FERC must reject the filing but could accept parts if MISO consents to modification or severance.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Cost allocation method in the tariff",
+      "stance": "oppose",
+      "description": "Asks FERC to direct MISO to include a method for allocating upgrade costs in its tariff.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5426",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5426_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}
