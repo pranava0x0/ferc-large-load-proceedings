@@ -1,0 +1,126 @@
+{
+  "accession": "20261214-5442",
+  "filer": "Sierra Club, Natural Resources Defense Council, Environmental Defense Fund and Sustainable FERC Project",
+  "org_type": "enviro",
+  "target": "NYISO's large load filing",
+  "overall_summary": "The public interest organizations support most of NYISO's framework and ask FERC to approve it with changes. They want the 25 MW resource adequacy threshold rejected or cumulative impacts counted, the 15-year sunset rejected, tighter transition rules, and a clarification that New York may adopt more protective requirements.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "PIOs encourage the Commission to approve the bulk of NYISO’s proposal.",
+      "concern": "Approve most of the proposal.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "PIOs also support requiring large loads to associate with resources that are new capacity suppliers and which do not already satisfy NYISO’s reliability planning process inclusion criteria.",
+      "concern": "Require new capacity from associated resources.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Second, PIOs support establishing non-firm withdrawal service and allowing large loads to combine firm and non-firm withdrawal service.",
+      "concern": "Supports non-firm service and combinations.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "NYISO’s proposed resource adequacy requirements must be clarified or modified to (i) reject the 25 MW impact threshold or, alternatively, account for cumulative impacts; (ii) reject the 15-year sunset of resource adequacy requirements",
+      "concern": "Drop the 25 MW threshold and the 15-year sunset.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "text": "the Commission should clarify that acceptance of NYISO’s filing neither limits New York State’s authority to establish complementary and more protective requirements within its jurisdiction",
+      "concern": "Preserve state authority to go further.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 14
+    },
+    {
+      "id": 6,
+      "text": "For the foregoing reasons, PIOs respectfully request the Commission accept NYISO’s filing subject to the clarifications and modifications discussed above.",
+      "concern": "Accept with clarifications and modifications.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 14
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Accept with modifications",
+      "stance": "mixed",
+      "description": "Supports the bulk of NYISO's framework and asks FERC to accept it subject to clarifications and modifications.",
+      "quote_ids": [
+        1,
+        6
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Tighten resource adequacy rules",
+      "stance": "mixed",
+      "description": "Supports requiring large loads to bring new capacity but asks FERC to reject the 25 MW threshold or count cumulative impacts and to reject the 15-year sunset.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Non-firm service avoids needless buildout",
+      "stance": "support",
+      "description": "Supports non-firm withdrawal service and combining it with firm service to avoid unnecessary infrastructure.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "State authority preserved",
+      "stance": "mixed",
+      "description": "Asks FERC to clarify that acceptance does not limit New York's authority to set more protective requirements.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5442",
+  "proceeding": "sc-nyiso",
+  "docket": "EL26-69-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5442_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "adequacy",
+      "retail"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

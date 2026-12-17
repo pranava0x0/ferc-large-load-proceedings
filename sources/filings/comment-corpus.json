@@ -331,6 +331,17 @@
   "tokens": 10118
  },
  {
+  "accession": "20261216-5428",
+  "slug": "rec-20261216-5428",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-513-000",
+  "filer": "Verrus LLC",
+  "filed": "2026-12-16",
+  "title": "Comments of Verrus LLC on Pacific Gas and Electric Company’s 11/16/2026 tariff filing",
+  "source_text": "sources/filings/text/20261216-5428_001.txt",
+  "tokens": 1490
+ },
+ {
   "accession": "20261216-5432",
   "slug": "rec-20261216-5432",
   "proceeding": "caiso-large-load",
@@ -362,6 +373,17 @@
   "title": "Comments of Google LLC in support of the California Independent System Operator Inc.’s proposed tariff revisions",
   "source_text": "sources/filings/text/20261216-5445_001.txt",
   "tokens": 5916
+ },
+ {
+  "accession": "20261216-5455",
+  "slug": "rec-20261216-5455",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filer": "American Petroleum Institute",
+  "filed": "2026-12-16",
+  "title": "Comments of the American Petroleum Institute on California Independent System Operator Corporation’s 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261216-5455_001.txt",
+  "tokens": 2516
  },
  {
   "accession": "20261216-5457",
@@ -2036,6 +2058,17 @@
   "title": "Limited Protest of Verrus LLC re Midcontinent Independent System Operator, Inc.’s proposed filings",
   "source_text": "sources/filings/text/20261216-5418_001.txt",
   "tokens": 10100
+ },
+ {
+  "accession": "20261216-5441",
+  "slug": "rec-20261216-5441",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filer": "Tract Holding Company I, LLC",
+  "filed": "2026-12-16",
+  "title": "Motion to Intervene, Protest, and Request for Clarification of Tract Holding Company I, LLC re Midcontinent Independent System Operator, Inc.’s 11/16/2026…",
+  "source_text": "sources/filings/text/20261216-5441_001.txt",
+  "tokens": 4622
  },
  {
   "accession": "20260629-5029",

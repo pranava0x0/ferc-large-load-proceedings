@@ -1,0 +1,100 @@
+{
+  "accession": "20261214-5429",
+  "filer": "Multiple Intervenors",
+  "org_type": "industrial",
+  "target": "the New York Transmission Owners' large load filing",
+  "overall_summary": "Multiple Intervenors generally supports the New York Transmission Owners' filing because it recovers upgrade costs from large loads over a compressed 15-year period. It asks FERC to obtain clarification of how compressed recovery, deferred revenue credits and post-period costs fit together so existing customers are not left with costs.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "In general, MI supports the NYTOs’ Filing because its framework for the proposed recovery of upgrade costs directly from Large Load customers, coupled with the compressed recovery period, provide a foundation for accommodating new Large Load development while reducing the risk that unrecovered costs attributable to those investments will be shifted to existing customers.",
+      "concern": "Supports direct recovery from large loads.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "MI supports the NYTOs’ proposal to recover upgrade costs over a 15-year Assessment Period.",
+      "concern": "Supports the 15-year recovery period.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "Accordingly, MI requests that the Commission obtain further clarification regarding these issues to ensure that the relationship among the compressed recovery method, deferred-revenue crediting, and the continuing responsibility for post-Assessment Period costs is understood and does not inadvertently result in cost shifts to existing customers.",
+      "concern": "Clarify how compressed recovery and later costs fit together.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "MI is encouraged by the proposed CRA’s prohibition against double recovery through wholesale transmission or retail delivery rates of revenue requirements already recovered from the Large Load customer.",
+      "concern": "Welcomes the bar on double recovery.",
+      "bins": [
+        "pr:cost",
+        "th:retail"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Large loads should fund upgrades",
+      "stance": "mixed",
+      "description": "Supports recovery of upgrade costs from large loads over 15 years and the bar on double recovery, and asks FERC to obtain clarification of post-period cost treatment so existing customers are not charged.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Compressed recovery limits stranded cost",
+      "stance": "support",
+      "description": "Says recovering costs over 15 years instead of the assets' 40-year lives reduces stranded cost risk.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Keep state and federal coordination",
+      "stance": "support",
+      "description": "Values the cooperative federalism approach and the reporting that lets regulators verify no double recovery.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5429",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-529-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5429_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit",
+      "retail"
+    ],
+    "rg": []
+  }
+}

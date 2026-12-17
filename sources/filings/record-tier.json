@@ -18304,6 +18304,27 @@
   ]
  },
  {
+  "accession": "20261216-5428",
+  "dockets": [
+   "ER27-513-000"
+  ],
+  "filed": "2026-12-16",
+  "filer": "Verrus LLC",
+  "description": "Comments of Verrus LLC on Pacific Gas and Electric Company’s 11/16/2026 tariff filing under ER27-513.",
+  "title": "Comments of Verrus LLC on Pacific Gas and Electric Company’s 11/16/2026 tariff filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5428",
+  "files": [
+   {
+    "label": "2026-12-16 - Verrus Comments ER27-513 (PG&E).pdf",
+    "bytes": 677758,
+    "sha256": "cb019dcf32b34ca9dcb0f6d1917143efe5e1609684c220a23bbdc27831724bc6",
+    "text": "sources/filings/text/20261216-5428_001.txt",
+    "pages": 6
+   }
+  ]
+ },
+ {
   "accession": "20261216-5432",
   "dockets": [
    "ER27-521-000"
@@ -18394,6 +18415,28 @@
     "sha256": "52cf19696fe1754cff3f5864ba2923c52cfb14b32dad29362fe74711ccd1400e",
     "text": "sources/filings/text/20261216-5439_001.txt",
     "pages": 22
+   }
+  ]
+ },
+ {
+  "accession": "20261216-5441",
+  "dockets": [
+   "EL26-70-000",
+   "ER27-526-000"
+  ],
+  "filed": "2026-12-16",
+  "filer": "Tract Holding Company I, LLC",
+  "description": "Motion to Intervene, Protest, and Request for Clarification of Tract Holding Company I, LLC re Midcontinent Independent System Operator, Inc.’s 11/16/2026 filing under ER27-526, et al.",
+  "title": "Motion to Intervene, Protest, and Request for Clarification of Tract Holding Company I, LLC re Midcontinent Independent System Operator, Inc.’s 11/16/2026…",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5441",
+  "files": [
+   {
+    "label": "2026 1216 Tract MTI Protest and Request for Clarification ER27-526.pdf",
+    "bytes": 180311,
+    "sha256": "856e178f39270171277ba9f9e8ed28edf0d568dea5df587c8120658b2357e559",
+    "text": "sources/filings/text/20261216-5441_001.txt",
+    "pages": 17
    }
   ]
  },
@@ -18499,6 +18542,27 @@
     "sha256": "a16180d6e91b3bfe206a3500b11d1c9109623d679b09205d60b32eff15b5d794",
     "text": "sources/filings/text/20261216-5454_001.txt",
     "pages": 12
+   }
+  ]
+ },
+ {
+  "accession": "20261216-5455",
+  "dockets": [
+   "ER27-532-000"
+  ],
+  "filed": "2026-12-16",
+  "filer": "American Petroleum Institute",
+  "description": "Comments of the American Petroleum Institute on California Independent System Operator Corporation’s 11/16/2026 filing under ER27-532.",
+  "title": "Comments of the American Petroleum Institute on California Independent System Operator Corporation’s 11/16/2026 filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5455",
+  "files": [
+   {
+    "label": "API - FERC - CAISO - ER27-532 - Final.pdf",
+    "bytes": 183700,
+    "sha256": "62ef74f4e03fe47541b615fbb2152b8eec62dfb3b26e003d31be3588e9262e46",
+    "text": "sources/filings/text/20261216-5455_001.txt",
+    "pages": 11
    }
   ]
  },

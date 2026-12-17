@@ -1,0 +1,85 @@
+{
+  "accession": "20261214-5411",
+  "filer": "Village of Ilion, New York",
+  "org_type": "other",
+  "target": "NYISO's large load filing",
+  "overall_summary": "Ilion, acting through its municipal electric utility, supports NYISO's study, reliability and readiness objectives. It asks FERC to treat Turin's signed NYPA and Ilion study agreements as meeting the Transition Group A requirement, or give a diligence-conditioned period or a project-specific waiver, for the Remington site projects.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Ilion supports the substantive study, reliability, and readiness objectives of NYISO’s proposed Large Load Integration Procedures.",
+      "concern": "Supports the procedures' aims.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Accordingly, Ilion respectfully requests that the Commission: (1) find that the timely NYPA and IMEU agreements completed and transmitted no later than November 16, 2026 satisfy the applicable Transition Group A facilities-study readiness requirement",
+      "concern": "Treat the signed agreements as meeting the Group A requirement.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "In addition to its merits as a Large Load Project, this project represents an opportunity to address the profound economic consequences resulting from the loss of Remington Arms after 200 years of manufacturing operations in the Village of Ilion.",
+      "concern": "Redevelopment would address the loss of Remington Arms.",
+      "bins": [
+        "topic:site-redevelopment"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Supports the study and readiness aims",
+      "stance": "support",
+      "description": "Supports the substantive study, reliability and readiness objectives of the procedures.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Treat signed agreements as meeting Group A",
+      "stance": "mixed",
+      "description": "Asks FERC to find the NYPA and Ilion utility agreements satisfy the facilities-study requirement, or to allow time or a waiver to complete the rest.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:site-redevelopment",
+      "name": "Remington site redevelopment",
+      "stance": "support",
+      "description": "Says the project would address the economic loss from the closure of Remington Arms.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5411",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5411_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

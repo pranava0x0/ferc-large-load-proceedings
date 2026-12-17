@@ -1,0 +1,69 @@
+{
+  "accession": "20261214-5426",
+  "filer": "New York Power Authority",
+  "org_type": "other",
+  "target": "the New York Transmission Owners' large load filing",
+  "overall_summary": "NYPA asks for clarifying edits so that nothing in the transmission owners' filing waives its status as a non-jurisdictional entity under section 201(f) of the Federal Power Act. It wants the tariff to say NYPA and LIPA cost allocation, security and recovery follow their own legal requirements.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "to ensure that nothing in the Filing shall be construed as modifying, impairing, or waiving NYPA's rights and status as a non-jurisdictional entity under Section 201(f) of the Federal Power Act",
+      "concern": "Filing must not waive NYPA's non-jurisdictional status.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "For NYPA and LIPA, as non-jurisdictional transmission owners, all agreements and related actions concerning the allocation and recovery of costs for required Attachment Facilities and Network Upgrades—including the posting of security, the charging and recovery of assigned costs, and related construction and other agreements will be governed by each applicable authority’s then-current legal requirements, standards, procedures, business practices, and form agreements.",
+      "concern": "Proposed tariff language for NYPA and LIPA agreements.",
+      "bins": [
+        "th:retail",
+        "pr:cost"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Preserve non-jurisdictional status",
+      "stance": "mixed",
+      "description": "Asks for language confirming NYPA and LIPA remain non-jurisdictional under the Federal Power Act.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Own rules for NYPA cost agreements",
+      "stance": "mixed",
+      "description": "Asks that cost allocation, security and recovery agreements for NYPA and LIPA follow their own authorities' requirements.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5426",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-529-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5426_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "retail"
+    ],
+    "rg": []
+  }
+}

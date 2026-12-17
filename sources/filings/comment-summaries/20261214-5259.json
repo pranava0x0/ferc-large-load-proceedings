@@ -1,0 +1,151 @@
+{
+  "accession": "20261214-5259",
+  "filer": "Kristen Shuey",
+  "org_type": "individual",
+  "target": "NYISO's large load filing",
+  "overall_summary": "A Herkimer County resident supports NYISO's firm and non-firm sorting but asks FERC to approve the filing only with conditions. The conditions are full, annually reset security for upgrade costs, no stranded costs for Ilion's ratepayers, no waiver of those protections for State Exempt projects, and no firm rights from queue position before studies finish.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support the filing in part, and I ask the Commission to approve it only with the protections below.",
+      "concern": "Supports the filing in part, with conditions.",
+      "bins": [
+        "rg:nyiso",
+        "th:credit"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "I support NYISO sorting large loads by their effect on resource adequacy",
+      "concern": "Backs sorting loads by resource adequacy effect.",
+      "bins": [
+        "th:adequacy",
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "A project that degrades resource adequacy by more than 25 MW should not get firm service for free.",
+      "concern": "Firm service should not be free when it harms adequacy.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "an exemption must not exempt a project from paying for the upgrades it causes, from posting security, or from the resource-adequacy test in substance.",
+      "concern": "State Exempt projects must still pay and post security.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "Interim queue positions should not create firm service rights, or cost commitments for Ilion, before those studies are complete.",
+      "concern": "Queue position should not create firm rights before studies finish.",
+      "bins": [
+        "pr:study",
+        "th:procedure"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Approve only with protections",
+      "stance": "mixed",
+      "description": "Supports the filing in part and asks FERC to approve it only with conditions on security, stranded costs and State Exempt projects, or set it for further process.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Keep the resource adequacy test",
+      "stance": "support",
+      "description": "Backs sorting loads by resource adequacy effect and says a load that degrades adequacy by more than 25 MW should not get firm service for free.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Keep the firm and non-firm split",
+      "stance": "support",
+      "description": "Supports firm service only where adequacy is not harmed, curtailable service for the rest and a 15-year paired supply route back to firm.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Exempt projects still pay for upgrades",
+      "stance": "mixed",
+      "description": "Says no State Exempt designation may waive payment for the upgrades a project causes.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Real, annually reset security",
+      "stance": "mixed",
+      "description": "Asks that security be posted before construction, reset each year to cover remaining cost, drawable on default, and posted by exempt projects too.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "No firm rights before studies finish",
+      "stance": "mixed",
+      "description": "Says interim queue positions should not create firm service rights or cost commitments before facilities studies are complete.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Studies take years",
+      "stance": "neutral",
+      "description": "Notes NYISO's study cycles take about a year and a half to two years.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5259",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5259_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "credit",
+      "procedure"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

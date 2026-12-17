@@ -1,0 +1,108 @@
+{
+  "accession": "20261214-5445",
+  "filer": "Sierra Club, Natural Resources Defense Council, Environmental Defense Fund and Sustainable FERC Project",
+  "org_type": "enviro",
+  "target": "the New York Transmission Owners' large load filing",
+  "overall_summary": "The public interest organizations support the transmission owners' proposal that large loads pay all costs of the upgrades they cause, the covenant against recovering those costs from other customers, and the operating terms. They ask FERC to accept the filing with two limited clarifications on revenue credits and the explanation of rate treatment.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "PIOs support the NYTOs’ proposal to recover all costs from large loads, via agreements directly with large loads such as the proposed Cost Recovery Agreement and the Security Agreement, for network upgrades and attachment facilities caused by large loads.",
+      "concern": "Large loads should pay all upgrade costs.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "PIOs request two limited clarifications associated with that covenant and NYTOs’ proposed OATT section 44.12.1.8.",
+      "concern": "Two clarifications on the covenant against recovery from others.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Finally, PIOs support NYTOs’ proposed tariff revisions regarding operating terms to address curtailment authority and to ensure that NYISO makes non-firm service available only where it can address identified reliability concerns.",
+      "concern": "Supports operating terms on curtailment and non-firm service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "For the foregoing reasons, PIOs encourage the Commission to accept NYTOs’ filing with limited clarifications.",
+      "concern": "Accept with limited clarifications.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Accept with limited clarifications",
+      "stance": "mixed",
+      "description": "Encourages FERC to accept the transmission owners' filing with limited clarifications.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Large loads pay and others are credited",
+      "stance": "mixed",
+      "description": "Supports full cost recovery from large loads and the covenant against recovery from other customers, and asks for clarification of revenue credits and the explanation of rate treatment.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Direct agreements and security",
+      "stance": "support",
+      "description": "Supports the cost recovery and security agreements with large loads.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Operating terms for non-firm service",
+      "stance": "support",
+      "description": "Supports operating terms that address curtailment authority and limit non-firm service to cases where it addresses reliability concerns.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5445",
+  "proceeding": "sc-nyiso",
+  "docket": "EL26-69-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5445_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}
