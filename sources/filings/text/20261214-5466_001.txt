@@ -1,0 +1,407 @@
+--- PAGE 1 ---
+1 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+ 
+New York Independent System Operator, 
+Inc. 
+ 
+) 
+) 
+) 
+ 
+ 
+ 
+ 
+ 
+                               Docket No.ER27-517 
+ 
+                      
+                      
+COMMENTS OF THE AMERICAN PETROLEUM INSTITUTE 
+ 
+I. 
+Introduction  
+Pursuant to the November 16, 2026 Federal Energy Regulatory Commission 
+("Commission" or "FERC") filing1 of the New York Independent System Operator, Inc. 
+("NYISO") proposing Large Load Integration Procedures ("LLIP") and related market 
+participation provisions ("Filing"), the American Petroleum Institute ("API") respectfully 
+submits these comments. The Filing proposes a new framework for evaluating Large Load 
+interconnections, determining Firm and Non-Firm Withdrawal Service, addressing Co-Located 
+and Partner Resources, and establishing operational and wholesale market requirements.  
+API2 supports the Commission's continued efforts to promote the reliable, efficient, and 
+timely integration of new Large Loads. The rapid development of hyperscale data centers and 
+other emerging computational loads presents legitimate planning, operational, and resource 
+adequacy challenges that warrant clear rules and transparent procedures. At the same time, 
+policies developed in response to the unprecedented scale, speed, concentration, and uncertainty 
+ 
+1 New York Independent System Operator, Inc., Proposed Revisions Regarding the Integration of Large Loads, Docket No. ER27-517-000 
+(November 16, 2026) 
+2 API is a national trade association representing approximately 600 member companies involved in all aspects of the oil and natural gas industry. 
+API’s members include producers, refiners, suppliers, pipeline operators, and liquefied natural gas (LNG) exporters, as well as service, supply 
+and technology companies that support all segments of the industry. API has a substantial interest in this proceeding because its members operate 
+facilities that rely on electric service and may be affected by proposed Large Load frameworks. API's members also produce and deliver the 
+natural gas necessary to support reliable electric generation and, in certain instances, generate electricity for delivery to the grid and third-party 
+customers. API advances its policy priorities by collaborating with industry, government and public stakeholders to promote continued 
+availability of our nation’s abundant oil and natural gas resources for a more secure energy future.  Available at: https://www.api.org/ .
+--- PAGE 2 ---
+2 
+associated with emerging computational loads should recognize the fundamental differences 
+between those loads and traditional industrial customers, including facilities supporting oil and 
+natural gas production, processing, transportation, storage, liquefaction, and refining. Many of 
+these facilities have operated for decades, are already incorporated into utility forecasting and 
+transmission planning processes, and have development timelines, operating characteristics, 
+interconnection profiles, and business drivers that differ significantly from emerging 
+computational loads. Policies designed to address one category of load should not automatically 
+apply to another.  
+API supports several constructive elements of NYISO’s proposal, including its exemption 
+for Critical Electric System Infrastructure Loads and other essential services, consideration of 
+advanced transmission technologies, flexible combinations of Firm and Non-Firm Withdrawal 
+Service, recognition of associated generation, and a process for non-computational loads to seek 
+exemptions from specified performance requirements. API supports targeted clarifications and 
+modifications to ensure the framework remains focused on the planning challenges it is intended 
+to address, protects previously served demand, accounts for critical energy infrastructure, and 
+facilitates fuel-neutral investment in reliable generation and the infrastructure necessary to 
+support it.  
+API nevertheless requests several modifications and clarifications in NYISO’s proposed 
+framework. In particular, the Commission should ensure that: 
+• the definition of Large Load reflects the scale, pace, concentration, and planning 
+uncertainty associated with emerging computational demand rather than relying 
+on a megawatt threshold alone;
+--- PAGE 3 ---
+3 
+• existing industrial demand and critical oil and natural gas infrastructure receive 
+durable and appropriately tailored protection;  
+• NYISO adequately accounts for broader energy infrastructure needs for its 
+proposed $200/MWh Non-Firm Withdrawal Service bid cap;  
+• advanced transmission technologies are evaluated on practical reliability, cost, 
+schedule, and deployment considerations, including impacts on nearby pipelines;  
+• the framework preserves flexible partial Firm and Non-Firm Withdrawal Service 
+for facilities using Co-Located generation;  
+• the transmission and reliability benefits of Co-Located generation are recognized;  
+• Large Load integration planning recognizes the need for natural gas supply, fuel 
+deliverability, pipeline capacity, storage, and supporting infrastructure;  
+• NYISO maintains a workable exemption process for specified performance 
+requirements applicable to non-computational loads;  
+• previously served demand remains protected when existing facilities undertake 
+ordinary maintenance, upgrades, modernization, or material incremental 
+expansions; and  
+• Associated Resource arrangements remain fuel-neutral and accommodate 
+qualifying Co-Located and Partner Resources. 
+Subject to these clarifications and modifications, API believes NYISO’s proposal can 
+provide a constructive framework for integrating emerging demand without imposing 
+unnecessary barriers to continued investment in traditional industrial facilities and critical energy 
+infrastructure.
+--- PAGE 4 ---
+4 
+II. 
+The Large Load Definition Should Better Reflect the Planning Characteristic 
+Driving the Proceeding  
+NYISO proposes to define a Large Load generally as commercial or industrial load with 
+a peak demand of 50 MW or more at a single site or in close proximity, behind one or more 
+points of interconnection, connected to the New York State Transmission System. Its close-
+proximity test includes both a two-mile/two-electrical-bus criterion and location in the same 
+Capacity Region.  
+API recognizes the need for clear and administrable thresholds, but a megawatt threshold 
+alone does not identify the scale, speed, concentration, forecast uncertainty, or development 
+characteristics that prompted these reforms. Traditional oil and natural gas production, 
+processing, pipeline, storage, LNG, and refining facilities differ materially from emerging 
+computational loads in their operating profiles, development timelines, business drivers, and 
+planning history. A new 50 MW data center campus may present substantially different 
+forecasting and interconnection risks from an industrial facility undertaking a planned 
+modernization or expansion.  
+API respectfully requests that the Commission ensure that the definition and its 
+application account for these differences, rather than automatically subjecting traditional 
+industrial and critical energy facilities to requirements designed for a distinct category of 
+emerging demand. At a minimum, NYISO should provide clear, durable treatment for existing 
+facilities and critical oil and natural gas infrastructure, while retaining generally applicable 
+reliability and interconnection obligations. This would align the new framework more closely 
+with the underlying planning challenge without creating a blanket exemption from safe and 
+reliable service requirements.
+--- PAGE 5 ---
+5 
+III. 
+API Supports Exemptions for Essential and Critical Electrical System 
+Infrastructure Load and Protection of Existing Loads  
+API supports NYISO’s proposal to exclude public safety facilities, providers of essential 
+services, station service, and Critical Electric System Infrastructure Loads from the Large Load 
+integration procedures (“LLIP”). NYISO explains that delays or service limitations affecting 
+such facilities could have significant public-welfare consequences and appropriately leaves these 
+projects subject to applicable transmission owner interconnection procedures.  
+While many oil and gas facilities are included as examples in NYISO’s Critical Electric 
+System Infrastructure Load3, API supports explicit consideration of infrastructure essential to 
+producing, processing, transporting, storing, and delivering oil and natural gas as part of the 
+critical designation in the framework. Interruptions or delays at pipeline compressor stations, gas 
+processing and storage facilities, LNG infrastructure, and other critical energy assets can have 
+consequences beyond the facility itself, including for fuel delivery to electric generators and 
+other consumers. API therefore encourages the Commission and NYISO to clarify how critical 
+oil and natural gas facilities are treated and to establish an appropriately tailored exclusion or 
+comparable protection where their functions and operational characteristics justify it. API does 
+not suggest that every oil and natural gas load is automatically within NYISO’s proposed Critical 
+Electric System Infrastructure Loads definition. Accordingly, that scope should be expressly 
+clarified.  
+API further urges that previously served demand remain protected from retroactive Large 
+Load treatment. Existing industrial customers made long-term investments under known service 
+arrangements, and utilities have already incorporated much of this demand into planning and 
+ 
+3 New York Independent System Operator, Inc. (“NYISO”), Critical Electric System Infrastructure Load (CESIL) Examples, at 1 (Sept. 2022), 
+available at https://www.nyiso.com.
+--- PAGE 6 ---
+6 
+operations. Any study of genuinely new incremental demand should be limited to the 
+incremental change and should not reclassify or reopen the facility’s existing demand. This 
+principle is consistent with NYISO’s recognition that existing manufacturing load has long been 
+managed with an understanding of its reliability impacts. 
+IV. 
+NYISO’s Proposed Non-Firm Bid Cap Should Account for Broader Energy 
+Infrastructure Needs 
+NYISO proposes that the Non-Firm Withdrawal Service portion of a Large Load 
+participating in a Co-Located and Limited Load Configuration ("CLLC") be subject to a 
+maximum Energy Withdrawal Bid Price of $200/MWh. The cap is intended to permit market-
+based curtailment when the applicable nodal price reaches the threshold, rather than relying 
+principally on manual action. NYISO ties the number to a five-percent shift-factor materiality 
+threshold derived from NERC’s Transmission Loading Relief framework and to NYISO’s 
+existing transmission scarcity pricing design. 
+API recognizes the importance of transparent, predictable market rules that maintain 
+transmission reliability and preserve the priority of firm service. API encourages NYISO to 
+monitor the effectiveness of the proposed $200/MWh maximum bid price, particularly during 
+periods of heightened system demand or market stress, and to consider adjustments as warranted 
+by market conditions and implementation experience. 
+API also encourages the Commission to ensure that the framework provides clear and 
+predictable requirements and appropriately accounts for the broader implications of the bid cap 
+on infrastructure investment decisions. In particular, the bid cap and associated transmission 
+service arrangements may influence how new Large Loads structure their energy supply and 
+infrastructure investments. While different service arrangements and generation configurations 
+may help reduce electricity withdrawals from the transmission system and alleviate transmission
+--- PAGE 7 ---
+7 
+constraints, they do not necessarily reduce the underlying demand for energy or the infrastructure 
+needed to reliably serve that demand. Rather, it may shift some of that demand to the natural gas 
+system, creating additional requirements for pipeline transportation capacity, storage, and 
+associated infrastructure. Accordingly, reductions in electricity withdrawals should not be 
+viewed in isolation from the fuel requirements necessary to support those reductions. 
+API therefore encourages the Commission and NYISO to consider the interaction 
+between electric transmission planning and natural gas infrastructure needs when evaluating 
+Large Load integration strategies. Whether new demand is served through firm electric service, 
+non-firm arrangements, or Co-Located and Partner Resources, the infrastructure necessary to 
+reliably meet that demand must be adequately planned for and developed. This consideration is 
+particularly important in New York, where existing natural gas pipeline constraints already 
+present challenges for the region. A comprehensive approach to Large Load integration should 
+recognize that accommodating new demand requires coordinated investment in electric 
+transmission, generation, natural gas pipelines, storage, and related infrastructure. Ultimately, 
+API encourages the Commission to ensure that NYISO’s energy withdrawal bid pricing 
+framework is appropriately justified and implemented in a manner that recognizes the broader 
+infrastructure implications of integrating new Large Loads. 
+V. 
+API Supports the Evaluation of Advanced Transmission Technologies 
+API supports NYISO’s proposal to require transmission owners, in the Facilities Study, 
+to consider alternative technologies that could reasonably address identified violations or 
+constraints, including static synchronous compensators, static VAR compensators, advanced 
+power-flow controls, transmission switching, synchronous condensers, voltage-source 
+converters, advanced conductors, and tower lifting, with an explanation of the results for each.
+--- PAGE 8 ---
+8 
+These technologies may increase capacity, efficiency, or controllability of existing 
+infrastructure and, where appropriate, help accommodate demand more quickly or cost-
+effectively than conventional construction alone. The evaluation should compare alternatives 
+with conventional upgrades based on actual reliability performance, cost, schedule, operability, 
+lifecycle requirements, equipment availability, permitting, and supply-chain constraints.  
+API also encourages NYISO to coordinate closely with owners and operators of nearby 
+pipelines and other critical energy infrastructure. As NYSIO evaluates these technologies, 
+however, transmission planning, permitting, and construction should account for potential 
+interactions with nearby pipelines and other critical energy infrastructure, including alternating 
+current (“AC”) interference and associated safety, integrity, and operational risks. Changes in 
+transmission voltage, capacity, configuration, or operating characteristics can affect nearby 
+pipelines and the mitigation systems designed to protect those assets. In some circumstances, AC 
+interference can contribute to accelerated corrosion and create pipeline integrity-management 
+challenges. Early coordination between electric transmission developers and pipeline operators is 
+therefore important to identify potential impacts, evaluate appropriate mitigation, and avoid 
+unintended safety or operational consequences. 
+API encourages continued coordination among the Commission, Pipeline and Hazardous 
+Materials Safety Administration (“PHMSA”), Department of Energy (“DOE”), RTOs and ISOs, 
+state agencies, electric utilities and transmission developers, and pipeline operators to improve 
+advance notification, information sharing, and coordination as new transmission facilities and 
+technologies are planned and deployed. Such coordination can help ensure that the benefits of 
+transmission expansion and advanced technologies are realized while protecting the safety and 
+integrity of existing energy infrastructure. Advanced transmission technologies should be part of
+--- PAGE 9 ---
+9 
+the solution, but the technology selected must be practical, available, reliable, and compatible 
+with surrounding infrastructure. 
+VI. 
+API Supports Flexible Partial Withdrawal Service, Including for Loads with Co-
+Located Resources 
+API supports NYISO’s ability to assign combinations of Firm and Non-Firm Withdrawal 
+Service based on a project’s resource adequacy and transmission security impacts and applicable 
+mitigation. NYISO explains that an Associated Resource may mitigate all or part of a resource-
+adequacy impact, enabling full or partial Firm Withdrawal Service, while remaining demand 
+may receive Non-Firm Withdrawal Service. The proposal also provides a Zero Withdrawal 
+Service option for qualifying Co-Located configurations.   
+This flexibility is particularly valuable where a facility has Co-Located generation 
+capable of reliably meeting part, but not all, of its demand. A customer should be able to request 
+and receive a studied amount of firm grid withdrawal capability commensurate with its actual 
+needs, while using on-site generation or accepting non-firm treatment for other portions of its 
+load. Such arrangements can avoid forcing an all-or-nothing choice between full firm grid 
+service and complete disconnection from the transmission system.  
+API also supports NYISO's recognition of Zero Withdrawal Service arrangements that 
+allow Large Loads to be served by on-site generation without relying on transmission system 
+withdrawals. However, such arrangements should not preclude associated generation from 
+subsequently seeking authorization to inject electricity onto the transmission system, subject to 
+applicable interconnection studies and reliability requirements. 
+API encourages NYISO to ensure that the CLLC model and related market rules preserve 
+this practical flexibility and do not create unnecessary obstacles for industrial customers with 
+distinct operating configurations.
+--- PAGE 10 ---
+10 
+VII. 
+Co-Located Generation can Provide Important Transmission and Reliability 
+Benefits 
+Co-located generation can reduce a facility’s actual withdrawals from the transmission 
+system, lower reliance on grid-supplied energy, provide operational flexibility, and in 
+appropriate circumstances reduce the transmission capability needed to serve the facility. 
+Properly studied, metered, and operated dispatchable on-site generation may also improve a 
+facility’s ability to maintain essential operations during constrained conditions. These benefits 
+should be recognized when evaluating the physical impacts of Large Loads and potential 
+network upgrades.  
+API therefore encourages the Commission to require NYISO to evaluate Co-Located 
+generation based on its actual configuration and demonstrated system impacts. Such an approach 
+can preserve appropriate responsibility for transmission services while recognizing investments 
+that reduce grid withdrawals, provide operational flexibility, and support reliable service to 
+Large Loads. 
+VIII. 
+Large Loads Integration Requires Natural Gas Supply and Supporting 
+Infrastructure 
+Accommodating substantial new electric demand requires more than new transmission 
+facilities and interconnection rules. Reliable, affordable electric service also depends on adequate 
+dispatchable generation and, where natural gas is used, sufficient pipeline transportation, storage, 
+and related fuel-delivery infrastructure. Natural gas remains a foundational fuel for electric 
+reliability, and new Large Loads may increase demand for natural gas both through grid-
+connected generation and through Co-Located generation. NYISO’s planning and resource 
+adequacy framework should therefore recognize fuel deliverability and the need for coordinated 
+investment in generation, electric transmission, pipelines, storage, and related infrastructure.
+--- PAGE 11 ---
+11 
+API encourages the Commission and NYISO to consider the broader energy 
+infrastructure implications of the Filing and to avoid relying on curtailment or customer-specific 
+generation arrangements as substitutes for timely infrastructure development. This does not 
+require NYISO to assume new jurisdiction over pipelines, but it does warrant appropriate 
+coordination with fuel suppliers, pipeline operators, state authorities, and other responsible 
+entities. 
+IX. 
+API Supports the Performance Requirement Exemption for Non-Computational 
+Large Loads  
+API supports NYISO’s proposal to permit a Non-Computational Large Load to request 
+an exemption from specified performance or protection-and-control requirements, including 
+certain ramp-rate, recovery, ride-through, reactive-power, voltage-phase-jump, and monitoring-
+relay requirements identified as eligible for exemption. NYISO recognizes that traditional 
+manufacturing and other non-computational facilities may have physical operating 
+characteristics that make certain standardized requirements impracticable. This recognition is 
+particularly important for oil and natural gas facilities, where equipment, process continuity, 
+safety systems, and operational constraints are unique from that of a computational load.  
+X. 
+Grandfathering and Material Modification Rules Should Not Penalize Routine 
+Maintenance and Modernization 
+NYISO proposes to treat an increase of 50 MW or more in peak gross load relative to the 
+baseline as a Material Modification for an existing load in service before June 18, 2026; a change 
+in load type and operational characteristics may trigger review at an increase of 10 MW or more. 
+For certain Large Load projects, cumulative increases of 10 MW or more and changes to the 
+Point of Interconnection can also constitute Material Modifications.
+--- PAGE 12 ---
+12 
+API appreciates NYISO’s recognition that existing manufacturing load differs from 
+newly proposed Large Loads and its higher 50 MW threshold for existing facilities that retain 
+their load type. However, routine maintenance, equipment replacement, safety and reliability 
+upgrades, environmental controls, process modernization, electrification, and similar lifecycle 
+investments can increase demand without fundamentally changing a facility’s role or introducing 
+the uncertainty associated with new computational load. Such changes should not automatically 
+expose previously served demand to the new LLIP or jeopardize existing service rights.  
+API therefore requests explicit clarification that an existing facility’s baseline demand 
+and established service arrangements remain protected following ordinary maintenance, 
+equipment replacement, and upgrades. Where genuinely new incremental demand warrants 
+further study, that review should be limited to the incremental demand and its demonstrated 
+system impacts, without reopening previously established service rights. 
+NYISO should also distinguish routine changes in equipment or industrial processes from 
+a substantive conversion in load type, such as redevelopment of a manufacturing site into a data 
+center. Clear criteria would reduce uncertainty and avoid discouraging investments that improve 
+industrial safety, efficiency, environmental performance, and reliability. 
+XI. 
+NYISO's Associated Resource Framework Should Remain Fuel-Neutral 
+API supports policies that facilitate timely interconnection of new Large Loads that bring 
+their own reliable generation, including through NYISO’s Co-Located and Partner Resource 
+Arrangements. Under the Filing, an Associated Resource generally must be a new Installed 
+Capacity Supplier, with a Co-Located Resource behind the same point of interconnection or a 
+Partner Resource in the same Capacity Region, and the relevant arrangement must satisfy a 15-
+year term.
+--- PAGE 13 ---
+13 
+The Commission should ensure that eligibility, accreditation, deliverability, and 
+continuing-performance rules are fuel-neutral and do not discriminate against dispatchable 
+natural gas generation. Generation technologies should be evaluated based on demonstrated 
+reliability contributions and their ability to satisfy applicable interconnection, capacity, 
+operational, and fuel-deliverability requirements, rather than preferences for particular fuel types. 
+Natural gas generation can be an important option for customers seeking dependable on-site or 
+associated supply, especially where firm and flexible service arrangements require predictable 
+output.  
+API also supports the flexibility to associate a Large Load with qualifying new 
+generation either behind the same point of interconnection or through a Partner Resource in the 
+same Capacity Region. This approach appropriately recognizes that reliable new generation need 
+not always be physically Co-Located with the demand it supports. NYISO should apply 
+transparent, fuel-neutral criteria that assess the resource’s actual capacity contribution, 
+deliverability, and performance, rather than imposing an unnecessary preference for a particular 
+location or technology. API further encourages NYISO to administer the new-resource and 15-
+year requirements in a manner that provides commercial certainty and a workable path for 
+qualifying projects. The proposal should facilitate viable new dispatchable capacity without 
+imposing unnecessary or duplicative obligations on existing industrial customers or ordinary 
+improvements to existing facilities. 
+XII. 
+Conclusion 
+API appreciates the Commission's and NYISO’s efforts to develop a regionally tailored 
+response to the challenges associated with emerging Large Loads. API supports the proposed 
+essential service and critical electric infrastructure exclusions, alternative transmission technology
+--- PAGE 14 ---
+14 
+evaluations, flexible partial withdrawal service, recognition of associated generation, and 
+performance exemptions for non-computational loads. Subject to the clarifications and 
+modifications discussed above, these features can support reliable integration of new demand 
+while preserving appropriate treatment of traditional industrial and critical energy facilities. 
+For the reasons discussed above, API respectfully requests that the Commission: 
+• direct NYISO to better tailor its Large Load definition to the planning 
+characteristics underlying this proceeding;  
+• preserve protection for existing demand and clarify appropriate exemptions or 
+comparable safeguards for critical oil and natural gas infrastructure;  
+• encourage NYISO to monitor the effectiveness of the $200/MWh non-firm bid 
+cap under varying market conditions and consider adjustments as warranted, 
+while adequately accounting for broader energy infrastructure needs;  
+• support the evaluation of advanced transmission technologies based on reliability, 
+cost, timing, feasibility, and coordination with nearby pipelines;  
+• preserve flexible partial Firm Withdrawal Service for customers with Associated 
+Resource;  
+• recognize demonstrated transmission and reliability benefits of Co-Located 
+generation;  
+• account for natural gas fuel deliverability and the pipeline, storage, and related 
+infrastructure necessary to support reliable generation and new demand;  
+• retain a transparent, workable process for exemptions from specified performance 
+requirements for non-computational loads;
+--- PAGE 15 ---
+15 
+• clarify that routine maintenance, modernization, and material modifications do 
+not automatically reclassify previously served demand, with appropriate study 
+focused on genuine incremental impacts; and  
+• ensure that Associated Resource rules remain fuel-neutral and recognize the 
+reliability contribution of qualifying Co-Located and Partner Resources. 
+These measures would help ensure that a framework developed in response to 
+extraordinary new computational load growth does not inadvertently discourage the domestic 
+energy infrastructure investment necessary to maintain reliable and affordable energy service. 
+Thank you for this opportunity to submit comments, and we look forward to providing additional 
+information and insight as needed. 
+ 
+Respectfully submitted, 
+ 
+Cynthia Niemeyer-Tieskoetter 
+Senior Policy Advisor 
+American Petroleum Institute 
+200 Massachusetts Avenue NW, Suite 1100 
+Washington, DC 20001 
+Email: NiemeyerC@api.org

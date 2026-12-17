@@ -1,0 +1,1592 @@
+--- PAGE 1 ---
+1 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+ 
+ 
+ 
+Southern California Edison 
+Company 
+) 
+) 
+Docket No. ER27-508-000 
+ 
+) 
+ 
+DCR Transmission, L.L.C. 
+) 
+Docket No. ER27-512-000 
+ 
+) 
+ 
+San Diego Gas & Electric 
+Company                               
+) 
+) 
+Docket No. ER27-521-000 
+ 
+) 
+ 
+Viridon Path 15 LLC 
+) 
+Docket No. ER27-523-000 
+ 
+) 
+ 
+Horizon West 
+Transmission, LLC 
+) 
+) 
+Docket No. ER27-530-000 
+ 
+) 
+ 
+California Independent 
+System Operator 
+Corporation 
+) 
+) 
+) 
+Docket No. ER27-532-000 
+ 
+) 
+ 
+GridLiance West LLC 
+) 
+Docket No. ER27-533-000 
+ 
+) 
+ 
+Trans Bay Cable LLC 
+) 
+Docket No. ER27-535-000 
+ 
+) 
+(Not Consolidated) 
+ 
+COMMENTS OF PACIFIC GAS AND ELECTRIC COMPANY 
+ 
+ 
+Pursuant to Rule 211 of the Federal Energy Regulatory Commission’s 
+(“Commission” or “FERC”) Rules of Practice and Procedure1 and the Combined Notices 
+of Filings issued in the above-captioned dockets,2 Pacific Gas and Electric Company 
+(“PG&E”) respectfully submits these comments on the large load proposals filed in the 
+above-captioned dockets and requests that the Commission accept the Participating 
+ 
+1 18 C.F.R. § 385.211 (2026). 
+2 Combined Notice of Filings #1, 91 Fed. Reg. 74,550, 74,551 (Nov. 19, 2026) (Docket Nos. ER27-
+508-000 and ER27-512-000); Combined Notice of Filings #1, 91 Fed. Reg. 75,506, 75,507 (Nov. 
+23, 2026) (Docket Nos. ER27-521-000, ER27-523-000, ER27-530-000, ER27-532-000, ER27-
+533-000, and ER27-535-000); Notice Granting Extension of Time, Docket Nos. ER27-508-000, 
+ER27-513-000, and ER27-521-000 (Nov. 25, 2026).
+--- PAGE 2 ---
+2 
+Transmission Owners’ (“PTOs”) tariffs (“TO Tariffs”) but direct the relevant PTOs to 
+modify and/or clarify their TO Tariffs on compliance or in a further filing as set forth 
+below.3  PG&E posits that the Commission can accept the proposed TO Tariff filings with 
+differences across certain issues but should require modification or clarification on the 
+fundamental issues that require consistency across the California Independent System 
+Operator Corporation (“CAISO”) region as identified below.   
+I. 
+INTRODUCTION 
+PG&E appreciates the substantial effort that the CAISO and the other PTOs 
+devoted to their filings and to coordinating through the CAISO stakeholder process.  PG&E 
+is generally supportive of those filings.  PG&E agrees that individual PTOs may reasonably 
+adopt different implementation details, such as application and study timelines, deposits, 
+and acceptable forms of security, that reflect differences among their facilities and service 
+territories.4  Two principles, however, are fundamental to the treatment of large loads 
+across the CAISO region and require a consistent approach to prevent costs from shifting 
+from large load to other customers in the region:  (1) the application of CAISO’s proposed 
+definition of large load should include all qualifying5 large load served by an eligible 
+customer6 that, in turn, takes transmission service over the CAISO Controlled Grid; and 
+ 
+3 Pursuant to Rule 214 of the Commission’s Rules of Practice and Procedure, PG&E filed motions 
+to intervene in the above captioned dockets.  
+4 See SCE Transmittal Letter, Docket No. ER27-508-000, at 3 (Nov. 16, 2026) (“SCE Transmittal 
+Letter”); CAISO Draft Final Proposal at 42, 44. 
+5 By qualifying, PG&E means load located at a single site or behind one or more point(s) of 
+interconnection to the CAISO Controlled Grid, and that has a peak load of 50 MW or greater in 
+accordance with the CAISO’s proposed definition. 
+6 The CAISO does not refer to wholesale transmission customers as “Eligible Customers” in the 
+same way as the OSC.  Rather, in the CAISO, an “Eligible Customer” is the Utility Distribution 
+Company (“UDC”) or Metered Subsystem (“MSS”) that procures transmission service and
+--- PAGE 3 ---
+3 
+(2) all the TO Tariffs should have cost responsibility protections in place to ensure large 
+loads pay for their use of the broader network transmission system and the costs of 
+reliability network upgrades.  Certain elements of the filings in the above-captioned 
+proceedings raise concerns for PG&E on one or both issues. 
+As explained below, PG&E is concerned that certain PTOs apply CAISO’s 
+proposed definition of large load based on how a large load customer physically 
+interconnects to an eligible customer, rather than on whether the eligible customer takes 
+transmission service on behalf of a large load, as contemplated in the Order to Show Cause 
+(“OSC”).7  In the CAISO region, the Utility Distribution Company (“UDC”) or Metered 
+Subsystem (“MSS”) is the eligible customer that procures and provides transmission 
+service over the CAISO Controlled Grid to end users.8  Because most large loads 
+interconnect to the CAISO Controlled Grid through a UDC or MSS, rather than directly to 
+the CAISO Controlled Grid, applying the definition based on how a large load physically 
+interconnects to its UDC or MSS would exclude most large loads from the CAISO’s 
+definition.9  Excluding these loads, and applying the definition inconsistently across PTOs, 
+risks failing to address the impacts of large load to the CAISO Controlled Grid, as the OSC 
+required.  
+ 
+provides service to large load end users.  PG&E refers to these entities as Transmission Customers 
+for Large Load (“TCLLs”), not Eligible Customers.  PG&E Transmittal Letter at 1, 5-6.   
+7 California Indep. Sys. Operator Corp., et al., 195 FERC ¶ 61,214 (2026) (“OSC”). 
+8 PG&E TO Tariff §§ 1.1, 1.3, 3.1; PG&E Transmittal Letter at 7-8. 
+9 PG&E Transmittal Letter at 7-8, 10 (explaining that most retail customers in the CAISO 
+interconnect to distribution facilities owned by a UDC or MSS, and that the vast majority of large 
+loads do not connect directly to the CAISO Controlled Grid).
+--- PAGE 4 ---
+4 
+In addition, PG&E is concerned that certain PTO Tariffs lack cost responsibility 
+protections to address broad reliability network upgrades10 that are not specifically 
+designed to interconnect individual large loads but are needed to reliably serve existing and 
+forecasted load, including large loads.  If a large load never materializes or takes less 
+service than forecasted after reliability network upgrades are built, the costs of those 
+facilities are still recovered from customers throughout the region through the CAISO’s 
+Transmission Access Charge (“TAC”).11  Thus, PG&E is concerned that because these TO 
+Tariffs lack cost responsibility mechanisms for large load’s use of the broader transmission 
+system and the costs of reliability network upgrades, they could result in cost shifts to other 
+customers in the CAISO region, including PG&E’s customers.  Finally, these comments 
+identify several miscellaneous proposed TO Tariff provisions that raise additional 
+concerns. 
+ 
+10 PG&E refers to these broad network upgrades as “TCLL Reliability Network Upgrades” and are 
+network upgrades planned through the CAISO Transmission Planning Process (“TPP”) or similar 
+process and identified as necessary for the provision of Standard Interconnection Service to large 
+load and other load interconnections.  See PG&E Transmittal Letter at 25-26.  Unlike 
+interconnection network upgrades, the TCLL Reliability Network Upgrades are facilities that are 
+identified as necessary by the CAISO to address load growth or other reliability driven 
+requirements on the CAISO system, while also being necessary to reliably provide transmission 
+service to large load and other customers.  See PG&E Transmittal Letter at 26.  These facilities are 
+generally consistent with Facility Type 4, as used in PG&E’s Electric Rule 30 application (A.24-
+11-007) at the California Public Utilities Commission.  
+11 Reliability-driven transmission upgrades identified and approved through CAISO’s 
+Transmission Planning Process (“TPP”) pursuant to CAISO Tariff Section 24 are eligible for 
+recovery through the Regional Transmission Access Charge where they constitute qualifying high-
+voltage transmission facilities operating at 200 kV or above.  See CAISO Tariff §§ 24.1, 26.1(a); 
+Appendix F, Schedule 3.
+--- PAGE 5 ---
+5 
+II. 
+COMMENTS 
+A. 
+The Definition of Large Load in all TO Tariffs Must Include Large 
+Loads Served Through UDCs and MSSs 
+The OSC preliminarily found that the CAISO Tariff and the TO Tariffs lack a 
+definition of large load sufficient to capture the loads that present the unique challenges 
+the OSC described.12  The Commission explained that large loads, although retail 
+customers, can affect reliability on the transmission system in ways comparable to large 
+wholesale generators, and that an appropriate definition should be based on the unique 
+characteristics of the CAISO’s transmission system.13   
+Under the CAISO’s unique framework, PG&E, Southern California Edison 
+Company (“SCE”), and San Diego Gas & Electric Company (“SDG&E”) are the three 
+Original PTOs that have distinct obligations within the CAISO market.14  Each transferred 
+operational control of its transmission facilities to the CAISO but kept ownership, physical 
+operation, and maintenance of those facilities, and each serves as the UDC and purchases 
+transmission service for all retail customers in its service territory.15  Many new PTOs 
+joined the CAISO after its formation by building transmission facilities selected through 
+competitive solicitation under Order No. 1000.  These PTOs have no service territories and 
+no obligation to serve retail load.16  Most customers, including most large loads, do not 
+ 
+12 OSC at P 56. 
+13 Id. at P 57. 
+14 Original PTOs existed as of January 1, 2000, and transferred operational control of their 
+transmission facilities to the CAISO while retaining ownership, physical operation, and 
+maintenance responsibilities of those facilities.  PG&E Transmittal Letter at 7. 
+15 Id. 
+16  Id. at 8; see, e.g., Horizon West Transmission, LLC, Transmittal Letter, Docket No. ER27-530-
+000, at 2 (Nov. 16, 2026) (“Horizon West Transmittal Letter”); LS Power Grid Cal., LLC,
+--- PAGE 6 ---
+6 
+connect to the CAISO Controlled Grid but rather to the distribution facilities of a UDC or 
+MSS, under retail tariffs approved by state or local regulators, who then in turn connect to 
+the CAISO Controlled Grid.17   
+The CAISO does not offer Order No. 888 network or point-to-point transmission 
+service.  Instead, the CAISO charges each UDC or MSS, i.e., the eligible customers, based 
+on the Gross Load it serves.18  End users, including large loads, in turn receive transmission 
+service over the CAISO Controlled Grid through the UDC or MSS to whose facilities they 
+connect.19  A UDC or MSS that is not a PTO obtains wholesale interconnection service 
+under a PTO’s TO Tariff to serve its retail customers, while an Original PTO serving retail 
+customers on its own distribution system takes that service in its capacity as the UDC rather 
+than as a separate wholesale customer.20  Thus, in the CAISO, the Original PTOs acting as 
+UDCs are the eligible customers referenced in the OSC that take transmission service on 
+behalf of the vast majority of large loads. 
+To account for CAISO’s unique transmission service model, the CAISO proposes 
+to define a large load as “[a]n End User located at a single site behind one or more points 
+ 
+Transmittal Letter, Docket No. ER27-528-000, at 2 (Nov. 16, 2026) (“LS Power Transmittal 
+Letter”). 
+17  PG&E Transmittal Letter at 7, 10; see PG&E TO Tariff §§ 1.3, 3.70-3.71, 3.127.  Distribution 
+assets are those whose primary function is local distribution, which have certain 
+characteristics.  See Promoting Wholesale Competition Through Open Access Non-Discriminatory 
+Transmission Services, Order No. 888, FERC Stats. & Regs. ¶ 31,036, 61 Fed. Reg. 21,540, 21,620 
+(May 10, 1996) (identifying distribution facilities as located close to retail customers, primarily 
+radial rather than networked, power flows in and rarely out, power is not transported onward to 
+another market, power is consumed within a comparatively restricted geographic area, generally 
+operate at reduced voltages, and certain metering locations). 
+18 PG&E Transmittal Letter at 5, 11. 
+19 Id. 
+20 PG&E Transmittal Letter at 7-8.
+--- PAGE 7 ---
+7 
+of interconnection to the CAISO Controlled Grid, and that has a peak load of 50 MW or 
+greater.”21  The CAISO explains that the definition applies to “large loads comprised of 
+distinct loads even if they have separate retail meters” because, “[o]perationally, such loads 
+would still have the same impact on the CAISO transmission system.”22  In adopting the 
+CAISO’s definition,23 PG&E includes large loads that interconnect to a UDC’s or MSS’s 
+system but have an impact on the transmission system.  Specifically, PG&E’s revised TO 
+Tariff adopts CAISO’s definition of large load to be an “End User located at a single site 
+behind one or more points of interconnection to the CAISO Controlled Grid, and that has 
+a peak load of 50 MW or greater,” and defines “Large Load End User” to be a “specific 
+Large Load” retail transmission customer “that purchases energy behind one or more points 
+of interconnection to the ISO Controlled Grid or to the distribution system….”24  For Large 
+Load End Users with multiple “Point(s) of Withdrawal,” the definition makes clear that the 
+Point of Withdrawal is “where a non-transmission facility that is used to withdraw Energy 
+from the ISO Controlled Grid to serve a Large Load End User connects to the ISO 
+Controlled Grid.”25  Interpreted and applied in this way, the CAISO definition 
+appropriately captures the transmission-service relationship at issue in the OSC and the 
+large loads that impact the transmission system without an artificial requirement that the 
+end retail user connect directly to the grid.26 
+ 
+21 CAISO Transmittal Letter at 11-12 & n.19. 
+22 Id. at 12-13. 
+23 PG&E Transmittal Letter at 9-11.  
+24 PG&E TO Tariff § 3.58 (emphasis added). 
+25 PG&E TO Tariff § 3.82 (emphasis added). 
+26 PG&E Transmittal Letter at 7 & n.37, 41-42; see PG&E TO Tariff § 4.  Viridon Path 15 LLC 
+(“Viridon Path 15”), Horizon West Transmission, LLC (“Horizon West”), Trans Bay Cable LLC
+--- PAGE 8 ---
+8 
+SCE also adopted the CAISO large load definition, but SCE’s application of the 
+definition excludes large loads that do not directly interconnect to the CAISO Controlled 
+Grid.  Specifically, SCE interprets the CAISO’s definition as encompassing only those 
+“loads that interconnect to the transmission facilities placed under the CAISO’s 
+Operational Control and governed by the TO Tariff.”27  Under SCE’s reading, however, a 
+large load served through SCE’s distribution or sub-transmission system would fall outside 
+SCE’s pro forma large load interconnection procedures and transmission security and 
+reliability agreement, even if the load has an impact on or drives the need for upgrades to 
+the CAISO Controlled Grid.28  According to SCE, “[l]oads interconnected to SCE’s 
+distribution and sub-transmission systems are subject to the jurisdiction of the California 
+Public Utilities Commission and are therefore outside the scope of the definition.”29  The 
+OSC finds, however, that the Commission has jurisdiction over “the rates, terms, and 
+conditions of interstate transmission service to Eligible Customers on behalf of large loads 
+connecting to the transmission system, and the practices directly affecting the provision of 
+such interstate transmission of electricity.”30  Thus, the OSC contemplates that the TO 
+Tariffs capture the large load retail customers on whose behalf eligible customers, like 
+SCE, take transmission service.31 
+ 
+(“Trans Bay”), and GridLiance West LLC (“GridLiance West”) also adopted the CAISO’s 
+definition and appear to adopt an interpretation consistent with PG&E. 
+27 SCE Transmittal Letter at 7. 
+28 See id. (stating that SCE’s Large Load Interconnection Procedures, Large Load Study Process 
+Agreement, and Transmission Security and Reliability Agreement “apply to Large Loads as so 
+defined”). 
+29 Id. 
+30 OSC at P 45 (emphasis added). 
+31 OSC at PP 44-45.
+--- PAGE 9 ---
+9 
+SDG&E proposes to define a large load as “a new customer, located at a single site 
+behind one or more points of interconnection to the CAISO Controlled Grid, and that has 
+a peak load of 50 MW or greater.”32  Similar to SCE, SDG&E explains that its framework 
+only applies when an Eligible Customer seeks to interconnect with SDG&E-owned 
+transmission “in order for it – the Eligible Customer – to serve the Large Load directly.”33  
+And SDG&E is explicit that its pro forma agreement requirements would only apply to 
+“Eligible Customer requests to interconnect a Project … to SDG&E’s transmission 
+facilities.”34  Further, SDG&E’s definition applies to a “new customer” and therefore 
+appears to exclude an existing Eligible Customer or large load that adds 50 MW of new 
+load.  By contrast, the CAISO proposes that a grandfathered load that increases or modifies 
+its load after the effective date becomes a large load, and PG&E’s definition expressly 
+includes an existing end user that adds 50 MW or more of load after the effective date of 
+its new provisions.35   
+These narrower readings matter because large loads, including those connected to 
+their UDC’s distribution system, can drive upgrades to the CAISO Controlled Grid and 
+those costs can be recovered regionally through TAC.36  Because SCE and SDG&E are 
+themselves UDCs, and therefore the eligible customers for the retail customers in their 
+service territories, applying the definition based on physical connection would effectively 
+ 
+32 San Diego Gas & Elec. Co., Transmittal Letter, Docket No. ER27-521-000, at 5 & n.4 (Nov. 16, 
+2026) (“SDG&E Transmittal Letter”); San Diego Gas & Elec. Co., Transmission Owner Tariff 
+§ 3.60 (proposed Nov. 16, 2026) (“SDG&E TO Tariff”). 
+33 SDG&E Transmittal Letter at 5. 
+34 SDG&E Transmittal Letter at 15. 
+35 CAISO Transmittal Letter at 14; PG&E TO Tariff § 3.58. 
+36 See supra note 11.
+--- PAGE 10 ---
+10 
+remove SCE and SDG&E, and the large loads interconnecting to their systems, from the 
+OSC’s requirements.  The OSC itself recognized that “cost shifting may occur through the 
+recovery of the Participating Transmission Owners’ transmission revenue requirement 
+through the Access Charge.”37  Thus, if large loads served through SCE’s or SDG&E’s 
+distribution systems fall outside the new protections, PG&E’s customers could nonetheless 
+bear the costs of those transmission upgrades through the TAC. 
+Furthermore, neither SCE nor SDG&E explains what it means for a large load to 
+be served through the “distribution” system and thus be excluded from the definition, or 
+for a large load to interconnect “directly” to the CAISO Controlled Grid and be included 
+in the requirements for “large load.”  As explained above, retail large loads generally 
+connect to the distribution facilities of a UDC or MSS, rather than directly to the CAISO 
+Controlled Grid.  Thus, SCE’s and SDG&E’s application of the CAISO definition appears 
+on its face to exclude most large loads that impact the transmission system, but at 
+minimum, creates ambiguity as to which large loads are captured under their definitions 
+without further clarification on what transmission connected large load means or includes. 
+In addition, it does not appear SCE or SDG&E have existing retail rules in place 
+that would provide comparable cost assurance for these loads at the state level.  California 
+has recently enacted Senate Bill 886 (“SB 886”) that directs the California Public Utilities 
+Commission (“CPUC”) to establish cost responsibility rules for computational loads 
+connecting at the retail level.38  Those rules, however, are not yet in place, the statute does 
+not take effect until January 1, 2027, and the CPUC has until January 1, 2028, to adopt the 
+ 
+37 OSC at P 83. 
+38 S.B. 886, 2025-2026 Leg., Reg. Sess., ch. 438, § 1 (Cal. 2026) (adding Cal. Pub. Util. Code § 
+945.2).
+--- PAGE 11 ---
+11 
+required tariffs.  And, as the OSC recognizes, large loads are seeking service now and thus, 
+protections must be in place now to ensure that costs are not shifted to other customers.39   
+Moreover, the rules adopted by the CPUC may not be broad enough to capture all large 
+load customers that impact the transmission system, and the Commission has an 
+independent obligation to protect transmission customers as set forth in the OSC.   
+In sum, the Commission should ensure that the CAISO large load definition applies 
+to large loads served through a UDC or MSS that withdraw energy from the CAISO 
+Controlled Grid to provide service to distribution connected large load customers, 
+including existing customers that add 50 MW or more of load, and direct SCE and SDG&E 
+to clarify or conform their TO Tariffs accordingly on compliance.  This clarification would 
+not require SCE or SDG&E to change the application, study, or deposit procedures that 
+reflect their own service territories, only the way in which they interpret CAISO’s 
+definition of large load.  This clarification of the definition will ensure that cost 
+responsibility protections apply to large load customers that impact the transmission 
+system. 
+B. 
+TO Tariffs Must Address Cost Responsibility for Reliability Network 
+Upgrades Needed to Serve Large Loads 
+The OSC preliminarily found that the CAISO Tariff and the TO Tariffs lack 
+adequate mechanisms to mitigate the risk of cost shifting among transmission customers.40  
+Specifically, the Commission explained that cost shifts could occur if an Eligible Customer 
+takes less transmission service than anticipated because the large load operates at a lower 
+ 
+39  California Energy Comm’n, 2026 IEPR Annual Electricity Forecast Results, at 22 (Dec. 14, 
+2026) (Docket No. 26-IEPR-03, TN 274129), 
+https://efiling.energy.ca.gov/GetDocument.aspx?tn=274129&DocumentContentId=121937. 
+40 OSC at P 76.
+--- PAGE 12 ---
+12 
+demand than anticipated or fails to materialize after network upgrades are built,41 and it 
+preliminarily found that cost recovery agreements are necessary to ensure that the Eligible 
+Customer pays the costs of the requested transmission service, “including the costs of any 
+needed network upgrades.”42  The Commission further suggested that the minimum 
+contribution under such an agreement could be based on the level of transmission service 
+(in MW) requested on behalf of the large load and backed by credit support.43 
+1. 
+Reliability Network Upgrade Costs are Allocated through the 
+CAISO’s Transmission Access Charge and/or Regional Access 
+Charge and Charged to Customers Across Different Service 
+Territories 
+In its November 16, 2026, response to the OSC, the CAISO stated that the PTOs 
+would address the necessary cost-shift protections in their respective PTO tariffs and in 
+doing so noted its expectation that the PTO tariffs align in addressing this risk.44  It is 
+necessary to ensure consistency on fundamental issues like cost-shifting protections for 
+reliability network upgrades given how the CAISO integrated transmission planning 
+processes identifies transmission solutions for new large loads.45   Specifically, the CAISO 
+reviews the impacts of all new load interconnections and increases in load growth using 
+two related processes.  The first is the annual TPP conducted under Section 24 of the 
+CAISO Tariff, which the CAISO uses to plan the transmission system and approve 
+transmission solutions.  The TPP identifies new transmission facilities and network 
+upgrades needed to serve load growth within the CAISO footprint and to maintain system 
+ 
+41 Id. at P 78. 
+42 Id. at P 80. 
+43 Id. at P 82. 
+44 CAISO Transmittal Letter at 25; CAISO Draft Final Proposal at 44. 
+45 See generally Section 24 of the CAISO Tariff.
+--- PAGE 13 ---
+13 
+reliability and reduce congestion.46  The second is the CAISO’s “concurrence” process, 
+which allows the PTOs to propose transmission solutions and network upgrades in the TPP 
+when load seeks to interconnect.47    
+Under this coordinated framework, the costs associated with certain network 
+upgrades, specifically reliability network upgrades, which typically cannot be attributed to 
+individual loads, are assessed through the Regional Access Charge (“RAC”) if greater than 
+200 kilovolts (kV) and the Local Access Charge (“LAC”) if less than 200 kV.  The RAC 
+is recovered from transmission customers based on gross load served across participating 
+PTO service territories.48  Thus, if utilities build reliability network upgrades that are 
+greater than 200 kV to serve forecasted growth, including that of large loads, but one or 
+more large loads fails to materialize or takes less service than forecast, the costs of those 
+upgrades will remain in the RAC.  Other customers would pick up a greater share of the 
+costs of those facilities because the large load contributes less or nothing towards them.  
+Absent a cost protection mechanism in the applicable TO Tariff that addresses such 
+circumstances, the uncovered costs of these reliability network upgrades will continue to 
+be recovered through the RAC and shifted to customers across all PTO service territories. 
+Thus, to protect customers throughout the CAISO region, each TO Tariff should 
+include a mechanism that requires large loads to contribute to the PTO’s revenue 
+requirement to protect against cost shifts from broad reliability network upgrades that 
+cannot be attributed to any individual large load customer.  Accordingly, the Commission 
+ 
+46 PG&E Transmittal Letter at 6-7, 11. 
+47 Id. 
+48 See generally Section 24 of the CAISO Tariff.
+--- PAGE 14 ---
+14 
+should require modifications to TO Tariffs that fail to provide cost protection for the costs 
+of reliability network upgrades.  
+2. 
+PG&E and SCE Coordinated to Create Proposals That Align 
+and Appropriately Address Reliability Network Upgrade Costs 
+and Mitigate the Risk of Cost Shifts Among Transmission 
+Customers Consistent with the Commission’s Directives 
+PG&E and SCE propose Tariff provisions that include cost protection mechanisms 
+for reliability network upgrades and mitigate cost shifts between PTO service territories 
+and customers consistent with the OSC.  To address reliability network upgrades, which 
+PG&E refers to as Transmission Customer for Large Load (“TCLL”) Reliability Network 
+Upgrades, PG&E proposes to require customers to enter into a cost recovery agreement 
+that establishes a minimum annual revenue obligation calculated based on the applicable 
+RAC or LAC assessed on Gross Load.49  The obligation requires the Eligible Customer, or 
+large load customer, to pay a minimum revenue requirement based on the maximum 
+requested interconnection capacity, backed by financial security equal to five years of that 
+obligation.50  The cost recovery agreement requires the customer to maintain financial 
+security for as long as the minimum annual revenue obligation remains in effect.51  If the 
+annual large load revenue is less than the minimum annual revenue obligation, the Eligible 
+Customer, or large load customer, is responsible for the difference, which PG&E can 
+ 
+49 PG&E Transmittal Letter at 31.  PG&E proposes to calculate the minimum annual revenue 
+obligation using the following formula:  Minimum Annual Revenue Obligation = Minimum 
+Obligation Capacity (MW) × [hours in the year] × 80% × 75% × Regional Access Charge (if 
+connected to High Voltage facilities) or Regional Access Charge + PG&E’s Local Access Charge 
+(if connected to Low Voltage facilities). 
+50 PG&E Transmittal Letter at 26.  
+51 Id. at 33.
+--- PAGE 15 ---
+15 
+recover by drawing on the financial security.52  In addition, PG&E proposes to impose an 
+exit fee to cover the costs of TCLL Reliability Network Upgrades if the large load customer 
+leaves prematurely, and to credit any shortfall payments to PG&E’s wholesale revenue 
+requirement.53    
+Likewise, SCE proposes cost shift protections for broad network use and reliability 
+network upgrades by requiring a pro forma agreement for large loads that includes a 
+fifteen-year minimum annual revenue obligation based on the RAC, backed by five years 
+of security.54  Under SCE’s proposal, if the large load customer’s transmission revenues 
+are less than its minimum annual revenue obligations, SCE invoices the shortfall and the 
+payment is treated as revenue in SCE’s formula rate.55  SCE may draw on the financial 
+security for any shortfalls.  SCE’s proposal, like PG&E’s, also includes an exit fee to cover 
+the costs of a large load customer prematurely terminating service. 
+Although the costs of broad reliability network upgrades cannot be attributed 
+directly to a particular large load, PG&E’s and SCE’s approaches use the expected 
+transmission revenue associated with the large load’s requested capacity as a reasonable 
+proxy for its share of those costs, consistent with the OSC’s suggestion that utilities should 
+base the minimum contribution on the level of transmission service requested.56  These 
+ 
+52 Id.  
+53 PG&E Transmittal Letter at 31-34, 36. 
+54 SCE Transmittal Letter at 22, 24. 
+55 Id. at 23-24. 
+56 OSC at P 82; PG&E Transmittal Letter at 26, 32; SCE Transmittal Letter at 24 (“The MARO is 
+intended to cover at least some of the transmission network costs associated with transmission 
+service to the Large Load Interconnection Customer that are not identified as Large Load Network 
+Upgrades. Such costs would include, for instance, shared network upgrades included in the 
+CAISO’s TPP process to serve data center load growth, which could result in cost shifting to other
+--- PAGE 16 ---
+16 
+approaches are reasonable and reduce the risk of shifting costs to other transmission 
+customers.  Accordingly, PG&E requests that the Commission accept these proposals as 
+just and reasonable.  
+3. 
+Proposals that Lack Provisions Addressing Cost Responsibility 
+for Reliability Network Upgrades Will Not Protect Utility 
+Customers from Cost Shifts and Are Therefore Unjust and 
+Unreasonable 
+As discussed above, proposals that lack cost responsibility protections for large 
+load’s reliance on the broader network, including planned reliability network upgrades, 
+unfairly shifts the costs of those network upgrades onto other customers if the large load 
+customer leaves prematurely or fails to show up.  Although PG&E appreciates the efforts 
+of the PTOs to find workable solutions, PG&E is concerned that the proposals filed by 
+SDG&E,57 Horizon West, Trans Bay, GridLiance West, and other PTOs58 lack provisions 
+providing cost responsibility protections for large load’s use of reliability network 
+upgrades.   
+PG&E appreciates that SDG&E’s proposal includes robust protections for network 
+upgrades that its own studies identify as necessary to interconnect a large load, including 
+security equal to the present value of the forecast lifecycle of those assets and a minimum 
+ 
+transmission customers if the Large Load Interconnection Customer’s load does not materialize as 
+expected.”). 
+57 Citizens Sunrise Transmission LLC and Citizens Sycamore-Penasquitos Transmission LLC 
+propose that SDG&E’s TO Tariff govern interconnection matters involving their leasehold interests 
+in SDG&E-owned facilities, so the requested revisions to the SDG&E TO Tariff would also apply 
+to large loads served through those facilities.  Citizens Sunrise Transmission LLC, Transmittal 
+Letter, Docket No. ER27-499-000, at 3-4 (Nov. 16, 2026); Citizens Sycamore-Penasquitos 
+Transmission LLC, Transmittal Letter, Docket No. ER27-500-000, at 3-4 (Nov. 16, 2026). 
+58 PG&E submitted comments in LS Power Grid California, LLC’s and DesertLink, LLC’s filings, 
+Docket Nos. ER27-528-000 and ER27-534-000, raising this same concern.
+--- PAGE 17 ---
+17 
+revenue contribution for certain network upgrades.59  However, SDG&E applies its 
+proposed cost responsibility protections to reliability upgrades only if: a) the CAISO has 
+not identified the facilities as needed in the TPP, or b) if the interconnection advances the 
+installation date of a facility the CAISO has already identified, “in which case the Eligible 
+Customer shall be responsible only for the incremental costs associated with the earlier 
+installation of the facility.”60  Thus, for a TPP-approved facility needed to serve load 
+growth that includes large load, SDG&E’s tariff would not require cost responsibility 
+protections.  If that large load later departs, or even ramps more slowly than projected, the 
+remaining costs would be shifted to other customers across all PTO service territories 
+through the applicable RAC.      
+Horizon West, Trans Bay, and GridLiance West each propose pro forma cost 
+recovery agreements that require the Eligible Customer to pay 100 percent of the actual 
+costs of its “Large Load Network Upgrades” through a “Total Required Revenue 
+Commitment” backed by financial security.61  Each agreement, however, defines a “Large 
+Load Network Upgrade” as “any Network Upgrade attributable to an Eligible Customer 
+interconnecting on behalf of a Large Load,” to be “specified in the Eligible Customer’s 
+applicable Interconnection Agreement.”62  Reliability network upgrades that the CAISO 
+ 
+59 SDG&E Transmittal Letter at 13-16; SDG&E TO Tariff §§ 8.1.2-8.1.3. 
+60 SDG&E TO Tariff § 8.1.2. 
+61 Horizon West Transmittal Letter at 14-15; Trans Bay Transmittal Letter at 14-15; GridLiance 
+West Transmittal Letter at 14-15. 
+62 Horizon West Transmission, LLC, Transmission Owner Tariff, App. C, Attachment A (Cost 
+Recovery Agreement) § 1.5 (proposed Nov. 16, 2026); Trans Bay Cable LLC, Transmission Owner 
+Tariff, App. C, Attachment A (Cost Recovery Agreement) § 1.5 (proposed Nov. 16, 2026); 
+GridLiance West LLC, Transmission Owner Tariff, App. C, Attachment A (Cost Recovery 
+Agreement) § 1.5 (proposed Nov. 16, 2026).
+--- PAGE 18 ---
+18 
+plans through the TPP to address broader load growth, and that are not attributed to 
+particular customers in an interconnection agreement, could therefore fall outside these 
+protections even when they are needed, in part, to serve anticipated load growth from large 
+loads. 
+PG&E therefore respectfully requests that the Commission direct SDG&E, Horizon 
+West, Trans Bay, and GridLiance West to revise their TO Tariffs to include cost 
+responsibility protections for large load’s use of broad reliability network upgrades that are 
+needed, in part, to serve large loads, through a minimum revenue commitment backed by 
+security, as PG&E and SCE propose, or a comparable mechanism.  This will ensure a 
+consistent cost responsibility framework is in place for large load’s use of reliability 
+network upgrades included in the RAC. 
+C. 
+Miscellaneous Proposed Tariff Provisions that Should be Modified or 
+Clarified 
+In addition to the concerns discussed above, certain other provisions would leave 
+customers exposed to cost shifts or create uncertainty about how the new framework 
+operates within the CAISO’s existing planning and retail-service structure. 
+1. 
+DCRT’s Reimbursement Provisions Do Not Adequately Protect 
+Customers 
+DCR Transmission, L.L.C. (“DCRT”) requires a large load customer to fund 
+network upgrades, but it proposes to reimburse the customer for each network upgrade 
+costing $10 million or more, with reimbursement beginning at the large load’s commercial 
+operation date and paid over five to twenty years.63  DCRT would then collect the cost of 
+ 
+63 DCR Transmission, L.L.C., Transmittal Letter, Docket No. ER27-512-000, at 20 (Nov. 16, 2026) 
+(“DCRT Transmittal Letter”); DCR Transmission, L.L.C., Transmission Owner Tariff, App. IV, 
+Attach. 3 (Large Load Interconnection Agreement) arts. 11.3.1, 11.3.2.1 (proposed Nov. 16, 2026) 
+(“DCRT LLIA”).
+--- PAGE 19 ---
+19 
+those facilities through its transmission revenue requirement, and it would secure the 
+customer’s obligation to repay through security maintained for five years.64  PG&E 
+appreciates DCRT’s effort to align with the CAISO generator interconnection 
+reimbursement model,65 but a large load that ceases operation or materially reduces its load 
+after that five-year period would leave the remaining costs in DCRT’s transmission 
+revenue requirement, to be recovered from customers throughout the region through the 
+RAC.  Accordingly, the Commission should require DCRT to revise its proposal to ensure 
+that the security remains in place for a period commensurate with the recovery of the 
+upgrade costs, for example, through a minimum revenue commitment and exit fee 
+comparable to those PG&E and SCE propose.66 
+2. 
+Viridon Path 15 Should Adopt a Cost-Recovery Mechanism and 
+Clarify its Proposed PTO Coordination Requirements 
+Consistent with CAISO Processes 
+Viridon Path 15 LLC (“Viridon Path 15”) acknowledges the OSC’s preliminary 
+finding that cost recovery agreements are necessary, but it does not propose a pro forma 
+cost recovery agreement or any cost-recovery mechanism, stating instead that it will review 
+the agreements and mechanisms proposed by other PTOs and provide comments.67  To the 
+extent the Viridon Path 15 TO Tariff governs any large load interconnections, it should 
+include the same protections against cost shifts that apply under other PTO tariffs.  
+Accordingly, the Commission should require Viridon Path 15 to adopt a cost-recovery 
+ 
+64 DCRT LLIA arts. 11.3.1, 11.3.2.4; DCRT Transmittal Letter at 20. 
+65 DCRT Transmittal Letter at 20. 
+66 See PG&E Transmittal Letter at 31-34; SCE Transmittal Letter at 22-24. 
+67 Viridon Path 15 Transmittal Letter at 12-14.
+--- PAGE 20 ---
+20 
+mechanism consistent with PG&E’s pro forma cost assurance agreement or another 
+comparable mechanism. 
+In addition, Viridon Path 15’s proposed PTO coordination requirements should be 
+clarified.  Viridon Path 15’s proposed Section 10a.5 would require a PTO that receives a 
+completed large load interconnection application to notify the CAISO and any other PTO 
+with potentially affected facilities and to coordinate with other PTOs “to determine the 
+most cost-effective solution to provide the requested transmission service.”68  Proposed 
+Section 10a.6.4 would require PTOs to share system impact studies with potentially 
+affected PTOs so that those PTOs can identify upgrades to downstream facilities.  Viridon 
+Path 15 also recommends that affected PTOs receive “the right to construct, own, and 
+operate those upgrades” and that all PTO tariffs include similar coordination language.69   
+PG&E supports appropriate affected-system coordination, which its own proposal 
+provides, but Viridon Path 15’s proposal appears to conflict with the CAISO’s current 
+planning processes.70  In the CAISO, the network upgrades needed to serve load are 
+identified through the PTOs’ interconnection studies, the CAISO’s concurrence process, 
+and the TPP.  Regional transmission facilities are subject to the competitive solicitation 
+process established under Order No. 1000, which removed federal rights of first refusal for 
+facilities selected in a regional transmission plan for purposes of cost allocation.71  To the 
+ 
+68 Id. at 7-8. 
+69 Id. at 8-9. 
+70 PG&E Transmittal Letter at 42. 
+71 See PG&E Transmittal Letter at 8 & n.39, 11; Transmission Planning & Cost Allocation by 
+Transmission Owning & Operating Pub. Utils., Order No. 1000, 136 FERC ¶ 61,051, at PP 6, 9, 
+13, 558, 690 (2011), order on reh’g, Order No. 1000-A, 139 FERC ¶ 61,132, order on reh’g & 
+clarification, Order No. 1000-B, 141 FERC ¶ 61,044 (2012), aff’d sub nom. S.C. Pub. Serv. Auth. 
+v. FERC, 762 F.3d 41 (D.C. Cir. 2014).
+--- PAGE 21 ---
+21 
+extent Viridon Path 15’s provisions would create mandatory inter-PTO coordination 
+obligations or construction rights outside those processes, they could conflict with the 
+CAISO’s planning framework.  Therefore, the Commission should clarify that any 
+coordination provision in the Viridon Path 15 TO Tariff operates within, and subject to, 
+the CAISO TPP, the CAISO concurrence process, and the CAISO’s competitive 
+solicitation process, and confers no right to construct facilities outside those processes. 
+3. 
+The Voluntary Unbundled Retail Transmission Service 
+Provisions Should be Clarified To Ensure They Comply with 
+State Regulatory Authority. 
+Horizon West, Trans Bay, and GridLiance West each propose, in a new Section 
+10.2 of their tariffs, a voluntary offer of unbundled retail transmission service, “where 
+consistent with state law,” so that a large load connecting directly to their facilities can 
+request interconnection and be studied under their tariffs.72  Viridon Path 15 proposes a 
+similar voluntary offer in its proposed Section 10a.2.73  Horizon West, Trans Bay, and 
+GridLiance West explain that the offer covers only interconnection and associated access 
+to the CAISO Controlled Grid and does not include the sale of energy, distribution service, 
+or scheduling or settlement in the CAISO markets.  They also condition energization on a 
+demonstration that any energy the large load withdraws will be purchased from an entity 
+authorized to make such sales by the applicable Local Regulatory Authority.74  PG&E 
+appreciates these safeguards.  In California, however, retail customers obtain transmission 
+service through their UDC or MSS, and retail customers taking unbundled transmission 
+ 
+72 Horizon West Transmittal Letter at 6 & n.23; Trans Bay Transmittal Letter at 6 & n.23; 
+GridLiance West Transmittal Letter at 6 & n.23. 
+73 Viridon Path 15 Transmittal Letter at 7 n.27. 
+74 Horizon West Transmittal Letter at 6 n.23, 17; Trans Bay Transmittal Letter at 6 n.23, 17; 
+GridLiance West Transmittal Letter at 6 n.23, 17.
+--- PAGE 22 ---
+22 
+service pursuant to a state requirement are eligible for that service only from the 
+transmission providers that the state orders to provide it.75  To avoid any ambiguity, PG&E 
+respectfully requests that the Commission confirm that, as applied to large loads located in 
+California, these provisions do not authorize a large load to bypass the applicable load-
+serving entity, UDC, MSS, direct-access, or Local Regulatory Authority requirements. 
+III. 
+CONCLUSION 
+It is critical that the Commission ensure consistency on fundamental issues like the 
+definition of large load and the cost responsibility requirements for large load’s use of 
+regional network upgrades.  These issues will have impacts throughout the region through 
+the RAC.  The Commission should clarify that the CAISO large load definition applies to 
+large loads served through UDCs and MSSs that withdraw energy from the CAISO 
+Controlled Grid and provide service to distribution connected large loads.  The 
+Commission should also direct the entities discussed in Section II.B to revise their TO 
+Tariffs to address large load’s use of the broader network and the costs of reliability 
+network upgrades.  These changes will promote regulatory certainty and protect customers 
+across the region.  Finally, the Commission should direct the entities discussed in Section 
+II.C to modify or clarify their TO Tariffs to provide adequate cost responsibility 
+protections, to avoid conflict with the CAISO’s current planning processes, and to avoid 
+ambiguity with current California state law requirements. 
+ 
+75 PG&E Transmittal Letter at 7 n.37, 8 n.38.
+--- PAGE 23 ---
+23 
+ 
+ 
+ 
+Respectfully submitted, 
+ 
+/s/ John P. Perkins, III 
+  
+Tara Kaushik 
+John P. Perkins, III 
+William Brenc 
+Christopher Randall 
+Pacific Gas and Electric Company 
+Law Department, 19th Floor  
+300 Lakeside Drive, Suite 210  
+Oakland, CA 94612  
+Telephone: 925-359-5235 
+E-Mail: John.Perkins@pge.com 
+ 
+Amy Barr 
+Pacific Gas and Electric Company 
+Regulatory Relations 
+300 Lakeside Drive, Suite 210  
+Oakland, CA 94612  
+Telephone: 510-203-0187 
+E-Mail: Amy.Barr@pge.com 
+ 
+William M. Keyser 
+Kelsey Robinson 
+Steptoe LLP 
+1330 Connecticut Avenue, NW 
+Washington, D.C.  20036 
+Tel:  202-661-3863 
+wkeyser@steptoe.com 
+krobinson@steptoe.com 
+ 
+Counsel for Pacific Gas and Electric 
+Company 
+ 
+Dated:  December 16, 2026
+--- PAGE 24 ---
+24 
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served the foregoing document upon each 
+person designated on the official service list compiled by the Secretary in this proceeding. 
+ 
+Dated at Oakland, CA, this 16th day of December, 2026. 
+/s/ Julia Bisi 
+ 
+ 
+  
+Julia Bisi 
+PACIFIC GAS AND ELECTRIC COMPANY 
+300 Lakeside Drive, Suite 210 
+Oakland, CA  94612 
+(707) 305-3755
+--- PAGE 25 ---
+THE FEDERAL ENERGY REGULATORY COMMISSION SERVICE LIST 
+ 
+Downloaded:  December 16, 2026 
+ 
+FERC DOCKET NOS. ER27-508/ER27-512/ER27-521/ER27-523/ER27-530/ER27-532/ 
+ 
+ER27-533/ER27-535 
+ Andrea Clatterbuck Director 
+Gregory Holisko Regulatory Analyst, Principal 
+ Pacific Gas & Electric Company  
+Pacific Gas & Electric Company  
+ FERC Electric Proceedings Department 300  
+300 Lakeside Drive  
+ Lakeside Drive 
+Oakland CALIFORNIA 94612-3534   
+ Oakland, CALIFORNIA 94612   
+  FOR:  Pacific Gas & Electric Company 
+   FOR:  Pacific Gas & Electric Company 
+  Status:  PRIN 
+   Status:  PRIN 
+ John Perkins  
+Philip Bartlett  
+ Pacific Gas & Electric Company  
+Base Power, Inc.  
+ 300 Lakeside Drive Suite 210 
+340 EASTERN PROMENADE APT 126  
+ Oakland CALIFORNIA 94612   
+PORTLAND MAINE 04101   
+   FOR:  Pacific Gas & Electric Company 
+  FOR:  Base Power, Inc. 
+   Status:  REPS 
+  Status:  PRIN 
+ Josh R. Robichaud  
+Corey Fong  
+ Bracewell LLP  
+California Department of Water Resources State  
+ 2001 M Street NW, Suite 900  
+Water Project  
+ Washington DISTRICT OF COLUMBIA 20036   
+PO Box 899  
+   FOR:  DesertLink, LLC 
+Sacramento CALIFORNIA 95815   
+   Status:  PRIN 
+  FOR:  California Department of Water Resources  
+ 
+State Water Project 
+ 
+  Status:  PRIN 
+ Peter F. Smith Chief Executive Officer 
+Peter F. Smith Chief Executive Officer 
+ Citizens Pacific Transmission LLC  
+Citizens Pacific Transmission LLC  
+ 2 Seaport East Suite 5C 
+2 Seaport East Suite 5C 
+ Boston MASSACHUSETTS 02210   
+Boston MASSACHUSETTS 02210   
+   FOR:  Citizens Sunrise Transmission LLC 
+  FOR:  Citizens Sycamore-Penasquitos  
+   Status:  PRIN 
+Transmission LLC 
+ 
+  Status:  PRIN 
+ Seth T. Lucia Assistant General Counsel 
+Yena Lee Assistant General Counsel 
+ Constellation Energy Generation, LLC  
+Constellation Energy Generation, LLC  
+ 250 Massachusetts Avenue, NW Suite 760 
+1310 Point Street  
+ WASHINGTON DISTRICT OF COLUMBIA 20001   
+Baltimore MARYLAND 21231   
+   FOR:  Constellation Energy Generation, LLC 
+  FOR:  Constellation Energy Generation, LLC 
+   Status:  PRIN 
+  Status:  PRIN 
+ Salena R Garcia Administrative Support Special 
+Kevin Huyler Managing Director, Edison Elec 
+ Duncan Weinberg Genzer & Pembroke, PC  
+Edison Electric Institute  
+ 915 L ST STE 1410  
+701 PENNSYLVANIA AVE NW  
+ SACRAMENTO CALIFORNIA 95814   
+WASHINGTON DISTRICT OF COLUMBIA 20004   
+   FOR:  Imperial Irrigation District 
+  FOR:  Edison Electric Institute 
+   Status:  PRIN 
+  Status:  PRIN 
+ Haldane F Davies, III Senior Associate 
+Kelly A. Cuthbertson Associate 
+ Eversheds Sutherland (US) LLP  
+Eversheds Sutherland (US) LLP  
+ 700 6TH ST NW STE 700  
+700 Sixth Street, NW Suite 700 
+ WASHINGTON DISTRICT OF COLUMBIA 20001   
+Washington DISTRICT OF COLUMBIA 20001   
+   FOR:  DCR Transmission, L.L.C. 
+  FOR:  DCR Transmission, L.L.C. 
+   Status:  PRIN 
+  Status:  PRIN 
+ 
+Page 1 of 9
+--- PAGE 26 ---
+THE FEDERAL ENERGY REGULATORY COMMISSION SERVICE LIST 
+ 
+Downloaded:  December 16, 2026 
+ 
+FERC DOCKET NOS. ER27-508/ER27-512/ER27-521/ER27-523/ER27-530/ER27-532/ 
+ 
+ER27-533/ER27-535 
+ Roxane E. Maywalt Senior Counsel 
+Edwin G Kichline  
+ Eversheds Sutherland (US) LLP  
+Eversheds Sutherland (US) LLP  
+ 700 6TH ST NW STE 700  
+700 6TH ST NW STE 700  
+ WASHINGTON DISTRICT OF COLUMBIA 20001   
+WASHINGTON DISTRICT OF COLUMBIA 20001   
+   FOR:  DCR Transmission, L.L.C. 
+  FOR:  DCR Transmission, L.L.C. 
+   Status:  PRIN 
+  Status:  PRIN 
+ James Bradford Ramsay, ESQ General Counsel 
+Pamela  Mills Regulatory Affairs Mgr 
+ National Association of Regulatory Utility  
+San Diego Gas & Electric  
+ Commissioners  
+8330 Century Park  
+ 1101 Vermont Ave NW Suite 200 
+san diego CALIFORNIA 92122   
+ Washington DISTRICT OF COLUMBIA 20005   
+  FOR:  San Diego Gas & Electric 
+   FOR:  National Association of Regulatory Utility  
+  Status:  PRIN 
+ Commissioners 
+   Status:  PRIN 
+ Jeffrey Nelson Manager of Market Design and A 
+FERC Case Administration  
+ Southern California Edison Company  
+Southern California Edison Company  
+ 2244 Walnut Grove Ave.  
+2244 WALNUT GROVE AVE  
+ Rosemead CALIFORNIA 91770   
+ROSEMEAD CALIFORNIA 91770   
+   FOR:  Southern California Edison Company 
+  FOR:  Southern California Edison Company 
+   Status:  PRIN 
+  Status:  PRIN 
+ Josh R. Robichaud  
+Josh R. Robichaud  
+ 2001 M Street NW, Suite 900  
+2001 M Street NW, Suite 900  
+ Washington DISTRICT OF COLUMBIA 20036   
+Washington DISTRICT OF COLUMBIA 20036   
+   FOR:  LS Power Grid California, LLC 
+  FOR:  DCR Transmission, L.L.C. 
+   Status:  PRIN 
+  Status:  PRIN 
+ Philip Voris  
+Anish Nand  
+ 505 Van Ness Avenue  
+651 Commerce Drive  
+ San Francisco CALIFORNIA 94102   
+Roseville CALIFORNIA 95678   
+   FOR:  California Public Utilities Commission 
+  FOR:  Northern California Power Agency 
+   Status:  PRIN 
+  Status:  PRIN 
+ Philip Bartlett  
+Dominick Mendoza Regulatory Specialist 
+ 340 EASTERN PROMENADE APT 126  
+2600 CAPITOL AVE STE 400  
+ PORTLAND MAINE 04101   
+SACRAMENTO CALIFORNIA 95816   
+   FOR:  Base Power, Inc. 
+  FOR:  City of Victorville 
+   Status:  PRIN 
+  Status:  PRIN 
+ Kelsey Koenig Solar Energy Industries Associ 
+Robert S Hedrick Office of the General Counsel 
+ 1425 K ST NW STE 1000  
+PO Box 899  
+ WASHINGTON DISTRICT OF COLUMBIA 20005   
+SACRAMENTO CALIFORNIA 95812   
+   FOR:  Solar Energy Industries Association 
+  FOR:  California Department of Water Resources  
+   Status:  PRIN 
+State Water Project 
+ 
+  Status:  PRIN 
+ Pamela  Mills Regulatory Affairs Mgr 
+Regina  Tochterman Senior Legal Analyst 
+ 8330 Century Park  
+1300 I Street  
+ san diego CALIFORNIA 92122   
+Sacramento CALIFORNIA 95814   
+   FOR:  San Diego Gas & Electric Company 
+  FOR:  California Department of Water Resources  
+   Status:  PRIN 
+State Water Project 
+ 
+  Status:  PRIN 
+ 
+Page 2 of 9
+--- PAGE 27 ---
+THE FEDERAL ENERGY REGULATORY COMMISSION SERVICE LIST 
+ 
+Downloaded:  December 16, 2026 
+ 
+FERC DOCKET NOS. ER27-508/ER27-512/ER27-521/ER27-523/ER27-530/ER27-532/ 
+ 
+ER27-533/ER27-535 
+ Amanda C. Drennen Attorney 
+Benjamin Reiter  
+ 1818 N Street, NW 8th Floor 
+2001 K Street, N.W.  
+ WASHINGTON DISTRICT OF COLUMBIA 20036   
+Washington DISTRICT OF COLUMBIA 20006   
+   FOR:  California Department of Water Resources  
+  FOR:  Data Center Coalition 
+ State Water Project 
+  Status:  PRIN 
+   Status:  PRIN 
+ Nhu Nguyen Deputy Attorney General 
+Morgan A Sipple, ESQ  
+ 1300 I Street  
+1250 H ST NW  
+ Sacramento CALIFORNIA 95814   
+WASHINGTON DISTRICT OF COLUMBIA 20005   
+   FOR:  California Department of Water Resources  
+  FOR:  Data Center Coalition 
+ State Water Project 
+  Status:  PRIN 
+   Status:  PRIN 
+ Michael Whitney Power Settlements Supervisor 
+Lisa Dowden Senior Counsel 
+ 651 Commerce Dr.  
+1818 N Street, NW 8th Floor 
+ Roseville CALIFORNIA 95678   
+WASHINGTON DISTRICT OF COLUMBIA 20036   
+   FOR:  Northern California Power Agency 
+  FOR:  Northern California Power Agency 
+   Status:  PRIN 
+  Status:  PRIN 
+ Jason Crew  
+Tony Zimmer General Manager 
+ 5 Greenwich Office Park, 2nd Floor  
+651 COMMERCE DR  
+ Greenwich CONNECTICUT 06831   
+ROSEVILLE CALIFORNIA 95678   
+   FOR:  DCR Transmission, L.L.C. 
+  FOR:  Northern California Power Agency 
+   Status:  PRIN 
+  Status:  PRIN 
+ Trong Bui  
+Masoud Shafa  
+ PO Box 899  
+PO Box 899  
+ Sacramento CALIFORNIA 95812   
+Sacramento CALIFORNIA 95812   
+   FOR:  California Department of Water Resources  
+  FOR:  California Department of Water Resources  
+ State Water Project 
+State Water Project 
+   Status:  PRIN 
+  Status:  PRIN 
+ Andrea I. Sarmentero Garzon Esq  
+Elizabeth Ramey Senior Attorney 
+ 1667 K Street, N.W. Suite 700 
+801 Pennsylvania Avenue NW Suite 220 
+ Washington DISTRICT OF COLUMBIA 20006   
+Washington DISTRICT OF COLUMBIA 20004   
+   FOR:  Imperial Irrigation District 
+  FOR:  GridLiance West LLC 
+   Status:  PRIN 
+  Status:  PRIN 
+ Seth T. Lucia Assistant General Counsel 
+Julie L Smith Legal Assistant 
+ 250 Massachusetts Avenue, NW Suite 760 
+1667 K Street, N.W., Suite 700  
+ WASHINGTON DISTRICT OF COLUMBIA 20001   
+Washington DISTRICT OF COLUMBIA 20006   
+   FOR:  Constellation Energy Generation, LLC 
+  FOR:  City of Vernon, California 
+   Status:  PRIN 
+  Status:  PRIN 
+ E Service  
+Edwin G Kichline  
+ 1818 N Street NW 8th Floor 
+700 6TH ST NW STE 700  
+ Washington DISTRICT OF COLUMBIA 20036   
+WASHINGTON DISTRICT OF COLUMBIA 20001   
+   FOR:  California Department of Water Resources  
+  FOR:  DCR Transmission, L.L.C. 
+ State Water Project 
+  Status:  PRIN 
+   Status:  PRIN 
+ 
+Page 3 of 9
+--- PAGE 28 ---
+THE FEDERAL ENERGY REGULATORY COMMISSION SERVICE LIST 
+ 
+Downloaded:  December 16, 2026 
+ 
+FERC DOCKET NOS. ER27-508/ER27-512/ER27-521/ER27-523/ER27-530/ER27-532/ 
+ 
+ER27-533/ER27-535 
+ Dakota L. Councilman  
+Samuel B. Whillans  
+ 2321 Fairview Avenue East, #3  
+1818 N ST NW 8TH Floor 
+ Seattle WASHINGTON 98102   
+WASHINGTON DISTRICT OF COLUMBIA 20036   
+   FOR:  Valley Electric Association, Inc. 
+  FOR:  Northern California Power Agency 
+   Status:  PRIN 
+  Status:  PRIN 
+ Samuel B. Whillans  
+Yena Lee Assistant General Counsel 
+ 1818 N ST NW 8TH Floor 
+1310 Point Street  
+ WASHINGTON DISTRICT OF COLUMBIA 20036   
+Baltimore MARYLAND 21231   
+   FOR:  California Department of Water Resources  
+  FOR:  Constellation Energy Generation, LLC 
+ State Water Project 
+  Status:  PRIN 
+   Status:  PRIN 
+ Salena R Garcia Administrative Support Special 
+Elizabeth Ramey Senior Attorney 
+ 915 L ST STE 1410  
+801 Pennsylvania Avenue NW Suite 220 
+ SACRAMENTO CALIFORNIA 95814   
+Washington DISTRICT OF COLUMBIA 20004   
+   FOR:  Imperial Irrigation District 
+  FOR:  Trans Bay Cable LLC 
+   Status:  PRIN 
+  Status:  PRIN 
+ Simon Hurd Program and Project Supervisor 
+Rose Eisenberg  
+ 505 Van Ness Avenue  
+1667 K Street NW Suite 700 
+ San Francisco CALIFORNIA 94102   
+Washington DISTRICT OF COLUMBIA 20006   
+   FOR:  California Public Utilities Commission 
+  FOR:  City of Vernon, California 
+   Status:  PRIN 
+  Status:  PRIN 
+ Robin M. Hennessy Office of the General Counsel 
+FERC Case Administration  
+ PO BOX 899  
+2244 WALNUT GROVE AVE  
+ SACRAMENTO CALIFORNIA 95812   
+ROSEMEAD CALIFORNIA 91770   
+   FOR:  California Department of Water Resources  
+  FOR:  Southern California Edison Company 
+ State Water Project 
+  Status:  PRIN 
+   Status:  PRIN 
+ Lisa Dowden Senior Counsel 
+Cameron Yourkowski Dir., Regulatory & Market Affa 
+ 1818 N Street, NW 8th Floor 
+ 
+ WASHINGTON DISTRICT OF COLUMBIA 20036   
+1088 Sansome Street  
+   FOR:  California Department of Water Resources  
+SAN FRANCISCO CALIFORNIA 94111   
+ State Water Project 
+  FOR:  SunZia Transmission, LLC 
+   Status:  PRIN 
+ Stephen C. Pearson  
+Haldane F Davies, III Senior Associate 
+ 1818 N Street, NW 8th Floor 
+700 6TH ST NW STE 700  
+ WASHINGTON DISTRICT OF COLUMBIA 20036   
+WASHINGTON DISTRICT OF COLUMBIA 20001   
+   FOR:  California Department of Water Resources  
+  FOR:  DCR Transmission, L.L.C. 
+ State Water Project 
+  Status:  PRIN 
+   Status:  PRIN 
+ Kelly A. Cuthbertson Associate 
+Andrew Hosea Associate General Counsel 
+ 700 Sixth Street, NW Suite 700 
+Base Power, Inc.  
+ Washington DISTRICT OF COLUMBIA 20001   
+205 E RIVERSIDE DR STE 100  
+   FOR:  DCR Transmission, L.L.C. 
+AUSTIN TEXAS 78704   
+   Status:  PRIN 
+  FOR:  Base Power, Inc. 
+ 
+  Status:  REPS 
+ 
+Page 4 of 9
+--- PAGE 29 ---
+THE FEDERAL ENERGY REGULATORY COMMISSION SERVICE LIST 
+ 
+Downloaded:  December 16, 2026 
+ 
+FERC DOCKET NOS. ER27-508/ER27-512/ER27-521/ER27-523/ER27-530/ER27-532/ 
+ 
+ER27-533/ER27-535 
+ zina bash  
+Todd Brecher VP and Managing Counsel 
+ Base Power, Inc.  
+Constellation Energy Generation, LLC  
+ 205 E RIVERSIDE DR  
+250 Massachusetts Ave. NW Suite 700 
+ AUSTIN TEXAS 78704   
+Washington DISTRICT OF COLUMBIA 20001   
+   FOR:  Base Power, Inc. 
+  FOR:  Constellation Energy Generation, LLC 
+   Status:  REPS 
+  Status:  REPS 
+ Christopher Wilson Director, Fed. Regulatory A 
+Theodore Paradise Chief Policy & Grid Strategy O 
+ Constellation Energy Generation, LLC  
+CTC Global Corporation  
+ 250 Massachusetts Avenue NW Suite 760 
+2026 McGaw Avenue  
+ Washington DISTRICT OF COLUMBIA 20001   
+Irvine CALIFORNIA 92614   
+   FOR:  Constellation Energy Generation, LLC 
+  FOR:  CTC Global Corporation 
+   Status:  REPS 
+  Status:  REPS 
+ Andrea Sarmentero Garzon  
+Sean Neal Attorney 
+ Duncan Weinberg Genzer & Pembroke, PC  
+Duncan Weinberg Genzer & Pembroke, PC  
+ 1667 K Street, N.W. Suite 700 
+915 L Street Suite 1410 
+ Washington DISTRICT OF COLUMBIA 20006   
+Sacramento CALIFORNIA 95814   
+   FOR:  Imperial Irrigation District 
+  FOR:  Imperial Irrigation District 
+   Status:  REPS 
+  Status:  REPS 
+ Paige Punzalan  
+Rachael Marsh  
+ Duncan, Weinberg, Genzer & Pembroke, P.C.  
+Edison Electric Institute  
+ 915 L Street, Suite 1410  
+701 Pennsylvania Ave., N.W.  
+ SACRAMENTO CALIFORNIA 95814   
+Washington DISTRICT OF COLUMBIA 20004   
+   FOR:  Imperial Irrigation District 
+  FOR:  Edison Electric Institute 
+   Status:  REPS 
+  Status:  REPS 
+ Joseph Hall  
+Jamie Asbury General Manager 
+ Eversheds Sutherland (US) LLP  
+Imperial Irrigation District  
+ 700 Sixth Street, NW Ste. 700 
+333 E. Barioni Boulevard  
+ Washington DISTRICT OF COLUMBIA 20001-3980  
+Imperial CALIFORNIA 92251   
+   
+  FOR:  Imperial Irrigation District 
+   FOR:  DCR Transmission, L.L.C. 
+  Status:  REPS 
+ Mike Davin Senior Director, Energy & Reso 
+James Ramsay General Counsel 
+ NATIONAL ASSOCIATION OF MANUFACTURERS  
+National Association of Regulatory Utility  
+ 733 10TH ST NW STE 700  
+Commissioners  
+ WASHINGTON DISTRICT OF COLUMBIA 20001   
+1101 Vermont Ave NW Suite 200 
+   FOR:  NATIONAL ASSOCIATION OF  
+Washington DISTRICT OF COLUMBIA 20005   
+ MANUFACTURERS 
+  FOR:  National Association of Regulatory Utility  
+   Status:  REPS 
+Commissioners 
+ 
+  Status:  REPS 
+ Kimberly Duffley Senior Dir. of Energy Policy a 
+Robert Daileader  
+ National Association of Regulatory Utility  
+Nixon Peabody LLP  
+ Commissioners  
+ 
+ 1101 Vermont Ave, NW Suite 200 
+  FOR:  SunZia Transmission, LLC 
+ WASHINGTON DISTRICT OF COLUMBIA 20005   
+  Status:  REPS 
+   FOR:  National Association of Regulatory Utility  
+ Commissioners 
+   Status:  REPS 
+ 
+Page 5 of 9
+--- PAGE 30 ---
+THE FEDERAL ENERGY REGULATORY COMMISSION SERVICE LIST 
+ 
+Downloaded:  December 16, 2026 
+ 
+FERC DOCKET NOS. ER27-508/ER27-512/ER27-521/ER27-523/ER27-530/ER27-532/ 
+ 
+ER27-533/ER27-535 
+ Jonathan Newlander Attorney 
+Ellen Kenney  
+ San Diego Gas & Electric Company  
+Southern California Edison Company  
+ 8330 Century Park Ct  
+2244 WALNUT GROVE AVE  
+ San Diego CALIFORNIA 92123   
+ROSEMEAD CALIFORNIA 91770   
+   FOR:  San Diego Gas & Electric 
+  FOR:  Southern California Edison Company 
+   Status:  REPS 
+  Status:  REPS 
+ FERC Case Administration  
+Royal Lefere  
+ Southern California Edison Company  
+Startrans IO, LLC  
+ 2244 WALNUT GROVE AVE  
+4920 TALL PINES CT SE  
+ ROSEMEAD CALIFORNIA 91770   
+GRAND RAPIDS MICHIGAN 49546   
+   FOR:  Southern California Edison Company 
+  FOR:  DCR Transmission, L.L.C. 
+   Status:  REPS 
+  Status:  REPS 
+ Meghan O'Brien  
+Meghan O'Brien  
+ Van Ness Feldman LLP  
+Van Ness Feldman LLP  
+ 3717 MT DIABLO BLVD VAN NESS FELDMAN LLP 
+3717 MT DIABLO BLVD VAN NESS FELDMAN LLP 
+ LAFAYETTE CALIFORNIA 94549   
+LAFAYETTE CALIFORNIA 94549   
+   FOR:  GridLiance West LLC 
+  FOR:  Trans Bay Cable LLC 
+   Status:  REPS 
+  Status:  REPS 
+ Gabriel Tabak Head of Energy Policy 
+Marco Bracamonte Paralegal 
+ Verrus LLC  
+WESTCOAST AGS SERVICES ( USA) INC  
+ 918 N RENGSTORFF AVE  
+2000 Pennsylvania, NW Ste. 6000 
+ MOUNTAIN VIEW CALIFORNIA 94043   
+Washington DISTRICT OF COLUMBIA 20006   
+   FOR:  Verrus LLC 
+  FOR:  Viridon Path 15 LLC 
+   Status:  REPS 
+  Status:  REPS 
+ Michael Miller  
+Sharmila Das  
+ Wilkinson Barker Knauer, LLP  
+2001 K Street, NW  
+ 2138 W 32ND AVE STE 300  
+Washington DISTRICT OF COLUMBIA 20002   
+ DENVER COLORADO 80211   
+  FOR:  Data Center Coalition 
+   FOR:  Viridon Path 15 LLC 
+  Status:  REPS 
+   Status:  REPS 
+ Stephan Van Cleve  
+Blake Urban Senior Regulatory Counsel 
+ 2321 Fairview Avenue East, #3  
+16150 Main Circle Dr., Suite 310  
+ Seattle WASHINGTON 98102   
+Chesterfield MISSOURI 63017   
+   FOR:  Valley Electric Association, Inc. 
+  FOR:  LS Power Grid California, LLC 
+   Status:  REPS 
+  Status:  REPS 
+ Seth Yeazel Regulatory Counsel 
+Blake Urban Senior Regulatory Counsel 
+ 16150 MAIN CIRCLE DR STE 310  
+16150 Main Circle Dr., Suite 310  
+ CHESTERFIELD MISSOURI 63017   
+Chesterfield MISSOURI 63017   
+   FOR:  LS Power Grid California, LLC 
+  FOR:  DesertLink, LLC 
+   Status:  REPS 
+  Status:  REPS 
+ Seth Yeazel Regulatory Counsel 
+Blake Urban Senior Regulatory Counsel 
+ 16150 MAIN CIRCLE DR STE 310  
+16150 Main Circle Dr., Suite 310  
+ CHESTERFIELD MISSOURI 63017   
+Chesterfield MISSOURI 63017   
+   FOR:  DesertLink, LLC 
+  FOR:  DCR Transmission, L.L.C. 
+   Status:  REPS 
+  Status:  REPS 
+ 
+Page 6 of 9
+--- PAGE 31 ---
+THE FEDERAL ENERGY REGULATORY COMMISSION SERVICE LIST 
+ 
+Downloaded:  December 16, 2026 
+ 
+FERC DOCKET NOS. ER27-508/ER27-512/ER27-521/ER27-523/ER27-530/ER27-532/ 
+ 
+ER27-533/ER27-535 
+ Stephen Hug  
+Seth Yeazel Regulatory Counsel 
+ 2001 K Street, N.W.  
+16150 MAIN CIRCLE DR STE 310  
+ Washington DISTRICT OF COLUMBIA 20006   
+CHESTERFIELD MISSOURI 63017   
+   FOR:  Data Center Coalition 
+  FOR:  DCR Transmission, L.L.C. 
+   Status:  REPS 
+  Status:  REPS 
+ Christopher Wilson Director, Fed. Regulatory A 
+Sean Neal Attorney 
+ 250 Massachusetts Avenue NW Suite 760 
+915 L Street Suite 1410 
+ Washington DISTRICT OF COLUMBIA 20001   
+Sacramento CALIFORNIA 95814   
+   FOR:  Constellation Energy Generation, LLC 
+  FOR:  Imperial Irrigation District 
+   Status:  REPS 
+  Status:  REPS 
+ Ashley Bond  
+Stephen Pearson  
+ 1730 Rhode Island Avenue, N.W. Suite 700 
+1818 N Street, NW 8th Floor 
+ Washington DISTRICT OF COLUMBIA 20036-3155  
+WASHINGTON DISTRICT OF COLUMBIA 20036   
+   
+  FOR:  California Department of Water Resources  
+   FOR:  Citizens Sunrise Transmission LLC 
+State Water Project 
+ 
+  Status:  REPS 
+ Todd Brecher VP and Managing Counsel 
+Andrew Hosea Associate General Counsel 
+ 250 Massachusetts Ave. NW Suite 700 
+205 E RIVERSIDE DR STE 100  
+ Washington DISTRICT OF COLUMBIA 20001   
+AUSTIN TEXAS 78704   
+   FOR:  Constellation Energy Generation, LLC 
+  FOR:  Base Power, Inc. 
+   Status:  REPS 
+  Status:  REPS 
+ Todd Dusenberry General Manager 
+Trong Bui  
+ 4305 Santa Fe Avenue  
+PO Box 899  
+ Vernon CALIFORNIA 90058   
+Sacramento CALIFORNIA 95812   
+   FOR:  City of Vernon, California 
+  FOR:  California Department of Water Resources  
+   Status:  REPS 
+State Water Project 
+ 
+  Status:  REPS 
+ zina bash  
+Amy McDonnell  
+ 205 E RIVERSIDE DR  
+1730 Rhode Island Avenue, N.W. Suite 700 
+ AUSTIN TEXAS 78704   
+Washington DISTRICT OF COLUMBIA 20036-3155  
+   FOR:  Base Power, Inc. 
+  
+   Status:  REPS 
+  FOR:  Citizens Sycamore-Penasquitos  
+ 
+Transmission LLC 
+ Amy McDonnell  
+Amanda Drennen Attorney 
+ 1730 Rhode Island Avenue, N.W. Suite 700 
+1818 N Street, NW 8th Floor 
+ Washington DISTRICT OF COLUMBIA 20036-3155  
+WASHINGTON DISTRICT OF COLUMBIA 20036   
+   
+  FOR:  Northern California Power Agency 
+   FOR:  Citizens Sunrise Transmission LLC 
+  Status:  REPS 
+ Amanda Drennen Attorney 
+Ashley Bond  
+ 1818 N Street, NW 8th Floor 
+1730 Rhode Island Avenue, N.W. Suite 700 
+ WASHINGTON DISTRICT OF COLUMBIA 20036   
+Washington DISTRICT OF COLUMBIA 20036-3155  
+   FOR:  California Department of Water Resources  
+  
+ State Water Project 
+  FOR:  Citizens Sycamore-Penasquitos  
+   Status:  REPS 
+Transmission LLC 
+ 
+Page 7 of 9
+--- PAGE 32 ---
+THE FEDERAL ENERGY REGULATORY COMMISSION SERVICE LIST 
+ 
+Downloaded:  December 16, 2026 
+ 
+FERC DOCKET NOS. ER27-508/ER27-512/ER27-521/ER27-523/ER27-530/ER27-532/ 
+ 
+ER27-533/ER27-535 
+ Robert Hedrick Office of the General Counsel 
+Lisa Gast Attorney 
+ PO Box 899  
+1667 K Street NW Suite 700 
+ SACRAMENTO CALIFORNIA 95812   
+Washington DISTRICT OF COLUMBIA 20006   
+   FOR:  California Department of Water Resources  
+  FOR:  City of Vernon, California 
+ State Water Project 
+  Status:  REPS 
+   Status:  REPS 
+ Joseph Hall  
+Jonathan Newlander Attorney 
+ 700 Sixth Street, NW Ste. 700 
+8330 Century Park Ct  
+ Washington DISTRICT OF COLUMBIA 20001-3980  
+San Diego CALIFORNIA 92123   
+   
+  FOR:  San Diego Gas & Electric Company 
+   FOR:  DCR Transmission, L.L.C. 
+  Status:  REPS 
+ Jeffrey Bayne  
+Melissa Alfano Manager of Regulatory Affairs 
+ 1818 N Street, NW, 8th Floor  
+1425 K Street, N.W., Suite 1000  
+ Washington DISTRICT OF COLUMBIA 20036   
+Washington DISTRICT OF COLUMBIA 20005   
+   FOR:  Northern California Power Agency 
+  FOR:  Solar Energy Industries Association 
+   Status:  REPS 
+  Status:  REPS 
+ Jane Luckhardt General Counsel 
+Jamie Asbury General Manager 
+ 651 Commerce Drive  
+333 E. Barioni Boulevard  
+ Roseville CALIFORNIA 95678   
+Imperial CALIFORNIA 92251   
+   FOR:  Northern California Power Agency 
+  FOR:  Imperial Irrigation District 
+   Status:  REPS 
+  Status:  REPS 
+ Nhu Nguyen Deputy Attorney General 
+Paige Punzalan  
+ 1300 I Street  
+915 L Street, Suite 1410  
+ Sacramento CALIFORNIA 95814   
+SACRAMENTO CALIFORNIA 95814   
+   FOR:  California Department of Water Resources  
+  FOR:  Imperial Irrigation District 
+ State Water Project 
+  Status:  REPS 
+   Status:  REPS 
+ Inna Vinogradov  
+Elizabeth Ramey Senior Attorney 
+ 505 Van Ness Avenue  
+801 Pennsylvania Avenue NW Suite 220 
+ SAN FRANCISCO CALIFORNIA 94102   
+Washington DISTRICT OF COLUMBIA 20004   
+   FOR:  California Public Utilities Commission 
+  FOR:  GridLiance West LLC 
+   Status:  REPS 
+  Status:  REPS 
+ Robert Daileader  
+E Service  
+ 799 9th Street NW Suite 500 
+1818 N Street NW 8th Floor 
+ Washington DISTRICT OF COLUMBIA 20001   
+Washington DISTRICT OF COLUMBIA 20036   
+   FOR:  SunZia Transmission, LLC 
+  FOR:  California Department of Water Resources  
+   Status:  REPS 
+State Water Project 
+ 
+  Status:  REPS 
+ Robin Hennessy Office of the General Counsel 
+Eusebio Arballo  
+ PO BOX 899  
+1295 Westwind Dr  
+ SACRAMENTO CALIFORNIA 95812   
+El Centro CALIFORNIA 92243   
+   FOR:  California Department of Water Resources  
+  FOR:  EDF Power Solutions, Inc. 
+ State Water Project 
+  Status:  REPS 
+   Status:  REPS 
+ 
+Page 8 of 9
+--- PAGE 33 ---
+THE FEDERAL ENERGY REGULATORY COMMISSION SERVICE LIST 
+ 
+Downloaded:  December 16, 2026 
+ 
+FERC DOCKET NOS. ER27-508/ER27-512/ER27-521/ER27-523/ER27-530/ER27-532/ 
+ 
+ER27-533/ER27-535 
+ Ellen Kenney  
+Elizabeth Ramey Senior Attorney 
+ 2244 WALNUT GROVE AVE  
+801 Pennsylvania Avenue NW Suite 220 
+ ROSEMEAD CALIFORNIA 91770   
+Washington DISTRICT OF COLUMBIA 20004   
+   FOR:  Southern California Edison Company 
+  FOR:  Trans Bay Cable LLC 
+   Status:  REPS 
+  Status:  REPS 
+ Roxane Maywalt Senior Counsel 
+Elizabeth Ramey Senior Attorney 
+ 700 6TH ST NW STE 700  
+801 Pennsylvania Avenue NW Suite 220 
+ WASHINGTON DISTRICT OF COLUMBIA 20001   
+Washington DISTRICT OF COLUMBIA 20004   
+   FOR:  DCR Transmission, L.L.C. 
+  FOR:  Horizon West Transmission, LLC 
+   Status:  REPS 
+  Status:  REPS 
+ Lisa Dowden Senior Counsel 
+Samuel Whillans  
+ 1818 N Street, NW 8th Floor 
+1818 N ST NW 8TH Floor 
+ WASHINGTON DISTRICT OF COLUMBIA 20036   
+WASHINGTON DISTRICT OF COLUMBIA 20036   
+   FOR:  California Department of Water Resources  
+  FOR:  California Department of Water Resources  
+ State Water Project 
+State Water Project 
+   Status:  REPS 
+  Status:  REPS 
+ Scott Blaising  
+E Service  
+ 555 CAPITOL MALL STE 570  
+1818 N Street NW 8th Floor 
+ SACRAMENTO CALIFORNIA 95814   
+Washington DISTRICT OF COLUMBIA 20036   
+   FOR:  City of Victorville 
+  FOR:  Northern California Power Agency 
+   Status:  REPS 
+  Status:  REPS 
+ Regina Tochterman Senior Legal Analyst 
+ 1300 I Street  
+ Sacramento CALIFORNIA 95814   
+   FOR:  California Department of Water Resources  
+ State Water Project 
+   Status:  REPS 
+ 
+Page 9 of 9

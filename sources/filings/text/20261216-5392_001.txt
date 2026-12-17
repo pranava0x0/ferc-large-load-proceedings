@@ -1,0 +1,295 @@
+--- PAGE 1 ---
+1 
+UNITED STATES OF AMERICA 
+BEFORE THE  
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+Midcontinent Independent System Operator, 
+Inc. 
+) 
+) 
+) 
+) 
+ 
+Docket No.  ER27-526-000 
+ 
+COMMENTS OF SPLIGHT, INC. 
+Pursuant to Rule 211 of the Rules of Practice and Procedure of the Federal Energy 
+Regulatory Commission (“Commission” or “FERC”), 18 C.F.R. § 385.211, and the 
+Commission’s Notice of Filing issued in the above-captioned docket, Splight, Inc. (“Splight”)1 
+hereby respectfully submits these comments on the filing submitted under section 205 of the 
+Federal Power Act (“FPA”) by Midcontinent Independent System Operator, Inc.  (“MISO”) 
+(“MISO Filing”)2 in response to the Commission’s June 18, 2026 order to show cause in Docket 
+No. EL26-70-000 (“Show Cause Order”).3 
+I. 
+INTRODUCTION  
+Splight develops and deploys Dynamic Congestion Manager (“DCM”), a real-time, 
+software-based control technology that computes safe operating capacity for grid assets on a 
+continuous basis and executes corrective action in the event of a grid contingency, including 
+automated curtailment of large, flexible loads in sub-second timeframes.  DCM operates on top 
+of, and in coordination with, a Transmission Owner’s existing protection relays and breakers; it 
+does not replace conventional protection equipment but rather provides the dynamic control layer 
+that large-load interconnection programs of this kind require to safely offer expanded or 
+ 
+1  See Splight, Inc., https://www.splight.com 
+2  Midcontinent Indep.  Sys.  Operator, Inc., Large Load Review, Cost Recovery and Transmission Services Filing, 
+Docket No.  ER27-526-000 (filed Nov.  16, 2026), including Transmittal Letter (“Transmittal Letter”) and Tab A 
+(Redline Tariff). 
+3 Midcontinent Indep.  Sys.  Operator, Inc., 195 FERC ¶ 61,212 (2026), errata notice, 196 FERC ¶ 61,123 (2026) 
+(“Show Cause Order”).
+--- PAGE 2 ---
+2 
+accelerated service.  Splight’s technology is currently deployed or under active study on more 
+than 3 GW of transmission capacity across utilities in the United States, the European Union, and 
+Latin America. 
+Splight supports MISO’s efforts to establish an Interim Network Integration 
+Transmission Service (“Interim NITS”) product that allows large loads to interconnect and take 
+service ahead of the completion of permanent network upgrades, consistent with the Show Cause 
+Order.  Splight writes to urge the Commission to direct MISO to revise the MISO Filing in three 
+respects, as follows: (a) to adopt defined, ISO-level performance parameters that must be 
+satisfied by any control technology used to enforce the Interim NITS withdrawal limit, rather 
+than leaving the selection and adequacy of control technology to each Transmission Owner’s 
+discretion; (b) to establish a defined, measurable maximum curtailment response time for Interim 
+NITS; and (c) to afford Transmission Customers taking Transmission Service on behalf of a 
+Large Load (“Large Load Transmission Customers”) that deploy control technology capable of 
+verified response times faster than any such minimum standard proportionally greater capacity, 
+interconnection, or curtailment-exposure benefits, consistent with positions Splight previously 
+raised in the Commission’s related proceeding in Docket No. RM26-4-000. 
+II. 
+COMMUNICATIONS AND CORRESPONDENCE 
+Splight requests that all correspondence, pleadings, and other communications in this 
+proceeding be served upon the following individuals, who should be placed on the Commission’s 
+official service list: 
+Helen Kemp 
+Director, Policy & Regulatory Affairs 
+Splight, Inc. 
+50 Francisco Street, Ste.  203 
+San Francisco, CA 94133 
+helen.kemp@splight.com
+--- PAGE 3 ---
+3 
+III. 
+COMMENTS 
+A. 
+DCM Is a Software-Based Control Technology That Preserves Firm Load 
+While Enabling Reliable Interim Curtailment  
+The MISO Filing requires that a control technology or protection system be used to 
+enforce the curtailment or withdrawal limit applicable to each Interim NITS customer, and states 
+that such control technology or protection system “may include a special protection scheme.” By 
+comparison, the California Independent System Operator Corporation’s (“CAISO”) compliance 
+filing in Docket No.  ER27-532-0004 expressly identifies Remedial Action Schemes (“RAS”) as 
+a potential enforcement mechanism for its proposed Flexible Interim Load Interconnection 
+(“FILI”) service and requires CAISO, the Participating Transmission Owner, and the large load 
+to execute an agreement for each FILI interconnection specifying, among other things, the 
+mechanism used to perform curtailment and the applicable response time; the Participating 
+Transmission Owners will also propose consistent pro forma agreements to memorialize the 
+technical and operational terms of large load service.5  PJM Interconnection, L.L.C.’s (“PJM”) 
+compliance filing in Docket No. ER27-531-0006 similarly requires large loads to install hardware 
+and software capable of limiting withdrawals on command, including control technologies and 
+protection systems that may include fully redundant special protection schemes (“SPS”),7 and 
+further specifies that the customer must curtail within five minutes of a curtailment instruction.8  
+ 
+4  Cal. Indep. Sys. Operator Corp., Large Loads Tariff Amendment and Response to Order to Show Cause, 
+Transmittal Letter, Docket No.  ER27-532-000 (filed Nov.  16, 2026) (“CAISO Compliance Filing”). 
+5  Id. at 37 (FILI tools “could include, for example, Remedial Action Schemes (RAS)”; agreement “will specify” the 
+“mechanism used to perform the curtailment” and the “notification method, response time, duration, restoration, 
+testing, and verification requirements,” and will be posted on the CAISO website); id. at 23 (“The PTOs will 
+propose consistent pro forma agreements to memorialize the technical and operational terms the Order describes.”).   
+6  PJM Interconnection, L.L.C., Proposed Tariff Revisions for Large Loads and Additional Compliance with Co-
+Location Order, Docket No.  ER27-531-000 (filed Nov. 16, 2026) (“PJM Compliance Filing”). 
+7  See id. at 43 (“Those necessary control technologies may include fully redundant special protection schemes in 
+accordance with the PJM Manuals.”). 
+8  Id., Attachment A-1, proposed Tariff, Part XI, Subpart C, § 719.1 (“Eligible Customers must respond to any real 
+time instruction to curtail or otherwise reduce load within five (5) minutes.”); see also id. at 78 (citing proposed 
+Tariff § 718.1).
+--- PAGE 4 ---
+4 
+Any interim or non-firm large-load service that trades reduced interconnection timelines 
+for an obligation to curtail depends, as a practical matter, on the reliability and security of the 
+mechanism used to enforce that curtailment.  DCM addresses this directly.  DCM can be 
+understood as a next-generation, dynamic, and software-defined evolution of a RAS: where a 
+conventional RAS or SPS enforces a single, pre-engineered response to a specific contingency, 
+tripping load or generation according to a fixed logic table, DCM continuously computes, in real 
+time, the actual safe operating capacity of the relevant circuit under whatever contingency 
+condition is present at that moment, and automatically executes the corresponding corrective 
+action in sub-second time.  Because this logic is computed dynamically rather than fixed in 
+advance, a single DCM deployment can perform the function of one traditional RAS, or can 
+supersede and consolidate what would otherwise require multiple discrete, separately engineered 
+RAS/SPS schemes layered across a station or corridor.  The practical consequence is that the 
+physical transmission capacity which a Transmission Owner would otherwise hold in reserve to 
+cover the worst-case condition now becomes usable.  DCM curtails only to the extent, and only 
+for so long as, system conditions actually require, rather than to a fixed limit sized for a 
+contingency that may rarely occur.  This capability is available on either an interim basis 
+supporting non-firm or conditional interconnection service, or as a permanent enforcement layer 
+running continuously on top of existing protection relays and breakers, without displacing or 
+altering a Transmission Owner’s underlying hardware protection.  Splight submits that this 
+capability is directly responsive to the reliability concerns that prompted the Show Cause Order. 
+This distinction has a further, practical consequence for a Large Load Transmission Customer 
+that takes a blend of firm and non-firm service behind a single point of interconnection.  A 
+software-based control technology such as DCM can be configured to modulate or ramp down
+--- PAGE 5 ---
+5 
+only the non-firm, curtailable increment of load, leaving firm load undisturbed, because its 
+curtailment logic operates on the specific load increment subject to the withdrawal limit rather 
+than on the physical circuit as a whole.  A performance-based set of standards that credits this 
+capability, rather than treating all qualifying control technology as interchangeable, would avoid 
+curtailment outcomes that interrupt more firm load than reliability actually requires. 
+B. 
+MISO Should Adopt Defined Performance Parameters for Interim NITS 
+Control Technology 
+At present, the MISO Filing mentions that a “special protection scheme” may be used as 
+a control technology to limit withdrawals9 but establishes no performance criteria, design 
+standard, or process, and reserves no dedicated contractual space (e.g., in a pro forma 
+agreement).  Instead, it leaves the selection, design, and performance specification of the control 
+technology entirely to the discretion of the individual Transmission Owner, on a case-by-case 
+basis for each interconnection. 
+A Large Load Transmission Customer that commits to curtailable, non-firm Interim 
+NITS service needs to know, before it ever breaks ground, what its realistic curtailment exposure 
+will be, such as which conditions trigger curtailment and the necessary speed of response to a 
+signal to curtail.  An enforcement framework that leaves the selection and performance of 
+control technology to the Transmission Owner’s discretion, on a case-by-case basis, adds a 
+further unknown variable.  Two functionally identical loads with two different Transmission 
+Owners could face materially different curtailment risk depending on which control technology 
+each Transmission Owner chooses.  Defined, ISO-level performance parameters would let a 
+ 
+9  MISO Filing, Tab D, Prepared Direct Testimony of Zhaoxia Xie at 11 (“Xie Testimony”) (“Eligible Customers 
+taking certain new transmission services, including interim NITS, must have necessary control technologies and 
+protection systems, which may include a special protection scheme, to limit energy withdrawals to the approved 
+level.”).
+--- PAGE 6 ---
+6 
+Large Load Transmission Customer and its technology provider evaluate curtailment risk against 
+a known, Commission-sanctioned standard, rather than against open-ended discretion that may 
+not be assessed until after an interconnection agreement is signed. 
+Splight recommends that the Commission direct MISO to revise its Interim NITS tariff 
+language to establish defined, ISO-level performance parameters that any control technology 
+used to enforce the Interim NITS withdrawal limit must satisfy, rather than leaving the choice 
+and adequacy of control technology entirely to the discretion of individual Transmission Owners.  
+Defined standards would also serve as helpful guidance for Transmission Owners and their 
+customers when looking to implement technology to meet the general requirement for control 
+technology.  Such parameters should be stated in terms of required performance, for example, 
+the ability to compute and enforce a withdrawal limit on a dynamic, contingency-aware basis and 
+within a defined maximum response time, so that they broadly capture control technologies 
+without excluding a RAS, SPS, or other control technology capable of meeting the same 
+performance bar.   
+MISO’s control-technology requirement currently appears only in supporting testimony 
+and the transmittal letter, not in the tariff itself.10 Splight recommends that the Commission direct 
+MISO to add an ISO-level performance-parameters provision to the tariff itself, for example, in 
+proposed new Exhibit F to Attachment G (Form of Network Operating Agreement), which sets 
+out the additional operating criteria for Interim NITS, and referenced from proposed new Exhibit 
+4 to the Attachment F NITS Service Agreement, reading substantially similarly to the following 
+proposed language:  
+ 
+10  See Xie Testimony at 11, 17–18; Transmittal Letter § V.D, at 39 (describing the Transmission Owner’s role in 
+determining additional control technologies or protection systems); id. § V.C, at 38 (describing the Attachment F 
+NITS Service Agreement exhibit and the Attachment G operating-criteria exhibit proposed for Interim NITS 
+interconnections).
+--- PAGE 7 ---
+7 
+Control Technology Performance Standard.  Any control technology or protection 
+system used to enforce an Interim NITS Customer’s approved withdrawal limit 
+must, at a minimum: (i) compute the applicable withdrawal limit on a dynamic 
+basis reflecting the actual operating condition of the relevant facilities; (ii) execute 
+any required curtailment or withdrawal reduction within [_] minutes of the 
+triggering condition; (iii) be subject to verification and audit by the Transmission 
+Provider and the Transmission Owner; and (iv) where the Interim NITS Customer’s 
+load includes both firm and non-firm increments behind a common point of 
+interconnection, be capable of limiting curtailment to the non-firm increment 
+unless curtailment of firm load is independently required for reliability.  A 
+Remedial Action Scheme, a Special Protection Scheme, or any other control 
+technology that satisfies these requirements is an eligible control technology for 
+purposes of this Attachment.11 
+ 
+Splight further recommends that MISO’s proposed Exhibit 4 to the pro forma Attachment 
+F NITS Service Agreement cross-reference this performance standard, so that each 
+interconnection’s negotiated control-technology specification (like the pro forma agreements 
+CAISO directs its Participating Transmission Owners to propose12) is anchored to a common, 
+ISO-level baseline. 
+C. 
+MISO Should Establish a Defined, Measurable Curtailment Notice and 
+Response Time 
+The MISO Filing does not establish an express maximum response time within which an 
+Interim NITS customer must curtail following an instruction to do so.  Proposed Module B, 
+Section 33.7 of the Tariff instead imposes after-the-fact penalties of $10 per kW and $20 per kW 
+where the Large Load Transmission Customer fails to curtail within ten and twenty minutes, 
+respectively, of a Transmission Provider directive (MISO Filing, Tab A, proposed Tariff § 33.7).  
+This stands in contrast to PJM’s compliance filing, which requires a large load to respond to a 
+curtailment instruction within five minutes,13 and Southwest Power Pool, Inc.’s (“SPP”) recently 
+ 
+11 The provision would supplement the Interim NITS operating criteria in proposed Exhibit F to Attachment G and 
+the Interim NITS exhibit (Exhibit 4) to Attachment F. See Transmittal Letter at 38, 53–54; Xie Testimony at 17–18. 
+12  See CAISO Compliance Filing at 23, 37. 
+13  See PJM Compliance Filing, Attachment A-1, proposed Tariff, Part XI, Subpart C, § 719.1.
+--- PAGE 8 ---
+8 
+accepted Conditional High Impact Large Load Service (“CHILLS”),14 under which curtailment 
+processes must be established in a CHILLS Operating Agreement before service commences and 
+a customer that fails to fully respond to a curtailment instruction is subject to penalties. 
+A curtailment obligation without a defined response-time requirement is difficult for 
+MISO or any Transmission Owner to monitor, audit, or enforce, and provides no clear 
+benchmark against which a Large Load Transmission Customer’s control technology can be 
+evaluated or approved.  Splight recommends that the Commission direct MISO to adopt an 
+explicit, measurable maximum response time for Interim NITS curtailment compliance (whether 
+five minutes, consistent with PJM’s proposal, or another defined standard the Commission finds 
+just and reasonable) so that curtailment performance is objectively verifiable rather than left to 
+case-by-case Transmission Owner discretion. 
+D. 
+MISO Should Reward Verified, Faster-Than-Minimum Curtailment 
+Performance With Proportional Capacity and Interconnection Benefits 
+As Splight explained in its comments filed in the Commission’s related proceeding in 
+Docket No. RM26-4-000, control technology capable of fast, automated, continuously-computed 
+curtailment response can reduce both the magnitude and duration of curtailment that a system 
+otherwise must impose to maintain reliability, when compared with slower-responding or 
+manually-enforced alternatives.  A Large Load Transmission Customer that deploys this kind of 
+fast, verifiable control technology is not merely accepting a curtailment obligation; it is 
+functioning as a valuable reliability resource in its own right.  A curtailment framework that 
+provides widespread benefits to the grid and treats all qualifying control technology identically 
+without regard to how much faster than any applicable minimum a given technology actually 
+performs does not fully capture or reward this benefit.   
+ 
+14  Sw. Power Pool, Inc., 195 FERC ¶ 61,196, at PP 1, 30, 32 (2026).
+--- PAGE 9 ---
+9 
+Splight accordingly requests that the Commission direct MISO to consider, in this 
+proceeding or a future filing, a mechanism by which a Large Load Transmission Customer 
+whose control technology demonstrates verified response times materially faster than MISO’s 
+minimum requirement may be afforded proportionally greater benefits, for example, additional 
+firm or near-firm capacity, reduced curtailment exposure, or expedited study treatment, relative 
+to a Large Load Transmission Customer relying on control technology that only meets the 
+minimum standard.  Tying such benefits to verified, differentiated performance would give 
+Large Load Transmission Customers and technology providers a direct incentive to deploy the 
+fastest-responding, most reliable control technology available, which Splight submits is 
+consistent with the purpose underlying the Show Cause Order. 
+IV. 
+CONCLUSION 
+For the foregoing reasons, Splight respectfully requests that the Commission, in acting on 
+the MISO Filing, direct MISO to: (a) adopt in its Tariff defined, ISO-level performance 
+parameters for any control technology used to enforce the Interim NITS withdrawal limit, 
+identifying RAS, SPS, and other control technologies meeting those parameters as eligible, and 
+cross-referenced in the Interim NITS service agreement exhibit; (b) establish a defined, 
+measurable maximum curtailment response time for Interim NITS; and (c) establish a 
+mechanism affording proportionally greater capacity, interconnection, or curtailment-exposure 
+benefits to Large Load Transmission Customers whose control technology demonstrates verified 
+response times faster than any minimum requirement.
+--- PAGE 10 ---
+10 
+Dated: December 16, 2026 
+Respectfully submitted, 
+ 
+ 
+/s/ Helen Kemp 
+ 
+Helen Kemp 
+Director, Policy & Regulatory Affairs 
+Splight, Inc. 
+helen.kemp@splight.com
+--- PAGE 11 ---
+11 
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day caused the foregoing to be served upon each person 
+designated on the official service list compiled by the Secretary in the captioned proceeding.    
+Dated at Austin, Texas, this 16th day of December, 2026. 
+/s/ Helen Kemp 
+ 
+Helen Kemp 
+616220950v.1

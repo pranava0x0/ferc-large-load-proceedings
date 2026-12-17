@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-17",
   "since": "2026-06-18",
   "scope": "All rows in the six show-cause dockets and their -001 subdockets; selected related tariff dockets, and from Nov 15 the related PJM, MISO and ISO-NE dockets listed below. One accession can appear on several sheets. Administrative notices, service changes, withdrawals and intervention-only rows are not counted as policy submissions. Related-docket comments without a local body are identified for follow-up. A captured document is not an endorsement of its contents.",
   "dockets": [
@@ -86,8 +86,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=EL26-69&sub_docket=000",
       "scope": "show cause",
       "status": "all rows reconciled",
-      "totalRows": 110,
-      "rowsRead": 110,
+      "totalRows": 113,
+      "rowsRead": 113,
       "classificationCounts": {
         "launch day": 2,
         "documentless": 77,
@@ -117,8 +117,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=EL26-70&sub_docket=000",
       "scope": "show cause",
       "status": "all rows reconciled",
-      "totalRows": 179,
-      "rowsRead": 179,
+      "totalRows": 188,
+      "rowsRead": 188,
       "classificationCounts": {
         "launch day": 3,
         "documentless": 135,
@@ -157,8 +157,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=EL26-71&sub_docket=000",
       "scope": "show cause",
       "status": "all rows reconciled",
-      "totalRows": 126,
-      "rowsRead": 126,
+      "totalRows": 131,
+      "rowsRead": 131,
       "classificationCounts": {
         "launch day": 2,
         "documentless": 81,
@@ -415,8 +415,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER26-3552&sub_docket=000",
       "scope": "related tariff",
       "status": "all rows reconciled",
-      "totalRows": 55,
-      "rowsRead": 55,
+      "totalRows": 58,
+      "rowsRead": 58,
       "classificationCounts": {
         "for review": 15,
         "procedural notice": 1,
@@ -615,8 +615,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=EL27-11&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full; rows not individually reviewed",
-      "totalRows": 51,
-      "rowsRead": 51,
+      "totalRows": 55,
+      "rowsRead": 55,
       "classificationCounts": {
         "for review": 3,
         "documentless": 32,
@@ -671,8 +671,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-25&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full; rows not individually reviewed",
-      "totalRows": 82,
-      "rowsRead": 82,
+      "totalRows": 83,
+      "rowsRead": 83,
       "classificationCounts": {
         "procedural notice": 1,
         "for review": 25,
@@ -718,8 +718,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-454&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full; rows not individually reviewed",
-      "totalRows": 77,
-      "rowsRead": 77,
+      "totalRows": 80,
+      "rowsRead": 80,
       "classificationCounts": {
         "for review": 1,
         "procedural notice": 1,
@@ -732,8 +732,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-484&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full; rows not individually reviewed",
-      "totalRows": 60,
-      "rowsRead": 60,
+      "totalRows": 62,
+      "rowsRead": 62,
       "classificationCounts": {
         "procedural notice": 1,
         "for review": 2,
@@ -749,8 +749,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-520&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 17; rows not individually reviewed",
-      "totalRows": 55,
-      "rowsRead": 55,
+      "totalRows": 56,
+      "rowsRead": 56,
       "classificationCounts": {
         "procedural notice": 1,
         "for review": 1,
@@ -780,8 +780,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-517&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 36,
-      "rowsRead": 36,
+      "totalRows": 66,
+      "rowsRead": 66,
       "classificationCounts": {
         "procedural notice": 1,
         "for review": 1
@@ -795,8 +795,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-522&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 66,
-      "rowsRead": 66,
+      "totalRows": 67,
+      "rowsRead": 67,
       "classificationCounts": {
         "for review": 1,
         "documentless": 1
@@ -810,8 +810,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-526&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 67,
-      "rowsRead": 67,
+      "totalRows": 132,
+      "rowsRead": 132,
       "classificationCounts": {
         "for review": 1,
         "documentless": 6
@@ -825,8 +825,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-527&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 53,
-      "rowsRead": 53,
+      "totalRows": 59,
+      "rowsRead": 59,
       "classificationCounts": {
         "for review": 1,
         "documentless": 7
@@ -840,8 +840,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-531&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 57,
-      "rowsRead": 57,
+      "totalRows": 61,
+      "rowsRead": 61,
       "classificationCounts": {
         "for review": 1,
         "documentless": 3
@@ -960,8 +960,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-499&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 25,
-      "rowsRead": 25,
+      "totalRows": 26,
+      "rowsRead": 26,
       "classificationCounts": {
         "for review": 2,
         "documentless": 1
@@ -976,8 +976,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-500&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 25,
-      "rowsRead": 25,
+      "totalRows": 26,
+      "rowsRead": 26,
       "classificationCounts": {
         "for review": 2
       },
@@ -991,8 +991,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-501&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 26,
-      "rowsRead": 26,
+      "totalRows": 27,
+      "rowsRead": 27,
       "classificationCounts": {
         "for review": 2
       },
@@ -1006,8 +1006,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-508&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 25,
-      "rowsRead": 25,
+      "totalRows": 44,
+      "rowsRead": 44,
       "classificationCounts": {
         "for review": 2,
         "documentless": 1
@@ -1022,8 +1022,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-512&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 23,
-      "rowsRead": 23,
+      "totalRows": 32,
+      "rowsRead": 32,
       "classificationCounts": {
         "for review": 2
       },
@@ -1037,8 +1037,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-513&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 29,
-      "rowsRead": 29,
+      "totalRows": 47,
+      "rowsRead": 47,
       "classificationCounts": {
         "for review": 3
       },
@@ -1053,8 +1053,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-515&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 24,
-      "rowsRead": 24,
+      "totalRows": 25,
+      "rowsRead": 25,
       "classificationCounts": {
         "for review": 2
       },
@@ -1068,8 +1068,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-518&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 20,
-      "rowsRead": 20,
+      "totalRows": 22,
+      "rowsRead": 22,
       "classificationCounts": {
         "for review": 2
       },
@@ -1083,8 +1083,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-521&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 23,
-      "rowsRead": 23,
+      "totalRows": 39,
+      "rowsRead": 39,
       "classificationCounts": {
         "for review": 1
       },
@@ -1097,8 +1097,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-523&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 23,
-      "rowsRead": 23,
+      "totalRows": 28,
+      "rowsRead": 28,
       "classificationCounts": {
         "for review": 1
       },
@@ -1111,8 +1111,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-528&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 26,
-      "rowsRead": 26,
+      "totalRows": 27,
+      "rowsRead": 27,
       "classificationCounts": {
         "for review": 1,
         "documentless": 1
@@ -1126,8 +1126,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-529&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 34,
-      "rowsRead": 34,
+      "totalRows": 50,
+      "rowsRead": 50,
       "classificationCounts": {
         "for review": 1
       },
@@ -1140,8 +1140,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-530&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 19,
-      "rowsRead": 19,
+      "totalRows": 27,
+      "rowsRead": 27,
       "classificationCounts": {
         "for review": 1
       },
@@ -1154,8 +1154,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-532&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 37,
-      "rowsRead": 37,
+      "totalRows": 73,
+      "rowsRead": 73,
       "classificationCounts": {
         "for review": 1
       },
@@ -1168,8 +1168,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-533&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 20,
-      "rowsRead": 20,
+      "totalRows": 30,
+      "rowsRead": 30,
       "classificationCounts": {
         "for review": 1
       },
@@ -1196,8 +1196,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-535&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 18; rows not individually reviewed",
-      "totalRows": 18,
-      "rowsRead": 18,
+      "totalRows": 25,
+      "rowsRead": 25,
       "classificationCounts": {
         "for review": 1
       },
@@ -1276,8 +1276,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-578&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 21; rows not individually reviewed",
-      "totalRows": 47,
-      "rowsRead": 47,
+      "totalRows": 48,
+      "rowsRead": 48,
       "classificationCounts": {
         "for review": 2,
         "documentless": 1
@@ -1341,8 +1341,8 @@
       "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=RD27-3&sub_docket=000",
       "scope": "related",
       "status": "sheet listed in full on Nov 28; rows not individually reviewed",
-      "totalRows": 12,
-      "rowsRead": 12,
+      "totalRows": 18,
+      "rowsRead": 18,
       "classificationCounts": {
         "for review": 2,
         "documentless": 5
@@ -5216,6 +5216,7 @@
     "Nov 30 sweep of all 70 baseline sheets, rows filed Nov 24 to Nov 30: 126 accessions in the window, 108 new, 93 of them interventions with no document. Fourteen documents were downloaded and read; Cheyenne Light's ER27-634 filing (20261124-5257) is privileged in full (sources/filings/not-public.json).",
     "Dec 3 sweep: 59 of 70 sheets read; eleven timed out or returned HTTP 503 through four attempts",
     "Dec 3 sweep, all 70 sheets (11 re-read after the eLibrary outage)",
-    "Dec 13 sweep: all 70 sheets read on the first pass, rows through Dec 11. 303 new rows, 201 of them without a document; 101 documents captured as page text. 20261207-5180 is restricted (refiled publicly as 20261207-5286)."
+    "Dec 13 sweep: all 70 sheets read on the first pass, rows through Dec 11. 303 new rows, 201 of them without a document; 101 documents captured as page text. 20261207-5180 is restricted (refiled publicly as 20261207-5286).",
+    "Dec 17 sweep: all 70 sheets (25 on retries after eLibrary errors), rows through Dec 17 midday; 206 new rows, 112 documents listed, 108 captured; no FERC issuance in any of the 70 dockets Dec 13 to 17"
   ]
 }

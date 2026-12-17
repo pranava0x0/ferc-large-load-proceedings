@@ -1,0 +1,497 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+New York Independent System 
+Operator, Inc. 
+) 
+) 
+) 
+Docket No. ER27-517-000 
+ 
+MOTION TO INTERVENE AND COMMENTS OF 
+NVIDIA CORPORATION 
+Pursuant to Rule 214 of the Federal Energy Regulatory Commission’s 
+(“Commission’s”) Rules of Practice and Procedure,1 NVIDIA Corporation (“NVIDIA”) 
+respectfully moves to intervene in the above-captioned proceeding and provides the following 
+comments on the New York Independent System Operator, Inc.’s (“NYISO’s”) proposed 
+Large Load Integration Procedures (“LLIP”) and related market participation provisions 
+(“NYISO Filing”).2 
+NVIDIA appreciates NYISO’s proposed integration procedures and new service 
+products for Computational Large Loads and offers these comments to explain how continuing 
+advances in computing technology can help data center facilities control their energy use in 
+real-time, optimize their portfolio of supply and service arrangements, and support reliability. 
+As NVIDIA continues to advance its technology, NVIDIA encourages the Commission, 
+NYISO, and stakeholders to continue to develop innovative grid services and products that 
+enable customers to put these technologies to work. 
+ 
+1 18 C.F.R. § 385.214(a)(3). 
+2 New York Independent System Operator, Inc., Proposed Tariff Revisions to Establish New Large Load 
+Integration Procedures and Related Market Participation Provisions, Docket No. ER27-517-000 (Nov. 
+16, 2026) (“NYISO Filing”).  Capitalized terms not otherwise defined have the meanings assigned in 
+the NYISO Filing.
+--- PAGE 2 ---
+2 
+ 
+Innovation and advancements on both sides of the customer meter will lead to more 
+efficient use of existing grid infrastructure, help to prevent or mitigate system emergencies 
+through dependable load response, expand customers’ options for securing reliable energy 
+supplies, and grow the U.S. economy. 
+I. 
+MOTION TO INTERVENE 
+Over the last three decades, NVIDIA has pioneered accelerated computing to help solve 
+the most challenging computational problems. Today, NVIDIA’s accelerated computing 
+technologies include graphics processing units (“GPUs”), networking systems, and software 
+platforms that enable super intelligence (“SI”), high-performance computing, and advanced 
+visualization. NVIDIA is widely recognized as a key global supplier of essential digital 
+infrastructure to data centers, including facilities whose development and operation depend on 
+their retail suppliers’ access to electric transmission service in New York. 
+Among other things, NYISO is proposing a new LLIP, including a Large Load 
+Integration Study Process (“LLISP”), a new Firm Withdrawal Service and Non-Firm 
+Withdrawal Service, and a Co-Located and Limited Load Configuration (“CLLC”) market 
+participation model.3 An eligible Large Load may receive firm service, non-firm service, or a 
+combination of both through a Transmission Customer, with Limited Withdrawal Service 
+Loads participating as dispatchable demand through the CLLC model, subject to a $200/MWh 
+nodal bid cap for non-firm withdrawals and reliability-based limits. NVIDIA recognizes that 
+the Commission’s decision-making in this docket will affect the timing and type of electric 
+service available to large computational retail load customers in New York. 
+ 
+3 NYISO Filing at 1–3.
+--- PAGE 3 ---
+3 
+ 
+As a leading innovator of computing infrastructure deployed in large-scale data centers, 
+NVIDIA has a direct, substantial, and independent interest in this proceeding, which no other 
+party can adequately represent. NVIDIA respectfully requests that the Commission grant this 
+motion to intervene and afford NVIDIA all the rights of a party to this proceeding. 
+II. 
+COMMUNICATIONS 
+All correspondence and communications to NVIDIA in this docket should be addressed 
+to the following individual, whose name should be entered on the official service list 
+maintained by the Secretary in connection with this proceeding: 
+Mario Loyola 
+Director, Government Affairs 
+NVIDIA Corporation 
+2788 San Tomas Expressway  
+Santa Clara, CA 95051 
+Tel: (408) 486-2000 
+Email: mloyola@nvidia.com 
+III. 
+COMMENTS 
+NVIDIA appreciates the availability of additional transmission service options for a 
+Transmission Customer serving a Large Load (including Computational Large Load), or a 
+portion of such a load.  NYISO’s proposal would provide a framework for a Large Load to 
+receive Firm Withdrawal Service, Non-Firm Withdrawal Service, or a combination of both. 
+The proposed LLIP would determine the firm and non-firm quantities for which a project is 
+eligible based on its resource-adequacy and transmission-security impacts.4 A qualifying 
+Limited Withdrawal Service Load would then participate through the CLLC model, which 
+represents the standalone load or the load and eligible co-located resources through a single 
+ 
+4 Proposed Attachment LL §§ 44.8.1.3–44.8.1.6, 44.8.2–44.8.3.
+--- PAGE 4 ---
+4 
+ 
+net Energy schedule.5 Non-Firm Withdrawal Service would be subject to a mandatory 
+$200/MWh nodal bid cap and NYISO dispatch and emergency operating procedures.6 
+NVIDIA appreciates NYISO’s leadership and innovation in proposing a framework 
+that: (i) accommodates both firm and non-firm withdrawal quantities; (ii) can accommodate 
+both standalone Large Loads and qualifying co-located arrangements; and (iii) allows eligible 
+Associated Resources to support some amount of Firm Withdrawal Service.7  Equally notable 
+is NYISO’s proposal to integrate non-firm withdrawals into its Day-Ahead and Real-Time 
+market scheduling and dispatch processes, rather than directing curtailment by relying solely 
+on administrative emergency procedures.8  
+NVIDIA is submitting these comments to highlight how innovation in advanced 
+computing is rapidly creating new opportunities to manage electricity consumption, both by 
+delivering more computational output per unit of energy and by providing new tools that 
+enhance a data center’s control of its energy use. NVIDIA encourages the Commission, 
+NYISO, and stakeholders to continue to develop innovative grid service offerings, products, 
+and regulatory frameworks as NVIDIA continues to advance its technologies and the energy-
+use optimization tools available to its customers. Innovation in front of and behind the 
+customer meter will expand the service choices available to Computational Large Loads and 
+help them make informed decisions about how to use energy efficiently, what electrical 
+flexibility they can reliably provide the grid, and what combination of grid service, generation, 
+storage, and other supporting resources best meets their operating needs.  
+ 
+5 Proposed Services Tariff § 4.1.12.1. 
+6 Id. § 4.2.1.9.1.  See also proposed OATT § 3A.1.2. 
+7 Proposed Services Tariff § 4.1.12; Attachment LL §§ 44.8.1–44.8.3. 
+8 Proposed Services Tariff § 4.2.1.9.1.
+--- PAGE 5 ---
+5 
+ 
+NYISO’s proposal is an important example of that innovation, but should not be viewed 
+as the end state. As computing technologies and customers’ capabilities evolve, grid service 
+offerings should evolve as well. A wider menu of clearly defined service options, supported 
+by useful information about availability, operating obligations, interruption exposure, and 
+costs, will help data centers to secure the reliable energy supplies they require without shifting 
+costs or risk to other grid users. Customers should be able to compare conventional firm 
+service, continuing non-firm service, and arrangements supported by generation and storage, 
+and select the combination that fits their computing requirements and the electrical 
+performance they can demonstrate. These choices can support efficient grid access and more 
+productive use of the interstate electric grid for all transmission customers. 
+A. 
+How NVIDIA’s Technology Supports NYISO’s Proposal 
+As NYISO’s proposal recognizes, withdrawal services for Large Loads require control 
+technologies and protection systems capable of keeping withdrawals within the applicable 
+limits, together with metering, telemetry, and communications.9 In other words, the proposed 
+framework largely depends on a facility’s ability to manage the relevant demand and NYISO’s 
+ability to observe and enforce those commitments. NVIDIA’s technology can contribute to 
+these objectives by helping data centers control computing demand and coordinate that demand 
+with supplemental generation and energy storage resources. The opportunity is to manage how 
+much and when a data center takes from the grid while preserving as much productive 
+computing as its selected service and supporting resources allow. 
+Several of the NVIDIA technologies described below have been introduced only 
+recently, and many data centers operating today do not yet use them. These technologies are, 
+ 
+9 Proposed Attachment LL § 44.14.3.
+--- PAGE 6 ---
+6 
+ 
+however, available today, and NVIDIA expects their capabilities, and the ability of data centers 
+to optimize their energy consumption, to continue to improve as NVIDIA’s technology 
+advances and is more widely deployed. 
+At the rack level, GPU10 power limits and programmable ramp behavior can shape the 
+electricity demand created by advanced computing workloads. At the facility level, DSX 
+MaxLPS Dynamic Power Software (“DPS”)11 can reallocate available power among 
+configured GPU and rack groups while holding the group to a maximum aggregate operating 
+limit. These tools can help a facility translate its NYISO withdrawal schedule into an internal 
+power budget and allocate that budget productively among controllable computing blocks. 
+Unused headroom in one part of a managed group can support work elsewhere without 
+increasing the group’s aggregate operating limit. Of course, the facility must still account for 
+demand outside that group, including cooling, losses, and any on-site energy storage charging. 
+NVIDIA’s DSX12 reference data center design architecture also aligns with NYISO’s 
+recognition that a Large Load may receive a combination of firm and non-firm withdrawal 
+quantities. The DSX facilities reference design separates Network Core and GPU Compute 
+power paths, which have different availability requirements. A facility can maintain power to 
+essential networking and control functions while reducing power to computing blocks that can 
+ 
+10 An NVIDIA GPU is a specialized processor designed to handle many mathematical calculations at 
+the same time. Unlike a CPU, which runs complex tasks one after another, a GPU breaks large jobs 
+into smaller pieces and solves them in parallel. 
+11 NVIDIA Corp., NVIDIA DSX MaxLPS Overview, https://docs.nvidia.com/dsx/maxlps/overview. 
+GPU and rack-group power limits must be validated and coordinated with the complete facility’s 
+electrical obligations. 
+12 DSX integrates compute, networking, storage, power delivery, cooling, controls, and software into a 
+coordinated data center design. Large-load flexibility can be engineered at the facility level, combining 
+computing controls with batteries, generation, cooling, and other infrastructure to produce a defined 
+electrical response at the point of interconnection.
+--- PAGE 7 ---
+7 
+ 
+tolerate a defined interruption or adjustment. A developer using this design could plan 
+continuously available functions around its firm quantity while identifying interruptible 
+workloads for adjustment when non-firm withdrawals are curtailed. The facility’s authorized 
+quantities would remain those established through LLIP and implemented through the 
+applicable net schedule. 
+As NVIDIA’s technology becomes more widely adopted and continues to evolve, 
+NVIDIA expects it to help both current and next-generation data centers respond to dispatch 
+and reliability instructions, regardless of the mechanism that gives rise to them. NVIDIA’s 
+power-management tools, telemetry, and facility models can help a data center characterize 
+the demand it can adjust, the speed of that adjustment, and the computing it can sustain at 
+different power levels. In NYISO, that information, together with the capabilities and 
+availability of supporting resources, can give the data center and its Market Participant a basis 
+for developing CLLC Energy bids and operating parameters that reflect performance the 
+facility can reliably deliver.13 Within the $200/MWh nodal bid cap and applicable withdrawal 
+limits, these tools can help a data center optimize its use of non-firm grid supply, on-site 
+generation, and storage while coordinating computing demand with available power. 
+Non-Firm Withdrawal Service also remains subject to NYISO dispatch and emergency 
+operating procedures and Out-of-Merit instructions, including instructions to reduce 
+withdrawals or disconnect when necessary to maintain reliability.14 Coordinated computing 
+controls, on-site generation, and storage can help a data center respond to these conditions by 
+reducing grid withdrawals while maintaining essential computing services. Where the installed 
+ 
+13  Proposed Services Tariff § 4.2.1.9.1. 
+14 Proposed OATT § 3A.1.2.
+--- PAGE 8 ---
+8 
+ 
+facility can dependably demonstrate that response, its flexibility can be a reliable grid asset 
+during system disruptions. NVIDIA’s DSX Flex interface provides a common way to 
+communicate a power target, its timing and scope, the facility’s reported operating state, and 
+exceptions.15 Facility-side software and workload systems then determine how to meet the 
+target using the resources they control. With NVIDIA’s Max LPS DPS, facility software 
+operating on a timescale of seconds can adjust computing load to meet power targets.  Local 
+energy-management systems coordinate generation, batteries, and electrical equipment, while 
+autonomous protection remains separate from supervisory computing communications. The 
+facility’s design and verified capabilities work together with the grid service taken. When 
+coupled with on-site generation, energy storage, and the facility’s electrical controls, this 
+architecture can help a data center manage its grid withdrawals in response to NYISO’s 
+instructions. 
+Finally, NVIDIA’s technology can help enhance the granularity of load information 
+available at Large Load sites. DSX Flex, carried on the open-source DSX Exchange event bus, 
+allows structured, signed, and attributable events describing when a target was registered, when 
+a reduction began and ended, periodic operating state, and, where implemented, a breach and 
+the infrastructure action taken. Such records can assist operations and verification and help 
+customers evaluate their ability to perform under different service options. NVIDIA’s DSX 
+digital twins, reference designs, and simulation assets can also support evaluation of facility 
+configurations, controls, supporting resources, ride-through, restoration, and correlated 
+responses across similar equipment. These capabilities can complement NYISO’s proposed 
+six-second telemetry, revenue-quality metering, performance requirements, and site-specific 
+ 
+15 NVIDIA Corp., NVIDIA DSX Flex Overview, https://docs.nvidia.com/dsx/flex/overview.
+--- PAGE 9 ---
+9 
+ 
+resource-adequacy and transmission-security studies.16 Reusable engineering tools can help 
+customers compare designs and energy arrangements before committing to equipment and 
+service obligations, while supporting the site-specific studies needed for reliable operation. 
+B. 
+Continued Innovation in Grid Services and Products Will Help Realize the 
+Full Value of Data Centers and Supporting Resources as Grid Assets 
+NVIDIA encourages the Commission, NYISO, and stakeholders to continue building 
+on the proposed withdrawal services by developing services and products that recognize the 
+electrical capabilities of today’s data centers and ready the grid for further advances. As 
+NVIDIA improves the tools its customers can use to manage energy, complementary 
+innovation in grid services can turn those capabilities into practical choices about service 
+reliability, flexibility, supporting supply, and investment. The full value of data center 
+flexibility can be realized through frameworks that recognize measurable electrical 
+commitments consistently across tariff eligibility, studies, service rights, cost responsibility, 
+verification, and enforcement. Computational controls, customer obligations, and supporting 
+resources can all contribute to making data center loads flexible in their grid withdrawals. Grid 
+operator tariffs that recognize dependable performance while allowing data center operators to 
+select the least costly reliable means of delivering it will encourage them to offer that 
+flexibility. The objective should be to define the operating state the grid needs while leaving 
+customers room to choose how best to achieve it. 
+Advanced computing workloads vary widely in their power usage and flexibility 
+profiles. Training, batch inference, interactive inference, and agentic applications have 
+ 
+16 NYISO Filing at 98 (six-second Real-Time telemetry and hourly revenue-grade meter data); proposed 
+Attachment LL §§ 44.14.3.1–44.14.3.3 (performance, protection and control, and monitoring 
+requirements), 
+44.8.1.1–44.8.1.3, 
+44.8.2.1–44.8.2.3 
+(project-specific 
+resource-adequacy 
+and 
+transmission-security evaluations).
+--- PAGE 10 ---
+10 
+ 
+different scheduling and service constraints; observed power fluctuations do not establish 
+dispatchable reductions. A training deadline may leave less discretion than overnight batch 
+inference, while modest power adjustments may be compatible with more interactive services. 
+Contractual authority also matters: a cloud provider may owe customers response times or 
+availability, while a colocation operator may lack authority to pause tenants’ computing. These 
+differences reinforce the value of offering a range of service products rather than assuming a 
+single flexibility profile for all data centers. A useful flexibility commitment turns on 
+dependable electrical performance at the relevant boundary, informed by the customer’s actual 
+workloads, authority, and supporting resources, with review when material changes affect that 
+commitment. 
+Ideally, data center operators would be able to meet their commitments, measured at 
+the relevant electrical boundary, through combinations of computing controls, storage, 
+generation, cooling, thermal resources, or electrically effective aggregated resources. 
+Supporting resources can allow computing to continue while grid withdrawals fall; workload 
+adjustments can reduce the amount of supporting supply needed. The appropriate combination 
+will depend on the customer’s operating needs, the resources available, and the service 
+selected. NYISO’s proposal contributes to this objective by offering mixed firm and non-firm 
+withdrawal quantities and permitting eligible Co-Located Resources and Partner Resources to 
+mitigate identified impacts, subject to the applicable qualification, location, and participation 
+requirements. Continued innovation by NYISO and stakeholders could add complementary 
+options whose notice, duration, frequency, depth of adjustment, ramping, restoration, and 
+availability match particular grid needs. For example, EPRI’s voluntary Flex MOSAIC 
+framework can inform notice, duration, frequency, adjustment depth, ramping, restoration, and
+--- PAGE 11 ---
+11 
+ 
+availability terms, allowing grid operators to plan better and to more precisely match data 
+center curtailments to the particular contingencies that require them.17 A broader menu would 
+allow customers to commit the flexibility they can reliably deliver and make corresponding 
+decisions about the energy supplies and infrastructure needed to sustain their operations. These 
+are opportunities for future service development. 
+Going forward, NVIDIA encourages the Commission, RTOs/ISOs, and stakeholders 
+to continue innovating regulatory frameworks that facilitate voluntary flexibility products. To 
+maximize data center flexibility, such flexibility products could offer peak relief with, for 
+example, day-ahead notice and events lasting up to four hours, with 50-, 100-, or 200-hour 
+annual tiers; contingency response with automatic 10-second, five-minute dispatch, or 30-
+minute operator-response tiers, lasting up to eight hours per event and 100 hours annually; and 
+extended relief with day-ahead notice, events up to 24 hours, and limits of five events and 100 
+hours annually.18  
+NYISO’s proposal also illustrates why clear service terms and useful operating 
+information matter to customer decisions. NYISO explains that the $200/MWh nodal bid cap 
+is intended to curtail non-firm withdrawals before they adversely affect resource adequacy or 
+transmission security, supplemented by Out-of-Merit reliability instructions.19 The cap also 
+provides a defined price parameter that allows a data center to optimize its electric supply 
+choices by evaluating how best to pair Non-Firm Withdrawal Service with on-site generation, 
+ 
+17 Electric Power Research Institute, Flex MOSAIC, https://dcflex.epri.com/flex-mosaic (last visited Nov. 11, 
+2026). Electric Power Research Institute, An Open Letter to the Power and Digital Infrastructure Industries: 
+Accelerating Time-to-Power for Data Centers and Large Loads Through a Flexibility Framework, 
+https://dcflex.epri.com/flex-mosaic/open-letter (last visited Nov. 11, 2026). 
+18 Andrew Levitt et al., Solutions for Timely Interconnection of Large Loads: Enabling Non-Firm Transmission 
+Service 20–29, 57–59 (The Brattle Group Sept. 15, 2026) (“Brattle Report”). 
+19 NYISO Filing at 87–89; proposed OATT § 3A.1.2.
+--- PAGE 12 ---
+12 
+ 
+storage, and NVIDIA’s computing controls, subject to applicable operating and participation 
+requirements. Ideally, curtailment of non-firm service would follow the transmission or 
+reliability condition that the service is designed to manage, with price-responsive service 
+available as a customer choice, so that Large Loads can meet their capacity obligations 
+separately. Therefore, for a customer evaluating Non-Firm Withdrawal Service, the practical 
+question should be how its expected service availability and interruption exposure fit the 
+facility’s computing requirements and supporting energy arrangements. Location-specific 
+information is important to that evaluation. Clear information about likely operating conditions 
+and costs, combined with a better understanding of controllable demand and supporting-
+resource capability, will help customers evaluate whether firm service, non-firm service, or a 
+combination of services and resources can meet their needs. Continued development should 
+translate these different capabilities and needs into additional useful choices while preserving 
+reliability and protecting other customers. 
+Large-load studies can likewise advance to evaluate permitted operating states: normal 
+demand, the applicable withdrawal limit during covered conditions, transitions, credible 
+control failures, supporting-resource outages, and correlated responses across facilities. With 
+appropriate confidentiality protections in place, providers could make available information 
+on firm and conditional headroom, harmonize modeling criteria, accept reusable vendor-
+neutral models and reference architectures, and coordinate scoping with equipment and design 
+commitments. An early, two-way exchange of information would help customers understand 
+where and under what conditions service is available, compare their design and supply options, 
+and make investments against clear operating requirements. NVIDIA’s DSX tools can support
+--- PAGE 13 ---
+13 
+ 
+this work.20 NYISO’s optional Pre-Application Report, Resource Adequacy and Modeling 
+Period (“RAMP”), System Impact Study (“SIS”), Assessment of Load Integration (“ALI”), 
+and parallel Transmission Owner Facilities Studies offer concrete opportunities to connect 
+those principles to study assumptions, outputs, and schedules, and can serve as a foundation 
+for future development.21  
+More broadly, NVIDIA encourages coordination of load studies with studies of 
+associated generation. NYISO’s Co-Located Arrangements and Partner Resource 
+Arrangements provide a foundation for that coordination. Within that framework, recognition 
+should follow demonstrated network effects rather than an assumption that all resources within 
+a geographic boundary provide equivalent relief. Qualified aggregations should receive credit 
+only for verifiable contributions without double counting. Coordinated studies and clearly 
+defined service rights would give customers a stronger basis for deciding which supporting 
+resources to develop or procure, how to integrate them with computing controls, and when 
+additional firm service or grid infrastructure is needed. Recognition should follow 
+demonstrated network effects and the applicable qualification requirements. 
+Continued innovation of this kind serves two important goals. First, transmission 
+products that recognize verifiable flexibility allow existing capacity to be used more 
+effectively, enabling new load to be served sooner while protecting other customers. Second, 
+timely and efficient grid access will help ensure that the United States has the computing 
+resources it needs, located within national borders. NYISO’s proposal is a constructive step 
+toward those goals. As NVIDIA continues to improve its technology, NVIDIA encourages the 
+ 
+20 
+NVIDIA 
+Corp., 
+DSX 
+Facilities 
+Infrastructure 
+Reference 
+Design 
+Overview, 
+https://docs.nvidia.com/dsx/facilities-infra/reference-design-overview. 
+21 NYISO Filing at 25–28.
+--- PAGE 14 ---
+14 
+ 
+Commission, NYISO, and stakeholders to continue innovating grid services and products that 
+enable customers to use that technology, make informed choices about reliable energy 
+supplies, and contribute dependable flexibility to the grid. NVIDIA looks forward to working 
+with them in that effort. 
+IV. 
+REQUESTED CLARIFICATIONS 
+NVIDIA recognizes that NYISO’s proposal represents an important step toward 
+facilitating the integration of Large Loads and making productive use of their flexibility. To 
+help customers translate the proposed withdrawal services into workable facility designs and 
+operating arrangements, NVIDIA respectfully requests clarification of the following matters: 
+A. 
+Supporting Resources 
+NVIDIA invites further discussion and clarification as to which combinations of 
+workload controls, on-site storage, and permitted generation may be used to comply with 
+NYISO’s authorized net schedule and curtailment instructions, and how the relevant grid 
+withdrawals will be measured. Data centers can better plan these arrangements if they have a 
+clear understanding of how compliance will be measured at the applicable point(s) of 
+withdrawal consistent with the proposed separate-metering and market-participation 
+requirements. Clear treatment of supporting resources would help developers coordinate 
+facility designs around the electrical performance NYISO’s proposal requires. 
+B. 
+Operating Requirements 
+For both reliability-based instructions and price-driven dispatch, NVIDIA would 
+appreciate NYISO’s clarification of the required reduction in grid withdrawals, the duration of 
+performance, and the conditions for restoring load or recharging storage. NYISO could also
+--- PAGE 15 ---
+15 
+ 
+help customers plan their controls by explaining how urgent Out-of-Merit or remote-
+disconnection instructions interact with the 20 MW/min ramp limit and any approved 
+alternatives, and how a mixed-service CLLC’s firm quantity is reflected in its authorized net 
+schedule during these events. Clear requirements established before equipment commitments 
+would allow developers to coordinate storage, generation, and workload controls without 
+unnecessarily oversizing supporting resources. 
+C. 
+Price Threshold and Planning 
+Building on NYISO’s explanation of the $200/MWh nodal bid cap’s role in protecting 
+resource adequacy and transmission security, NVIDIA would appreciate clarification as to how 
+often NYISO expects the cap to limit non-firm withdrawals absent a reserve shortage or 
+binding transmission constraint, and how NYISO will assess the expected frequency, duration, 
+and spacing of these non-reliability interruptions. Will customers receive location-specific 
+planning information through the Large Load Integration Study Process or separate planning 
+guidance? A common planning baseline, supplemented by site-specific assessments of local 
+constraints, would help developers size supporting resources and reuse validated designs. In 
+light of NYISO’s stated near-term limitations on indexing the cap, NVIDIA would also 
+appreciate clarification of the principles and process that would guide any future adjustment, 
+including how the cap would be calibrated to promote efficient use of available transmission 
+capacity while protecting other customers. Regional transmission organizations and 
+independent system operators are developing different approaches to flexible-load service, 
+including different price caps. As these approaches continue to evolve, NVIDIA would 
+welcome NYISO’s perspective on using transmission constraints, rather than a fixed price-per-
+MWh threshold, as the trigger for interruptions. Clarification of how such an approach could
+--- PAGE 16 ---
+16 
+ 
+support reliable service and efficient use of available transmission capacity, while protecting 
+other customers, would help inform continued innovation in these services. 
+D. 
+Enforcement 
+NVIDIA would appreciate NYISO’s clarification of how it would treat a failure to 
+follow an authorized net schedule or operating instruction caused by circumstances outside the 
+customer’s control, such as a failure in the communications or telemetry path. Clarification of 
+the applicable operating and financial consequences, including any discretion or relief 
+available in those circumstances, would help customers design dependable communications 
+and operating arrangements and understand their continuing obligations. 
+V. 
+CONCLUSION 
+Wherefore, for the foregoing reasons, NVIDIA respectfully requests that the 
+Commission grant NVIDIA’s motion to intervene and accept these comments and requested 
+clarifications into the record. NVIDIA also encourages continued development of grid services 
+and products that, alongside advances in computing technology, expand customers’ choices 
+for managing demand and securing reliable energy supplies.
+--- PAGE 17 ---
+17 
+ 
+Dated: December 14, 2026 
+ 
+ 
+Respectfully submitted, 
+ 
+ 
+/s/ Vladimir Troy 
+Vladimir Troy 
+Vice President of SI Infrastructure 
+/s/ Mario Loyola 
+Mario Loyola 
+Director, Government Affairs 
+/s/ Levi Patterson 
+Levi Patterson 
+Director, Energy, Science and Artificial 
+Intelligence Infrastructure Policy 
+NVIDIA Corporation 
+2788 San Tomas Expressway  
+Santa Clara, CA 95051 
+Tel: (408) 486-2000 
+vtroy@nvidia.com 
+mloyola@nvidia.com 
+lpatterson@nvidia.com
+--- PAGE 18 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this 14th day of December, 2026, served the foregoing 
+document upon each person designated on the official service list compiled by the Secretary 
+in this proceeding. 
+/s/ Mario Loyola 
+Mario Loyola 
+Director, Government Affairs 
+NVIDIA Corporation 
+2788 San Tomas Expressway  
+Santa Clara, CA 95051 
+Tel: (408) 486-2000 
+mloyola@nvidia.com

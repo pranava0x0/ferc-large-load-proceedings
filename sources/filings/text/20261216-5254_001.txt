@@ -1,0 +1,1006 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+California Independent System Operator 
+Corporation 
+Southern California Edison Company 
+Pacific Gas and Electric Company 
+San Diego Gas & Electric Company 
+ 
+) 
+) 
+) 
+) 
+) 
+) 
+) 
+ 
+Docket Nos. ER27-532-000 
+EL26-71-000 
+ER27-508-000 
+ER27-513-000 
+ER27-521-000 
+ 
+ 
+ 
+ 
+MOTION TO INTERVENE AND LIMITED PROTEST 
+OF VOLTUS, INC. 
+Pursuant to Rules 211, 212, and 214 of the Rules of Practice and Procedure of the Federal 
+Energy Regulatory Commission ("Commission"),1 Voltus, Inc. ("Voltus") moves to intervene in 
+Docket Nos. ER27-532-000, ER27-508-000, ER27-513-000, and ER27-521-000 and submits this 
+limited protest of the November 16, 2026 filing by the California Independent System Operator 
+Corporation ("CAISO") under section 205 of the Federal Power Act ("FPA").2 CAISO made the 
+filing in response to the Commission's June 18, 2026 order in Docket No. EL26-71-000.3 Voltus 
+is a party to that proceeding.4 Voltus also addresses, in Section V.I, the related November 16, 
+2026 filings of three Participating Transmission Owners (“PTOs”) in Docket Nos. 
+ER27-508-000, ER27-513-000, and ER27-521-000, which carry out the flexible service CAISO 
+proposes.  
+4 Motion to Intervene of Voltus, Inc., Docket Nos. EL26-69-000, et al. (filed July 9, 2026). 
+3 Cal. Indep. Sys. Operator Corp., 195 FERC ¶ 61,214 (2026) ("Show Cause Order"). 
+2 16 U.S.C. § 824d; Cal. Indep. Sys. Operator Corp., Large Loads Tariff Amendment, Docket No. ER27-532-000 
+(filed Nov. 16, 2026) ("CAISO Filing"). CAISO first submitted the same filing in Docket No. ER27-506-000 under 
+a different filing code. 
+1 18 C.F.R. §§ 385.211, 385.212, 385.214 (2026). 
+1
+--- PAGE 2 ---
+I.​
+INTRODUCTION AND SUMMARY 
+The Show Cause Order preliminarily found that CAISO's Tariff appears unjust and 
+unreasonable because it “does not include transmission services that reflect Eligible Customers 
+taking transmission service on behalf of flexible large loads that are willing and able to limit 
+their use of the transmission system under certain conditions,”5 a concern the Commission raised 
+“on both an interim and permanent basis.”6 It also found that CAISO's Tariff and/or the PTO 
+tariffs appear to lack “provisions recognizing within the study process for the provision of 
+transmission service the unique operational characteristics of large loads that are willing and able 
+to limit their energy withdrawals under certain conditions.”7 And it observed that large loads 
+arriving “without commensurate additions of supply or demand-side resources” present resource 
+adequacy concerns.8 
+The Show Cause Order addresses transmission service. It asks what a large load does to 
+the transmission system and how the Tariff should respond, and it recognizes the California 
+Public Utilities Commission's ("CPUC") primary responsibility for resource adequacy and state 
+authority over retail service.9 Voltus reviewed the CAISO Filing against one test: each 
+requirement the filing would impose on a Large Load, directly or through the PTOs, should be 
+matched to the transmission need it addresses, and the Large Load should be able to meet that 
+requirement with any verified resource that addresses the same need, on a technology-neutral 
+basis.10 Where the CAISO Filing meets that test, Voltus supports it. The modifications below 
+cover the places where it does not. 
+10 As used in these comments, “verified” means confirmed by CAISO and the PTO through registration, metering, 
+and performance measurement of the kind CAISO already applies to demand response. See Section V.G.  
+9 Id. PP 46, 122.  
+8 Id. P 120. 
+7 Id. P 59. 
+6 Id. P 105. 
+5 Show Cause Order P 104. 
+2
+--- PAGE 3 ---
+CAISO's response takes real steps. Proposed Section 4.19 lets Large Loads take part in 
+every existing CAISO demand response model, and the new Flexible Interim Load 
+Interconnection ("FILI") service lets a Large Load energize before its upgrades are finished if it 
+accepts curtailment. Voltus supports both; however, the CAISO Filing does not let a Large Load 
+meet its FILI obligation with demand-side resources it contracts for, does not add the demand 
+response and distributed energy resource ("DER") tariff language CAISO told stakeholders it 
+would add, leaves every FILI curtailment term to individual agreements, and applies a ramp limit 
+even to load reductions that CAISO's own dispatch may require. CAISO says demand response 
+and DER already enter its planning through the California Energy Commission’s statewide 
+demand forecast, but that forecast cannot capture resources a Large Load contracts for to relieve 
+a constraint its own interconnection creates. CAISO also asks the Commission to close the show 
+cause proceeding even though it offers no permanent flexible service. 
+The Commission should accept the CAISO Filing and the related PTO filings subject to 
+the following modifications, which CAISO and the PTOs can agree to: 
+1)​ Allow a Large Load to meet its FILI curtailment obligation with contracted, verified 
+demand-side resources that relieve the same constraint (Section V.B). 
+2)​ Name verified, contracted demand response and DER as a non-transmission solution that 
+CAISO and the PTOs evaluate for Large Load needs, in the tariff clarification CAISO 
+committed to make in its stakeholder process,11 and explain in study reports why an 
+offered alternative was not selected (Section V.C). 
+11 CAISO Filing, Attachment C at 25 (“Attachment C”). 
+3
+--- PAGE 4 ---
+3)​ Require each FILI agreement to state the expected curtailment, based on the PTO’s 
+modeling, and allow conversion to firm service when verified demand-side resources 
+relieve the constraint (Section V.D). 
+4)​ Clarify that the Large Load ramp-rate limit does not restrict reductions dispatched by 
+CAISO or ordered under a FILI agreement (Section V.E). 
+5)​ State that FILI load is curtailed before CAISO dispatches Non-FILI Demand Response12 
+to relieve the same constraint (Section V.F). 
+6)​ Require the PTO tariffs that carry out FILI to conform to these changes, state the 
+curtailment each FILI study expects, and explain in study reports why an offered 
+demand-side alternative was not selected (Section V.I).  
+If CAISO does not agree, the Commission should reject the ramp-rate limit as applied to 
+dispatched reductions, which it can do under section 205, and address the remaining issues in 
+Docket No. EL26-71-000 (Section V.K). If a PTO does not agree to the changes in Section V.I, 
+the Commission should address them in Docket No. EL26-71-000, where the PTOs are also 
+respondents. In either case, the Commission should decline to terminate the show cause 
+proceeding as to its flexible large load and study findings until CAISO files a permanent flexible 
+option (Section V.J). 
+II. ​
+COMMUNICATIONS 
+Voltus requests that the following persons be included on the official service list in each 
+of these proceedings and that all communications be directed to: 
+12 As used in these comments, "Non-FILI Demand Response" means demand response resources that are not 
+contracted to meet a Large Load's FILI obligation, whether they registered with CAISO before or after that Large 
+Load interconnected. Demand-side resources that a Large Load contracts to meet its FILI obligation are addressed in 
+Section V.B. 
+4
+--- PAGE 5 ---
+Jon Wellinghoff​
+Lucie Drummond 
+Chief Regulatory Officer​
+Senior Director, Market Policy 
+Voltus, Inc.​
+Voltus, Inc. 
+2443 Fillmore St.​
+2443 Fillmore St. 
+San Francisco, CA 94115​
+San Francisco, CA 94115 
+(202) 664-6633 | jwellinghoff@voltus.co​
+(925) 871-9895 | ldrummond@voltus.co  
+ 
+III. ​
+MOTION TO INTERVENE 
+Voltus is a DER aggregator that operates aggregations of DERs on behalf of consumers in 
+every RTO/ISO market in the United States, including CAISO.13 In CAISO, Voltus is a Demand 
+Response Provider and offers demand response through CAISO's demand response participation 
+models. Voltus also offers large load customers a "Bring Your Own Capacity" product that 
+contracts distributed capacity to support data center growth.14 Voltus participated in CAISO's 
+Large Loads stakeholder initiative, and CAISO lists Voltus among the parties that filed written 
+comments.15 
+The CAISO Filing will determine whether the demand-side flexibility Voltus provides 
+can help Large Loads take service sooner in the CAISO region, whether Large Loads can use 
+that flexibility through CAISO's demand response models, and how flexible Large Loads will be 
+curtailed relative to existing demand response. The related filings of three PTOs in Docket Nos. 
+ER27-508-000, ER27-513-000, and ER27-521-000 set the terms on which each of them provides 
+that service, so they will decide the same questions in each service territory. Voltus therefore has 
+a direct and substantial interest in these proceedings that no other party can adequately represent. 
+Voltus's participation is in the public interest, and this motion is timely filed under the 
+15 CAISO Filing, Transmittal Letter at 4-5 ("Transmittal"). 
+14 Voltus, Voltus Launches "Bring Your Own Capacity" Product to Support Data Center Growth and Grid Resiliency 
+(Sept. 30, 2025), http://www.voltus.co/press/bring-your-own-capacity-data-centers. 
+13 See Comments of Distributed Capacity Parties at 1 n.1, Docket No. RM26-4-000 (filed Nov. 21, 2025) ("DCP 
+Comments"). 
+5
+--- PAGE 6 ---
+Commission's notices in these dockets. The Commission should grant Voltus's motion to 
+intervene. 
+IV. ​
+BACKGROUND 
+A.​
+The Show Cause Order 
+On June 18, 2026, the Commission preliminarily found CAISO's Tariff and/or the TO 
+Tariffs unjust and unreasonable in five areas: the study of and operating requirements for 
+transmission service to large loads; cost transparency and cost recovery; co-location and load 
+with behind-the-meter generation; transmission services for flexible large loads; and generator 
+interconnection for generation serving electrically proximate or co-located large loads.16 The 
+Commission observed that "[w]ith limited exceptions, daily transmission service with all energy 
+treated as 'new firm use' is the only type of transmission service available in CAISO."17 
+For flexible large loads, the Commission directed CAISO to explain whether its Tariff 
+remains just and reasonable without "(1) an interim non-firm network transmission service while 
+network upgrades are being constructed and (2) permanent firm and non-firm contract demand 
+transmission services."18 In the alternative, CAISO could explain whether its "existing 
+transmission service framework addresses the concerns described herein, or explain what 
+specific changes to its existing transmission service framework would effectively provide 
+comparable transmission service options for flexible large loads as in the PJM Co-Location 
+Order."19 The Commission recognized that "load flexibility can avoid inefficient and costly 
+transmission system build-out," that such services "could help timely interconnect flexible large 
+19 Id. 
+18 Id. P 105. 
+17 Id. P 104. 
+16 Show Cause Order PP 56-64 (study process and operating requirements), 65 (cost shifting), 88-102 (co-location 
+and behind-the-meter generation), 103-105 (flexible large loads), 113-119 (generator interconnection). 
+6
+--- PAGE 7 ---
+loads," and that "[e]ntities in the CAISO footprint acknowledge the importance of facilitating 
+load flexibility."20 
+The Commission also directed briefing on how the new services would affect 
+transmission planning, asking "what, if any, potential impacts on regional and local transmission 
+planning would arise from the introduction of the new transmission services," and how planners 
+would account for flexible large loads' potential preference to take them.21 Voltus responds to that 
+question in Section V.H below. 
+B.​
+The Abeyance Order 
+On August 14, 2026, the Commission granted the motions of CAISO, the Joint 
+Participating Transmission Owners, and DCR Transmission, L.L.C. to hold the proceeding in 
+abeyance for 90 days.22 CAISO stated that it would seek approval from its Board of Governors 
+and the Western Energy Market Governing Body, as necessary, by October 28, 2026, and file 
+under section 205 by November 16, 2026.23 The Joint Participating Transmission Owners stated 
+that their filings would revise their TO Tariffs "to include study, application, and operational 
+procedures for the interconnection of large loads," along with transparency, cost recovery, 
+financial security, and rate-treatment provisions.24 If CAISO made a section 205 filing addressing 
+the preliminary findings by November 16, its obligation to respond to the Show Cause Order 
+would be suspended and the proceeding would remain in abeyance pending further Commission 
+directive.25 The Commission encouraged CAISO to "explain, with specificity, which of their 
+proposed Tariff revisions they believe resolve all or some of the Commission's preliminary 
+25 Id. P 15. 
+24 Id. P 10. 
+23 Id. P 9. 
+22 Cal. Indep. Sys. Operator Corp., 196 FERC ¶ 61,131, PP 13-14 (2026) ("Abeyance Order"). 
+21 Id. P 124. 
+20 Id. P 104. 
+7
+--- PAGE 8 ---
+findings in the Show Cause Order, and whether the Commission should terminate the Show 
+Cause Order, in full or in part."26 
+C. ​
+CAISO's Stakeholder Process 
+CAISO told the Commission that its "ongoing Large Load stakeholder initiative will 
+become the vehicle for CAISO reforms to address the Order to Show Cause."27 CAISO posted a 
+straw proposal on August 12, 2026 and a draft final proposal on September 24, 2026, and its 
+Board of Governors acted on October 28, 2026.28 Voltus filed comments on the straw proposal 
+asking CAISO to apply a technology-neutral standard for alternative transmission technologies 
+that includes contracted demand response and DER, to let a verified demand-side solution 
+support conversion from interim to firm service on the same basis as a network upgrade, and to 
+resolve these questions in this initiative rather than defer them to CAISO's Demand and 
+Distributed Energy Market Integration ("DDEMI") initiative.29 
+CAISO responded that it incorporates demand response and DER into the transmission 
+planning process "via the CEC's statewide demand forecasting efforts," and stated: "The CAISO 
+proposes clarifying how demand response and distributed energy resources are included in these 
+processes in its tariff."30 The CAISO Filing does not include that clarification, and as Section V.C 
+explains, a clarification that pointed only to the forecast would not reach resources a Large Load 
+contracts for. 
+30 Attachment C at 24-25.  
+29 Voltus, Comments on Large Loads Straw Proposal Meeting on 8/19/2026 (submitted Sept. 2, 2026), 
+https://stakeholdercenter.caiso.com/Comments/AllComments/43A11EC9-FE21-4255-BB1C-336AD3703845. 
+28 CAISO, Large Loads Stakeholder Initiative, 
+https://stakeholdercenter.caiso.com/RecurringStakeholderProcesses/Large-loads (straw proposal posted Aug. 12, 
+2026; proposal CAISO filed as Attachment C posted Sept. 24, 2026; Board of Governors approval Oct. 28, 2026); 
+see Transmittal at 4-5. 
+27 Motion for Abeyance of the California Independent System Operator Corporation at 5, Docket No. EL26-71-000 
+(filed Aug. 3, 2026). 
+26 Id. P 16. 
+8
+--- PAGE 9 ---
+D. ​
+The CAISO Filing 
+CAISO filed its proposed Tariff revisions on November 16, 2026, with a requested 
+effective date of February 16, 2027 and later dates for certain scheduling coordinator and 
+settlement changes.31 The PTOs filed their own TO Tariff revisions the same day.32 CAISO 
+defines a Large Load as "[a]n End User located at a single site behind one or more points of 
+interconnection to the CAISO Controlled Grid, and that has a peak load of 50 MW or greater," 
+and excludes loads that are operational or have a complete request with a PTO before February 
+16, 2027.33 
+The PTOs keep their role in studying load interconnections. CAISO will review the 
+transmission additions the PTOs plan for Large Loads each month and "will identify any planned 
+transmission additions or upgrades that indicate high operational risk or uncertainty based on 
+NERC Reliability Standards."34 CAISO explains that this review will identify any PTO-proposed 
+solution that "relies on an operating measure that cannot be dependably implemented."35 CAISO 
+adds "Large Loads" to the list of needs for which it considers alternative transmission 
+technologies in its planning process.36 Section 24.1 treats alternative transmission technologies 
+and non-transmission solutions as separate categories. CAISO considers alternative transmission 
+technologies, "including dynamic line ratings, advanced power flow control devices, advanced 
+conductors, and transmission switching," when evaluating transmission solutions, while 
+"[a]lternatives to transmission solutions are referred to as non-transmission solutions."37 Voltus 
+asks that contracted demand response and DER be treated as non-transmission solutions (Section 
+37 Id. 
+36 CAISO Filing, Attachment B, § 24.1. 
+35 Transmittal at 16. 
+34 Proposed § 25.7. 
+33 CAISO Filing, Attachment A, proposed Appendix A (Large Load); proposed § 25.7. 
+32 E.g., S. Cal. Edison Co., Docket No. ER27-508-000; Pac. Gas & Elec. Co., Docket No. ER27-513-000; San 
+Diego Gas & Elec. Co., Docket No. ER27-521-000 (each filed Nov. 16, 2026). 
+31 Transmittal at 46. 
+9
+--- PAGE 10 ---
+V.C). The filing also sets data, disturbance-recording, disconnection, ride-through, and ramp-rate 
+requirements that each PTO must impose on Large Loads.38  
+Proposed Section 4.19 provides that Large Loads "may participate in the CAISO Markets 
+using any model where they are capable of complying with the CAISO Tariff requirements, 
+including without limitation as Proxy Demand Resources, Reliability Demand Response 
+Resources, Participating Loads, Load-Serving Entities, and Non-Generator Resources," and may 
+do so "alone or in permissible aggregations."39  
+For flexible loads, CAISO does not propose a new transmission service. It proposes FILI, 
+defined as “[c]urtailable, interim interconnection service for a Large Load provided by the 
+CAISO and Participating TO, enabling the Large Load to interconnect prior to the completion of 
+the Large Load's Network Upgrades or Interconnection Facilities.”40 Before energization, 
+CAISO, the PTO, and the “Large Load or its authorized agent” execute an agreement that 
+specifies, at a minimum, the circumstances in which the Large Load would be curtailed, “[t]he 
+mechanism used to perform the curtailment,” “[t]he entity responsible for performing the 
+curtailment,” notification, response time, duration, restoration, testing, and verification 
+requirements, interim operating limits, and the upgrades that will end the service.41 CAISO will 
+post these agreements on its website.42 CAISO declines to propose “any kind of temporal or 
+capacity cap” on FILI,43 and states that FILI “is not intended to address supply constraints.”44 
+CAISO plans to explore a permanent flexible option (FLIP) in a stakeholder initiative expected 
+44 Id. at 36 n.125. 
+43 Transmittal at 37. 
+42 Id. 
+41 Proposed § 25.7.2(a)-(f). 
+40 Proposed § 25.7.2; proposed Appendix A (FILI); see Transmittal at 36. 
+39 Proposed § 4.19. 
+38 Proposed §§ 25.7.1-25.7.1.4. 
+10
+--- PAGE 11 ---
+to begin in 2027.45 CAISO asks the Commission to "conclude the Order to Show Cause 
+proceeding."46  
+The PTOs implement FILI under their own tariffs. Pacific Gas and Electric Company 
+(“PG&E”) offers its version, Flexible Interim Large Load Interconnection Service, only “if the 
+Large Load End User can reduce Load at a specified Point of Withdrawal,” makes it subject to 
+curtailment “prior to any curtailment of a TCLL receiving Standard Interconnection Service,” 
+and states that the rates for the service “will also not be discounted because it is a voluntary 
+service.”47 San Diego Gas & Electric Company (“SDG&E”) gives itself “sole discretion to 
+specify the protection, control systems and any other equipment necessary to ensure the Large 
+Load does not withdraw more power from the ISO Controlled Grid than allowed by the limit.”48 
+Both provisions tie the service to the Large Load's own withdrawals from the grid, so only 
+reductions at the Large Load's own facility can count. 
+E. ​
+Commission Precedent on Load Flexibility 
+The Show Cause Order extends to new regions and new types of load the transmission 
+services the Commission developed in the PJM co-location proceeding: Interim NITS, Firm 
+Contract Demand, and Non-Firm Contract Demand service.49 In that proceeding the Commission 
+found that Eligible Customers "should be allowed to choose a transmission service that aligns 
+with their use of the transmission system and therefore aligns the charges for service with the 
+benefits received," and the Show Cause Order applies the same reasoning to flexible large 
+49 Show Cause Order P 105; id. (Chang, Comm'r, concurring P 10). 
+48 San Diego Gas & Elec. Co., proposed TO Tariff § 10.21.1, Docket No. ER27-521-000 (filed Nov. 16, 2026). 
+47 Pac. Gas & Elec. Co., Transmittal Letter at 37, Docket No. ER27-513-000 (filed Nov. 16, 2026); id., proposed TO 
+Tariff §§ 10A.7.1, 10A.7.3.2; id., App. XI, Att. C (pro forma Interim Service Agreement) § 3. 
+46 Id. at 48; see id. at 45. 
+45 Id. at 38, 41-42. 
+11
+--- PAGE 12 ---
+loads.50 To take these services, an Eligible Customer "must have necessary control technologies 
+and/or protection systems, which may include a special protection scheme, to limit its energy 
+withdrawals to its approved level."51  
+The Commission also accepted Southwest Power Pool, Inc.'s Conditional High Impact 
+Large Load Service ("CHILLS") as a just and reasonable way to interconnect new High Impact 
+Large Loads expeditiously, finding that CHILLS "will not require the construction of any new 
+network upgrades" and that "participation in CHILLS is entirely voluntary."52 SPP wrote the 
+CHILLS curtailment terms into its Tariff and a pro forma operating agreement, and the 
+Commission found them substantively similar to SPP's existing curtailment provisions for 
+non-firm point-to-point and network service.53  
+More recently, the Commission accepted PJM's Large Load definition and registry and 
+rejected its proposed Interim Resource Adequacy Service, finding that the proposed Tariff 
+"appears to place obligations directly on the Eligible New Large Loads and requires Electric 
+Distributors to curtail the Eligible New Large Loads," which are “for the most part, retail 
+customers taking retail service,”54 and therefore outside the Commission's jurisdiction. CAISO 
+cites that as an example of curtailment requirements the Commission has rejected "as improper 
+conditions of retail service," and plans instead to develop curtailment tools that load-serving 
+entities and local regulators can use under their own jurisdiction.55 That limit applies to 
+mandatory curtailment imposed on retail customers. It does not apply to a service a customer 
+chooses to take under a Commission-jurisdictional tariff. PG&E draws the same line, 
+55 Transmittal at 41 & n.132. 
+54 PJM Interconnection, L.L.C., 197 FERC ¶ 61,019, PP 13-14, 78, 81 (2026) ("IRAS Order"). 
+53 Id. P 101. 
+52 Sw. Power Pool, Inc., 195 FERC ¶ 61,196, PP 84, 90, 103 (2026) ("CHILLS Order"). 
+51 Id. P 105 (citing PJM Interconnection, L.L.C., 195 FERC ¶ 61,209, P 480 (2026)). 
+50 Show Cause Order P 104 & n.225 (citing PJM Interconnection, L.L.C., 193 FERC ¶ 61,217, P 199 (2025) ("PJM 
+Co-Location Order")). 
+12
+--- PAGE 13 ---
+distinguishing the IRAS Order on the ground that its flexible service is "completely voluntary."56 
+FILI, like the services accepted in PJM and SPP, is a service Large Loads choose to take, and 
+demand response is the most established form of voluntary load flexibility. Section V.G explains 
+why the contracted resources Voltus proposes stay within the Commission's jurisdiction for the 
+same reason. 
+The Show Cause Order builds on that record. The Commission noted ANOPR 
+commenters' observations that flexible large loads "can quickly and verifiably adjust their 
+consumption in response to system conditions or price signals" and "can potentially defer or 
+reduce the need for network upgrades."57 Commissioner Rosner wrote that customers "willing to 
+embrace flexibility can reduce the need for Network Upgrades and generating capacity," and that 
+extending the services "to large loads that are not co-located but that may also be willing to limit 
+their withdrawals from the grid can unlock even more efficiency."58 Commissioner Chang wrote 
+that the services "have the potential to facilitate more efficient use and build out of the 
+transmission system," but "contemplate running the system 'tighter' than we have done in the 
+past," and asked commenters to address their impacts in each region.59 
+F. ​
+Demand Response in CAISO 
+CAISO already treats demand flexibility as a solution for serving load. It told the 
+Commission that it "has developed various load participation models capable of enabling loads, 
+both large and small, to reduce their demand and participate in the CAISO markets economically 
+or as emergency resources," and that DDEMI will continue this work, "enhancing participation 
+59 Id. (Chang, Comm'r, concurring PP 10-11). 
+58 Id. (Rosner, Comm'r, concurring PP 11-12). 
+57 Show Cause Order P 103. 
+56 Pac. Gas & Elec. Co., Transmittal Letter at 42, Docket No. ER27-513-000 (filed Nov. 16, 2026) (citing IRAS 
+Order P 81). 
+13
+--- PAGE 14 ---
+models to aid large and small loads to interconnect more quickly, affordably, and efficiently."60 
+Proposed Section 4.19 confirms that Large Loads may use those models. Aggregators such as 
+Voltus register, meter, and dispatch demand response under rules CAISO administers today. That 
+participation is shrinking. FERC staff reports that demand response resources in CAISO fell by 
+about 438 MW, or 10%, from 2024 to 2025, and that third-party demand response averaged 102 
+MW in 2025, down from 188 MW in 2024.61 Recognizing contracted demand-side resources in 
+FILI would give Large Loads a reason to procure them. 
+V. ​
+LIMITED PROTEST 
+A.​
+Voltus Supports Proposed Section 4.19 and FILI's Focus on Transmission 
+Constraints 
+Proposed Section 4.19 lets Large Loads participate as Proxy Demand Resources, 
+Reliability Demand Response Resources, Participating Loads, and other existing models, alone 
+or in aggregations, and provide demand response energy, curtailable demand, resource adequacy 
+capacity, and ancillary services. That is the right approach. Other regions have gone the other 
+way: a load taking CHILLS may not register as a demand response resource,62 and MISO 
+proposes to bar non-firm load under its new service from registering as a Demand Response 
+Resource, Emergency Demand Response, or Load Modifying Resource.63 A Large Load that can 
+reduce its consumption should be able to offer that flexibility to the market on the same terms as 
+any other customer. That matters more because FILI is not priced as a lesser service: PG&E, for 
+example, will not discount the rate for its version “because it is a voluntary service.”64 
+64 Pac. Gas & Elec. Co., Transmittal Letter at 37, Docket No. ER27-513-000 (filed Nov. 16, 2026). 
+63 Midcontinent Indep. Sys. Operator, Inc., Transmittal Letter at 8, 14, Docket No. ER27-527-000 (filed Nov. 16, 
+2026). 
+62 CHILLS Order P 89. 
+61 FERC Staff, 2026 Assessment of Demand Response and Advanced Metering at 15 (Dec. 2026) ("2026 DR 
+Assessment"). 
+60 CAISO, Informational Report at 16, Docket No. EL26-71-000 (filed July 20, 2026) ("Informational Report"). 
+14
+--- PAGE 15 ---
+Voltus also supports CAISO's decision to limit FILI to transmission constraints rather 
+than supply,65 and its commitment to post FILI agreements. Limiting FILI to transmission 
+constraints matches the service to the transmission need it addresses. The Commission should 
+accept these provisions. 
+B.​
+CAISO Should Allow a Large Load to Meet Its FILI Curtailment Obligation 
+With Contracted, Verified Demand-Side Resources 
+The flexible services the Commission has accepted share one premise: a large load 
+"willing and able to limit [its] use of the transmission system" can be served sooner and with 
+fewer network upgrades.66 What relieves a transmission constraint is a verified reduction in flow 
+at the transformer or constrained line. That reduction can come from the Large Load itself or 
+from demand-side resources the Large Load contracts with, provided those resources are located 
+so that reducing their consumption relieves the same constraint. The relief should be measured 
+by the effect on the constraint, not megawatt for megawatt. Commissioner Rosner made the same 
+point about electrically proximate generation: "literal co-location is not the only way to facilitate 
+faster, more efficient, and more cost-effective connections to the grid."67 The same reasoning 
+applies to demand-side resources studied together with the load they support. 
+Section 25.7.2 leaves "[t]he mechanism used to perform the curtailment" and "[t]he entity 
+responsible for performing the curtailment" to each FILI agreement, and it lets the Large Load 
+act through "its authorized agent."68 Nothing in Section 25.7.2 bars contracted resources, but 
+nothing recognizes them either, and the PTO tariffs that implement FILI tie the service to the 
+68 Proposed § 25.7.2(b)-(c). 
+67 Id. (Rosner, Comm'r, concurring P 13). 
+66 Show Cause Order P 104; see Section IV.E, supra. 
+65 Transmittal at 36 n.125. 
+15
+--- PAGE 16 ---
+Large Load's own reduction at its own point of withdrawal.69 As filed, a Large Load that cannot 
+curtail its own operations has no FILI option. 
+Allowing contracted flexibility would widen the set of Large Loads that can use FILI. As 
+Voltus has explained, "[n]ot all large loads will have the appetite to be curtailable, but all large 
+loads will almost certainly be interested in having access to an expedited interconnection 
+process."70 Voltus's Bring Your Own Capacity product is built for those loads: it contracts 
+distributed capacity on a Large Load's behalf, so the load can bring flexibility to the grid without 
+changing its own operations. That is the gain Commissioner Rosner described in extending the 
+services to more large loads: it "can unlock even more efficiency."71 Large load customers 
+already contract for this kind of flexibility. In June 2026, Google agreed to fund a three-year 
+virtual power plant, through which Voltus aggregates up to 100 MW of distributed capacity from 
+homes and businesses in PJM. In October 2026, Google and Voltus expanded it to a 1 gigawatt 
+virtual power plant.72 Those agreements procure capacity in PJM, and the same contracting 
+model could support a Large Load’s FILI obligation in CAISO if the Tariff recognizes it. For 
+FILI, what would count is the flow those resources remove from the constrained facility, not the 
+capacity they provide. 
+Contracted demand response also answers Commissioner Chang's concern about running 
+the system "tighter."73 Dispatch instructions that require new Large Loads to curtail will be new 
+to CAISO and PTO operators. Dispatching demand response is not. CAISO already registers, 
+73 Show Cause Order (Chang, Comm'r, concurring P 10). 
+72 Voltus, Voltus and Google to Deliver Grid Capacity and Local Economic Benefits Through Bring Your Own 
+Capacity Agreement (June 2, 2026), https://www.voltus.co/press/voltus-google-bring-your-own-capacity-pjm; 
+Google, We are working with Voltus to build a 1-gigawatt virtual power plant (Oct. 22, 2026), 
+https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/virtual-power-plant-1-gigawatt/. 
+71 Show Cause Order (Rosner, Comm'r, concurring P 12). 
+70 Comments of the Load Flexibility Parties at 4, Docket No. RM26-4-000 (filed Nov. 21, 2025) ("LFP Comments"). 
+The Load Flexibility Parties are CPower, Enel North America, Inc., and Voltus. 
+69 See Section IV.D, supra (PG&E and SDG&E provisions). 
+16
+--- PAGE 17 ---
+meters, and dispatches demand response under its existing participation models, and Section V.G 
+below explains how the same tools can verify resources a Large Load contracts with. FERC staff 
+likewise describes NERC's view that large flexible loads and demand-side management 
+programs can help manage peak loads and reduce the risk of firm load interruption.74 The 
+Commission has also recognized that the resource adequacy pressure created by large loads can 
+be met with "supply or demand-side resources,"75 and CAISO says it is enhancing its 
+demand-side participation models "to aid large and small loads to interconnect more quickly, 
+affordably, and efficiently."76 FILI is a natural place to apply that principle. 
+Voltus has asked the Commission to recognize this option since the large load 
+rulemaking. Capacity supporting a large load "need not be physically co-located at the facility, 
+but can be distributed across the geographic area within which the new load will impact system 
+constraints, provided that the system operator has the requisite level of control to integrate the 
+facility into operations and system planning."77 Large loads that "enter into arrangements with 
+another appropriately located load aggregation to provide such curtailment" should have the 
+same access to faster service as loads that curtail themselves.78 Voltus raised a related point in 
+CAISO's stakeholder process, asking CAISO to evaluate contracted demand response and DER 
+the same way it evaluates alternative transmission technologies.79  
+Voltus does not ask the Commission to change who is responsible for meeting a FILI 
+curtailment obligation. The Large Load would remain responsible for staying within its FILI 
+operating limits, measured at the affected constraint, and contracted demand-side resources 
+79 Attachment C at 24-25 (summarizing Voltus's comments). 
+78 LFP Comments at 4; see also Reply Comments of the Distributed Capacity Parties at 1, Docket No. RM26-4-000 
+(filed Dec. 5, 2025). 
+77 DCP Comments at 6. 
+76 Informational Report at 16. 
+75 Show Cause Order P 120. 
+74 2026 DR Assessment at 20. 
+17
+--- PAGE 18 ---
+would be one voluntary way to meet that obligation. That is consistent with the Commission's 
+long-standing treatment of demand response and DER in wholesale markets.80 Compliance 
+should be measured by the reduction in flow on the affected constraint. Measuring it only by the 
+Large Load's withdrawals at its point of interconnection would count on-site reductions alone, 
+and would not necessarily be the most efficient way to relieve the constraint. The Large Load 
+would pay for that relief under its own contracts, so the option needs no new CAISO 
+compensation mechanism. The Commission should require CAISO to provide in Section 25.7.2 
+that a FILI agreement may let the Large Load meet all or part of its curtailment obligation 
+through contracted demand-side resources that CAISO and the PTO verify will relieve the same 
+constraint, counted by their measured effect on that constraint, with eligibility and verification 
+details in the Business Practice Manual.81 Because Section 25.7.2 describes FILI as a service 
+"provided under Participating TO tariffs," the PTO tariffs should conform (Section V.I).82  
+C.​
+CAISO Should Treat Contracted, Verified Demand-Side Flexibility as a 
+Non-Transmission Solution for Large Load Needs 
+The Commission found that CAISO's Tariff and/or the TO Tariffs appear to lack 
+provisions recognizing in the study process "the unique operational characteristics of large loads 
+that are willing and able to limit their energy withdrawals under certain conditions, which may 
+thereby lessen or potentially avoid the need for certain network upgrades."83 It reasoned that 
+alternative transmission technologies deserve evaluation because they "have the potential to 
+mitigate or defer the need for traditional network upgrades and often can be deployed both more 
+83 Show Cause Order P 59. 
+82 Proposed § 25.7.2. 
+81 Here and in Sections V.C through V.F, Voltus asks the Commission to condition acceptance of the CAISO Filing 
+on these changes, with CAISO's agreement. See Section V.K, infra. 
+80 See Order No. 719, 125 FERC ¶ 61,071 (2008); Order No. 745, 134 FERC ¶ 61,187 (2011); Order No. 2222, 172 
+FERC ¶ 61,247 (2020); FERC v. Elec. Power Supply Ass'n, 577 U.S. 260 (2016). 
+18
+--- PAGE 19 ---
+quickly and at lower cost than traditional network upgrades."84 And where traditional upgrades 
+are selected, the Commission asked for "a sufficiently clear demonstration" in the study report of 
+why the alternatives would not work or would not be cheaper or faster.85 Contracted, verified 
+demand-side flexibility shares those traits. Congress has previously defined “advanced 
+transmission technology” to include energy storage devices, controllable load, and distributed 
+generation, and directed the Commission to “encourage, as appropriate, the deployment of 
+advanced transmission technologies.”86 This month, in the Bipartisan American Affordability 
+and Jobs Act of 2026 (“BAAJA”), Congress went further for four grid-enhancing technologies, 
+namely dynamic line rating, advanced power flow control, transmission topology optimization, 
+and high-performance conductors. The Commission must require public utilities to assess 
+opportunities to deploy them and to use them on covered projects when the benefits exceed the 
+costs.87 Together, these provisions reflect a consistent direction from Congress to evaluate, and to 
+use, alternatives that cost less than traditional network upgrades.  
+CAISO's Tariff already provides that "[s]olutions to meet an identified need can be either 
+transmission solutions or non-transmission solutions," and directs CAISO to consider "[d]emand 
+response programs that are proposed for inclusion in the base case or assumptions" and 
+"[a]lternative transmission technologies in addition to generation and other non-transmission 
+alternatives that are proposed for inclusion in planning studies as alternatives to or that 
+incorporate transmission additions or upgrades."88 CAISO describes its "long, proven track 
+record of considering ATTs and non-transmission solutions."89  
+89 Transmittal at 44. 
+88 CAISO Tariff §§ 24.1, 24.3.1(j)-(k) (including revisions pending in Docket No. ER26-704-000). 
+87 Bipartisan American Affordability and Jobs Act of 2026, H.R. 2347, 119th Cong. § 2109 (enacted Dec. 3, 2026) 
+(adding Federal Power Act § 232(a)-(b)). 
+86 42 U.S.C. § 16422(a)(11)-(13), (b). 
+85 Id. P 61. 
+84 Id. P 60. 
+19
+--- PAGE 20 ---
+But the CAISO Filing adds nothing that applies those provisions to contracted 
+demand-side resources for Large Loads. The only change to Section 24.1 is the addition of 
+"Large Loads" to the needs for which CAISO considers alternative transmission technologies, 
+and the technologies that section names are dynamic line ratings, advanced power flow control 
+devices, advanced conductors, and transmission switching.90 CAISO told stakeholders, in 
+response to Voltus, that it "proposes clarifying how demand response and distributed energy 
+resources are included in these processes in its tariff."91 The filed Tariff contains no such 
+clarification. CAISO's explanation that demand response and DER enter planning "via the CEC's 
+statewide demand forecasting efforts"92 covers programs already in the forecast. It does not reach 
+a portfolio of resources a Large Load contracts for to relieve a constraint its own interconnection 
+creates, which will not be in the forecast when the PTO studies the request. 
+Two other features of the filing matter here. First, rather than document the reasons each 
+time a traditional upgrade is chosen over an alternative, CAISO proposes "to continue to report 
+annually on the approvals of ATTs within each transmission plan."93 Annual reporting does not 
+provide the study-report demonstration the Commission described, and the PTO studies, which 
+decide what gets built, are covered only by CAISO's expectation that the PTOs will include 
+similar language.94 CAISO already requires more for generator interconnection. Its cluster study 
+report must explain the results of its evaluation of the enumerated alternative transmission 
+technologies “for feasibility, cost, and time savings as an alternative to a traditional network 
+upgrade.”95 CTC Global Corporation (“CTC Global”) makes the same point and notes that 
+PG&E commits to a request-specific demonstration in its filing, while Southern California 
+95 Id. at 18.  
+94 Transmittal at 18-19. 
+93 Id. at 20; see Transmittal at 18-19. 
+92 Id. at 24-25. 
+91 Attachment C at 25. 
+90 CAISO Filing, Attachment B, § 24.1. 
+20
+--- PAGE 21 ---
+Edison Company (“SCE”) and SDG&E do not.96 Second, CAISO's monthly review will flag any 
+PTO-proposed solution that "relies on an operating measure that cannot be dependably 
+implemented."97 Without criteria, that review could screen out demand-side solutions even when 
+they are registered, metered, and dispatched under CAISO's own participation models. CAISO’s 
+summary of stakeholder comments records a related concern from the CPUC’s Public Advocates 
+Office, that CAISO’s concurrence process “does not include any transparent evaluation of 
+alternative transmission technologies, like GETs or energy storage.”98 
+The Commission should require CAISO to (1) add the clarification it committed to make, 
+stating that verified, contracted demand response and DER are non-transmission solutions 
+CAISO will evaluate for Large Load needs in its planning process and in its monthly review 
+under Section 25.7; (2) provide that when a network upgrade is selected over an alternative 
+transmission technology or non-transmission solution offered for a Large Load, the study report 
+explains why; and (3) clarify that verified demand response registered and metered under 
+CAISO's participation models is not, by itself, an operating measure that cannot be dependably 
+implemented, with the review criteria in the Business Practice Manual. 
+D. ​
+CAISO Should Require FILI Agreements to State Expected Curtailment and 
+a Path to Firm Service 
+The Commission tied the new services to control technologies that "limit its energy 
+withdrawals to its approved level,"99 and found that the tariffs appear to lack "pro forma 
+provisions in a transmission service agreement, or other applicable agreement," to memorialize 
+99 Show Cause Order P 105; see also id. P 63. 
+98 Attachment C at 23. CAISO responded that its concurrence review “does include GETs in potential alternative 
+options,” but did not address energy storage or demand response.  
+97 Transmittal at 16. 
+96 Motion to Intervene, Comments, and Protest of CTC Global Corporation at 6, 14, Docket Nos. EL26-71-000, et 
+al. (filed Dec. 8, 2026) ("CTC Global Comments") (citing Pac. Gas & Elec. Co., Transmittal Letter at 16, Docket 
+No. ER27-513-000). 
+21
+--- PAGE 22 ---
+operating terms.100 Section 25.7.2 lists the topics a FILI agreement must cover but sets no limits 
+on any of them, and CAISO declines any temporal or capacity cap.101 The PTO tariffs allow FILI 
+curtailment "including during normal operating conditions."102 A Large Load, and any provider it 
+contracts with, cannot price or commit to an obligation whose frequency and duration are 
+open-ended. In SPP, by contrast, the curtailment terms for CHILLS are written into the Tariff and 
+a pro forma operating agreement.103 Other commenters have identified the same gap. Type 3 Inc., 
+which originates curtailable large load, points out that Section 25.7.2 does not require a FILI 
+agreement to state any cumulative limit on curtailment, and asks that each agreement state one or 
+say expressly that it has none.104 Svolgere Group asks for reporting on "how often, and for how 
+long," FILI customers are curtailed.105 The National Association of Manufacturers asks the 
+Commission to require that curtailment triggers, notice periods, and priorities “be stated in the 
+tariff and supported by analysis of expected curtailment frequency and duration.”106 
+Section 25.7.2(f) also ends FILI only when the identified network upgrades or 
+interconnection facilities are complete. There is no path to firm service when verified 
+demand-side resources relieve the constraint instead, and the permanent option that could 
+provide one has not been filed.107 The Commission should require CAISO to provide that each 
+FILI agreement state the modeled outcomes of the expected numeric maximums for the number 
+of curtailment events and hours per year, the duration of any event, the minimum notice, and the 
+megawatts subject to curtailment, and that a Large Load's FILI megawatts convert to firm 
+107 Transmittal at 38, 41-42. 
+106 Motion to Intervene and Comments of the National Association of Manufacturers at 32, Docket Nos. 
+ER27-532-000, et al. (filed Dec. 7, 2026). 
+105 Comments of Svolgere Group at 2, Docket No. ER27-532-000 (filed Nov. 23, 2026). 
+104 Comments of Type 3 Inc. at 2, 4, 5, Docket No. ER27-532-000 (filed Dec. 10, 2026). 
+103 CHILLS Order P 101. 
+102 E.g., San Diego Gas & Elec. Co., proposed TO Tariff § 10.21.2, Docket No. ER27-521-000. 
+101 Proposed § 25.7.2; Transmittal at 36-37. 
+100 Id. P 64. 
+22
+--- PAGE 23 ---
+service, or avoid FILI altogether, when CAISO and the PTO confirm that verified, contracted 
+demand-side resources address the impact the network upgrade would otherwise be built for. 
+Because each agreement would set its own numbers, this requirement keeps the flexibility 
+CAISO cites for declining a tariff-wide cap.108 These figures would be expectations drawn from 
+the PTO’s own study, not limits on CAISO’s or the PTO’s authority to curtail for reliability. Type 
+3 Inc. makes the same request in the PTO dockets.109 
+E. ​
+The Large Load Ramp-Rate Limit Should Not Restrict Reductions That 
+CAISO Dispatches or a FILI Agreement Requires 
+Proposed Section 25.7.1.4 requires each Large Load to keep its average ramp rate, 
+"measured at the point of interconnection over a rolling ten (10)-minute interval," at or below 
+"twenty (20) megawatts per minute," and applies the limit "to both increases and decreases in 
+active power consumption during normal operation."110 The only exception is for "automatic 
+responses to system faults or disturbances that are required for equipment protection or 
+compliance with this Section 25.7.1."111 Section 25.7.1 lets load shedding programs and 
+Remedial Action Schemes take precedence, but only over "the ride-through requirements of this 
+Section."112  
+As written, the limit applies to a Large Load reducing its consumption in response to a 
+CAISO dispatch under Section 4.19, or to a curtailment under a FILI agreement during normal 
+operating conditions. Under a 20 MW/min average, a Large Load can reduce by no more than 
+200 MW in any ten-minute period, so a 300 MW Large Load could not shed its full load in less 
+than 15 minutes. The Commission should require CAISO to clarify that Section 25.7.1.4 does not 
+112 Proposed § 25.7.1. 
+111 Id. 
+110 Proposed § 25.7.1.4. 
+109 Comments of Type 3 Inc. at 5, Docket Nos. ER27-508-000, ER27-513-000, and ER27-521-000 (filed Dec. 11, 
+2026) ("Type 3 Inc. PTO Comments"). 
+108 Id. at 36-37 (FILI "provides flexibility to the PTOs, CAISO, and developers to customize solutions"). 
+23
+--- PAGE 24 ---
+apply to reductions, or the restoration that follows them, made in response to CAISO dispatch 
+under a demand response participation model or to a curtailment under a FILI agreement, or to 
+provide that the applicable ramp rate for those actions is the one CAISO or the FILI agreement 
+specifies. CAISO keeps control of the reliability question because it issues the instruction. A 
+ramp limit addresses a real concern when a Large Load changes its consumption on its own. It 
+should not slow the reductions the grid operator asks for. 
+F. ​
+CAISO Should Curtail FILI Load Before Dispatching Non-FILI Demand 
+Response for the Same Constraint 
+Large loads that accept curtailment in exchange for faster service "should, in no case, 
+receive preferential treatment to other types of demand response in the wholesale markets."113 
+PG&E's tariff correctly specifies that FILI load be curtailed before customers taking firm 
+service.114 However, CAISO's Section 25.7.2 does not address how FILI curtailment relates to 
+CAISO's dispatch of Non-FILI Demand Response to relieve the same constraint, and this needs 
+clarification. The Commission should require CAISO to provide that, where CAISO or a PTO 
+needs load relief on a constraint that a FILI agreement covers, the FILI load is curtailed before 
+CAISO dispatches Non-FILI Demand Response to relieve that constraint. A Large Load takes 
+FILI on the condition that its load can be curtailed until network upgrades are complete, and 
+Non-FILI Demand Response should not be dispatched to make room for it. Resources a Large 
+Load contracts to meet its FILI obligation under Section V.B are part of the FILI curtailment, not 
+Non-FILI Demand Response. 
+114 See Section IV.D, supra. 
+113 LFP Comments at 4. 
+24
+--- PAGE 25 ---
+G. ​
+Contracted Flexibility Fits Within State Authority and Can Be Verified With 
+Existing CAISO Tools 
+Voltus's requests stay within the Commission-jurisdictional service. They address only 
+what a Large Load does to the transmission system, on a technology-neutral basis, and allow the 
+state to decide which resources meet its own requirements. The Show Cause Order recognizes 
+that states will continue to regulate "the specific terms of retail sales to large load,"115 and that 
+"the CPUC has primary responsibility for resource adequacy within the CAISO footprint."116 
+Demand-side resources supporting a Large Load can be developed under state oversight and still 
+participate through CAISO's existing models. The specifics of any arrangement would likely be 
+set by contract among the distribution utility, the Large Load, and the resource provider.117  
+CAISO can verify contracted resources the way it verifies demand response today: 
+registration of each resource through a Demand Response Provider and Scheduling 
+Coordinator,118 meter data, performance measured on the affected constraint, and consequences 
+under the FILI agreement for the Large Load if the resources fall short.  The Commission 
+accepted CAISO's proposal this year to measure demand response performance across a 
+provider's entire fleet for resource adequacy accreditation, because individual resources change 
+often while providers are stable.119 A FILI agreement could measure a contracted portfolio the 
+same way. In PJM, Voltus proposed that the owner of a supporting resource certify to the RTO 
+that the capacity will meet the tariff's requirements.120 CAISO can adopt similar provisions in its 
+Business Practice Manual. 
+120 Comments of Voltus (Corrected) at 26 & Att. A § VII(a)(ii), Docket No. ER26-3515-000 (filed Sept. 4, 2026). 
+119 Cal. Indep. Sys. Operator Corp., 195 FERC ¶ 61,105, P 9 & n.15 (2026). 
+118 See CAISO Tariff § 4.13; proposed § 25.7.3.1. 
+117 See DCP Comments at 5 n.14. 
+116 Id. P 122. 
+115 Show Cause Order P 46. 
+25
+--- PAGE 26 ---
+H. ​
+Response to the Commission's Briefing Question on Transmission Planning 
+The Commission asked how transmission planners would account for flexible large loads' 
+potential preference to take the new services, "including potential uncertainties around the type, 
+location, and quantity of such expected loads."121 CAISO answers that "flexibility is a tool, not a 
+hindrance," and that it will reflect FILI loads and their operating limits in its models and 
+operating procedures.122 Voltus agrees, and adds that one example of contracted demand-side 
+flexibility is through the CAISO Proxy Demand Resource (“PDR”) participation model, which 
+reduces the uncertainty the Commission described.123 Today, each contracted PDR is registered 
+with CAISO within a single geographic zone defined as a Sub-Load Aggregation Point 
+(“Sub-LAP”), a CAISO-defined group of pricing nodes drawn to reflect major transmission 
+constraints.124 Each PDR is bid into the market at a given MW quantity and price, is dispatched 
+under existing rules, and builds a performance record.125 CAISO can model contracted PDRs the 
+way its planning inputs already treat demand response programs: as a known, location-specific 
+reduction in load.126 
+126 See Attachment C at 25 (CAISO "incorporates demand response and distributed energy resources into the 
+transmission planning process via the CEC's statewide demand forecasting efforts"). 
+125 CAISO Tariff § 4.13.1 (Proxy Demand Resource bids submitted through a Scheduling Coordinator; performance 
+evaluation methodologies under Section 4.13.4). 
+124 CAISO Tariff § 4.13.1 (each Proxy Demand Resource and all of its underlying locations must be in a single 
+Sub-LAP, and registration of each location requires CAISO approval); CAISO Tariff, App. A (defining "Sub-LAP" 
+as "[a] CAISO defined subset of PNodes within a Default LAP" and "Aggregated Pricing Node" to include "any 
+group of Pricing Nodes as defined by the CAISO"); Cal. Indep. Sys. Operator Corp., Transmittal Letter at 10, 
+Docket No. ER16-1085-000 (filed Mar. 4, 2016) (Sub-LAPs were developed "to reflect major transmission 
+constraints within each utility service territory," and demand response aggregations are kept within one Sub-LAP so 
+that their dispatch does not "exacerbate congestion"). 
+123 See id. at 14 (Large Loads may participate through existing models, including proxy demand resources); proposed 
+§ 4.19; CAISO Tariff § 4.13.  
+122 Transmittal at 43. 
+121 Show Cause Order P 124. 
+26
+--- PAGE 27 ---
+I.​
+The Commission Should Require the PTO Tariffs That Carry Out FILI to 
+Conform 
+CAISO defines FILI as service “provided by the CAISO and Participating TO,” and 
+Section 25.7.2 states that CAISO “will facilitate” the flexible Large Load interconnection service 
+"provided under Participating TO tariffs.”127 The PTOs filed those tariffs the same day, as the 
+Joint Participating Transmission Owners told the Commission they would,128 and the 
+Commission extended the comment date in each to December 16, 2026 on Constellation's 
+motion that the issues are “highly interrelated” with those in this docket.129  The same test that 
+Voltus applies to the CAISO Filing—that each requirement be matched to the transmission need 
+it addresses and that a Large Load be able to meet it with any verified resource that addresses 
+that need—applies equally to the PTO tariffs. For example, a change to Section 25.7.2 alone will 
+not help a Large Load if the PTO tariff that governs its service still counts only reductions at the 
+Large Load's own point of withdrawal. The Commission should accept the PTO filings subject to 
+the following conforming changes, each of which a PTO can agree to. 
+First, the PTO tariffs should let a Large Load meet its FILI obligation with contracted, 
+verified demand-side resources that relieve the same constraint, as Section V.B asks of CAISO. 
+As filed, PG&E requires the Large Load to ensure that operating instructions “are not exceeded 
+at the relevant Point of Withdrawal,” SCE's FILI Agreement requires the Large Load to be 
+operated as the agreement's operating appendix specifies, and SDG&E reserves “sole discretion” 
+over the equipment that keeps the Large Load from withdrawing more than its limit.130 Each 
+130 Pac. Gas & Elec. Co., proposed TO Tariff § 10A.7.3.3, Docket No. ER27-513-000 (filed Nov. 16, 2026); S. Cal. 
+Edison Co., proposed Large Load Interconnection Procedures, Att. 4 (FILI Agreement) § 5.0, Docket No. 
+ER27-508-000 (filed Nov. 16, 2026); San Diego Gas & Elec. Co., proposed TO Tariff § 10.21.1, Docket No. 
+ER27-521-000 (filed Nov. 16, 2026). 
+129 Notice Granting Extension of Time, Docket Nos. ER27-508-000, ER27-513-000, and ER27-521-000 (Nov. 25, 
+2026). 
+128 Abeyance Order P 10. 
+127 Proposed § 25.7.2; proposed Appendix A (FILI). 
+27
+--- PAGE 28 ---
+measures compliance only at the Large Load's own connection. Instead, each should allow a FILI 
+agreement to count contracted resources by their measured effect on the constraint. 
+Second, the PTO tariffs should curtail FILI load before Non-FILI Demand Response. 
+PG&E already curtails its flexible service before Standard Interconnection Service.131 Each PTO 
+tariff should also provide, consistent with Section V.F, that where a PTO needs load relief on a 
+constraint a FILI agreement covers, the FILI load is curtailed before CAISO is asked to dispatch 
+Non-FILI Demand Response to relieve that constraint. 
+Third, each FILI study report and agreement should state the curtailment the study 
+expects. The PTOs already model it. SCE's FILI study must determine “the estimated duration 
+required to provide the limited service,”132 PG&E studies the service under N-1 and N-1-1 
+conditions and allows the available capacity to vary by season,133 and SDG&E's study sets the 
+portion of the load that may be energized, which “will be documented in the executed and 
+effective Interconnection Agreement.”134 None of the three requires the agreement to state how 
+much curtailment the customer should expect, and the exhibit that would set PG&E's curtailment 
+terms is blank in its pro forma agreement.135 Type 3 Inc. identifies the same gap.136 As in Section 
+V.D, these figures would be modeled expectations, not limits on any PTO's authority to curtail 
+for reliability. 
+Fourth, each PTO's study report should explain why an offered demand-side alternative 
+was not selected. PG&E commits to explain, when it selects a traditional network upgrade over 
+an alternative transmission technology, why the alternative would not work or would not be 
+136 Type 3 Inc. PTO Comments at 4-5. 
+135 Pac. Gas & Elec. Co., proposed TO Tariff § 10A.7.3.2, Docket No. ER27-513-000; id., App. XI, Att. C (pro 
+forma Interim Service Agreement), Ex. 1. 
+134 San Diego Gas & Elec. Co., proposed TO Tariff § 10.20, Docket No. ER27-521-000. 
+133 Pac. Gas & Elec. Co., proposed TO Tariff § 10A.7.2, Docket No. ER27-513-000. 
+132 S. Cal. Edison Co., proposed Large Load Interconnection Procedures § 4.6.2, Docket No. ER27-508-000. 
+131 See Section IV.D, supra. 
+28
+--- PAGE 29 ---
+cheaper or faster. SCE and SDG&E make no comparable commitment.137 Each PTO should 
+make that commitment and extend it to verified, contracted demand-side resources, as Section 
+V.C asks of CAISO. 
+Finally, SDG&E's Section 10.20 states that an agreement setting real-time operating 
+procedures may be required “[p]ursuant to Section 25.7.1 of the ISO Tariff.”138 The FILI 
+agreement provisions are in proposed Section 25.7.2. Section 25.7.1 sets the requirements each 
+PTO must impose on Large Loads for data, disconnection, ride-through, and ramp rates.139  
+SDG&E should correct the reference so that its agreement follows Section 25.7.2, including any 
+changes the Commission requires. 
+J. ​
+The Commission Should Not Terminate the Show Cause Proceeding as to 
+Flexible Large Loads and Study Provisions 
+CAISO asks the Commission to "conclude the Order to Show Cause proceeding."140 But 
+CAISO states that it believes its Tariff is just and reasonable "without a permanent option at this 
+time" and will explore one in a stakeholder initiative expected to begin in 2027.141 The 
+Commission's concern was the absence of flexible services "on both an interim and permanent 
+basis,"142 and the Commission encouraged CAISO to identify with specificity which proposed 
+revisions resolve which findings.143 FILI addresses only the interim half. The Commission 
+should decline to terminate Docket No. EL26-71-000 as to the findings in Paragraphs 59-61 and 
+103-105 of the Show Cause Order until CAISO files a permanent flexible option. CTC Global 
+likewise asks the Commission to keep that docket open, as to the alternative transmission 
+143 Abeyance Order P 16. 
+142 Show Cause Order P 105. 
+141 Id. at 38, 41-42. 
+140 Transmittal at 48; see id. at 45. 
+139 Proposed §§ 25.7.1-25.7.1.4, 25.7.2. 
+138 San Diego Gas & Elec. Co., proposed TO Tariff § 10.20, Docket No. ER27-521-000. 
+137 See CTC Global Comments at 6, 14 (citing Pac. Gas & Elec. Co., Transmittal Letter at 16, Docket No. 
+ER27-513-000). 
+29
+--- PAGE 30 ---
+technology findings.144 When CAISO takes up a permanent flexible option, it should also address 
+how demand-side resources that relieve a transmission constraint are paid for that service, 
+separately from the energy and capacity products they provide today. 
+K. ​
+The Commission Can Grant This Relief Under Section 205 
+Voltus's requests fit within the Commission's section 205 authority. The Commission may 
+accept a filing subject to modifications the filing utility agrees to, as long as the modifications do 
+not result in an entirely different rate design.145 The changes Voltus seeks are narrow. They add 
+an option for meeting a FILI obligation (Section V.B), state how CAISO will treat contracted 
+flexibility as a non-transmission solution (Section V.C), require FILI agreements to state 
+expected curtailment and a path to firm service (Section V.D), clarify the scope of the ramp-rate 
+limit (Section V.E), and set the curtailment order for a single constraint (Section V.F). The 
+conforming changes to the PTO tariffs in Section V.I are equally narrow. None changes the basic 
+design of what CAISO has proposed. CAISO states that, if the Commission requires additional 
+tariff provisions, it "is prepared to work with the PTOs and stakeholders to develop an 
+appropriate response consistent with the existing allocation of responsibilities."146  
+If CAISO does not agree, the Commission should accept the CAISO Filing in part, reject 
+Section 25.7.1.4 to the extent it applies to reductions dispatched by CAISO or required under a 
+FILI agreement,147 and address the remaining issues in Docket No. EL26-71-000 under section 
+206. Likewise, if a PTO does not agree to the conforming changes in Section V.I, the 
+Commission should accept its filing and address those changes in Docket No. EL26-71-000, 
+147 See, e.g., IRAS Order P 13 (accepting two severable elements of a filing and rejecting the rest). 
+146 Transmittal at 10. 
+145 NRG Power Mktg., LLC v. FERC, 862 F.3d 108, 114-15 (D.C. Cir. 2017). 
+144 CTC Global Comments at 7, 22-23. 
+30
+--- PAGE 31 ---
+where the PTOs are also respondents.148 Rejecting FILI itself would delay service to the Large 
+Loads it is meant to help. 
+VI. ​
+CONCLUSION 
+The Show Cause Order asks CAISO to match its Tariff to what large loads do to the 
+transmission system. The modifications Voltus requests hold the CAISO Filing to that standard 
+and leave resource adequacy and retail service where the Order left them. For the foregoing 
+reasons, Voltus respectfully requests that the Commission: 
+1.​ Grant Voltus's motion to intervene in Docket Nos. ER27-532-000, ER27-508-000, 
+ER27-513-000, and ER27-521-000; 
+2.​ Accept proposed Section 4.19 and the FILI framework, subject to CAISO's agreement 
+to modifications that (a) allow a Large Load to meet its FILI curtailment obligation 
+through contracted, verified demand-side resources that relieve the same constraint; 
+(b) add the demand response and DER clarification CAISO committed to make, treat 
+verified contracted demand-side flexibility as a non-transmission solution for Large 
+Load needs, and require study reports to explain why an offered alternative was not 
+selected; (c) require each FILI agreement to state the expected curtailment, based on 
+the PTO’s modeling, and allow conversion to firm service when verified demand-side 
+resources relieve the constraint; (d) clarify that the Section 25.7.1.4 ramp-rate limit 
+does not restrict reductions dispatched by CAISO or required under a FILI agreement; 
+and (e) curtail FILI load before CAISO dispatches Non-FILI Demand Response to 
+relieve the same constraint; 
+148 Abeyance Order P 4. 
+31
+--- PAGE 32 ---
+3.​ Accept the PTO filings in Docket Nos. ER27-508-000, ER27-513-000, and 
+ER27-521-000 subject to conforming changes that (a) allow contracted, verified 
+demand-side resources to meet a FILI obligation; (b) curtail FILI load before 
+Non-FILI Demand Response; (c) state in each FILI study report and agreement the 
+curtailment the study expects; (d) explain in study reports why an offered 
+demand-side alternative was not selected; and (e) correct SDG&E's cross-reference to 
+Section 25.7.2; 
+4.​ If CAISO does not agree, accept the CAISO Filing in part, reject Section 25.7.1.4 to 
+the extent described in Section V.K, and address the remaining issues in Docket No. 
+EL26-71-000; and 
+5.​ Decline to terminate Docket No. EL26-71-000 as to the findings in Paragraphs 59-61 
+and 103-105 of the Show Cause Order until CAISO files a permanent flexible option. 
+ 
+ 
+Respectfully submitted, 
+ 
+/s/ Jon Wellinghoff 
+Jon Wellinghoff 
+​
+Chief Regulatory Officer 
+​
+Voltus, Inc. 
+​
+2443 Fillmore St. 
+​
+San Francisco, CA 94115 
+​
+(202) 664-6633  
+​
+jwellinghoff@voltus.co 
+ 
+​
+/s/ Lucie Drummond 
+​
+Lucie Drummond 
+​
+Senior Director, Market Policy 
+​
+Voltus, Inc. 
+​
+2443 Fillmore St. 
+​
+San Francisco, CA 94115 
+​
+(925) 871-9895 
+​
+ldrummond@voltus.co  
+ 
+32
+--- PAGE 33 ---
+​
+/s/ Tessa Talebi 
+​
+Tessa Talebi 
+ ​
+Senior Manager, Regulatory Affairs 
+​
+Voltus, Inc. 
+​
+2443 Fillmore St. 
+​
+San Francisco, CA 94115 
+​
+(650) 996-9290​
+ 
+​
+ttalebi@voltus.co  
+​
+ 
+​
+ 
+Dated: December 16, 2026 
+ 
+33
+--- PAGE 34 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served the foregoing document upon each person 
+designated on the official service list compiled by the Secretary in these proceedings. 
+Dated at San Francisco, CA, this 16th day of December, 2026. 
+ 
+/s/ Tessa Talebi 
+Tessa Talebi 
+Voltus, Inc. 
+ 
+34

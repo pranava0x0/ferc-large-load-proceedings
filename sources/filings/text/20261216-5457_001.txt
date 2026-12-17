@@ -1,0 +1,450 @@
+--- PAGE 1 ---
+1 
+135886141 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+  
+Pacific Gas and Electric                                       ) 
+Company                                                              ) 
+Docket No. ER27-513-000 
+ 
+COMMENTS OF GOOGLE LLC  
+  
+ 
+Pursuant to Rule 211 of the Rules of Practice and Procedure of the Federal Energy 
+Regulatory Commission (“Commission”),1 Google LLC (“Google”) submits these comments in 
+support of the Pacific Gas and Electric Company’s (“PG&E”) proposed amendments to its 
+Transmission Owner (“TO”) Tariff addressing the interconnection and integration of large loads 
+submitted in the above-captioned proceeding on November 16, 2026.2  Google appreciates 
+PG&E’s efforts to develop a comprehensive framework for accommodating large-load growth and 
+its coordination with the California Independent System Operator Corporation (“CAISO”) and 
+other Participating Transmission Owners (“PTOs’) in responding to the Commission’s Show 
+Cause Order.3  Google supports the key elements of PG&E’s proposed large-load interconnection 
+framework discussed herein, which complement CAISO’s proposed framework by establishing 
+the application, study, interconnection service, and cost-assurance requirements necessary to 
+accommodate large loads within PG&E’s service territory.  Notably, PG&E’s Filing aligns with 
+the core objectives of the Ratepayer Protection Pledge and Google’s framework for powering data 
+centers the right way.  These core objectives include: (1) ensuring that Google pays for 100% of 
+ 
+1 18 C.F.R. § 385.211 (2026).  
+2 Pacific Gas and Electric Co., Tariff Amendments in Response to FERC Order to Show Cause,  Docket No. EL26-
+71-00 (Nov. 16, 2026) (“Transmittal”); Clean Tariff Attachment (“Proposed TO Tariff” and together with 
+“Transmittal” the “PG&E Filing”).  
+3 Cal. Indep. Sys. Operator Corp., 195 FERC ¶ 61,214, at PP 101, 105 (2026) (“Show Cause Order”).
+--- PAGE 2 ---
+2 
+135886141 
+the electricity that its data centers use, (2) investing in shared grid infrastructure to strengthen the 
+transmission system, (3) developing new capacity to help lower electricity costs, and (4) 
+accelerating emerging technologies that benefit the whole energy system and bring down costs.4  
+I. 
+EXECUTIVE SUMMARY 
+Large load customers, like Google, can contribute to these objectives through investments 
+in on-site generation, demand-side flexibility, and other technologies that reduce system 
+constraints and support reliable grid operations.  Google supports PG&E’s pragmatic approach to 
+the issues discussed herein, including its reasonable grandfathering of existing customers in a 
+manner that respects reliance interests and investments made under the rules in effect at the time.  
+While CAISO retains responsibility for transmission planning, market operations, and generator 
+interconnections, PG&E’s Proposed TO Tariff revisions establish procedures for evaluating and 
+effectuating large-load interconnections and ensuring that large loads pay the cost of 
+interconnecting and serving them.  Together, these complementary frameworks provide a 
+coordinated approach to facilitating timely interconnections, maintaining grid reliability, and 
+protecting existing transmission customers against unwarranted cost shifting. 
+In particular, Google supports the following aspects of PG&E’s Filing: 
+First, PG&E proposes to facilitate earlier interconnection through Interim Standard 
+Interconnection Service and Flexible Interim Large Load Interconnection (“FILLI”) Service. 
+These options would allow qualifying large loads to begin receiving service before all facilities 
+necessary to accommodate their full demand are completed, subject to applicable studies, 
+ 
+4 See The White House, Ratepayer Protection Pledge (Mar. 4, 2026), 
+https://www.whitehouse.gov/releases/2026/03/ratepayer-protection-pledge/; Amanda Peterson Corio, Supporting the 
+White House Ratepayer Protection Pledge: Google’s Approach for Responsible Energy Growth, Google: The 
+Keyword (Mar. 4, 2026), https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-
+network/affordability-pledge-responsible-energy-growth/; Google Data Centers, Powering Our Data Centers the 
+Right Way, https://datacenters.google/energy/ (last visited Dec. 2, 2026).
+--- PAGE 3 ---
+3 
+135886141 
+operating limits, and curtailment requirements.  By recognizing that customers may be capable of 
+operating reliably within defined limits while network upgrades are developed, PG&E’s proposal 
+creates additional opportunities to accelerate access to power without compromising reliability. 
+Second, PG&E’s proposal facilitates co-location arrangements through coordinated studies 
+of generation and load. This approach appropriately recognizes that the transmission impacts of 
+co-located facilities should reflect their combined operating characteristics and the applicable 
+limits on their use of the transmission system.  
+Finally, PG&E’s proposal promotes more efficient transmission development through 
+meaningful consideration of alternative transmission technologies (“ATTs”) and provides 
+transition protections that recognize existing commercial commitments and investments made 
+under previously applicable requirements. 
+For the reasons discussed below, Google respectfully requests that the Commission accept 
+PG&E’s proposed tariff revisions. 
+II. 
+WHO WE ARE 
+Google is a direct, wholly-owned subsidiary of Alphabet, Inc.  Google’s mission is to 
+organize the world’s information and make it universally accessible and useful.  That is why 
+Google has worked with communities around the globe for more than 20 years to build critical 
+internet infrastructure.  To serve Google’s customers, internet  infrastructure requires reliable 
+electric service to operate.  As Google’s business grows, so too does its demand for reliable, 
+affordable, and clean electricity.  
+As a signatory to the Ratepayer Protection Pledge, Google is fully committed to “pay for 
+all new power delivery infrastructure upgrades required to service its [] data centers, including 
+adequate network upgrade costs to ensure that these expenses are not passed on to the ordinary
+--- PAGE 4 ---
+4 
+135886141 
+household.”5  Google’s Capacity Commitment Framework advances that objective through long-
+term financial commitments, minimum payment obligations, and other customer-backed 
+assurances to ensure that large load customers, rather than existing ratepayers, bear the risks 
+associated with infrastructure investments made on their behalf.6 
+III. 
+COMMENTS 
+A. Flexible Interim Load Interconnection Provides a Practical Mechanism for 
+Accelerating Access to Transmission Service. 
+Google strongly supports PG&E’s Filing to establish Interim Standard Interconnection 
+Service and FILLI Interconnection Service as mechanisms for allowing large loads to interconnect 
+before completion of all identified network upgrades or interconnection facilities.7  Planning, 
+permitting, and constructing transmission infrastructure can create a substantial gap between when 
+a large load customer is ready to begin operations and when the transmission system can 
+accommodate its full anticipated demand without operational restrictions.  Allowing customers 
+capable of operating flexibly to interconnect subject to appropriate operating limits before all 
+necessary infrastructure improvements are completed can avoid unnecessary project delays and 
+make productive use of existing transmission capacity without compromising reliability.  
+The Commission’s Show Cause Order underscores the need for this type of flexibility.8  
+There, the Commission preliminarily found that CASIO’s and PTO Tariffs appear to be unjust and 
+unreasonable because they lack transmission service options that recognize some flexible large 
+ 
+5 The White House, Ratepayer Protection Pledge (Mar. 4, 2026), 
+https://www.whitehouse.gov/releases/2026/03/ratepayer-protection-pledge/.  
+6 Google, LLC, The Capacity Commitment Framework, https://www.gstatic.com/marketing 
+cms/44/6b/dbb3456040b486886bb8aff87588/the-capacity-commitment-framework-ccf-jan.pdf.  
+7 Transmittal at pp. 37-40.   
+8 Show Cause Order at PP 93, 101, 103-05.
+--- PAGE 5 ---
+5 
+135886141 
+loads’ ability to limit their use of the transmission system under certain conditions.9  The 
+Commission specifically identified interim non-firm transmission service pending completion of 
+network upgrades as one potential means of addressing that concern.10  Although FILLI and 
+Interim Standard Interconnection Service are not transmission service options, the same principle 
+applies: a large load’s ability to operate within defined limits can support earlier access to the grid 
+while necessary upgrades are completed.11  
+PG&E’s proposed interim service framework offers a practical means of addressing this 
+challenge. Under Proposed TO Tariff Section 10A.7, a Transmission Customer for Large Load 
+(“TCLL”) may request Interim Standard Interconnection Service, FILLI Interconnection Service, 
+or both on behalf of a Large Load End User.12 PG&E would evaluate the availability of these 
+services through the applicable interconnection study process, identifying the amount of requested 
+load that can be accommodated through Interim Standard Interconnection Service and the 
+remaining amount, if any, that may be served through FILLI Interconnection Service subject to 
+appropriate curtailment requirements.13 This approach recognizes that the transmission system 
+may be capable of accommodating some portion of a large load’s demand before completion of 
+all required facilities, even where it cannot reliably accommodate the customer's full demand under 
+all operating conditions. By distinguishing between available Interim Standard Interconnection 
+Service and curtailable FILLI Interconnection Service, PG&E’s Filing provides customers with 
+ 
+9 Id.  
+10 Show Cause Order at PP 101, 105. 
+11 See Transmittal at p. 36 (explaining that, rather than establishing new transmission service products, PG&E 
+proposes a flexible interconnection service to address the Commission’s concerns regarding the availability of 
+interim non-firm service pending completion of network upgrades); id. at p. 38 (“PG&E believes that its proposed 
+FILLI Interconnection Service is functionally equivalent to the interim non-firm network transmission service 
+contemplated by the [Show Cause Order].”). 
+12 Proposed TO Tariff Section 10A.7.  
+13 See Transmittal at pp. 38-40; see also Proposed TO Tariff Section 10A.7.
+--- PAGE 6 ---
+6 
+135886141 
+additional flexibility to begin operations while the infrastructure necessary to accommodate their 
+full demand is developed. 
+PG&E’s proposed FILLI framework is particularly valuable for data centers and other large 
+loads capable of managing electricity consumption through workload scheduling, on-site 
+resources, or other operational measures. Under Proposed TO Tariff Section 10A.7.2, PG&E 
+would evaluate the availability of interim service through the applicable Serial or Cluster Study 
+Process, accounting for system conditions and the operational protections necessary to maintain 
+reliability.14 The resulting Interim Service Agreement would establish the applicable operating 
+limits, curtailment conditions, and other requirements governing the customer's use of the 
+transmission system. 
+Importantly, identifying the amount of Interim Standard Interconnection Service and FILLI 
+Interconnection Service available to a customer, together with the anticipated operating restrictions 
+applicable to FILLI Interconnection Service, as early as practicable in the interconnection study 
+process would enable customers to make more informed decisions regarding project development, 
+equipment procurement, and investments in operational flexibility. This information is essential to 
+ensuring that customers can make meaningful use of the flexible interconnection options PG&E 
+proposes. 
+Google supports  PG&E’s work thus far and urges it to work with CAISO to develop a 
+permanent non-firm option.15  By allowing customers to accept ongoing operating limits in lieu 
+ 
+14 See Transmittal at p. 39; see also Proposed TO Tariff Section 10A.7.2. 
+15 Transmittal at p. 38 (explaining that PG&E is not proposing permanent non-firm or conditional-firm 
+interconnection service at this time and that it will work with CAISO to develop a permanent option through a future 
+stakeholder initiative informed by its experience with FILLI).
+--- PAGE 7 ---
+7 
+135886141 
+of certain network upgrades, a permanent non-firm option could accommodate additional load 
+using existing infrastructure and reduce costs for other customers. 
+B. PG&E’s Proposed Treatment of Co-Located Resources Appropriately 
+Balances Flexibility, Deliverability and Operational Needs. 
+Google also supports PG&E’s proposed tariff revisions facilitating the co-location of 
+generating facilities and large loads.  PG&E’s Proposed TO Tariff Section 10A.8 appropriately 
+addresses these considerations by establishing procedures for coordinating the interconnection of 
+co-located large loads with the CAISO-administered generator interconnection process. Under this 
+framework, PG&E would evaluate the load-interconnection requirements associated with a co-
+located facility, while CAISO would retain responsibility for the applicable generator 
+interconnection studies. The resulting studies would account for the combined operation of the 
+generating facility and associated large load, including applicable limitations on electricity 
+withdrawals and injections at the point of interconnection.  This coordinated approach recognizes 
+that the transmission system impacts of co-located facilities may differ materially from those that 
+would result if the generating facility and associated load were evaluated independently.16 
+Importantly, PG&E’s Filing also recognizes the need for appropriate operating controls to 
+ensure that a co-located load does not withdraw more electricity from the transmission system than 
+the amount assumed in the applicable studies. Proposed TO Tariff Section 10A.8 provides for 
+evaluation of the mechanisms used to maintain those limits and, where necessary, additional study 
+of the configuration at a higher level of service.17  These requirements appropriately preserve the 
+ 
+16  See Transmittal at pp. 43-44; see also Cal. Indep. Sys. Operator Corp., Large Loads Enhancements Draft Final 
+Proposal, at pp. 51-52 (Sept. 24, 2026).  
+17  See Transmittal at pp. 44-45; see also Proposed TO Tariff Section 10A.8.
+--- PAGE 8 ---
+8 
+135886141 
+reliability objectives of the interconnection process while allowing customers to pursue 
+arrangements that reflect the combined operation of generation and load. 
+C. Mandating Consideration of Alternative Transmission Technologies Promotes 
+Efficient Transmission Development and Is Consistent with the Show Cause 
+Order.  
+Google supports PG&E’s proposed consideration of ATTs in transmission planning, which 
+can reduce costs and accelerate the availability of transmission capacity.  Accommodating 
+substantial increases in electricity demand will require additional transmission investment.  
+However, new transmission construction is not necessarily the most efficient or timely solution to 
+every identified system constraint. Technologies such as dynamic line ratings, advanced power 
+flow controllers, advanced conductors, and transmission switching may provide opportunities to 
+increase utilization of existing transmission infrastructure or address identified constraints without 
+constructing entirely new transmission corridors. These alternatives deserve meaningful 
+consideration, particularly where they may provide comparable reliability benefits at lower cost or 
+within a shorter development period. 
+Indeed, the Commission expressly recognized these benefits in the Show Cause Order, 
+observing that ATTs can increase capacity on existing transmission lines, often within one to three 
+years.18 The Commission further recognized that large-load customers frequently seek 
+interconnection on timelines shorter than those required to construct traditional network upgrades 
+and that ATTs may provide opportunities to accommodate their transmission service requests more 
+quickly.19  The Commission also explained that ATTs may mitigate or defer the need for traditional 
+network upgrades, potentially reducing costs borne by transmission customers.20 Accordingly, the 
+ 
+18  Show Cause Order at P 60. 
+19  Id. 
+20  Id.
+--- PAGE 9 ---
+9 
+135886141 
+Commission emphasized the importance of evaluating whether ATTs can reliably address 
+identified transmission needs at lower cost or within a shorter timeframe than conventional 
+transmission solutions.21  Meaningful consideration of ATTs thus also advances important cost-
+causation and ratepayer-protection objectives by helping avoid unnecessary infrastructure 
+expenditures and limiting the costs ultimately recovered through transmission rates. 
+PG&E's proposed revisions to TO Tariff Sections 10A.4.2, 10A.5.5.1, and 10A.5.6 
+appropriately respond to these considerations by expressly incorporating ATT evaluation into its 
+large-load interconnection study procedures.22  In particular, PG&E proposes to consider ATTs in 
+every large load study and, where traditional network upgrades are selected, “provide a 
+demonstration of why alternative transmission technologies are not feasible or would not result in 
+lower costs or a faster timeline.”23 These requirements promote meaningful consideration of 
+alternatives that may increase the usable capacity of existing infrastructure or otherwise address 
+identified transmission needs more efficiently.  Importantly, evaluating these technologies 
+sufficiently early in the study process can help ensure that their potential cost, capacity, and timing 
+benefits are fully considered before conventional transmission solutions are selected.  
+Google’s own work to bring ATTs onto the grid illustrates why these evaluation 
+requirements matter.  Consistent with its commitment to accelerating emerging technologies that 
+benefit the whole energy system, Google has partnered with CTC Global to expand the deployment 
+of advanced conductors.24  In Ohio, for example, Google and Ohio Power Company (AEP Ohio) 
+ 
+21 Id. at PP 61-62 . 
+22 See Transmittal at pp. 16-17, 49; Proposed TO Tariff Sections 10A.4.2, 10A.5.5.1, and 10A.5.6. 
+23 Transmittal at pp. 16, 49. 
+24 See Google, We're Partnering with CTC Global to Increase and Improve U.S. Electrical Grid Capacity, Google: 
+The Keyword (June 17, 2025), https://blog.google/feed/ctc-global-partnership-us-electrical-grid-capacity/ (last 
+visited Dec. 15, 2026).
+--- PAGE 10 ---
+10 
+135886141 
+have jointly proposed an arrangement under which Google would fund the full incremental cost of 
+using advanced conductors on an already-planned transmission project, allowing 24 MW of 
+contracted capacity to be delivered about two years early without shifting that incremental cost to 
+other customers.25 Requiring meaningful consideration of these technologies through PG&E’s 
+transmission planning process would help ensure that their potential benefits are fully evaluated 
+before customers are committed to more costly or time-consuming conventional upgrades. 
+D. Grandfathering Existing Loads Is Important and Consistent with Commission 
+Policy.  
+ 
+Finally, Google supports PG&E’s proposed transition provisions for existing large loads 
+and projects already progressing through applicable utility processes, which provide important 
+commercial certainty to entities seeking to invest in the PG&E region.  PG&E’s Proposed TO 
+Tariff Section 10A.9 provides that, where a retail customer with a load of 50 MW or greater has 
+submitted a completed application for retail service to its Utility Distribution Company (“UDC”) 
+or Metered Subsystem (“MSS”) before the original effective date of Section 10A, the UDC or 
+MSS will not be required to obtain a TCLL Interconnection under the new procedures.26  PG&E 
+also explains that qualifying applications completed before the effective date will continue to be 
+processed under its existing interconnection procedures.27  This defined cutoff protects facilities 
+that are currently operational as well as sufficiently advanced projects while preserving a path for 
+applying the new requirements to new projects and subsequent project changes. 
+ 
+25 See In re Application of Ohio Power Co. & Cardinal Power LLC for Approval of a Reasonable Arrangement 
+Under R.C. 4905.31 & Ohio Admin. Code Chapter 4901:1-38, Joint Application, Case No. 26-1140-EL-AEC, at pp. 
+1, 6-9 (Pub. Utils. Comm’n of Ohio filed Nov. 19, 2026); see also Press Release, Google LLC & Ohio Power Co., 
+Google and Ohio Power Company Announce New Initiative to Unlock New Capacity with Advanced Transmission 
+Technology (Nov. 19, 2026), https://www.googlecloudpresscorner.com/2026-11-19-Google-and-Ohio-Power-
+Company-Announce-New-Initiative-to-Unlock-New-Capacity-with-Advanced-Transmission-Technology (last 
+visited Dec. 15, 2026). Cardinal Power LLC is an affiliate of Google.  
+26 See Transmittal at pp. 46-47; Proposed TO Tariff Section 10A.9.  
+27 Transmittal at pp. 46-47.
+--- PAGE 11 ---
+11 
+135886141 
+Google applauds PG&E for crafting requirements that provide commercial certainty for 
+parties that have already invested in electrical and digital infrastructure in PG&E and send an 
+important signal to prospective investors that they can rely on the regulatory landscape to remain 
+predictable. This, in turn, creates the certainty necessary to deploy capital needed to upgrade digital 
+and electrical infrastructure, including through investments that help make data centers better grid 
+citizens. As Google has emphasized, during this time of rapid transformation, regulations that 
+create uncertainty or raise the risk that investments made in reliance on the rules in effect at the 
+time will be rendered obsolete decrease companies’ appetite to make those investments 
+voluntarily.  As such, greater regulatory uncertainty can lead to impaired reliability if it prevents 
+companies from making the investments that will go above and beyond to ensure that the grid 
+remains safe and reliable. Grandfathering provisions, like the ones in PG&E’s Filing, respect 
+existing reliance interests and signal to investors and developers that the regulatory ground beneath 
+them is less likely to shift unexpectedly. 
+Respecting reliance interests, including through existing contracts and commercial 
+arrangements, is consistent with Commission policy and analogous large load regulatory 
+frameworks for other Independent System Operators/Regional Transmission Organizations.28  It 
+is also consistent with the Commission’s guidance in the Show Cause Order, where the 
+Commission encouraged CAISO and the PTOs to “(a) propose a reasonable implementation period 
+to ensure minimal disruption to such existing commercial arrangements, and (b) allow a reasonable 
+amount of time to finalize ongoing agreements that are nearing completion as of the date such 
+Tariff provisions are filed with the Commission. Such proposed Tariff revisions should include a 
+ 
+28 See, e.g., Sw. Power Pool, Inc., 194 FERC ¶ 61,031, at P 10 n.23 (2026) (“Existing loads will not be considered 
+HILLs or be subject to the requirements of Attachment BA unless they seek to increase load and otherwise meet the 
+definitional requirements.”).
+--- PAGE 12 ---
+12 
+135886141 
+reasonable effective date that accommodates such considerations regarding these existing 
+commercial arrangements.”29  PG&E’s proposed grandfathering provisions do just that by 
+protecting commercial reliance interests and active development projects against retroactive 
+regulatory burdens.   
+Google urges the Commission to note the importance of PG&E’s grandfathering approach 
+and encourage any other regions to follow suit and adopt an approach that, as noted above, 
+facilitates the investment in the reliability measures that the country badly needs.  PG&E’s 
+transition provisions strike an appropriate balance between implementing new requirements for 
+future large-load development and protecting projects that have already made substantial progress 
+under existing procedures. 
+E. Additional 
+Clarity 
+on 
+Interconnection 
+Timelines 
+and 
+Curtailment 
+Requirements Would Further Strengthen PG&E’s Proposal.   
+Google encourages PG&E to provide greater transparency into expected interconnection 
+timelines30 and the curtailment requirements31 applicable to flexible service. Although detailed 
+procedures may be developed outside this proceeding, customers need timely visibility into those 
+requirements to assess service options and plan their operations. Google encourages PG&E to 
+commit to a clear timeline for developing and communicating interconnection timelines and 
+curtailment requirements, with opportunities for affected customers to provide input. Google 
+recognizes that certain large-load interconnection requests may benefit from coordinated study 
+where there are material electrical dependencies among projects. Nevertheless, PG&E should seek 
+ 
+29 Show Cause Order at P 5. 
+30 See Transmittal at pp. 16-17 (noting that PG&E “will use due diligence” to complete system impact and facilities 
+studies). 
+31 See Transmittal at pp. 39, 41 (noting that FILLI “is subject to curtailment at all times” and that “PG&E must have 
+a binding commitment from the Large Load End User that it will adhere to curtailment requirements”).
+--- PAGE 13 ---
+13 
+135886141 
+to minimize the time customers must wait for the commencement and completion of studies, 
+particularly where portions of the requested load could be accommodated using existing 
+transmission infrastructure. As such, Google encourages PG&E to evaluate opportunities to 
+provide earlier study results and interim interconnection service determinations without requiring 
+customers to await completion of the full cluster study process.
+--- PAGE 14 ---
+14 
+135886141 
+IV. 
+CONCLUSION 
+As discussed herein, PG&E’s proposal is a meaningful step forward in the region’s efforts 
+to develop and implement a framework for interconnecting new large loads without undermining 
+the reliability of the bulk power system while protecting residential and other commercial 
+customers from subsidizing those large loads.  Google largely supports PG&E’s proposal, which 
+aligns with the Ratepayer Protection Pledge and Google’s broader customer protection 
+commitments, as just and reasonable. 
+Respectfully submitted, 
+  
+/s/ Rebecca Kennedy       
+            
+/s/ Chimera Thompson 
+Rebecca Kennedy 
+Corporate Counsel 
+Ellen Zuckerman 
+North and South America Head, Energy 
+Market Development  
+Brian George 
+Sr. Lead, US Energy Markets 
+David Matusiak 
+Western Energy Policy Lead, Energy 
+Market Development  
+Google LLC 
+1600 Amphitheatre Parkway 
+Mountain View, CA 94043 
+United States 
+Chimera Thompson 
+Ruta Skučas 
+White & Case LLP 
+701 13th St NW 
+Washington, DC 20005 
+(202) 626-3600 
+Chimera.thompson@whitecase.com  
+Ruta.Skucas@whitecase.com  
+ 
+ 
+ 
+kennedyre@google.com  
+ezuckerman@google.com  
+ 
+briangeorge@google.com  
+dmatusiak@google.com   
+ 
+ 
+ 
+  
+Counsel for Google LLC 
+Dated: December 16, 2026
+--- PAGE 15 ---
+15 
+135886141 
+CERTIFICATE OF SERVICE 
+ 
+I hereby certify that I have this day served the foregoing document upon each person 
+designated on the official service lists compiled by the Secretary of the Commission in these 
+proceedings. 
+  
+Dated: December 16, 2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+/s/ Ruta Skučas 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Ruta Skučas
