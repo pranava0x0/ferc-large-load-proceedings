@@ -1,0 +1,67 @@
+{
+  "accession": "20261216-5368",
+  "filer": "Comity Inc.",
+  "org_type": "other",
+  "target": "MISO's large load filing",
+  "overall_summary": "Comity, a surety bond developer, supports MISO's express inclusion of surety bonds as security in its cost recovery agreements. It asks FERC to confirm that the agreements' security is not limited to the general credit policy's forms and that transmission owners may not refuse qualifying surety bonds as a category.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Comity supports MISO’s express inclusion of surety.",
+      "concern": "Supports express inclusion of surety.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Comity respectfully requests that the Commission accept the proposed security provisions insofar as they expressly permit qualifying surety bonds in both cost recovery agreements.",
+      "concern": "Accept the surety provisions.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Comity also asks the Commission to confirm two points so that the option works in practice",
+      "concern": "Confirm two points so surety works in practice.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:credit",
+      "name": "Keep surety bonds as an option",
+      "stance": "support",
+      "description": "Supports express eligibility of qualifying surety bonds and asks FERC to confirm the option works in practice.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5368",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5368_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "credit"
+    ],
+    "rg": []
+  }
+}

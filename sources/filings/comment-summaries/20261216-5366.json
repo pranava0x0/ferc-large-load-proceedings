@@ -1,0 +1,87 @@
+{
+  "accession": "20261216-5366",
+  "filer": "DTE Electric Company",
+  "org_type": "transmission_owner",
+  "target": "MISO's large load filing",
+  "overall_summary": "DTE Electric generally supports MISO's filing and asks FERC to prioritize its review so the large load review process starts on time. It asks FERC to consider targeted revisions on cost allocation, financial security, existing arrangements and state authority, and to direct an interim process if the transition leaves a gap.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "DTE supports the timely implementation of the LLPR to provide a transparent and predictable process including milestones, readiness criteria and coordinated studies for evaluating new large load requests.",
+      "concern": "Supports timely implementation of the review.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "the Commission should direct MISO to reestablish an interim EPR cycle to bridge between the two application processes and allow projects to continue progressing.",
+      "concern": "Bridge the transition with an interim cycle.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "For the foregoing reasons, DTE Electric generally supports MISO’s Omnibus Filing and requests that the Commission prioritize its review to support timely implementation of a workable process for integrating new Large Loads.",
+      "concern": "Generally supports and asks for prompt review.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Generally supports, review promptly",
+      "stance": "support",
+      "description": "Generally supports the filing and asks FERC to prioritize its review.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Timely, predictable review process",
+      "stance": "support",
+      "description": "Supports timely implementation of the large load review with milestones and coordinated studies.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Avoid a transition gap",
+      "stance": "mixed",
+      "description": "Asks FERC to direct an interim review cycle if concerns delay one part of the filing.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5366",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5366_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

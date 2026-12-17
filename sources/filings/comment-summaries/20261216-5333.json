@@ -1,0 +1,89 @@
+{
+  "accession": "20261216-5333",
+  "filer": "City of Santa Clara, California, d/b/a Silicon Valley Power",
+  "org_type": "other",
+  "target": "Pacific Gas and Electric's large load tariff filing",
+  "overall_summary": "Silicon Valley Power supports PG&E's affected systems provisions and its framework for comparable treatment of loads served through wholesale customers. It asks FERC to address an unresolved comparability issue in cost allocation and to require PG&E to explain how it will treat comparable network upgrades alike.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "SVP supports PG&E’s effort in new Section 10A to establish a framework that provides comparable treatment for qualifying Large Loads, irrespective of whether the underlying load is served by PG&E or by a wholesale customer of PG&E.",
+      "concern": "Supports comparable treatment for wholesale-served loads.",
+      "bins": [
+        "rg:caiso",
+        "pr:cost"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "it is unclear whether PG&E's proposed safe harbor adequately implements the transition protections contemplated by the Show Cause Order.",
+      "concern": "Transition safe harbor may fall short.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "SVP asks the Commission to recognize and address the unresolved comparability issue and to require PG&E to explain how it intends to ensure comparable cost-allocation treatment for comparable network upgrades under Sections 10 and 10A.",
+      "concern": "Address comparability of cost allocation.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Supports PG&E's framework",
+      "stance": "mixed",
+      "description": "Supports PG&E's affected systems and comparability provisions and raises remaining concerns.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Comparable cost allocation",
+      "stance": "mixed",
+      "description": "Asks FERC to require PG&E to explain how comparable network upgrades under Sections 10 and 10A receive comparable cost allocation.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Transition protections",
+      "stance": "mixed",
+      "description": "Questions whether PG&E's safe harbor adequately implements the show cause order's transition protections.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5333",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-513-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5333_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

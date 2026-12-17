@@ -1,0 +1,77 @@
+{
+  "accession": "20261216-5337",
+  "filer": "Michigan Attorney General",
+  "org_type": "consumer_advocate",
+  "target": "MISO's large load filing",
+  "overall_summary": "The Michigan Attorney General protests MISO's cost recovery agreements and asks FERC to find them unjust and unreasonable. She asks FERC to direct MISO to require direct assignment of large load network upgrade costs, security covering the full minimum contribution, and transmission owners rather than other customers to bear any shortfall.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Michigan Attorney General requests that the Commission find MISO’s proposed tariff revisions and pro forma cost shifting agreements unjust and unreasonable because they fail to adequately mitigate the risk of cost shifting by large load customers to other transmission customers.",
+      "concern": "Cost shifting protections are inadequate.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The Commission should direct MISO to require Transmission Owners to directly assign Large Load Network Upgrade costs and present a pro forma direct assignment agreement establishing standard direct assignment terms.",
+      "concern": "Require direct assignment with a pro forma agreement.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 12
+    },
+    {
+      "id": 3,
+      "text": "Require security sufficient to cover the full amount of a Large Load Transmission Customer’s Minimum Contribution",
+      "concern": "Security should cover the full minimum contribution.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 21
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Direct assignment of upgrade costs",
+      "stance": "oppose",
+      "description": "Says the roll-in option can raise zonal rates for other customers and asks FERC to require direct assignment of network upgrade costs to large loads.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Security must cover the full commitment",
+      "stance": "oppose",
+      "description": "Asks that security cover a customer's full minimum contribution and that any shortfall fall on the transmission owner and not other customers.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5337",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5337_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": []
+  }
+}

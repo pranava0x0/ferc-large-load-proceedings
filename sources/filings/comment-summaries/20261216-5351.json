@@ -1,0 +1,109 @@
+{
+  "accession": "20261216-5351",
+  "filer": "Fluence Energy",
+  "org_type": "clean_energy",
+  "target": "MISO's large load filing",
+  "overall_summary": "Fluence generally supports MISO's filing and asks FERC to accept it. It says the filing does not mention onsite storage in its curtailment, capacity or study rules and asks FERC to direct MISO to confirm five points on how storage can be used, in a compliance filing or its business practice manuals.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Fluence generally supports the Filing and asks the Commission to accept it.",
+      "concern": "Supports and asks FERC to accept the filing.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Onsite storage is one of the most direct ways a large load can meet those service conditions while keeping its facility running.",
+      "concern": "Onsite storage helps loads meet service conditions.",
+      "bins": [
+        "pr:colo",
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Yet the Filing does not mention storage in its rules on curtailment, capacity or study alternatives.",
+      "concern": "Filing is silent on storage.",
+      "bins": [
+        "pr:colo",
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "Fluence asks the Commission to direct MISO to confirm five points in a compliance filing or its Business Practices Manuals:",
+      "concern": "Confirm five points on storage.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Accept the filing",
+      "stance": "support",
+      "description": "Generally supports the filing and asks FERC to accept it.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Interim service answers the show cause order",
+      "stance": "support",
+      "description": "Says interim network service and firm service step up are reasonable answers.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Confirm how storage can be used",
+      "stance": "mixed",
+      "description": "Asks FERC to direct MISO to confirm that onsite storage can be used for curtailment, capacity and study alternatives.",
+      "quote_ids": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Storage as a study alternative",
+      "stance": "mixed",
+      "description": "Says the filing is silent on storage in study alternatives.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5351",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5351_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

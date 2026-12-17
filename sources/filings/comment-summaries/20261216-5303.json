@@ -1,0 +1,86 @@
+{
+  "accession": "20261216-5303",
+  "filer": "Portland General Electric Company",
+  "org_type": "transmission_owner",
+  "target": "NERC's computational load reliability standards",
+  "overall_summary": "Portland General supports approval of NERC's computational load standards and revised facility standards and asks NERC for implementation guidance. Its requests cover documentation for transferring compliance responsibility, application to projects already underway, notice before material changes, and later work on model validation.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Portland General agrees that there is a clear need for improved processes",
+      "concern": "Agrees there is a need for improved processes.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Portland General encourages NERC to provide examples of documentation to establish an effective transfer of compliance responsibility",
+      "concern": "Give examples of documentation for transferring compliance.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "Portland General supports the phased compliance dates; however, additional guidance would help entities apply the CLO Standards to projects for which studies have been completed, agreements executed, or construction or staged energization begun",
+      "concern": "Guidance for projects already underway.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "Portland General also encourages NERC to provide notice and an opportunity for industry review before making material changes, so that updates add clarity without creating uncertainty.",
+      "concern": "Give notice before changing guidance.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Support with implementation guidance",
+      "stance": "support",
+      "description": "Supports approval and the phased compliance dates and asks for guidance and notice before material changes.",
+      "quote_ids": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Clarify who registers and complies",
+      "stance": "mixed",
+      "description": "Asks for examples showing how registration and compliance responsibility transfer when ownership and operational control are divided.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5303",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5303_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "registry"
+    ],
+    "rg": []
+  }
+}
