@@ -1,0 +1,77 @@
+{
+  "accession": "20261216-5441",
+  "filer": "Tract Holding Company I, LLC",
+  "org_type": "data_center",
+  "target": "MISO's large load filing",
+  "overall_summary": "Tract protests MISO's filing, asking FERC to reject it or require revisions and clarifications. It says requiring full security before the transmission owner needs protection imposes undue burden and could keep viable projects from advancing, and asks MISO to clarify when security is released.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Commission should reject this proposal as unjust and unreasonable.",
+      "concern": "Reject the full-security requirement.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "Customers should not have to secure the entire capital cost while much of that exposure remains years away.",
+      "concern": "Security should match when exposure arises.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 7
+    },
+    {
+      "id": 3,
+      "text": "Tract respectfully requests that the Commission reject MISO’s Large Load Filing as unjust, unreasonable, and unduly discriminatory or preferential or, in the alternative, require the revisions and clarifications requested herein.",
+      "concern": "Reject the filing or require revisions.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 15
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Reject or require revisions",
+      "stance": "oppose",
+      "description": "Asks FERC to reject the filing or require the revisions and clarifications it requests.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Security timing and release",
+      "stance": "oppose",
+      "description": "Says full security before the transmission owner needs it is an undue burden and asks for clarity on when security is released.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5441",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5441_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

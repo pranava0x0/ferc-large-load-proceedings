@@ -1,0 +1,55 @@
+{
+  "accession": "20261216-5424",
+  "filer": "Appian Way Energy Partners, LLC",
+  "org_type": "other",
+  "target": "RTO and ISO large load proposals, including MISO's",
+  "overall_summary": "Appian Way asks FERC to require RTO and ISO large load proposals to include price formation along the lines ERCOT adopted under Texas Senate Bill 6. It says non-firm curtailments and emergency orders are not triggers for scarcity pricing and can look like missing load suppressing prices.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "FERC should require large load price formation along the lines implemented by ERCOT in accordance with Texas Senate Bill 6 (SB6).",
+      "concern": "Require ERCOT-style large load price formation.",
+      "bins": [
+        "topic:price-formation"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "Neither the DOE emergency orders nor the large load non-firm curtailments are established as administrative triggers for scarcity pricing",
+      "concern": "Curtailments are not scarcity pricing triggers.",
+      "bins": [
+        "topic:price-formation"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:price-formation",
+      "name": "Price formation for curtailed load",
+      "stance": "support",
+      "description": "Asks FERC to require price formation like ERCOT's so curtailed non-firm load does not suppress prices.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5424",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-527-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5424_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

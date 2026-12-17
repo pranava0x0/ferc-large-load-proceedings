@@ -1,0 +1,68 @@
+{
+  "accession": "20261216-5418",
+  "filer": "Verrus LLC",
+  "org_type": "demand_flex",
+  "target": "MISO's large load filing",
+  "overall_summary": "Verrus largely supports MISO's non-firm transmission services, interim network service and its permanent grid-responsive service, but says the proposed tariff does not consistently reflect MISO's commitment to account for the curtailment capability of flexible loads. It files a limited protest on non-firm service and study processes.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Verrus supports MISO’s proposal to establish non-firm transmission services for Large Loads: Interim NITS, which provides non-firm service while the upgrades are built, and GRITS, which provides permanent service with firm and non-firm components.",
+      "concern": "Supports interim and permanent non-firm services.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "MISO’s proposed Tariff revisions, however, do not consistently reflect this commitment.",
+      "concern": "Tariff does not consistently credit curtailment capability.",
+      "bins": [
+        "pr:flex",
+        "pr:study"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Credit curtailment capability",
+      "stance": "mixed",
+      "description": "Supports non-firm services but says the tariff revisions do not consistently reflect MISO's commitment to account for flexible loads' curtailment capability.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Studies should reduce needed upgrades",
+      "stance": "mixed",
+      "description": "Says the study process must let non-firm service requests reduce the upgrades required.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5418",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5418_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

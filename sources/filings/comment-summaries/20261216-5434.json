@@ -1,0 +1,55 @@
+{
+  "accession": "20261216-5434",
+  "filer": "Energy Trading Institute",
+  "org_type": "trade_assoc",
+  "target": "RTO and ISO large load proposals, including MISO's",
+  "overall_summary": "The Energy Trading Institute supports Appian Way's comments and asks FERC to ensure RTO and ISO large load proposals include price formation mechanisms that reflect system conditions when non-firm large loads are curtailed or customer-owned backup generation is dispatched in emergencies. It moves to intervene out of time.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ETI concurs with the Appian Way Comments and urges the Commission to ensure that wholesale electricity prices accurately reflect prevailing system conditions.",
+      "concern": "Prices should reflect system conditions.",
+      "bins": [
+        "topic:price-formation"
+      ],
+      "page": null
+    },
+    {
+      "id": 2,
+      "text": "ETI supports the Appian Way Comments and urges the Commission to ensure that the RTO/ISO large load proposals, as applicable, include price formation mechanisms that accurately reflect system conditions",
+      "concern": "Include price formation mechanisms in large load proposals.",
+      "bins": [
+        "topic:price-formation"
+      ],
+      "page": null
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:price-formation",
+      "name": "Price formation for curtailed load",
+      "stance": "support",
+      "description": "Supports Appian Way's call for price formation mechanisms that reflect system conditions when non-firm loads are curtailed or backup generation is dispatched.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5434",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5434_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

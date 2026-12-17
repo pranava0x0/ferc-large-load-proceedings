@@ -2,7 +2,7 @@
   "counts": {
     "juneOrders": 7,
     "junePdfPages": 951,
-    "postOrderFilings": 175,
+    "postOrderFilings": 176,
     "archivedHTML": 4,
     "commentAccessions": 273,
     "commentAttachmentsListed": 281,
@@ -634,6 +634,16 @@
       "textSha256": "7c6a6ce7d6618ac159cac32c25bca9a7331712ac974c6b6290763e9e465a2431",
       "status": "matches",
       "words": 1114
+    },
+    {
+      "accession": "20261216-5179",
+      "slug": "complaint-el27-27-pjm-states",
+      "file": "sources/originals/el27-27-20261216-complaint-of-the-pjm-states.pdf",
+      "text": "sources/text/abeyance/complaint-el27-27-pjm-states.txt",
+      "sha256": "dd4531ce6a15ed42c3394f5390ff028f340b16563cfd532c9b0a81673b06b8cf",
+      "textSha256": "fb4ca74236b169d751d83af2ff603c56a8502cf3b5adc9206469ae0ef0f3f02f",
+      "status": "matches",
+      "pages": 125
     },
     {
       "accession": "20260622-5134",

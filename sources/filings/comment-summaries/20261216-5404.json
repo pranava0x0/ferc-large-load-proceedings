@@ -1,0 +1,75 @@
+{
+  "accession": "20261216-5404",
+  "filer": "California Department of Water Resources State Water Project",
+  "org_type": "other",
+  "target": "CAISO's large load tariff amendment",
+  "overall_summary": "DWR supports many aspects of CAISO's proposal, including a large load definition that excludes its existing pumping load, but asks FERC to direct CAISO to address four issues. They include applying provisions more narrowly to computational load and setting minimum standards for affected system studies and coordination.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "DWR supports many aspects of the CAISO’s proposal, including its proposed large load definition",
+      "concern": "Supports many aspects, including the definition.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "DWR respectfully requests that the Commission issue an order directing the CAISO to address these four issues, consistent with the comments below.",
+      "concern": "Direct CAISO to address four issues.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The CAISO should require minimum standards for affected system studies and coordination.",
+      "concern": "Set minimum standards for affected system studies.",
+      "bins": [
+        "topic:affected-systems"
+      ],
+      "page": 8
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Support with four issues",
+      "stance": "mixed",
+      "description": "Supports many aspects of CAISO's proposal and asks FERC to direct CAISO to address four issues.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:affected-systems",
+      "name": "Minimum affected system standards",
+      "stance": "mixed",
+      "description": "Asks for minimum standards for affected system studies and coordination.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5404",
+  "proceeding": "sc-caiso",
+  "docket": "EL26-71-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5404_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

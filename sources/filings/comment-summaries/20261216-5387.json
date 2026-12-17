@@ -1,0 +1,99 @@
+{
+  "accession": "20261216-5387",
+  "filer": "Constellation Energy Generation, LLC and Dynegy Marketing and Trade, LLC",
+  "org_type": "generator_ipp",
+  "target": "CAISO's large load tariff amendment",
+  "overall_summary": "The joint parties generally support CAISO's flexible interim load interconnection but protest two gaps. They ask FERC to direct CAISO to file permanent non-firm interconnection service by June 30, 2027, and to fix tariff sections that leave coordination of CAISO and transmission owner studies of co-located load undefined.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Joint Parties generally support CAISO’s proposed Flexible Interim Load Interconnection (“FILI”) framework and its clarification that co-located load does not necessarily alter existing generating resources’ qualifying capacity, deliverability, or wholesale market eligibility.",
+      "concern": "Generally support the interim service and co-location clarification.",
+      "bins": [
+        "rg:caiso",
+        "pr:colo"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The Joint Parties respectfully request that, consistent with the OSC, the Commission direct CAISO to develop and file appropriate tariff revisions addressing permanent non-firm interconnection service by June 30, 2027.",
+      "concern": "Require a permanent non-firm service filing by June 30, 2027.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "The Joint Parties respectfully request that the Commission find the identified deficiencies in proposed Tariff Sections 25.7 and 25.7.6 unjust and unreasonable and direct CAISO to submit targeted tariff revisions.",
+      "concern": "Fix the study coordination provisions.",
+      "bins": [
+        "pr:colo",
+        "pr:study"
+      ],
+      "page": 8
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Support with a limited protest",
+      "stance": "mixed",
+      "description": "Generally support CAISO's interim service and protest two deficiencies.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Permanent non-firm service",
+      "stance": "oppose",
+      "description": "Say the interim service does not address the show cause concern about permanent non-firm service.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Coordinate studies of co-located load",
+      "stance": "oppose",
+      "description": "Say tariff sections lack definite procedures to coordinate CAISO and transmission owner studies of co-located load and generation.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Definite study coordination",
+      "stance": "oppose",
+      "description": "Ask FERC to direct targeted revisions for clear study coordination requirements.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5387",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5387_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

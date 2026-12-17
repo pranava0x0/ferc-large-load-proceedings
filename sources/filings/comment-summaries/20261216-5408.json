@@ -1,0 +1,78 @@
+{
+  "accession": "20261216-5408",
+  "filer": "NVIDIA Corporation",
+  "org_type": "data_center",
+  "target": "MISO's large load filing",
+  "overall_summary": "NVIDIA moves to intervene and comments on MISO's large load review and staged transmission service. It encourages FERC and MISO to recognize validated data center capabilities in the study and staged-service framework, preserve facility-specific service elections and flexibility commitments, and support technical coordination.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Timely grid access also supports the development of the computing infrastructure needed to sustain U.S. technological leadership here at home.",
+      "concern": "Timely grid access supports computing infrastructure.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "NVIDIA encourages the Commission and MISO to recognize validated data center facility capabilities in implementing the proposed study and staged-service framework, preserve facility-specific service elections and flexibility commitments, and support continued technical coordination.",
+      "concern": "Recognize validated facility capabilities.",
+      "bins": [
+        "pr:flex",
+        "pr:study"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Supports timely access",
+      "stance": "support",
+      "description": "Says staged service can put available capacity to productive use and support earlier service to new demand.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Recognize validated flexibility",
+      "stance": "mixed",
+      "description": "Encourages recognizing validated data center facility capabilities and preserving facility-specific service elections.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study framework should reflect capabilities",
+      "stance": "mixed",
+      "description": "Encourages implementing the study framework with recognition of validated capabilities.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5408",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5408_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}
