@@ -1,0 +1,91 @@
+{
+  "accession": "20261214-5264",
+  "filer": "Kristen Shuey",
+  "org_type": "individual",
+  "target": "the New York Transmission Owners' large load filing",
+  "overall_summary": "A Herkimer County resident supports the core of the transmission owners' cost recovery filing and asks FERC to approve it only with explicit protections. The protections make cost and security rules apply to every large load, including State Exempt projects, and put security amounts and draws on the public record.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support the core of this filing.",
+      "concern": "Supports the core cost recovery design.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "A large load should pay 100 percent of the network upgrade and attachment facility costs allocated to it, those costs should be recovered over 15 years rather than spread over the life of the facilities, and the load should post security — cash or a letter of credit — reset each year to cover what remains.",
+      "concern": "Load pays all upgrade costs over 15 years with annual security.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "These cost and security requirements must apply to every large load, including any project designated State Exempt under the companion filing in ER27-517.",
+      "concern": "Apply cost and security rules to State Exempt projects.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "The amounts of security posted, and any draw on that security, should be reported on the public record so affected communities can verify the protections are real.",
+      "concern": "Report security amounts and draws publicly.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Load pays all upgrade costs",
+      "stance": "support",
+      "description": "Supports full cost responsibility for large loads over 15 years and asks that it cover every large load, including State Exempt projects.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Security must be real and public",
+      "stance": "mixed",
+      "description": "Supports annually reset security and asks that its amounts and any draws be reported on the public record.",
+      "quote_ids": [
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5264",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-529-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5264_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": []
+  }
+}

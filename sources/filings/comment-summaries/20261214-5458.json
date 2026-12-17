@@ -1,0 +1,95 @@
+{
+  "accession": "20261214-5458",
+  "filer": "Bayonne Energy Center, LLC",
+  "org_type": "generator_ipp",
+  "target": "NYISO's large load filing",
+  "overall_summary": "Bayonne Energy Center protests NYISO's filing and asks FERC to reject the large load procedures. It says they impose terms on retail customers that the Federal Power Act reserves to the States, may reach loads outside New York, and add an unlimited exclusion from buyer-side market power mitigation for generation paired with large loads.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NYISO’s Filing presents the same problem.",
+      "concern": "Same defect as PJM's rejected interim service.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "First, the Filing imposes rates, terms and conditions on retail customers, which the FPA reserves to the States.",
+      "concern": "Imposes retail terms the Federal Power Act reserves to states.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The Commission should reject the Proposed Unlimited Exclusion in its entirety.",
+      "concern": "Reject the exclusion from buyer-side mitigation.",
+      "bins": [
+        "topic:buyer-side-mitigation-exclusion"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "BEC respectfully requests that the Commission reject the NYISO Filing’s Large Load Integration Procedures and, in all events, the Proposed Unlimited Exclusion from the BSM Rules.",
+      "concern": "Reject the procedures and in any case the exclusion.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 30
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Reject the procedures",
+      "stance": "oppose",
+      "description": "Asks FERC to reject the large load procedures and, in all events, the buyer-side exclusion.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Procedures regulate retail service",
+      "stance": "oppose",
+      "description": "Says the filing sets rates and terms for retail customers and ties retail service to wholesale prices, matters the Federal Power Act reserves to states.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:buyer-side-mitigation-exclusion",
+      "name": "Unlimited exclusion from buyer-side rules",
+      "stance": "oppose",
+      "description": "Says the exclusion for generation paired with large loads is unnecessary and would admit uneconomic entry.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5458",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5458_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "retail"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

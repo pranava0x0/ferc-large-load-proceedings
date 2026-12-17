@@ -1,0 +1,67 @@
+{
+  "accession": "20261214-5284",
+  "filer": "Turin Management LLC",
+  "org_type": "data_center",
+  "target": "NYISO's large load filing",
+  "overall_summary": "Turin asks NYISO to propose, and FERC to approve, moving the Transition Group A cutoff from November 16 to November 23, 2026. It says it learned of a new requirement to have a facilities study underway with affected transmission owners only on the filing date, and that the delay affects the former Remington site in Ilion.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "This extension of the deadline by five business days will not harm any entity or delay the implementation of NYISO’s proposed Tariff provisions.",
+      "concern": "Five more business days harms no one.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Turin first became aware of the change at a November 16 meeting with NYISO, the date NYISO filed the proposal with FERC",
+      "concern": "Learned of the new requirement on the filing date.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "By November 23, Turin had executed the necessary facilities-study agreements with the applicable transmission owners.",
+      "concern": "Study agreements were signed by November 23.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Extend the Group A cutoff",
+      "stance": "oppose",
+      "description": "Asks that the transition cutoff be moved five business days because the new affected-transmission-owner requirement came too late to meet.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5284",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5284_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

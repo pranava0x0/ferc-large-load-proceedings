@@ -1,0 +1,103 @@
+{
+  "accession": "20261214-5466",
+  "filer": "American Petroleum Institute",
+  "org_type": "oil_gas",
+  "target": "NYISO's large load filing",
+  "overall_summary": "API supports several parts of NYISO's proposal and asks for targeted changes. It wants the large load definition to reflect planning characteristics so traditional industrial and critical energy facilities are not treated like new computational loads, and previously served demand protected from retroactive treatment.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "API supports targeted clarifications and modifications to ensure the framework remains focused on the planning challenges it is intended to address, protects previously served demand, accounts for critical energy infrastructure, and facilitates fuel-neutral investment in reliable generation and the infrastructure necessary to support it.",
+      "concern": "Supports targeted clarifications and modifications.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "API supports NYISO’s proposal to exclude public safety facilities, providers of essential services, station service, and Critical Electric System Infrastructure Loads from the Large Load integration procedures",
+      "concern": "Supports the exclusion of critical loads.",
+      "bins": [
+        "topic:essential-service-exclusion"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "API respectfully requests that the Commission ensure that the definition and its application account for these differences, rather than automatically subjecting traditional industrial and critical energy facilities to requirements designed for a distinct category of emerging demand.",
+      "concern": "Large load definition should distinguish industrial facilities.",
+      "bins": [
+        "topic:non-computational-load-requirements"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "API further urges that previously served demand remain protected from retroactive Large Load treatment.",
+      "concern": "Protect previously served demand.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Support with targeted changes",
+      "stance": "mixed",
+      "description": "Supports several elements of the proposal and asks for targeted clarifications and modifications.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:essential-service-exclusion",
+      "name": "Exempt critical energy infrastructure",
+      "stance": "support",
+      "description": "Supports the exclusion of essential service and critical infrastructure loads and wants oil and gas infrastructure considered within it.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:non-computational-load-requirements",
+      "name": "Treat industrial loads differently",
+      "stance": "oppose",
+      "description": "Asks FERC to ensure the large load definition does not automatically apply computational load requirements to traditional industrial and critical energy facilities.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "No retroactive large load treatment",
+      "stance": "oppose",
+      "description": "Urges that demand already served be protected from retroactive treatment.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5466",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5466_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

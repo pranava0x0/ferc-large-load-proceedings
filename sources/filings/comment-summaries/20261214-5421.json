@@ -1,0 +1,117 @@
+{
+  "accession": "20261214-5421",
+  "filer": "Electric Power Supply Association and Independent Power Producers of New York, Inc.",
+  "org_type": "generator_ipp",
+  "target": "NYISO's large load filing",
+  "overall_summary": "EPSA and IPPNY protest NYISO's filing and ask FERC to reject it. They say it regulates retail matters outside FERC's jurisdiction as PJM's rejected interim service did, relies on a flawed $200 per MWh price trigger, and adds an unbounded exclusion from buyer-side mitigation for generation paired with a large load.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Like PJM in the IRAS case, the NYISO asks the Commission to ignore that fundamental jurisdictional boundary.",
+      "concern": "NYISO reaches into retail matters as PJM's rejected proposal did.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "The NYISO Filing creates a narrow class of retail customers (i.e., new Large Loads of ≥50 MW) that are singled out for service interruptions.",
+      "concern": "Singles out large retail loads for interruption.",
+      "bins": [
+        "th:retail",
+        "pr:flex"
+      ],
+      "page": 7
+    },
+    {
+      "id": 3,
+      "text": "its attempt to utilize LBMPs as a default proxy for transmission conditions is fundamentally flawed.",
+      "concern": "Price-based curtailment is a poor proxy for transmission limits.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "the Commission should reject the NYISO’s proposed unbounded irrevocable exclusion of Co-Located and Partnered Generation from the BSM Rules.",
+      "concern": "Reject the permanent exclusion from buyer-side mitigation.",
+      "bins": [
+        "topic:buyer-side-mitigation-exclusion"
+      ],
+      "page": 34
+    },
+    {
+      "id": 5,
+      "text": "EPSA and IPPNY respectfully request that the Commission reject the NYISO Filing and otherwise take the issues raised herein into consideration in acting on the NYISO Filing.",
+      "concern": "Reject the filing.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 36
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Reject the filing",
+      "stance": "oppose",
+      "description": "Asks FERC to reject NYISO's filing and to weigh the issues raised.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Filing intrudes on retail regulation",
+      "stance": "oppose",
+      "description": "Says the filing, like PJM's rejected interim service, singles out retail loads for curtailment and sets terms the Federal Power Act leaves to states.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Price-based curtailment is flawed",
+      "stance": "oppose",
+      "description": "Says using nodal prices of $200 per MWh as a proxy for transmission conditions does not track actual constraints.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:buyer-side-mitigation-exclusion",
+      "name": "Exclusion from buyer-side mitigation",
+      "stance": "oppose",
+      "description": "Asks FERC to reject the unbounded, irrevocable exclusion of paired generation from the buyer-side rules.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5421",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5421_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "retail"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

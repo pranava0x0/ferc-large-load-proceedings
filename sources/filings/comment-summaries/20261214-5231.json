@@ -1,0 +1,108 @@
+{
+  "accession": "20261214-5231",
+  "filer": "Loudoun Data Center Watch",
+  "org_type": "other",
+  "target": "NERC's computational load reliability standards",
+  "overall_summary": "Loudoun Data Center Watch asks FERC to direct NERC, or open a companion proceeding, to require a short public summary after a major event in which large computing loads move onto backup power. It cites a July 22 Northern Virginia event of nearly 4 gigawatts and says the standards' disturbance records do not tell residents or state air agencies what ran.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Loudoun Data Center Watch asks the Commission to ensure that when a major grid disturbance sends large computing loads onto backup power, the public can find out what happened.",
+      "concern": "Ensure the public can learn what happened when loads go to backup power.",
+      "bins": [
+        "topic:public-incident-reporting"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Those records serve an important reliability purpose.",
+      "concern": "The standard's disturbance records serve reliability.",
+      "bins": [
+        "topic:public-incident-reporting"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "We ask FERC to direct NERC to address that gap, or to open a companion proceeding if a different mechanism is appropriate.",
+      "concern": "Direct NERC to close the public reporting gap.",
+      "bins": [
+        "topic:public-incident-reporting",
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "Preserve unit-level runtime and fuel records where available.",
+      "concern": "Keep unit-level runtime and fuel records.",
+      "bins": [
+        "topic:public-incident-reporting"
+      ],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "text": "Establish a process for sharing relevant nonpublic detail with authorized state agencies, subject to appropriate safeguards.",
+      "concern": "Let state agencies see nonpublic detail.",
+      "bins": [
+        "topic:public-incident-reporting",
+        "th:retail"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:public-incident-reporting",
+      "name": "Require public backup-power summaries",
+      "stance": "mixed",
+      "description": "Asks for a prompt, correctable public summary of major load transfers to backup power, with underlying records preserved and shared with state agencies, while not drawing conclusions about emissions or health.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Use NERC or a companion proceeding",
+      "stance": "neutral",
+      "description": "Leaves the mechanism open and asks FERC to direct NERC to act or open a companion proceeding.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Share detail with state agencies",
+      "stance": "mixed",
+      "description": "Asks for a process to share nonpublic detail with authorized state agencies under safeguards.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5231",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5231_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "retail"
+    ],
+    "rg": []
+  }
+}

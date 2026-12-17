@@ -1,0 +1,107 @@
+{
+  "accession": "20261214-5371",
+  "filer": "Solar Energy Industries Association",
+  "org_type": "clean_energy",
+  "target": "NYISO's large load filing",
+  "overall_summary": "SEIA takes no position on NYISO's overall design and does not oppose the filing. It asks FERC to require targeted changes so that shovel-ready projects and distributed energy aggregations are not shut out as associated resources and so that partly non-firm loads can still join demand side programs.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "SEIA therefore requests that the Commission direct NYISO to modify the proposed tariff language consistent with the comments below.",
+      "concern": "Direct NYISO to modify the tariff language.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The Commission should direct NYISO to strike clause (a) of the Definition of Associated Resource.",
+      "concern": "Strike the exclusion of advanced projects.",
+      "bins": [
+        "topic:associated-resource-eligibility"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "The Commission should require NYISO to replace it with a test focused on whether the aggregation adds incremental capacity.",
+      "concern": "Replace the never-participated test with an incremental capacity test.",
+      "bins": [
+        "topic:associated-resource-eligibility",
+        "pr:flex"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "The Commission should direct NYISO to preserve eligibility for the firm portion of a partially firm load.",
+      "concern": "Keep demand side eligibility for the firm portion of a load.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 8
+    },
+    {
+      "id": 5,
+      "text": "For the reasons stated above, the SEIA does not oppose NYISO’s proposal but requests that the Commission require NYISO to make targeted language changes and clarifications.",
+      "concern": "Does not oppose; wants targeted changes.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Accept with targeted changes",
+      "stance": "mixed",
+      "description": "Does not oppose NYISO's proposal and asks FERC to require targeted language changes and clarifications.",
+      "quote_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "key": "topic:associated-resource-eligibility",
+      "name": "Do not exclude shovel-ready or aggregated resources",
+      "stance": "oppose",
+      "description": "Asks FERC to strike the clause excluding advanced projects and to replace the never-participated test for aggregations with a test of incremental capacity.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Let partly non-firm loads use demand programs",
+      "stance": "mixed",
+      "description": "Asks that a load keep eligibility for demand side programs for its firm portion instead of losing it when any part takes non-firm service.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5371",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5371_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}
