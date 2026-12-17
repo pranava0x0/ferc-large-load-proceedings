@@ -1563,6 +1563,72 @@ window.FERC_DATA = (function () {
       note: "Sixty-one pages with the Nicholson and Sears affidavits attached separately (not read). Read and committed as sources/text/abeyance/complaint-el27-11-exelon.txt.",
       text: "sources/text/abeyance/complaint-el27-11-exelon.txt",
     },
+    elibrary1217: {
+      label: "FERC eLibrary docket sheets, read Dec 17", short: "FERC docket sheets", org: "FERC eLibrary",
+      tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-517&sub_docket=000",
+      undated: true, captured: "2026-12-17", note: "Dec 13 to Dec 17: all 70 sheets read through mid-day Dec 17; 206 new rows, 94 doc-less. No FERC order, notice or deficiency letter in any of them, and general searches (large load, co-located, show cause, computational load) found no FERC issuance. EL26-68 had no new rows. EL27-21 lists West Virginia PSC comments supporting the complaint (20261216-5374). Dec 14 and Dec 16 filers are named from the sheets’ descriptions.",
+    },
+    fercsum1217: {
+      label: "Summaries | December 2026 Commission Meeting", short: "FERC meeting summaries", org: "FERC", tier: "ferc",
+      url: "https://www.ferc.gov/news-events/news/summaries-december-2026-commission-meeting", published: "2026-12-17", captured: "2026-12-17",
+      note: "Captured in an authenticated browser about 1 p.m. Eastern; the page is Cloudflare-gated for scripts. Order links come once issued; the E-1 order was not posted then. Span in sources/news-evidence.json.",
+    },
+    fercpr1217: {
+      label: "“FERC Chairman Names BAAJA Implementation Advisor”", short: "FERC news release", org: "FERC", tier: "ferc",
+      url: "https://www.ferc.gov/news-events/news/ferc-chairman-names-baaja-implementation-advisor", published: "2026-12-17", captured: "2026-12-17",
+      note: "Captured in an authenticated browser; the page is Cloudflare-gated for scripts. Span in sources/news-evidence.json.",
+    },
+    sunshine1210: {
+      label: "FERC Sunshine Act meeting notice for the Dec 17, 2026 open meeting", short: "FERC Sunshine notice", org: "FERC", tier: "ferc",
+      url: "https://www.ferc.gov/sites/default/files/2026-12/CA12-17-026.pdf", published: "2026-12-10", captured: "2026-12-17",
+      note: "Five pages; committed as sources/originals/ferc-20261210-sunshine-notice-dec17-meeting.pdf. Item E-1 is the PJM co-location group (EL25-49-003 et al.); no item lists EL26-67 to EL26-72 or the new ER27 dockets. The E-1 order was not posted at about 11:30 a.m. Eastern on Dec 17.",
+    },
+    pjmstates1216: {
+      label: "Complaint of the PJM States, EL27-27-000", short: "PJM States’ complaint", org: "Governors or states of the 13 PJM states, the District of Columbia and the Organization of PJM States", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5179", published: "2026-12-16", captured: "2026-12-17",
+      note: "125 pages, read against the original. Complainants: eleven governors, Indiana, Tennessee, D.C., three state agencies and OPSI. The caption leaves the docket blank; eLibrary assigned EL27-27-000. Original in sources/originals.",
+      text: "sources/text/abeyance/complaint-el27-27-pjm-states.txt",
+    },
+    va1216: {
+      label: "“Governor Spanberger, Bipartisan State Coalition File Federal Complaint to Reform PJM, Push for Greater Ratepayer Protections”", short: "Gov. Spanberger release", org: "Commonwealth of Virginia, Office of the Governor", tier: "secondary",
+      url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131193-en.html", published: "2026-12-16", captured: "2026-12-17",
+      note: "Read on the page. Lists four asks: the public interest as PJM’s main driver, a more independent board and staff, faster response, and a meaningful role for states.",
+    },
+    peskoex1216: {
+      label: "Ari Peskoe on the PJM states’ governance complaint (X post, Dec 16, 2026)", org: "Ari Peskoe on X", tier: "secondary",
+      url: "https://x.com/AriPeskoe/status/2133266124905341241", published: "2026-12-16", captured: "2026-12-17",
+      note: "Confirmed through X’s oEmbed endpoint.",
+    },
+    dennisx1216: {
+      label: "Jeff Dennis thread on the PJM states’ governance complaint (X, Dec 16, 2026)", org: "Jeff Dennis on X", tier: "secondary",
+      url: "https://x.com/EnergyLawJeff/status/2133289135657943090", published: "2026-12-16", captured: "2026-12-17",
+      note: "Posts 2 and 3 (status 2133289566773936164) confirmed through X’s oEmbed endpoint.",
+    },
+    rtoi1216gov: {
+      label: "“Governors File Complaint on PJM Governance”", short: "RTO Insider", org: "RTO Insider (Devin Leith-Yessian)", tier: "secondary",
+      url: "https://www.rtoinsider.com/153513-governors-file-complaint-on-pjm-governance/", published: "2026-12-16", captured: "2026-12-17",
+      note: "Trade coverage of the states’ complaint; reporter narration, not quoted on the site.",
+    },
+    baaja1203: {
+      label: "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347), Public Law 119-155", short: "BAAJA text", org: "Congress.gov", tier: "secondary",
+      url: "https://www.congress.gov/bill/119th-congress/house-bill/2347/text", published: "2026-12-03", captured: "2026-12-17",
+      note: "Public Law 119-155, Dec 3, 2026, per Congress.gov. Enrolled text committed as sources/originals/hr2347-baaja-enrolled.pdf (182 pp.): sec. 2107 on pp. 103 to 107, sec. 2116 on p. 124.",
+    },
+    frank1215: {
+      label: "Arushi Sharma Frank on SPP’s Dec 21 date (X post, Dec 15, 2026)", org: "Arushi Sharma Frank on X", tier: "secondary",
+      url: "https://x.com/ArushiSF/status/2132874550203338913", published: "2026-12-15", captured: "2026-12-17",
+      note: "Text confirmed through X’s oEmbed endpoint.",
+    },
+    pjmil1217: {
+      label: "“PJM’s Adam Keech Outlines Market Reform Road Map”", short: "PJM Inside Lines", org: "PJM Inside Lines", tier: "secondary",
+      url: "https://insidelines.pjm.com/pjms-adam-keech-outlines-market-reform-roadmap/", published: "2026-12-17", captured: "2026-12-17",
+      note: "Read on the page. Statement by Adam Keech, PJM Senior Vice President, Market Services. The road map itself was not read.",
+    },
+    cgep1211: {
+      label: "“Grid operators prioritize affordability in addressing large load growth”", short: "Columbia CGEP", org: "Columbia University Center on Global Energy Policy (Neil Chatterjee with Douglas Arent)", tier: "secondary",
+      url: "https://www.energypolicy.columbia.edu/grid-operators-prioritize-affordability-in-addressing-large-load-growth/", published: "2026-12-11", captured: "2026-12-17",
+      note: "Q&A in the Energy Explained series, read through a fetch tool (direct download returned HTTP 403).",
+    },
   };
 
   const meta = {
@@ -1629,10 +1695,10 @@ window.FERC_DATA = (function () {
         { who: "swett", q: "As of this morning, the commission has received 28 pending section 205 proceedings related to those show cause orders.", video: "lC9v-RxvIpY", at: "00:05:10", where: "Nov 19 open meeting" },
       ],
     },
-    newsCapture: "2026-12-13",
+    newsCapture: "2026-12-17",
     // Newest Discourse sweep (themes, media lines, reception, voices). Distinct from newsCapture, the
     // filings and proceedings cutoff, so a commentary-only sweep never overstates when dockets were checked.
-    commentaryCapture: "2026-11-12",
+    commentaryCapture: "2026-12-17",
     authority: "Federal Power Act § 206 · DOE Organization Act § 403",
     citeRange: "195 FERC ¶ 61,211 to 61,216",
     commissioners: "Laura V. Swett (Chairman) · David Rosner · Lindsay S. See · Judy W. Chang · David LaCerte",
@@ -1640,7 +1706,7 @@ window.FERC_DATA = (function () {
       "On October 23, 2025, the Department of Energy invoked its rarely used § 403 authority to direct FERC to open a rulemaking on connecting large loads (data centers, AI, advanced manufacturing) to the interstate grid (Docket RM26-4-000), and asked for final action by April 30, 2026.",
       "Rather than run a multi-year rulemaking, FERC answered on June 18, 2026 with six tailored § 206 show cause orders, one to each RTO/ISO. Each makes a threshold finding that the region’s tariff may be unjust and unreasonable for lack of clear, consistent large-load rules, then puts the market on a 30/60-day clock to defend the status quo or file a fix across the same five reform categories.",
       "The through-line is cost causation made visible: the large load that triggers a network upgrade should bear its cost and spare ordinary ratepayers, with new transparency into how those costs are identified and allocated. The same morning, FERC issued Item E-2 (EL25-49-002), the order on rehearing that finalizes the rates and terms for the three new transmission services its PJM co-location proceeding created, the same services the six orders extend to every other region.",
-      "Where it stands on December 13, 2026: all six respondents have filed tariffs they say answer their orders, each in a new section 205 docket rather than the show cause docket: ISO-NE in ER27-484-000; PJM in ER27-531-000 and ER27-522-000; the PJM Transmission Owners in ER27-520-000; MISO in ER27-526-000 and ER27-527-000; CAISO in ER27-532-000; NYISO in ER27-517-000; and SPP in ER27-559-000, ER27-577-000 and ER27-578-000. Comments have closed on ISO-NE’s filing (Dec 4) and PJM’s ride-through filing (Dec 7). Still due: Dec 14 on NYISO’s and the New York Transmission Owners’ filings; Dec 16 on MISO’s ER27-526, CAISO’s ER27-532 and the SCE, PG&E and SDG&E filings; Jan 5, 2027 on SPP’s three; and Jan 15, 2027 on PJM’s ER27-531, the PJM Transmission Owners’ ER27-520 and MISO’s GRITS (ER27-527). FERC’s next open meeting is Dec 17.",
+      "Where it stands on December 17, 2026: all six respondents have filed tariffs they say answer their orders, each in a new section 205 docket rather than the show cause docket: ISO-NE in ER27-484-000; PJM in ER27-531-000 and ER27-522-000; the PJM Transmission Owners in ER27-520-000; MISO in ER27-526-000 and ER27-527-000; CAISO in ER27-532-000; NYISO in ER27-517-000; and SPP in ER27-559-000, ER27-577-000 and ER27-578-000. Comments have closed on ISO-NE’s filing (Dec 4), PJM’s ride-through filing (Dec 7), NYISO’s and the New York Transmission Owners’ filings (Dec 14), and MISO’s ER27-526, CAISO’s ER27-532 and the California transmission owners’ filings (Dec 16). Still due: Dec 21 for answers in SPP’s show cause docket (EL26-68); Jan 5, 2027 on SPP’s three; and Jan 15, 2027 on PJM’s ER27-531, the PJM Transmission Owners’ ER27-520 and MISO’s GRITS (ER27-527). FERC issued no order in any of these dockets through mid-day Dec 17. Its Dec 17 open meeting listed the PJM co-location dockets (EL25-49) as item E-1. On Dec 16 the PJM states filed a complaint against PJM’s governance (EL27-27), and BAAJA, a law enacted Dec 3, gives FERC 90 days to revise its transmission pricing policy for data centers.",
       "The Timeline holds the dated record: the August 3 and August 9 answer periods, the August 14 abeyance orders, the August 17 partial co-location compliance, the August 21 governance comments and backstop protests, and everything since. Each entry cites the document it was read from.",
     ],
   };
@@ -1675,11 +1741,11 @@ window.FERC_DATA = (function () {
       what: "Six show cause orders on one 60-day clock. Each RTO or ISO must defend its tariff or file a fix.",
       whySeparate: "This is the main proceeding the site tracks. The other lanes run beside it, each on its own clock.",
       status: {
-        asOf: "2026-12-13",
-        line: "All six respondents have filed. ISO-NE filed Nov 13 in ER27-484. On Nov 16 PJM filed in ER27-531 and ER27-522, the PJM Transmission Owners in ER27-520, MISO and its transmission owners in ER27-526 and ER27-527, CAISO in ER27-506 (refiled as ER27-532) with fifteen California transmission owners in their own dockets, and NYISO in ER27-517 with the New York Transmission Owners and LS Power Grid New York. SPP filed last, two days before its Nov 20 deadline: transmission service and operating rules for High Impact Large Loads (ER27-559, Nov 18), a Load Safe Harbor Limit of $500,000 per MW with a $25 million cap on upgrade costs spread to all customers (ER27-577), and Price Adaptive Load Service, a non-firm service for loads that bid as dispatchable demand (ER27-578), both Nov 19. SPP asks FERC to read the three together with a response in EL26-68 itself, which its letters say covers transmission and ancillary service rates for co-located load. A Nov 24 motion says SPP served that response on the parties on Nov 20; it was not on the public EL26-68 sheet on Dec 11. Every filing went to a new ER docket, and nothing new is on the six show cause sheets. PJM says it “has responded fully to the Large Load Show Cause Order” and asks FERC to close the section 206 side; the others ask much the same. FERC’s Nov 16 and Nov 18 notices set comment dates from Dec 7 to Jan 15, 2027; two Nov 18 errata notices moved NYISO’s ER27-517 to Dec 14 and the PJM Transmission Owners’ ER27-520 to Jan 15. FERC granted the first request for more time on Nov 25: comments on the SCE, PG&E and SDG&E filings now run to Dec 16, the date CAISO’s ER27-532 already carried. On Dec 1 FERC ruled on the later motions: it denied a move to Jan 14 on ISO-NE’s ER27-484, so comments stay due Dec 4; it granted MISO’s request for Jan 15, 2027 on GRITS (ER27-527); and it set Jan 5, 2027 on all three SPP filings, between the Dec 21 and Jan 15 dates asked for. NYISO asked on Dec 2 to move the New York Transmission Owners’ ER27-529 to Dec 18. The earlier request on MISO’s ER27-526 is still pending. In EL26-71 itself, SCE and DCR Transmission filed letters on Nov 16 pointing to their own dockets, Startrans said its tariff needs no change, and on Dec 1 FERC dropped Valley Electric from the case at its request. NERC petitioned Nov 16 for large-load reliability standards (RD27-3). Comments closed Dec 4 on ISO-NE’s filing, where New England’s consumer advocates protested the cost recovery agreement, and Dec 7 on PJM’s ride-through filing, where Microsoft and the Data Center Coalition asked FERC to reject it. FERC moved the New York Transmission Owners’ ER27-529 to Dec 14 on Dec 7.",
+        asOf: "2026-12-17",
+        line: "All six respondents have filed, each in a new section 205 docket: ISO-NE on Nov 13 (ER27-484); on Nov 16 PJM (ER27-531, ER27-522), the PJM Transmission Owners (ER27-520), MISO and its transmission owners (ER27-526, ER27-527), CAISO (ER27-532, refiled from ER27-506) with fifteen California transmission owners, and NYISO (ER27-517) with the New York Transmission Owners and LS Power Grid New York; SPP on Nov 18 and 19 (ER27-559, ER27-577, ER27-578). SPP also asks FERC to read its three with a response in EL26-68 on rates for co-located load; a Nov 24 motion says SPP served that response on the parties on Nov 20, and it was still not on the public EL26-68 sheet on Dec 17. PJM says it “has responded fully to the Large Load Show Cause Order” and asks FERC to close the section 206 side; the others ask much the same. On Dec 1 FERC dropped Valley Electric from EL26-71. Comments closed Dec 4 on ISO-NE’s filing; Dec 7 on PJM’s ride-through filing, where Microsoft and the Data Center Coalition asked FERC to reject it; Dec 14 on NYISO’s and the New York Transmission Owners’ filings; and Dec 16 on MISO’s ER27-526, CAISO’s ER27-532 and the California transmission owners’ filings. The sheets list protests on those dates from data center, generator, state and consumer groups, named in the timeline from the sheets’ descriptions. FERC never ruled on the request to move ER27-526. The Dec 16 answer date set by the abeyance orders passed with no response to answer outside SPP’s docket; the show cause sheets carry only cross-listed filings, such as Sierra Club members’ comments and the Northern California Power Agency’s limited protest in EL26-71. No FERC order or notice issued in any tracked docket from Dec 13 through mid-day Dec 17. Still due: answers in EL26-68 on Dec 21, comments on SPP’s three filings on Jan 5, 2027, and on PJM’s ER27-531, the PJM Transmission Owners’ ER27-520 and MISO’s GRITS (ER27-527) on Jan 15, 2027. NERC petitioned Nov 16 for large-load reliability standards (RD27-3), with comments due Dec 17.",
       },
-      next: { date: "2026-12-14", label: "Comments due on NYISO’s filing (ER27-517) and the New York Transmission Owners’ ER27-529", dateNote: "from a Nov 18 errata notice and FERC’s Dec 7 extension notice; comments on ISO-NE’s filing closed Dec 4 and on PJM’s ride-through filing Dec 7, and the rest run to Jan 15, 2027" },
-      src: ["fercPR", "fercFS", "elibrary0803", "elibrary0809", "elibrary0823", "abeyance0814", "rehearing0921", "rehearing0921x4", "elibrary1008", "pjmto1009", "isone1009", "caisodfp0924", "udive1005", "misolars1002", "llorder1009", "elibrary1020", "appa1028", "pjmmc1028", "pjmmc1105", "pjmrbp1029", "udive1026", "elibrary1030", "elibrary1102", "elibrary1110", "cebadcc1002", "itipjm1105", "pjmceo1105", "isone1113", "cnf1113", "vea1113", "pjmmatrix1029", "misolars1109", "elibrary1115", "esearch1117", "spp1118", "spp1119lshl", "spp1119pals", "cnf1118", "cnf1119", "errata1118", "elibrary1121", "ext1125", "ceaext1124", "pioext1124", "misoext1124", "dccext1125", "caisoltrs1116", "elibrary1128", "ext529", "neca1204", "msft1207", "dcc1207"],
+      next: { date: "2026-12-21", label: "Answers due in SPP’s show cause docket (EL26-68)", dateNote: "the date the Aug 14 abeyance order set for SPP; comments on SPP’s three section 205 filings follow on Jan 5, 2027, and on PJM’s ER27-531 and the PJM Transmission Owners’ ER27-520 on Jan 15, 2027" },
+      src: ["fercPR", "fercFS", "elibrary0803", "elibrary0809", "elibrary0823", "abeyance0814", "rehearing0921", "rehearing0921x4", "elibrary1008", "pjmto1009", "isone1009", "caisodfp0924", "udive1005", "misolars1002", "llorder1009", "elibrary1020", "appa1028", "pjmmc1028", "pjmmc1105", "pjmrbp1029", "udive1026", "elibrary1030", "elibrary1102", "elibrary1110", "cebadcc1002", "itipjm1105", "pjmceo1105", "isone1113", "cnf1113", "vea1113", "pjmmatrix1029", "misolars1109", "elibrary1115", "esearch1117", "spp1118", "spp1119lshl", "spp1119pals", "cnf1118", "cnf1119", "errata1118", "elibrary1121", "ext1125", "ceaext1124", "pioext1124", "misoext1124", "dccext1125", "caisoltrs1116", "elibrary1128", "ext529", "neca1204", "msft1207", "dcc1207", "elibrary1217", "frank1215", "sunshine1210"],
     },
     e2: {
       label: "PJM co-location: EL25-49",
@@ -1688,25 +1754,25 @@ window.FERC_DATA = (function () {
       what: "The PJM co-location proceeding that created the three new transmission services the six orders extend to every other region.",
       whySeparate: "A different docket with its own compliance clock, which has tracked the §206 clock closely: both were reset to Nov 16, 2026 on the same day, by separate FERC actions.",
       status: {
-        asOf: "2026-12-13",
-        line: "PJM and the PJM Transmission Owners made their co-location compliance filings on Nov 16, inside their §205 filings. PJM’s ER27-531-000 refiles the compliance changes, including a 50 MW cap on netting retail behind-the-meter generation, and PJM moved the same day to withdraw its Aug 17 partial compliance filing. The transmission owners say ER27-520-000 also complies with the co-location order; its rates for the three new services largely repeat the ones FERC approved. Comments on both are due Jan 15, 2027: FERC’s Nov 18 notice set that date for ER27-531, and a Nov 18 errata notice moved ER27-520 from Dec 7 to match. The fight has also moved to court: Vistra Corp. (Oct 22, Case No. 26-3635) and Exelon Corp. and others (Oct 27) petitioned the U.S. Court of Appeals for the Third Circuit for review of four orders in this proceeding, issued Dec 18, 2025, Feb 20, 2026, June 18, 2026 and Aug 20, 2026. That is known from the docket-sheet descriptions; the petitions were not read. Constellation answered on Nov 24 that FERC should deny the withdrawal and keep the Aug 17 terms on file until it rules on ER27-531, for which PJM asks a March 16, 2027 effective date. No Commission order since the Aug 14 extension. PJM’s market monitor asked FERC on Dec 8 to reject the transmission owners’ cost terms in ER27-520.",
+        asOf: "2026-12-17",
+        line: "PJM and the PJM Transmission Owners made their co-location compliance filings on Nov 16, inside their §205 filings. PJM’s ER27-531-000 refiles the compliance changes, including a 50 MW cap on netting retail behind-the-meter generation, and PJM moved the same day to withdraw its Aug 17 partial compliance filing. The transmission owners say ER27-520-000 also complies with the co-location order; its rates for the three new services largely repeat the ones FERC approved. Comments on both are due Jan 15, 2027: FERC’s Nov 18 notice set that date for ER27-531, and a Nov 18 errata notice moved ER27-520 from Dec 7 to match. The fight has also moved to court: Vistra Corp. (Oct 22, Case No. 26-3635) and Exelon Corp. and others (Oct 27) petitioned the U.S. Court of Appeals for the Third Circuit for review of four orders in this proceeding, issued Dec 18, 2025, Feb 20, 2026, June 18, 2026 and Aug 20, 2026. That is known from the docket-sheet descriptions; the petitions were not read. Constellation answered on Nov 24 that FERC should deny the withdrawal and keep the Aug 17 terms on file until it rules on ER27-531, for which PJM asks a March 16, 2027 effective date. PJM’s market monitor asked FERC on Dec 8 to reject the transmission owners’ cost terms in ER27-520. On Dec 17 FERC voted item E-1 in EL25-49-003. Its meeting summary says the order rules on rehearing and clarification of the April 2026 and June 2026 orders and accepts PJM’s third compliance filing. The order text was not posted by about 1 p.m. Eastern, so nothing more is shown here.",
       },
-      next: { date: "2027-01-15", label: "Comments due on PJM’s ER27-531 and the PJM Transmission Owners’ ER27-520", dateNote: "5 p.m. Eastern, from FERC’s Nov 18 combined notice and errata notice" },
-      src: ["e2", "elibrary0803", "elibrary0809", "elibrary0823", "elibrary1008", "pjmto1009", "pjmans1014", "elibrary1020", "elibrary1030", "elibrary1102", "elibrary1115", "pjm1116", "pjmtos1116", "cnf1118", "errata1118", "cegans1124", "imm1208"],
+      next: { date: "2027-01-15", label: "Comments due on PJM’s ER27-531 and the PJM Transmission Owners’ ER27-520", dateNote: "5 p.m. Eastern, from FERC’s Nov 18 combined notice and errata notice. First, read the Dec 17 E-1 order in EL25-49-003 once FERC posts it" },
+      src: ["e2", "elibrary0803", "elibrary0809", "elibrary0823", "elibrary1008", "pjmto1009", "pjmans1014", "elibrary1020", "elibrary1030", "elibrary1102", "elibrary1115", "pjm1116", "pjmtos1116", "cnf1118", "errata1118", "cegans1124", "imm1208", "sunshine1210", "fercsum1217", "elibrary1217"],
     },
     gov: {
       label: "PJM governance: AD26-7",
       short: "AD26-7",
-      venue: "FERC Docket AD26-7-000 (Commission-led technical conference)",
+      venue: "FERC Dockets AD26-7-000 (Commission-led technical conference) and EL27-27-000 (the PJM States’ complaint)",
       what: "A July 23 conference on who runs PJM: board independence, the stakeholder process, and the states’ role.",
       whySeparate: "Runs outside the §206 clock. Its September deadlines decide who controls PJM’s follow-through filings.",
       aka: "Also referred to in shorthand as the Swett technical conference, after the chairman who convened it.",
       status: {
-        asOf: "2026-12-03",
-        line: "The Members voted for the governance package on Nov 18. That is known from Pennsylvania Gov. Josh Shapiro, who said the same day that “PJM Members voted in favor of self-serving rules that ensure the grid will continue to be held captive by greedy corporate interests, with a painfully slow decision-making process and no meaningful voice for democratically elected leaders.” No tally from PJM on the governance item was found by Dec 11. Its agenda, posted Nov 11, says “The committee will be asked to approve/endorse the proposed OA, Tariff and RAA revisions as a package at this meeting.” The revisions put the term sheet the Members endorsed on Sept 30 into governing-document language: §205 rights over the energy-market schedules with a jump-ball rule for competing Member filings, 30 days’ notice of market-design filings, a permanent planning committee and an independence clause. PJM posted the redlines on Oct 13 and walked stakeholders through them on Oct 16. The states opposed the sheet. They wrote the Board on Sept 29 that if it passed they would “forcefully oppose it before the Commission and beyond.” Nothing says yet whether the Board will file the Members’ package, its own, or neither. Commissioner LaCerte told Utility Dive, in an interview published Nov 11, that PJM has “a stakeholder process there that has been proven to be detrimental to improvements in PJM” and that states should have “an appropriate-sized role in governance.” FERC has not acted on the Sept 30 vote. The AD26-7 sheet was read in full on Dec 3 (151 rows) and again on Dec 11, with no new rows. Nothing from the Board has been filed there; the only row since Nov 1 is a Nov 10 letter from Rep. Victoria Spartz that the sheet describes as about large loads under EL26-67.",
+        asOf: "2026-12-17",
+        line: "On Dec 16 the governors or states of all 13 PJM states, the District of Columbia and the Organization of PJM States filed a section 206 complaint against PJM’s governance in a new docket, EL27-27-000. It asks FERC to find PJM’s Operating Agreement unjust and unreasonable and inconsistent with Order No. 2000’s independence principle, and to set a replacement. Its preferred remedy makes the stakeholder process advisory, with PJM alone holding section 205 filing rights over the Operating Agreement. The complaint says the Members’ package is expected to be filed “in the coming weeks”, and asks FERC to consolidate the two if it has not acted on the complaint first. It cites section 2116 of BAAJA, enacted Dec 3, which gives FERC jurisdiction over the corporate governance of a Transmission Organization under sections 205 and 206. The Members voted for that package on Nov 18, as Pennsylvania Gov. Josh Shapiro, who condemned it, said the same day; PJM posted no tally that this site found. The states wrote the Board on Sept 29 that if the sheet passed they would “forcefully oppose it before the Commission and beyond.” Commissioner LaCerte told Utility Dive in an interview published Nov 11 that PJM has “a stakeholder process there that has been proven to be detrimental to improvements in PJM.” FERC has not acted on the Sept 30 vote. The AD26-7 sheet had no new rows from Dec 13 to Dec 17.",
       },
-      next: { date: null, label: "No dated step. Watch for the Nov 18 tally and for what the Board files at FERC" },
-      src: ["frAD267", "udgov", "elibrary0803", "elibrary0809", "frgov0804", "elibrary0823", "pjmvote0930", "opsi0929", "elibrary1008", "pjmmc1016", "fr1014", "elibrary1020", "pjmmc1028", "elibrary1030", "elibrary1102", "pjmmc1118", "udive1111", "elibrary1115", "shapiro1118", "elibrary1130"],
+      next: { date: null, label: "No dated step yet. Watch EL27-27 for FERC’s notice setting answers to the states’ complaint, and for PJM’s governance filing" },
+      src: ["frAD267", "udgov", "elibrary0803", "elibrary0809", "frgov0804", "elibrary0823", "pjmvote0930", "opsi0929", "elibrary1008", "pjmmc1016", "fr1014", "elibrary1020", "pjmmc1028", "elibrary1030", "elibrary1102", "pjmmc1118", "udive1111", "elibrary1115", "shapiro1118", "elibrary1130", "pjmstates1216", "va1216", "dennisx1216", "peskoex1216", "rtoi1216gov", "baaja1203", "elibrary1217"],
     },
     rm264: {
       label: "The RM26-4 record",
@@ -1725,9 +1791,9 @@ window.FERC_DATA = (function () {
       noDocket: true,
       what: "Auction results and market events that set the stakes for the filings, from outside any of the dockets.",
       whySeparate: "Mostly auction results and market events, kept in their own lane so the rail never reads an auction result as a docket event. PJM's backstop procurement (ER26-3380 and EL26-108) sits here too: it is a PJM market mechanism, not part of the large-load show cause clock, and its events name their docket.",
-      status: { asOf: "2026-12-13", line: "Eight consumer advocate offices from seven PJM states asked the PJM Board on Nov 18 to postpone the Dec 9 to Dec 15 capacity auction for 2029/30 until data center load is taken out of the forecast. PJM told Utility Dive that postponing “could destabilize the market”, and on Nov 25 the Board wrote that it “believes that proceeding with the 2029/2030 BRA is the most appropriate course of action”; it is considering delaying the May auction for 2030/31 instead. Five consumer advocates then asked FERC on Nov 27 (EL27-21) to postpone it; FERC set answers for Dec 17 and had not ruled by Dec 13. PJM moved on Nov 12 to withdraw its miscoded Oct 29 backstop filing in ER27-330. The same tariff records are pending in ER27-454-000, where comments closed Nov 30. The Ohio Consumers’ Counsel asked FERC to reject the filing or set it for hearing; Vistra, American Municipal Power, Calibrant, Dominion and Constellation protested parts of it, Constellation calling the roughly $4.7 billion of load-serving entity collateral too large; Old Dominion, the PJM Industrial Customer Coalition and AGent asked for changes. On Nov 30 FERC also deemed the rehearing requests of the Sep 29 backstop order denied by operation of law, with an order on them to follow. Two requests on the Oct 9 registry order are pending in ER26-3515-001: Ohio’s Consumers’ Counsel wants access to confidential registry data, and the PJM Industrial Customer Coalition and Steel Producers want limits on who sees it. In Exelon’s capacity-auction complaint (EL27-11), FERC gave PJM until Dec 21 to answer. In MISO’s joint-study docket (ER27-25), after more filings asking FERC to reject the plan and a second MISO answer, FERC staff found the filing deficient on Nov 30. MISO has 60 days to answer, and its answer sets a new filing date. The backstop paper-hearing briefs are due Jan 11 and Jan 26, 2027. The backstop orders are now in court: East Kentucky Power Cooperative petitioned the Sixth Circuit on Dec 9 and the Maryland, New Jersey and D.C. consumer advocates the D.C. Circuit on Dec 10. On Dec 10 FERC also let rehearing of the Oct 9 registry order be deemed denied, with an order to follow." },
-      next: { date: "2026-12-17", label: "Answers due on the consumer advocates’ auction complaint (EL27-21)", dateNote: "FERC’s Dec 3 notice; PJM’s answer on Exelon’s complaint (EL27-11) is due Dec 21" },
-      src: ["pjmbra", "udbackstop", "elibrary0809", "elibrary0823", "backstop0929", "doe1007", "elibrary1008", "llorder1009", "udive1012", "appa1013", "pjmmc1022", "udive1008", "frEL26108", "pjmil0930", "pjmabey1012", "fercnotice1016", "elibrary1020", "fercnotice1023", "pjmrbp1029", "pjmil1029", "jcareh1029", "toreh1029", "udive1026", "misolars1002", "elibrary1030", "cnf1102", "pjmreg1028", "ad268notice1015", "pjmpilong1021", "elibrary1102", "pjmll1109", "ohll1109", "cnf1110", "pjmrbp1109", "pjmwd1112", "pjmicc1109", "fercnotice1113", "exelonans1109", "misoca1112", "mdopc1118", "udive1119", "acpans1124", "ejreply1125", "misoans1125", "jcacourt1210", "rehden1210", "jcacomplaint1127", "jcanotice1203", "elibrary1213"],
+      status: { asOf: "2026-12-17", line: "BAAJA became law on Dec 3 as Public Law 119-155. Its section 2107 gives FERC 90 days, to about March 3, 2027, to revise its 1994 transmission pricing policy so data centers pay embedded plus incremental transmission cost, and to propose a rule. Eight consumer advocate offices from seven PJM states asked the PJM Board on Nov 18 to postpone the Dec 9 to Dec 15 capacity auction for 2029/30 until data center load is taken out of the forecast. PJM told Utility Dive that postponing “could destabilize the market”, and on Nov 25 the Board wrote that it “believes that proceeding with the 2029/2030 BRA is the most appropriate course of action”; it is considering delaying the May auction for 2030/31 instead. Five consumer advocates then asked FERC on Nov 27 (EL27-21) to postpone it; FERC set answers for Dec 17. The West Virginia Public Service Commission filed comments supporting the complaint on Dec 16, and FERC had not ruled on postponement by mid-day Dec 17. The auction window closed Dec 15; PJM had not posted results by Dec 17. That day PJM published a road map to redesign its capacity market. PJM moved on Nov 12 to withdraw its miscoded Oct 29 backstop filing in ER27-330. The same tariff records are pending in ER27-454-000, where comments closed Nov 30. The Ohio Consumers’ Counsel asked FERC to reject the filing or set it for hearing; Vistra, American Municipal Power, Calibrant, Dominion and Constellation protested parts of it, Constellation calling the roughly $4.7 billion of load-serving entity collateral too large; Old Dominion, the PJM Industrial Customer Coalition and AGent asked for changes. On Nov 30 FERC also deemed the rehearing requests of the Sep 29 backstop order denied by operation of law, with an order on them to follow. Two requests on the Oct 9 registry order are pending in ER26-3515-001: Ohio’s Consumers’ Counsel wants access to confidential registry data, and the PJM Industrial Customer Coalition and Steel Producers want limits on who sees it. In Exelon’s capacity-auction complaint (EL27-11), FERC gave PJM until Dec 21 to answer. In MISO’s joint-study docket (ER27-25), after more filings asking FERC to reject the plan and a second MISO answer, FERC staff found the filing deficient on Nov 30. MISO has 60 days to answer, and its answer sets a new filing date. The backstop paper-hearing briefs are due Jan 11 and Jan 26, 2027. The backstop orders are now in court: East Kentucky Power Cooperative petitioned the Sixth Circuit on Dec 9 and the Maryland, New Jersey and D.C. consumer advocates the D.C. Circuit on Dec 10. On Dec 10 FERC also let rehearing of the Oct 9 registry order be deemed denied, with an order to follow." },
+      next: { date: "2026-12-21", label: "PJM’s answer due on Exelon’s capacity-auction complaint (EL27-11)", dateNote: "FERC’s Nov 13 notice; answers on the consumer advocates’ auction complaint (EL27-21) were due Dec 17, and FERC’s 90 days under BAAJA section 2107 run to about March 3, 2027" },
+      src: ["pjmbra", "udbackstop", "elibrary0809", "elibrary0823", "backstop0929", "doe1007", "elibrary1008", "llorder1009", "udive1012", "appa1013", "pjmmc1022", "udive1008", "frEL26108", "pjmil0930", "pjmabey1012", "fercnotice1016", "elibrary1020", "fercnotice1023", "pjmrbp1029", "pjmil1029", "jcareh1029", "toreh1029", "udive1026", "misolars1002", "elibrary1030", "cnf1102", "pjmreg1028", "ad268notice1015", "pjmpilong1021", "elibrary1102", "pjmll1109", "ohll1109", "cnf1110", "pjmrbp1109", "pjmwd1112", "pjmicc1109", "fercnotice1113", "exelonans1109", "misoca1112", "mdopc1118", "udive1119", "acpans1124", "ejreply1125", "misoans1125", "jcacourt1210", "rehden1210", "jcacomplaint1127", "jcanotice1203", "elibrary1213", "baaja1203", "fercpr1217", "pjmil1217", "elibrary1217"],
     },
   };
 
@@ -2418,6 +2484,13 @@ window.FERC_DATA = (function () {
       src: ["vearesc1201", "vea1113"],
     },
     {
+      date: "Dec 3, 2026", iso: "2026-12-03", kind: "milestone", track: "context",
+      title: "BAAJA becomes law, with a 90-day order to FERC on data center transmission pricing",
+      body: "The Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347) becomes Public Law 119-155. Two sections reach the proceedings tracked here. Section 2107 gives FERC 90 days to revise its 1994 transmission pricing policy statement so that utilities charge eligible computational load customers “the embedded cost and a reasonable assessment, as determined by the Commission, of the incremental cost of transmission service”, and to issue a proposed rule; the final rule is due within a year of the proposal. It also adds Federal Power Act section 229, which bars charging other customers a data center’s retail incremental cost. Section 2116 amends Federal Power Act sections 205 and 206 to say that “the Commission has jurisdiction over the corporate governance of a Transmission Organization.” The 90 days run to about March 3, 2027. On Dec 17 Chairman Laura V. Swett named Michael Haddad Special Advisor to lead FERC’s BAAJA implementation: “His leadership will help FERC fulfill BAAJA’s promise and make the most of this historic opportunity for America to build better and faster.”",
+      doc: "baaja/hr2347-baaja-enrolled",
+      src: ["baaja1203", "fercpr1217"],
+    },
+    {
       date: "Dec 4, 2026", iso: "2026-12-04", kind: "milestone", track: "sc6",
       title: "Comments close on ISO-NE’s large-load filing; consumer advocates protest the cost agreement",
       body: "FERC’s Nov 13 combined notice sets 5 p.m. Eastern on Dec 4 for comments on ER27-484-000. ISO-NE asked in its filing for a 24-day period ending Dec 7; the notice set 21 days, so Dec 4 stood. Three public interest groups asked on Nov 24 for what their motion calls a 40-day extension, to Jan 14, 2027. FERC denied that on Dec 1, so the deadline stood. Massachusetts’ attorney general and the other New England consumer advocates protested the Large Load Cost Recovery Agreement, saying it “fails to protect ratepayers from unjust and unreasonable shifting of Large Load triggered network upgrade interconnection costs to regional ratepayers.” The Conservation Law Foundation, Vistra, the Data Center Coalition and the generators’ associations also protested; the New England states’ committee filed in support.",
@@ -2455,16 +2528,23 @@ window.FERC_DATA = (function () {
       src: ["rehden1210"],
     },
     {
-      date: "Dec 14, 2026", iso: "2026-12-14", kind: "deadline", track: "sc6",
-      title: "Comments due on NYISO’s large-load filing",
-      body: "A Nov 18 errata notice corrects the Nov 16 combined notice and moves the comment date on ER27-517 from Dec 7 to 5 p.m. Eastern on Dec 14.",
-      src: ["errata1118"],
+      date: "Dec 14, 2026", iso: "2026-12-14", kind: "milestone", track: "sc6",
+      title: "Comments close on NYISO’s and the New York Transmission Owners’ large-load filings",
+      body: "Comments on NYISO’s ER27-517 and the New York Transmission Owners’ ER27-529 were due Dec 14, after a Nov 18 errata notice and a Dec 7 extension. The sheets list protests of ER27-517 that day from the Data Center Coalition, Vistra, EPSA with other generator groups and Bayonne Energy Center, and a limited protest from the New York Public Service Commission. These filings are named from the sheets and were not read for this entry.",
+      src: ["errata1118", "ext529", "elibrary1217"],
     },
     {
-      date: "Dec 16, 2026", iso: "2026-12-16", kind: "deadline", track: "sc6",
-      title: "Answers due 30 days after the rescheduled responses",
-      body: "The response is not the end of the process. After each respondent files its show-cause answer or proposed tariff changes, other parties get 30 days to answer. The Aug 14 abeyance orders turned that relative window into a fixed date: answers are due Dec 16, 2026, or Dec 21 in SPP's docket. This is where large-load customers, generators, states, consumer advocates and existing customers can contest whether a filing actually solves cost allocation, transparency, flexible service and co-location. It is also the window that does not open at all for any respondent that files under §205 instead, since that suspends its duty to respond and leaves the proceeding paused.",
-      src: ["e7", "natlaw", "abeyance0814"],
+      date: "Dec 16, 2026", iso: "2026-12-16", kind: "milestone", track: "sc6",
+      title: "Comments close on MISO’s, CAISO’s and the California owners’ filings as the show cause answer date passes",
+      body: "The Aug 14 abeyance orders set Dec 16 for answers to the show cause responses, or Dec 21 in SPP’s docket. Five respondents made section 205 filings in new dockets instead, which suspends the duty to respond, so there was no response to answer outside SPP’s docket. The show cause sheets carry only cross-listed filings, such as Sierra Club members’ comments (20261216-5107) and NCPA’s limited protest (20261216-5159) in EL26-71. Comments on MISO’s ER27-526, CAISO’s ER27-532 and the California transmission owners’ filings were due the same day. ER27-526 drew protests from the Michigan Attorney General, Minnesota’s Department of Commerce, Xcel Energy and Vistra and a limited protest from the Organization of MISO States; FERC never ruled on moving it to Jan 15. The California filings drew comments and protests from NCPA, Constellation, Voltus, Antora Energy, California’s Department of Water Resources, Google, PG&E and SCE. These filings are named from the sheets and were not read for this entry.",
+      src: ["e7", "abeyance0814", "elibrary1217"],
+    },
+    {
+      date: "Dec 16, 2026", iso: "2026-12-16b", kind: "milestone", track: "gov",
+      title: "The PJM states file a complaint asking FERC to rework PJM’s governance (EL27-27)",
+      body: "The governors or states of all 13 PJM states, the District of Columbia and the Organization of PJM States file the Complaint of the PJM States against PJM in a new docket, EL27-27-000. It asks FERC to find under section 206 that PJM’s Operating Agreement is unjust and unreasonable and no longer meets Order No. 2000’s independence principle, and to set a replacement. The complaint says “PJM’s governing structure prevents it from making the reforms necessary to resolve the region’s affordability and reliability challenges.” Its preferred remedy: “The PJM States strongly recommend that the Commission make the PJM stakeholder process advisory”, leaving PJM alone to file under section 205 on the Operating Agreement. It is filed ahead of the Members’ package, “which we expect to be filed in the coming weeks”, and asks FERC to consolidate the two if it has not acted on the complaint first. It cites section 2116 of BAAJA for FERC’s authority over governance. Virginia Gov. Abigail Spanberger: “The organization that controls our grid should be focused on the public interest, not profits for private corporations.” Jeff Dennis read the timing this way: “The states explain that filing this complaint now gives FERC legal options to not just reject what it gets from PJM (expected in the ‘coming weeks’), but to also order reforms it believes are necessary.”",
+      doc: "pjm-governance/complaint-el27-27-pjm-states",
+      src: ["pjmstates1216", "va1216", "dennisx1216", "rtoi1216gov", "baaja1203"],
     },
     {
       date: "Dec 17, 2026", iso: "2026-12-17", kind: "deadline", track: "context",
@@ -2474,16 +2554,23 @@ window.FERC_DATA = (function () {
       src: ["cnf1117rd", "nercstd1117"],
     },
     {
-      date: "Dec 17, 2026", iso: "2026-12-17b", kind: "deadline", track: "sc6",
-      title: "FERC’s December open meeting",
-      body: "FERC’s YouTube channel has the December 2026 open meeting scheduled for Dec 17. No agenda was posted as of Dec 11. At the Nov 19 meeting Commissioner LaCerte said orders on the show cause filings would come “here very shortly”; once the answers are in, FERC can accept a filing, direct changes, set a hearing or impose its own §206 remedy.",
-      src: ["fercmtg1217", "fercmtg1119", "e7"],
+      date: "Dec 17, 2026", iso: "2026-12-17b", kind: "milestone", track: "e2",
+      title: "FERC votes item E-1 and accepts PJM’s third co-location compliance filing",
+      body: "At its Dec 17 open meeting FERC votes item E-1 in EL25-49-003, listed in the Dec 10 Sunshine Act notice with EL25-49-000, AD24-11-002, EL25-20-002, ER26-1479-001 and ER26-1088-001 and -002. FERC’s meeting summary describes an order on rehearing, clarification and compliance filing that addresses “requests for rehearing and/or clarification of the Commission’s April 2026 order on PJM’s first compliance filing and of the Commission’s June 2026 order on rehearing, clarification, compliance filing, and paper hearing.” It adds: “The order also accepts PJM’s third compliance filing.” The order text was not posted when this sweep checked at about 1 p.m. Eastern, so nothing beyond the summary is shown here. None of the six show cause dockets and none of the new section 205 dockets was on the agenda; on those filings FERC can still accept a filing, direct changes, set a hearing or impose its own §206 remedy.",
+      doc: "pjm-colocation/ferc-20261210-sunshine-notice-dec17-meeting",
+      src: ["fercsum1217", "sunshine1210", "fercmtg1217"],
     },
     {
       date: "Dec 17, 2026", iso: "2026-12-17c", kind: "deadline", track: "context",
       title: "Answers due on the consumer advocates’ auction complaint",
-      body: "Five consumer advocates ask FERC to postpone PJM’s 2029/30 capacity auction. FERC’s Dec 3 notice sets 5 p.m. Eastern for answers.",
-      src: ["jcanotice1203", "jcacomplaint1127"],
+      body: "Five consumer advocates ask FERC to postpone PJM’s 2029/30 capacity auction. FERC’s Dec 3 notice sets 5 p.m. Eastern for answers. The West Virginia Public Service Commission filed comments supporting the complaint on Dec 16. FERC had not ruled on postponement by mid-day Dec 17, two days after the auction window closed.",
+      src: ["jcanotice1203", "jcacomplaint1127", "elibrary1217"],
+    },
+    {
+      date: "Dec 17, 2026", iso: "2026-12-17d", kind: "milestone", track: "context",
+      title: "PJM presents a road map to redesign its capacity market",
+      body: "Two days after the 2029/30 auction window closed, and before PJM posted its results, Adam Keech, PJM’s senior vice president for market services, writes on PJM Inside Lines: “Today, PJM has presented a comprehensive road map to redesign its capacity market.” The changes it lists for 2027 include procuring capacity closer to need, seasonal auctions and longer-term commitments.",
+      src: ["pjmil1217"],
     },
     {
       date: "Dec 21, 2026", iso: "2026-12-21", kind: "deadline", track: "context",
@@ -2491,6 +2578,12 @@ window.FERC_DATA = (function () {
       body: "The date FERC’s Nov 13 notice set in EL27-11 for PJM’s answer, comments and interventions. Exelon asks FERC to run PJM’s capacity auction closer to each delivery year and wants an order by Jan 31, 2027.",
       doc: "exelon-prompt-auction/notice-el27-11-comment-period",
       src: ["fercnotice1113", "exelon1103"],
+    },
+    {
+      date: "Dec 21, 2026", iso: "2026-12-21b", kind: "deadline", track: "sc6",
+      title: "Answers due in SPP’s show cause docket (EL26-68)",
+      body: "The Aug 14 abeyance order set answers in EL26-68 for Dec 21, five days after the other five dockets. A Nov 24 motion says SPP served its Nov 20 response, which its letters say covers rates for co-located load, on the parties that day. It was not on the public EL26-68 sheet through Dec 17, and the sheet had no new rows from Dec 13 to Dec 17. Arushi Sharma Frank posted on Dec 15: “The comment/response deadline for @SPPorg FERC large-load show cause proceeding (Docket No. EL26-68-000) is December 21, 2026.” Comments on SPP’s three section 205 filings are due Jan 5, 2027.",
+      src: ["abeyance0814", "ceaext1124", "frank1215", "elibrary1217"],
     },
     {
       date: "Jan 5, 2027", iso: "2027-01-05", kind: "deadline", track: "sc6",
@@ -2507,8 +2600,15 @@ window.FERC_DATA = (function () {
     {
       date: "Jan 15, 2027", iso: "2027-01-15", kind: "deadline", track: "e2",
       title: "Comments due on PJM’s Fast Energization filing and the PJM Transmission Owners’ cost terms",
-      body: "FERC’s Nov 18 combined notice sets 5 p.m. Eastern on Jan 15, 2027 for comments on ER27-531, the 60 days PJM asked for. A Nov 18 errata notice moved the PJM Transmission Owners’ ER27-520 from Dec 7 to the same day. MISO’s ER27-526 comments are due Dec 16; community and clean energy groups asked FERC on Nov 18 to move them to Jan 15 too. Motions filed Nov 24 ask for the same date on MISO’s ER27-527 and SPP’s three filings.",
-      src: ["cnf1118", "errata1118", "misoext1124", "ceaext1124"],
+      body: "FERC’s Nov 18 combined notice sets 5 p.m. Eastern on Jan 15, 2027 for comments on ER27-531, the 60 days PJM asked for. A Nov 18 errata notice moved the PJM Transmission Owners’ ER27-520 from Dec 7 to the same day. Comments on MISO’s ER27-526 closed Dec 16 with no ruling on the groups’ Nov 18 request to move them here. FERC moved MISO’s GRITS filing (ER27-527) to Jan 15 on Dec 1 and set Jan 5 for SPP’s three filings.",
+      src: ["cnf1118", "errata1118", "misoext1124", "ceaext1124", "misoext1201"],
+    },
+    {
+      date: "Mar 3, 2027", iso: "2027-03-03", kind: "deadline", track: "context",
+      title: "BAAJA’s 90-day deadline for FERC’s data center transmission pricing",
+      body: "Section 2107 of BAAJA, enacted Dec 3, 2026, gives FERC 90 days to revise its 1994 transmission pricing policy statement for eligible computational load customers and to issue a proposed rule on their transmission rates. Ninety days from Dec 3 is March 3, 2027. The final rule is due within a year of the proposed rule.",
+      doc: "baaja/hr2347-baaja-enrolled",
+      src: ["baaja1203"],
     },
   ];
 
@@ -2631,7 +2731,7 @@ window.FERC_DATA = (function () {
       respondentList: ["AEP Appalachian Transmission Company, Inc.", "AEP Indiana Michigan Transmission Company, Inc.", "AEP Kentucky Transmission Company, Inc.", "AEP Ohio Transmission Company, Inc.", "AEP West Virginia Transmission Company, Inc.", "Allegheny Electric Cooperative, Inc.", "American Transmission Systems, Incorporated", "Appalachian Power Company", "Atlantic City Electric Company", "Baltimore Gas and Electric Company", "Commonwealth Edison Company", "Commonwealth Edison Company of Indiana, Inc.", "Dayton Power and Light Company", "Delmarva Power & Light Company", "Duke Energy Kentucky, Inc.", "Duke Energy Ohio, Inc.", "Duquesne Light Company", "Essential Power Rock Springs, LLC", "Hudson Transmission Partners, LLC", "Indiana Michigan Power Company", "Jersey Central Power & Light Company", "Kentucky Power Company", "Keystone Appalachian Transmission Company", "Kingsport Power Company", "Linden VFT, LLC", "Mid-Atlantic Interstate Transmission, LLC", "Monongahela Power Company", "Neptune Regional Transmission System, LLC", "NextEra Energy Transmission MidAtlantic Indiana, Inc.", "Ohio Power Company", "Ohio Valley Electric Corporation", "Old Dominion Electric Cooperative", "PECO Energy Company", "PPL Electric Utilities Corporation", "The Potomac Edison Company", "Potomac Electric Power Company", "Public Service Electric and Gas Company", "Rockland Electric Company", "Silver Run Electric, LLC", "Trans-Allegheny Interstate Line Company", "Transource West Virginia, LLC", "UGI Utilities, Inc.", "Virginia Electric and Power Company", "Wabash Valley Power Association, Inc.", "Wheeling Power Company"],
     },
     {
-      item: "E-8", rto: "MISO", rtoFull: "Midcontinent Independent System Operator, Inc.", docket: "EL26-70-000", next: { iso: "2026-12-16", what: "Comments due on ER27-526; clean-energy and community groups asked FERC on Nov 18 to move that to Jan 15, 2027. FERC moved comments on GRITS (ER27-527) to Jan 15, 2027 on Dec 1." }, url: "e8", pdf: "orders/e-8-miso-el26-70-000.pdf",
+      item: "E-8", rto: "MISO", rtoFull: "Midcontinent Independent System Operator, Inc.", docket: "EL26-70-000", next: { iso: "2027-01-15", what: "Comments due on GRITS (ER27-527), the date FERC set on Dec 1. Comments on ER27-526 closed Dec 16; FERC did not rule on the request to move them to Jan 15." }, url: "e8", pdf: "orders/e-8-miso-el26-70-000.pdf",
       region: "15 states, Midwest + South", cite: "195 FERC ¶ 61,212", pages: 115,
       respondents: "MISO + 30 named transmission owners",
       // The Aug 14, 2026 order that stopped this docket's clock. Text committed at
@@ -2710,7 +2810,7 @@ window.FERC_DATA = (function () {
       respondentList: ["AEP Oklahoma Transmission Company, Inc.", "AEP Southwestern Transmission Company, Inc.", "Deseret Generation & Transmission Co-operative, Inc.", "Empire District Electric Company", "Evergy Kansas Central, Inc.", "Evergy Kansas South, Inc.", "Evergy Metro, Inc.", "Evergy Missouri West, Inc.", "GridLiance High Plains LLC", "ITC Great Plains, LLC", "Mountrail-Williams Electric Cooperative", "NextEra Energy Transmission Southwest, LLC", "NorthWestern Energy Public Service Corporation", "Oklahoma Gas and Electric Company", "Prairie Wind Transmission, LLC", "Public Service Company of Oklahoma", "Southwestern Electric Power Company", "Southwestern Public Service Company", "Transource Missouri, LLC", "Transource Oklahoma, LLC", "Tri-State Generation and Transmission Association, Inc.", "Upper Missouri G. & T. Electric Cooperative, Inc."],
     },
     {
-      item: "E-10", rto: "CAISO", rtoFull: "California Independent System Operator Corp.", docket: "EL26-71-000", next: { iso: "2026-12-16", what: "Comments due on CAISO’s ER27-532 and on the SCE, PG&E, SDG&E, DCR Transmission and Viridon Path 15 filings. Comments on six smaller California owners’ filings closed Dec 7." }, url: "e10", pdf: "orders/e-10-caiso-el26-71-000.pdf",
+      item: "E-10", rto: "CAISO", rtoFull: "California Independent System Operator Corp.", docket: "EL26-71-000", next: { what: "Comments on CAISO’s ER27-532 and the SCE, PG&E, SDG&E, DCR Transmission and Viridon Path 15 filings closed Dec 16, and on six smaller California owners’ filings Dec 7. No FERC order yet." }, url: "e10", pdf: "orders/e-10-caiso-el26-71-000.pdf",
       region: "California (+ WEIM footprint)", cite: "195 FERC ¶ 61,214", pages: 118,
       respondents: "CAISO + 24 Participating Transmission Owners",
       // The Aug 14, 2026 order that stopped this docket's clock. Text committed at
@@ -2793,7 +2893,7 @@ window.FERC_DATA = (function () {
       respondentList: ["Central Maine Power Company", "The Connecticut Light and Power Company", "Fitchburg Gas and Electric Light Company", "Green Mountain Power Corporation", "Maine Electric Power Company", "The Narragansett Electric Company", "New England Power Company", "New Hampshire Transmission, LLC", "NSTAR Electric Company", "Public Service Company of New Hampshire", "The United Illuminating Company", "Unitil Energy Systems, Inc.", "Vermont Electric Cooperative, Inc.", "Vermont Electric Power Company, Inc.", "Vermont Transco LLC", "Versant Power"],
     },
     {
-      item: "E-12", rto: "NYISO", rtoFull: "New York Independent System Operator, Inc.", docket: "EL26-69-000", next: { iso: "2026-12-14", what: "Comments due on NYISO’s filing (ER27-517) and the New York Transmission Owners’ ER27-529. FERC moved ER27-529 from Dec 7 on Dec 7; NYISO had asked for Dec 18." }, url: "e12", pdf: "orders/e-12-nyiso-el26-69-000.pdf",
+      item: "E-12", rto: "NYISO", rtoFull: "New York Independent System Operator, Inc.", docket: "EL26-69-000", next: { what: "Comments on NYISO’s filing (ER27-517) and the New York Transmission Owners’ ER27-529 closed Dec 14. No FERC order yet." }, url: "e12", pdf: "orders/e-12-nyiso-el26-69-000.pdf",
       region: "New York State", cite: "195 FERC ¶ 61,216", pages: 119,
       respondents: "NYISO + 9 named New York transmission owners",
       // The Aug 14, 2026 order that stopped this docket's clock. Text committed at
@@ -3162,7 +3262,7 @@ window.FERC_DATA = (function () {
     // accession below was read directly off its own docket sheet. Keep a respondent's filed answer
     // separate from another respondent’s intention to file under section 205.
     filings: {
-      asOf: "2026-12-13",
+      asOf: "2026-12-17",
       steps: ["report", "abeyance", "showcause"],
       note: "Observed filings only. An empty cell means our checks found nothing, which is not proof nothing was filed. Every report and abeyance cell below is confirmed against its own eLibrary accession. Every abeyance motion was GRANTED on Aug 14, 2026, so the show-cause column is upcoming again, now against Nov 16 (Nov 20 for SPP) rather than Aug 17; each cell's gist carries the granting order's accession and reporter citation. A show-cause cell marked Signaled rests on the respondent's own written statement of what it will file (its source is cited in the cell), not on anything observed on the docket. Every show-cause response so far was filed in a new §205 docket, not in the show cause docket, and is marked Filed here because the respondent says it answers its order: ISO-NE on Nov 13 (ER27-484-000), PJM, MISO, CAISO and NYISO on Nov 16, and SPP on Nov 18 and 19. Their transmittal letters were read as they arrived, and every sheet was read again on Nov 28. Morongo’s Aug 12 answer in CAISO’s docket remains on file.",
       rows: [
@@ -3266,7 +3366,7 @@ window.FERC_DATA = (function () {
     // requests to change it; an ask with no `outcome` has not been ruled on. The operative date is DERIVED
     // (moved.to, else noticed.date), never written, so a ruling is one edit: add `moved`, set the outcome.
     commentDates: {
-      asOf: "2026-12-13",
+      asOf: "2026-12-17",
       note: "Each filing made in answer to the show cause orders has its own comment date, set by a FERC notice. A request to move a date changes nothing until FERC rules on it. All times are 5 p.m. Eastern.",
       rows: [
         { rto: "ISO-NE", filer: "ISO-NE, NEPOOL and the transmission owners", docket: "ER27-484", what: "Large-load tariff revisions",

@@ -226,6 +226,12 @@ DOCS = [
     dict(slug="notice-er26-3515-1110", accession="20261110-3030", docket="ER26-3515-002", rto="PJM",
          cite=None, issued="2026-11-10", kind="combined notice", captured_at="2026-11-10",
          title="Combined Notice of Filings #1"),
+    # The caption leaves the docket blank ("EL27-___-000"); eLibrary assigned EL27-27-000 to accession 20261216-5179.
+    dict(slug="complaint-el27-27-pjm-states", accession="20261216-5179", docket="EL27-27-000", rto="PJM",
+         cite=None, issued="2026-12-16", kind="complaint", captured_at="2026-12-17",
+         filename="el27-27-20261216-complaint-of-the-pjm-states.pdf",
+         source_url="https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5179",
+         title="Complaint of the PJM States (governance of PJM Interconnection, L.L.C.)"),
 ]
 DOCS.extend(json.loads((ROOT / "sources/filings/refresh-documents.json").read_text(encoding="utf-8")))
 

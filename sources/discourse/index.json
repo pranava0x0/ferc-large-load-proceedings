@@ -30,7 +30,8 @@
   "spp-large-load": "SPP large loads",
   "nerc-computational-load": "NERC computational load",
   "cheyenne-load-agreements": "Cheyenne Light agreements",
-  "senate-oversight": "Senate oversight hearing"
+  "senate-oversight": "Senate oversight hearing",
+  "baaja": "BAAJA"
  },
  "themeLabels": {
   "study": "Study process and queue",
@@ -1512,16 +1513,17 @@
    "groups": []
   },
   {
-   "id": "voice-c4bd05d9f5",
+   "id": "voice-ce3bad82c8",
    "kind": "voice",
    "who": "Neil Chatterjee",
    "affil": "former FERC chairman",
-   "text": "Calls it ‘a very FERC-y approach’ and says the design targets the core challenges ‘on a region by region basis on a tight timeline.’ He approves of the region-specific §206 route as faster and more legally defensible than one national rule.",
+   "text": "Calls it ‘a very FERC-y approach’ and says the design targets the core challenges ‘on a region by region basis on a tight timeline.’ He approves of the region-specific §206 route as faster and more legally defensible than one national rule. In a Dec 11 Columbia University Center on Global Energy Policy Q&A he named unprecedented demand growth as the main driver behind the orders.",
    "src": [
     "heatmap",
-    "eenewsferc"
+    "eenewsferc",
+    "cgep1211"
    ],
-   "date": "2026-06-29",
+   "date": "2026-12-11",
    "themes": [],
    "groups": []
   },
@@ -1622,17 +1624,18 @@
    "groups": []
   },
   {
-   "id": "voice-659fb0447d",
+   "id": "voice-879b0ade5a",
    "kind": "voice",
    "who": "Jeff Dennis",
    "affil": "Electricity Customer Alliance · Coefficient Policy Experts",
-   "text": "The customer-affordability voice: supports FERC's move because it accelerates pathways for new large loads while reinforcing that those loads should bear the costs incurred to serve them, with more transparency and state coordination. In IEEE's coverage, he says FERC is threading the needle between speed-to-power and public concern over broader bill impacts. In October he read FERC's rejection of PJM's curtail-first service as putting more pressure on the states to find answers, and noted the order did not take up PJM's argument that the service matched SPP's approved CHILLS construct.",
+   "text": "The customer-affordability voice: supports FERC's move because it accelerates pathways for new large loads while reinforcing that those loads should bear the costs incurred to serve them, with more transparency and state coordination. In IEEE's coverage, he says FERC is threading the needle between speed-to-power and public concern over broader bill impacts. In October he read FERC's rejection of PJM's curtail-first service as putting more pressure on the states to find answers, and noted the order did not take up PJM's argument that the service matched SPP's approved CHILLS construct. In December he read the PJM states' governance complaint as timed to let FERC order reforms of its own when PJM files the Members' package.",
    "src": [
     "jeffdennis",
     "ieee",
-    "dennisx1012"
+    "dennisx1012",
+    "dennisx1216"
    ],
-   "date": "2026-10-12",
+   "date": "2026-12-16",
    "themes": [
     "study",
     "cost",
@@ -1641,6 +1644,7 @@
    ],
    "groups": [
     "spp-chills",
+    "pjm-governance",
     "sc-pjm",
     "sc-spp"
    ]
@@ -1964,18 +1968,19 @@
    "groups": []
   },
   {
-   "id": "voice-8493ecfd37",
+   "id": "voice-b6980751cc",
    "kind": "voice",
    "who": "Ari Peskoe",
    "affil": "Harvard Law School Electricity Law Initiative",
-   "text": "The legal critic from the consumer side. Backs the four-state advocates' rehearing argument against the PJM order: ‘That move violates the law. PJM’s Tariff guarantees cost shifts due to transmission for data centers. Only FERC can fix that.’ Days later he added that FERC ordered no change to how utilities share upgrade costs, so those costs are still spread to everyone, the case his April op-ed made against FERC's transmission-pricing policy. In September he called FERC's objection to the backstop's cost allocation surprising.",
+   "text": "The legal critic from the consumer side. Backs the four-state advocates' rehearing argument against the PJM order: ‘That move violates the law. PJM’s Tariff guarantees cost shifts due to transmission for data centers. Only FERC can fix that.’ Days later he added that FERC ordered no change to how utilities share upgrade costs, so those costs are still spread to everyone, the case his April op-ed made against FERC's transmission-pricing policy. In September he called FERC's objection to the backstop's cost allocation surprising. In December he summed up the states' governance complaint as all 13 PJM states and D.C. asking FERC to change how PJM makes decisions.",
    "src": [
     "peskoe0720",
     "peskoe0723",
     "peskoe0930",
-    "peskoe"
+    "peskoe",
+    "peskoex1216"
    ],
-   "date": "2026-09-30",
+   "date": "2026-12-16",
    "themes": [
     "cost",
     "adequacy",
@@ -1984,6 +1989,7 @@
    ],
    "groups": [
     "pjm-backstop",
+    "pjm-governance",
     "sc-pjm"
    ]
   },

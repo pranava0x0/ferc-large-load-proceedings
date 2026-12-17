@@ -1,0 +1,41 @@
+{
+ "slug": "hr2347-baaja-enrolled",
+ "kind": "Enacted federal statute",
+ "summary": "The Bipartisan American Affordability and Jobs Act of 2026, enacted Dec 3, 2026 as Public Law 119-155. Section 2107 orders FERC to revise its transmission pricing policy for data centers within 90 days; section 2116 confirms FERC jurisdiction over RTO governance.",
+ "points": [
+  {
+   "point": "Congress finds data center owners and operators should bear the full cost of their service and of infrastructure built for them.",
+   "quote": "load owners and computational load operators bear the full cost of any electric service that they require and the full cost of any infrastructure built to serve them",
+   "pg": 103
+  },
+  {
+   "point": "Within 90 days FERC must revise its 1994 pricing policy so data centers pay embedded plus incremental cost.",
+   "quote": "the embedded cost and a reasonable assessment, as determined by the Commission, of the incremental cost of transmission service",
+   "pg": 104
+  },
+  {
+   "point": "A final rule is due within a year of the proposed rule.",
+   "quote": "Not later than 1 year after the date on which the notice of proposed rulemaking",
+   "pg": 105
+  },
+  {
+   "point": "New Federal Power Act section 229 bars charging other customers for a data center’s retail incremental cost.",
+   "quote": "No portion of the retail incremental cost may be allocated to",
+   "pg": 106
+  },
+  {
+   "point": "Section 2116 adds FERC jurisdiction over the corporate governance of a Transmission Organization to sections 205 and 206.",
+   "quote": "has jurisdiction over the corporate governance of a",
+   "pg": 124
+  }
+ ],
+ "throughLine": {
+  "relation": "context",
+  "anchors": [],
+  "text": "A federal statute enacted after the orders. It directs a separate FERC rulemaking on data center transmission rates and confirms FERC authority over RTO governance."
+ },
+ "themes": [
+  "cost",
+  "procedure"
+ ]
+}
