@@ -876,6 +876,24 @@
       "text": "sources/text/abeyance/notice-er26-3515-1110.txt"
     },
     {
+      "slug": "complaint-el27-27-pjm-states",
+      "accession": "20261216-5179",
+      "docket": "EL27-27-000",
+      "rto": "PJM",
+      "cite": null,
+      "issued": "2026-12-16",
+      "kind": "complaint",
+      "captured_at": "2026-12-17",
+      "filename": "el27-27-20261216-complaint-of-the-pjm-states.pdf",
+      "source_url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5179",
+      "title": "Complaint of the PJM States (governance of PJM Interconnection, L.L.C.)",
+      "source_file": "el27-27-20261216-complaint-of-the-pjm-states.pdf",
+      "pages": 125,
+      "chars": 288792,
+      "tool": "PyMuPDF (fitz)",
+      "text": "sources/text/abeyance/complaint-el27-27-pjm-states.txt"
+    },
+    {
       "slug": "filing-20260622-5134",
       "accession": "20260622-5134",
       "docket": "EL26-72-000",

@@ -100,5 +100,25 @@
     "group": "PJM stakeholder record",
     "docket": "PJM stakeholder record",
     "filer": "PJM Board of Managers"
+  },
+  {
+    "slug": "ferc-20261210-sunshine-notice-dec17-meeting",
+    "filename": "ferc-20261210-sunshine-notice-dec17-meeting.pdf",
+    "title": "Sunshine Act meeting notice for FERC’s Dec 17, 2026 open meeting",
+    "url": "https://www.ferc.gov/sites/default/files/2026-12/CA12-17-026.pdf",
+    "issued": "2026-12-10",
+    "group": "FERC open meeting notices",
+    "docket": "EL25-49-003",
+    "filer": "FERC (Secretary Debbie-Anne A. Reese)"
+  },
+  {
+    "slug": "hr2347-baaja-enrolled",
+    "filename": "hr2347-baaja-enrolled.pdf",
+    "title": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347, enrolled; Public Law 119-155)",
+    "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347enr.htm",
+    "issued": "2026-12-03",
+    "group": "Federal legislation",
+    "docket": "Pub. L. 119-155",
+    "filer": "U.S. Congress"
   }
 ]

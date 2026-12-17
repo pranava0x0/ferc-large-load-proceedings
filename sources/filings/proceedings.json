@@ -384,12 +384,13 @@
    "id": "pjm-governance",
    "title": "PJM governance and stakeholder reform vote",
    "short": "PJM governance vote",
-   "docket": "AD26-7-000",
+   "docket": "AD26-7-000; EL27-27-000",
    "about": "After FERC's July conference on how PJM makes decisions, PJM's members voted on a reform package. PJM told FERC the states do not find the result satisfactory.",
-   "status": "PJM reported the Members' Sept 30, 2026 vote to FERC on Oct 1. The Board has not said what it will file.",
+   "status": "The Members voted for the governance package on Nov 18; PJM had not filed it by Dec 16. That day the governors or states of all 13 PJM states, the District of Columbia and the Organization of PJM States filed a complaint against PJM’s governance in EL27-27-000.",
    "kind": "related",
    "match": [
-    "AD26-7"
+    "AD26-7",
+    "EL27-27"
    ],
    "link": {
     "relation": "context",
@@ -631,6 +632,23 @@
     "relation": "context",
     "anchors": [],
     "text": "Commissioners explained the June orders to Congress, under questioning about cost, timing and state authority."
+   }
+  },
+  {
+   "id": "baaja",
+   "kind": "related",
+   "title": "Bipartisan American Affordability and Jobs Act of 2026 (Public Law 119-155)",
+   "short": "BAAJA",
+   "docket": "Pub. L. 119-155",
+   "match": [
+    "Pub. L. 119-155"
+   ],
+   "about": "The permitting law enacted Dec 3, 2026. Section 2107 directs FERC to revise its 1994 transmission pricing policy for data centers and propose a rule; section 2116 gives FERC jurisdiction over the corporate governance of a Transmission Organization.",
+   "status": "Enacted Dec 3, 2026. FERC’s 90 days under section 2107 run to about March 3, 2027.",
+   "link": {
+    "relation": "parallel",
+    "anchors": [],
+    "text": "A statute that sets FERC’s next steps on data center transmission pricing beside the show cause dockets."
    }
   }
  ]
