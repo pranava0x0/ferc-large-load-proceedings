@@ -1,0 +1,87 @@
+{
+  "accession": "20261216-5234",
+  "filer": "Jhonny Toussaint",
+  "org_type": "individual",
+  "target": "NERC's computational load reliability standards",
+  "overall_summary": "A commenter asks that NERC's definition of Computational Load Site name mobile and modular data centers, and that each mobile unit be measured against the registration thresholds at the location it serves rather than added together by owner.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Name mobile and modular data centers in the definition.",
+      "concern": "Name mobile and modular data centers.",
+      "bins": [
+        "topic:mobile-data-centers"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The definition of Computational Load Site should say that it includes them.",
+      "concern": "Define sites to include mobile units.",
+      "bins": [
+        "topic:mobile-data-centers",
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "A mobile data center should be measured against the registration thresholds at the location it serves.",
+      "concern": "Measure each unit where it runs.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Units at separate locations should not be added together just because one owner has them.",
+      "concern": "Do not aggregate units across locations.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:mobile-data-centers",
+      "name": "Include mobile data centers",
+      "stance": "support",
+      "description": "Asks that the site definition expressly include trailer-mounted, containerized and other mobile data centers.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Measure units where they run",
+      "stance": "mixed",
+      "description": "Asks that each mobile unit be measured against registration thresholds at its own location and not aggregated across locations.",
+      "quote_ids": [
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5234",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5234_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry"
+    ],
+    "rg": []
+  }
+}

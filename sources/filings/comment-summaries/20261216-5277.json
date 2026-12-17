@@ -1,0 +1,96 @@
+{
+  "accession": "20261216-5277",
+  "filer": "Vistra Corp.",
+  "org_type": "generator_ipp",
+  "target": "MISO's large load filing",
+  "overall_summary": "Vistra protests MISO's filing and asks FERC to reject it and lift the abeyance of the show cause proceeding. It says the study process invites discrimination, the proposal omits a process for load co-located with existing generation, and curtailment terms are flawed.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO’s Filing does not resolve the concerns that led to the Show Cause Order’s preliminary findings that the existing Tariff is unjust and unreasonable and unduly discriminatory or preferential.",
+      "concern": "Filing does not resolve the show cause findings.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "First, MISO’s proposed transmission service study process creates significant potential for undue discrimination and fails to address the preliminary findings of the Show Cause Order regarding the lack of a study process.",
+      "concern": "Study process invites discrimination.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Second, MISO’s proposal wholly omits a process for the addition of load co-located with an existing generator and therefore does not respond to the Commission’s concerns with the absence of such a process.",
+      "concern": "No process for co-located load.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Vistra respectfully requests that the Commission reject MISO’s Filing and lift its abeyance of the MISO show cause proceeding to move forward with briefing on whether the Tariff remains just and reasonable and not unduly discriminatory or preferential and, if not, what the replacement rate should be.",
+      "concern": "Reject the filing and lift the abeyance.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Reject and lift the abeyance",
+      "stance": "oppose",
+      "description": "Asks FERC to reject the filing and move forward with show cause briefing on a replacement rate.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study process discriminates",
+      "stance": "oppose",
+      "description": "Says the proposed study process creates potential for undue discrimination and misses the show cause findings.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Co-location process omitted",
+      "stance": "oppose",
+      "description": "Says the proposal has no process for adding load co-located with an existing generator.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5277",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5277_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

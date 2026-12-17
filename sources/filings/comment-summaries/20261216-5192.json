@@ -1,0 +1,98 @@
+{
+  "accession": "20261216-5192",
+  "filer": "Constellation Energy Generation, LLC",
+  "org_type": "generator_ipp",
+  "target": "San Diego Gas & Electric's large load tariff filing",
+  "overall_summary": "Constellation generally supports SDG&E's rolling interconnection process and its flexible interim load interconnection service but files a limited protest. It asks FERC to direct SDG&E to limit deferrals of study start, constrain its discretion to curtail non-firm service, and move toward a permanent non-firm interconnection framework.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Constellation generally supports SDG&E’s proposed year-round, rolling and serial interconnection process, including its 60-day System Impact Study and Facilities Study processes, and its Flexible Interim Load Interconnection (“FILI”) framework.",
+      "concern": "Generally supports SDG&E's process and interim service.",
+      "bins": [
+        "rg:caiso",
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Accordingly, Constellation respectfully requests that the Commission direct SDG&E to revise the proposed TO Tariff to establish a reasonable limit on such deferrals.",
+      "concern": "Limit deferrals of study start.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "The Commission should direct SDG&E to clarify that it will not curtail non-firm service during normal operations",
+      "concern": "Limit discretion to curtail non-firm service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "Constellation urges the Commission to require SDG&E to implement a durable, tariff- based framework for non-firm load interconnection, rather than relying solely on interim or individually negotiated arrangements.",
+      "concern": "Adopt a permanent non-firm interconnection framework.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Support with limited protest",
+      "stance": "mixed",
+      "description": "Generally supports SDG&E's proposal and asks for targeted revisions.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Limit study deferrals",
+      "stance": "oppose",
+      "description": "Says SDG&E could defer starting a study indefinitely and asks for a reasonable, documented limit.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Constrain curtailment discretion",
+      "stance": "oppose",
+      "description": "Says broad curtailment discretion undermines interim service and asks for limits and a permanent non-firm framework.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5192",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-521-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5192_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

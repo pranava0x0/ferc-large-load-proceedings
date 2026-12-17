@@ -1,0 +1,91 @@
+{
+  "accession": "20261216-5345",
+  "filer": "Pacific Gas & Electric Company",
+  "org_type": "transmission_owner",
+  "target": "CAISO and the Participating Transmission Owners' large load filings",
+  "overall_summary": "PG&E generally supports the large load filings and asks FERC to accept them while requiring modification on issues that need consistency across the CAISO region. It asks FERC to direct other transmission owners to add cost protections for reliability network upgrades and to keep security in place for the recovery period.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "PG&E is generally supportive of those filings.",
+      "concern": "Generally supports the filings.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "PG&E posits that the Commission can accept the proposed TO Tariff filings with differences across certain issues but should require modification or clarification on the fundamental issues that require consistency across the California Independent System Operator Corporation (“CAISO”) region as identified below.",
+      "concern": "Accept with consistency required on fundamental issues.",
+      "bins": [
+        "rg:caiso",
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Accordingly, the Commission should require DCRT to revise its proposal to ensure that the security remains in place for a period commensurate with the recovery of the upgrade costs, for example, through a minimum revenue commitment and exit fee comparable to those PG&E and SCE propose",
+      "concern": "DCRT should keep security in place for the recovery period.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 19
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Accept with regional consistency",
+      "stance": "mixed",
+      "description": "Generally supports the filings and asks FERC to require modification where consistency across the CAISO region is needed.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Consistent cost shifting protection",
+      "stance": "mixed",
+      "description": "Asks FERC to direct other transmission owners to adopt cost protections for reliability network upgrades comparable to PG&E's and SCE's.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Security for the recovery period",
+      "stance": "mixed",
+      "description": "Asks that security stay in place long enough to recover upgrade costs, through a minimum revenue commitment and exit fee.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5345",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-508-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5345_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

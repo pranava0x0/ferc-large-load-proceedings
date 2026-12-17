@@ -1,0 +1,77 @@
+{
+  "accession": "20261216-5202",
+  "filer": "Organization of MISO States, Inc.",
+  "org_type": "state_assoc",
+  "target": "MISO's large load filing",
+  "overall_summary": "OMS supports several of MISO's proposals but protests the part of the large load cost recovery agreement that lets transmission owners roll large load network upgrade costs into base zonal rates. It asks FERC to reject the rolled-in option and keep direct assignment, citing the Bipartisan American Affordability and Jobs Act.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "OMS appreciates the efforts of MISO and the TOs to prepare the Omnibus Filing, and OMS supports several of its proposals.",
+      "concern": "Supports several proposals.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The Commission should reject the proposed rolled-in zonal rate option under the LL-CRA.",
+      "concern": "Reject the rolled-in zonal rate option.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 12
+    },
+    {
+      "id": 3,
+      "text": "OMS supports the direct assignment approach included under the LL-CRA in the Omnibus Filing.",
+      "concern": "Supports direct assignment of upgrade costs.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 12
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Support with a limited protest",
+      "stance": "mixed",
+      "description": "Supports several proposals and protests one component of the cost recovery framework.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Reject rolling costs into zonal rates",
+      "stance": "oppose",
+      "description": "Asks FERC to reject the rolled-in zonal rate option and supports the direct assignment approach.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5202",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5202_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}
