@@ -1,0 +1,65 @@
+{
+  "accession": "20261216-5151",
+  "filer": "Muntaser M. Syed",
+  "org_type": "individual",
+  "target": "NERC's computational load reliability standards",
+  "overall_summary": "A doctoral candidate asks FERC to have NERC publish a short, nonbinding addendum to its event analysis report templates, with one fictional worked example. It would separate what instruments measured, what operators reported and what the combined evidence supports concluding, without adding new metering or disclosure requirements.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The addendum should distinguish three things: what instruments measured, what operators reported, and what the combined evidence supports concluding.",
+      "concern": "Separate measured, reported and concluded facts.",
+      "bins": [
+        "topic:event-analysis-records"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Use evidence available through existing processes without adding metering, filing, or public disclosure requirements.",
+      "concern": "Add no new metering or disclosure requirements.",
+      "bins": [
+        "topic:event-analysis-records"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Please publish the blank addendum and fictional example, not completed site records.",
+      "concern": "Publish a blank template and a fictional example.",
+      "bins": [
+        "topic:event-analysis-records"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:event-analysis-records",
+      "name": "Nonbinding event analysis addendum",
+      "stance": "support",
+      "description": "Asks NERC to publish a nonbinding addendum and fictional example that separate measured, reported and concluded facts, using existing evidence only.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5151",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5151_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

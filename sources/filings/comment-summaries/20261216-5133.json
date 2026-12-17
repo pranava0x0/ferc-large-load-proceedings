@@ -1,0 +1,117 @@
+{
+  "accession": "20261216-5133",
+  "filer": "Advanced Energy United",
+  "org_type": "clean_energy",
+  "target": "MISO's large load filing",
+  "overall_summary": "Advanced Energy United supports MISO's efforts and several elements of its filing but says the large load review gives no credit for flexibility, takes about five months per cycle, and leaves curtailment terms vague. It asks FERC to issue a deficiency letter and keep the show cause docket open.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "United supports MISO’s efforts to integrate large loads reliably and affordably, and the Omnibus Filing provides a strong foundation.",
+      "concern": "Supports MISO's efforts and calls the filing a strong foundation.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 25
+    },
+    {
+      "id": 2,
+      "text": "LLPR evaluates every request as full firm load and gives no credit for the storage, generation or other flexibility a load brings.",
+      "concern": "The review credits no flexibility.",
+      "bins": [
+        "pr:flex",
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Each LLPR cycle also takes roughly five months, and the process runs only three times a year, well beyond the 60-90 day study period the Commission identified as reasonable.",
+      "concern": "Study cycles are far longer than 60 to 90 days.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Serving new load quickly is important.",
+      "concern": "Speed matters.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 10
+    },
+    {
+      "id": 5,
+      "text": "Doing it by slowing down everyone else is not a solution.",
+      "concern": "Expedited paths must not push other projects back.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Strong foundation, with gaps",
+      "stance": "mixed",
+      "description": "Supports MISO's efforts and asks FERC to issue a deficiency letter and keep the show cause docket open.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Credit verified flexibility",
+      "stance": "mixed",
+      "description": "Says the large load review treats every request as full firm load and gives no credit for storage, generation or other flexibility.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study process too slow",
+      "stance": "oppose",
+      "description": "Says each review cycle takes roughly five months and runs three times a year, well beyond the 60 to 90 day benchmark.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Do not push others back in line",
+      "stance": "mixed",
+      "description": "Supports speeding paired generation but says expedited paths must not delay other queued projects or shift costs to them.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5133",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5133_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "proximate",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

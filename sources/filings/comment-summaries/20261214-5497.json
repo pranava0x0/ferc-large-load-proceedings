@@ -1,0 +1,116 @@
+{
+  "accession": "20261214-5497",
+  "filer": "Vistra Corp.",
+  "org_type": "generator_ipp",
+  "target": "NYISO's large load filing",
+  "overall_summary": "Vistra protests NYISO's filing on four grounds and asks FERC to reject it and lift the abeyance of the show cause proceeding. It says the filing restricts access to network service, curtails non-firm customers on energy prices, excludes non-firm loads from the capacity market, and has a study process that is too slow.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NYISO’s proposals to restrict access to preferred transmission services violate the open access requirements of Order No. 888 and are unduly discriminatory.",
+      "concern": "Restricting network service violates open access.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "NYISO’s proposal to curtail transmission customers taking Non-Firm Withdrawal Service based on energy prices inappropriately conflates transmission system and energy market conditions.",
+      "concern": "Price-based curtailment mixes energy and transmission conditions.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Each MW of accredited capacity provides the same resource adequacy benefits, regardless of whether it is from a new resource or an existing resource.",
+      "concern": "New and existing capacity should be treated alike.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 10
+    },
+    {
+      "id": 4,
+      "text": "NYISO’s proposed transmission service study fails to fulfill the Commission’s directives regarding the study process in the Show Cause Order.",
+      "concern": "Study process falls short of the 60 to 90 day directive.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "Vistra respectfully requests that the Commission reject NYISO’s Filing and lift its abeyance of the NYISO show cause proceeding to move forward with briefing on whether the Tariff remains just and reasonable and not unduly discriminatory or preferential and, if not, what the replacement rate should be.",
+      "concern": "Reject the filing and lift the abeyance.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 20
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Reject and lift the abeyance",
+      "stance": "oppose",
+      "description": "Asks FERC to reject the filing and move forward with show cause briefing on a replacement rate.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Curtailment and service limits are unduly discriminatory",
+      "stance": "oppose",
+      "description": "Says limiting access to network service and curtailing non-firm service on energy prices are unjust and discriminatory.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Existing capacity counts too",
+      "stance": "oppose",
+      "description": "Says requiring new capacity for firm service prefers new resources over existing ones that provide the same adequacy benefit.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study process too slow",
+      "stance": "oppose",
+      "description": "Says the multi-step study process does not meet the Commission's study directive.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5497",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5497_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "accession": "20261216-5182",
+  "filer": "Solar Energy Industries Association",
+  "org_type": "clean_energy",
+  "target": "CAISO's large load tariff amendment",
+  "overall_summary": "SEIA supports CAISO's efforts on resource adequacy but says CAISO's deferral of policy on electrically proximate and co-located load does not answer the show cause order. It does not protest the deferral and asks FERC to direct CAISO to file progress reports.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "SEIA supports CAISO’s efforts to combat resource adequacy concerns surrounding large load interconnection.",
+      "concern": "Supports CAISO's resource adequacy efforts.",
+      "bins": [
+        "rg:caiso",
+        "th:adequacy"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "However, CAISO delays its proposal to address electrically proximate load and co-located load.",
+      "concern": "CAISO defers proximate and co-located load policy.",
+      "bins": [
+        "pr:proximate",
+        "pr:colo"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "SEIA requests that the Commission direct CAISO to file progress reports on the development and implementation of these policies to ensure that CAISO develops and uses all tools available to address the resource adequacy issues posed by large load.",
+      "concern": "Require progress reports on the deferred policies.",
+      "bins": [
+        "pr:proximate",
+        "pr:colo"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Support with a request for reports",
+      "stance": "mixed",
+      "description": "Supports CAISO's efforts and asks FERC to direct progress reports on deferred policies.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Resource adequacy",
+      "stance": "support",
+      "description": "Supports CAISO's efforts to address resource adequacy concerns from large load interconnection.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Deferral is not an adequate response",
+      "stance": "oppose",
+      "description": "Says deferring electrically proximate load policy to 2027 does not answer the show cause order.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Report on co-located load policy",
+      "stance": "mixed",
+      "description": "Asks for progress reports on co-located load policy development.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5182",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5182_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "proximate"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}
