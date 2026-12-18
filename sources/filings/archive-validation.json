@@ -2,7 +2,7 @@
   "counts": {
     "juneOrders": 7,
     "junePdfPages": 951,
-    "postOrderFilings": 176,
+    "postOrderFilings": 177,
     "archivedHTML": 4,
     "commentAccessions": 273,
     "commentAttachmentsListed": 281,
@@ -644,6 +644,16 @@
       "textSha256": "fb4ca74236b169d751d83af2ff603c56a8502cf3b5adc9206469ae0ef0f3f02f",
       "status": "matches",
       "pages": 125
+    },
+    {
+      "accession": "20261217-3080",
+      "slug": "order-el25-49-003-pjm-colocation",
+      "file": "sources/originals/20261217-3080_EL25-49-003.pdf",
+      "text": "sources/text/abeyance/order-el25-49-003-pjm-colocation.txt",
+      "sha256": "35a24fa30e6def8474e756fa110251fa828c74f16f92f065e4b3d8e94203199e",
+      "textSha256": "f4583601303942c6d9c7196d71eb18090c05643529d8a694efbe254552fe9df1",
+      "status": "matches",
+      "pages": 127
     },
     {
       "accession": "20260622-5134",

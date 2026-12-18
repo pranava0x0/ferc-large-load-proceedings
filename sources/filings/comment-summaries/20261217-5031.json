@@ -1,0 +1,140 @@
+{
+  "accession": "20261217-5031",
+  "filer": "ThinkLabs AI, Inc.",
+  "org_type": "other",
+  "target": "CAISO's filing and the participating transmission owners' filings answering the show cause order on large load studies (ER27-532, EL26-71)",
+  "overall_summary": "ThinkLabs, a power system study software developer, supports CAISO's flexible interconnection option and says current tools can finish full-year, contingency-level large load studies within the 60 to 90 day window. It asks FERC to make such studies the default and to have providers use them to set flexible service terms.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ThinkLabs supports CAISO’s flexible interconnection option and the overall direction of its filing.",
+      "concern": "Supports CAISO's flexible interconnection proposal.",
+      "bins": [
+        "rg:caiso",
+        "pr:flex"
+      ],
+      "page": 11
+    },
+    {
+      "id": 2,
+      "text": "As Part III shows, that window is achievable: new technologies, such as those offered by ThinkLabs, can perform the computation that a study will require in minutes.",
+      "concern": "The 60 to 90 day study window can be met with current tools.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 12
+    },
+    {
+      "id": 3,
+      "text": "The Commission should require transmission providers to explain how their large load study procedures account for a load's operating characteristics across the full year.",
+      "concern": "Study procedures should account for the load across the full year.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "Because FILI has no fixed cap, the expected curtailment hours, megawatts, and duration for each arrangement will matter to load and generation developers, including to the bankability of projects.",
+      "concern": "Expected curtailment should be stated in each FILI agreement.",
+      "bins": [
+        "pr:flex",
+        "rg:caiso"
+      ],
+      "page": 13
+    },
+    {
+      "id": 5,
+      "text": "Software that runs these evaluations in every study is what makes alternative technologies practical to consider.",
+      "concern": "Automated studies make it practical to weigh alternative transmission technologies.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 9
+    },
+    {
+      "id": 6,
+      "text": "These large load proceedings are among the Commission’s first opportunities to act on that direction, and ThinkLabs encourages the Commission to treat them as an early step toward the section 2110 rulemaking.",
+      "concern": "Ties the proceedings to the new statutory direction on automated queue studies.",
+      "bins": [
+        "topic:automated-study-tools"
+      ],
+      "page": 11
+    },
+    {
+      "id": 7,
+      "text": "recognize that site-specific, full-year, contingency-level study methods are available now and can be completed within the 60- to 90-day timelines the Commission has proposed, and should be the default for large load studies; and",
+      "concern": "Asks FERC to make full-year contingency studies the default.",
+      "bins": [
+        "pr:study",
+        "topic:automated-study-tools"
+      ],
+      "page": 14
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Supports CAISO's flexible interconnection option",
+      "stance": "support",
+      "description": "ThinkLabs supports CAISO's FILI proposal and says its terms should rest on accurate, timely studies.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Full-year studies fit the 60 to 90 days",
+      "stance": "support",
+      "description": "The filer says automated, site-specific, full-year, contingency-level studies are available now and should be the default for large load studies.",
+      "quote_ids": [
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "State expected curtailment in agreements",
+      "stance": "mixed",
+      "description": "The filer says each FILI agreement should state expected curtailment hours, megawatts and duration from an interconnection study, so projects can be financed.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "topic:automated-study-tools",
+      "name": "Link studies to the section 2110 rulemaking",
+      "stance": "support",
+      "description": "The filer says Congress has directed FERC toward computing tools in interconnection studies and that these proceedings are an early step.",
+      "quote_ids": [
+        6,
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5031",
+  "proceeding": "sc-caiso",
+  "docket": "EL26-71-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5031_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

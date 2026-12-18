@@ -1178,6 +1178,72 @@
   "tokens": 3359
  },
  {
+  "accession": "20261217-5066",
+  "slug": "rec-20261217-5066",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "Individual No Affiliation",
+  "filed": "2026-12-17",
+  "title": "Comments of Norman L. Barfoot re North American Electric Reliability Corporation's 11/16/2026 Petition for Approval of Reliability Standards to Support the…",
+  "source_text": "sources/filings/text/20261217-5066_001.txt",
+  "tokens": 855
+ },
+ {
+  "accession": "20261217-5107",
+  "slug": "rec-20261217-5107",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "Individual No Affiliation",
+  "filed": "2026-12-17",
+  "title": "Comments of Persistence Analytics Group LLC regarding evidence continuity and material-change revalidation for computational load reliability standards",
+  "source_text": "sources/filings/text/20261217-5107_001.txt",
+  "tokens": 1000
+ },
+ {
+  "accession": "20261217-5112",
+  "slug": "rec-20261217-5112",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "Individual No Affiliation",
+  "filed": "2026-12-17",
+  "title": "Persistence Analytics Group LLC submits Certificate of Service for the 12/17/2026 comments regarding evidence continuity and material-change revalidation…",
+  "source_text": "sources/filings/text/20261217-5112_001.txt",
+  "tokens": 1280
+ },
+ {
+  "accession": "20261217-5210",
+  "slug": "rec-20261217-5210",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "Advocates for Consumer Regulated Electricity",
+  "filed": "2026-12-17",
+  "title": "Comments of Advocates for Consumer Regulated Electricity in response to North American Electric Reliability Corporation's 11/16/2026 Petition for Approval…",
+  "source_text": "sources/filings/text/20261217-5210_001.txt",
+  "tokens": 318
+ },
+ {
+  "accession": "20261217-5216",
+  "slug": "rec-20261217-5216",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "Individual No Affiliation",
+  "filed": "2026-12-17",
+  "title": "Comments of Yung-Fu Chiang in support of approval of the proposed Computational Load Reliability Standards",
+  "source_text": "sources/filings/text/20261217-5216_001.txt",
+  "tokens": 350
+ },
+ {
+  "accession": "20261217-5256",
+  "slug": "rec-20261217-5256",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "EdgeConneX, Inc.",
+  "filed": "2026-12-17",
+  "title": "Motion to Intervene and Comments of EdgeConneX, Inc. re North American Electric Reliability Corporation's Petition for Approval of Reliability Standards to…",
+  "source_text": "sources/filings/text/20261217-5256_001.txt",
+  "tokens": 3184
+ },
+ {
   "accession": "20261203-5115",
   "slug": "rec-20261203-5115",
   "proceeding": "nyiso-large-load",
@@ -1707,6 +1773,17 @@
   "tokens": 2816
  },
  {
+  "accession": "20261217-5081",
+  "slug": "rec-20261217-5081",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-531-000",
+  "filer": "Vanderpool Energy Design LLC",
+  "filed": "2026-12-17",
+  "title": "Comments of Vanderpool Energy Design LLC re PJM Interconnection, L.L.C.’s proposed tariff revisions addressing large loads",
+  "source_text": "sources/filings/text/20261217-5081_001.txt",
+  "tokens": 490
+ },
+ {
   "accession": "20261202-5030",
   "slug": "rec-20261202-5030",
   "proceeding": "pjm-tos-large-load",
@@ -1837,6 +1914,28 @@
   "title": "Comments of Verrus LLC on California Independent System Operator Corporation’s 11/16/2026 filing",
   "source_text": "sources/filings/text/20261216-5435_001.txt",
   "tokens": 2594
+ },
+ {
+  "accession": "20261217-5031",
+  "slug": "rec-20261217-5031",
+  "proceeding": "sc-caiso",
+  "docket": "EL26-71-000",
+  "filer": "ThinkLabs AI, Inc.",
+  "filed": "2026-12-17",
+  "title": "Motion to Intervene and Comments of ThinkLabs AI, Inc. on the California Independent System Operator Corporation's 11/16/2026 filing",
+  "source_text": "sources/filings/text/20261217-5031_001.txt",
+  "tokens": 3728
+ },
+ {
+  "accession": "20261217-5040",
+  "slug": "rec-20261217-5040",
+  "proceeding": "sc-caiso",
+  "docket": "EL26-71-000",
+  "filer": "Tapestry",
+  "filed": "2026-12-17",
+  "title": "Comments of Tapestry re California Independent System Operator Corporation’s 11/16/2026 Large Load Tariff Amendment",
+  "source_text": "sources/filings/text/20261217-5040_001.txt",
+  "tokens": 17469
  },
  {
   "accession": "20261123-5193",
@@ -2069,6 +2168,17 @@
   "title": "Motion to Intervene, Protest, and Request for Clarification of Tract Holding Company I, LLC re Midcontinent Independent System Operator, Inc.’s 11/16/2026…",
   "source_text": "sources/filings/text/20261216-5441_001.txt",
   "tokens": 4622
+ },
+ {
+  "accession": "20261217-5199",
+  "slug": "rec-20261217-5199",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filer": "Hoosier Energy Rural Electric Cooperative, Inc.",
+  "filed": "2026-12-17",
+  "title": "Motion to Intervene and Comments of Hoosier Energy Rural Electric Cooperative, Inc. on the Large Load Review, Cost Recovery and Transmission Services Filing…",
+  "source_text": "sources/filings/text/20261217-5199_001.txt",
+  "tokens": 9215
  },
  {
   "accession": "20260629-5029",

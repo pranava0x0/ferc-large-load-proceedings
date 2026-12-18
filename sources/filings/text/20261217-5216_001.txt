@@ -1,0 +1,34 @@
+--- PAGE 1 ---
+FEDERAL ENERGY REGULATORY COMMISSION
+Docket No. RD27-3-000
+Comments of Yung-Fu Chiang (Individual)
+Evidence Sufficiency and Model Applicability for Computational Load Reliability Standards
+I support approval of the proposed Computational Load Reliability Standards (CLO-001-1, CLO-002-1 and
+CLO-003-1). I respectfully request that the Commission encourage NERC to develop nonbinding
+implementation examples within the standards' existing allocation of responsibilities.
+1. Event reconstruction (CLO-003-1 R6-R7). R6 specifies UTC device-clock accuracy within +/-1 ms. R7
+requires 20-calendar-day retrievability, including the recording day, and delivery within 15 calendar days of
+a request unless the requestor grants an extension. If other timing errors are zero and no tighter
+relative-clock bound is established, a recorded difference of +1 ms permits a true event-time difference of
+[-1, +3] ms. An example should address timing quality, record-window coverage and completeness,
+indeterminate ordering, and optional metadata accompanying the required formats.
+2. Recovery-model applicability (CLO-001-1 R7-R11). R8.1.1 includes post-disturbance recovery, and
+R8.2.2 places modeling detail within the Planning Coordinator's requirements developed with its
+Transmission Planner. An example should document applicability across initial thermal margin, stored
+energy, cooling and IT restoration, and recharge or control modes when material to the
+point-of-interconnection response. It should allow sufficient aggregate representations, distinguish R11
+parameter verification from predictive validation under stated study conditions, and align updates with the
+distinct R7 qualified-change and R11.2.2 dynamic-response triggers.
+3. Purpose-specific evidence (CLO-002-1 R1-R3, R8-R9). R1-R3 already allocate operational data
+specifications, while R8-R9 address instruction compliance, exceptions and inability notifications. A
+cross-standard example should distinguish operational telemetry, measured physical response and
+compliance records, mapping each decision to timing, retrievability, evidence retention, responsibility and
+secure access without restricting required data requests.
+These examples would support implementation without delaying approval, expanding mandatory field
+testing, or uniformly requiring proprietary thermal-state disclosure. The timing example is illustrative; no
+site-specific operational finding or field validation is claimed.
+Respectfully submitted, Yung-Fu Chiang (Individual) | yungfu@mtyche.com
+ORCID: https://orcid.org/0009-0002-6534-6363
+December 17, 2026 (U.S. Eastern Time)
+References: NERC, CLO-001-1, R7-R11 (pp. 4-6); CLO-002-1, R1-R3 and R8-R9 (pp. 2-5); CLO-003-1,
+R6-R7 (pp. 4-5). Page numbers refer to the standalone standards.

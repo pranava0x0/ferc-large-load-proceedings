@@ -1,0 +1,65 @@
+{
+  "accession": "20261217-5210",
+  "filer": "Advocates for Consumer Regulated Electricity",
+  "org_type": "other",
+  "target": "NERC's petition to approve reliability standards CLO-001-1, CLO-002-1 and CLO-003-1 for computational load",
+  "overall_summary": "Advocates for Consumer Regulated Electricity asks FERC to state that the standards do not apply to data centers with no electrical connection to the bulk power system. It says the definition of a Computational Load Site seems to do this already, and an explicit statement would remove doubt.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "We encourage the Commission to expressly exclude from the proposed standards data centers that are fully electrically isolated from the Bulk Power System, regardless of their size, operating characteristics, or internal voltage levels.",
+      "concern": "Asks FERC to exclude fully islanded data centers from the standards.",
+      "bins": [
+        "topic:islanded-data-centers"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "A fully islanded data center could instantaneously lose thousands of megawatts of load or generation without creating an electrical disturbance on the Bulk Power System.",
+      "concern": "An islanded site cannot disturb the bulk power system.",
+      "bins": [
+        "topic:islanded-data-centers"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "The Commission should take care to avoid creating regulatory uncertainty that might discourage such investments.",
+      "concern": "Uncertainty could deter investment in islanded power systems.",
+      "bins": [
+        "topic:islanded-data-centers"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:islanded-data-centers",
+      "name": "Exclude fully islanded data centers",
+      "stance": "mixed",
+      "description": "The filer supports the standards and asks for one clarification. It wants the order to say they do not apply to computational load with no direct or indirect connection to the bulk power system.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5210",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5210_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}
