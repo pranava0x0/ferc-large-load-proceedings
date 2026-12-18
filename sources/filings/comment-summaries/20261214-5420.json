@@ -1,0 +1,79 @@
+{
+  "accession": "20261214-5420",
+  "filer": "New York Power Authority",
+  "org_type": "other",
+  "target": "NYISO's large load filing",
+  "overall_summary": "NYPA acknowledges the collaboration behind NYISO's filing and asks for clarifying edits. It wants the tariff to say that nothing in it waives NYPA's status as a non-jurisdictional entity under section 201(f) of the Federal Power Act and that cost allocation, security and recovery for NYPA and LIPA follow their own legal requirements.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NYPA emphasizes, however, that the proposed LLIP must not be construed to imply that NYPA has waived its non-jurisdictional status under section 201(f) of the FPA",
+      "concern": "LLIP must not waive NYPA's non-jurisdictional status.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "For NYPA and LIPA, as non-jurisdictional transmission owners, all agreements and related actions concerning the allocation and recovery of costs for required Attachment Facilities and Network Upgrades—including the posting of security, the charging and recovery of assigned costs, and related construction and other agreements will be governed by each applicable authority’s then-current legal requirements, standards, procedures, business practices, and form agreements.",
+      "concern": "Proposed tariff language for NYPA and LIPA cost and security agreements.",
+      "bins": [
+        "th:retail",
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "Incorporation of Tariff provisions recognizing NYPA and LIPA’s statuses as a non-jurisdictional entities under section 201(f) of the FPA will be minor clarifications of the NYISO’s and NYTOs’ proposed LLIP tariff provisions",
+      "concern": "The edits are minor and do not change the proposal.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Preserve non-jurisdictional status",
+      "stance": "mixed",
+      "description": "Asks for tariff language confirming that NYPA and LIPA remain non-jurisdictional and that their cost recovery and security agreements follow their own legal requirements.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Own rules for NYPA cost agreements",
+      "stance": "mixed",
+      "description": "Asks that cost allocation, security and recovery agreements for NYPA and LIPA be governed by their own authorities' requirements.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5420",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5420_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "retail"
+    ],
+    "rg": []
+  }
+}

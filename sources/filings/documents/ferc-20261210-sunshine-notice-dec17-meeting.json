@@ -1,0 +1,26 @@
+{
+ "slug": "ferc-20261210-sunshine-notice-dec17-meeting",
+ "kind": "Sunshine Act meeting notice",
+ "summary": "FERC’s Dec 10 notice lists the agenda for its Dec 17, 2026 open meeting. Item E-1 groups the PJM co-location dockets: EL25-49-003 and -000, AD24-11-002, EL25-20-002, ER26-1479-001 and ER26-1088-001 and -002.",
+ "points": [
+  {
+   "point": "Item E-1 lists FERC’s co-location inquiry beside the PJM dockets.",
+   "quote": "Large Loads Co-Located at Generating Facilities",
+   "pg": 3
+  },
+  {
+   "point": "FERC can drop an item from the agenda without a new notice.",
+   "quote": "Items listed on the agenda may be deleted without further notice.",
+   "pg": 1
+  }
+ ],
+ "throughLine": {
+  "relation": "context",
+  "anchors": [],
+  "text": "The agenda for the Dec 17 meeting where FERC took up the PJM co-location dockets. It lists none of the six show cause dockets."
+ },
+ "themes": [
+  "colo",
+  "procedure"
+ ]
+}

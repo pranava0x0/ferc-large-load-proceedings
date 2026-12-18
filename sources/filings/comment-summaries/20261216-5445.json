@@ -1,0 +1,57 @@
+{
+  "accession": "20261216-5445",
+  "filer": "Google LLC",
+  "org_type": "data_center",
+  "target": "CAISO's large load tariff amendment",
+  "overall_summary": "Google supports CAISO's pragmatic approach, including grandfathering of existing customers, and its flexible interim load interconnection. It asks FERC to accept CAISO's proposed tariff revisions.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Google supports CAISO’s pragmatic approach to these issues, including its reasonable grandfathering of existing customers in a manner that respects reliance interests and investments made under the rules in effect at the time.",
+      "concern": "Supports the approach and grandfathering.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "For the reasons discussed below, Google respectfully requests that the Commission accept CAISO’s proposed tariff revisions.",
+      "concern": "Accept CAISO's revisions.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Accept CAISO's tariff revisions",
+      "stance": "support",
+      "description": "Supports CAISO's approach, including grandfathering, and asks FERC to accept the revisions.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5445",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5445_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

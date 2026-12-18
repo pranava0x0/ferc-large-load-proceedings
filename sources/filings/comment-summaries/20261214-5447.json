@@ -1,0 +1,79 @@
+{
+  "accession": "20261214-5447",
+  "filer": "The City of New York",
+  "org_type": "other",
+  "target": "the New York Transmission Owners' large load filing",
+  "overall_summary": "The City supports the goal of making large loads bear their costs and protecting existing customers from stranded costs. It asks FERC to reject the transmission owners' 15-year recovery approach and require large loads to pay all interconnection costs upfront, as generators do.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The City supports the NYTOs’ goal of ensuring that Large Loads bear the costs they impose on the transmission system and agrees that the Commission must protect existing customers from stranded cost exposure associated with Large Load-related interconnection costs and transmission investments.",
+      "concern": "Shares the goal of protecting existing customers.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "In contrast, upfront funding would eliminate the risk of any under-recovery and stranded costs, as well as the need for security, reconciliations and other accounting mechanisms, and remedies.",
+      "concern": "Upfront funding removes stranded cost risk.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "the Commission should reject the NYTOs’ proposal and instead direct that Large Loads be required to pay all interconnection costs at the time the interconnection work occurs.",
+      "concern": "Reject the proposal and require upfront payment.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Require upfront payment",
+      "stance": "oppose",
+      "description": "Asks FERC to reject the 15-year recovery proposal and require large loads to pay all interconnection costs when the work occurs, as generators do.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Upfront funding replaces security",
+      "stance": "oppose",
+      "description": "Says upfront payment removes the need for security, true-ups and remedies that the proposal depends on.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5447",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-529-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5447_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": []
+  }
+}

@@ -1,0 +1,56 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+​PJM Interconnection, L.L.C. | Docket No. ER27-531-000 
+​COMMENTS OF VANDERPOOL ENERGY DESIGN LLC 
+​I. Introduction and Interest of the Filer 
+​Vanderpool Energy Design LLC ("Vanderpool"), based in Ulster, Pennsylvania, submits these 
+comments regarding PJM Interconnection, L.L.C.'s ("PJM") proposed tariff revisions addressing 
+large loads and co-located / load-related filings in Docket No. ER27-531-000. Vanderpool is an 
+architectural and energy-systems intellectual property firm developing modular reference 
+architectures—including the V-L Fortress architecture—for behind-the-meter generation, 
+boundary thermal/acoustic management, and dynamic load-buffering interfaces. 
+​While Vanderpool does not operate as a physical utility or general construction contractor, our 
+engineering work focuses directly on the physical and electrical interface between large, volatile 
+computational loads (such as high-density AI clusters) and bulk electric or local generation 
+systems. From that engineering vantage point, Vanderpool supports clear, objective boundary 
+standards that protect grid reliability and everyday ratepayers while allowing well-engineered 
+behind-the-meter and islanded systems to operate predictably. 
+​II. Large Computational Loads Require Boundary-Level Engineering Standards, Not Just 
+Capacity Rules 
+​Large AI and high-performance compute facilities behave differently from traditional steady-state 
+industrial loads. Synchronized training and inference cycles can introduce rapid step changes 
+and high-frequency electrical transients alongside sharp thermal shifts. 
+​If a large load is interconnected or co-located without engineered boundary controls, it can 
+stress local distribution and transmission assets, complicate voltage and frequency stability, and 
+create friction during curtailment or islanding events. Conversely, tariff and operational rules that 
+recognize verifiable boundary performance—rather than treating all large loads identically—can 
+reward developers who engineer out grid disturbances at the site perimeter. 
+​III. Key Technical Considerations for Large-Load and Co-Location Frameworks 
+​1. Transient Buffering and Grid-Forming / Islanding Boundaries: Large computational loads 
+should be evaluated not only by steady-state megawatt demand, but also by ramp rates, step-
+change behavior, and ride-through / islanding capability. Systems equipped with fast electrical 
+buffering, grid-forming controls, and deterministic curtailment/islanding transitions can reduce 
+sudden stress on shared grid assets during system emergencies or transitions. 
+​2. Coupled Thermal and Acoustic Siting Realities: Behind-the-meter and co-located power 
+projects frequently stall due to local water constraints, heat-rejection limits, and noise rules. 
+Reference architectures that pair closed-loop thermal management (zero evaporative water 
+draw) with acoustic and buffer-discharge controls help projects site cleanly near load centers 
+without shifting environmental or community burdens onto surrounding neighbors. 
+​3. Clear Telemetry and Verification: Where large loads claim behind-the-meter support, load-
+curtailment readiness, or islanding capability, tariff frameworks should rely on transparent, 
+auditable metering and operational verification so reliability expectations match real-world 
+performance. 
+​IV. Conclusion
+--- PAGE 2 ---
+​Vanderpool Energy Design LLC appreciates the Commission's and PJM's ongoing work to 
+address large computational loads and co-location in Docket No. ER27-531-000. Establishing 
+clear, engineering-grounded boundary and reliability expectations will help ensure that large-
+load growth supports grid stability and protects consumers while enabling innovative, self-
+contained energy architectures. 
+​Respectfully submitted, 
+​Richard L.D. Vanderpool 
+Founder & Principal Architect 
+Vanderpool Energy Design LLC 
+Ulster, PA

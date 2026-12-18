@@ -1,5 +1,9 @@
 # backlog.md
 
+- **Add EL27-21 and EL27-27 to the sweep baseline (2026-12-17, medium).** The auction-forecast complaint and the
+  PJM states' governance complaint are outside `sources/filings/sheet-baseline.json`, so `refresh.sh --sweep` does
+  not read them. Read each full sheet with `tools/sweep-show-cause.mjs` from its filing date, reconcile, and add the
+  candidate baseline entries. Until then, sweep them by hand each run.
 - **Collect RM26-4 comments filed after June 24 (2026-09-24, medium; carried from closed PR #21).** The analyzed
   corpus ends June 24. September accessions `20260908-5076` and `20260914-0001` were seen on the docket sheet
   and are not in `sources/`. Reconcile the whole period since, download bodies, assign manifest buckets, then
@@ -347,6 +351,7 @@ Recommended next steps, in order:
   data, route and app at 220 KB gzip. Main reached 219.7 KB on Dec 11 and the Dec 13 merge sits under it by
   well under 1 KB after trimming new copy. Each refresh adds timeline text to `core-data.js`; move older
   timeline events or source notes out of the first-load file, or raise the budget on purpose with a note.
+  Raised again on Dec 17, from 228 to 232 KB, for the Dec 17 evening pass; the structural move is still open.
 
 ## From the 2026-12-13 redesign (four sections)
 

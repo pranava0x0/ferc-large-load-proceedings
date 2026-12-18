@@ -1,0 +1,468 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+Midcontinent Independent System 
+Operator, Inc. 
+) 
+) 
+) 
+) 
+Docket No. ER27-526-000 
+ 
+COMMENTS OF CONSTELLATION ENERGY GENERATION, LLC 
+Pursuant to the Federal Energy Regulatory Commission’s (“Commission”) November 18, 
+2026 notice in the above-captioned proceeding, Constellation Energy Generation, LLC 
+(“Constellation”)1 submits these comments on the November 16, 2026 filing by the Midcontinent 
+Independent System Operator, Inc. (“MISO”) and the MISO Transmission Owners (the “Omnibus 
+Filing”).2 The Omnibus Filing is MISO’s principal response to the Commission’s June 18, 2026 
+order to show cause concerning large loads in the MISO region.3 It proposes revisions to its 
+Transmission, Energy and Operating Reserve Markets Tariff (“Tariff”) to implement a new Large 
+Load Project Review (“LLPR”) study process, two pro forma cost recovery agreements, a public 
+dashboard of large load upgrade costs, a Firm Service Step Up (“FSSU”) process, and a new 
+Interim Network Integration Transmission Service (“Interim NITS”). 
+The Omnibus Filing reflects a serious effort to answer the Commission’s preliminary 
+findings on a tight schedule, and it gets several key elements right. However, MISO’s proposal 
+nonetheless leaves several issues unresolved that, if not addressed, will undercut the timely and 
+non-discriminatory service the Show Cause Order set out to secure.  
+ 
+1 Constellation has separately moved to intervene in this proceeding. 
+2 Large Load Review, Cost Recovery and Transmission Services Filing of Midcontinent Independent System 
+Operator, Inc. and the MISO Transmission Owners, Docket No. ER27-526-000 (Nov. 16, 2026). Citations to the 
+“Transmittal Letter” are to MISO’s transmittal letter in that filing. Citations to the “Proposed Tariff” are to the clean 
+Tariff records submitted as Tab B. 
+3 Midcontinent Indep. Sys. Operator, Inc., 195 FERC ¶ 61,212 (2026) (“Show Cause Order”).
+--- PAGE 2 ---
+2 
+ 
+The stakes are high in MISO. Commission staff found that MISO had the fastest data center 
+growth of any region in the country, with data center capacity growing at a 43% compound annual 
+rate since 2020.4 Behind those numbers are communities counting on new investment and 
+businesses, hospitals, and public agencies that increasingly depend on the computing those 
+facilities provide. And each of those projects starts the same way: with a request to the local 
+Transmission Owner, and a clock the customer cannot see.  
+The Commission has seen this story before. In Order No. 888, it found that utilities that 
+owned the transmission system could refuse to deliver their competitors’ power, or deliver it on 
+worse terms than they gave themselves, and the Commission therefore required open access under 
+filed, non-discriminatory tariffs.5 When the generator interconnection process later became its own 
+bottleneck, the Commission did not rely on the good intentions of transmission providers. It 
+required standard, filed interconnection procedures, grounding that requirement in the same 
+findings of undue discrimination that supported Order No. 888,6 and when queues backed up again, 
+it added firm study deadlines.7 Large load connections and transmission service are the next 
+chapter. The gatekeeper is again the incumbent utility, that utility again may have a commercial 
+stake in who gets through the gate and when, and the remedy is again the same: transparent rules 
+ 
+4 Id. at P 8.  
+5 See Promoting Wholesale Competition Through Open Access Non-Discriminatory Transmission Servs. by 
+Pub. Utils.; Recovery of Stranded Costs by Pub. Utils. & Transmitting Utils., Order No. 888, 75 FERC ¶ 61,080, 
+1991–1996 FERC Stats. & Regs., Regs. Preambles ¶ 31,036 (1996), order on reh’g, Order No. 888-A, 78 FERC 
+¶ 61,220, 1996–2000 FERC Stats. & Regs. ¶ 31,048 , order on reh’g, Order No. 888-B, 81 FERC ¶ 61,248 (1997), 
+reh’g denied, Order No. 888-C, 82 FERC ¶ 61,046 (1998), aff’d in relevant part sub nom. Transmission Access Policyy 
+Study Grp. v. FERC, 225 F.3d 667 (D.C. Cir. 2000), aff’d sub nom. New York v. FERC, 535 U.S. 1 (2002). 
+6 Standardization of Generator Interconnection Agreements & Procs., Order No. 2003, 104 FERC ¶ 61,103, 
+at PP 1, 4 (2003), order on reh’g, Order No. 2003-A, 106 FERC ¶ 61,220, order on reh’g, Order No. 2003-B, 109 
+FERC ¶ 61,287 (2004), order on reh’g, Order No. 2003-C, 111 FERC ¶ 61,401 (2005), aff’d sub nom. Nat’l Ass’n of 
+Regul. Util. Comm’rs v. FERC, 475 F.3d 1277 (D.C. Cir. 2007), cert. denied, 552 U.S. 1230 (2008). 
+7 Improvements to Generator Interconnection Procs. & Agreements, Order No. 2023, 184 FERC ¶ 61,054, 
+limited order on reh’g, 185 FERC ¶ 61,063 (2023), order on reh’g & clarification, Order No. 2023-A, 186 FERC 
+¶ 61,199 (2024), aff’d sub nom. Advanced Energy United v. FERC, 185 F.4th 186 (D.C. Cir. 2026).
+--- PAGE 3 ---
+3 
+ 
+in the Tariff, with deadlines that apply to all.  The Omnibus Filing gets MISO most of the way 
+there, but the targeted changes below would finish the job.  
+I. 
+BACKGROUND 
+In the Show Cause Order, the Commission preliminarily found that MISO’s Tariff lacks 
+“provisions that address, with sufficient clarity and consistency, how MISO and/or the 
+Transmission Owners will timely study (i.e., within 60-90 days of receiving the request) the 
+provision of transmission service to Eligible Customers on behalf of large loads.”8 The 
+Commission expressed concern that the absence of clear and consistent procedures would lead to 
+“disputes over a variety of issues—e.g., study timelines and delays,”9 and it directed MISO and 
+the Transmission Owners to address application and study procedures, cost transparency and cost 
+recovery, and new transmission services for flexible large loads, among other matters.10 
+The Commission recognized that the Transmission Owners may be primarily responsible 
+for conducting the studies that determine whether a large load can be served and what Network 
+Upgrades are needed, and it did not seek to alter that allocation of rights and responsibilities.11 
+That allocation matters, because in MISO, “transmission owners play the lead role in managing 
+and connecting load and have their own study procedures and requirements,” and, with limited 
+exceptions, those procedures are not in the Tariff.12  The Commission also made clear that its 
+concerns extend to every path by which a large load comes onto the system, including where a 
+large load seeks a new or modified delivery point as an unbundled retail transmission service 
+ 
+8 Show Cause Order at P 39. 
+9 Id. at P 55. 
+10 Id. at PP 39-41, 66, 94-105. 
+11 Id. at P 52. 
+12 Id. at P 21.
+--- PAGE 4 ---
+4 
+ 
+customer.13 As the Commission explained, its findings also apply to the study process for 
+unbundled retail transmission service requests by end-use large load customers, as allowed by state 
+law or voluntary utility rules.14 
+MISO has responded through a series of filings under section 205 of the Federal Power Act 
+(“FPA”), culminating in the Omnibus Filing and a companion filing proposing Grid Responsive 
+Integration Transmission Service in Docket No. ER27-527-000.15 MISO states that it does not 
+intend to file a separate answer in the proceeding under section 206 of the FPA and that, if the 
+Commission finds an issue has not been fully addressed, compliance directives in the relevant 
+section 205 docket “would be the most efficient and appropriate vehicle for further action.”16 The 
+issues raised here can therefore be resolved in this docket. 
+MISO proposed LLPR as the required core study process for new loads of 50 MW or more 
+and for existing loads increasing by at least 25 MW.17 MISO proposes to run three LLPR cycles a 
+year. To enter the LLPR, an applicant must pay a $250,000 non-refundable application fee and a 
+$100,000 study deposit, and it may not change the requested service or MW quantity once its 
+application is filed.18 A valid application must include the “Transmission Owner’s Interconnection 
+Study Report,” describing the Transmission Owner’s study scope, its steady-state and dynamic 
+analysis, required mitigation, the alternative transmission technologies it considered, and, where 
+upgrades are needed, each Large Load Network Upgrade and its estimated cost.19 Once this pre-
+ 
+13 Id. at P 40. 
+14 Id. at P 39 n.123. 
+15 See Transmittal Letter at 1-2, 4, 8-11. 
+16 Omnibus Filing, Tab F at 1. 
+17 Proposed Tariff, Attachment FF § I.D.1.c.ii.b. 
+18 Id., Attachment FF §§ I.D.1.c.ii, I.D.1.c.iii.a-b; Transmittal Letter at 14-18. 
+19 Proposed Tariff, Attachment FF § I.D.1.c.iii.b.2.d.
+--- PAGE 5 ---
+5 
+ 
+application phase with the Transmission Owner is complete and a complete application is 
+submitted to MISO, MISO expects analysis, mitigation, and the study report to take approximately 
+90 days. But MISO’s timing estimate expressly excludes the pre-application study activity 
+involving the relevant Transmission Owner.20 The pre-application phase—which is not accounted 
+for in MISO’s estimated timeframe—requires completion of an interconnection study and 
+electromagnetic transient studies conducted by the Transmission Owner to identify required 
+upgrades.21 
+II. 
+COMMENTS 
+A. 
+The Commission Should Require Enforceable Timelines and a Dispute Path 
+for the Transmission Owner’s Pre-Application Work 
+1. 
+The LLPR makes the Transmission Owner’s study a precondition to 
+applying but sets no deadline for it.  
+Under MISO’s existing Expedited Project Review process, only Transmission Owners may 
+submit requests. MISO now proposes “that only Large Load Transmission Customers (in 
+collaboration with the Transmission Owner) may submit an application to the LLPR process.”22 
+On its face, that change appears to put the customer in control of its own request. In practice, the 
+customer cannot file without the Transmission Owner. The application must include the 
+Transmission Owner’s Interconnection Study Report, the Transmission Owner’s identification of 
+required upgrades, and the Transmission Owner’s cost estimates.23 MISO also requires 
+ 
+20 Omnibus Filing, Tab C, Prepared Direct Testimony of Jeanna Furnish at 12:4-8 (“Furnish Testimony”). 
+21 See Furnish Testimony at 6:21-7:21. 
+22 Transmittal Letter at 10; see also id. at 14. 
+23 Proposed Tariff, Attachment FF § I.D.1.c.iii.b.2.d.
+--- PAGE 6 ---
+6 
+ 
+electromagnetic transient (“EMT”) work to be completed in the pre-application phase.24 An 
+application without these items is not valid.25 
+MISO is clear that this front-end collaboration is what makes the LLPR fast: “[i]t is also 
+critical that the parties collaborate prior to submitting the Large Load Application to MISO so that 
+MISO may complete the LLPR study process on its accelerated timeline.”26 But the proposed 
+Tariff imposes no corresponding obligation on the Transmission Owner. It does not require the 
+Transmission Owner to acknowledge a request, to begin its study, to deliver its report, or to identify 
+upgrades and costs by any date. MISO’s witness confirms that the roughly 90-day LLPR study 
+period “does not include the pre-application phase, which may take as long as necessary.”27 
+2. 
+The proposal places every consequence of delay on the customer. 
+Once a customer submits an application to MISO, every LLPR deadline binds the 
+customer, and missing one has real consequences. The customer has ten business days to cure 
+deficiencies and five business days to correct errors found later. If it misses either, its application 
+is “deemed withdrawn” and its $250,000 fee is lost.28 The requested service and MW quantity 
+cannot be changed.29  
+The imbalance continues into the study itself. When MISO identifies transmission issues, 
+the Transmission Owner has 15 business days to propose solutions and costs, and 10 more business 
+days if MISO identifies additional issues. If the issues are not resolved in time, the customer—not 
+the Transmission Owner who may have failed to timely respond—bears the consequence: “the 
+ 
+24 Furnish Testimony at 8:15-16. 
+25 Proposed Tariff, Attachment FF § I.D.1.c.iii.c. 
+26 Transmittal Letter at 18. 
+27 Furnish Testimony at 12:7-8. 
+28 Proposed Tariff, Attachment FF § I.D.1.c.iii.c; Transmittal Letter at 18. 
+29 Proposed Tariff, Attachment FF § I.D.1.c.ii.
+--- PAGE 7 ---
+7 
+ 
+Large Load Application will be withdrawn and the project will be removed from the LLPR 
+study.”30 In other words, under MISO’s proposal, a customer’s application is deemed withdrawn, 
+and fee forfeited, even when a deadline is missed that only the Transmission Owner can meet. That 
+is not a just and reasonable allocation of risk. 
+3. 
+Unbounded Transmission Owner discretion invites the delay and 
+discrimination the Show Cause Order sought to prevent. 
+The Commission instituted this proceeding because the lack of clear, filed study procedures 
+risks delay, disputes over timelines, and inconsistent treatment of similarly situated customers.31 
+The Commission found that study timelines of 60 to 90 days appeared reasonable.32 A firm clock 
+on MISO’s portion of the work does not achieve that objective if the Transmission Owner’s portion 
+of the work, which comes first and is a precondition to MISO’s effort, has no clock at all. The 
+customer’s total time to service is the sum of both. 
+In MISO, the Transmission Owner that controls the pre-application study is often affiliated 
+with the load-serving entity (“LSE”) that would serve the load, or with generation that would 
+compete to serve it. In MISO areas with retail choice, a competitive supplier serving a large 
+customer must rely on the utility, acting as Transmission Owner, to perform the study that opens 
+the door to service. In each case, the entity that controls the timing of the study typically has a 
+commercial interest in the outcome. Where load interconnection has been left to unfiled practices, 
+as it was for co-located load in PJM Interconnection, L.L.C., customers have experienced 
+ 
+30 Proposed Tariff, Attachment FF § I.D.1.c.iii.e; see also Furnish Testimony at 14:10–15:2. 
+31 Show Cause Order at PP 39, 55. 
+32 Id. at P 63.
+--- PAGE 8 ---
+8 
+ 
+inconsistent procedures, shifting timetables, delay, and little practical or timely means to 
+challenge.33 
+To prevent such delays, the Commission’s open access policies require clear rules that 
+remove the opportunity for discrimination and make performance measurable. As discussed above, 
+the Commission confronted the same problem when addressing generator interconnection 
+requirements and addressed it with standardized, filed procedures and enforceable study 
+deadlines.34 The same approach should be applied here.  
+Fixing this gap does not require the Commission to alter the allocation of study 
+responsibilities between MISO and the Transmission Owners.35 The Transmission Owners would 
+continue to perform the pre-application studies. However, the Tariff should lay out clear rules and 
+deadlines for when that study work must be completed and repercussions if it is not timely 
+completed.  The Commission should direct targeted Tariff revisions to address these concerns. 
+B. 
+The Tariff Should Confirm that Any Eligible Customer, Including a 
+Competitive Retail Supplier, May Use the LLPR on a Non-Discriminatory 
+Basis 
+The LLPR is open only to a “Large Load Transmission Customer,” which the Proposed 
+Tariff defines as “[a] Transmission Customer taking or requesting to take Transmission Service on 
+behalf of a Large Load.”36 That definition is not, by its terms, limited to the incumbent 
+Transmission Owner that, absent retail choice, serves the load as its LSE. MISO’s filing, however, 
+describes the Large Load Transmission Customer as “commonly the LSE,”37 and nothing in the 
+ 
+33 See, e.g., Complaint Requesting Fast Track Processing of Constellation Energy Generation, LLC, Docket 
+No. EL25-20-000 (Nov. 22, 2024) (explaining that the lack of applicable rules in PJM’s tariff led to significant delays 
+and increasing costs to serve fully isolated co-located large loads). 
+34 See Order No. 2003 & Order No. 2023. 
+35 See Show Cause Order at P 52. 
+36 Proposed Tariff, Module A § 1.L. 
+37 Transmittal Letter at 14.
+--- PAGE 9 ---
+9 
+ 
+Proposed Tariff addresses how a Transmission Owner must treat a pre-application request from a 
+Large Load Transmission Customer that is neither the Transmission Owner nor its affiliate. 
+That gap matters in MISO as retail choice is available in parts of the region, including in 
+Illinois and, on a limited basis, Michigan. In those areas, a large customer may be served by a 
+competitive supplier rather than the Transmission Owner, and the supplier, or the customer itself 
+where state law allows unbundled retail transmission service, will need to request Transmission 
+Service on the load’s behalf. The Commission was clear that the problem it identified—the lack of 
+clear and consistent Tariff procedures for timely studying requests for transmission service on 
+behalf of large loads—is not limited to requests made by incumbent Transmission Owners.38  It 
+defined the provision of transmission service on behalf of large loads to include requests by a large 
+load for a new or modified delivery point as an unbundled retail transmission service customer, 
+and it stated that its preliminary findings “also apply to the study process for unbundled retail 
+transmission service requests by end-use large load customers, as allowed by state law or voluntary 
+utility rules.”39 
+To ensure that a Transmission Owner cannot give priority to its affiliate’s requests during 
+the pre-application phase and that competitive suppliers and the customers they serve do not face 
+the uncertainty and potential for discrimination the Show Cause Order sought to eliminate, the 
+Tariff should be clear that such suppliers may act as the Large Load Transmission Customer. Thus, 
+the Commission should direct MISO to make clear in the Tariff that: (1) any Eligible Customer 
+that will take Transmission Service on behalf of a Large Load, including a competitive retail 
+supplier or an end-use customer taking unbundled retail transmission service where permitted by 
+ 
+38 Show Cause Order at P 39. 
+39 Id. at P 40 & P 39 n.123.
+--- PAGE 10 ---
+10 
+ 
+state law, may serve as the Large Load Transmission Customer; and (2) the Transmission Owner 
+must process pre-application requests on the same terms and timelines regardless of the identity or 
+affiliation of the requesting customer and regardless of the load’s configuration, including whether 
+it is co-located with generation. This clarification does not intrude on state authority over retail 
+service. It simply ensures that, where state law permits a customer to be served by someone other 
+than the incumbent Transmission Owner, the Commission-jurisdictional study process is open to 
+that customer on equal, non-discriminatory terms. 
+C. 
+The Commission Should Direct MISO to Allow More Flexible Timing for 
+FSSU and Interim NITS 
+FSSU and Interim NITS are intended to speed service to loads that ramp up in phases,40 
+but several proposed timing rules may limit that benefit. Under proposed Attachment FF Section 
+I.D.3, a customer “may only commence service for one incremental Load block per Year,” and 
+firm service for an incremental block begins only “after the start of the Planning Year following 
+approval of the Firm Service Step Up request.”41 The Planning Year begins June 1.42 Incremental 
+Interim NITS may begin in the current Planning Year, but only if the load was included in the 
+Planning Resource Auction for the applicable Season.43 
+Under MISO’s proposal, depending on when a study is approved, a load that MISO has 
+already determined can be served by the system on a firm basis could wait the better part of a year 
+to actually begin that service. A load that ramps in more than one step per year could be held back 
+further. For a customer that has already made it through the pre-application phase and the LLPR 
+ 
+40 Transmittal Letter at 37-38. 
+41 Proposed Tariff, Attachment FF § I.D.3. 
+42 Proposed Tariff, Module A § 1.P (definition of “Planning Year”); Omnibus Filing, Tab D, Prepared Direct 
+Testimony of Zhaoxia Xie at 9:4-13 (“Xie Testimony”). 
+43 Xie Testimony at 9:14-20.
+--- PAGE 11 ---
+11 
+ 
+study, a further delay seems unjustified especially where MISO has already determined the system 
+can support the service.  Moreover, such a delay is inconsistent with the Commission’s recognition 
+that flexible service arrangements could help timely interconnect flexible large loads.44 
+MISO has explained that the June 1 start date ensures the load is properly included in the 
+resource adequacy construct,45 but MISO’s resource adequacy construct is now seasonal. Planning 
+Reserve Margin Requirements are set for each Season, and the Planning Resource Auction clears 
+for each Season.46 MISO already uses Season-level inclusion as the test for Interim NITS. It is not 
+apparent why firm increments could not likewise begin at the start of the next Season, at least 
+where the LSE shows it has secured the necessary Zonal Resource Credits, whether through the 
+auction, a Fixed Resource Adequacy Plan, or bilateral arrangements. 
+Constellation does not ask the Commission to reject these provisions, and it is reasonable 
+for MISO to begin with a conservative design. But the fixes needed here are narrow, and they build 
+on the seasonal test MISO already applies to Interim NITS. A stakeholder evaluation conducted 
+before many loads have completed the LLPR and begun to ramp would have little experience to 
+draw on. The Commission should therefore direct MISO, on compliance, to revise Attachment FF 
+Section I.D.3 to (1) allow an approved firm FSSU increment to commence at the start of the next 
+Season, rather than only at the start of the next Planning Year, where MISO’s studies show the 
+system can support the service and the LSE demonstrates that it has secured the necessary Zonal 
+Resource Credits for that Season; and (2) allow more than one incremental Load block to 
+commence in a Year where MISO’s studies support it. If MISO believes either change cannot be 
+ 
+44 Show Cause Order at P 104. 
+45 Xie Testimony at 9:12-13. 
+46 Proposed Tariff, Module A § 1.P (definitions of “Planning Reserve Margin Requirement” and “Planning 
+Resource Auction”).
+--- PAGE 12 ---
+12 
+ 
+implemented without additional stakeholder review or system changes, it should be required to 
+explain why in its compliance filing and to commit to a date certain for filing the necessary Tariff 
+revisions. 
+D. 
+Material Terms Should Be in the Tariff, Not Left to the Business Practice 
+Manuals or Transmission Owner Discretion 
+Under the rule of reason, practices that significantly affect rates, terms, and conditions of 
+service, and that are realistically susceptible of specification, must be included in the tariff.47 The 
+Show Cause Order’s central finding was that MISO’s large load practices were not described in 
+the Tariff with sufficient clarity and consistency.48 MISO itself recognized that its existing Tariff 
+provisions “do not provide a consistent or transparent framework to evaluate” large loads and the 
+interested parties “face uncertainty regarding applicable criteria, study assumptions, data 
+requirements, and post-interconnection obligations.”49 Moving material terms into the Business 
+Practice Manuals (“BPMs”), or leaving them to Transmission Owner discretion, would continue 
+the uncertainty.  Yet several terms that will significantly affect a customer’s cost, schedule, and 
+service are left to the BPMs or to the Transmission Owner’s discretion despite being readily 
+susceptible of specification. 
+Timelines and Dispute Path for Pre-Application Work.  As discussed in Part II.A, above, 
+the Commission should require MISO to specify timelines and a dispute path for the pre-
+application work that must occur in coordination with the Transmission Owner before a Large 
+ 
+47 City of Cleveland v. FERC, 773 F.2d 1368, 1376 (D.C. Cir. 1985). 
+48 Show Cause Order at P 39. 
+49 
+Id. 
+at 
+P 
+29 
+(citing 
+MISO, 
+Issue 
+Submission 
+Report 
+(Apr. 
+15, 
+2026), 
+https://cdn.misoenergy.org/New%20Issue%20-
+%20Large%20Load%20Interconnection%20Reliability%20Requirements748710.pdf).
+--- PAGE 13 ---
+13 
+ 
+Load Transmission Customer may submit an application to the LLPR process. These important 
+guardrails on Transmission Owner cooperation should be in the Tariff. 
+EMT study triggers. Every application must include EMT models, but MISO states that 
+EMT studies “will only be required for specific Large Load projects based on information MISO 
+will provide and the level of detail will be described in the BPM.”50 Because EMT work must be 
+done before an application can be filed, determining whether an EMT study is required can add 
+significant time and cost to the pre-application phase. The criteria for requiring one should be in 
+the Tariff. 
+Dashboard update frequency. Transmission Owners must “regularly update” the cost data 
+posted on MISO’s dashboard “as set forth in” a BPM.51 The dashboard is MISO’s principal answer 
+to the Commission’s cost transparency concerns, and it is only as useful as its data is current. The 
+Tariff should require updates at least quarterly and after each LLPR cycle. 
+Stakeholder comment period. LLPR upgrades are deemed approved for MISO 
+Transmission Expansion Plan purposes no earlier than the end of the stakeholder comment period, 
+the length of which is set in the BPM.52 Because that period can determine when a project is 
+approved, and therefore when construction can begin, its maximum duration should be specified 
+in the Tariff. 
+Control and protection requirements. MISO states that “[t]he Transmission Owner 
+determines additional control technologies or protection systems needed for the particular 
+arrangement” under Interim NITS, at the customer’s expense.53 While it is reasonable for MISO 
+ 
+50 Transmittal Letter at 17 n.66. 
+51 Proposed Tariff, Attachment FF § I.D.1.c.iv. 
+52 Proposed Tariff, Attachment FF §§ I.D.1.c.iii.f, I.D.1.c.iii.h. 
+53 Transmittal Letter at 39.
+--- PAGE 14 ---
+14 
+ 
+to require customers taking non-firm service to have the equipment needed to stay within approved 
+limits, leaving those requirements entirely to the Transmission Owner invites inconsistent and 
+potentially excessive demands, particularly where the Transmission Owner or its affiliate competes 
+to serve the load. The Tariff should include objective, non-discriminatory criteria for these 
+requirements, limit them to what is reasonably necessary to keep the customer within its approved 
+limits, and require a written explanation, subject to MISO review, when a Transmission Owner 
+imposes them. 
+BPMs remain the right place for implementation detail. But each of these items can 
+determine whether, when, and at what cost a customer receives service, and each belongs in the 
+Tariff. 
+III. 
+CONCLUSION 
+For the reasons above, the Commission should require MISO to submit a compliance filing 
+that (1) establishes Transmission Owner pre-application deadlines, a dispute path to MISO, 
+protection against forfeiture for Transmission Owner delay, and public reporting of Transmission 
+Owner performance; (2) confirms that any Eligible Customer, including a competitive retail 
+supplier or an end-use customer taking unbundled retail transmission service, may serve as the 
+Large Load Transmission Customer on non-discriminatory terms; (3) permits firm FSSU 
+increments to commence at the start of a Season, and more than one incremental Load block to 
+commence in a year, where MISO’s studies support it; and (4) places the material terms identified 
+in Part II.D, above, in the Tariff.
+--- PAGE 15 ---
+15 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Respectfully submitted, 
+ 
+ 
+/s/ Linda S. Kizuka 
+Christopher A. Wilson  
+Vice President, Federal Regulatory Affairs 
+Constellation Energy Generation, LLC 
+250 Massachusetts Ave. NW, Suite 760 
+Washington, D.C. 20001 
+FERCe-filings1@constellation.com 
+December 16, 2026 
+Linda S. Kizuka 
+Assistant General Counsel 
+Constellation Energy Generation, LLC  
+250 Massachusetts Avenue, N.W., Suite 760 
+Washington, DC  20001 
+Linda.Kizuka@constellation.com 
+Seth T. Lucia  
+Assistant General Counsel 
+Constellation Energy Generation, LLC 
+250 Massachusetts Avenue NW, Suite 760 
+Washington, D.C. 20001 
+703-399-9803 
+seth.lucia@constellation.com 
+Counsel for Constellation Energy 
+Generation, LLC
+--- PAGE 16 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have on this 16th day of December 2026 served a copy of the 
+foregoing upon all parties on the service list in this proceeding in accordance with Rule 2010 of 
+the Commission’s Rules of Practice and Procedure, 18 C.F.R. § 385.2010. 
+ 
+/s/ Sara Gordon 
+Constellation Energy Generation, LLC

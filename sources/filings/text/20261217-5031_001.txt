@@ -1,0 +1,411 @@
+--- PAGE 1 ---
+1 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+California Independent System Operator Corporation 
+) 
+Docket Nos. ER27-532-000 
+ 
+) 
+EL26-71-000 
+Southern California Edison Company 
+) 
+ER27-508-000 
+Pacific Gas and Electric Company 
+) 
+ER27-513-000 
+San Diego Gas & Electric Company 
+) 
+ER27-521-000 
+ 
+MOTION TO INTERVENE AND COMMENTS OF THINKLABS AI, INC. 
+Under Rules 212 and 214 of the Commission’s Rules of Practice and Procedure,1 
+ThinkLabs AI, Inc. (“ThinkLabs”) submits comments on the November 16, 2026 filing of the 
+California Independent System Operator Corporation (“CAISO”)2 and on the related filings of 
+CAISO’s participating transmission owners (“PTOs”), which respond to the Commission’s order 
+directing CAISO and the PTOs to address how their tariffs provide for studying and serving 
+large loads (“Show Cause Order”).3 
+I. SUMMARY 
+The Commission’s Show Cause Order aims to address the twin major challenges to the 
+electric system: the growth of large loads driven largely by AI data center development and the 
+lack of transmission infrastructure needed to serve those loads. The Commission addresses this, 
+in part, by establishing transmission service requirements and asking each Independent System 
+Operator (“ISO”) and Regional Transmission Organization (“RTO”) to assess and, as necessary, 
+ 
+118 C.F.R. §§ 385.212, 385.214 (2026). 
+2Cal. Indep. Sys. Operator Corp., [Title of Filing], Docket No. ER27-532-000 (Nov. 16, 2026) (“CAISO Filing”). 
+Page citations are to CAISO’s transmittal letter. 
+3Cal. Indep. Sys. Operator Corp., 195 FERC ¶ 61,214 (2026) (“Show Cause Order”).
+--- PAGE 2 ---
+2 
+reform their transmission and interconnection study processes to facilitate more timely 
+interconnection, including by capitalizing on the potential that load flexibility can have in 
+reducing infrastructure needs. In ThinkLabs' view, these reforms serve two related ends: using 
+the existing grid to its full capacity, and getting the location, timing, and solution right for any 
+capacity that must be added, whether through load flexibility, co-located resources, alternative 
+transmission technologies, or new transmission. Such changes turn on a sequence of questions. 
+Where does the existing system already have room for new load, and what would a specific load 
+do to it, in which hours and under which contingencies? Where a request cannot be served as 
+proposed, which solutions, from load flexibility to planned upgrades, would allow it to be served, 
+and when? Interconnection studies must be designed to answer these questions, and to evaluate 
+the full range of solutions, rather than defaulting to new facilities. In particular, the Commission 
+asked ISOs, RTOs, and associated transmission owners to develop study processes that can be 
+completed within 60 to 90 days, that account for loads able to limit their withdrawals, and that 
+consider alternative transmission technologies.4 
+While studies of that kind have historically taken months, advances in high-performance 
+computing, advanced algorithms, artificial intelligence, secure cloud platforms, and agentic 
+workflows have enabled the development and deployment of new tools that can transform and 
+drastically accelerate these processes. Software tools, including systems developed by 
+ThinkLabs, are in use at U.S. utilities today that can run power flow for every hour of the year 
+over several years and test large numbers of contingencies. These tools first calculate a load’s 
+impact on the system, then, where constraints bind, evaluate the solutions that could relieve 
+them, from load flexibility and co-located resources to topology changes, alternative 
+ 
+4Show Cause Order at PP 38, 59–61.
+--- PAGE 3 ---
+3 
+transmission technologies, and upgrades. The results come back in minutes, can be checked 
+against conventional tools, and can be rerun as the queue changes. For example, working with 
+two large U.S. utilities, ThinkLabs has identified more than 6 GW of new large loads, across 35+ 
+projects, that can connect on existing grid infrastructure. That capacity combines firm service 
+with flexible interconnection solutions that define where, when, and how much flexibility each 
+project needs. For a U.S. transmission developer, ThinkLabs evaluated expansion plans to serve 
+more than 350 GW of new load in under an hour. 
+ThinkLabs supports the Commission’s goals and CAISO’s flexible interconnection 
+option. In acting on these filings, the Commission should take account of what today’s study 
+tools can do, expect interconnection studies to reflect those capabilities, and encourage 
+transmission providers to use that analysis both to set flexible service terms and to choose among 
+the full range of solutions for each request. Part III describes those capabilities in the order a 
+study uses them, from finding available capacity to choosing a solution, and how each bear on 
+the Commission’s objectives. Part IV addresses the direction Congress gave the Commission in 
+the Bipartisan American Affordability and Jobs Act (“BAAJA”), and Part V applies these points 
+to CAISO’s filing.  
+II. THINKLABS AND ITS INTEREST IN THESE PROCEEDINGS 
+ThinkLabs hereby moves to intervene in Docket Nos. ER27-532-000, ER27-508-[000], 
+ER27-513-[000], and ER27-521-[000].5 
+ThinkLabs develops power system study software that combines full AC power flow, 
+high-performance computing, and AI to automate studies for utilities, grid operators, and 
+ 
+5ThinkLabs also offers these comments for the Commission’s consideration in Docket No. EL26-71-000, where it 
+does not seek to intervene and does not seek party status.
+--- PAGE 4 ---
+4 
+developers. Its tools run load and generation interconnection studies and cluster studies, find 
+unused capacity on the existing grid, model load flexibility and the dispatch of co-located 
+generation and storage, simulate transmission and distribution systems together, and generate 
+and optimize transmission expansion options. ThinkLabs automated interconnection studies as 
+part of its work with the U.S. Department of Energy (“DOE”). ThinkLabs works with Southern 
+California Edison Company (“SCE”), one of the PTOs in these proceedings, as well as multiple 
+other major utilities and a U.S. transmission developer.  
+Utilities use ThinkLabs’ software to perform the kinds of load and generator 
+interconnection studies these filings address. How those studies are defined here will affect how 
+ThinkLabs’ customers use its tools and how quickly the loads they study can be served. 
+ThinkLabs’ position is set out in these comments. Its motion is timely and will not delay the 
+proceedings or prejudice any party. 
+Communications regarding these proceedings should be addressed to: 
+Lauren Randall 
+Head of Policy 
+ThinkLabs AI, Inc. 
+244 Fifth Avenue, Suite 2850 
+New York, NY 10001 
+lauren.randall@thinklabs.ai 
+III. STUDY TOOLS IN USE TODAY CAN PRODUCE THE STUDIES THE SHOW 
+CAUSE ORDER CONTEMPLATES 
+In its Show Cause Order, the Commission expressed concern that unclear study processes 
+may not “fully capture the transmission system impacts” of large loads6 and may lead to disputes 
+over “how the transmission service needed on behalf of the large load is studied” and “the lack 
+ 
+6Show Cause Order at P 53.
+--- PAGE 5 ---
+5 
+of transparency in how studies are performed.”7 It also recognized that, for loads willing to limit 
+their withdrawals, “additional informational and study requirements may be necessary to account 
+for the dynamic nature of these types of loads.”8 
+Study tools in use today can address each of these concerns within the timelines the 
+Commission has proposed. ThinkLabs describes below several capabilities of its software and 
+how each supports the Commission’s objectives. These results come from transmission-level 
+work for multiple U.S. utilities, a U.S. transmission developer, and distribution and sub-
+transmission studies at SCE. ThinkLabs’ underlying method uses a full AC power flow model 
+that enables hourly power flow analysis over the full utility network model, repeated for each 
+contingency. ThinkLabs does not offer these examples to argue that its tools are uniquely 
+capable of addressing the grid’s challenges. Rather, these examples and capabilities, which are 
+part of a broader ecosystem of technological advancements, reflect what is achievable today. 
+Taken together, they show that study tools available today can find capacity the existing system 
+already has; capture a large load’s full impact, across every hour of the year and hundreds of 
+thousands of contingencies; evaluate the full range of solutions, from load flexibility to 
+alternative transmission technologies and upgrades; and produce results engineers can inspect 
+and reproduce, all well within a 60- to 90-day window. These tools can also help avoid 
+unnecessary transmission investment, protecting the customers who would otherwise pay for it. 
+A. Automated Interconnection Studies Can Meet Accelerated Timelines Without 
+Sacrificing Engineering Rigor or Data Security. 
+ 
+7Id. at P 54. 
+8Id. at P 59.
+--- PAGE 6 ---
+6 
+Interconnection studies have become a bottleneck. For generation, the median project 
+built in 2025 took 61 months from interconnection request to commercial operation, compared 
+with 36 months in 2015, and the median request took about 45 months just to reach an 
+interconnection agreement.9 Many studies still depend on manual steps: engineers build study 
+cases, run a limited set of system conditions, review the results, and start over when a request 
+changes or a project leaves the queue. Advanced study tools can shorten that work from months 
+to minutes, with engineers still reviewing and approving the results. 
+In its work with DOE, ThinkLabs automated interconnection studies that had taken 
+months to complete manually, reducing them to minutes. In another example, ThinkLabs’ 
+software analyzed optimal transmission expansion plans for more than 350 GW of new load in 
+under an hour for a U.S. transmission developer, work that takes the developer 2 to 3 months 
+with its current process. One of such analyses screened more than 10,000 greenfield bus-pair 
+options, narrowed them to 200 viable line candidates, and produced 15 optimized, buildable 
+portfolios, each addressing thermal and voltage violations under contingency. 
+Grid planners and grid operators do not need to trade engineering rigor for speed. 
+ThinkLabs solves full AC power flow, the same nonlinear equations conventional planning tools 
+use, on both transmission networks and unbalanced three-phase distribution feeders. Every result 
+is a converged solution with its method, model version, and inputs on record, so engineers can 
+check it against their existing tools before they approve it. That rigor holds at scale: for a U.S. 
+utility, ThinkLabs completed a full N-1 contingency analysis on a 100,000-bus transmission 
+ 
+9Joseph Rand et al., Lawrence Berkeley Nat’l Lab., Queued Up: 2026 Edition, Characteristics of Power Plants 
+Seeking Transmission Interconnection As of the End of 2025, at slides 4, 43 (June 2026), 
+https://emp.lbl.gov/publications/queued-2026-edition-characteristics.
+--- PAGE 7 ---
+7 
+network in under a minute. When results can be reproduced in conventional tools, disputes shift 
+from how a study was performed to what it found.  
+B. Automated Studies Can Analyze Every Hour of the Year, Over Multiple Years, in 
+Minutes, Instead of Relying on a Few Worst-Case Snapshots. 
+Conventional interconnection studies examine a limited set of system conditions, 
+typically seasonal peaks, because running every hour of the year for each request has taken too 
+long to fit in a study schedule. ThinkLabs’ work with SCE shows that this tradeoff is no longer 
+necessary. 
+At SCE, ThinkLabs ran a three-year, 8,760-hour power flow across more than 100 
+circuits in 2 minutes, work that previously took weeks. When SCE received a new load 
+energization request, ThinkLabs’ software performed that analysis, identified constraints and 
+violations, evaluated potential solutions, and produced an engineering report, all within 1.5 
+minutes. The same analysis scales to transmission: ThinkLabs runs a multi-year, 8,760-hour 
+power flow on a large transmission network in under 10 seconds, work that takes hours with 
+conventional tools.  
+This capability matters because the hours that limit a large load interconnection are not 
+always the peak hours. A study limited to summer and winter peak conditions may reject 
+capacity that is available for most of the year, or miss the off-peak hour in which a constraint 
+actually binds. Full-year analysis gives transmission providers a more complete picture of a large 
+load’s impact, and of the service a flexible load can offer, well within a 60- to 90-day window. 
+The Commission should require transmission providers to explain how their large load study 
+procedures account for a load's operating characteristics across the full year.
+--- PAGE 8 ---
+8 
+C. Automated Studies Can Test Contingencies at Scale. 
+Contingencies, not normal operation, are what limits how much load a location can 
+interconnect reliably. But evaluating contingencies has historically been time-intensive, thereby 
+limiting the number of scenarios that can be evaluated.  As a result, grid operators have had to 
+make simplifying assumptions, and have historically limited analysis to snapshots representing a 
+limited set of supply and demand profiles and infrastructure conditions.   
+Technological advancements allow grid planners to go both deeper and broader. For 
+example, working with one of the largest U.S. utilities, ThinkLabs evaluated more than 750,000 
+N-1-1 contingencies using full AC power flow, with no DC approximation, in under 2 minutes. 
+This is work that normally takes 5 or more hours. At larger scale, ThinkLabs has run one million 
+scenarios in about 10 minutes. By testing relevant contingencies in every hour studied, software 
+tools can help address the Commission’s concern that studies capture a large load’s full impact 
+on the system.10 
+D. Full-Year Studies Can Find Capacity the Existing Grid Already Has. 
+Before a study asks what a new load requires, it can ask what the existing system can 
+already provide. Hourly, contingency-level analysis shows where, and in which hours, the 
+transmission system has room for new load without new facilities. As previously stated, in 
+ThinkLabs’ work with two large U.S. utilities, that analysis identified more than 6 GW of new 
+large loads, across 35+ projects, that can connect on existing grid infrastructure, combining firm 
+service with flexible interconnection terms. 
+ 
+10See Show Cause Order at P 53.
+--- PAGE 9 ---
+9 
+E. Studies Can Evaluate the Full Range of Solutions, From Load Flexibility to Alternative 
+Transmission Technologies and Upgrades. 
+Where a load cannot be served as proposed, the study should identify how it can be: 
+through flexibility, topology changes, alternative transmission technologies, or targeted 
+upgrades. Load flexibility takes several forms, including curtailment, behind-the-meter 
+generation, and co-located or electrically proximate storage.  
+Large load customers cannot elect into flexible service without the tools needed to 
+manage expected curtailment. Yet, investing in such resources—whether that is behind-the-meter 
+generation, electrically proximate storage, or advanced demand management solutions—requires 
+knowing how often, and for how long, a load may be curtailed. Grid operators cannot rely on that 
+flexibility without the same information.  ThinkLabs’ software identifies which facilities limit 
+service to a large load, in which hours and under which contingencies, and calculates how many 
+megawatts of curtailment, storage, or on-site supply would relieve each constraint. In 
+ThinkLabs’ work with two large U.S. utilities, representative projects could be served with 
+roughly 60% to 80% or more of their load on a firm basis, with curtailment needed in under 2% 
+to roughly a third of hours, depending on the project.  Results such as these demonstrate that, if 
+studied accurately, load flexibility “can avoid inefficient and costly transmission system build-
+out,” and can do so with predictable and manageable levels of curtailment.11 
+The Show Cause Order contemplates that alternative transmission technologies will be 
+evaluated “using models that are capable of evaluating the transmission system to accurately 
+account for” them, with an explanation when they are not chosen.12 Software that runs these 
+evaluations in every study is what makes alternative technologies practical to consider. Each 
+ 
+11Show Cause Order at P 104. 
+12Id. at PP 60–61; see also id. at P 126.
+--- PAGE 10 ---
+10 
+option can be tested alongside new facilities across every hour studied, without lengthening the 
+study. ThinkLabs’ energization studies for SCE evaluated energy storage and topology 
+switching, technologies that can serve as solutions to the constraints identified. 
+F. Studies That Can Be Rerun On-Demand Turn Interconnection into a Continuous 
+Planning Process. 
+Because a full study can be completed in minutes, it no longer has to be a one-time event 
+tied to a single request or a cluster window. Transmission providers can keep studies current as 
+requests enter and leave the queue, as planned projects come into service, and as system 
+conditions change. Where the utility, the RTO, and the customer can all rely on the same current 
+result for a location, customers can site projects with better information and have less reason to 
+submit the speculative or duplicative requests that the Commission identified as a concern.13  
+The same analysis that sets a customer's curtailment terms also shows planners which upgrades 
+would relieve the underlying constraint. Interconnection studies can therefore inform how 
+planners account for flexible large loads taking the new services, and serve as a bridge to capital 
+and transmission planning. Agentic workflows can extend this across organizations, connecting 
+transmission providers, distribution utilities, and customers around a shared study without 
+exposing CEII. Part IV explains why this matters for the section 2110 rulemaking. 
+IV. CONGRESS HAS DIRECTED THE COMMISSION TOWARD AUTOMATED 
+STUDIES 
+Section 2110 of BAAJA, signed December 3, 2026, directs the Commission to begin a 
+rulemaking within one year to revise its pro forma interconnection procedures “to require public 
+utility transmission providers to share and employ, as appropriate, queue management practices 
+ 
+13Id. at P 55.
+--- PAGE 11 ---
+11 
+with respect to the use of computing technologies, including artificial intelligence, machine 
+learning, and automation, in evaluating and processing interconnection requests, in order to 
+expedite study results.”14 This and related requirements make clear that Congress expects 
+automation to shorten study timelines, including for load interconnection studies. The results in 
+Part III show that such tools are already in use. The same automation also lets interconnection 
+and transmission planning work from a single, current analysis of the system, rather than from 
+separate studies run on separate schedules. These large load proceedings are among the 
+Commission’s first opportunities to act on that direction, and ThinkLabs encourages the 
+Commission to treat them as an early step toward the section 2110 rulemaking. 
+V. CAISO’S FILING 
+A. ThinkLabs Supports CAISO’s Flexible Interconnection Option. 
+ThinkLabs supports CAISO’s flexible interconnection option and the overall direction of 
+its filing. CAISO proposes [Flexible Interim Large Load Interconnection] (“FILI”), a location-
+specific interim option with no fixed temporal or capacity cap, with terms set out in an 
+agreement before energization.15 FILI responds to the Commission’s direction on service for 
+flexible large loads.16 CAISO’s location-specific approach reflects the fact that available capacity 
+differs from one point on the grid to another, and ThinkLabs shares CAISO’s stated aim of 
+making customer flexibility “operationally usable rather than merely aspirational.”17 FILI is one 
+ 
+14Pub. L. No. 119-155, § 2110, [__ Stat. __] (2026). 
+15CAISO Filing at 35–38. 
+16Show Cause Order at PP 104–105. 
+17CAISO Filing at 38.
+--- PAGE 12 ---
+12 
+of several ways to serve large loads sooner, and its value will depend on how well it is studied 
+alongside the others. 
+B. The 60- to 90-Day Study Window Is Achievable. 
+CAISO proposes that PTOs complete large load studies within 60 to 90 days, with 
+CAISO reviewing them monthly and identifying measures that “cannot be dependably 
+implemented.”18 The Commission set the same 60- to 90-day expectation.19 As Part III shows, 
+that window is achievable: new technologies, such as those offered by ThinkLabs, can perform 
+the computation that a study will require in minutes. Full-year, contingency-level studies can 
+show, hour by hour, whether a given measure can be dependably implemented, rather than 
+relying on the limited snapshots that existing approaches examine. Finally, because these studies 
+can be rerun in minutes, PTOs can keep them current as the queue changes, rather than restarting 
+months of work. 
+C. FILI’s Terms Should Be Grounded in Accurate, Timely Studies. 
+Under CAISO’s proposal, each FILI agreement will address, among other things, the 
+conditions that trigger curtailment; notice, response, duration, and restoration; interim operating 
+limits; and the upgrades that will end the load’s curtailable status.20 Most of these terms will be 
+outputs of interconnection studies. Curtailment triggers and interim operating limits will depend 
+on which facilities bind and in which hours, and the upgrades that end a load’s curtailable status 
+will depend on which constraints cause curtailment in the first place. The same studies can show 
+whether alternative transmission technologies or topology changes could end curtailment sooner, 
+ 
+18CAISO Filing at 16–17. 
+19Show Cause Order at PP 38, 62. 
+20CAISO Filing at 37.
+--- PAGE 13 ---
+13 
+or at lower cost, than the upgrade otherwise assumed. Studies of the kind described in Part III 
+can also inform notice, response, and restoration terms by showing how often, and for how long, 
+curtailment is likely to be needed. 
+Because FILI has no fixed cap, the expected curtailment hours, megawatts, and duration 
+for each arrangement will matter to load and generation developers, including to the bankability 
+of projects. Stating those values in each FILI agreement, based on an interconnection study, 
+would give customers a basis for financing projects on interim service and would support the 
+operational requirements the Commission identified.21 
+D. CAISO’s Longer-Term Initiatives. 
+CAISO plans a 2027 initiative on permanent flexible interconnection and a later initiative 
+on loads served by electrically proximate generation.22 Full-year, hourly analysis would help in 
+both, and both are opportunities to link interconnection studies with CAISO’s transmission 
+planning, so that the flexibility a load provides and the upgrades that would replace it are 
+evaluated together. As the Commission evaluates the CAISO and PTO filings, including the 
+balance between near-term implementation and longer-term reform, it should recognize the 
+capabilities of today’s technologies. Moreover, the extended timelines that CAISO is proposing 
+for longer-term reform will provide additional runway for grid operators and transmission 
+owners to adopt and capitalize on today’s capabilities, including any needed operational and 
+human capital changes. 
+ 
+21Show Cause Order at PP 63–64. 
+22CAISO Filing at 38, 41–42; id. § III.F.
+--- PAGE 14 ---
+14 
+VI. CONCLUSION 
+ThinkLabs respectfully asks the Commission to grant its motion to intervene, to consider 
+these comments, and, in acting on these filings, to: 
+1. recognize that site-specific, full-year, contingency-level study methods are available 
+now and can be completed within the 60- to 90-day timelines the Commission has 
+proposed, and should be the default for large load studies; and 
+2. encourage CAISO, the PTOs, and other transmission providers to use that analysis 
+both to set flexible service terms, including permanent flexibility options in the 
+future, and to choose among the full range of solutions for each request, consistent 
+with the direction Congress set in BAAJA. 
+Respectfully submitted, 
+ 
+ 
+ 
+ 
+ 
+ 
+Josh Wong 
+ 
+ 
+ 
+ 
+ 
+Founder & CEO 
+ 
+ 
+ 
+ 
+ 
+ThinkLabs AI, Inc. 
+ 
+ 
+ 
+ 
+ 
+244 Fifth Avenue, Suite 2850 
+ 
+ 
+ 
+ 
+ 
+New York, NY 10001 
+ 
+ 
+ 
+ 
+ 
+josh@thinklabs.ai 
+Dated: December 16, 2026
+--- PAGE 15 ---
+15 
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served the foregoing document upon each person 
+designated on the official service lists compiled by the Secretary in these proceedings. 
+Dated at Toronto, Canada this 16th day of December, 2026. 
+ 
+ 
+Josh Wong 
+Founder & CEO 
+ThinkLabs AI, Inc. 
+244 Fifth Avenue, Suite 2850 
+New York, NY 10001 
+josh@thinklabs.ai

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Comments of BlackFlare, Inc. in support of prompt approval of the five proposed standards and their phased implementation of North American Electric… · full text | FERC Large Load Proceedings</title><meta name="description" content="Comments of BlackFlare, Inc. in support of prompt approval of the five proposed standards and their phased implementation of North American Electric…"><link rel="canonical" href="https://pranava0x0.github.io/ferc-large-load-proceedings/reading/rec-20261217-5459/text.html"><meta property="og:title" content="Comments of BlackFlare, Inc. in support of prompt approval of the five proposed standards and their phased implementation of North American Electric… · full text"><meta property="og:description" content="Comments of BlackFlare, Inc. in support of prompt approval of the five proposed standards and their phased implementation of North American Electric…"><link rel="stylesheet" href="../../css/reading.css?v=79b3386b7f"></head><body><a class="skip" href="#main">Skip to content</a><header><nav aria-label="Site"><a href="../../">FERC Large Load Proceedings</a><a href="../../#filings">Filings</a><a href="../">Documents</a></nav></header><main id="main"><p class="meta">RD27-3-000 · 2026-12-17 · BlackFlare, Inc.</p><h1>Comments of BlackFlare, Inc. in support of prompt approval of the five proposed standards and their phased implementation of North American Electric…</h1><nav class="tools" aria-label="Source material"><a href="./">Back to sections and commentary</a><a href="https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5459">Official source (FERC eLibrary)</a></nav><section id="p-1"><h2>PDF page 1</h2><pre><span class="rh"><span id="section-1"></span>BlackFlare, Inc.     /     RD27-3-000</span>
+<span class="rh">1</span>
+UNITED STATES OF AMERICA
+BEFORE THE
+FEDERAL ENERGY REGULATORY COMMISSION
+Docket No. RD27-3-000
+Petition of the North American Electric Reliability Corporation for Approval of Reliability Standards to Support the Integration of Computational Load and Request for Expedited Action
+
+COMMENTS OF BLACKFLARE, INC.
+<span id="section-2"></span>I.  Executive summary and interest
+BlackFlare, Inc. supports prompt approval of the five proposed standards and their phased implementation. The Commission should encourage NERC to illustrate how planners can test models that show the same initial grid demand and how operators can specify the intended grid effect of a load reduction. NERC should also correct a response deadline in its technical rationale. None of these steps requires delaying approval. BlackFlare is developing modular computing infrastructure that would coordinate dispatchable onsite generation, storage and computing demand. The examples below are engineering illustrations, not claims of field performance.
+
+Each proposed CLO standard applies the facility screen to total connected Load of at least 50 MW supplied through electrical equipment connected at 100 kV or above from one or more points of connection. Low imports do not replace that test. These comments concern implementation, not registration. (NERC Petition, filed Nov. 17, 2026, Accession No. 20261117-5143, Exs. A1–A3, each § A.4.2.1.)</pre></section><section id="p-2"><h2>PDF page 2</h2><pre><span class="rh">BlackFlare, Inc.     /     RD27-3-000</span>
+<span class="rh">2</span>
+<span id="section-3"></span>II.  Test whether one model can represent two operating states
+CLO-001-1 R4.3 and R4.4 address normal and contingency studies for new interconnections and qualified changes. R8.1 already calls for recovery characteristics and expected computing behavior. NERC also discusses parallel generation, battery recharge and generator loss. The question is when a single equivalent load would conceal a material difference. (Ex. A1, pp. 5–7; Ex. D1, p. 10; Ex. H-7, Data Center Load Modeling Technical Reference, pp. 15, 66–67.)
+
+Consider two operating states at one connection, ignoring losses. In state A, demand is 80 MW with no local output. In B, 120 MW of demand less 40 MW of generation produces the same 80 MW import. Assume equal initial reactive interchange. Assume the same voltage dip leaves A unchanged but trips the generator in B and triggers 40 MW of load shedding. Settled imports in B are still 80 MW. If the shed load returns before generation, imports rise to 120 MW where service permits. State A has no corresponding deferred load. An 80 MW reading alone cannot distinguish those futures. Suggested guidance for R4, R8.2.2 and R9: “Where distinct feasible states give the same initial interchange, compare their responses to a common credible disturbance through restoration. Identify the largest difference in withdrawal, when it occurs, and the constraint that limits it. Retain separate cases if combining them changes the study conclusion.”
+
+Include any material recharge of uninterruptible power supplies. If an import limit binds, model the curtailment or isolation that enforces it. Do not subtract generation already represented separately. R11 verifies configurable parameters against equipment design and settings; that check alone does not establish which recovery sequence occurred. (Ex. A1, pp. 7–8.)</pre></section><section id="p-3"><h2>PDF page 3</h2><pre><span class="rh">BlackFlare, Inc.     /     RD27-3-000</span>
+<span class="rh">3</span>
+<span id="section-4"></span>III.  Specify which megawatts an instruction is meant to change
+Assume a site draws 80 MW while consuming 120 MW and generating 40 MW. An operator told to “reduce load by 20 MW” could reduce computing demand to bring total consumption to 100 MW. If an automatic controller also reduces local generation to 20 MW, imports remain at 80 MW. The words could be repeated correctly, yet the system would receive no relief.
+
+CLO-002-1 R14 addresses initial training. R15 requires repetition and issuer confirmation or a request for reissuance for oral two-party, person-to-person Operating Instructions during an Emergency. It excludes single-party to multiple-party burst instructions. Training can clarify the quantity without adding an emergency step. (Ex. A2, pp. 7, 9; Ex. B2, p. 2.)
+
+Suggested example: “If the objective is grid relief, identify the metering point or group, import direction, target or change from a stated baseline, and release condition. For example: Reduce combined net imports at feeds A and B from 80 MW to 60 MW now and hold until released.”
+
+A repeat confirms understanding. Metered performance answers a different question. R8 requires compliance unless physically impossible or contrary to safety, equipment, regulatory or statutory requirements. Under R9, a Computational Load Operator unable to comply must notify the issuer.
+
+Under R1–R7, the Transmission Operator, Balancing Authority or Reliability Coordinator can specify the source, point, timing and accuracy needed. Where material, pair measured imports with an estimate of pending restoration in MW and its expected time range. Identify estimates as such. This need not expose workloads or require a uniform reporting rate. (Ex. A2, pp. 4–7.)</pre></section><section id="p-4"><h2>PDF page 4</h2><pre><span class="rh">BlackFlare, Inc.     /     RD27-3-000</span>
+<span class="rh">4</span>
+<span id="section-5"></span>IV.  Distinguish record retention from delivery
+CLO-003-1 R1 and R4 assign different recording responsibilities. Breaker positions and continuous measurements at the transformer high side or common connection can help test the example in Section II. A power-electronic load reduction need not change breaker position, however. A flat net trace alone cannot establish that no internal change occurred. (Ex. A3, pp. 4–6; Ex. D3, pp. 4–7.)
+
+Timely access matters when records come from different owners. R7.1 requires retrievability for 20 calendar days including the recording day. R7.2 requires delivery within 15 calendar days of a request unless the requestor grants an extension. The Day 6 example in the rationale instead allows 20 days after a request, contrary to the next paragraph. (Ex. A3, pp. 6–7; Ex. D3, p. 8; Ex. F, CLO-003-1 responses, p. 168.) Replace that sentence with: “If a request for the Day 1 data is received on Day 6, provide the data within 15 calendar days of the request unless the requestor grants an extension.” Retain the Day 21 example and the text of R7.
+
+<span id="section-6"></span>V.  Requested Commission action
+BlackFlare requests prompt approval of CLO-001-1, CLO-002-1, CLO-003-1, FAC-001-5 and FAC-002-5 and the associated implementation plans. The Commission should encourage NERC to publish the two nonbinding examples and correct the rationale without changing the proposed obligations.
+
+Respectfully submitted,
+/s/ Thomas McLaughlin
+Thomas McLaughlin, Founder &amp; CEO
+BlackFlare, Inc.
+105 Grandview Road, Boyertown, PA 19512
+(202) 888-3178  |  comms@blkfla.re</pre></section><section id="p-5"><h2>PDF page 5</h2><pre><span class="rh">BlackFlare, Inc.     /     RD27-3-000</span>
+<span class="rh">5</span>
+UNITED STATES OF AMERICA
+BEFORE THE
+FEDERAL ENERGY REGULATORY COMMISSION
+Docket No. RD27-3-000
+<span id="section-7"></span>CERTIFICATE OF SERVICE
+I hereby certify that I have this day served the foregoing document upon each person designated on the official service list compiled by the Secretary in this proceeding. Dated at Boyertown, Pennsylvania, this 17th day of December, 2026.
+
+/s/ Thomas McLaughlin
+Thomas McLaughlin, Founder &amp; CEO
+BlackFlare, Inc.
+105 Grandview Road, Boyertown, PA 19512
+(202) 888-3178  |  comms@blkfla.re</pre></section></main><footer>Independent analysis of public records. <a href="https://pranavaraparla.com" target="_blank" rel="noopener noreferrer">Pranava Raparla</a> · <a href="https://github.com/pranava0x0/ferc-large-load-proceedings" target="_blank" rel="noopener noreferrer">Source repository</a></footer></body></html>

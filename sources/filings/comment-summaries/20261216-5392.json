@@ -1,0 +1,67 @@
+{
+  "accession": "20261216-5392",
+  "filer": "Splight, Inc.",
+  "org_type": "clean_energy",
+  "target": "MISO's large load filing",
+  "overall_summary": "Splight supports MISO's interim network service and asks FERC to direct MISO to revise its filing in three ways. It wants ISO-level performance parameters for control technology that enforces withdrawal limits and benefits for loads whose verified response is faster than the minimum.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Splight supports MISO’s efforts to establish an Interim Network Integration Transmission Service (“Interim NITS”) product that allows large loads to interconnect and take service ahead of the completion of permanent network upgrades, consistent with the Show Cause Order.",
+      "concern": "Supports interim network service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Splight respectfully requests that the Commission, in acting on the MISO Filing, direct MISO to: (a) adopt in its Tariff defined, ISO-level performance parameters for any control technology used to enforce the Interim NITS withdrawal limit",
+      "concern": "Define performance parameters for control technology.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 9
+    },
+    {
+      "id": 3,
+      "text": "Splight accordingly requests that the Commission direct MISO to consider, in this proceeding or a future filing, a mechanism by which a Large Load Transmission Customer whose control technology demonstrates verified response times materially faster than MISO’s minimum requirement may be afforded proportionally greater benefits",
+      "concern": "Reward verified faster response.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Define and reward control technology performance",
+      "stance": "mixed",
+      "description": "Supports interim service and asks for tariff-defined performance parameters and greater benefits for verified faster response times.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5392",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5392_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

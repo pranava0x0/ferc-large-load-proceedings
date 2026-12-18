@@ -1,0 +1,125 @@
+{
+  "accession": "20261217-5459",
+  "filer": "BlackFlare, Inc.",
+  "org_type": "other",
+  "target": "NERC's petition to approve reliability standards CLO-001-1, CLO-002-1 and CLO-003-1 for computational load (RD27-3)",
+  "overall_summary": "BlackFlare supports prompt approval of the standards and their phased implementation. It asks FERC to encourage NERC to publish two nonbinding examples, one on modeling sites with different internal states but the same grid demand and one on stating which megawatts a load reduction instruction should change, and to correct a response deadline in the CLO-003-1 technical rationale.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "BlackFlare, Inc. supports prompt approval of the five proposed standards and their phased implementation.",
+      "concern": "Supports prompt approval of the standards and phased implementation.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Where distinct feasible states give the same initial interchange, compare their responses to a common credible disturbance through restoration.",
+      "concern": "Suggested guidance for studies: compare sites with different internal states but the same initial grid demand.",
+      "bins": [
+        "topic:implementation-examples"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "An 80 MW reading alone cannot distinguish those futures.",
+      "concern": "A single net import figure can hide different recovery paths after a disturbance.",
+      "bins": [
+        "topic:implementation-examples"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "If the objective is grid relief, identify the metering point or group, import direction, target or change from a stated baseline, and release condition.",
+      "concern": "Suggested example: an operating instruction should name the metering point, target and release condition.",
+      "bins": [
+        "topic:operating-instructions-capability",
+        "topic:implementation-examples"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "The Day 6 example in the rationale instead allows 20 days after a request, contrary to the next paragraph.",
+      "concern": "The CLO-003-1 technical rationale conflicts with R7.2 on the data delivery deadline.",
+      "bins": [
+        "topic:records-and-recording"
+      ],
+      "page": 4
+    },
+    {
+      "id": 6,
+      "text": "The Commission should encourage NERC to publish the two nonbinding examples and correct the rationale without changing the proposed obligations.",
+      "concern": "Asks FERC to encourage two examples and a rationale correction with no change to obligations.",
+      "bins": [
+        "topic:implementation-examples",
+        "topic:records-and-recording"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Approve promptly with phased implementation",
+      "stance": "support",
+      "description": "The filer supports prompt approval of all five standards and their phased implementation, and says its requests need not delay approval.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:implementation-examples",
+      "name": "Publish two nonbinding examples",
+      "stance": "mixed",
+      "description": "The filer asks FERC to encourage NERC to publish a study example for equal-demand operating states and an example of a load reduction instruction that names the metering point and target.",
+      "quote_ids": [
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "key": "topic:operating-instructions-capability",
+      "name": "State which megawatts an instruction changes",
+      "stance": "mixed",
+      "description": "The filer says an instruction to reduce load can leave grid imports unchanged if local generation also drops, so training should name the metering point, target and release condition.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:records-and-recording",
+      "name": "Correct the data delivery deadline in the rationale",
+      "stance": "mixed",
+      "description": "The filer says the CLO-003-1 rationale example allows 20 days after a request while R7.2 requires delivery within 15 calendar days, and offers replacement text.",
+      "quote_ids": [
+        5,
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5459",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5459_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

@@ -2276,15 +2276,15 @@
         return '<button type="button" class="who-chip" data-theme="' + esc(t.key) + '" aria-pressed="false" title="' + esc(t.gloss) + '">' + esc(t.label) + ' <span class="mono">' + counts[t.key] + "</span></button>";
       }).join("") + '</div></div><div class="fg-live-row"><p class="fg-live" role="status" aria-live="polite"></p><button type="button" class="fg-kw" hidden></button><button type="button" class="fg-clear" hidden>Clear filter</button></div>';
     var find = '<div class="fg-find"><label for="fg-q">Find a document</label><input type="search" id="fg-q" placeholder="Filer, docket or any word" autocomplete="off" /></div>';
-    var group = function (g) {
-      return '<details class="fgroup" id="fg-' + esc(g.id) + '"><summary class="fg-sum"><span class="fg-h" role="heading" aria-level="3">' + esc(g.title) +
+    var group = function (g, i) {
+      return '<details class="fgroup" id="fg-' + esc(g.id) + '" data-ord="' + i + '" data-q="' + esc((g.title + " " + g.docket).toLowerCase()) + '"><summary class="fg-sum"><span class="fg-h" role="heading" aria-level="3">' + esc(g.title) +
         ' <span class="fg-docket mono">' + esc(g.docket) + '</span></span><span class="fg-n">Latest' +
         ' <span class="mono">' + esc(fmtISO(g.newest).replace(/, \d{4}$/, "")) + "</span></span></summary>" +
         '<div class="fg-body">' + linkLine(R, g.link, "fg-link") +
         (g.about ? '<p class="fg-about">' + esc(g.about) + "</p>" : "") + (g.status ? '<p class="fg-status">' + esc(g.status) + "</p>" : "") +
         (g.ca ? '<details class="ca" data-ca="' + esc(g.id) + '"><summary class="ca-sum"><span class="ca-t">Comment analysis</span> <span class="ca-n">' + g.ca.filings + (g.ca.filings === 1 ? " filing" : " filings") + " read, " + g.ca.issues + (g.ca.issues === 1 ? " issue" : " issues") +
           '</span></summary><div class="ca-body"><p class="cm-loading" role="status">Loading the analysis…</p></div></details>' : "") +
-        // A heading says what the rows are: the documents on this proceeding's docket sheet.
+        // The rows are the documents on this proceeding's docket sheet.
         '<h4 class="fg-docs-h">Filings in ' + esc(g.docket) + "</h4>" +
         '<div class="fdocs">' + docSections(R, g) + "</div></div></details>";
     };
@@ -2358,6 +2358,12 @@
       else if (!active && g.hasAttribute("data-auto")) { g.removeAttribute("data-auto"); if (!g.querySelector(".fdoc[open]")) g.open = false; }
     });
     panel.querySelectorAll(".fg-mkt").forEach(function (el) { el.hidden = !active; });
+    // A proceeding the search names leads its market.
+    panel.querySelectorAll(".st-pane").forEach(function (p) {
+      var gs = [].slice.call(p.querySelectorAll(":scope>.fgroup")), end = gs.length && gs[gs.length - 1].nextSibling,
+        k = function (g) { return (matchesWords(g, words) ? 0 : 1e3) + +g.dataset.ord; };
+      gs.sort(function (a, b) { return k(a) - k(b); }).forEach(function (g) { p.insertBefore(g, end); });
+    });
     // A search that leaves one document opens it: the answer, not a list of one.
     if (q && shown === 1) { var only1 = panel.querySelector(".fdoc:not([hidden])"); if (only1 && !only1.open) { only1.setAttribute("data-auto-open", ""); only1.open = true; } }
     // A search or theme filter looks across every pane, not only the open one.

@@ -1,0 +1,81 @@
+{
+  "accession": "20261214-5499",
+  "filer": "New York State Public Service Commission",
+  "org_type": "state_commission",
+  "target": "the New York Transmission Owners' large load filing",
+  "overall_summary": "The New York Public Service Commission supports the transmission owners' proposal to keep existing state-approved retail delivery rates for large loads and defers to its own Energize NY proceeding. It asks FERC to approve the tariff amendments and recognize that the proceeding will refine retail rates and cost allocation.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The NYSPSC supports the NYTOs’ proposed revision to Section 5 of the OATT to maintain existing rates approved by the NYSPSC with respect to the retail access framework to Large Loads and Eligible Customers serving Large Loads.",
+      "concern": "Supports keeping existing state-approved retail rates.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": null
+    },
+    {
+      "id": 2,
+      "text": "As discussed below, the NYSPSC supports the NYTOs’ proposed amendments to the NYISO OATT, and adherence to the well-established principle of cooperative federalism and allocation of jurisdictional responsibilities under the FPA, which provides for the NYSPSC’s authority to set just and reasonable retail delivery rates for end-use customers, including Large Loads.",
+      "concern": "Supports the amendments and cooperative federalism.",
+      "bins": [
+        "th:retail",
+        "pr:cost"
+      ],
+      "page": null
+    },
+    {
+      "id": 3,
+      "text": "Accordingly, the Commission should approve the OATT amendments proposed by the NYTOs and recognize that the outcome of the Energize NY Development proceeding would allow the NYSPSC to further refine retail rates and ensure Large Loads are appropriately allocated costs in a just and reasonable manner.",
+      "concern": "Approve the amendments and let the state proceeding refine rates.",
+      "bins": [
+        "th:retail",
+        "pr:cost"
+      ],
+      "page": null
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Respect state retail rate authority",
+      "stance": "support",
+      "description": "Supports maintaining existing state-approved retail rates and the state's authority to set delivery rates for large loads.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "State proceeding allocates large load costs",
+      "stance": "support",
+      "description": "Says the Energize NY proceeding will refine retail rates so large loads are allocated costs in a just and reasonable manner.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5499-2",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-529-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5499_002.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "retail"
+    ],
+    "rg": []
+  }
+}

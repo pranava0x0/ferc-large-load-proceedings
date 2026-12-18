@@ -1,0 +1,140 @@
+{
+  "accession": "20261217-5390",
+  "filer": "ON Energy Storage, Inc.",
+  "org_type": "other",
+  "target": "NERC's petition to approve reliability standards CLO-001-1, CLO-002-1 and CLO-003-1 for computational load (RD27-3)",
+  "overall_summary": "ON.energy moves to intervene and supports approval of the proposed standards as filed on an expedited basis. It makes five recommendations that it says are not conditions of its support: confirm that regional or local disturbance requirements can be more stringent, acknowledge NERC's explanation of R8 on modeling the complete site, encourage guidance on R7 qualified changes, encourage model validation requirements, and encourage technology-neutral performance requirements in Project 2026-03.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ON.energy supports the proposal and urges the Commission to approve it as filed on an expedited basis.",
+      "concern": "Supports approval as filed on an expedited basis.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "None is a condition of ON.energy’s support, requires a change to any proposed standard, or should delay approval.",
+      "concern": "Its recommendations are not conditions of its support.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The Commission should confirm that approval of the proposed Reliability Standards does not preclude additional or more stringent regional or local disturbance performance requirements",
+      "concern": "Asks FERC to confirm that regional or local requirements can be more stringent.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "A facility designed to remain connected through a disturbance should be modeled as it will perform, and a facility that will trip or transfer its load should be modeled that way as well.",
+      "concern": "Models should represent the complete site as it will perform.",
+      "bins": [
+        "topic:implementation-guidance"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "The Commission should encourage NERC to promote consistent implementation through guidance, while accommodating legitimate differences among planning areas.",
+      "concern": "Asks for guidance on consistent implementation of R7 qualified changes.",
+      "bins": [
+        "topic:implementation-guidance"
+      ],
+      "page": 7
+    },
+    {
+      "id": 6,
+      "text": "The Commission should encourage NERC to advance that work on a timely basis",
+      "concern": "Asks FERC to encourage timely work on model validation.",
+      "bins": [
+        "topic:model-validation"
+      ],
+      "page": 8
+    },
+    {
+      "id": 7,
+      "text": "It supports their timely development as technology-neutral performance requirements, measured at a consistently defined point of connection",
+      "concern": "Supports technology-neutral ride-through requirements in Project 2026-03.",
+      "bins": [
+        "topic:technology-neutral-standards"
+      ],
+      "page": 8
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Approve as filed on an expedited basis",
+      "stance": "support",
+      "description": "The filer urges approval of the standards, Glossary definitions and implementation plans as filed and says none of its recommendations should delay approval.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Allow stricter regional or local requirements",
+      "stance": "mixed",
+      "description": "The filer asks FERC to confirm that approval does not preclude more stringent regional or local disturbance performance requirements supported by demonstrated reliability needs.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:implementation-guidance",
+      "name": "Model the complete site and guide R7",
+      "stance": "mixed",
+      "description": "The filer asks FERC to acknowledge NERC's explanation of R8 and to encourage guidance for consistent implementation of R7 qualified change definitions.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:model-validation",
+      "name": "Develop model validation requirements",
+      "stance": "mixed",
+      "description": "The filer asks FERC to encourage NERC to advance validation of site models against measured performance in the work plan due March 1, 2027.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:technology-neutral-standards",
+      "name": "Technology-neutral performance requirements",
+      "stance": "support",
+      "description": "The filer supports timely, technology-neutral, performance-based disturbance requirements in Project 2026-03.",
+      "quote_ids": [
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5390",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5390_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "retail"
+    ],
+    "rg": []
+  }
+}

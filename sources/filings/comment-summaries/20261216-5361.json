@@ -1,0 +1,88 @@
+{
+  "accession": "20261216-5361",
+  "filer": "Fluence Energy",
+  "org_type": "clean_energy",
+  "target": "CAISO's large load tariff amendment",
+  "overall_summary": "Fluence supports CAISO's filing and asks FERC to accept it with targeted revisions. It says the filing mentions storage in only three places though storage could do much more of the work asked of large loads, and asks FERC to direct six changes or clarifications through a compliance filing or business practice manuals.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Fluence supports the Filing and asks the Commission to accept it with the targeted revisions proposed below.",
+      "concern": "Accept with targeted revisions.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "Yet the Filing mentions storage in only three places",
+      "concern": "Storage is mentioned in only three places.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Fluence asks the Commission to direct CAISO to make six targeted changes or clarifications, through a compliance filing or its business practice manuals",
+      "concern": "Direct six changes on storage.",
+      "bins": [
+        "pr:flex",
+        "pr:colo"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Accept with targeted revisions",
+      "stance": "mixed",
+      "description": "Supports the filing and asks FERC to accept it with targeted revisions.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Storage in co-located arrangements",
+      "stance": "mixed",
+      "description": "Says storage could do more of the work the filing asks of large loads and asks for clarifications.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Let storage meet service conditions",
+      "stance": "mixed",
+      "description": "Asks for six changes, including letting a load whose onsite battery carries it through a disturbance comply by other means.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5361",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5361_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "accession": "20261217-5386",
+  "filer": "Public Citizen, Inc.",
+  "org_type": "consumer_advocate",
+  "target": "NERC's petition to approve reliability standards CLO-001-1, CLO-002-1 and CLO-003-1 for computational load (RD27-3)",
+  "overall_summary": "Public Citizen applauds NERC's proposed standards but calls the petition inadequate and lists changes it wants FERC to order. They are NERC authority to impose moratoriums on data center interconnections and to order forced curtailment, public notice of data center reliability events and public identification of violators, data centers bearing the compliance costs, and disclosure of whether a data center has an end-use client. It also asks that the compliance threshold be 20 MW instead of 50 MW.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The petition is inadequate to mitigate the risks NERC has identified from existing data center loads, let alone the massive influx of new data centers set to come online in the very near future.",
+      "concern": "Calls the petition inadequate for existing and new data center load.",
+      "bins": [
+        "topic:consistent-national-framework"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "We ask FERC to conform its reliability standards for data centers with 20 MW or more of load instead of NERC’s proposed 50 MW.",
+      "concern": "Asks FERC to set the threshold at 20 MW instead of 50 MW.",
+      "bins": [
+        "topic:registration-threshold"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "NERC needs the clear authority to issue regional moratoriums on new data center interconnections given the rapid proposed buildout of hyperscalers.",
+      "concern": "Wants NERC to have clear authority to impose moratoriums on new interconnections.",
+      "bins": [
+        "topic:nerc-enforcement-authority"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "FERC must clarify that NERC has the authority to implement forced curtailment for any large load.",
+      "concern": "Wants FERC to clarify NERC authority to order forced curtailment of any large load.",
+      "bins": [
+        "topic:nerc-enforcement-authority"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "any data center operator or owner that violates NERC’s new reliability standards should be publicly identified",
+      "concern": "Violators of the new standards should be publicly identified.",
+      "bins": [
+        "topic:public-incident-reporting"
+      ],
+      "page": 4
+    },
+    {
+      "id": 6,
+      "text": "The public cannot afford to wait weeks or months to learn details about the role data centers played in disrupting reliability of the bulk power market and endangering community public health.",
+      "concern": "Wants timely public notice of data center reliability events.",
+      "bins": [
+        "topic:public-incident-reporting"
+      ],
+      "page": 4
+    },
+    {
+      "id": 7,
+      "text": "Compliance with NERC reliability standards must be linked with transmission service costs to ensure compliance with the Congressional mandate to force large loads—and not household ratepayers—to pay for transmission related service.",
+      "concern": "Compliance costs should fall on data centers and not on household ratepayers.",
+      "bins": [
+        "topic:compliance-cost-allocation"
+      ],
+      "page": 5
+    },
+    {
+      "id": 8,
+      "text": "Requiring NERC to compel verification that an end-user actually exists is necessary in the public interest.",
+      "concern": "Wants disclosure of whether a data center owner or operator has an end-use client.",
+      "bins": [
+        "topic:end-use-client-verification"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:consistent-national-framework",
+      "name": "Petition falls short of ensuring reliability",
+      "stance": "mixed",
+      "description": "The filer supports the standards as improvements but says they fall short of ensuring that large loads cannot threaten reliability, and lists five improvements for FERC to order.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:registration-threshold",
+      "name": "Set the threshold at 20 MW",
+      "stance": "oppose",
+      "description": "The filer opposes the 50 MW applicability threshold and asks FERC to use 20 MW, which it says FERC has used under other Federal Power Act authorities.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:nerc-enforcement-authority",
+      "name": "Moratoriums and forced curtailment",
+      "stance": "support",
+      "description": "The filer asks FERC to clarify that NERC can impose moratoriums on new data center interconnections and order forced curtailment of any large load.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "topic:public-incident-reporting",
+      "name": "Public notice and disclosure of violators",
+      "stance": "support",
+      "description": "The filer asks for timely public notice of data center reliability events and public identification of violators, citing air emissions from backup diesel generators and community health.",
+      "quote_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "key": "topic:compliance-cost-allocation",
+      "name": "Data centers bear compliance costs",
+      "stance": "support",
+      "description": "The filer says compliance costs should be linked to transmission service costs so that large loads and not household ratepayers pay.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:end-use-client-verification",
+      "name": "Verify an end-use client exists",
+      "stance": "support",
+      "description": "The filer cites a Texas audit finding that most planned data centers have no end-use customer under contract and asks that data center owners show they have one.",
+      "quote_ids": [
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5386",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5386_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "accession": "20261216-5082",
+  "filer": "Morongo Transmission LLC",
+  "org_type": "transmission_owner",
+  "target": "Southern California Edison's large load tariff filing",
+  "overall_summary": "Morongo Transmission supports Southern California Edison's large load tariff revisions and asks FERC to accept them. It says its own tariff needs no amendment because SCE's large load procedures carry over to it.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Morongo Transmission is a non-load-serving Participating Transmission Owner and has no end-use customers",
+      "concern": "Has no end-use customers and needs no tariff change.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Morongo Transmission supports SCE’s filing because it responds to the concerns that the Commission identified in its Order to Show Cause",
+      "concern": "Supports SCE's filing as responsive.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Morongo Transmission therefore respectfully requests that the Commission accept SCE’s filing.",
+      "concern": "Accept SCE's filing.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Accept SCE's filing",
+      "stance": "support",
+      "description": "Supports SCE's large load tariff revisions and asks FERC to accept them, noting no amendment to the Morongo tariff is needed.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5082",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-508-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5082_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

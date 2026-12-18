@@ -1,0 +1,57 @@
+{
+  "accession": "20261216-5161",
+  "filer": "City of Santa Clara, California, d/b/a Silicon Valley Power",
+  "org_type": "other",
+  "target": "CAISO's large load tariff amendment",
+  "overall_summary": "Silicon Valley Power files limited comments asking FERC to require clarifying language that CAISO's large load interconnection provisions do not give CAISO authority over loads connected to facilities of non-participating transmission owners or distribution companies outside the CAISO control grid.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "To memorialize CAISO’s recognition of the limitation of its authority over Large Load Interconnections, SVP urges the addition of clarifying language to proposed Section 25.7.",
+      "concern": "Add clarifying language to Section 25.7.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "Nothing in this Section 25.7 shall be construed to establish CAISO interconnection authority over End Users, including Large Loads, interconnected to facilities owned and operated by a Non- Participating Transmission Owner or Utility Distribution Company that are not part of the CAISO Control Grid.",
+      "concern": "Proposed text limiting CAISO's authority over non-participating systems.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Limit CAISO authority to its control grid",
+      "stance": "mixed",
+      "description": "Asks for language confirming CAISO's large load rules do not reach loads connected to facilities outside the CAISO control grid.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5161",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5161_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "retail"
+    ],
+    "rg": []
+  }
+}

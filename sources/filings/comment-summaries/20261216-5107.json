@@ -1,0 +1,117 @@
+{
+  "accession": "20261216-5107",
+  "filer": "Sierra Club",
+  "org_type": "enviro",
+  "target": "CAISO's large load tariff amendment",
+  "overall_summary": "Sierra Club submits 276 letters from its members and supporters in the CAISO region. The cover letter asks FERC to weigh six points: consistent study of advanced technologies, cost transparency, clean co-location rules, flexible service, consistent generation studies and durable interconnection reform.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Sierra Club submits the attached letters from 276 of its members and supporters in the CAISO region for the record in the dockets listed above.",
+      "concern": "Files 276 member letters in the CAISO dockets.",
+      "bins": [
+        "rg:caiso",
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Clear methods to identify, track, and assign the transmission costs of large loads, with enough information for states and utilities to keep those costs from shifting to other ratepayers.",
+      "concern": "Transparent methods to keep large-load costs from shifting.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Alternatives to traditional firm service that reflect the flexibility of many large loads and avoid unnecessary grid expansion.",
+      "concern": "Offer alternatives to traditional firm service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "Durable interconnection reforms rather than temporary fast-track exceptions to the Order No. 2023 process.",
+      "concern": "Prefer durable reforms to fast-track exceptions.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Member letters on CAISO's filing",
+      "stance": "neutral",
+      "description": "Files 276 member letters on CAISO's response to the show cause order.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Letters filed for the record",
+      "stance": "neutral",
+      "description": "Asks that the member letters be placed in the record of the CAISO dockets.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Transparent large-load cost tracking",
+      "stance": "mixed",
+      "description": "Asks for clear methods to identify, track and assign large-load transmission costs so states and utilities can prevent cost shifting.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Alternatives to firm service",
+      "stance": "mixed",
+      "description": "Asks for flexible service options that reflect large loads' flexibility and reduce unnecessary grid expansion.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Durable reform over fast tracks",
+      "stance": "mixed",
+      "description": "Asks for durable interconnection reforms instead of temporary fast-track exceptions to the Order No. 2023 process.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5107",
+  "proceeding": "sc-caiso",
+  "docket": "EL26-71-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5107_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

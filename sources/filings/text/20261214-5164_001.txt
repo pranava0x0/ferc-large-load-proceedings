@@ -1,0 +1,238 @@
+--- PAGE 1 ---
+1 
+Before the 
+FEDERAL ENERGY REGULATORY COMMISSION 
+Washington, DC 20426 
+ 
+In the Matter of 
+ 
+Petition of the North American Electric 
+Reliability Corporation for Approval of 
+Reliability Standards to Support the Integration 
+of Computational Load and Request for 
+Expedited Action 
+) 
+) 
+) 
+) 
+) 
+) 
+) 
+ 
+ 
+ 
+Docket No. RD27‑3‑000 
+ 
+COMMENTS OF THE AI INFRASTRUCTURE ASSOCIATION 
+The AI Infrastructure Association (“AIIA”) submits these comments to the Federal 
+Energy Regulatory Commission (“Commission”) on the Petition of the North American Electric 
+Reliability Corporation (“NERC”) for Approval of Reliability Standards to Support the 
+Integration of Computational Load and Request for Expedited Action (“Petition”).1 AIIA is a 
+national trade association focused on the AI infrastructure sector: the data centers, the energy 
+that powers them, and the companies that build, maintain and supply them. 
+AIIA supports timely approval of proposed Reliability Standards CLO‑001‑1, CLO‑002‑1 
+and CLO‑003‑1. Operators need certainty to build, and NERC explains that expedited action will 
+help increase regulatory certainty for stakeholders.2 AIIA also identifies refinements for NERC 
+to address in its follow-on work, including the work plan due by March 1, 2027:3 one consistent 
+national framework; standards written for the loads that are coming; recognition of each site’s 
+actual interaction with the grid; no added delay to interconnection; a fair path for existing sites; 
+and protection for commercially sensitive site data. None of these comments asks the 
+Commission to delay approval or return the standards to NERC. 
+ 
+1 See Petition of the North American Electric Reliability Corporation for Approval of Reliability 
+Standards to Support the Integration of Computational Load and Request for Expedited Action, 
+Docket No. RD27‑3‑000, at 1 (filed Nov. 17, 2026) (“Petition”); see also Combined Notice of 
+Filings, Docket No. RD27‑3‑000, 91 Fed. Reg. 75322 (Nov. 20, 2026) (setting a comment date 
+of December 17, 2026). 
+2 See Petition at 2, 61. 
+3 See Petition at 9, 62.
+--- PAGE 2 ---
+2 
+I. 
+The Standards Should Form One Consistent National Framework for 
+Computational Load Reliability 
+Operators build and run computational load sites in many regions at once, and they need one 
+set of reliability requirements to build against. NERC carries out its mission through six 
+Regional Entities.4 Under the proposed standards, each Transmission Owner, Distribution 
+Provider and Generator Owner would document its own interconnection requirements for 
+Computational Load Sites, and each Transmission Operator, Balancing Authority and Reliability 
+Coordinator would maintain its own specifications for the data it needs from those sites.5 At the 
+same time, six regional transmission organizations and independent system operators, including 
+PJM Interconnection, L.L.C. (“PJM”), filed their own large load tariff revisions between 
+November 13 and 18, 2026, including interconnection and operational provisions.6 
+Every regional difference becomes a separate process at the site. When each region sets its 
+own requirements, an operator cannot build one standard set of processes, workflows and 
+compliance frameworks across its sites. Each difference means a separate process, separate 
+training and separate documentation, which adds cost and risk and slows building. 
+NERC and the Regional Entities (together, the “ERO Enterprise”) have identified the same 
+risk. They report that, because these efforts are moving in parallel, “different timelines and 
+internal governance processes may yield slightly different outcomes.” The ERO Enterprise 
+“underscores the value of expeditious harmonization among reliability related procedures as 
+parallel efforts increase the risk of divergence and potential confusion.”7 
+AIIA asks the Commission to approve NERC’s standards as one consistent national 
+framework for computational load reliability across the regions under the Commission’s 
+jurisdiction. Regional reliability rules, including PJM’s, should align with NERC’s standards 
+rather than add different or conflicting requirements on top of them. Where the standards leave 
+planners and operators to write their own interconnection requirements and data specifications, 
+ 
+4 See Petition at 7. 
+5 See Petition at 28 (proposed CLO‑001‑1, Requirements R1 and R3); id. at 41 (proposed 
+CLO‑002‑1, Requirements R1 through R3). 
+6 See Motion to Intervene and Comments of the North American Electric Reliability Corporation 
+et al., Docket Nos. ER27‑522 and ER27‑531, at 1 (Dec. 7, 2026) (“ERO Enterprise Comments”). 
+7 See ERO Enterprise Comments at 7, 8.
+--- PAGE 3 ---
+3 
+AIIA asks the Commission to have NERC address common formats and minimum content in its 
+follow-on work, so that a requirement means the same thing at every site in every region. 
+II. 
+The Standards Should Be Written for the Loads That Are Coming, Not Only 
+Those in Service Today 
+The loads the standards will govern are growing and changing quickly. NERC reports that 
+North America is entering “a period of extraordinary load growth” and that computational load 
+facilities “are rapidly increasing in number, scale, and operational complexity.” NERC adds that 
+some large loads “are substantially larger and constructed more quickly than prior large loads 
+using the Bulk Power System.”8 NERC also cites its 2025 Long-Term Reliability Assessment, 
+which reports that MISO alone projects about 6 GW of data center load additions by 2027, rising 
+to 18 GW by 2035.9 Campuses, power density and on-site power technology are changing just as 
+quickly. Rules designed only for today's facilities could hold back the next generation. 
+The Commission has already called for this flexibility. In its order directing these standards, 
+it asked NERC to prioritize near-term measures “while preserving flexibility for subsequent 
+refinements as additional experience is gained with large-load interconnections.”10 NERC has 
+already opened a second standards project on disturbance performance, and its work plan for 
+further standards is due by March 1, 2027.11 AIIA asks the Commission to approve the standards 
+now and to have NERC address in that follow-on work how the standards will remain 
+technology neutral, setting the performance the grid needs rather than prescribing particular 
+equipment or designs. That work should also ensure the standards adapt as the industry changes 
+and are reviewed on a set schedule. America’s leadership in AI infrastructure depends on it. 
+III. 
+The Standards Should Account for Each Site’s Actual Interaction with the Grid 
+What matters to reliability is how a site actually interacts with the grid. The proposed 
+standards apply based on a site’s total connected load.12 NERC’s own reliability guideline 
+ 
+8 See Petition at 2, 11. 
+9 See ERO Enterprise Comments at 5 (quoting NERC, 2025 Long-Term Reliability Assessment 
+at 15 (Jan. 2026)). 
+10 See Petition at 10 (quoting Order Directing the North American Electric Reliability 
+Corporation to File Reliability Standard(s) Pertaining to Computational Load Integration, 196 
+FERC ¶ 61,031, at P 11 (2026)). 
+11 See Petition at 3 n.9, 9; ERO Enterprise Comments at 5 n.17. 
+12 See Petition at 27, 39.
+--- PAGE 4 ---
+4 
+recommends collecting a site’s requested peak net real power demand and its on-site generation 
+plan, and NERC recognizes that some sites co-locate with existing generation.13 
+Many sites have on-site resources that can support reliability, such as batteries and 
+uninterruptible power supply systems that help a site ride through disturbances, fuel cells, on-site 
+generation and, in the future, small modular reactors. How these resources are coordinated with 
+the grid matters: NERC’s incident reviews found that sites shifting their demand to backup 
+power during voltage dips removed that load from the grid.14 The standards should account for 
+each site’s actual interaction with the grid and recognize on-site resources that support reliability, 
+and that recognition should be available to every site that has these resources, not only a few. 
+AIIA asks the Commission to have NERC address this in its follow-on work. AIIA takes no 
+position on the registration threshold, which is before the Commission in Docket No. 
+RR27‑1‑000.15 
+IV. 
+Reliability Requirements Should Not Slow Access to Power 
+The standards should protect reliability without becoming a new source of delay. Under 
+proposed CLO‑001‑1, Transmission Owners, Distribution Providers and Generator Owners 
+would document interconnection requirements for Computational Load Sites, and planners 
+would study the impact of new or changed sites.16 NERC based these requirements on existing 
+interconnection standards.17 AIIA asks the Commission, in approving the standards, to confirm 
+that the studies and reviews they require run within, and at the same time as, the interconnection 
+processes grid operators already use, and do not add review steps or delay interconnection 
+beyond what those processes already require. 
+V. 
+Existing Sites Need Realistic Timelines and Relief for Engineering Constraints 
+Existing sites were designed before these standards and need a fair path to comply. NERC 
+proposes phased compliance dates, including 36 months for existing sites to meet the disturbance 
+ 
+13 See Petition at 35 n.82; id. at 29. 
+14 See Petition at 14. 
+15 See Petition for Approval of NERC Registry Criteria Re Computational Loads, Docket No. 
+RR27‑1‑000 (filed Oct. 21, 2026); Petition at 1, 2. 
+16 See Petition at 3, 28. 
+17 See Petition at 28 n.69.
+--- PAGE 5 ---
+5 
+monitoring requirements of CLO‑003‑1, recognizing that these sites “are already operational.”18 
+In weighing an implementation plan, the Commission considers the time needed to develop “the 
+necessary procedures, software, facilities, staffing or other relevant capability.”19 
+The proposed relief process is narrow. Extensions would cover only certain requirements, 
+would be available only for sites in service no later than 12 months after the effective date, and 
+would require circumstances beyond the entity’s control.20 AIIA supports the phased timelines 
+NERC proposes and asks the Commission to have NERC address in its follow-on work a relief 
+process for any requirement an existing site cannot meet because of engineering constraints in its 
+design, together with a plan and schedule to reach compliance. 
+VI. 
+Commercially Sensitive Site Data Should Remain Confidential 
+The data these standards require is commercially sensitive and should be protected. 
+Computational Load Owners would provide detailed modeling data, including the amount or 
+percentage of information technology infrastructure at a site and its expected uses, such as 
+artificial intelligence training or inference, as well as operational and high-resolution monitoring 
+data.21 AIIA asks the Commission, in approving the standards, to confirm that equipment and 
+modeling data is kept confidential and shared only with the grid operators and planners that need 
+it to perform their reliability functions, using the Commission’s existing protections for critical 
+energy infrastructure information where they apply.22 AIIA also asks the Commission to have 
+NERC address multi-tenant campuses in its follow-on work, so that data about one tenant’s 
+equipment and operations is not disclosed to other tenants or to anyone without a reliability need 
+for it. 
+VII. 
+A Consistently Trained Workforce Supports Reliable Implementation 
+The standards depend on site equipment behaving the way owners report it to the grid. 
+Computational Load Owners would report the settings and capabilities that govern tripping, ride-
+through and recovery after a disturbance, keep Protection Systems coordinated with the 
+ 
+18 See Petition at 56, 59. 
+19 See Petition at 56 (quoting Order No. 672, 114 FERC ¶ 61,104, at P 333 (2006)). 
+20 See Petition at 56, 57, 58, 60. 
+21 See Petition at 4, 36 & n.85. 
+22 See 18 C.F.R. § 388.113 (2026).
+--- PAGE 6 ---
+6 
+transmission system, and maintain disturbance monitoring equipment.23 That equipment 
+performs as designed and modeled only if it is installed, configured and maintained correctly. A 
+setting changed or maintained incorrectly means the data the grid operator relies on is no longer 
+accurate, which is why NERC stresses that models and their data must be “complete, accurate, 
+and up to date.”24 
+Reliability therefore depends on a skilled, consistently trained workforce. AIIA is not asking 
+the Commission or NERC to adopt new mandated training requirements. AIIA encourages 
+voluntary, industry-led, standardized training, with registered apprenticeship as one proven path. 
+AIIA sponsors AIIRAP, its flagship registered apprenticeship program, whose National Program 
+Standards, including the Data Center Technician occupation, are registered with the U.S. 
+Department of Labor.25 One consistent framework for the rules works best alongside a consistent 
+standard of training across the industry. 
+VIII. Conclusion 
+AIIA supports timely approval of proposed Reliability Standards CLO‑001‑1, CLO‑002‑1 
+and CLO‑003‑1. In approving them, AIIA asks the Commission to confirm that the standards 
+form one consistent national framework across the regions under its jurisdiction; that they add no 
+review steps or delay to interconnection; and that commercially sensitive site data stays 
+confidential. AIIA also asks the Commission to encourage alignment of regional reliability rules, 
+such as PJM’s, with these standards. AIIA further asks the Commission to have NERC address 
+in its follow-on work, including the work plan due by March 1, 2027, standards that remain 
+technology neutral and are reviewed on a set schedule; recognition of each site’s actual 
+interaction with the grid and the on-site resources that support reliability; relief for engineering 
+constraints at existing sites; and data protection on multi-tenant campuses. 
+ 
+23 See Petition at 36 (proposed CLO‑001‑1, Requirement R8.1.1); id. at 47, 52 (proposed 
+CLO‑003‑1, Requirements R1 through R10). 
+24 See Petition at 35. 
+25 See U.S. Department of Labor, Office of Apprenticeship, Bulletin 2027‑24, New National 
+Program Standards of Apprenticeship for AI Infrastructure Association (Dec. 9, 2026).
+--- PAGE 7 ---
+7 
+These steps, together with a consistent standard of training across the industry, would protect 
+the reliability of the grid while allowing the United States to keep building the infrastructure AI 
+depends on. AIIA takes no position on rates, cost allocation or market rules. 
+ 
+Respectfully submitted, 
+/s/ Michael Orellana 
+Michael Orellana 
+Founder and President 
+AI Infrastructure Association 
+838 FISHER STREET, UNIT B 
+HOUSTON, TX 77018 
+aiiassociation.org 
+morellana@aiiassociation.org 
+ 
+Dated: December 13, 2026

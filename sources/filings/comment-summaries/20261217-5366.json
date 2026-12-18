@@ -1,0 +1,113 @@
+{
+  "accession": "20261217-5366",
+  "filer": "EQ Systems Inc.",
+  "org_type": "other",
+  "target": "NERC's petition to approve reliability standards CLO-001-1, CLO-002-1 and CLO-003-1 for computational load (RD27-3)",
+  "overall_summary": "EQ Systems supports approval of CLO-003-1 on the expedited schedule. It asks FERC to direct NERC to require that the continuous record be filtered before it is reduced to its output rate and to add a statement of that filtering to Measure M5, or else to state that R5 intends every input sample to be retained. It says a record of 60 values per second can show an oscillation at the wrong frequency, and reports a measurement on one computing device to illustrate the effect.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "EQ supports approval of CLO‑003‑1 on the expedited schedule NERC requested.",
+      "concern": "Supports approval of CLO-003-1 on the expedited schedule.",
+      "bins": [
+        "topic:records-and-recording"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The standard does not say how the input samples are reduced to those values.",
+      "concern": "R5 does not say how input samples are reduced to the 60 per second output.",
+      "bins": [
+        "topic:measurement-provenance"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "A record of 60 values per second can represent oscillations only up to 30 Hz.",
+      "concern": "A 60 per second record cannot represent oscillations above 30 Hz.",
+      "bins": [
+        "topic:measurement-provenance"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "The record then shows an oscillation at a frequency the load does not produce.",
+      "concern": "Aliasing makes the record show an oscillation at the wrong frequency.",
+      "bins": [
+        "topic:measurement-provenance"
+      ],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "text": "Requires the continuous record to be filtered before it is reduced to its output rate, so that content above half the output rate is attenuated rather than recorded at another frequency.",
+      "concern": "Asks FERC to direct a filtering requirement before the record is reduced.",
+      "bins": [
+        "topic:measurement-provenance"
+      ],
+      "page": 3
+    },
+    {
+      "id": 6,
+      "text": "Adds a statement of that filtering to the evidence listed in Measure M5.",
+      "concern": "Asks for a statement of the filtering in Measure M5 evidence.",
+      "bins": [
+        "topic:measurement-provenance"
+      ],
+      "page": 3
+    },
+    {
+      "id": 7,
+      "text": "EQ asks the Commission to direct NERC to state that intent in the standard, in place of items 1 and 2.",
+      "concern": "Alternative: state in the standard that R5 retains every input sample.",
+      "bins": [
+        "topic:measurement-provenance"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:records-and-recording",
+      "name": "Approve CLO-003-1 as filed",
+      "stance": "support",
+      "description": "The filer supports approval of CLO-003-1 without delay because point-of-interconnection records are how oscillation events are found and explained.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:measurement-provenance",
+      "name": "Filter the record before reducing it to the output rate",
+      "stance": "mixed",
+      "description": "The filer says R5 can produce a record that shows an oscillation at the wrong frequency, and asks FERC to direct a filtering requirement and a Measure M5 statement, or a statement that R5 retains every input sample.",
+      "quote_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5366",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5366_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

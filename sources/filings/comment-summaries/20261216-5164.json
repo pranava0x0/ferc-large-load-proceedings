@@ -1,0 +1,89 @@
+{
+  "accession": "20261216-5164",
+  "filer": "Constellation Energy Generation, LLC",
+  "org_type": "generator_ipp",
+  "target": "MISO's large load filing",
+  "overall_summary": "Constellation asks FERC to require a compliance filing on MISO's large load review. It wants enforceable deadlines and a dispute path for transmission owners' pre-application work, confirmation that any eligible customer including a competitive retail supplier may use the process, and more of the process stated in the tariff.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The LLPR makes the Transmission Owner’s study a precondition to applying but sets no deadline for it.",
+      "concern": "No deadline for the pre-application study.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "Fixing this gap does not require the Commission to alter the allocation of study responsibilities between MISO and the Transmission Owners.",
+      "concern": "Deadlines need not change who does the studies.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 8
+    },
+    {
+      "id": 3,
+      "text": "The Commission should direct targeted Tariff revisions to address these concerns.",
+      "concern": "Direct targeted tariff revisions.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 8
+    },
+    {
+      "id": 4,
+      "text": "For the reasons above, the Commission should require MISO to submit a compliance filing that (1) establishes Transmission Owner pre-application deadlines, a dispute path to MISO, protection against forfeiture for Transmission Owner delay, and public reporting of Transmission Owner performance",
+      "concern": "Require a compliance filing with deadlines and a dispute path.",
+      "bins": [
+        "rg:miso",
+        "pr:study"
+      ],
+      "page": 14
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Accept with a compliance filing",
+      "stance": "mixed",
+      "description": "Asks FERC to require a compliance filing with targeted tariff revisions.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Enforceable study deadlines",
+      "stance": "oppose",
+      "description": "Says the large load review makes the transmission owner's study a precondition but sets no deadline, and asks for deadlines, a dispute path and public reporting.",
+      "quote_ids": [
+        1,
+        2,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5164",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5164_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

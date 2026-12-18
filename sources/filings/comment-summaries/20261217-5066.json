@@ -1,0 +1,115 @@
+{
+  "accession": "20261217-5066",
+  "filer": "Norman L. Barfoot",
+  "org_type": "individual",
+  "target": "NERC's petition to approve reliability standards CLO-001-1, CLO-002-1 and CLO-003-1 for computational load",
+  "overall_summary": "Norman L. Barfoot supports prompt approval. He asks FERC to direct NERC's next work plan, due March 1, 2027, to cover repeating power swings from AI training, shaft stress on synchronous generators, and ride-through with on-site storage.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support prompt approval of the petition.",
+      "concern": "Supports prompt approval.",
+      "bins": [
+        "topic:power-swings-and-generator-shafts"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The result can be swings of hundreds of megawatts that repeat several times a minute, during normal operation and with no grid disturbance.",
+      "concern": "AI training loads swing quickly even in normal operation.",
+      "bins": [
+        "topic:power-swings-and-generator-shafts",
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "I recommend that the modeling data also include, for each Computational Load Site, the expected magnitude of normal power variation, its fastest ramp rate, and the dominant repetition frequencies of the swings.",
+      "concern": "Modeling data should describe normal power variation.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "I recommend that the work plan due March 1, 2027 include screening for torsional interaction between computational loads and synchronous generation, including co-located and on-site generation, with Generator Owners supplying the torsional frequencies needed for the screen.",
+      "concern": "The next work plan should screen for shaft stress from repeating swings.",
+      "bins": [
+        "topic:power-swings-and-generator-shafts"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "I recommend that NERC specify a recording resolution sufficient to capture sub-second load swings and the oscillation frequencies of concern in item B.",
+      "concern": "Monitoring must be fast enough to record sub-second swings.",
+      "bins": [
+        "topic:power-swings-and-generator-shafts"
+      ],
+      "page": 2
+    },
+    {
+      "id": 6,
+      "text": "I recommend that Project 2026-03 set a maximum rate at which load returns after a disturbance, and that it allow sites to meet ride-through and recovery limits with on-site energy storage, so that computing stays online and the grid does not see a second step when load comes back.",
+      "concern": "Ride-through work should limit how fast load returns and allow storage.",
+      "bins": [
+        "topic:load-return-and-storage"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Model normal power variation",
+      "stance": "mixed",
+      "description": "The filer supports approval and wants modeling data to include normal power variation, its ramp rate and repetition frequencies, not only fault behavior.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:power-swings-and-generator-shafts",
+      "name": "Address swings and generator shaft stress",
+      "stance": "mixed",
+      "description": "The filer asks FERC to have NERC screen for torsional interaction with synchronous generators and to set monitoring resolution that captures sub-second swings.",
+      "quote_ids": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:load-return-and-storage",
+      "name": "Limit load return after disturbances",
+      "stance": "mixed",
+      "description": "The filer asks Project 2026-03 to set a maximum rate of load return and to let on-site energy storage count toward ride-through and recovery limits.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5066",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5066_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry"
+    ],
+    "rg": []
+  }
+}

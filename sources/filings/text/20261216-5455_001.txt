@@ -1,0 +1,301 @@
+--- PAGE 1 ---
+1 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+ 
+California Independent System 
+Operator Corporation 
+ 
+) 
+) 
+) 
+ 
+ 
+ 
+ 
+ 
+             Docket No. ER27-532 
+ 
+COMMENTS OF THE AMERICAN PETROLEUM INSTITUTE 
+ 
+I. 
+Introduction 
+Pursuant to the November 16, 2026 Federal Energy Regulatory Commission 
+("Commission" or "FERC") filing1 of the California Independent System Operator Corporation 
+("CAISO") proposing amendments to its tariff regarding the integration of Large Loads 
+("Filing"), the American Petroleum Institute ("API") respectfully submits these comments. The 
+Filing proposes comprehensive tariff revisions addressing Large Load interconnection and study 
+procedures, technical and operational requirements, co-located generation, cost transparency, and 
+Flexible Interim Load Interconnection ("FILI") arrangements. 
+API2 supports the Commission’s continued efforts to promote the reliable, efficient, and 
+timely integration of new Large Loads. The rapid development of hyperscale data centers, 
+artificial intelligence facilities, and other emerging computational loads presents legitimate 
+planning, operational, and forecasting challenges. Clear interconnection procedures, appropriate 
+reliability protections, and effective coordination between CAISO and Participating 
+ 
+1 California Independent System Operator Corporation, Large Loads Tariff Amendment, Docket No. ER27-532-000 (November 16, 2026). 
+2 API is a national trade association representing approximately 600 member companies involved in all aspects of the oil and natural gas industry. 
+API’s members include producers, refiners, suppliers, pipeline operators, and liquefied natural gas (LNG) exporters, as well as service, supply 
+and technology companies that support all segments of the industry. API has a substantial interest in this proceeding because its members operate 
+facilities that rely on electric service and may be affected by proposed Large Load frameworks. API's members also produce and deliver the 
+natural gas necessary to support reliable electric generation and, in certain instances, generate electricity for delivery to the grid and third-party 
+customers. API advances its policy priorities by collaborating with industry, government and public stakeholders to promote continued 
+availability of our nation’s abundant oil and natural gas resources for a more secure energy future.  Available at: https://www.api.org/ .
+--- PAGE 2 ---
+2 
+Transmission Owners ("PTOs") can help accommodate this demand without compromising 
+reliability. 
+At the same time, policies developed in response to the unprecedented scale, speed, 
+concentration, and uncertainty associated with emerging computational loads should recognize 
+the fundamental differences between those loads and traditional industrial customers, including 
+facilities supporting oil and natural gas production, processing, transportation, storage, 
+liquefaction, and refining. Many of these facilities have operated for decades, are already 
+incorporated into utility load forecasts, and have established operating characteristics and 
+infrastructure requirements. Continued investment in this critical energy infrastructure is 
+necessary to support reliable and affordable energy supplies. 
+API supports several constructive elements of CAISO’s Filing, particularly its 
+recognition of behind-the-meter and co-located generation and its proposed consideration of 
+alternative transmission technologies. API nevertheless believes that certain provisions warrant 
+additional clarification to ensure that the framework appropriately accounts for the distinct 
+planning and operational characteristics of traditional industrial and critical energy infrastructure.  
+In particular, the Commission should ensure that: 
+• the Large Load definition and its application reflect the planning characteristics driving 
+the proceeding, rather than relying solely on a 50 MW threshold; 
+• previously served and planned demand remains protected, including where existing 
+industrial facilities undertake ordinary improvements or incremental expansion; 
+• behind-the-meter and co-located generation is recognized for demonstrated reductions in 
+actual transmission withdrawals;
+--- PAGE 3 ---
+3 
+• technical performance requirements, including ramp-rate and ride-through provisions, 
+are appropriately tailored to demonstrated reliability risks and accommodate the safe and 
+reliable operation of traditional industrial and critical energy infrastructure; 
+• data collection and public transparency obligations protect business-confidential and 
+critical energy infrastructure information while avoiding unnecessary or duplicative 
+reporting; 
+• alternative transmission technologies are meaningfully considered with attention to 
+practical deployment and impacts on nearby pipelines and other infrastructure; and 
+• Large Load integration policies recognize the need for natural gas generation, pipelines, 
+storage, and reliable fuel delivery. 
+Subject to these modifications and clarifications, API believes that CAISO’s proposal can 
+provide a constructive framework for reliably integrating emerging Large Loads without creating 
+unnecessary barriers to continued investment in traditional industrial and critical energy 
+infrastructure. 
+II. 
+CAISO’s Large Load Definition Should Better Reflect the Planning Characteristics 
+Driving the Proceeding 
+CAISO proposes to define a Large Load as an end user located at a single site, behind 
+one or more points of interconnection to the CAISO Controlled Grid, with a peak load of 50 MW 
+or greater. CAISO does not distinguish between commercial and industrial loads, does not 
+impose a separate voltage threshold, and does not exclude co-located configurations from its 
+Large Load definition. 
+API recognizes the need for clear, administrable criteria to identify facilities warranting 
+additional planning and operational visibility. Nevertheless, a megawatt threshold alone does not 
+capture the scale, speed, concentration, forecast uncertainty, or development characteristics
+--- PAGE 4 ---
+4 
+prompting these reforms. A newly proposed computational campus may present materially 
+different planning risks from a longstanding refinery or gas processing facility undertaking a 
+planned equipment replacement or incremental expansion. Traditional oil and natural gas 
+infrastructure generally has different development timelines, business drivers, operating profiles, 
+and planning histories. 
+API does not suggest that industrial facilities should be exempt from reliability review 
+where actual system impacts warrant it. Rather, the Commission should ensure that application 
+of CAISO’s new requirements remains proportionate to the facility’s characteristics and 
+demonstrated transmission impacts. The Commission should ensure that requirements developed 
+to address the distinct operating characteristics of emerging computational loads are not 
+unnecessarily applied to traditional industrial and critical energy infrastructure without a 
+corresponding technical justification. 
+III. 
+Previously Served and Planned Demand Should Remain Protected from New Large 
+Load Requirements 
+API supports CAISO’s proposal to grandfather existing operating loads and projects with 
+complete requests submitted to the applicable PTO before the proposed effective date. The 
+Filing, however, provides that a grandfathered load that subsequently modifies or increases its 
+load pursuant to a PTO tariff may become a Large Load subject to new requirements. CAISO 
+expressly defers to the applicable PTO tariffs to establish the criteria for determining when 
+modifications or increases to grandfathered loads trigger treatment as a Large Load. 
+That proposal raises particular concerns for established oil and natural gas facilities. 
+Routine maintenance, equipment replacement, safety and reliability projects, environmental 
+improvements, electrification, and operational modernization may involve changes in electrical 
+equipment or demand without presenting the development uncertainty that prompted this
+--- PAGE 5 ---
+5 
+proceeding. Such changes should not automatically eliminate the protection afforded to 
+previously served and planned demand. 
+API recommends that the Commission clarify that grandfathering remains effective for 
+previously served and planned demand when an existing facility undertakes ordinary 
+improvements. Where a material expansion creates genuinely new transmission requirements, 
+the appropriate study should focus on the incremental demand and associated impacts, without 
+automatically reopening the treatment of the entire existing facility. The Commission should also 
+ensure that the applicable PTO tariff provisions provide transparent criteria for determining when 
+a modification or increase triggers Large Load treatment and that these criteria are implemented 
+consistently across the CAISO footprint. 
+IV. 
+Behind-the-Meter Generation Should Be Recognized for Its Transmission and 
+Reliability Benefits 
+API supports CAISO’s recognition of co-located and behind-the-meter generation 
+configurations. On-site generation, including natural gas-fired generation, can reduce a facility’s 
+actual withdrawals from the CAISO Controlled Grid, support operational resilience, and 
+potentially reduce the transmission infrastructure needed to accommodate new demand. 
+Interconnection studies should appropriately account for these potential benefits based on the 
+facility’s electrical configuration and operating characteristics. 
+The need to study a generator’s potential injections onto the transmission system should 
+not preclude appropriate recognition of its ability to reduce the host facility’s withdrawals from 
+the grid. Similarly, recognition of these benefits should not preclude behind-the-meter or co-
+located generation from subsequently seeking authorization to inject power onto the CAISO 
+Controlled Grid in the future, subject to applicable interconnection and study requirements.
+--- PAGE 6 ---
+6 
+More broadly, API supports efficient, fuel-neutral interconnection opportunities for 
+generation developed in association with Large Loads. CAISO’s proposal distinguishes non-
+exporting generation arrangements from generators seeking to inject onto the CAISO Controlled 
+Grid, and it anticipates further stakeholder consideration of electrically proximate generation. 
+The Commission should encourage CAISO to continue developing workable pathways for 
+associated generation without precluding a non-exporting generator from later requesting broader 
+interconnection service through the applicable studies and reliability requirements.  
+V. 
+Technical and Operational Requirements Should Reflect Traditional Industrial 
+Operating Characteristics 
+CAISO proposes operational and technical requirements for Large Loads, including 
+telemetry, modeling, frequency and voltage ride-through, active-power recovery, and ramp-rate 
+limitations. API recognizes the importance of technical standards that address demonstrated 
+reliability risks. However, uniform performance requirements developed in response to 
+computational load behavior should not be imposed on traditional industrial and critical energy 
+infrastructure without adequate consideration of its operating characteristics. Pipeline 
+compressor stations, refineries, natural gas processing plants, and other facilities may need to 
+adjust electric demand to maintain safe operations, respond to equipment conditions, preserve 
+process integrity, or comply with safety and environmental requirements. Any applicable 
+performance requirements should provide sufficient flexibility to accommodate these operational 
+needs. 
+API recognizes the importance of technical requirements that support grid reliability 
+while accounting for the operational characteristics of different types of Large Loads. API 
+encourages CAISO to consider the unique operational and safety needs of industrial facilities 
+when implementing its proposed ramp-rate, ride-through, and recovery requirements, including
+--- PAGE 7 ---
+7 
+circumstances involving equipment protection, personnel safety, and necessary process 
+adjustments or shutdowns. 
+VI. 
+Data Transparency Should Be Balanced with Protection of Business-Confidential 
+Information 
+API recognizes the value of accurate load forecasts, models, telemetry, study 
+assumptions, and information sharing among CAISO and the PTOs. Reliable integration of new 
+Large Loads requires timely access to data sufficient to evaluate system impacts and avoid 
+speculative or duplicative planning assumptions. For industrial facilities, however, detailed 
+demand profiles, operational status, equipment models, ramping behavior, and project-
+development information can reveal commercially sensitive information about production 
+processes, operating schedules, planned expansions, and critical infrastructure. Accordingly, 
+efforts to improve transparency regarding aggregate load growth, transmission needs, and 
+estimated upgrade costs should appropriately protect customer-specific information. 
+API recommends that the Commission ensure that CAISO and the PTOs clearly 
+distinguish information necessary for system planning and operations from information 
+appropriate for public release. Appropriate safeguards should protect business confidential 
+information and Critical Energy Infrastructure Information through aggregation, redaction, 
+access controls, and restrictions on further disclosure. Requests for sensitive operational data 
+should be limited to the information reasonably necessary for a defined reliability or planning 
+purpose, and coordinated reporting should avoid duplicative submissions by the facility, Load 
+Serving Entity, PTO, and Scheduling Coordinator. 
+CAISO states in its stakeholder discussion that it will seek transparency without sharing 
+commercially sensitive information. API supports that objective and encourages the Commission
+--- PAGE 8 ---
+8 
+to ensure it is appropriately reflected in implementation procedures and applicable tariff 
+protections. 
+VII. 
+API Supports CAISO’s Evaluation of Alternative Transmission Technologies 
+API supports CAISO’s proposal to consider alternative transmission technologies 
+("ATTs") when evaluating transmission solutions for Large Loads. CAISO identifies 
+technologies including dynamic line ratings, advanced power flow control devices, advanced 
+conductors, and transmission switching and explains that it already evaluates such technologies 
+in its Transmission Planning Process and intends to continue documenting the alternatives 
+considered in selecting preferred solutions. The evaluation should be meaningful, transparent, 
+and grounded in practical deployment considerations. In addition to technical feasibility, cost, 
+and the ability to resolve identified reliability needs, relevant factors include equipment 
+availability, permitting, construction timelines, operations and maintenance, and impacts on 
+existing critical infrastructure.  
+As CAISO evaluates these technologies, however, transmission planning, permitting, and 
+construction should account for potential interactions with nearby pipelines and other critical 
+energy infrastructure, including alternating current (“AC”) interference and associated safety, 
+integrity, and operational risks. Changes in transmission voltage, capacity, configuration, or 
+operating characteristics can affect nearby pipelines and the mitigation systems designed to 
+protect those assets. In some circumstances, AC interference can contribute to accelerated 
+corrosion and create pipeline integrity-management challenges. Early coordination between 
+electric transmission developers and pipeline operators is therefore important to identify 
+potential impacts, evaluate appropriate mitigation, and avoid unintended safety or operational 
+consequences.
+--- PAGE 9 ---
+9 
+API encourages continued coordination among the Commission, Pipeline and Hazardous 
+Materials Safety Administration (“PHMSA”), Department of Energy (“DOE”), RTOs and ISOs, 
+state agencies, electric utilities and transmission developers, and pipeline operators to improve 
+advance notification, information sharing, and coordination as new transmission facilities and 
+technologies are planned and deployed. Such coordination can help ensure that the benefits of 
+transmission expansion and advanced technologies are realized while protecting the safety and 
+integrity of existing energy infrastructure. Advanced transmission technologies should be part of 
+the solution, but the technology selected must be practical, available, reliable, and compatible 
+with surrounding infrastructure. 
+VIII. 
+Large Load Integration Requires Natural Gas Supply and Supporting 
+Infrastructure 
+The reliable integration of substantial new electric demand requires more than timely 
+electric transmission studies. It also requires sufficient dispatchable generation and the natural 
+gas pipelines, storage, and fuel-delivery infrastructure necessary to support that generation. 
+Natural gas-fired generation can provide dependable electric supply to meet growing demand, 
+including where generation is developed at or near Large Load facilities. 
+Different generation and interconnection configurations may reduce electric transmission 
+withdrawals without reducing the need for natural gas infrastructure. Indeed, greater reliance on 
+on-site natural gas generation may increase demand for firm fuel transportation, storage, and 
+other supporting facilities. CAISO’s recognition of co-located and behind-the-meter 
+arrangements should therefore be accompanied by recognition of the broader energy 
+infrastructure necessary to support them. A framework that facilitates new electric demand while 
+discouraging investment in the pipelines, storage, and related infrastructure needed to fuel 
+dispatchable generation would be incomplete.
+--- PAGE 10 ---
+10 
+API encourages the Commission and CAISO to recognize these interconnected 
+infrastructure needs and avoid policies that unnecessarily impede development or modernization 
+of critical energy facilities. In addition, as CAISO considers future interconnection pathways for 
+electrically proximate generation, the Commission should encourage efficient, fuel-neutral 
+approaches that allow dispatchable resources to support growing electricity demand while 
+preserving appropriate system studies and reliability protections. 
+IX. 
+Conclusion 
+API appreciates CAISO’s efforts to improve the transparency, consistency, and efficiency 
+of Large Load integration. API supports appropriate reliability protections and the timely 
+development of transmission and generation infrastructure. To preserve the constructive 
+elements of the Filing while avoiding unintended consequences for traditional industrial and 
+critical energy infrastructure, API respectfully requests that the Commission: 
+• ensure that the Large Load definition and associated requirements are tailored to the 
+planning and operating characteristics of the facilities being served; 
+• preserve protections for previously served and planned demand and clarify that ordinary 
+industrial improvements do not automatically eliminate grandfathering; 
+• recognize the demonstrated transmission and reliability benefits of behind-the-meter 
+generation; 
+• encourage CAISO to consider industrial safety and operational needs when implementing 
+ramp-rate, ride-through, recovery, and other performance requirements; 
+• protect business-confidential and critical energy infrastructure information while 
+providing useful, appropriately aggregated planning transparency;
+--- PAGE 11 ---
+11 
+• preserve meaningful evaluation of alternative transmission technologies with attention to 
+pipeline integrity; and 
+• recognize that reliable integration of Large Loads requires natural gas generation, 
+pipelines, storage, and fuel-delivery infrastructure alongside electric transmission 
+investment. 
+These clarifications would advance CAISO’s efforts to accommodate genuinely new 
+Large Loads while protecting established industrial operations and encouraging investment in the 
+energy infrastructure needed for long-term reliability and affordability. Thank you for this 
+opportunity to submit comments, and we look forward to providing additional information and 
+insight as needed. 
+ 
+Respectfully submitted, 
+ 
+Cynthia Niemeyer-Tieskoetter 
+Senior Policy Advisor 
+American Petroleum Institute 
+200 Massachusetts Avenue NW, Suite 1100 
+Washington, DC 20001 
+Email: NiemeyerC@api.org

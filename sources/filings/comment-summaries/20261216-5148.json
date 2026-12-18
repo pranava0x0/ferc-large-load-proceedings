@@ -1,0 +1,75 @@
+{
+  "accession": "20261216-5148",
+  "filer": "Northern California Power Agency",
+  "org_type": "other",
+  "target": "Pacific Gas and Electric's large load tariff filing",
+  "overall_summary": "NCPA limits its comments to the affected systems provisions of PG&E's filing. It encourages PG&E to work closely with stakeholders, to screen early and notify neighboring systems, and to err on the side of caution when identifying potentially affected systems.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NCPA’s comments are narrowly focused on the affected systems aspects of PG&E’s filing.",
+      "concern": "Comments cover affected systems only.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Robust affected systems procedures are critical to mitigating the potential reliability and cost impacts of large load additions, and NCPA encourages PG&E to work closely with stakeholders to implement the relevant provisions of its proposed tariff.",
+      "concern": "Affected systems procedures are critical.",
+      "bins": [
+        "topic:affected-systems"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "NCPA generally encourages PG&E to take a prophylactic approach to affected systems coordination (i.e., to err on the side of caution when identifying and notifying potentially affected systems).",
+      "concern": "Err on the side of caution in notifying affected systems.",
+      "bins": [
+        "topic:affected-systems"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Narrow comments on PG&E's filing",
+      "stance": "neutral",
+      "description": "Limits its comments to the affected systems aspects of PG&E's filing.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:affected-systems",
+      "name": "Strengthen affected systems coordination",
+      "stance": "mixed",
+      "description": "Encourages early screening, timely notice and a cautious approach to identifying affected systems, with defined and transparent procedures.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5148",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-513-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5148_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

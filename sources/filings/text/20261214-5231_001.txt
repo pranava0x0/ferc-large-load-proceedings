@@ -1,0 +1,43 @@
+--- PAGE 1 ---
+Before the Federal Energy Regulatory Commission
+North American Electric Reliability Corporation
+Comments of Loudoun Data Center Watch
+Docket No. RD27-3-000
+Loudoun Data Center Watch asks the Commission to ensure that when a major grid disturbance sends
+large computing loads onto backup power, the public can find out what happened. We ask for a short,
+nonconfidential incident summary that complements the technical records NERC proposes collecting
+from grid-connected facilities.
+On July 22, 2026, nearly 4 gigawatts of Northern Virginia data center load left the grid and
+transferred to backup power, according to PJM. That figure describes the amount of grid load that
+transferred. It does not identify the generators that ran, their fuel, or how long they operated. A
+subsequent analysis found unusual nitrogen dioxide readings at three downwind sensors. The
+researchers did not have generator run logs, and a low-cost nitrogen dioxide sensor at Broad Run
+High School did not reliably track the adjacent state monitor. The readings warrant investigation.
+They do not establish that generators caused the increase or what any individual was exposed to.
+Proposed standard CLO-003-1 would improve time synchronization and make certain disturbance
+records available on request to designated grid and reliability entities. Those records serve an
+important reliability purpose. They do not, by themselves, give residents or state air agencies a public
+account of backup operation.
+We ask FERC to direct NERC to address that gap, or to open a companion proceeding if a different
+mechanism is appropriate. A reporting requirement should:
+1. Set a clear trigger and assign responsibility. Define a material event using aggregate load
+transferred in one disturbance, so a cluster of smaller transfers is not overlooked. Name the entity
+responsible for publishing the summary and require operators to supply the underlying records
+needed to verify it.
+2. Publish an initial summary promptly and correct it as facts are confirmed. Include when load
+left and returned to the grid, the approximate amount transferred, and the affected area at a useful
+geographic scale. Identify the verified backup source, including generator fuel or storage where
+known. Distinguish the time load returned to the grid from when any generators actually stopped.
+Mark estimates and unknowns explicitly, and preserve a timestamped correction history.
+3. Give agencies enough detail to investigate. Preserve unit-level runtime and fuel records where
+available. Establish a process for sharing relevant nonpublic detail with authorized state agencies,
+subject to appropriate safeguards. Keep protected grid and customer details out of the public
+summary without making it so broad that local officials cannot tell whether their area was
+affected.
+The public summary should be easy to find and download. It should document what operators can
+verify, not draw conclusions about emissions, exposure or health effects that the event records cannot
+establish.
+Respectfully submitted,
+Derrick Robinson
+Founder, Loudoun Data Center Watch
+Sources: PJM’s July 22 event review · EmPower Analytics monitoring report · NERC’s filed CLO-003-1 standard, R6–R7

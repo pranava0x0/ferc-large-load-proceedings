@@ -1,0 +1,79 @@
+{
+  "accession": "20261216-5312",
+  "filer": "Enchanted Rock, LLC",
+  "org_type": "demand_flex",
+  "target": "MISO's large load filing",
+  "overall_summary": "Enchanted Rock supports MISO's interim network service and firm service step up for loads willing to limit their withdrawals. It asks FERC to accept them and direct MISO within 90 days to publish implementation details in its manuals and an informational report, including curtailment risk and how limited capability is shared.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ERock supports MISO’s proposal to tie the duration of Interim NITS to the completion of Upgrades, rather than to a fixed service term",
+      "concern": "Supports tying interim service to completion of upgrades.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "Accordingly, ERock respectfully requests that the Commission accept MISO’s Interim NITS and FSSU proposal and, in doing so, direct MISO, within 90 days of the date of the Commission’s order approving MISO’s Interim NITS and FSSU proposal",
+      "concern": "Accept interim service and direct implementation details.",
+      "bins": [
+        "pr:flex",
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Given the lack of clarity related to curtailment risk, ERock respectfully requests that the Commission direct MISO to address the following matters in its BPMs and informational report",
+      "concern": "Clarify curtailment risk.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Interim service needs speed and predictability",
+      "stance": "mixed",
+      "description": "Supports interim network service and asks for implementation details, curtailment risk information and an informational report.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "Accept with a 90-day direction",
+      "stance": "mixed",
+      "description": "Asks FERC to accept the proposal and direct MISO to update its manuals within 90 days.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5312",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5312_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

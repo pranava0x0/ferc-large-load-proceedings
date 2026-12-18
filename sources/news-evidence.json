@@ -592,6 +592,97 @@
       "occasion": "Letter to the PJM Board, November 18, 2026, pp. 2 to 3",
       "evidence": "until data center loads, both real and speculative, can be removed from the load forecast and the Reliability Backstop Procurement proceeds.",
       "captured_at": "2026-12-03"
+    },
+    "pjmstates-governing-structure": {
+      "src": "pjmstates1216",
+      "speaker": "The PJM States (complainants)",
+      "occasion": "Complaint of the PJM States, EL27-27-000, December 16, 2026, p. 44",
+      "evidence": "PJM’s governing structure prevents it from making the reforms necessary to resolve the region’s affordability and reliability challenges.",
+      "captured_at": "2026-12-17"
+    },
+    "pjmstates-coming-weeks": {
+      "src": "pjmstates1216",
+      "speaker": "The PJM States (complainants)",
+      "occasion": "Complaint of the PJM States, EL27-27-000, December 16, 2026, p. 9",
+      "evidence": "But the Members’ Proposal that emerged from that proceeding, which we expect to be filed in the coming weeks, is no solution; in fact, it would worsen the problem.",
+      "captured_at": "2026-12-17"
+    },
+    "pjmstates-advisory": {
+      "src": "pjmstates1216",
+      "speaker": "The PJM States (complainants)",
+      "occasion": "Complaint of the PJM States, EL27-27-000, December 16, 2026, p. 11",
+      "evidence": "The PJM States strongly recommend that the Commission make the PJM stakeholder process advisory as an efficient and comprehensive remedy to PJM’s lack of independence.",
+      "captured_at": "2026-12-17"
+    },
+    "spanberger-public-interest": {
+      "src": "va1216",
+      "speaker": "Abigail Spanberger, Governor of Virginia",
+      "occasion": "Office of the Governor news release, December 16, 2026",
+      "evidence": "Enough is enough. Today, I am calling on the federal government to step in and force PJM to do more to help Governors address high energy costs and protect families and residential ratepayers. The organization that controls our grid should be focused on the public interest, not profits for private corporations.",
+      "captured_at": "2026-12-17"
+    },
+    "peskoe-states-ask": {
+      "src": "peskoex1216",
+      "speaker": "Ari Peskoe",
+      "occasion": "X post, December 16, 2026",
+      "evidence": "All 13 PJM states + DC are asking FERC to change how PJM makes decisions.",
+      "captured_at": "2026-12-17"
+    },
+    "dennis-complaint-options": {
+      "src": "dennisx1216",
+      "speaker": "Jeff Dennis",
+      "occasion": "X thread, December 16, 2026 (third post)",
+      "evidence": "The states explain that filing this complaint now gives FERC legal options to not just reject what it gets from PJM (expected in the \"coming weeks\"), but to also order reforms it believes are necessary.",
+      "captured_at": "2026-12-17"
+    },
+    "dennis-complaint-anticipation": {
+      "src": "dennisx1216",
+      "speaker": "Jeff Dennis",
+      "occasion": "X thread, December 16, 2026 (second post)",
+      "evidence": "First, it is filed in anticipation of PJM filing proposed governance reforms that were approved by its Members Committee back in late September following a FERC-led dispute resolution process.",
+      "captured_at": "2026-12-17"
+    },
+    "baaja-2107-pricing": {
+      "src": "baaja1203",
+      "speaker": "U.S. Congress",
+      "occasion": "Bipartisan American Affordability and Jobs Act of 2026, sec. 2107(a)(3)(A)(i)(I), enrolled text p. 104",
+      "evidence": "Not later than 90 days after the date of enactment of this Act, the Commission shall-- (i) revise the 1994 transmission pricing policy statement-- (I) to require public utilities and transmitting utilities to charge eligible computational load customers seeking transmission service on behalf of computational load owners and computational load operators the embedded cost and a reasonable assessment, as determined by the Commission, of the incremental cost of transmission service;",
+      "captured_at": "2026-12-17"
+    },
+    "baaja-2116-governance": {
+      "src": "baaja1203",
+      "speaker": "U.S. Congress",
+      "occasion": "Bipartisan American Affordability and Jobs Act of 2026, sec. 2116 (new FPA 205(h) and 206(f)), enrolled text p. 124",
+      "evidence": "For purposes of this section, the Commission has jurisdiction over the corporate governance of a Transmission Organization.",
+      "captured_at": "2026-12-17"
+    },
+    "frank-spp-dec21": {
+      "src": "frank1215",
+      "speaker": "Arushi Sharma Frank",
+      "occasion": "X post, December 15, 2026",
+      "evidence": "The comment/response deadline for @SPPorg FERC large-load show cause proceeding (Docket No. EL26-68-000) is December 21, 2026.",
+      "captured_at": "2026-12-17"
+    },
+    "keech-roadmap": {
+      "src": "pjmil1217",
+      "speaker": "Adam Keech, PJM Senior Vice President, Market Services",
+      "occasion": "PJM Inside Lines statement, December 17, 2026",
+      "evidence": "The market must evolve to meet this new reality. Today, PJM has presented a comprehensive road map to redesign its capacity market. Our objectives are to strengthen grid reliability, reduce uncertainty for investors and planners, encourage investment in new power generation, and provide states with greater flexibility and better protect consumers from price volatility.",
+      "captured_at": "2026-12-17"
+    },
+    "fercsum-e1": {
+      "src": "fercsum1217",
+      "speaker": "FERC",
+      "occasion": "Summaries, December 2026 Commission Meeting, item E-1, December 17, 2026",
+      "evidence": "E-1 | PJM Interconnection, L.L.C. Docket Nos. EL25-49-003 ORDER ON REHEARING, CLARIFICATION, AND COMPLIANCE FILING The order addresses, as part of ongoing proceedings regarding co-located load in PJM Interconnection, L.L.C. (PJM), requests for rehearing and/or clarification of the Commission’s April 2026 order on PJM’s first compliance filing and of the Commission’s June 2026 order on rehearing, clarification, compliance filing, and paper hearing. The order also accepts PJM’s third compliance filing.",
+      "captured_at": "2026-12-17"
+    },
+    "swett-baaja-advisor": {
+      "src": "fercpr1217",
+      "speaker": "Laura V. Swett, FERC Chairman",
+      "occasion": "FERC news release naming Michael Haddad BAAJA implementation advisor, December 17, 2026",
+      "evidence": "His leadership will help FERC fulfill BAAJA’s promise and make the most of this historic opportunity for America to build better and faster.",
+      "captured_at": "2026-12-17"
     }
   }
 }

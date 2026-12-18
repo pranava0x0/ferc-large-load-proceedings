@@ -1,0 +1,89 @@
+{
+  "accession": "20261216-5213",
+  "filer": "Viridon Path 15 LLC",
+  "org_type": "transmission_owner",
+  "target": "CAISO and the Participating Transmission Owners' large load filings",
+  "overall_summary": "Viridon Path 15 moves to intervene and appreciates CAISO's and the transmission owners' work on application, study and cost recovery procedures. It notes the wide variety of cost shifting protections across the filings and supports a technical conference to align them.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Viridon Path 15 appreciates the efforts that the CAISO and its PTOs have taken to address the Commission’s Order and develop new application, study, and cost recovery procedures for large load interconnections.",
+      "concern": "Appreciates the filings' effort.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "Viridon Path 15 likewise supports a technical conference to ensure each TO Tariff is appropriately aligned to provide just and reasonable cost recovery and cost shifting protections.",
+      "concern": "Supports a technical conference on cost shifting.",
+      "bins": [
+        "pr:cost",
+        "th:procedure"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "For the foregoing reasons, Viridon Path 15 respectfully requests that the Commission (1) grant its motion to intervene in each of the above-captioned dockets; and (2) consider the foregoing comments in acting upon the PTOs’ tariff amendments.",
+      "concern": "Grant intervention and consider the comments.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Appreciates the filings",
+      "stance": "support",
+      "description": "Appreciates CAISO's and the transmission owners' effort to develop large load procedures.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Align cost shifting protections",
+      "stance": "mixed",
+      "description": "Notes the diversity of cost shifting approaches and supports a technical conference to align them.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Technical conference",
+      "stance": "mixed",
+      "description": "Asks FERC to grant intervention and consider its comments.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5213",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-508-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5213_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

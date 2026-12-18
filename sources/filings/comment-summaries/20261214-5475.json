@@ -1,0 +1,97 @@
+{
+  "accession": "20261214-5475",
+  "filer": "Potomac Economics, Ltd.",
+  "org_type": "market_monitor",
+  "target": "NYISO's large load filing",
+  "overall_summary": "Potomac Economics supports clear rules and differentiated firm and non-firm service but has concerns about several provisions. It says the fixed $200 per MWh curtailment price is unprecedented and economically inefficient, and recommends that FERC reject the filing and give guidance for a better proposal.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Potomac Economics supports establishing clear, workable rules for integrating large loads into New York’s transmission system and wholesale markets.",
+      "concern": "Supports clear, workable rules.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Provisions that seek to shield existing customers from the effects of such price increases are inconsistent with competitive market principals and efficient market performance.",
+      "concern": "Shielding existing customers from price effects is inefficient.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "We believe the Commission should reject the proposed fixed $200 per MWh requirement because it fundamentally violates the third economic principle described above, compelling large loads to curtail uneconomically and distorting the efficient performance of the real-time market.",
+      "concern": "Reject the fixed $200 per MWh curtailment price.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "we respectfully recommend that the Commission reject the filing and provide clear guidance that will allow the NYISO to develop a more reasonable proposal to address the legitimate concerns raised by the Commission in its show-cause order.",
+      "concern": "Reject the filing and give guidance.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 15
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Reject and give guidance",
+      "stance": "oppose",
+      "description": "Recommends that FERC reject the filing and provide guidance for a more reasonable proposal.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Do not shield existing customers from prices",
+      "stance": "oppose",
+      "description": "Says rules that shield existing customers from price increases conflict with competitive market principles and risk under-investment.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Fixed $200 curtailment price",
+      "stance": "oppose",
+      "description": "Says requiring loads to curtail at a fixed $200 per MWh is unprecedented and distorts real-time market performance.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5475",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5475_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

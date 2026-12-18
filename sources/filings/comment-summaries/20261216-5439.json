@@ -1,0 +1,68 @@
+{
+  "accession": "20261216-5439",
+  "filer": "NCDC Developer, Inc.",
+  "org_type": "data_center",
+  "target": "",
+  "overall_summary": "NCDC, a developer of a data center in Nye County, Nevada, protests a site control condition in GridLiance West's large load tariff. It asks FERC to direct GridLiance West to clarify that permit documentation at the application stage satisfies the requirement and not to require that all approvals already be obtained.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NCDC respectfully requests leave to intervene in this FPA section 205 proceeding.",
+      "concern": "Moves to intervene.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Accordingly, the Commission should direct GridLiance West, on compliance, to clarify that Section 10.5.1(iii) is satisfied at the application stage by documentation identifying the local, state, and federal permits and regulatory approvals necessary for development of the Large Load",
+      "concern": "Permit documentation at application should suffice.",
+      "bins": [
+        "th:registry",
+        "th:procedure"
+      ],
+      "page": 13
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Moves to intervene",
+      "stance": "neutral",
+      "description": "Asks leave to intervene in the section 205 proceeding.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Site control condition too strict",
+      "stance": "oppose",
+      "description": "Says a condition on site control would prevent developers from completing applications and asks that permit documentation suffice at the application stage.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5439",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-533-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5439_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "registry"
+    ],
+    "rg": []
+  }
+}

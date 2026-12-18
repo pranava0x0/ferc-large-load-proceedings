@@ -1,0 +1,77 @@
+{
+  "accession": "20261216-5216",
+  "filer": "Central Municipal Power Agency/Services, Missouri Joint Municipal Electric Utility Commission, Southern Minnesota Municipal Power Agency and WPPI Energy",
+  "org_type": "other",
+  "target": "MISO's large load filing",
+  "overall_summary": "The Midwest transmission-dependent utilities call MISO's filing a good starting point and protest several elements. They ask FERC to require MISO to identify and fix cost recovery options that charge less than embedded and incremental costs for computational loads, citing the Bipartisan American Affordability and Jobs Act.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "While MISO’s omnibus filing provides a good starting point for ensuring that the MISO Tariff addresses Large Load-related concerns in a just, reasonable, and not unduly discriminatory manner, several aspects require further clarification and revision for MISO to satisfy its statutory burden",
+      "concern": "Good starting point that needs revision.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "the Commission should require MISO to identify which of the discretionary options it gives TOs for the cost treatment of Large Load Upgrades fall short of this standard (e.g., the rolled-in option under the Large Load CRA) and revise its Tariff to ensure just, reasonable, and not unduly discriminatory rates",
+      "concern": "Identify and fix options that charge less than full costs.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Because BAAJA was passed into law after MISO’s omnibus filing (and well after the Commission’s Show Cause Order to which MISO responds), MISO’s filing does not address this significant recent development.",
+      "concern": "Filing predates the new statute.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Good starting point, needs revision",
+      "stance": "mixed",
+      "description": "Appreciates MISO's work and says several aspects need clarification and revision.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Align cost recovery with the new statute",
+      "stance": "oppose",
+      "description": "Asks FERC to require MISO to identify and revise cost options that charge less than embedded and incremental costs, including the rolled-in option.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5216",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5216_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

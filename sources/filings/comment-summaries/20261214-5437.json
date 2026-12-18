@@ -1,0 +1,97 @@
+{
+  "accession": "20261214-5437",
+  "filer": "Conductor Collective, P.B.C.",
+  "org_type": "demand_flex",
+  "target": "NYISO's large load filing",
+  "overall_summary": "Conductor supports NYISO's decision to let a large load restore firm service by pairing with new demand side resources or aggregations. It asks FERC to accept the filing and direct NYISO to clarify how the partner resource rules apply to aggregations of small residential resources.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Conductor supports the Commission’s acceptance of the Filing and, in particular, NYISO’s decision to allow Large Loads to restore Firm Withdrawal Service through a Partner Resource Arrangement with a new Demand Side Resource or Aggregation located in the same Capacity Region.",
+      "concern": "Supports partner resources including aggregations.",
+      "bins": [
+        "pr:flex",
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Several provisions, however, are written with single large facilities in mind and leave unclear how they apply to an Aggregation made up of residential resources.",
+      "concern": "Provisions are unclear for aggregations of residential resources.",
+      "bins": [
+        "topic:associated-resource-eligibility"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The Commission should direct NYISO to clarify how the Partner Resource rules apply to Aggregations of small distributed resources.",
+      "concern": "Clarify how partner resource rules apply to aggregations.",
+      "bins": [
+        "topic:associated-resource-eligibility"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "The Commission should direct NYISO to permit an Aggregator to add or substitute facilities that satisfy the newness test discussed in Part III.",
+      "concern": "Let aggregators add or substitute new facilities.",
+      "bins": [
+        "topic:associated-resource-eligibility"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Partner resources can offset adequacy impacts",
+      "stance": "support",
+      "description": "Supports letting a large load restore firm service through new demand side resources or aggregations in the same capacity region.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "New demand flexibility offsets load growth",
+      "stance": "support",
+      "description": "Says new distributed demand flexibility can be deployed quickly and helps protect other customers from the cost of large load growth.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:associated-resource-eligibility",
+      "name": "Clarify aggregation rules",
+      "stance": "mixed",
+      "description": "Asks FERC to direct NYISO to clarify the interconnection exemption, the 15-year term and the composition freeze for aggregations of small resources.",
+      "quote_ids": [
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5437",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5437_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": []
+  }
+}

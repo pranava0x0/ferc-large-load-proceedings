@@ -1,0 +1,100 @@
+{
+  "accession": "20261216-5217",
+  "filer": "Voltus, Inc.",
+  "org_type": "demand_flex",
+  "target": "MISO's large load filing",
+  "overall_summary": "Voltus supports a uniform study process and interim network service but says the filing recognizes flexibility only through the customer's choice of service. It asks FERC to accept the filing subject to conditions, including studying a load at its verified withdrawal limit, and otherwise reject the severable provisions.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Voltus supports a uniform study process for large loads and supports Interim NITS as a path for large loads to begin taking service before the upgrades needed for firm service are complete, as Voltus and 17 other companies and organizations told the MISO Board before MISO filed",
+      "concern": "Supports uniform studies and interim service.",
+      "bins": [
+        "pr:study",
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Voltus therefore respectfully requests that the Commission accept the Omnibus Filing subject to the following conditions, each of which applies the framework above and each of which MISO can agree to",
+      "concern": "Accept subject to conditions.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "If MISO does not agree to these conditions, the Commission should reject the proposed revisions to Section 38.6 and 38.7.2 and to the Module A definitions of Demand Response Resource Type I and Type II, to the extent they are severable, and keep the unresolved findings open in Docket No. EL26-70-000.",
+      "concern": "Reject severable provisions and keep EL26-70 open.",
+      "bins": [
+        "rg:miso",
+        "th:procedure"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Accept only with conditions",
+      "stance": "mixed",
+      "description": "Asks FERC to accept the filing subject to conditions MISO can agree to, and otherwise reject severable provisions.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Uniform study process",
+      "stance": "support",
+      "description": "Supports a uniform study process and asks that large loads be studied at their verified withdrawal limit.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Interim service and verified flexibility",
+      "stance": "mixed",
+      "description": "Supports interim network service and asks that verified resources be recognized, not only the customer's choice of service.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Keep EL26-70 open",
+      "stance": "mixed",
+      "description": "Asks FERC to keep unresolved findings open in the show cause docket.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5217",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5217_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

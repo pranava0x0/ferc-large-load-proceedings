@@ -1,0 +1,57 @@
+{
+  "accession": "20261216-5428",
+  "filer": "Verrus LLC",
+  "org_type": "demand_flex",
+  "target": "Pacific Gas and Electric's large load tariff filing",
+  "overall_summary": "Verrus supports PG&E's agreement-based flexible interim large load interconnection but objects to PG&E reserving discretion to curtail outside the conditions in the customer's agreement. It asks FERC to require PG&E to clarify that curtailment follows those conditions.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Verrus supports that agreement-based approach.",
+      "concern": "Supports the agreement-based approach.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "For the foregoing reasons, Verrus respectfully requests that the Commission require PG&E to clarify that curtailment under the final sentence of proposed section 10A.7.3.2, and under the corresponding sentence of section 3 of the pro forma Interim Service Agreement",
+      "concern": "Clarify that curtailment follows the agreement.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Limit curtailment to agreement conditions",
+      "stance": "mixed",
+      "description": "Supports agreement-based interim service and asks that curtailment be tied to the conditions in the customer's agreement.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5428",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-513-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5428_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

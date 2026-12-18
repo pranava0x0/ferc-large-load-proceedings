@@ -1,0 +1,57 @@
+{
+  "accession": "20261216-5457",
+  "filer": "Google LLC",
+  "org_type": "data_center",
+  "target": "Pacific Gas and Electric's large load tariff filing",
+  "overall_summary": "Google supports the key elements of PG&E's large load framework, including its pragmatic approach and grandfathering of existing customers, and its interim service options. It asks FERC to accept PG&E's proposed amendments.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Google supports the key elements of PG&E’s proposed large-load interconnection framework discussed herein",
+      "concern": "Supports PG&E's framework.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Google supports PG&E’s pragmatic approach to the issues discussed herein, including its reasonable grandfathering of existing customers in a manner that respects reliance interests and investments made under the rules in effect at the time.",
+      "concern": "Supports the approach and grandfathering.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Supports PG&E's amendments",
+      "stance": "support",
+      "description": "Supports PG&E's large load framework, including interim service and grandfathering.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5457",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-513-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5457_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

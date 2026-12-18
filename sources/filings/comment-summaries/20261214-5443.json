@@ -1,0 +1,103 @@
+{
+  "accession": "20261214-5443",
+  "filer": "The City of New York",
+  "org_type": "other",
+  "target": "NYISO's large load filing",
+  "overall_summary": "The City generally supports NYISO's filing and its principle that large loads should address the reliability impacts they create. It also supports the exclusion of public safety and essential service facilities, and asks FERC to direct NYISO to provide implementation guidance and periodic reporting on associated resources.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "For the reasons discussed below, the City generally supports the Filing.",
+      "concern": "Generally supports the filing.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The City strongly supports the NYISO’s position that Large Loads should be responsible for addressing the reliability impacts they create.",
+      "concern": "Large loads should address their reliability impacts.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "The City also supports the NYISO’s exclusion of essential service providers and public safety facilities from the LLIP.",
+      "concern": "Supports excluding essential services.",
+      "bins": [
+        "topic:essential-service-exclusion"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "The City respectfully requests that the Commission direct the NYISO to provide additional implementation guidance and periodic reporting concerning Associated Resources for the reasons discussed herein.",
+      "concern": "Require guidance and reporting on associated resources.",
+      "bins": [
+        "topic:associated-resource-eligibility"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Generally supports the filing",
+      "stance": "support",
+      "description": "Generally supports the filing and credits NYISO for changes made after stakeholder feedback.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Loads address their reliability impacts",
+      "stance": "support",
+      "description": "Supports requiring large loads to bring new supply, take non-firm service or use other mitigation.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:essential-service-exclusion",
+      "name": "Exclude essential services",
+      "stance": "support",
+      "description": "Supports excluding emergency, public safety, public water and critical infrastructure loads from the procedures.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:associated-resource-eligibility",
+      "name": "More transparency on associated resources",
+      "stance": "mixed",
+      "description": "Asks FERC to direct NYISO to provide implementation guidance and periodic reporting so stakeholders can assess how the framework works.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5443",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5443_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "accession": "20261214-5263",
+  "filer": "New York Transco LLC",
+  "org_type": "transmission_owner",
+  "target": "the New York Transmission Owners' large load filing",
+  "overall_summary": "New York Transco supports FERC's acceptance of the New York Transmission Owners' proposed tariff revisions and pro forma agreements. It says they make large loads responsible for upgrade costs, require payment security and prevent double recovery.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Transco supports the NYTO Filing.",
+      "concern": "Supports the transmission owners' filing.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "The NYTOs’ Filing offers a framework for the recovery of costs appropriately attributable to service for large loads, establishes adequate payment and financial-security protections, and ensures that customer payments are properly credited to prevent duplicate recovery.",
+      "concern": "Framework recovers costs from large loads with adequate security.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "The CRA ensures that Large Load Customers are solely responsible for the costs of the necessary Network Upgrades and Attachment Facilities and establishes a 15-year recovery period, which reduces stranded-cost risk and cost shifts onto existing transmission customers.",
+      "concern": "Large loads bear upgrade costs over 15 years.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "In the event of abandonment or any other situation rendering a project defunct, the LLSA allows a transmission owner to draw on security provided by the Large Load Customer to cover the remaining costs.",
+      "concern": "Security can be drawn if a project is abandoned.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Large loads should bear upgrade costs",
+      "stance": "support",
+      "description": "Supports the filing's recovery framework, which makes large loads solely responsible for upgrades over a 15-year period and prevents duplicate recovery.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Security covers abandoned projects",
+      "stance": "support",
+      "description": "Says the security agreement lets a transmission owner draw on the customer's security if a project is abandoned.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5263",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-529-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5263_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": []
+  }
+}

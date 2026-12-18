@@ -1,0 +1,57 @@
+{
+  "accession": "20261216-5393",
+  "filer": "Community Organizations and Clean Energy Advocates",
+  "org_type": "clean_energy",
+  "target": "MISO's large load filing",
+  "overall_summary": "The advocates protest MISO's filing and ask FERC to reject it. They say MISO has not met its burden under section 205, that improving the status quo is not enough, and that the filing leaves substantive terms to business practice manuals and uses a large load definition that discriminates and allows cost shifts.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "For the reasons described below, MISO has failed to meet this burden, and accordingly the Commission should reject MISO’s Omnibus filing.",
+      "concern": "Reject MISO's omnibus filing.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 6
+    },
+    {
+      "id": 2,
+      "text": "Merely “improv[ing] the status quo is not enough to demonstrate that [a rate] is just and reasonable.”",
+      "concern": "Improving the status quo is not enough.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Reject the omnibus filing",
+      "stance": "oppose",
+      "description": "Says MISO has not carried its burden under section 205 and asks FERC to reject the filing.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5393",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5393_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

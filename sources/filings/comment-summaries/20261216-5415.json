@@ -1,0 +1,77 @@
+{
+  "accession": "20261216-5415",
+  "filer": "California Public Utilities Commission",
+  "org_type": "state_commission",
+  "target": "CAISO and the Participating Transmission Owners' large load filings",
+  "overall_summary": "The CPUC supports prompt energization of large loads but says the CAISO and transmission owner proposals need revision to protect retail customers from large load system costs. It asks FERC to require greater uniformity across applications and stronger cost shift prevention, and to direct CAISO and the owners to modify their proposals.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The CPUC supports the shared state and federal goal of encouraging prompt and efficient energization of large load resources, such as data centers.",
+      "concern": "Supports prompt energization of large loads.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "However, as FERC makes clear in its Order, large load interconnection processes must protect retail customers from the unfair imposition of system costs triggered by the development of large loads.",
+      "concern": "Protect retail customers from system costs.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The CPUC respectfully requests the Commission direct CAISO and the PTOs to modify their proposals accordingly.",
+      "concern": "Direct CAISO and the owners to modify their proposals.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Modify the proposals",
+      "stance": "mixed",
+      "description": "Supports prompt energization and asks FERC to direct CAISO and the transmission owners to modify their proposals.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Strengthen cost shift prevention",
+      "stance": "oppose",
+      "description": "Says the proposals need stronger measures to protect retail customers from large load system costs.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5415",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-499-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5415_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

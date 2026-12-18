@@ -877,3 +877,30 @@ the first placement (open, above the table), which no test would have caught.
 (about 184K tokens). Nine findings: three confirmed and fixed, one plausible and fixed (touch targets), three
 sent to `backlog.md`, one skipped (it needs a malformed link), one pre-existing broken gate logged. Worth it: all three confirmed bugs were in paths
 the 233 tests did not reach. The browser check after the first fix found a fourth bug the fix had exposed.
+
+### 2026-12-17 · Scheduled sweep (Dec 14 and Dec 16 comment dates, FERC's Dec 17 meeting)
+
+| Agent | Model | Task | Tokens | Tool uses | Outcome |
+|---|---|---|---|---|---|
+| general-purpose | Claude Haiku 5.5 | Trade press and analysis, Dec 13 to 17 | 137,931 | 38 | 4 RTO Insider items (3 narration only); missed the states' complaint and BAAJA's text |
+| general-purpose | Claude Haiku 5.5 | Named-person commentary since Nov 12 | 100,711 | 20 | 1 item (Chatterjee, CGEP) |
+| general-purpose | Claude Sonnet 5.5 | Reopen and verify 16 findings | 92,695 | 24 | 12 pass, 1 lead, quotes corrected to page text |
+| general-purpose | Claude Opus 5.5 | Integrate into data.js, evidence, originals | 346,513 (two turns, cumulative) | 214 | Timeline, tracks, 14 sources, 3 originals registered; first-load weight held under 228 KB |
+| general-purpose | Claude Sonnet 5.5 | Read 103 new filings in four chunks | 427,353 (cumulative) | 201 | 105 comment summaries, 97 positions; every quote passed the page gate |
+
+Main loop (Claude Opus 5.5): eLibrary sweep (70 sheets, 25 on retry), 111 of 112 documents captured, phrase
+searches, X searches in Chrome, ferc.gov and congress.gov reads, the position gate script, merges, builds.
+What was worth it: the X search found the day's biggest item (EL27-27) and the BAAJA section numbers; the web
+agents found neither. Gating positions by script let one reader run four chunks with no audit pass.
+
+**2026-12-17 (evening pass on PR #56).** Main loop Claude Opus 5.5: the nav-budget CI fix, the 70-sheet sweep
+plus EL27-21 and EL27-27, the E-1 order read from ferc.gov's PDF and its reading, data.js edits, all gates. One
+Claude Sonnet 5.5 reader subagent (about 177K tokens, 28 tool calls, 3 minutes): 10 comment summaries and 4
+positions, all valid on the first or second try; two descriptive phrases were checked and one was removed.
+What was worth it: guessing ferc.gov's order PDF path got the order with page numbers hours before eLibrary's
+DOCX was useful. The reader subagent was the right size for 37K words of filings.
+
+**2026-12-18 (morning sweep on PR #56, then review and merge).** Main loop Claude Opus 5.5: the 70-sheet sweep
+(4 re-swept), 8 of 9 documents captured, the EL26-70 position, the RD27-3 milestone, code review of the PR's
+code diff (no findings), gates. One Claude Sonnet 5.5 reader subagent (about 187K tokens, 40 tool calls, 4
+minutes): 8 comment summaries and 2 positions. Its flag that 5444 duplicated 5393 changed where the position went.

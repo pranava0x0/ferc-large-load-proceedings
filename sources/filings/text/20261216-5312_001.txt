@@ -1,0 +1,420 @@
+--- PAGE 1 ---
+1 
+UNITED STATES OF AMERICA  
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+Midcontinent Independent System Operator, 
+Inc.
+) 
+) 
+) 
+)
+Docket No. ER27-526-000 
+COMMENTS OF  
+ENCHANTED ROCK, LLC 
+Pursuant to the Federal Energy Regulatory Commission’s (“FERC” or “Commission”) 
+Notice of Filing in the above-captioned proceeding and Rule 211 of the Commission’s Rules of 
+Practice and Procedure, 18 C.F.R. § 385.211, Enchanted Rock, LLC (“ERock”)1 hereby 
+respectfully submits these comments on the proposal of the Midcontinent Independent System 
+Operator, Inc. (“MISO”) to establish Interim Network Integration Transmission Service (“Interim 
+NITS”), and the related Firm Service Step Up (“FSSU”) process in its November 16, 2026 filing 
+(the “Omnibus Filing”) in response to the Commission’s June 18, 2026 order to show cause2 in 
+Docket No. EL26-70-000.3
+ERock generally supports MISO’s proposed implementation of Interim NITS and FSSU. 
+The Commission asked MISO to address whether its Tariff remains just and reasonable without an 
+1 ERock (NYSE: EROC) is enabling energy for a new era. Headquartered in Houston, Texas, ERock delivers onsite, 
+utility-grade power that gets customers up and running quickly, while supporting long-term grid development. 
+ERock’s proprietary natural gas generators help critical facilities, led by data centers and utilities, address grid 
+constraints, interconnection delays, and outage risks while accelerating speed-to-power for new and expanding 
+operations. Trusted by data centers, utilities, manufacturers, healthcare systems, and government organizations, 
+ERock engineers and assembles its systems domestically for rapid deployment, long-duration reliability, low local 
+emissions, and scalable performance to meet the evolving energy demands of today and tomorrow. As of September 
+30, 2026, ERock had 1.1 GW of installed capacity across more than 450 operational sites nationwide, delivering 
+99.999% combined reliability. 
+2 Midcontinent Indep. Sys. Operator, Inc., 195 FERC ¶ 61,212 (2026), errata notice, 196 FERC ¶ 61,123 (2026) 
+(“Show Cause Order”). 
+3 Midcontinent Indep. Sys. Operator, Inc., Large Load Review, Cost Recovery and Transmission Services Filing, 
+Docket No. ER27-526-000 (filed Nov. 16, 2026), Tab A (Redline Tariff) (“Omnibus Redline Tariff”). Capitalized 
+terms not otherwise defined herein have the meanings given to them in MISO’s Open Access Transmission, Energy 
+and Operating Reserve Markets Tariff (“Tariff”), as proposed to be revised in the Omnibus Filing.
+--- PAGE 2 ---
+2 
+interim, non-firm Network Integration Transmission Service (“NITS”) that is available while 
+Network Upgrades are being constructed,4 and MISO responded with its proposal for Interim 
+NITS, a temporary non-firm and curtailable transmission service that ends when Network 
+Upgrades, Large Load Network Upgrades and/or Impacted Transmission Owner Large Load 
+Network Upgrades (together, “Upgrades”) are completed. MISO describes Interim NITS as “a 
+genuine bridge to full firm service rather than a permanent alternative.”5 ERock supports this 
+design because it temporarily provides as-available transmission service to loads that are “willing 
+and able to limit their energy withdrawals from the transmission system under certain conditions.”6
+Customers are more likely to use Interim NITS as a bridge if it can be accessed promptly 
+and provides a clear path to firm service. Because Interim NITS exists for only the window 
+between approval and completion of the Upgrades to serve loads with full NITS, its value depends 
+on how fast and how predictably a customer can utilize it. To that end, while ERock does not 
+oppose MISO’s proposed Tariff revisions, ERock submits that additional implementation 
+guardrails would make the service more usable for the customers it is designed to serve, without 
+limiting MISO’s ability to protect reliability. Accordingly, ERock respectfully requests that the 
+Commission accept MISO’s Interim NITS and FSSU proposal and, in doing so, direct MISO, 
+within 90 days of the date of the Commission’s order approving MISO’s Interim NITS and FSSU 
+proposal: (1) to update its Business Practices Manuals (“BPMs”) to include key implementation 
+details for Interim NITS, including, at minimum, the matters discussed in Sections I.B through I.D 
+below; (2) to the extent necessary, to submit a compliance filing amending the Tariff to include 
+any material rates, terms, and conditions of Interim NITS service that should not be included in 
+4 Show Cause Order at PP 98–105. 
+5 Testimony of Zhaoxia Xie, Docket No. ER27-526-000, at 26 (filed Nov. 16, 2026) (“Xie Testimony”). 
+6 Show Cause Order at P 101.
+--- PAGE 3 ---
+3 
+the updated BPMs; and (3) to submit an informational report describing how MISO is 
+implementing Interim NITS.  
+ERock further requests that the Commission provide guidance to MISO and its 
+stakeholders on the implementation of Interim NITS regarding: (a) transparency regarding the 
+timing, methodology, and estimated curtailment risk of Interim NITS studies based on applicable 
+North American Electric Reliability Corporation (“NERC”) Reliability Standards, so customers 
+can better evaluate the service before investing additional time and resources pursuing it; (b) how 
+limited non-firm capability is shared among Interim NITS customers and re-allocated as firm 
+service steps up; and (c) the ability of non-emergency onsite or electrically proximate generation 
+to self-supply a customer when its Interim NITS is curtailed. 
+I.
+COMMENTS  
+A.
+Interim NITS Responds to the Show Cause Order, but Its Value Depends on Speed 
+and Predictability that Require Clear Implementation Details 
+Interim NITS allows a Transmission Customer taking service on behalf of a Large Load to 
+receive NITS that is reserved and scheduled on an as-available basis, but only for a limited time. 
+ERock supports MISO’s proposal to tie the duration of Interim NITS to the completion of 
+Upgrades, rather than to a fixed service term.7 Approval of Interim NITS for incremental additions 
+to a Large Load “is limited in duration and will terminate upon the Service Commencement Date 
+for the full Load integration.”8 The length of the interim period is set by the construction schedule 
+for the Upgrades, which MISO says proceed on their “ordinary planning and construction 
+timeline,”9 rather than by anything the customer controls. Given the customer’s inability to 
+7 See Xie Testimony at 8 (approval of firm service and eligibility for any non-firm service “will remain in effect until 
+the Service Commencement Date of the full load integration”). 
+8 Omnibus Redline Tariff, Attachment FF, at 235. 
+9 Xie Testimony at 22.
+--- PAGE 4 ---
+4 
+influence the underlying Upgrades’ construction schedule, customers need a clear understanding 
+of how Interim NITS requests will be studied and how service levels will be determined because 
+the practical value of a curtailable service depends on how much service MISO will approve, when 
+that service can begin, and how estimable the frequency and duration of curtailments will be. 
+Because Interim NITS is as-available by design, a customer can only determine whether or not to 
+pursue Interim NITS if it understands the assumptions and methods that determine the level of 
+availability of the service over the interim period. MISO’s filing, however, leaves many of those 
+assumptions and methods to be developed later in the BPMs. 
+The Commission recognized this dynamic in the Show Cause Order, where it directed 
+MISO to explain whether its Tariff remains just and reasonable without an interim non-firm 
+network transmission service available while Network Upgrades are being constructed, and looked 
+to the transmission services described in the PJM Co-Location proceeding, “with regional variation 
+as appropriate,” as the model for that service.10 In the PJM Co-Location proceeding, the 
+Commission also required PJM to put study procedures in its Tariff because “Eligible Customers 
+must have some understanding of the study process PJM will use to evaluate transmission service 
+requests.”11 At the same time, the Commission found that “specific details, such as the trigger and 
+procedures for curtailment . . . or how PJM will enforce its curtailment procedures . . .” need not 
+be in the Tariff, and that “leaving specific implementation details in its manuals and individual 
+service agreements, provides transmission customers sufficient certainty as to their priority relative 
+to other transmission services and ensures that PJM has sufficient flexibility to preserve system 
+reliability in varying operating conditions.”12
+10 Show Cause Order at PP 102, 105 (citing PJM Interconnection, L.L.C., 195 FERC ¶ 61,209, at P 480 (2026) 
+(“PJM Co-Location Rehearing Order”)). 
+11 PJM Co-Location Rehearing Order at P 373. 
+12 Id. at P 552.
+--- PAGE 5 ---
+5 
+ERock does not ask the Commission to depart from that approach or to require MISO to 
+include curtailment procedure details in the Tariff. However, MISO’s proposal leaves several 
+questions central to the value of Interim NITS to be resolved in a future BPM development process, 
+including how Interim NITS requests will be studied and how service levels will be determined. 
+To be clear, the procedures on curtailment are separate and distinct from how customers taking 
+non-firm transmission service, such as Interim NITS, will be studied. Under the Commission’s 
+rule of reason, practices that “affect rates and service significantly, that are reasonably susceptible 
+of specification, and that are not so generally understood in any contractual arrangement as to 
+render recitation superfluous” belong in the Tariff, while implementation details may be placed in 
+BPMs.13 ERock therefore asks the Commission to establish guardrails now on the matters 
+discussed in Sections I.B through I.D below by directing MISO, within 90 days of the 
+Commission’s order accepting MISO’s proposal, to: (1) update its BPMs, developed with 
+stakeholders, to include key implementation details for Interim NITS; (2) to the extent necessary, 
+submit a compliance filing amending the Tariff to include any material rates, terms, and conditions 
+that should not be included in the BPMs; and (3) submit an informational report describing how 
+MISO is implementing Interim NITS. Absent this direction from the Commission, an extended 
+MISO stakeholder process may prolong uncertainty around how Interim NITS will be studied and 
+administered, delaying the commercial decisions and capital commitments the service is intended 
+to facilitate.  
+13 City of Cleveland v. FERC, 773 F.2d 1368, 1376 (D.C. Cir. 1985); see also Reform of Generator Interconnection 
+Procedures and Agreements, Order No. 845, 163 FERC ¶ 61,043, at P 200 & n.340 (2018) (explaining that the “rule 
+of reason” policy “requires provisions that significantly affect rates, terms, and conditions [to] be in the filed tariff,” 
+while “technical implementation details” that “have less direct effect on rates, terms and conditions, may be 
+published in a business practice manual”); Improvements to Generator Interconnection Procedures and Agreements, 
+Order No. 2023, 184 FERC ¶ 61,054, at P 462 (2023).
+--- PAGE 6 ---
+6 
+B.
+Curtailment Risk Must Be Estimable Before a Customer Elects Interim NITS 
+A customer deciding whether to pursue Interim NITS must decide whether a temporary, 
+curtailable service is a commercially viable solution while waiting for full NITS. That decision 
+poses a significant question: what is a reasonable estimate of the magnitude, duration, and 
+frequency of curtailments during the interim period? As filed, the Tariff provides no reliable basis 
+for evaluating that curtailment risk, which is critical to investment planning and financing. MISO 
+states that Interim NITS may be curtailed (1) “for reliability reasons when an Emergency or other 
+unforeseen condition threatens to impair or degrade the reliability of the Transmission System,” 
+(2) “for economic reasons” to accommodate a request for Firm Transmission Service or service to 
+Network Customers from non-designated Resources, and (3) “for any reliability or operational 
+concerns as defined in Module B.”14 The Omnibus Redline Tariff does not identify which 
+provisions of Module B constitute “reliability or operational concerns,” leaving customers with 
+little guidance as to the scope of that criterion. MISO’s testimony adds that “[a]dditional 
+Curtailment may occur when transmission reliability conditions require it.”15
+Given the lack of clarity related to curtailment risk, ERock respectfully requests that the 
+Commission direct MISO to address the following matters in its BPMs and informational report 
+(and, to the extent any matter is a material rate, term, or condition of service, in a compliance filing 
+amending the Tariff): (i) how the “maximum amount of Non-Firm Transmission Service”16 and 
+the eligible amount of non-firm Interim NITS are determined, including the models, study 
+assumptions, operating conditions, and constraints that limit that amount, with the assumptions 
+posted for stakeholder review; (ii) how study results translate into customer-specific operating 
+14 Omnibus Redline Tariff at 92, 165. 
+15 Xie Testimony at 11. 
+16 Omnibus Redline Tariff at 83.
+--- PAGE 7 ---
+7 
+limits and expected curtailment, supported by illustrative examples either in the BPMs or in a 
+compliance filing amending the Tariff; and (iii) the circumstances in which an approved quantity
+of each respective type of transmission service may be reduced. Direction on these points will 
+enable customers to evaluate projects, secure financing, and make siting decisions with an 
+informed view of how they will need to plan for the estimated curtailments and whether that risk 
+is higher or lower than other commercially available solutions. 
+ERock further requests that the Commission provide guidance that MISO’s methodology 
+for estimating and administering Interim NITS curtailment risk be grounded in, and consistent 
+with, applicable NERC Reliability Standards. Those standards already establish the framework for 
+curtailing non-firm transmission service in the Eastern Interconnection. For example, NERC’s 
+Transmission Loading Relief (“TLR”) Reliability Standard (IRO-006) establishes the 
+Interconnection-wide TLR procedure, under which a Reliability Coordinator curtails non-firm 
+transactions to allow higher-priority transactions to continue before curtailing firm transactions.17
+Tying Interim NITS study assumptions, curtailment triggers, and expected curtailment estimates 
+to these established, auditable standards would give customers an objective basis to evaluate 
+curtailment risk, while preserving MISO’s flexibility to maintain reliability. 
+The Commission has previously required MISO to provide greater detail regarding its 
+Large Load proposals. For example, in the deficiency letter on MISO’s proposed Interconnection 
+Reliability Requirements for Large Loads, which operate hand-in-hand with the Large Load 
+Project Review (“LLPR”) process under which Interim NITS is requested and studied, the 
+Commission found that MISO’s submittal was deficient and directed MISO to explain several 
+17 See Transmission Loading Relief Reliability Standard and Curtailment Priorities, Notice of Inquiry, 75 Fed. Reg. 
+4375, at PP 10–13 (Jan. 27, 2010) (Docket No. RM10-9-000).
+--- PAGE 8 ---
+8 
+matters that MISO had proposed to leave to its BPM for Large Load.18 The same need for detail 
+exists here: without the implementation information described above, neither the Commission nor 
+prospective customers can fully evaluate how Interim NITS will operate in practice. 
+C.
+MISO Should Explain How Limited Non-Firm Capability Is Allocated Among 
+Interim NITS Customers and As Firm Service Steps Up  
+Interim NITS is designed to phase into firm service over time. As Upgrades are completed, 
+“the amount of firm service steps up while the remaining non-firm portion is reduced.”19 The Tariff 
+defines Interim NITS as NITS “reserved and scheduled on an as-available basis,”20 which suggests 
+some form of reservation of non-firm capability. Despite the Tariff providing relatively clear 
+curtailment priorities among Interim NITS customers,21 the study process and resulting allocation 
+of as-available service remain unclear. In particular, the Tariff does not appear to clearly explain 
+how available Interim NITS capability will be determined, allocated, or reserved, especially if and 
+when multiple customers seek service in the same area, including whether such capability is 
+reserved on a customer-specific basis or managed as a shared pool among competing Interim NITS 
+customers. The absence of these details leaves the mechanics of Interim NITS allocation and 
+reservation uncertain and raises the possibility that there may be scenarios where firm and non-
+firm load growth drives Interim NITS customers to be curtailed for more hours than they can be 
+served from the grid. These rules neither explain to a customer how non-firm capability is divided 
+among Interim NITS customers in the studies, nor how it is re-allocated as firm service steps up 
+18 See Midcontinent Indep. Sys. Operator, Inc., Deficiency Letter, Docket No. ER26-3650-000, at 3, 5–6 (Dec. 1, 
+2026) (directing MISO to explain, among other things, the factors MISO will consider in determining whether 
+remediation measures are appropriate and examples of “other remediation action(s)” (Item 3), the metering 
+“thresholds” referenced in the proposed Tariff (Item 5), and the eligibility requirements for generation or other 
+resources to provide reduction/ramp smoothing and how such smoothing would be measured (Item 6)). 
+19 Xie Testimony at 6 fig.1. 
+20 Omnibus Redline Tariff at 37. 
+21 Id. at 90 (“Among transactions serving Large Loads under Interim NITS that effectively relieve the constraint, 
+Curtailments or Interruptions shall be made beginning with the Large Load having the most recent Service 
+Commencement Date, to the extent practicable and consistent with Good Utility Practice.”).
+--- PAGE 9 ---
+9 
+and as other customers enter or exit their Interim NITS arrangements. To be clear, ERock is not 
+seeking reduced curtailment exposure for Interim NITS customers, but rather greater transparency 
+regarding expected curtailment risk so that prospective Interim NITS customers, and developers 
+such as ERock seeking to assist customers in utilizing Interim NITS, can make informed 
+investment and operational decisions. 
+A customer may select technology and size onsite resources to complement Interim NITS 
+to provide combined availability adequate for its needs. Accordingly, before electing Interim NITS, 
+a customer must know whether subsequent requests by other customers in the same area, for both 
+non-firm and firm transmission service, could materially erode their own as-available service. 
+ERock therefore requests that the Commission provide guidance supporting application of the 
+same last-in, first-out framework proposed for Interim NITS curtailment priority22 to the allocation 
+of as-available Interim NITS capability. Aligning capability allocation and curtailment priority 
+would provide a transparent and predictable approach for accommodating successive Interim NITS 
+requests, while allowing customers that enter service earlier to rely on a more stable service 
+expectation commensurate with their earlier commitment. MISO should describe this allocation 
+methodology in its BPMs and informational report and, to the extent it is a material term or 
+condition of service, in a compliance filing amending the Tariff. 
+D.
+Onsite Generation Should Be Recognized as a Means of Self-Supply When 
+Curtailed 
+Interim NITS customers should expect to be curtailed, since the portion of a Large Load 
+served under Interim NITS is “deemed Interruptible Load” and may be curtailed “for any reliability 
+or operational concerns.”23 One of the few practical ways to keep operating through a curtailment 
+22 See id.
+23 Omnibus Redline Tariff at 39, 165.
+--- PAGE 10 ---
+10 
+is by utilizing onsite generation. The Tariff already contemplates such generation. It defines Behind 
+the Meter Generation to include resources serving load behind a Commercial Pricing Node 
+(“CPNode”) that are deliverable using Interim NITS, subject to an obligation to be made available 
+during Emergencies,24 and, for generation that is in front of the meter or co-located, the Tariff 
+addresses coordinated limits such as an Interconnection Service Limit.25
+The consequences of failing to effectively curtail are severe: MISO proposes a penalty of 
+$10 per kW if the customer fails to curtail within ten minutes of a directive, $20 per kW within 
+twenty minutes, and permanent termination of Interim NITS after two such failures within a rolling 
+365-day period, with “all equipment required under the Network Operating Agreement” to be 
+“installed, tested, and placed in service” before FSSU or full NITS service commences.26
+Customers therefore need to know, before they build, what are acceptable means of maintaining 
+business continuity onsite while simultaneously limiting withdrawals. Onsite or electrically 
+proximate generation that is already going to be installed, potentially metered, and controlled can 
+reduce net withdrawals immediately, and its dispatch can be verified. 
+ERock therefore respectfully requests that the Commission provide guidance confirming 
+that the Network Operating Agreement, including Exhibit F (Interim NITS Operating Limitations), 
+may allow non-emergency onsite or electrically proximate generation dispatch to self-supply load 
+during Interim NITS curtailments, and that such generation, whether in behind-the-meter or 
+qualifying front-of-the-meter configurations, is not prohibited from operating when transmission 
+withdrawals are curtailed. Dispatching onsite or electrically proximate generation reduces net 
+24 See id. at 4. 
+25 See id. at 36. 
+26 See id. at 92-93.
+--- PAGE 11 ---
+11 
+withdrawals from the Transmission System, supports ongoing onsite operations, and can enable 
+an Interim NITS customer to be “willing and able to limit their use of the transmission system.”27
+This guidance would also be consistent with MISO’s Non-Emergency Behind the Meter 
+Generation participation option, which the Commission accepted, subject to condition, effective 
+September 1, 2027.28 MISO should clarify in its BPMs how the Emergency-availability obligation 
+in the Behind the Meter Generation definition applies to generation that an Interim NITS customer 
+relies on to self-supply during curtailments, including whether such generation must be made 
+available to serve other loads or only the associated Large Load. 
+E.
+ERock’s McCloud Generation Facility Illustrates How Interim NITS Could Be 
+Paired with Customer-Funded Onsite Generation While Protecting Existing 
+Customers in MISO 
+The intent of Interim NITS first and full NITS later pairs naturally with customer-funded 
+onsite generation. ERock offers its 366 MW natural gas generation project under development in 
+El Paso Electric’s (“EPE”) service territory in West Texas (“McCloud Generation Facility”) as an 
+example of how onsite generation can address large load speed-to-power needs, while delivering 
+long-term benefits for the local utility, its ratepayers, and the surrounding community.29 EPE’s 
+service territory is outside MISO, and the McCloud Generation Facility was structured for a 
+different regulatory setting, but its cost allocation and transition structure show how the same 
+concept can work with Interim NITS. 
+The McCloud Generation Facility will support a data center facility that requires rapid 
+access to reliable power on a timeline that traditional transmission and grid expansion approaches 
+27 Show Cause Order at PP 94, 102. 
+28 See Midcontinent Indep. Sys. Operator, Inc., 195 FERC ¶ 61,210 (2026). 
+29 Application of El Paso Electric Company to Amend its Certificate of Convenience and Necessity for a 366 MW 
+Natural Gas Generation Facility, Pub. Util. Comm’n of Tex. Docket No. 59076, at 1–3 (Dec. 8, 2025) (“PUCT 
+Application”), available at: https://interchange.puc.texas.gov/Documents/59076_1_1564187.PDF.
+--- PAGE 12 ---
+12 
+cannot currently accommodate. EPE selected the 366 MW McCloud Generation Facility in light 
+of its near-term system capacity constraints and the customer’s timing requirements.30
+Under this framework, ERock will construct a 366 MW onsite generation facility using 
+ultra-low emission natural gas reciprocating engines, to be operated on a continuous basis during 
+an initial bridge period of up to five years (“Bridge Period”).31 The facility will be placed in front 
+of the meter and dedicated to serving the large load customer during the Bridge Period, with all 
+capital expenditures and operational costs borne by the customer.32 The Bridge Period allows the 
+customer to come online rapidly while long-term grid infrastructure upgrades are planned and 
+constructed in the background.33 After the Bridge Period, the generation assets are expected to 
+transition into EPE’s regulated rate base, at which point the utility can deploy the dispatchable 
+capacity to serve its broader customer base. This transition is expected to benefit EPE’s customers 
+because the generation that will be added to the grid is not only partially depreciated but also lower 
+cost than a greenfield peaking facility.34
+Interim NITS offers a way to apply that structure in a similar manner in MISO. During the 
+interim phase before Upgrades are completed, the customer may take non-firm Interim NITS as 
+available, and the onsite generator powers the customer whenever its Interim NITS is curtailed. 
+The host customer pays 100 percent of the onsite generator’s capital, fuel, and operating costs. In 
+30 PUCT Application at 2–3. 
+31 Id.
+32 Id.
+33 Id.
+34 PUCT Application at 3 & Attach. A (estimating the McCloud Generation Facility’s capital cost, including a 10% 
+contingency, at $472.5 million, or about $1,290/kW). By comparison, the capital cost inputs used to evaluate 
+MISO’s Cost of New Entry (“CONE”) reference technology for Planning Year 2027–2028 reflect a mid-scenario 
+price of $1,462/kW (2027$) for an F-Class frame gas combustion turbine. See Energy & Environmental Economics, 
+Inc., MISO Reference Technology Study, at 51 tbl.16 (May 2026) (presented to MISO Resource Adequacy 
+Subcommittee, Aug. 19, 2026), available at: 
+https://cdn.misoenergy.org/20260819%20RASC%20Item%2009%20MISO%20Reference%20Technology%20Study
+%20May%202026776330.pdf.
+--- PAGE 13 ---
+13 
+this case, unlike bridge power, the generator runs only when it is needed, rather than continuously, 
+while the customer uses whatever non-firm capability the transmission network can offer during 
+the interim period and via non-firm transmission rates helps pay for the existing grid. For the 
+pairing to work, however, customers will need the additional implementation details and guidance 
+described and requested above. 
+Once Upgrades are built and the customer receives full NITS, the paid-down onsite 
+generator has options. It can transition to backup power to support the customer’s resilience needs, 
+or it can be designated as a Network Resource, providing Resource Adequacy (“RA”) capacity and 
+blackstart capability well below new-build cost, subject to applicable interconnection, 
+accreditation, and state-law requirements. Assuming a potentially useful life of no less than twenty 
+years, such generation assets offer well over a decade of additional service after the interim phase 
+concludes. 
+The following illustrative example shows how Interim NITS, effectively implemented, can 
+provide lower-cost resources to serve the RA needs of the broader MISO market once the interim 
+period is over. First, it is important to recognize that ownership costs of a regulated cost-of-service 
+capacity asset (return on remaining net book value, depreciation, and associated fixed taxes and 
+overhead) generally scale with net book value, and depreciation can be based on usage, such as 
+run hours, rather than time. Assume a $500M onsite facility with a 10,000 run-hour life that the 
+Interim NITS customer runs, at its own expense, for 8,000 hours over an assumed three-year 
+interim period (to cover about 2,700 hours per year of Interim NITS curtailments). The facility is 
+then 80 percent depreciated and enters Network Resource service at a $100M net book value, 
+versus $700M for a comparable new build. Assuming 100 run hours per year as a Network 
+Resource (after the load taking Interim NITS transitions to full NITS) and return, taxes, and
+--- PAGE 14 ---
+14 
+overhead of 10 percent of net book value, first-year ownership costs are approximately $15M for 
+the onsite facility ($100M × 10 percent, plus $500M ÷ 10,000 × 100 hours) versus about $77M for 
+the new build ($70M, plus $7M), a difference of approximately $62M per year. The onsite resource 
+also adds firm RA and blackstart support, and because the customer’s own operation consumed 
+the run hours and it procured Zonal Resource Credits like any other load, the costs of the interim 
+phase will not have been carried over or shifted onto existing customers. 
+II.
+CONCLUSION
+ERock appreciates the Commission’s consideration of these comments and the opportunity 
+to participate in this proceeding. For the reasons discussed above, ERock respectfully requests that 
+the Commission accept MISO’s proposed Interim NITS and FSSU; direct MISO, within 90 days 
+of the Commission’s order, to: (1) update its BPMs to include key implementation details for 
+Interim NITS, (2) to the extent necessary, submit a compliance filing amending the Tariff to include 
+material rates, terms, and conditions that should not be included in the BPMs, and (3) submit an 
+informational report on its implementation of Interim NITS; and provide the guidance requested 
+herein. 
+Joel Yu 
+Senior Vice President, Policy & External 
+Affairs 
+Enchanted Rock, LLC 
+1113 Vine Street, Suite 101 
+Houston, TX 77002  
+Jyu@erock.com 
+James Huang  
+Director, Wholesale Markets Policy 
+Enchanted Rock, LLC 
+1113 Vine Street, Suite 101 
+Houston, TX 77002 
+Jhuang@erock.com
+Dated: December 16, 2026 
+Respectfully submitted, 
+/s/ Steven Shparber 
+Steven Shparber 
+Omar Bustami 
+Mintz, Levin, Cohn, Ferris, Glovsky and 
+Popeo, P.C. 
+555 12th Street NW, Suite 1100 
+Washington, D.C. 20004 
+(202) 434-7417 
+SShparber@mintz.com 
+OBustami@mintz.com 
+Counsel to Enchanted Rock, LLC
+--- PAGE 15 ---
+15 
+CERTIFICATE OF SERVICE
+I hereby certify that I have this day caused the foregoing to be served upon each person 
+designated on the official service list compiled by the Secretary in the captioned proceeding.   
+Dated at Washington, D.C., this 16th day of December, 2026. 
+/s/ Steven Shparber

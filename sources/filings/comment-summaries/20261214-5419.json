@@ -1,0 +1,85 @@
+{
+  "accession": "20261214-5419",
+  "filer": "Edison Electric Institute",
+  "org_type": "trade_assoc",
+  "target": "MISO's large load filing",
+  "overall_summary": "EEI supports FERC's effort to reform transmission service to large loads and moves to intervene. It asks FERC to judge each regional filing on whether it meets the show cause orders' objectives rather than on whether it matches a single template, while supporting grid investment and protecting customers.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "EEI shares the Administration’s commitment to energy dominance and specifically supports the Federal Energy Regulatory Commission’s (“Commission’s”) efforts to reform the rules governing the provision of transmission service to large loads as set forth in its orders to show cause issued on June 18, 2026.",
+      "concern": "Supports FERC's large load reforms.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "In evaluating the proposals, the Commission should encourage regional and utility innovation.",
+      "concern": "Encourage regional and utility innovation.",
+      "bins": [
+        "topic:regional-flexibility"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "the Commission should evaluate each filing on whether it achieves the objectives of the show cause orders, rather than on whether it conforms to a single template.",
+      "concern": "Judge filings by objectives, not a single template.",
+      "bins": [
+        "topic:regional-flexibility"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "the Commission should also continue to honor existing agreements and processes that have been established by EEI members and are working.",
+      "concern": "Honor existing agreements that work.",
+      "bins": [
+        "topic:regional-flexibility"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Supports the reform effort",
+      "stance": "support",
+      "description": "Supports FERC's effort to reform transmission service to large loads and moves to intervene.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:regional-flexibility",
+      "name": "Judge filings by objectives",
+      "stance": "support",
+      "description": "Asks FERC to encourage regional innovation, evaluate each filing against the orders' objectives rather than a template, and honor existing agreements.",
+      "quote_ids": [
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5419",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5419_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

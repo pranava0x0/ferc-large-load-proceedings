@@ -1,0 +1,156 @@
+{
+  "accession": "20261217-5256",
+  "filer": "EdgeConneX, Inc.",
+  "org_type": "data_center",
+  "target": "NERC's petition to approve reliability standards CLO-001-1, CLO-002-1 and CLO-003-1 for computational load",
+  "overall_summary": "EdgeConneX, a colocation data center developer, moves to intervene and asks FERC to reject the three standards and remand them to NERC. It says they assume a registered owner controls tenant servers and data, which a colocation operator does not.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ECX respectfully urges the Commission to reject and remand to NERC for further work the proposed Computational Load Reliability Standards that would create impracticable requirements for prospective Computational Load registrants.",
+      "concern": "Asks FERC to reject and remand the standards.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "However, several requirements in these standards, especially CLO-001-1 and CLO-002-1, are not workable because they are predicated on a flawed registration proposal that fails to substantively address the common circumstance in which a Computational Load Site has multiple colocated tenants that have the information and operational capability necessary to comply with NERC’s proposed standards.",
+      "concern": "The standards rest on a registration scheme that does not address tenants.",
+      "bins": [
+        "th:registry",
+        "topic:tenant-control-of-data"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "NERC, instead, leaves Regional Entities to decide on a case-by-case basis how the criteria will apply to tenants, without providing clear guidance that this Commission can review as to how such decisions should be reached other than a brief, unspecific statement about how tenants might “potentially” be considered operators under the proposed criteria.",
+      "concern": "Tenant treatment is left to Regional Entities without guidance.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "Likewise, explicitly transferring compliance responsibilities by written agreement to tenants, pursuant to Appendix 5B to NERC’s ROP, would also not serve as an adequate solution because it relies on tenants voluntarily signing agreements to take on such responsibilities and registering to become subject to NERC authority, which tenants have little incentive to do.",
+      "concern": "Written transfers to tenants depend on tenants agreeing.",
+      "bins": [
+        "th:registry",
+        "th:retail"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "As ECX has explained, many potential CLO registrants do not own or operate the servers that hold or manage computational data.",
+      "concern": "Colocation operators do not control the servers.",
+      "bins": [
+        "topic:tenant-control-of-data"
+      ],
+      "page": 7
+    },
+    {
+      "id": 6,
+      "text": "In fact, ECX’s lease agreements impose strict confidentiality obligations that, in many instances, would preclude ECX from disclosing information it may possess regarding its tenants’ future behavior.",
+      "concern": "Leases bar sharing tenant forecasts.",
+      "bins": [
+        "topic:tenant-control-of-data"
+      ],
+      "page": 8
+    },
+    {
+      "id": 7,
+      "text": "To remedy such data access issues, ECX suggested in comments that NERC clarify that entities subject to CLO-001-1 may rely on public load forecasting information, which ECX and other entities regularly use when responding to requests from utilities.",
+      "concern": "Public forecast data should be an accepted means of compliance.",
+      "bins": [
+        "topic:tenant-control-of-data"
+      ],
+      "page": 8
+    },
+    {
+      "id": 8,
+      "text": "ECX may not have the technical capability or authority to comply with certain Operating Instructions or provide the required information at the individual tenant level because tenants exclusively control their equipment and generally possess their own specific data, maintaining the exclusive authority to release such data.",
+      "concern": "CLO-002-1 instructions and data requests may exceed what ECX controls.",
+      "bins": [
+        "topic:operating-instructions-capability"
+      ],
+      "page": 9
+    },
+    {
+      "id": 9,
+      "text": "Therefore, the Commission should reject and remand these Reliability Standards so that NERC may develop workable and enforceable requirements that are capable of achieving their intended reliability objectives.",
+      "concern": "Remand so NERC can write enforceable requirements.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Reject standards built on flawed registration",
+      "stance": "oppose",
+      "description": "EdgeConneX says the standards compound an ambiguous registration framework. Tenant coverage is left to case-by-case decisions and voluntary agreements. It asks FERC to reject and remand.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4,
+        9
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Tenants may not register or agree",
+      "stance": "oppose",
+      "description": "The filer says joint registration and written transfers do not help if tenants have no duty to register and little reason to sign agreements.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:tenant-control-of-data",
+      "name": "Operators cannot supply tenant modeling data",
+      "stance": "oppose",
+      "description": "The filer says it does not own tenant servers and its leases bar sharing tenant information. It asks NERC to let entities use public load forecast data for CLO-001-1.",
+      "quote_ids": [
+        2,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "topic:operating-instructions-capability",
+      "name": "Operators cannot meet CLO-002-1 duties",
+      "stance": "oppose",
+      "description": "The filer says it may lack the capability or authority to follow some Operating Instructions or provide tenant-level data, because tenants control their own equipment.",
+      "quote_ids": [
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5256",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5256_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry",
+      "retail"
+    ],
+    "rg": []
+  }
+}

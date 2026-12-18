@@ -1,0 +1,86 @@
+{
+  "accession": "20261216-5444",
+  "filer": "Google LLC",
+  "org_type": "data_center",
+  "target": "MISO's large load filing",
+  "overall_summary": "Google supports many core features of MISO's cost recovery agreements and its study and interim service framework and asks FERC to accept most of the filing. It says the proposal has shortcomings, including risk of removal from the study cycle and broad transmission owner discretion, and asks FERC to use procedural options to fix them.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Google supports many of the core features of the CRA framework, which will help ensure that new large loads pay the full cost of the infrastructure needed to serve them",
+      "concern": "Supports the cost recovery agreement framework.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "MISO should require a documented technical basis and an expedited review path for service deferrals",
+      "concern": "Document and expedite service deferrals.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "Notwithstanding these shortcomings, the Commission can and should still accept the majority of MISO’s filing while using one of multiple procedural options",
+      "concern": "Accept most of the filing with procedural options.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Accept most of the filing",
+      "stance": "mixed",
+      "description": "Says FERC should accept the majority of MISO's filing and use procedural options to fix shortcomings.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Large loads pay full cost",
+      "stance": "support",
+      "description": "Supports the cost recovery agreement framework so large loads pay the full cost of infrastructure that serves them.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study process predictability",
+      "stance": "mixed",
+      "description": "Asks MISO to document and expedite service deferrals and to limit transmission owner discretion.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5444",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5444_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}
