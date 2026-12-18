@@ -128,6 +128,28 @@ test("check-staleness: a data.js with an empty section fails instead of printing
   });
 });
 
+test("check-staleness: a letter-suffixed deadline date is checked as that day", () => {
+  // Timeline isos carry a suffix to stay unique (2026-12-21b). Until 2026-12-18 these were reported as
+  // "not checked", so a passed deadline with a suffix could never be flagged.
+  const data = (timeline) => `window.FERC_DATA = { timeline: ${timeline}, tracks: { t: { next: { date: "2099-01-01", label: "x" } } }, ` +
+    `dockets: [{ docket: "EL26-67-000", rto: "PJM" }], meta: { newsCapture: "2099-01-01" }, ` +
+    `procedural: { steps: [{ id: "report", date: "2099-01-01", label: "Report" }], filings: { asOf: "2099-01-01", steps: ["report"], rows: [] } } };`;
+  const tl = JSON.stringify([
+    { kind: "deadline", iso: "2020-01-02b", title: "Old suffixed", body: "Answers due." },
+    { kind: "deadline", iso: "2099-01-02c", title: "Future suffixed", body: "Answers due." },
+    { kind: "deadline", iso: "2020-01-0b", title: "Malformed", body: "Answers due." },
+  ]);
+  withTree(["check-staleness.mjs"], { "docs/js/data.js": data(tl) }, (root) => {
+    const r = run(root, "check-staleness.mjs");
+    assert.equal(r.status, 0, r.stderr);
+    assert.match(r.stdout, /passed deadline still reads as pending: "Old suffixed" \(2020-01-02\)/);
+    assert.doesNotMatch(r.stdout, /Future suffixed/);
+    assert.doesNotMatch(r.stdout, /"2020-01-02b" is not YYYY-MM-DD/);
+    assert.match(r.stdout, /"2020-01-0b" is not YYYY-MM-DD/, "a malformed date is still reported as unchecked");
+    assert.match(r.stdout, /Checked 3 deadline event\(s\)/);
+  });
+});
+
 test("stamp-assets: zero asset references is not 'in sync'", () => {
   withTree(["stamp-assets.mjs"], { "docs/index.html": "<!doctype html><title>x</title>" }, (root) => {
     const r = run(root, "stamp-assets.mjs", "--check");
