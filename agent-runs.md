@@ -892,3 +892,10 @@ Main loop (Claude Opus 5.5): eLibrary sweep (70 sheets, 25 on retry), 111 of 112
 searches, X searches in Chrome, ferc.gov and congress.gov reads, the position gate script, merges, builds.
 What was worth it: the X search found the day's biggest item (EL27-27) and the BAAJA section numbers; the web
 agents found neither. Gating positions by script let one reader run four chunks with no audit pass.
+
+**2026-12-17 (evening pass on PR #56).** Main loop Claude Opus 5.5: the nav-budget CI fix, the 70-sheet sweep
+plus EL27-21 and EL27-27, the E-1 order read from ferc.gov's PDF and its reading, data.js edits, all gates. One
+Claude Sonnet 5.5 reader subagent (about 177K tokens, 28 tool calls, 3 minutes): 10 comment summaries and 4
+positions, all valid on the first or second try; two descriptive phrases were checked and one was removed.
+What was worth it: guessing ferc.gov's order PDF path got the order with page numbers hours before eLibrary's
+DOCX was useful. The reader subagent was the right size for 37K words of filings.
