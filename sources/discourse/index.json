@@ -12169,6 +12169,37 @@
    ]
   },
   {
+   "id": "filed-1752ee221d",
+   "kind": "filed",
+   "who": "Cachil Dehe Band of Wintun Indians and Colusa Indian Energy",
+   "title": "Colusa Tribe supports CAISO's filing and asks that Tribes count as local regulatory authorities",
+   "text": "The Colusa Tribe and its energy company support CAISO's filing and do not oppose its acceptance. They ask FERC to have CAISO confirm that a Tribe with authority over retail electric service on its lands is a local regulatory authority, with consultation where that authority is unclear, and to bring California Tribes into CAISO's 2027 large load initiatives.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5462",
+   "locator": "PDF pp. 1, 3 to 4",
+   "docs": [
+    {
+     "slug": "e-10-caiso-el26-71-000",
+     "group": null
+    },
+    {
+     "slug": "rec-20261116-5343",
+     "group": "caiso-large-load"
+    },
+    {
+     "slug": "rec-20261217-5462",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load",
+    "sc-caiso"
+   ],
+   "date": null,
+   "themes": [
+    "retail"
+   ]
+  },
+  {
    "id": "filed-de7ea3ec5a",
    "kind": "filed",
    "who": "Vanderpool Energy Design LLC",
