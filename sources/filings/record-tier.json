@@ -19149,6 +19149,27 @@
   ]
  },
  {
+  "accession": "20261217-5498",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Monitoring Analytics, LLC",
+  "description": "Comments of the Independent Market Monitor for PJM in response to the 11/27/2026 Complaint filed by the Office of the Ohio Consumers’ Counsel et al. under EL27-21.",
+  "title": "Comments of the Independent Market Monitor for PJM in response to the 11/27/2026 Complaint filed by the Office of the Ohio Consumers’ Counsel et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5498",
+  "files": [
+   {
+    "label": "2026-12-17 IMM Comments re Complaint (EL27-21)-AS FILED.pdf",
+    "bytes": 204909,
+    "sha256": "b192ce4bac4cafa9b6fdd49aca7f467916c0020ee2880e637da384a15bfc8b7e",
+    "text": "sources/filings/text/20261217-5498_001.txt",
+    "pages": 12
+   }
+  ]
+ },
+ {
   "accession": "20261217-5505",
   "dockets": [
    "ER27-526-000"
