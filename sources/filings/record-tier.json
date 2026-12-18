@@ -19128,6 +19128,27 @@
   ]
  },
  {
+  "accession": "20261217-5462",
+  "dockets": [
+   "ER27-532-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Forman Shapiro & Rosenfeld LLP",
+  "description": "Motion to Intervene and Comments of the Cachil Dehe Band of Wintun Indians and Colusa Indian Energy on the California Independent System Operator Corporation’s 11/16/2026 Large Load Tariff Amendment et al. under EL26-71 et al.",
+  "title": "Motion to Intervene and Comments of the Cachil Dehe Band of Wintun Indians and Colusa Indian Energy on the California Independent System Operator…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5462",
+  "files": [
+   {
+    "label": "MotiontoIntervene.pdf",
+    "bytes": 228563,
+    "sha256": "4071dc8868bc41a87909c61e6a7fde15f75c9f24f6a5f1fb0aa14719dbb4d584",
+    "text": "sources/filings/text/20261217-5462_001.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
   "accession": "20261217-5505",
   "dockets": [
    "ER27-526-000"
