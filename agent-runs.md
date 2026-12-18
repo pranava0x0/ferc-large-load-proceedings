@@ -899,3 +899,8 @@ Claude Sonnet 5.5 reader subagent (about 177K tokens, 28 tool calls, 3 minutes):
 positions, all valid on the first or second try; two descriptive phrases were checked and one was removed.
 What was worth it: guessing ferc.gov's order PDF path got the order with page numbers hours before eLibrary's
 DOCX was useful. The reader subagent was the right size for 37K words of filings.
+
+**2026-12-18 (morning sweep on PR #56, then review and merge).** Main loop Claude Opus 5.5: the 70-sheet sweep
+(4 re-swept), 8 of 9 documents captured, the EL26-70 position, the RD27-3 milestone, code review of the PR's
+code diff (no findings), gates. One Claude Sonnet 5.5 reader subagent (about 187K tokens, 40 tool calls, 4
+minutes): 8 comment summaries and 2 positions. Its flag that 5444 duplicated 5393 changed where the position went.

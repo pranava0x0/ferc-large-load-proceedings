@@ -1,0 +1,575 @@
+--- PAGE 1 ---
+Page 1 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+North American Electric Reliability Corporation 
+) 
+) 
+) 
+Docket No. RD27-3-000 
+ 
+MOTION TO INTERVENE AND COMMENTS OF QTS DATA CENTERS 
+QTS Data Centers (“QTS”) files this Motion to Intervene and Comments on the 
+petition of the North American Electric Reliability Corporation (“NERC”) for approval of 
+proposed Reliability Standards CLO-001-1, CLO-002-1, CLO-003-1, FAC-001-5, and 
+FAC-002-5 and request for expedited action (“Petition”).1 QTS shares NERC’s and the 
+Federal Energy Regulatory Commission’s (“Commission”) interests in maintaining grid 
+reliability and supports Reliability Standards for computational load. The proposed 
+standards are sound where they assign each duty to the entity that owns the equipment or 
+controls the demand at issue, but many of NERC’s assurances on that point appear only 
+outside the enforceable text, and a Regional Entity will apply the text. QTS therefore 
+requests that the Commission adopt certain of NERC’s stated readings in its approval order 
+and direct NERC to implement the modifications and clarifications described below.2 
+I. 
+MOTION TO INTERVENE 
+QTS moves to intervene pursuant to Rules 212 and 214 of the Commission’s Rules 
+of Practice and Procedure.3 
+ 
+1 Petition of the North American Electric Reliability Corporation for Approval of Reliability Standards to 
+Support the Integration of Computational Load and Request for Expedited Action, Docket No. RD27-3-000 
+(Nov. 16, 2026). Citations to “Petition at __” refer to the consecutively paginated Petition, including its 
+exhibits. Capitalized terms used but not defined herein have the meaning given to them in the Petition. 
+2 16 U.S.C. §§ 824o(d)(2), (d)(5); 18 C.F.R. § 39.5 (2026). 
+3 18 C.F.R. §§ 385.212, 385.214 (2026).
+--- PAGE 2 ---
+Page 2 
+QTS develops, owns, and operates data center campuses across the United States. 
+QTS’s campuses are predominantly multi-tenant. QTS owns the electrical infrastructure4 
+at its campuses and provides a shared operating function for them, and each tenant owns 
+its own computer equipment and controls only its own workloads. QTS builds out its 
+campuses in phases over several years, and a campus can span hundreds of acres. Delivery 
+models vary: at some sites the serving utility owns the substation, and at others QTS takes 
+service at transmission voltage and owns the high-voltage substation. Legacy campuses 
+generally take service from utility-owned transformers, while newer, larger campuses are 
+generally built with QTS-owned substations. 
+QTS filed comments with NERC on September 18, 2026, on proposed Reliability 
+Standards CLO-001-1, CLO-002-1, and CLO-003-1 in Project 2026-02, and NERC’s 
+responses to those comments are included in the Petition. QTS also filed a motion to 
+intervene and comments in Docket No. RR27-1-000 on NERC’s proposed registry criteria 
+for Computational Load Owners and Computational Load Operators (“RR27-1 
+Comments”). 
+The Petition directly affects QTS. The proposed Reliability Standards will impose 
+planning, modeling, operating, communications, protection, and disturbance monitoring 
+obligations on QTS as a Computational Load Owner and Computational Load Operator. 
+No other party can adequately represent QTS’s interests. At QTS’s campuses, QTS owns 
+the electrical infrastructure and provides the shared operating function, and each tenant 
+ 
+4 As used in these comments, “electrical infrastructure” means the equipment that carries power from the 
+point of connection to the tenant: the substation, where the site owner holds one; the medium voltage 
+distribution across the campus; and the step-down equipment that delivers power to the tenant at low voltage. 
+The term is not limited to the substation. Not every owner holds a substation at transmission voltage, and the 
+term applies whether the serving utility or the site owner owns the substation.
+--- PAGE 3 ---
+Page 3 
+controls only its own workloads. A single tenant operator, a utility, or a trade association 
+whose members hold varied positions does not hold that interest. 
+QTS’s participation is in the public interest because it will help the Commission 
+build a record on how the proposed Reliability Standards apply to configurations common 
+in the industry. QTS requests that the Commission grant this motion and make QTS a party 
+to this proceeding. 
+II. 
+COMMUNICATIONS 
+QTS respectfully requests that the following persons be placed on the official 
+service list for this proceeding and, to the extent necessary, respectfully requests waiver of 
+Section 385.203(b)(3) of the Commission’s regulations,5 in order to permit designation of 
+such persons for service in this proceeding: 
+Zori G. Ferkin 
+Counsel 
+King & Spalding LLP 
+1700 Pennsylvania Avenue, NW, Suite 900 
+Washington, DC 20006 
+(202) 626-5574 
+zferkin@kslaw.com 
+ 
+Jeremy Stout 
+Senior Manager, Regulatory 
+Compliance 
+QTS Data Centers 
+22271 Broderick Drive 
+Sterling, VA 20166 
+571-731-4772 
+jeremy.stout@q.com 
+ 
+R.J. Colwell 
+Associate 
+King & Spalding LLP 
+1100 Louisiana Street, Suite 4100 
+Houston, TX 77002 
+(713) 276-7340 
+rcolwell@kslaw.com 
+ 
+Jim Cunningham 
+Senior Corporate Counsel – Power & 
+Utilities 
+QTS Data Centers 
+22271 Broderick Drive 
+Sterling, VA 20166 
+202-941-2560 
+jim.cunningham@q.com 
+ 
+ 
+5 18 C.F.R. § 385.203(b)(3) (2026).
+--- PAGE 4 ---
+Page 4 
+Travis Wright 
+Vice President of Utility Engagement 
+QTS Data Centers 
+1500 North 40th Street 
+Phoenix, AZ 85008 
+602-332-1800 
+travis.wright@q.com 
+ 
+Cy McNeill 
+Director of Government Affairs and 
+Public Policy 
+QTS Data Centers 
+22271 Broderick Drive 
+Sterling, VA 20166 
+945-259-0953 
+cy.mcneill@q.com 
+ 
+ 
+III. 
+COMMENTS 
+A. The Commission Should Resolve Open Issues in Its Approval Order 
+NERC developed the proposed Reliability Standards on an expedited schedule. It 
+posted the standards for formal comment from August 19 to September 18, 2026, and held 
+the final ballot from October 9 to 14, 2026.6 Many of NERC’s answers to commenters 
+appear only in its responses to comments, the Technical Rationale, or the Frequently Asked 
+Questions (“FAQ”), none of which is enforceable text. 
+The Commission has recognized the need for “flexibility for subsequent 
+refinements.”7 Refinement can follow approval, but obligations attach when the standards 
+take effect, and a Regional Entity applies the approved text. An interpretation stated only 
+in a response to comments binds no Regional Entity unless the Commission’s order adopts 
+it. The Commission should therefore resolve the issues below in its approval order rather 
+than defer them to a later project. 
+QTS supports approval of the proposed Reliability Standards and their 
+implementation plans. For each standard, QTS first identifies readings NERC has stated 
+that the Commission should adopt in its approval order, and then identifies the limited 
+modifications the Commission should direct. QTS is a member of the Data Center 
+ 
+6 Petition at 111; see also id. at 361, 363. 
+7 Reliability Standard(s) Pertaining to Computational Load Integration, 196 FERC ¶ 61,031, at P 11 (2026).
+--- PAGE 5 ---
+Page 5 
+Coalition and shares its goal of clear, workable standards. In summary, QTS asks the 
+Commission to: (1) adopt NERC’s stated readings of CLO-001-1 on restudy, studied 
+capacity, and model verification (Part III.B.1); (2) direct a modification of the CLO-001-1 
+Part 11.2.2 trigger and clarify Part 8.3 (Part III.B.2); (3) adopt NERC’s stated readings of 
+CLO-002-1 on the shared operating function and data specifications (Part III.C.1); (4) 
+clarify the CLO-002-1 Requirement R8 exception and the Operating Instruction definition, 
+and direct graduated Violation Severity Levels for Requirements R8 and R9 and an 
+extension path for Requirement R7 (Part III.C.2); (5) adopt NERC’s stated readings of 
+CLO-003-1 on downstream and utility-owned breakers, transformer ownership, and 
+custody of recording data (Part III.D.1); (6) direct extension eligibility for sites in advanced 
+development and a fix to the Requirement R9.1.1 gap, clarify the in-service date for phased 
+campuses, and direct relief for existing sites where no recording device fits (Part III.D.2); 
+(7) direct NERC to conform its compliance documents to the standards and implementation 
+plans (Part III.E); and (8) coordinate its orders in this docket and Docket No. RR27-1-000 
+(Part III.F). 
+B. CLO-001-1 (Interconnection, Studies, and Modeling Data) 
+QTS supports CLO-001-1. The Commission should adopt the readings in Part 
+III.B.1 in its approval order and direct the modification in Part III.B.2. 
+1. 
+Readings the Commission Should Adopt in Its Order 
+Restudy of changes a completed study already covers 
+NERC declined QTS’s request to set a floor under each Planning Coordinator’s 
+definition of qualified change.8 In response to STACK, however, NERC stated that 
+ 
+8 Petition at 2420 (response to QTS).
+--- PAGE 6 ---
+Page 6 
+Requirement R4 “does not require a study to be repeated where the Transmission Planner 
+or Planning Coordinator concludes that a proposed change produces substantially the same 
+behavior and impact already evaluated.”9 In response to Microsoft, NERC stated that the 
+scope of any resulting obligation “follows that impact rather than automatically extending 
+to an entire campus.” A phase that draws within a studied capacity and produces the 
+behavior and impact already evaluated therefore need not be studied again. The 
+Commission should adopt both statements in its approval order. 
+Studied capacity and installed load (Part 1.3.c) 
+In response to Google, NERC stated that CLO-001-1 “captures both” the studied 
+capacity and the installed load, so that the planning case reflects “what is actually installed 
+rather than the ultimate requested capacity.”10 The Commission should adopt that reading 
+in its approval order, so that a planning case models a phased campus at the load actually 
+installed. 
+Model verification for sites in service (Part 11.1) 
+For sites in service on the effective date, Requirements R9 through R11 attach nine 
+months after the effective date, which in the example STACK posed is July 1, 2028.11 In 
+response to QTS, NERC explained that Part 11.1 “permits a written statement identifying 
+any parameters that cannot be verified,”12 and, in response to AES, that CLO-001-1 
+“imposes no equipment, retrofit, or field-testing obligation.”13 The Commission should 
+adopt in its approval order the reading that a Part 11.1 statement satisfies Requirement R11 
+ 
+9 Id. at 2455 (response to STACK); id. at 2423 (response to Microsoft). 
+10 Id. at 2328 (response to Google). 
+11 Id. at 2637; id. at 2639 (response to STACK). 
+12 Id. at 2637 (response to QTS). 
+13 Id. at 2639 (response to AES).
+--- PAGE 7 ---
+Page 7 
+for any parameter that cannot be verified by the nine-month date, and that CLO-001-1 
+requires no field testing. 
+2. 
+Modifications or Clarifications the Commission Should Direct 
+Tenant equipment changes and the 180-day clock (Part 11.2.2) 
+Part 11.2.2 runs a 180-day clock from “making” a change that alters a modeling 
+characteristic.14 In response to QTS, NERC stated that Part 11.2.2 is keyed to whether a 
+change alters the modeling characteristic, “regardless of who initiated it,” and, in response 
+to STACK, that it applies to parameters that impact the modeling data, “not to every 
+change-management event.”15 The text does not say when the clock starts for a change the 
+owner did not make. QTS controls the firmware on its own devices, and those updates are 
+not automatic. QTS has no control over tenant equipment. A tenant may change its 
+equipment in a way that alters the site’s modeling characteristics without the 
+Computational Load Owner’s knowledge. A deadline that runs from an event the owner 
+cannot know of is not clear about what is required.16 The Commission should direct NERC 
+to modify Part 11.2.2 so that the 180-day period runs from the date the Computational Load 
+Owner knows or reasonably should know of the change or, in the alternative, should so 
+clarify in its approval order. 
+Site-level study results (Part 8.3) 
+QTS asked NERC to allow a Computational Load Owner to support the modeling 
+requirements with site-level data and site-specific study results rather than a rebuilt system 
+ 
+14 Id. at 76. 
+15 Id. at 2537 (response to QTS); id. at 2455 (response to STACK). 
+16 Rules Concerning Certification of the Electric Reliability Organization; and Procedures for the 
+Establishment, Approval, and Enforcement of Electric Reliability Standards, Order No. 672, FERC Stats. & 
+Regs. ¶ 31,204, at P 325, order on reh’g, Order No. 672-A, FERC Stats. & Regs. ¶ 31,212 (2006).
+--- PAGE 8 ---
+Page 8 
+model for each change.17 NERC answered only QTS’s separate request on the timing of 
+submissions and did not address the site-specific study request. The Commission should 
+clarify in its approval order, or direct NERC to clarify, that a submission under Part 8.3 
+may consist of site-specific study results and data for the affected Computational Load Site. 
+C. CLO-002-1 (Operational Data and Communications) 
+QTS supports CLO-002-1. The Commission should adopt the readings in Part 
+III.C.1 in its approval order and act on the requests in Part III.C.2. 
+1. 
+Readings the Commission Should Adopt in Its Order 
+A shared operating function as the single accountable operator 
+In response to QTS, NERC stated that “[t]he FAQ describes that nothing precludes 
+a centralized or shared operating function from serving as the single accountable 
+Computational Load Operator.”18 In response to DIN, NERC declined to place that 
+allocation in the enforceable standard.19 The FAQ is not part of the standard, and a 
+Regional Entity applies the standard. At a multi-tenant campus, the shared operating 
+function is the entity that can act on an Operating Instruction. The Commission should 
+adopt NERC’s statement in its approval order. 
+Limits on data specifications (Requirements R1 through R3) 
+In response to QTS, NERC stated that the data specifications “are already limited 
+to what is necessary for reliability purposes” and that confidentiality “is discussed under 
+the NERC ROP.”20 In response to Microsoft, NERC stated that the conflict resolution 
+process is “already available to the responding entity,” and, in response to DCC, that only 
+ 
+17 Petition at 2708-09. 
+18 Id. at 2857. 
+19 Id. at 2838-39 (response to DIN). 
+20 Id. at 3019 (response to QTS).
+--- PAGE 9 ---
+Page 9 
+the recipient of a specification is obligated.21 The Commission should adopt these 
+statements in its approval order and confirm that the “necessary” limit excludes 
+disaggregation by tenant or by building, which NERC did not address. Each function a 
+specification serves, whether an Operational Planning Analysis, Real-time monitoring, or 
+a Real-time Assessment, uses data measured at the site or its points of connection. Metering 
+at the point of interconnection typically measures voltage, frequency, and current, so a site 
+modeled at the campus level needs no data for individual buildings or loads. 
+2. 
+Modifications or Clarifications the Commission Should Direct 
+Where the obligation in Requirement R8 ends 
+In response to QTS, NERC stated that the Requirement R8 exception “already 
+covers situations where compliance is not physically possible,” and, in response to Equinix, 
+that the Computational Load Operator “determines whether an action cannot be physically 
+implemented.”22 In response to Microsoft, NERC stated that the TOP-001/IRO-001 
+construct “already distinguishes execution from a documented inability to comply.”23 
+Those statements tie the exception to what the operator can execute. An operator cannot 
+execute a reduction that requires a party it cannot compel, and it cannot execute a reduction 
+that its installed equipment cannot perform. The text does not say whether such an action 
+“cannot be physically implemented.” A Reliability Standard must be clear and 
+unambiguous regarding what is required.24 The Commission should state in its approval 
+order that an action requiring a party the Computational Load Operator cannot compel, or 
+ 
+21 Id. at 3021 (response to Microsoft); id. at 2886-87 (response to DCC). 
+22 Id. at 3019 (response to QTS); id. at 2952-53 (response to Equinix). 
+23 Id. at 3021 (response to Microsoft). 
+24 Order No. 672, FERC Stats. & Regs. ¶ 31,204 at P 325.
+--- PAGE 10 ---
+Page 10 
+exceeding the control capability of installed equipment, cannot be physically implemented 
+by that operator. 
+The Operating Instruction definition, as applied under Requirement R8 
+The revised Glossary definition of Operating Instruction reaches the state, status, 
+output, or input of “a Computational Load Site” without saying what a command to a load 
+site addresses. In response to QTS, NERC stated that the revision extends the existing 
+framework “to reach a Computational Load Site the same way it already reaches an 
+Element or Facility.”25 The Commission should clarify in its approval order that an 
+Operating Instruction to a Computational Load Site addresses the site’s electrical demand 
+at its points of connection, within the bounds of the Requirement R8 reading above. 
+Graduated Violation Severity Levels for Requirements R8 and R9 
+Requirements R8 and R9 each carry a single Severe Violation Severity Level. 
+NERC’s justification treats the Requirement R8 levels as binary.26 The Commission 
+describes binary requirements as those for which compliance is defined in terms of “pass” 
+or “fail,” and it has found graduated levels preferable wherever possible.27 Requirement 
+R8 is not binary. An Operating Instruction directs a change in demand, and an operator 
+may achieve part of a requested change. Partial achievement is a matter of degree rather 
+than pass or fail, and graduated levels measure degree. NERC did not address QTS’s 
+request for graduated levels.28 The Commission should direct NERC to develop graduated 
+Violation Severity Levels for Requirements R8 and R9. 
+ 
+25 Petition at 2994 (response to QTS). 
+26 Id. at 299-300 (Exhibit E2). 
+27 N. Am. Elec. Reliability Corp., 123 FERC ¶ 61,284, at PP 24, 27 (2008) (VSL Order), order on reh’g and 
+clarification, 125 FERC ¶ 61,212 (2008). 
+28 Petition at 3016-17 (QTS comment); id. at 3019 (response to QTS).
+--- PAGE 11 ---
+Page 11 
+Requirement R7 and the extension process 
+The CLO-002-1 extension process applies only where circumstances prevent “the 
+establishment of Interpersonal Communication capability and associated protocols,” and 
+does not reach Requirement R7.29 The Commission considers whether an implementation 
+timetable gives those who must comply reasonable time to develop the necessary 
+facilities.30 Requirement R7 depends on data that the metering at an existing site may not 
+produce. The Commission should direct NERC to add Requirement R7 to the extension 
+process using the PRC-028-1 model, under which an entity identifies the affected facilities 
+and submits a plan and timetable.31 The Commission should also confirm that eligibility 
+runs to sites in service no later than 12 months after the effective date, as the final 
+implementation plan states, rather than after governmental approval, as NERC’s response 
+to Microsoft states.32 
+D. CLO-003-1 (Protection Coordination and Disturbance Monitoring) 
+QTS supports CLO-003-1 and its allocation of each duty to the owner of the 
+equipment on which the duty operates. The Commission should adopt the readings in Part 
+III.D.1 in its approval order and act on the requests in Part III.D.2. 
+1. 
+Readings the Commission Should Adopt in Its Order 
+Sequence of events recording at breakers that connect the site 
+The Petition itself states that Requirement R1 focuses on circuit breakers “that 
+enable connection of the Computational Load Site to the Bulk Power System,” and that 
+“[t]here is no expectation that all downstream circuit breakers within the Computational 
+ 
+29 Id. at 3832. 
+30 Order No. 672, FERC Stats. & Regs. ¶ 31,204 at P 333. 
+31 Implementation Plan, Project 2021-04, Reliability Standards PRC-002-5 and PRC-028-1, Process for 
+Seeking an Extension from Compliance Dates. 
+32 Petition at 185, 3832; id. at 3076 (response to Microsoft).
+--- PAGE 12 ---
+Page 12 
+Load Site require sequence event recording data.”33 The Commission should adopt that 
+statement in its approval order and confirm that, where a site connects at medium voltage 
+and the utility owns the circuit breaker that connects the site to the Bulk Power System, the 
+Computational Load Owner has no Requirement R1 obligation at that breaker. 
+No recording obligation without a main power transformer 
+In response to Meta, NERC stated that a Computational Load Owner that does not 
+own the main power transformer “has no fault recording or dynamic disturbance recording 
+obligation.”34 The Commission should adopt NERC’s statement in its approval order. 
+Custody of recording data where another entity owns the main power transformer 
+At the majority of QTS’s current sites, a utility or generator owns the main power 
+transformer. In response to DIN, NERC stated that Requirements R2 through R8 apply to 
+the entity that owns the main power transformer, “so a Computational Load Owner is not 
+made responsible for specifying, procuring, installing, or maintaining equipment in a 
+facility owned by another entity.”35 Where another entity owns the main power transformer 
+and the Computational Load Owner owns the common point of connection, NERC told 
+QTS that the obligation rests with the transformer owner, which may monitor at the 
+common point of connection “if they can provide the appropriate monitoring.”36 The 
+Technical Rationale places the Requirement R2 obligation on the Generator Owner in the 
+comparable generating facility case, even where the best monitoring location is the 
+common point of connection.37 The Commission should adopt in its approval order the 
+reading that the transformer owner alone carries the Requirement R2 and R4 obligations in 
+ 
+33 Id. at 52. 
+34 Id. at 3292 (response to Meta). 
+35 Id. at 3540 (response to DIN). 
+36 Id. at 3628. 
+37 Id. at 226, 3884.
+--- PAGE 13 ---
+Page 13 
+that configuration or, in the alternative, direct NERC to require the two owners to 
+coordinate on custody of the data. 
+2. 
+Modifications or Clarifications the Commission Should Direct 
+Extension eligibility for sites in advanced development 
+NERC declined to extend eligibility to sites in advanced development, stating that 
+“advanced stages of development” and the 12-month in-service test “describe the same 
+population.”38 They do not. A site in advanced development that enters service in month 
+20 fails the 12-month test, and under the plan’s own example a site entering service after 
+July 1, 2028, must comply on its in-service date.39 In response to QTS, NERC agreed that 
+“installing monitoring capability during commissioning is generally less burdensome than 
+retrofitting an energized campus under outage conditions.”40 A site that must comply on 
+its in-service date has no commissioning window after energization. 
+Under Order No. 672, the Commission weighs whether an implementation 
+timetable allows reasonable time to develop the necessary facilities.41 The Commission 
+should direct NERC to extend eligibility to sites in advanced development using the PRC-
+028-1 extension model or, in the alternative, to set compliance for new sites at 15 months 
+after the in-service date. 
+In-service date for phased campuses 
+CLO-001-1 defines the in-service date as the date the site “is fully ready and 
+available for its intended specific use, including, but not limited to completion of its 
+interconnection.”42 That definition drives the CLO-003-1 compliance trigger. The 
+ 
+38 Id. at 3466. 
+39 Id. at 3847; see also id. at 3455. 
+40 Id. at 3549. 
+41 Order No. 672, FERC Stats. & Regs. ¶ 31,204 at P 333. 
+42 Petition at 76 n.2.
+--- PAGE 14 ---
+Page 14 
+Commission should clarify in its approval order that, for a phased campus, the in-service 
+date is the date the site is fully ready, not first energization of an early phase. 
+Requirement R9.1.1 coordination gap 
+Requirement R9, Part 9.1.1 requires the owner to respond to proposed protection 
+settings, but no requirement obligates any entity to provide them. NERC answered QTS 
+and other commenters only that Requirement R9 “was intentionally structured differently 
+from PRC-027-1.”43 The Commission should direct NERC to require the coordinating 
+entity to provide its proposed settings or, in the alternative, clarify in its approval order that 
+the owner complies when no settings are provided. 
+Existing sites where no device fits 
+NERC declined an exception for existing sites where no recording device fits and 
+pointed to the extension process,44 but that process addresses supply chain delays, inability 
+to secure outages, and other circumstances that additional time can cure.45 Additional time 
+does not cure a lack of physical fit, and the Technical Rationale itself lists “retrofit 
+challenges (if applicable)” among the factors in choosing a monitoring location.46 Order 
+No. 672 weighs the time those who must comply need to develop the necessary facilities.47 
+The Commission has approved relief of this kind: the documented hardware limitation 
+exemption for existing equipment that Order No. 901 contemplated and Order No. 909 
+approved in PRC-029-1, which ends when the equipment is replaced,48 and the Technical 
+ 
+43 Id. at 3399. 
+44 Id. at 3399-3400 (response to QTS). 
+45 Id. at 3849. 
+46 Id. at 226. 
+47 Order No. 672, FERC Stats. & Regs. ¶ 31,204 at P 333. 
+48 Reliability Standards to Address Inverter-Based Resources, Order No. 901, 185 FERC ¶ 61,042, at P 193 
+(2023); Reliability Standards for Frequency and Voltage Protection Settings and Ride-Through for Inverter-
+Based Resources, Order No. 909, 192 FERC ¶ 61,076, at PP 23-24 (2025).
+--- PAGE 15 ---
+Page 15 
+Feasibility Exception model that Order No. 706 directed and Appendix 4D of the NERC 
+Rules of Procedure implements.49 The Commission should direct NERC to add a 
+documented, equipment-limited exemption for sites where no device fits that ends when 
+the equipment is replaced. 
+E. NERC Should Conform Its Compliance Documents to the Standards and 
+Implementation Plans 
+Three of NERC’s compliance documents conflict with the standards or 
+implementation plans they implement. First, the draft CLO-001-1 audit worksheet runs the 
+Part 11.2.1 initial verification from the “commercial operation date,”50 but the standard 
+runs it from the “in-service date.”51 Second, the draft CLO-003-1 audit worksheet describes 
+the main power transformer as one that “steps up” the voltage to the system voltage, while 
+footnote 1 of the standard describes one that “steps down” the voltage.52 Third, the Petition 
+states that a CLO-003-1 extension request goes to NERC and the Regional Entity “within 
+three months of the deadline to comply,”53 while the implementation plan requires a request 
+“no later than three (3) months prior to the compliance date.”54 The Petition’s phrasing 
+could be read to permit a request after the deadline. 
+A Regional Entity that audits against a worksheet departing from the standard 
+would apply a requirement the Commission did not approve. The Commission should 
+direct NERC to conform its audit worksheets to the standards and confirm in its approval 
+order that the implementation plan governs the deadline for extension requests. 
+ 
+49 Mandatory Reliability Standards for Critical Infrastructure Protection, Order No. 706, 122 FERC ¶ 
+61,040, at PP 178, 192-193 (2008). 
+50 Petition at 4192. 
+51 Id. at 76 n.2. 
+52 Id. at 4235 (audit worksheet); id. at 114 (CLO-003-1 n.1). 
+53 Id. at 64. 
+54 Id. at 3849.
+--- PAGE 16 ---
+Page 16 
+F. Consistency With the Registry Proceeding 
+In response to the ISO/RTO Council Standards Review Committee, NERC stated 
+that the three standards and the registry criteria in Docket No. RR27-1-000 apply to the 
+same population of Computational Load Sites.55 In response to QTS, NERC left tenant 
+status to registration.56 In its RR27-1 Comments, QTS asked that, where operating 
+functions at a site are divided, the Computational Load Operator be the entity that controls 
+the electrical demand of the site. QTS explained to NERC that the reduction an Operating 
+Instruction seeks may rest with tenants.57 The Commission should define that control as 
+control at the points of connection through the site’s electrical infrastructure, so that a 
+tenant controlling only its own workload does not become the Computational Load 
+Operator. 
+Because the standards and the registry criteria reach the same population, the 
+Commission’s action on QTS’s RR27-1 requests on the point at which voltage is measured 
+and on phased campuses will determine which sites these standards reach.58 QTS also read 
+the definitions to reach a Computational Load Site as a whole, measured at its points of 
+connection against the interconnection capacity evaluated in the interconnection study, 
+rather than phase by phase, and NERC did not reject that reading.59 The Commission 
+should adopt that reading in both dockets. 
+In response to ON.energy, NERC stated in this proceeding that “single location” is 
+“geographic,”60 while in the registry proceeding it stated that single location “does not 
+ 
+55 Id. at 2841 (response to ISO/RTO Council Standards Review Committee). 
+56 Id. at 2857 (response to QTS). 
+57 Id. at 3015. 
+58 Motion to Intervene and Comments of QTS Data Centers, Docket No. RR27-1-000, at Parts III.C.1, III.C.2 
+(Nov. 20, 2026). 
+59 Petition at 2180-81. 
+60 Id. at 2198 (response to ON.energy).
+--- PAGE 17 ---
+Page 17 
+necessarily refer to real estate boundaries.”61 The Commission should resolve that 
+inconsistency and coordinate its orders in both dockets. The relief QTS requests, including 
+the existing-site relief in Part III.D.2 and in its RR27-1 Comments, belongs in either docket, 
+and neither proceeding should defer it to the other. 
+G. Reservation of Rights 
+NERC describes the proposed standards as foundational and anticipates further 
+standards development. QTS reserves the right to address future Reliability Standards 
+applicable to Computational Load Owners and Computational Load Operators when 
+NERC files them. 
+IV. 
+CONCLUSION AND RELIEF REQUESTED 
+QTS respectfully requests that the Commission: (1) grant QTS’s motion to 
+intervene; (2) approve proposed Reliability Standards CLO-001-1, CLO-002-1, CLO-003-
+1, FAC-001-5, and FAC-002-5 and their implementation plans; (3) adopt in its approval 
+order NERC’s stated readings of CLO-001-1 on restudy, studied capacity, and model 
+verification, as described in Part III.B.1; (4) direct a modification of the CLO-001-1 Part 
+11.2.2 trigger and clarify Part 8.3, as described in Part III.B.2; (5) adopt in its approval 
+order NERC’s stated readings of CLO-002-1 on the shared operating function and data 
+specifications, as described in Part III.C.1; (6) clarify the CLO-002-1 Requirement R8 
+exception and the Operating Instruction definition, and direct graduated Violation Severity 
+Levels for Requirements R8 and R9 and an extension path for Requirement R7, as 
+described in Part III.C.2; (7) adopt in its approval order NERC’s stated readings of CLO-
+ 
+61 Petition of the North American Electric Reliability Corporation for Approval of Proposed Revisions to the 
+NERC Rules of Procedure, Docket No. RR27-1-000, at 25 (Oct. 21, 2026); see also id., Attachment 4-A 
+(Consideration of Comments) at 11-12.
+--- PAGE 18 ---
+Page 18 
+003-1 on downstream and utility-owned breakers, transformer ownership, and custody of 
+recording data, as described in Part III.D.1; (8) direct extension eligibility for sites in 
+advanced development and a fix to the Requirement R9.1.1 gap, clarify the in-service date 
+for phased campuses, and direct relief for existing sites where no recording device fits, as 
+described in Part III.D.2; (9) direct NERC to conform its compliance documents to the 
+standards and implementation plans, as described in Part III.E; and (10) coordinate its 
+orders in this docket and Docket No. RR27-1-000, as described in Part III.F. 
+ 
+Respectfully submitted, 
+/s/ Zori G. Ferkin 
+R.J. Colwell 
+King & Spalding LLP 
+1100 Louisiana Street, Suite 4100 
+Houston, TX 77002 
+(713) 276-7340 
+rcolwell@kslaw.com 
+Zori G. Ferkin 
+Counsel 
+King & Spalding LLP 
+1700 Pennsylvania Avenue, NW, Suite 900 
+Washington, DC 20006 
+(202) 626-5574 
+zferkin@kslaw.com 
+ 
+ 
+ 
+Counsel for QTS Data Centers 
+ 
+Dated: December 17, 2026
+--- PAGE 19 ---
+Page 19 
+CERTIFICATE OF SERVICE 
+ 
+I hereby certify that I have this day served the foregoing document upon each person 
+designated on the official service list compiled by the Secretary in this proceeding, in accordance 
+with the requirements of Rule 2010 of the Commission’s Rules of Practice and Procedure (18 
+C.F.R. § 385.2010). 
+Dated at Washington, D.C., this 17th day of December 2026. 
+  
+/s/ R.J. Colwell 
+R.J. Colwell 
+ 
+Counsel for QTS Data Centers

@@ -1,0 +1,213 @@
+--- PAGE 1 ---
+December 17, 2026 
+The Honorable Debbie-Anne A. Reese 
+Secretary, Federal Energy Regulatory Commission 
+888 First Street NE 
+Washington, DC 20426 
+ 
+Docket No. RD27-3-000 • North American Electric Reliability Corporation 
+Petition for Approval of Reliability Standards to Support the Integration of Computational Load and 
+Request for Expedited Action 
+ 
+Dear Secretary Reese,  
+The Digital Power Network (DPN), an initiative of The Digital Chamber (TDC), the world’s first and 
+largest trade association representing over 250 companies across the blockchain, digital assets and 
+artificial intelligence, and data center industries, respectfully submits these comments on the North 
+American Electric Reliability Corporation’s (NERC) proposed Reliability Standards CLO-001-1, CLO-
+002-1, and CLO-003-1 and the related revisions to FAC-001-5 and FAC-002-5.1 
+DPN is committed to advancing policies that support the responsible development of energy and 
+computational infrastructure, including Bitcoin mining, artificial intelligence, and high-performance 
+computing. Our members own and operate data centers and mining facilities that adjust their electricity 
+use in response to grid conditions, and several provide demand response and ancillary services in 
+organized markets today. 
+At a hosting facility, one party may own the transformer, another may operate the substation, and 
+several customers may control the computing equipment. When a grid operator calls for a reduction in 
+demand, the first question is who can deliver it. The same question arises when a single operator can 
+shift work between facilities hundreds of miles apart. 
+DPN supports timely action on these foundational standards. We respectfully ask the Commission to 
+preserve NERC’s site-specific approach and consider additional time for first-time registrants. We also 
+ask the Commission to consider exercising its authority under section 215(d)(5) of the Federal Power 
+Act to request that NERC submit targeted modifications addressing the issues described below.2 
+The Commission has asked NERC to submit a workplan by March 1, 2027.3 We would welcome an 
+explanation in that workplan of how NERC plans to address coordinated demand across sites and the 
+interaction between operating instructions and future ride-through requirements. We would also 
+welcome an explanation of how the CLO standards relate to regional requirements adopted on a 
+different basis, such as ERCOT’s 75MW threshold, including whether the NERC requirement sets a 
+floor and whether an entity meeting a stricter regional requirement is deemed compliant. These requests 
+ 
+1 North American Electric Reliability Corporation (NERC), Petition for Approval of Reliability Standards to 
+Support the Integration of Computational Load and Request for Expedited Action, Docket No. RD27-3-000 
+(filed Nov. 17, 2026), Accession No. 20261117-5143 [hereinafter NERC Petition]. 
+2 Federal Power Act § 215(d)(5), 16 U.S.C. § 824o(d)(5). 
+3 Reliability Standard(s) Pertaining to Computational Load Integration, 196 FERC ¶ 61,031, at P 1 (2026).
+--- PAGE 2 ---
+build on the Digital Power Network's September 18 comments on Project 2026-02 and DPN’s 
+November comments on Project 2026-03. We appreciate the drafting team’s consideration of both 
+submissions. We further ask for that team to consider our proposals in the pages that follow.
+--- PAGE 3 ---
+I. Site responsibility and interconnection studies 
+A. A single accountable operator at a multi-tenant site 
+NERC’s August FAQ recognizes that a shared operating function can serve as the accountable 
+Computational Load Operator at a multi-tenant site.4 In response to DPN, the drafting team confirmed 
+that one operator may serve multiple sites and explained that registration determines who holds that 
+role.5 Our members would benefit from knowing what to document before the first Operating 
+Instruction arrives. 
+DPN respectfully asks the Commission to invite NERC to explain how a site could designate a single 
+operator of record for CLO-002-1, R7–R15, consistent with the outcome of Docket No. RR27-1-000.6 
+We propose that the designation take effect for compliance purposes once accepted through 
+registration. A private agreement alone would leave existing obligations in place. 
+A written allocation could identify who receives an instruction, who can reduce each block of demand, 
+how the operator confirms performance, and who acts if a tenant is unavailable. We suggest that the 
+parties demonstrate the operator’s authority over the load it represents and resolve any gaps in coverage 
+before acceptance. 
+We ask that tenants be spared duplicate registration solely because they operate computing equipment. 
+Guidance on maintaining communications across Balancing Authority Areas would also help operators 
+serving multiple sites. Equipment owners would retain their separate duties, including the recording 
+functions assigned to the owner of the main power transformer.7 
+B. Changes to a facility’s expected electrical behavior 
+Under CLO-001-1, R7, the Planning Coordinator defines a qualified change.8 A customer may replace 
+one compute purchaser with another while retaining identical dispatch rights, ramp limits, and 
+protection settings. Conversely, the same customer may give a third party authority to interrupt the full 
+site in seconds without replacing any equipment. 
+NERC’s response ties the study question to expected load behavior.9 We would welcome examples 
+distinguishing an ordinary change of counterparty from a transfer of dispatch authority that materially 
+changes demand. We also ask the Commission to consider advance notice and an opportunity for 
+comment on revised definitions, continued use of the definition in effect when a study agreement was 
+signed, and protection against reopening an approved profile solely because the definition changed. 
+ 
+4 NERC Petition, supra note 1, Computational Loads FAQ, PDF p. 955. 
+5 NERC Petition, supra note 1, CLO-002-1, response to The Digital Chamber, Question 1, PDF p. 2843. 
+6 NERC Petition, supra note 1, proposed CLO-002-1, Requirements R7–R15. 
+7 NERC Petition, supra note 1, proposed CLO-003-1, Requirements R2–R4. 
+8 NERC Petition, supra note 1, proposed CLO-001-1, Requirement R7. 
+9 NERC Petition, supra note 1, CLO-001-1, response to The Digital Chamber, Question 3(b), PDF p. 2440.
+--- PAGE 4 ---
+II. Model verification and the scope of data requests 
+A. Changes that warrant model re-verification 
+CLO-001-1, R11.2.2 requires an owner to submit verification documentation within 180 calendar days 
+of a hardware, software, firmware, or settings change that alters dynamic response.10 The drafting team 
+declined to establish a quantitative threshold.11 The remaining question is how an owner demonstrates 
+that an incremental change is too small to affect the conclusions a planner draws from the site model. 
+Consider a firmware update installed on successive groups of power supplies over several months. The 
+effect of the first group may be negligible. Once installed across the facility, the same update could 
+materially change the amount of demand that disconnects during a voltage excursion. A useful test 
+would capture the cumulative effect and identify when the 180-day period begins. 
+We respectfully ask the Commission to consider requesting that NERC allow owners to verify 
+incremental changes together at a defined interval. As an alternative, an owner could elect a 
+documented materiality test. An owner could compare the cumulative effect of changes against the last 
+verified model using defined tolerances for the fraction of load lost, recovery time, and ramp rate. A 
+dated assessment would identify when the cumulative change first crossed the relevant tolerance. We 
+suggest using that date to start the 180-day period. Under either approach, we ask that owners review 
+changes to ride-through or tripping setpoints immediately, without waiting for the next routine cycle. 
+B. Electrical information needed for planning and operations 
+A planner studying a workload transfer needs to know how many megawatts may move, how quickly, 
+and which points of connection will see the change. The customer’s identity, the contents of the 
+workload, and the architecture of the model being trained ordinarily add nothing to that analysis. 
+CLO-001-1, R8–R9 and CLO-002-1, R1–R3 establish the framework for planning and operational data 
+requests.12,13 DPN asks the Commission to consider whether requesting entities could explain the 
+reliability purpose of requests for commercially sensitive information and accept equivalent electrical 
+data where sufficient. A common submission example covering format, secure transfer, retention, and 
+access would also help operators reuse regional submissions and identify any additional fields needed 
+to satisfy both sets of requirements. 
+ 
+10 NERC Petition, supra note 1, proposed CLO-001-1, Requirement R11, Part 11.2.2. 
+11 NERC Petition, supra note 1, CLO-001-1, response to The Digital Chamber, Question 3(c), PDF p. 2552. 
+12 NERC Petition, supra note 1, proposed CLO-001-1, Requirements R8–R9. 
+13 NERC Petition, supra note 1, proposed CLO-002-1, Requirements R1–R3.
+--- PAGE 5 ---
+III. Implementation timelines and disturbance monitoring 
+A. Initial compliance period for CLO-002-1, R8–R15 
+The proposed implementation plan gives operators twelve months from the effective date to comply 
+with R8–R15. An eligible entity may request an extension when circumstances beyond its control 
+prevent it from establishing communications capability and associated protocols. The request must be 
+made at least three months before the compliance date.14 
+A first-time registrant can have the necessary equipment on hand and still need to establish staffing 
+coverage, train personnel to receive instructions, test communications with each affected grid operator, 
+and produce auditable records. These are foreseeable tasks. The existing extension process offers little 
+certainty for an operator planning that work. 
+DPN respectfully requests an 18-month period for R8–R15 for first-time registrants, with up to 24 
+months where a documented implementation need warrants additional time. We support retaining 
+twelve months for previously registered entities and for R7. During the transition, we propose that new 
+registrants provide operating contacts, an interim procedure for urgent instructions, and a timetable for 
+testing and training. 
+B. Disturbance records and protection coordination 
+CLO-003-1, R4–R7 call for continuous dynamic disturbance recording and 20 calendar days of 
+retrievability.15 NERC confirmed that production is request-based.16 A requester may extend the 15-day 
+production period, but storage costs accrue even without an event. Those fixed costs weigh more 
+heavily per megawatt at a 50 MW site than at a comparable 500 MW site. 
+We ask the Commission to encourage NERC to evaluate a lower-rate continuous record with full-
+resolution data before, during, and after defined events. Testing against actual faults, voltage or 
+frequency excursions, unexpected load loss, and rapid demand changes could reveal missed triggers 
+before NERC accepts an equivalent compliance option. We would also welcome validation of the R3 
+and R5 recording rates against computational equipment behavior before further investment. 
+For large requests, we suggest identifying the event window, channels, secure transfer method, and 
+options for staged delivery. Where ordinary transmission is impracticable, we ask that the production 
+period begin once the parties agree on a transfer method, with prompt preservation of the requested 
+records. 
+For R9–R10,17 we would welcome a one-line diagram showing the proposed boundary of protection 
+coordination at the electrical systems supplying each load block, excluding protective functions internal 
+to individual computing devices. 
+ 
+14 NERC Petition, supra note 1, Implementation Plan for CLO-002-1, at 5–6. 
+15 NERC Petition, supra note 1, proposed CLO-003-1, Requirements R3–R7. 
+16 NERC Petition, supra note 1, CLO-003-1, response to The Digital Chamber, Question 3, PDF p. 3384. 
+17 NERC Petition, supra note 1, proposed CLO-003-1, Requirements R9–R10.
+--- PAGE 6 ---
+IV. Flexible demand and transfers across sites 
+A. Notification when an operator complies by moving work 
+Suppose a Balancing Authority directs a site to reduce demand by 50 MW. The operator complies by 
+transferring the work to a second site in another Balancing Authority Area. The first site has complied, 
+so CLO-002-1, R9’s notice of inability to comply is not triggered by that transfer.18 The receiving area 
+may nevertheless experience a sudden 50 MW increase. 
+We ask that NERC’s March 1 workplan address how to notify affected grid operators of material 
+transfers. We suggest that the party directing the transfer share the expected megawatts, ramp, timing, 
+and receiving location when known. To preserve the priority of emergency instructions, we propose 
+notice as soon as practicable when advance coordination is infeasible. We also ask that the workplan 
+rescope the SAR Roadmap item on fast transfers between regions from mitigation to visibility, 
+coordination, and controllability, as DPN requested in our 2026-02 and 2026-03 submissions; NERC’s 
+year-end roadmap still lists it as mitigation. 
+NERC agreed to refer the Chamber’s distributed compute proposal to its registration staff and Large 
+Loads Working Group.19 We would welcome a named lead and schedule in the workplan for 
+considering a Distributed Compute Resource Aggregator role. We propose a test based on authority to 
+direct demand across sites without a further discretionary decision by each participant. We believe 
+registration should follow performance of that function and should not depend on ownership of, or an 
+exclusive arrangement with, the resources coordinated. An installation below the applicability threshold 
+should not become subject to CLO-001 by joining such an arrangement, and should remain free to join 
+or leave more than one arrangement without triggering registration or restudy. A platform offering 
+prices or optional assignments alone would fall outside that definition. Measuring coordinated behavior 
+at the aggregate interface would preserve the separate treatment of geographically distinct sites. 
+B. Treatment of instructed reductions under future ride-through rules 
+An uncontrolled trip and a contracted response to falling frequency may look alike at the meter. The 
+operator’s instruction log, service commitment, and time-synchronized electrical record can distinguish 
+them. 
+NERC’s December 1 response discusses coordination with under-frequency load shedding programs.20 
+As NERC considers how Project 2026-03 will interact with CLO-002-1 and CLO-003-1, we ask that it 
+recognize this evidence and expressly protect reductions and increases in demand required by grid 
+instructions, under-frequency load shedding programs, and contracted ancillary services, including 
+Regulation Down. We also ask that scheduled, price-responsive, and workload decisions made 
+independently of a disturbance be excluded from the definition of a ride-through failure. 
+ 
+V. In conclusion 
+ 
+18 NERC Petition, supra note 1, proposed CLO-002-1, Requirements R8–R9. 
+19 NERC Petition, supra note 1, CLO-001-1, response to The Digital Chamber, Question 7, PDF p. 2801. 
+20 NERC, Consideration of Comments, Project 2026-03, Computational Loads Disturbance Performance, at 
+6 (Dec. 1, 2026).
+--- PAGE 7 ---
+DPN supports the Commission’s timely consideration of NERC’s proposed Reliability Standards and 
+recognizes the importance of establishing a durable framework for the integration of computational 
+loads into the Bulk-Power System. The effectiveness of that framework will depend on how closely 
+compliance obligations align with operational authority, measurable electrical behavior, and the actual 
+reliability risks presented by individual facilities. As computational demand continues to grow, the 
+ability of these facilities to adjust consumption in response to grid conditions represents a valuable 
+reliability resource that the Commission should seek to preserve and encourage. We respectfully urge 
+the Commission to incorporate the recommendations outlined herein into its order and to ensure that 
+subsequent standards development builds upon the operational experience of the entities subject to 
+these requirements. DPN and its members stand ready to provide technical expertise, operating data, 
+and real-world examples to assist the Commission and NERC in advancing these shared objectives 
+ 
+Respectfully submitted, 
+ 
+ 
+Zunera Mazhar 
+Vice President of Policy & Government Relations, The Digital Chamber

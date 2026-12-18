@@ -12194,6 +12194,60 @@
    "themes": [
     "flex"
    ]
+  },
+  {
+   "id": "filed-fbdaeab4da",
+   "kind": "filed",
+   "who": "Community Organizations and Clean Energy Advocates",
+   "title": "Community and clean energy groups ask FERC to keep MISO's show cause case open and set a replacement rate",
+   "text": "The advocates filed their protest of MISO's large load filing in the show cause docket as well. They ask FERC to reject that filing, find MISO's existing tariff unjust and unreasonable, and set a replacement rate in EL26-70. They oppose any further abeyance or the end of that case. If FERC accepts MISO's filing, they ask for briefing in EL26-70 on whether it answers the show cause order.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5444",
+   "locator": "PDF pp. 6, 70 to 71",
+   "docs": [
+    {
+     "slug": "e-8-miso-el26-70-000",
+     "group": null
+    },
+    {
+     "slug": "rec-20261217-5444",
+     "group": "sc-miso"
+    }
+   ],
+   "groups": [
+    "sc-miso"
+   ],
+   "date": null,
+   "themes": [
+    "procedure"
+   ]
+  },
+  {
+   "id": "filed-bfbd31e876",
+   "kind": "filed",
+   "who": "Oracle America, Inc.",
+   "title": "Oracle backs MISO's cost recovery agreements and asks for common credit standards and collateral release",
+   "text": "Oracle supports the structure of MISO's cost recovery agreements and credit support as sound in principle. It asks FERC to direct MISO to set common creditworthiness standards that give weight to investment grade guaranties, to release excess collateral on a schedule, to avoid duplicate security for the same upgrades, and to shift a share of upgrade costs to later large loads that benefit.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5505",
+   "locator": "PDF pp. 1 to 13",
+   "docs": [
+    {
+     "slug": "filing-er27-526-miso-large-loads",
+     "group": "miso-large-load"
+    },
+    {
+     "slug": "rec-20261217-5505",
+     "group": "miso-large-load"
+    }
+   ],
+   "groups": [
+    "miso-large-load",
+    "sc-miso"
+   ],
+   "date": null,
+   "themes": [
+    "cost",
+    "credit"
+   ]
   }
  ]
 }

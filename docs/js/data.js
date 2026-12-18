@@ -1601,6 +1601,16 @@ window.FERC_DATA = (function () {
       tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5360",
       published: "2026-12-17", captured: "2026-12-17", note: "Text committed as sources/filings/text/20261217-5360_001.txt.",
     },
+    qtsrd1217: {
+      label: "Motion to Intervene and Comments of QTS Data Centers, RD27-3-000", short: "QTS comments", org: "QTS Data Centers (filed at FERC, accession 20261217-5407)",
+      tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5407",
+      published: "2026-12-17", captured: "2026-12-18", note: "Text committed as sources/filings/text/20261217-5407_001.txt.",
+    },
+    pcrd1217: {
+      label: "Comments of Public Citizen, Inc., RD27-3-000", short: "Public Citizen comments", org: "Public Citizen (filed at FERC, accession 20261217-5386)",
+      tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5386",
+      published: "2026-12-17", captured: "2026-12-18", note: "Text committed as sources/filings/text/20261217-5386_001.txt.",
+    },
     ecxrd1217: {
       label: "Motion to Intervene and Comments of EdgeConneX, Inc., RD27-3-000", short: "EdgeConneX comments", org: "EdgeConneX (filed at FERC, accession 20261217-5256)",
       tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5256",
@@ -2587,9 +2597,9 @@ window.FERC_DATA = (function () {
     {
       date: "Dec 17, 2026", iso: "2026-12-17", kind: "milestone", track: "context",
       title: "Comments close on NERC’s computational load standards",
-      body: "FERC’s Nov 17 combined notice set 5 p.m. Eastern on Dec 17 for comments on RD27-3, the five reliability standards NERC wants applied to data center sites of 50 MW or more. Five sets of comments posted that day by evening. EdgeConneX urged FERC to “reject and remand to NERC for further work” the standards, saying they place requirements on entities that lack the capability or authority to meet them. Advocates for Consumer Regulated Electricity asked FERC to state that the standards do not reach data centers with no connection to the Bulk Power System. Norman Barfoot, Yung-Fu Chiang (in support) and Persistence Analytics Group also commented. The registry petition the standards depend on (RR27-1) closed for comment on Nov 20.",
+      body: "FERC’s Nov 17 combined notice set 5 p.m. Eastern on Dec 17 for comments on RD27-3, the five reliability standards NERC wants applied to data center sites of 50 MW or more. Eleven sets of comments posted that day. EdgeConneX urged FERC to “reject and remand to NERC for further work” the standards, saying they place requirements on entities that lack the capability or authority to meet them. Advocates for Consumer Regulated Electricity asked FERC to state that the standards do not reach data centers with no connection to the Bulk Power System. QTS Data Centers supports approval but warns that “an interpretation stated only in a response to comments binds no Regional Entity unless the Commission’s order adopts it.” Public Citizen asks FERC to cover data centers of 20 MW or more and says NERC “needs the clear authority to issue regional moratoriums on new data center interconnections.” BlackFlare, EQ Systems, ON Energy Storage and Yung-Fu Chiang support approval; Digital Power Network, Norman Barfoot and Persistence Analytics Group also commented. The registry petition the standards depend on (RR27-1) closed for comment on Nov 20.",
       doc: "nerc-computational-load/rec-20261117-3139",
-      src: ["cnf1117rd", "nercstd1117", "ecxrd1217", "acrerd1217", "elibrary1217pm"],
+      src: ["cnf1117rd", "nercstd1117", "ecxrd1217", "acrerd1217", "qtsrd1217", "pcrd1217", "elibrary1217pm"],
     },
     {
       date: "Dec 17, 2026", iso: "2026-12-17b", kind: "milestone", track: "e2",

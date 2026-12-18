@@ -1,0 +1,252 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISION 
+ 
+North American Electric Reliability Corporation      
+ 
+ 
+Docket No. RD27-3 
+ 
+Comments of Public Citizen, Inc. 
+ 
+ 
+The North American Electric Reliability Corporation (NERC)—a private 
+organization tasked by the Federal Energy Regulatory Commission to develop and 
+enforce federal electricity reliability standards—has petitioned for three new reliability 
+rules to address the destabilizing impact large load cryptomining and AI data centers 
+have on our nation’s bulk power system.  
+ 
+The petition is inadequate to mitigate the risks NERC has identified from existing 
+data center loads, let alone the massive influx of new data centers set to come online in 
+the very near future. NERC’s proposal focuses on establishing modeling, and improving 
+monitoring and communication in an effort to improve coordination in response to data 
+center-triggered reliability threats. While these efforts offer improvements to the status 
+quo, they fall short of ensuring large loads cannot threaten reliability of the bulk power 
+market. FERC should order the following improvements: 
+ 
+1. Grant NERC authority to impose moratoriums on interconnecting data centers if 
+additional loads are deemed a reliability threat; 
+ 
+2. Authorize forced curtailment of data centers to prevent blackouts;  
+ 
+3. Require public disclosure of any data center violations of reliability standards, 
+and provide timely public notice of all data center related reliability events; 
+ 
+4. Ensure that all costs associated with compliance are borne by data centers, and 
+not entities that could recover compliance costs from consumers. 
+ 
+5. Confirm that a data center owner/operator actually has a client. 
+ 
+NERC’s petition establishes 50 MW as the threshold for data centers required to 
+comply with its proposed reliability standards. But FERC has consistently defined 20 
+MW as the standard for data center compliance with other Federal Power Act
+--- PAGE 2 ---
+Page | 2  
+ 
+authorities.1 We ask FERC to conform its reliability standards for data centers with 20 
+MW or more of load instead of NERC’s proposed 50 MW. 
+ 
+ 
+Although facilities designed to process and store computational data have been 
+interconnected to the bulk power grid for well more than a generation, NERC has 
+demonstrated that the very recent surge in large loads required to support Artificial 
+Intelligence (AI) and cryptomining associated functions pose dramatic and unique 
+reliability threats. And these existing threats are about to become far more severe: U.S. 
+data center power demand is forecasted to more than double to 66 GW in 2027 from 31 
+GW in 2025,2 vastly accelerating reliability threats. NERC’s petition is mostly backwards 
+looking, assessing threats from data centers under the status quo and based upon past 
+reliability events. It fails to fully address the massive, looming acceleration of those 
+threats posed by massive new large loads entering the bulk power market. 
+ 
+NERC’s petition details the existing reliability threats posed by data centers:  
+ 
+• Computational load facilities can change consumption quickly, disconnect 
+altogether during a grid disturbance, and fluctuate their demand resulting in 
+harmful power system oscillations.3 
+• Data centers feature high energy consumption, variable operational demand, and 
+feature significant cooling requirements. Data centers’ use of software controls to 
+manage their load behavior (rather than the mechanical controls used by older 
+motor loads) result in rapidly altered electricity consumption, creating previously 
+unseen load behavior that cause Bulk Power System planning and operational 
+challenges, introducing power quality and stability issues.4 
+• Data centers feature systems designed to protect their valuable microprocessors 
+from bulk power voltage dips, which result in transferring their demand from the 
+grid to their onsite backup power systems (mostly diesel generators), triggering 
+emergency response by grid operators to rebalance frequency and voltage to 
+avoid rolling blackouts.5 
+ 
+NERC’s petition proposes three new federal electric reliability rules applying to 
+data centers greater than or equal to 50 MW (which, again, should be 20 MW): 
+ 
+ 
+1 www.ferc.gov/rm26-4 
+2 www.goldmansachs.com/insights/articles/us-data-center-power-demand-projected-to-double-by-2027 
+3 NERC Petition, at page 11. 
+4 NERC Petition, at page 12. 
+5 NERC Petition, at page 14.
+--- PAGE 3 ---
+Page | 3  
+ 
+• Reliability Standard CLO-001-1: requires transmission owners, utilities, and 
+generator owners to mandate interconnection studies of data centers seeking 
+to interconnect to the grid; and require modeling studies to estimate impacts 
+and risks a data center interconnecting may pose. 
+• Reliability Standard CLO-002-1 establishes communication protocols 
+between data centers and entities tasked with operating the bulk power 
+market to coordinate in the event of disruptions. 
+• Reliability Standard CLO-003-1 requires the installation of equipment by 
+both utilities and data centers alike to monitor data center-related reliability 
+disturbance events. 
+ 
+While we applaud these important efforts, especially when combined with 
+NERC’s earlier proposal to require data center owners and operators to be subject to 
+federal electricity reliability standards,6 four improvements are needed to ensure 
+compliance with Section 215 of the Federal Power Act.7 
+ 
+FERC Must Clarify NERC Authority To Impose Moratoriums On New Large 
+Load Interconnections 
+ 
+NERC’s petition catalogues threats as posed by current data center load, based on 
+past data center reliability incidents. The petition does not adequately anticipate 
+additional reliability challenges posed by the massive, unprecedented influx of new data 
+center demand set to come online. While the new Reliability Standard CLO-001-1 
+includes important data sharing and modeling requirements prior to data centers 
+connecting to the grid, NERC needs the clear authority to issue regional moratoriums on 
+new data center interconnections given the rapid proposed buildout of hyperscalers. 
+ 
+Clarify NERC Authority to Order Forced Curtailment of Data Centers To 
+Protect System Reliability 
+ 
+ 
+Spiking power demand from AI data centers are broadly disrupting the bulk 
+power market, increasing the risk of rolling blackouts.8 While the U.S. Department of 
+Energy authorized a single grid operator (PJM) to force curtailment of data centers to 
+ensure the protection of the bulk power market, the authorization was limited to the 
+ 
+6 Pending in FERC Docket No. RR27-1. 
+7 16 USC § 824o. 
+8 www.reuters.com/business/energy/blackout-risk-rises-heat-wave-stresses-largest-us-electric-grids-
+2026-09-02/
+--- PAGE 4 ---
+Page | 4  
+ 
+duration of the declared emergency and to only those data centers with onsite backup 
+power.9 In order to ensure maximum protection of the bulk power market, FERC must 
+clarify that NERC has the authority to implement forced curtailment for any large load. 
+ 
+NERC Must Provide Public Notice Of Data Center Related Reliability Events 
+And Public Disclosure Of The Identities Of Data Centers That Violate 
+Reliability Standards 
+ 
+ 
+Public awareness of the role data centers play in posing risks to the bulk power 
+market originated not with a proactive NERC disclosure, but with whistleblowers 
+alerting Reuters to major reliability events undisclosed by federal regulators, which was 
+reported for the first time in March 2025.10 Only after Reuters broke the story did NERC 
+appear before FERC to discuss major reliability challenges involving data centers a 
+month later.11  
+NERC’s petition highlights how data centers feature onsite diesel generators that 
+dispatch during data center reliability events. These diesel generators feature harmful 
+air emissions that significantly impact local air quality. Currently there are no uniform 
+public reporting requirements of back-up diesel generation dispatch, so NERC 
+providing timely notice of details of reliability events involving data centers is essential 
+to inform the public that backup generation has been utilized. The public cannot afford 
+to wait weeks or months to learn details about the role data centers played in disrupting 
+reliability of the bulk power market and endangering community public health. 
+ 
+Furthermore, any data center operator or owner that violates NERC’s new 
+reliability standards should be publicly identified so that residents, elected officials and 
+state regulators have clear information about the performance and risks of data centers 
+in their communities.  
+ 
+ 
+ 
+ 
+ 
+9 Order No. 202-26-23, May 18, 2026, www.energy.gov/documents/doe-emergency-order-no-202-26-23pdf 
+10 www.citizen.org/wp-content/uploads/tysontestimony0331.pdf 
+11 www.ferc.gov/news-events/news/presentation-nerc-seeks-address-reliability-impacts-large-load-
+integration
+--- PAGE 5 ---
+Page | 5  
+ 
+Costs For Non-Data Centers To Comply With NERC’s Large Load Reliability 
+Rules Must Be Borne By Data Centers 
+ 
+ 
+We support NERC’s proposed mandates for studies to ensure data centers can 
+connect reliability to the grid, the installation of monitoring equipment and establishing 
+communication protocols. All of these new standards impose a variety of obligations and 
+responsibilities on transmission owners, utilities and generation owners. On December 
+3, 2026, President Donald J. Trump signed Public Law No: 119-155 which, among other 
+things, amends the Federal Power Act to declare that “computational load owners and 
+computational load operators should incur the full cost of the transmission service they 
+require”, and regulators therefore must “minimize or avoid the cost burden on other 
+customers”.12 Compliance with NERC reliability standards must be linked with 
+transmission service costs to ensure compliance with the Congressional mandate to 
+force large loads—and not household ratepayers—to pay for transmission related 
+service.13 
+ 
+NERC Should Require Disclosure Of Whether Data Center 
+Owners/Operators Actually Have An End-Use Client 
+ 
+ 
+The result of a recent state-level audit of proposed data center projects in Texas 
+determined that most “have no end-use customer under contract”.14 This is not 
+surprising, as much of the proposed data center buildout is uncertain, as market 
+expectations of AI fuel an unprecedented real estate speculative frenzy with developers 
+who five years ago were building strip malls anchored by an Olive Garden are now 
+seeking to exploit outsized land values in an effort to sell data center capacity to AI 
+developers that may never materialize. Forcing market participants to bend over 
+backwards figuring out how to interconnect a planned data center that doesn’t even 
+have a client yet simply fuels the harmful speculative bubble. Requiring NERC to 
+compel verification that an end-user actually exists is necessary in the public interest. 
+ 
+12 Sec. 2107, Ratepayer Protection, www.congress.gov/bill/119th-congress/house-bill/2347/text 
+13 There is a separate issue of data centers’ participation in peak shaving programs shifting transmission 
+costs onto ratepayers. See www.reuters.com/legal/litigation/us-data-centers-slash-electric-bills-with-
+brief-demand-cuts-raising-questions-2026-11-17/ 
+14 www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-
+ercot/877057/
+--- PAGE 6 ---
+Page | 6  
+ 
+ 
+ 
+Finally, FERC should be concerned that state consumer advocates were woefully 
+underrepresented in NERC’s stakeholder process as evidenced in Exhibit I of the 
+petition (Stakeholder Engagement Activities). Both NERC and FERC must commit to 
+doing far more to ensure all stakeholders—particularly those tasked to represent 
+households—have the resources and proper notice to meaningfully engage on reliability 
+issues. America is facing an unprecedented energy affordability crisis in part because of 
+regulatory failures to ensure that household consumer advocates have necessary 
+resources to engage at the same level as utilities.  
+ 
+ 
+ 
+ 
+Respectfully submitted, 
+ 
+ 
+ 
+ 
+Tyson Slocum, Energy Program Director 
+ 
+ 
+Public Citizen, Inc. 
+ 
+ 
+215 Pennsylvania Ave SE 
+ 
+ 
+Washington, DC  20003 
+ 
+ 
+(202) 454-5191 
+ 
+ 
+tslocum@citizen.org 
+ 
+ 
+Filed December 17, 2026
