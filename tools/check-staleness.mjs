@@ -31,6 +31,10 @@ for (const [label, v] of [["timeline", D?.timeline], ["tracks", D?.tracks], ["do
 const today = new Date();
 today.setHours(0, 0, 0, 0);
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
+// Timeline ids repeat a date with a letter suffix to stay unique ("2026-12-21b" is the second event that
+// day). The suffix is a key, not part of the date, so a timeline iso is read through dayOf().
+const SUFFIXED = /^(\d{4}-\d{2}-\d{2})[a-z]$/;
+const dayOf = (iso) => SUFFIXED.exec(iso || "")?.[1] || iso;
 const isPast = (iso) => ISO.test(iso || "") && new Date(iso + "T00:00:00") < today;
 const daysOld = (iso) => Math.floor((today - new Date(iso + "T00:00:00")) / 86400000);
 
@@ -47,11 +51,12 @@ const checked = { deadlines: 0, tracks: 0, steps: 0 };
 for (const e of D.timeline || []) {
   if (e.kind !== "deadline") continue;
   checked.deadlines++;
-  unchecked("timeline", `deadline "${e.title}" iso`, e.iso || "(missing)");
-  if (!isPast(e.iso)) continue;
+  const day = dayOf(e.iso);
+  unchecked("timeline", `deadline "${e.title}" iso`, day || "(missing)");
+  if (!isPast(day)) continue;
   const converted = /has closed|window closed|closed:|see the filing matrix|our checks/i.test(e.body || "");
   if (!converted) {
-    flag("timeline", `passed deadline still reads as pending: "${e.title}" (${e.iso}). Convert it or append a window-closed event.`);
+    flag("timeline", `passed deadline still reads as pending: "${e.title}" (${day}). Convert it or append a window-closed event.`);
   }
 }
 

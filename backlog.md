@@ -374,8 +374,6 @@ Recommended next steps, in order:
   only open row is an answer deadline reads "Comments open". All six have filed, so nothing shows it today.
 - **Spotlight heading inside a `summary` (low).** Some screen readers drop `role="heading"` on a child of
   a summary. Move the heading outside the disclosure or drop the role.
-- **`tools/uat-filing-readers.mjs` cannot pass (medium).** It waits for `#panel-overview .reader-leads a`,
-  which nothing draws on `main` either. Fix the selector or retire the script; REFRESH.md still lists it.
 - **`#compare/reform/<key>` drops the key from the address (low).** The row opens, the URL becomes
   `#compare`, so the opened row cannot be shared.
 - **Section tests read the source text (low).** Two tests in `tests/sections.test.mjs` assert that a
