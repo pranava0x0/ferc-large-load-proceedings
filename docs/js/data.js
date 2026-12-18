@@ -1609,7 +1609,7 @@ window.FERC_DATA = (function () {
     elibrary1218pm: {
       label: "FERC eLibrary docket sheets, read the afternoon of Dec 18", short: "FERC docket sheets", org: "FERC eLibrary",
       tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=EL27-21&sub_docket=000",
-      undated: true, captured: "2026-12-18", note: "All 70 baseline sheets read for Dec 18 about 12:15 p.m. Eastern (seven on retry), plus EL27-21, EL27-27, EL26-68 and EL27-11 for Dec 15 to 18. One new filing with a document: the Market Monitor's EL27-21 comments (20261217-5498). Every Dec 18 row was a motion to intervene in EL27-27, from the Pennsylvania PUC, the Pennsylvania Office of Consumer Advocate, the PJM Power Providers Group, Talen and two others. No FERC order or notice in any of these dockets on Dec 18, and SPP's Nov 20 response was still not on the EL26-68 sheet.",
+      undated: true, captured: "2026-12-18", note: "All 70 baseline sheets read for Dec 18 about 12:20 p.m. Eastern (seven on retry), plus EL27-21, EL27-27, EL26-68 and EL27-11 for Dec 15 to 18. One new filing with a document: the Market Monitor's EL27-21 comments (20261217-5498). Every Dec 18 row was a motion to intervene in EL27-27, from the Pennsylvania PUC, the Pennsylvania Office of Consumer Advocate, the PJM Power Providers Group, Talen and two others. No FERC order or notice in any of these dockets on Dec 18, and SPP's Nov 20 response was still not on the EL26-68 sheet.",
     },
     qtsrd1217: {
       label: "Motion to Intervene and Comments of QTS Data Centers, RD27-3-000", short: "QTS comments", org: "QTS Data Centers (filed at FERC, accession 20261217-5407)",
