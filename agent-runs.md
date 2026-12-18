@@ -904,3 +904,10 @@ DOCX was useful. The reader subagent was the right size for 37K words of filings
 (4 re-swept), 8 of 9 documents captured, the EL26-70 position, the RD27-3 milestone, code review of the PR's
 code diff (no findings), gates. One Claude Sonnet 5.5 reader subagent (about 187K tokens, 40 tool calls, 4
 minutes): 8 comment summaries and 2 positions. Its flag that 5444 duplicated 5393 changed where the position went.
+
+**2026-12-18 (afternoon sweep, PR for sweep-2026-12-18-pm).** Main loop only, no subagents, about 45 tool calls:
+a fresh clone (the Mac had no checkout), the 70-sheet sweep (7 re-swept after "no records" errors), EL27-21,
+EL27-27, EL26-68 and EL27-11 by hand, the Market Monitor's EL27-21 comments read in full from PyMuPDF text, two
+data.js entries restated with it, bump-asof for sc6 and context, gates, code review. What was worth it: the
+hand sweep of the four non-baseline or due-soon sheets found the only new document; the 63 clean baseline
+sheets had no Dec 18 rows at mid-day.
