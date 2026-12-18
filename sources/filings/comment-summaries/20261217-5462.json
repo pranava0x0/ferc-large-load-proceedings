@@ -1,0 +1,129 @@
+{
+  "accession": "20261217-5462",
+  "filer": "Cachil Dehe Band of Wintun Indians of the Colusa Indian Community and Colusa Indian Energy LLC",
+  "org_type": "other",
+  "target": "CAISO's large load tariff amendment",
+  "overall_summary": "The Colusa Tribe and its energy company support CAISO's filing and do not oppose its acceptance. They ask FERC to have CAISO confirm that a federally recognized Tribe with authority over retail electric service on its lands counts as a local regulatory authority, and to consult the Tribe where that authority is unclear. They also ask that California Tribes get direct notice of and a seat in CAISO's 2027 large load stakeholder initiatives.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Colusa supports the Filing’s overall approach and does not oppose its acceptance.",
+      "concern": "Supports the filing and does not oppose its acceptance.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Colusa asks only for two clarifications so that Tribal governments are treated on an equal footing with the state and local authorities the Filing already recognizes.",
+      "concern": "Asks for two clarifications so Tribes are treated like state and local authorities.",
+      "bins": [
+        "rg:caiso",
+        "th:retail"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "The Filing does not include Tribal governments in the definition of “local regulatory authority;” it should.",
+      "concern": "The local regulatory authority definition leaves out Tribal governments.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "A large load sited on lands over which a tribal government exercises regulatory jurisdiction should not face uncertainty about which government’s requirements apply.",
+      "concern": "A large load on Tribal land should know which government's rules apply.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "CAISO should be required to consult with the affected Tribe before attempting to ascertain and/or apply local regulatory authority requirements.",
+      "concern": "Where authority is unclear, CAISO should consult the affected Tribe first.",
+      "bins": [
+        "th:retail",
+        "topic:tribal-consultation"
+      ],
+      "page": 4
+    },
+    {
+      "id": 6,
+      "text": "Colusa asks the Commission to encourage CAISO to give California Tribes direct notice when the 2027 initiatives begin, to include Tribes and Tribal utilities as stakeholders, and to address Tribal jurisdiction expressly in the resulting proposals.",
+      "concern": "Asks that Tribes get notice of and a role in CAISO's 2027 initiatives.",
+      "bins": [
+        "topic:tribal-consultation"
+      ],
+      "page": 4
+    },
+    {
+      "id": 7,
+      "text": "the need for tribal consent makes early tribal participation essential in order to facilitate and expedite the processes of planning for and implementing such projects.",
+      "concern": "Tribal consent for projects on trust land makes early participation essential.",
+      "bins": [
+        "topic:tribal-consultation"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Accept the filing with two clarifications",
+      "stance": "support",
+      "description": "The filer supports CAISO's overall approach and does not oppose acceptance. It asks only for two clarifications so Tribal governments stand on equal footing with the state and local authorities the filing recognizes.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Count Tribes as local regulatory authorities",
+      "stance": "mixed",
+      "description": "The filer says the local regulatory authority definition leaves out Tribal governments and should include a Tribe with authority over retail service on its lands. Where that authority is unclear for a large load, it asks that CAISO consult the affected Tribe first.",
+      "quote_ids": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:tribal-consultation",
+      "name": "Bring Tribes into CAISO's 2027 initiatives",
+      "stance": "mixed",
+      "description": "The filer asks FERC to encourage CAISO to give California Tribes direct notice of its 2027 large load initiatives, include Tribes and Tribal utilities as stakeholders, and address Tribal jurisdiction in the proposals. It says the need for Tribal consent on trust land makes early participation essential.",
+      "quote_ids": [
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude",
+    "generated_at": "2026-12-18",
+    "method": "main session, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5462",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-532-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5462_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "retail"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}
