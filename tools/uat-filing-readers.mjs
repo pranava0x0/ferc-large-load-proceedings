@@ -12,8 +12,8 @@
 // `cite` link to `text.html#p-N`, a page anchor with no text under it, a request for source.json (machine
 // data the HTML reader should not need), any >=400 response or page error, the "Who said what" state
 // roll call losing its abstentions, and the JavaScript-free keyboard route (list, finding, source page,
-// footnote reference, footnote text) breaking. First-load weight and tap depth are checked elsewhere:
-// tests/page-weight.test.mjs and tools/nav-budget.mjs.
+// footnote reference, footnote text) breaking, and the home page fetching anything under reading/ before
+// a reader is opened. Static first-load weight is tests/page-weight.test.mjs; tap depth is tools/nav-budget.mjs.
 //
 // Chrome: the installed stable channel, or PW_CHROME=/path/to/chrome (cloud: /opt/pw-browsers/chromium).
 import assert from "node:assert/strict";
@@ -48,6 +48,12 @@ try {
     const page = await ctx.newPage();
     watch(page, errors);
     page.on("request", (r) => requests.push(r.url()));
+    // The app's home page must not fetch any reader before a reader is opened. page-weight.test.mjs only
+    // reads the static tags in index.html, so a runtime prefetch from app.js would pass it.
+    await page.goto(base, { waitUntil: "networkidle" });
+    const early = requests.filter((u) => u.startsWith(new URL("reading/", base).href));
+    assert.deepEqual(early, [], "the home page downloaded reader files before navigation");
+    record.homeRequests = requests.length;
     await page.goto(list, { waitUntil: "load" });
     const hrefs = (await page.locator(LEADS).evaluateAll((as) => as.map((a) => a.getAttribute("href")))).slice(0, 3);
     assert.equal(hrefs.length, 3, `expected at least 3 reader leads on ${list}, found ${hrefs.length}`);
