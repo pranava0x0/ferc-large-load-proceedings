@@ -1,0 +1,229 @@
+{
+  "accession": "20261217-5444",
+  "filer": "Community Organizations and Clean Energy Advocates (filed by Earthjustice)",
+  "org_type": "clean_energy",
+  "target": "MISO's large load filing (ER27-526), filed in the show cause docket (EL26-70)",
+  "overall_summary": "Community Organizations and Clean Energy Advocates protest MISO's large load filing and ask FERC to reject it and to address large loads in the open section 206 proceeding. They say the cost recovery agreements let large loads credit transmission service payments against upgrade costs, the study process and business practice manuals leave key terms out of the tariff, the 50 MW definition covers more than computational load and misses data centers under 50 MW, and the interim service lacks analysis. They oppose further abeyance or termination of EL26-70.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "For the reasons described below, MISO has failed to meet this burden, and accordingly the Commission should reject MISO’s Omnibus filing.",
+      "concern": "Asks FERC to reject MISO's omnibus filing.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 6
+    },
+    {
+      "id": 2,
+      "text": "Advocates request that, after rejecting MISO’s Omnibus filing, the Commission use its section 206 authority to find MISO’s existing practices unjust and unreasonable and fix a just and reasonable replacement rate",
+      "concern": "Asks FERC to use section 206 to set a replacement rate.",
+      "bins": [
+        "th:procedure",
+        "rg:miso"
+      ],
+      "page": 7
+    },
+    {
+      "id": 3,
+      "text": "Because all transmission costs must be paid for by load one way or another, if Large Load Entities are not paying their full costs, some of these costs are shifted to residential and other existing ratepayers.",
+      "concern": "Large loads that do not pay full costs shift them to residential and other existing ratepayers.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 10
+    },
+    {
+      "id": 4,
+      "text": "Because MISO and the Transmission Owners only charge network upgrade costs that exceed the embedded costs paid in the transmission service rate, the proposal does not comply with law.",
+      "concern": "The cost recovery agreements do not meet the ratepayer protection provisions of the new statute.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 11
+    },
+    {
+      "id": 5,
+      "text": "The Tariff does not contain a site control requirement or project milestones.",
+      "concern": "The study process has no site control or milestone requirements to deter speculative requests.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 34
+    },
+    {
+      "id": 6,
+      "text": "The Tariff permits, but does not require, MISO to consider alternatives of any kind.",
+      "concern": "The tariff does not require MISO to consider transmission alternatives.",
+      "bins": [
+        "pr:study",
+        "topic:grid-enhancing-technologies"
+      ],
+      "page": 41
+    },
+    {
+      "id": 7,
+      "text": "Criteria that decide how much service a customer receives or which upgrades it pays for are not implementation details.",
+      "concern": "Study criteria and cost rules belong in the tariff and not in business practice manuals.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 58
+    },
+    {
+      "id": 8,
+      "text": "First, the Commission should reject the proposed definition and instead limit its large load definition to computational large loads based on their unique set of grid reliability and financial risks, rather than defining them based on the load size alone.",
+      "concern": "Asks FERC to limit the definition to computational large loads.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 59
+    },
+    {
+      "id": 9,
+      "text": "The Commission could partially remedy this by using the section 206 proceeding to lower the threshold to 20 MW (or lower)",
+      "concern": "Asks FERC to lower the threshold to 20 MW or less.",
+      "bins": [
+        "topic:large-load-definition",
+        "pr:cost"
+      ],
+      "page": 65
+    },
+    {
+      "id": 10,
+      "text": "MISO’s transition proposal exempts certain network upgrades from these transparency provisions even though these provisions are indispensable in state retail ratemaking proceedings.",
+      "concern": "The transition proposal exempts some upgrades from cost transparency.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 67
+    },
+    {
+      "id": 11,
+      "text": "the proposal and supporting testimony do not provide sufficient detail for the Commission to accept the interim NITS framework as just and reasonable.",
+      "concern": "The interim network service lacks the detail needed to find it just and reasonable.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 69
+    },
+    {
+      "id": 12,
+      "text": "in the EL26-70 docket, FERC should not grant any additional abeyance or terminate the open proceeding.",
+      "concern": "Asks FERC not to extend the abeyance or end EL26-70.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 70
+    },
+    {
+      "id": 13,
+      "text": "Advocates respectfully request that the Commission reject the Omnibus filing by MISO and the Transmission Owners",
+      "concern": "Conclusion: reject the omnibus filing.",
+      "bins": [
+        "rg:miso",
+        "th:procedure"
+      ],
+      "page": 76
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Reject MISO's omnibus filing",
+      "stance": "oppose",
+      "description": "The filers say MISO has not carried its section 205 burden and ask FERC to reject the filing and use its section 206 authority to set a replacement rate.",
+      "quote_ids": [
+        1,
+        2,
+        13
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Large loads must pay full upgrade and service costs",
+      "stance": "oppose",
+      "description": "The filers say the cost recovery agreements credit transmission service payments against upgrade costs, which shifts costs to other customers, and that some upgrades are exempt from cost transparency.",
+      "quote_ids": [
+        3,
+        4,
+        9,
+        10
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study process leaves terms out of the tariff",
+      "stance": "oppose",
+      "description": "The filers say the large load study process lacks readiness tests, does not require alternatives to be considered, and leaves substantive criteria to business practice manuals.",
+      "quote_ids": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "topic:grid-enhancing-technologies",
+      "name": "Require alternatives to traditional upgrades",
+      "stance": "oppose",
+      "description": "The filers say the tariff permits but does not require MISO to consider advanced transmission technologies and grid enhancing technologies.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:large-load-definition",
+      "name": "Limit the definition and lower the threshold",
+      "stance": "oppose",
+      "description": "The filers ask FERC to limit the large load definition to computational load and to consider lowering the 50 MW threshold to 20 MW or less.",
+      "quote_ids": [
+        8,
+        9
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Interim network service needs analysis",
+      "stance": "oppose",
+      "description": "The filers say the interim network service lacks the analysis needed, including of congestion effects, to be found just and reasonable.",
+      "quote_ids": [
+        11
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Keep the section 206 proceeding open",
+      "stance": "oppose",
+      "description": "The filers ask FERC not to grant more abeyance or terminate EL26-70, and to order briefing there if it accepts the omnibus filing.",
+      "quote_ids": [
+        2,
+        12,
+        13
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5444",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5444_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

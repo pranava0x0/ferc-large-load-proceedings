@@ -616,3 +616,10 @@ figure in a bullet or value must appear in the quote under it. An empty paramete
 - **A refresh can move a nav-budget leaf by adding a match.** ATC's reply in ER27-526 made a search for "ATC" match MISO's group too, and pushed ATC's own status below the phone fold. The filings search now lifts a proceeding whose title or docket matches the search to the top of its market.
 - **The first-load budget was raised again (228 to 232 KB).** Every refresh adds timeline text to `core-data.js`; the structural fix in backlog.md is still open.
 - **Sources that produced something:** ferc.gov's order PDF, the eLibrary sheets (70 baseline plus EL27-21 and EL27-27). pjm.com had no 2029/30 results report (the report URLs answer with an HTML page).
+
+
+### 2026-12-18 (morning sweep, Dec 17 to 18)
+- **The sweep dropped four sheets to zero rows** (ER26-1479-000, ER26-3515-002, ER27-330-001, ER27-484-000: "Official row count 0 below prior verified"). A re-sweep of just those four into a scratch folder read all four; copy them into `ferc-sheets`, then reconcile and run the worklist by hand.
+- **eLibrary file lists flake in bursts.** Two of nine filings captured on the first try; seven more came after two to four retries, one accession at a time for the last ones. 20261217-5462 (the Cachil Dehe and Colusa tribes in ER27-532) showed no download link after five tries; it is not logged as privileged because that was not confirmed.
+- **A protest refiled in a second docket needs its own position.** The queue counts a reply as read by the accession in a position's URL. Earthjustice's Dec 16 MISO protest (20261216-5393, ER27-526) came back as 20261217-5444 in EL26-70. The second entry carries the show cause slug (`e-8-miso-el26-70-000`) and the EL26-70 asks, so the ER27-526 page does not list the same protest twice.
+- **After merging positions, rerun `filing-comments.mjs corpus` and `build`.** The corpus takes a filer's name from its position; two tests fail as "stale" until both are rerun.

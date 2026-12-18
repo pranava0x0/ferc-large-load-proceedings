@@ -969,6 +969,17 @@
   "tokens": 2608
  },
  {
+  "accession": "20261217-5505",
+  "slug": "rec-20261217-5505",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filer": "Oracle America, Inc.",
+  "filed": "2026-12-17",
+  "title": "Motion to File Out of Time and Motion to Intervene and Comments of Oracle America, Inc. re Midcontinent Independent System Operator, Inc.'s et al. filing…",
+  "source_text": "sources/filings/text/20261217-5505_001.txt",
+  "tokens": 3676
+ },
+ {
   "accession": "20261102-5143",
   "slug": "rec-20261102-5143",
   "proceeding": "nerc-computational-load",
@@ -1242,6 +1253,72 @@
   "title": "Motion to Intervene and Comments of EdgeConneX, Inc. re North American Electric Reliability Corporation's Petition for Approval of Reliability Standards to…",
   "source_text": "sources/filings/text/20261217-5256_001.txt",
   "tokens": 3184
+ },
+ {
+  "accession": "20261217-5366",
+  "slug": "rec-20261217-5366",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "Individual No Affiliation",
+  "filed": "2026-12-17",
+  "title": "Comments of EQ Systems Inc. supporting the approval of CLO-003-1 on the expedited schedule North American Electric Reliability Corporation requested in the…",
+  "source_text": "sources/filings/text/20261217-5366_001.txt",
+  "tokens": 1205
+ },
+ {
+  "accession": "20261217-5386",
+  "slug": "rec-20261217-5386",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "Public Citizen, Inc",
+  "filed": "2026-12-17",
+  "title": "Comments of Public Citizen, Inc. re North American Electric Reliability Corporation's 11/16/2026 Petition for Approval of Reliability Standards to Support…",
+  "source_text": "sources/filings/text/20261217-5386_001.txt",
+  "tokens": 1742
+ },
+ {
+  "accession": "20261217-5390",
+  "slug": "rec-20261217-5390",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "ON Energy Storage, Inc.",
+  "filed": "2026-12-17",
+  "title": "Motion to Intervene and Comments of ON Energy Storage, Inc. in support of North American Electric Reliability Corporation's Petition for Proposed…",
+  "source_text": "sources/filings/text/20261217-5390_001.txt",
+  "tokens": 2318
+ },
+ {
+  "accession": "20261217-5402",
+  "slug": "rec-20261217-5402",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "Digital Power Network",
+  "filed": "2026-12-17",
+  "title": "Comments of Digital Power Network re the Petition for Approval of Reliability Standards to Support the Integration of Computational Load and Request for…",
+  "source_text": "sources/filings/text/20261217-5402_001.txt",
+  "tokens": 2441
+ },
+ {
+  "accession": "20261217-5407",
+  "slug": "rec-20261217-5407",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "QTS Data Centers",
+  "filed": "2026-12-17",
+  "title": "Motion to Intervene and Comments of QTS Data Centers on North American Electric Reliability Corporation's 11/16/2026 Petition for Approval of Reliability…",
+  "source_text": "sources/filings/text/20261217-5407_001.txt",
+  "tokens": 5170
+ },
+ {
+  "accession": "20261217-5459",
+  "slug": "rec-20261217-5459",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "BlackFlare, Inc.",
+  "filed": "2026-12-17",
+  "title": "Comments of BlackFlare, Inc. in support of prompt approval of the five proposed standards and their phased implementation of North American Electric…",
+  "source_text": "sources/filings/text/20261217-5459_001.txt",
+  "tokens": 1097
  },
  {
   "accession": "20261203-5115",
@@ -2179,6 +2256,17 @@
   "title": "Motion to Intervene and Comments of Hoosier Energy Rural Electric Cooperative, Inc. on the Large Load Review, Cost Recovery and Transmission Services Filing…",
   "source_text": "sources/filings/text/20261217-5199_001.txt",
   "tokens": 9215
+ },
+ {
+  "accession": "20261217-5444",
+  "slug": "rec-20261217-5444",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filer": "Community Organizations and Clean Energy Advocates",
+  "filed": "2026-12-17",
+  "title": "Protest of Community Organizations and Clean Energy Advocates to the proposed tariff revisions of Midcontinent Independent System Operator, Inc",
+  "source_text": "sources/filings/text/20261217-5444_001.txt",
+  "tokens": 50702
  },
  {
   "accession": "20260629-5029",

@@ -6402,5 +6402,41 @@
     "quote": "Vanderpool supports clear, objective boundary standards that protect grid reliability and everyday ratepayers while allowing well-engineered behind-the-meter and islanded systems to operate predictably.",
     "quote_page": 1,
     "target": "PJM's large load filing"
+  },
+  {
+    "slugs": [
+      "e-8-miso-el26-70-000",
+      "rec-20261217-5444"
+    ],
+    "theme": "Procedure",
+    "title": "Community and clean energy groups ask FERC to keep MISO's show cause case open and set a replacement rate",
+    "speaker": "Community Organizations and Clean Energy Advocates",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The advocates filed their protest of MISO's large load filing in the show cause docket as well. They ask FERC to reject that filing, find MISO's existing tariff unjust and unreasonable, and set a replacement rate in EL26-70. They oppose any further abeyance or the end of that case. If FERC accepts MISO's filing, they ask for briefing in EL26-70 on whether it answers the show cause order.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5444",
+    "locator": "PDF pp. 6, 70 to 71",
+    "stance": "asks FERC to reject",
+    "quote": "in the EL26-70 docket, FERC should not grant any additional abeyance or terminate the open proceeding.",
+    "quote_page": 70,
+    "target": "MISO's response to the show cause order"
+  },
+  {
+    "slugs": [
+      "filing-er27-526-miso-large-loads",
+      "rec-20261217-5505"
+    ],
+    "theme": "Credit support",
+    "title": "Oracle backs MISO's cost recovery agreements and asks for common credit standards and collateral release",
+    "speaker": "Oracle America, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Oracle supports the structure of MISO's cost recovery agreements and credit support as sound in principle. It asks FERC to direct MISO to set common creditworthiness standards that give weight to investment grade guaranties, to release excess collateral on a schedule, to avoid duplicate security for the same upgrades, and to shift a share of upgrade costs to later large loads that benefit.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5505",
+    "locator": "PDF pp. 1 to 13",
+    "stance": "supports with changes",
+    "quote": "Oracle requests that the Commission direct MISO to further revise the Large Load Tariff with respect to creditworthiness, credit support, and cost allocation for transmission upgrades associated with new large loads.",
+    "quote_page": 1,
+    "target": "MISO's large load filing"
   }
 ]
