@@ -1,0 +1,136 @@
+{
+  "accession": "20261214-5349",
+  "filer": "Sierra Club",
+  "org_type": "enviro",
+  "target": "NYISO's and the New York Transmission Owners' large load filings",
+  "overall_summary": "Sierra Club submits 118 letters from its members and supporters in the New York region. The cover letter asks FERC to weigh six points: consistent study of advanced technologies, cost transparency, clean co-location rules, flexible service, consistent generation studies and durable interconnection reform.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Sierra Club submits the attached letters from 118 of its members and supporters in the New York ISO region for the record in the dockets listed above.",
+      "concern": "Files 118 member letters in the NYISO dockets.",
+      "bins": [
+        "rg:nyiso",
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Consistent evaluation of advanced transmission technologies in planning and in serving new large loads, and their use where they are the most cost-effective option.",
+      "concern": "Evaluate advanced transmission technologies consistently.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Clear methods to identify, track, and assign the transmission costs of large loads, with enough information for states and utilities to keep those costs from shifting to other ratepayers.",
+      "concern": "Transparent methods to keep large-load costs from shifting.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "Alternatives to traditional firm service that reflect the flexibility of many large loads and avoid unnecessary grid expansion.",
+      "concern": "Offer alternatives to traditional firm service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "text": "Durable interconnection reforms rather than temporary fast-track exceptions to the Order No. 2023 process.",
+      "concern": "Prefer durable reforms to fast-track exceptions.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Member letters on New York filings",
+      "stance": "neutral",
+      "description": "Files 118 member letters on the NYISO and transmission owner filings.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Letters filed for the record",
+      "stance": "neutral",
+      "description": "Asks that the member letters be placed in the record of the New York dockets.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Evaluate advanced technologies consistently",
+      "stance": "mixed",
+      "description": "Asks FERC to weigh consistent evaluation of advanced transmission technologies and consistent methods for studying nearby generation.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Transparent large-load cost tracking",
+      "stance": "mixed",
+      "description": "Asks for clear methods to identify, track and assign large-load transmission costs so states and utilities can prevent cost shifting.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Alternatives to firm service",
+      "stance": "mixed",
+      "description": "Asks for flexible service options that reflect large loads' flexibility and reduce unnecessary grid expansion.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Durable reform over fast tracks",
+      "stance": "mixed",
+      "description": "Asks for durable interconnection reforms instead of temporary fast-track exceptions to the Order No. 2023 process.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5349",
+  "proceeding": "sc-nyiso",
+  "docket": "EL26-69-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5349_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "accession": "20261214-5450",
+  "filer": "People First",
+  "org_type": "other",
+  "target": "Turin Management's Transition Group A request in NYISO's filing",
+  "overall_summary": "People First, a community group in Herkimer, opposes Turin Management's redevelopment of the former Remington Arms site and its intervention. It says Turin's request to move into Transition Group A rests on a study commitment contract that the Village of Ilion did not properly approve.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "This Community Group is opposed to Turin Management LLC’s redevelopment of the former Remington Arms facility in Ilion, NY and oppose their intervention in the referenced proceeding.",
+      "concern": "Opposes the redevelopment and Turin's intervention.",
+      "bins": [
+        "topic:ilion-remington-project",
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "despite the fact that they have not achieved one of the three required milestones for Group A., i.e., that a facilities study was completed or ongoing as of 6/18/26.",
+      "concern": "Turin has not met a Group A milestone.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "First, the contract was not properly signed by the Village of Ilion as no resolution or vote was taken by the Village Board and it was signed in violation of New York Public Meeting Laws.",
+      "concern": "Village did not properly approve the contract.",
+      "bins": [
+        "topic:ilion-remington-project"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:ilion-remington-project",
+      "name": "Opposes the Remington redevelopment",
+      "stance": "oppose",
+      "description": "Opposes the redevelopment and says the village's agreement was not properly authorized.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Group A milestone not met",
+      "stance": "oppose",
+      "description": "Opposes moving Turin from Group B to Group A on a facilities study commitment and opposes Turin's intervention.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5450",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5450_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

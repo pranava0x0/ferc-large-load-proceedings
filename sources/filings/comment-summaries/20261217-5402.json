@@ -1,0 +1,187 @@
+{
+  "accession": "20261217-5402",
+  "filer": "Digital Power Network",
+  "org_type": "trade_assoc",
+  "target": "NERC's petition to approve reliability standards CLO-001-1, CLO-002-1 and CLO-003-1 for computational load (RD27-3)",
+  "overall_summary": "The Digital Power Network, an initiative of The Digital Chamber, supports timely action on the standards and asks FERC to preserve NERC's site-specific approach. It asks FERC to consider several targeted modifications and explanations in NERC's March 1 workplan: a single operator of record at multi-tenant sites, a cumulative test for model re-verification, 18 to 24 months for first-time registrants to meet CLO-002-1 R8 to R15, a lower-rate recording option, notice of workload transfers between sites, and protection for instructed demand changes under future ride-through rules.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "DPN supports timely action on these foundational standards.",
+      "concern": "Supports timely action on the standards.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "DPN respectfully asks the Commission to invite NERC to explain how a site could designate a single operator of record for CLO-002-1, R7–R15",
+      "concern": "Asks for a single operator of record at multi-tenant sites.",
+      "bins": [
+        "topic:tenant-control-of-data"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "We ask that tenants be spared duplicate registration solely because they operate computing equipment.",
+      "concern": "Tenants should not register twice only for running computing equipment.",
+      "bins": [
+        "topic:tenant-control-of-data"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "We respectfully ask the Commission to consider requesting that NERC allow owners to verify incremental changes together at a defined interval.",
+      "concern": "Asks to let owners verify incremental changes together at a defined interval.",
+      "bins": [
+        "topic:model-validation"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "DPN respectfully requests an 18-month period for R8–R15 for first-time registrants, with up to 24 months where a documented implementation need warrants additional time.",
+      "concern": "Asks for 18 to 24 months for first-time registrants under CLO-002-1 R8 to R15.",
+      "bins": [
+        "topic:implementation-timeline"
+      ],
+      "page": 5
+    },
+    {
+      "id": 6,
+      "text": "We ask the Commission to encourage NERC to evaluate a lower-rate continuous record with full- resolution data before, during, and after defined events.",
+      "concern": "Asks FERC to encourage a lower-rate continuous record option.",
+      "bins": [
+        "topic:records-and-recording",
+        "topic:compliance-burden"
+      ],
+      "page": 5
+    },
+    {
+      "id": 7,
+      "text": "We ask that NERC’s March 1 workplan address how to notify affected grid operators of material transfers.",
+      "concern": "Wants notice to grid operators when work is transferred between sites.",
+      "bins": [
+        "topic:operating-instructions-capability"
+      ],
+      "page": 6
+    },
+    {
+      "id": 8,
+      "text": "expressly protect reductions and increases in demand required by grid instructions, under-frequency load shedding programs, and contracted ancillary services, including Regulation Down.",
+      "concern": "Wants instructed demand changes protected under future ride-through rules.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 6
+    },
+    {
+      "id": 9,
+      "text": "Our members own and operate data centers and mining facilities that adjust their electricity use in response to grid conditions, and several provide demand response and ancillary services in organized markets today.",
+      "concern": "Members adjust demand and provide ancillary services today.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Timely action on the standards",
+      "stance": "support",
+      "description": "The filer supports timely action on the foundational standards and asks FERC to preserve NERC's site-specific approach.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:tenant-control-of-data",
+      "name": "Single operator of record at multi-tenant sites",
+      "stance": "mixed",
+      "description": "The filer asks FERC to invite NERC to explain how a site designates one operator for CLO-002-1 R7 to R15 and to avoid duplicate tenant registration.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:model-validation",
+      "name": "Verify incremental changes together",
+      "stance": "mixed",
+      "description": "The filer asks that owners be allowed to verify incremental changes together or use a documented materiality test to start the 180-day clock.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:implementation-timeline",
+      "name": "18 to 24 months for first-time registrants",
+      "stance": "mixed",
+      "description": "The filer supports 12 months for previously registered entities and R7 and asks for 18 months, with up to 24 where warranted, for first-time registrants under R8 to R15.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:records-and-recording",
+      "name": "Lower-rate continuous record option",
+      "stance": "mixed",
+      "description": "The filer asks FERC to encourage NERC to evaluate a lower-rate continuous record with full-resolution data around defined events and to validate the R3 and R5 recording rates.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:compliance-burden",
+      "name": "Storage costs weigh more on 50 MW sites",
+      "stance": "mixed",
+      "description": "The filer says fixed recording storage costs weigh more per megawatt at a 50 MW site than at a 500 MW site.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:operating-instructions-capability",
+      "name": "Notice of workload transfers between sites",
+      "stance": "mixed",
+      "description": "The filer asks that the March 1 workplan address notice to affected grid operators when an operator complies with an instruction by moving work to another balancing authority area.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Protect instructed demand changes",
+      "stance": "support",
+      "description": "The filer says flexible demand is a valuable reliability resource and asks that instructed reductions and increases be protected and not counted as ride-through failures.",
+      "quote_ids": [
+        8,
+        9
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5402",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5402_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

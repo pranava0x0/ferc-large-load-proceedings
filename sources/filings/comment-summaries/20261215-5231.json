@@ -1,0 +1,99 @@
+{
+  "accession": "20261215-5231",
+  "filer": "Jessica Kivell",
+  "org_type": "individual",
+  "target": "MISO's large load filing",
+  "overall_summary": "A Little Rock, Arkansas ratepayer asks FERC to reject MISO's proposed tariff revisions as filed. She asks for detailed financial modeling of default and termination, separate accounting for large load costs and credits, and answers on what happens after the 20-year recovery period.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I respectfully request that the Commission reject MISO's proposed tariff revisions as filed.",
+      "concern": "Reject MISO's revisions as filed.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "I request that the Commission require detailed financial modeling demonstrating the consequences of cancellation, bankruptcy, default, reduced electricity consumption, construction delays, cost overruns and premature termination.",
+      "concern": "Require financial modeling of default and termination.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The Commission should require separate accounting for ordinary transmission service, incremental large-load infrastructure costs, supplemental payments, revenue credits and outstanding financial obligations.",
+      "concern": "Require separate accounting of large load costs and credits.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "MISO proposes a standard 20-year revenue recovery framework, despite the fact that transmission infrastructure may remain in service for considerably longer.",
+      "concern": "The 20-year recovery period is shorter than asset lives.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Reject the revisions as filed",
+      "stance": "oppose",
+      "description": "Asks FERC to reject MISO's proposed revisions and require stronger, enforceable protections for existing customers.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Protect existing customers from cost shifting",
+      "stance": "oppose",
+      "description": "Asks for separate accounting of large load costs and questions the 20-year recovery period against longer asset lives.",
+      "quote_ids": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Financial security may fall short",
+      "stance": "oppose",
+      "description": "Asks for modeling of default, bankruptcy and termination to show who pays if security proves insufficient.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261215-5231-2",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-15",
+  "source_text": "sources/filings/text/20261215-5231_002.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

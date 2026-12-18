@@ -1,0 +1,79 @@
+{
+  "accession": "20261216-5254",
+  "filer": "Voltus, Inc.",
+  "org_type": "demand_flex",
+  "target": "CAISO's large load tariff amendment",
+  "overall_summary": "Voltus supports CAISO's new service for large loads in demand response models and its flexible interim interconnection service but protests four gaps. It asks FERC to accept the filing and related transmission owner filings subject to modifications, including letting loads meet curtailment obligations with contracted demand-side resources.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Commission should accept the CAISO Filing and the related PTO filings subject to the following modifications, which CAISO and the PTOs can agree to",
+      "concern": "Accept only with modifications.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "Voltus supports both; however, the CAISO Filing does not let a Large Load meet its FILI obligation with demand-side resources it contracts for, does not add the demand response and distributed energy resource (\"DER\") tariff language CAISO told stakeholders it would add, leaves every FILI curtailment term to individual agreements, and applies a ramp limit even to load reductions that CAISO's own dispatch may require.",
+      "concern": "Supports the new services but lists four gaps.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "If CAISO does not agree, the Commission should reject the ramp-rate limit as applied to dispatched reductions, which it can do under section 205, and address the remaining issues in Docket No. EL26-71-000 (Section V.K).",
+      "concern": "Reject the ramp limit for dispatched reductions if CAISO does not agree.",
+      "bins": [
+        "rg:caiso",
+        "pr:flex"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Accept with modifications",
+      "stance": "mixed",
+      "description": "Asks FERC to accept CAISO's and the transmission owners' filings subject to modifications they can agree to.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Let demand-side resources meet curtailment obligations",
+      "stance": "mixed",
+      "description": "Supports demand response participation and interim service but asks that contracted verified demand-side resources count, that curtailment terms be in the tariff and that ramp limits not apply to dispatched reductions.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5254",
+  "proceeding": "sc-caiso",
+  "docket": "EL26-71-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5254_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

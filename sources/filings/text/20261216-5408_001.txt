@@ -1,0 +1,329 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+Midcontinent Independent System 
+Operator, Inc. 
+) 
+) 
+) 
+Docket No. ER27-526-000 
+ 
+MOTION TO INTERVENE AND COMMENTS OF 
+NVIDIA CORPORATION 
+Pursuant to Rule 214 of the Federal Energy Regulatory Commission’s 
+(“Commission’s”) Rules of Practice and Procedure, NVIDIA Corporation (“NVIDIA”) 
+respectfully moves to intervene in the above-captioned proceeding and submits these 
+comments on the Large Load Review, Cost Recovery and Transmission Services Filing 
+submitted by the Midcontinent Independent System Operator, Inc. (“MISO”) and the MISO 
+Transmission Owners (“Omnibus Filing”).1  
+NVIDIA submits these comments to explain how advances in computing efficiency 
+and power management can inform the study and service arrangements proposed in the 
+Omnibus Filing. By matching those arrangements to demonstrated facility capabilities, MISO 
+can put available transmission capacity to productive use, support earlier service to new 
+demand, and deliver benefits across its transmission customer base. Timely grid access also 
+supports the development of the computing infrastructure needed to sustain U.S. technological 
+leadership here at home. NVIDIA supports continued collaboration among the Commission, 
+ 
+118 C.F.R. § 385.214(a)(3); Midcontinent Independent System Operator, Inc., Large Load Review, Cost 
+Recovery and Transmission Services Filing, Docket No. ER27-526-000 (Nov. 16, 2026) (“Omnibus 
+Filing”). Capitalized terms not otherwise defined have the meanings assigned in the Omnibus Filing.
+--- PAGE 2 ---
+2 
+ 
+MISO, Transmission Owners, and stakeholders to translate these opportunities into workable 
+service options. These comments focus on large-load review and staged transmission service; 
+NVIDIA addresses MISO’s separate Grid Responsive Integration Transmission Services 
+(“GRITS”) proposal in Docket No. ER27-527-000.   
+I. 
+MOTION TO INTERVENE 
+Over the last three decades, NVIDIA has pioneered accelerated computing to help solve 
+the most challenging computational problems. Its graphics processing units (“GPUs”), 
+networking systems, and software platforms enable super intelligence (“SI”), high-
+performance computing, and advanced visualization. NVIDIA is widely recognized as a key 
+global supplier of essential digital infrastructure to data centers, including facilities whose 
+development and operation depend on Transmission Service that Large Load Transmission 
+Customers obtain on their behalf in the MISO Region. 
+The Omnibus Filing proposes a Large Load Project Review (“LLPR”) process, cost 
+recovery agreements, Firm Service Step Up (“FSSU”), and Interim Network Integration 
+Transmission Service (“Interim NITS”). These proposals will affect how data center facilities 
+using NVIDIA technology are studied and served by MISO. As a technology developer and 
+supplier, NVIDIA offers technical insight into the capabilities its products can support when 
+integrated into a data center’s design and operations. NVIDIA has a substantial interest in 
+helping the Commission and MISO understand that technology and how it can support reliable, 
+measurable load flexibility.2 
+ 
+2 Omnibus Filing at 2–5, 10–11.
+--- PAGE 3 ---
+3 
+ 
+As an innovator of computing infrastructure deployed in large-scale data centers, 
+NVIDIA has a direct, substantial, and independent interest in this proceeding that no other 
+party can adequately represent. NVIDIA respectfully requests that the Commission grant this 
+motion and afford NVIDIA all rights of a party. 
+II. 
+COMMUNICATIONS 
+All correspondence and communications to NVIDIA in this docket should be addressed 
+to the following individual, whose name should be entered on the official service list 
+maintained by the Secretary in connection with this proceeding: 
+Mario Loyola 
+Director, Government Affairs  
+NVIDIA Corporation 
+2788 San Tomas Expressway  
+Santa Clara, CA 95051 
+Tel: (408) 486-2000 
+Email: mloyola@nvidia.com 
+III. 
+COMMENTS 
+NVIDIA understands that the rapid growth of large computational loads presents new 
+planning and operational challenges for MISO and other grid operators. MISO explains that it 
+must assess the transmission facilities needed to serve new demand, understand load behavior 
+during normal operations and system disturbances, and coordinate resources. MISO also 
+recognizes that “certain Large Loads may be willing and able to limit their withdrawals from 
+the Transmission System” and that “[t]hat flexibility can support service before all facilities 
+needed for full firm service have been completed, or an ongoing arrangement under which only 
+a portion of the Load receives firm service.”3 NVIDIA appreciates MISO’s efforts to connect 
+ 
+3 Omnibus Filing at 6.
+--- PAGE 4 ---
+4 
+ 
+grid-level service options with demonstrated operating capabilities on the load side of the meter 
+and offers these comments to explain how important characteristics of its computing 
+technologies can help data centers manage energy use.  
+A. 
+How NVIDIA’s Technology Can Inform MISO’s Understanding of Large 
+Loads 
+MISO’s LLPR process requires the Large Load Application to include the modeling 
+information needed for power flow and stability studies, detailed dynamic models of the 
+facility’s electrical behavior, and detailed information on Large Load composition, operating 
+characteristics, and protection settings (the settings that determine when facility equipment 
+disconnects during grid disturbances).4 A useful assessment of a data center facility includes 
+its operating demand, ramping, disturbance response, and ability to reduce withdrawals, as 
+well as its size. Computing efficiency and coordinated power controls together can help 
+facilities convert technological advances into measurable operating flexibility.  
+NVIDIA’s advances improve computational output per unit of energy and provide tools 
+to control computing demand. The technologies described below illustrate how those advances 
+can support facility-level energy management. Their application depends on the portfolio of 
+equipment, software, and controls deployed at a particular site. NVIDIA expects continued 
+innovation and broader customer adoption to expand the opportunities for data centers to 
+optimize energy use.  
+At the rack level, GPU power limits and programmable ramp behavior can shape 
+computing demand. At a broader level, NVIDIA’s DSX MaxLPS framework incorporates 
+NVIDIA Dynamic Power Software (“DPS”) to reallocate available power among configured 
+ 
+4 Omnibus Filing, Tab C, Testimony of Jeanna Furnish at 8.
+--- PAGE 5 ---
+5 
+ 
+GPU and rack groups within a defined power budget. This allows unused headroom within a 
+managed group to support productive work elsewhere in that group. Translating that limit into 
+a facility’s grid-withdrawal commitment requires accounting for other demand, including 
+cooling, losses, and storage charging, as well as supporting supply. Coordinating computing 
+power limits with those facility-wide conditions can help the facility meet its electrical 
+obligations.5 
+NVIDIA’s DSX facilities reference design also separates Network Core and GPU 
+Compute power paths, which have different availability requirements. A facility using that 
+design can maintain essential networking and control functions while reducing power to 
+computing blocks able to tolerate an adjustment. These distinctions can help an operator 
+identify which functions require continuously available power and which computing demand 
+may be managed within the limits of staged or interim service. The appropriate response can 
+therefore be tailored to the functions and workloads served by each power path.6 
+NVIDIA’s digital twins, reference designs, and simulation assets can support 
+evaluation of facility configurations, demand, transitions, supporting-resource outages, 
+restoration, and correlated responses across similar equipment. While site-specific studies 
+remain necessary to evaluate the installed facility and its grid connection, these tools can help 
+developers prepare the modeling information MISO requires at the pre-application and 
+application stages, before equipment and service commitments are finalized. 
+ 
+5 NVIDIA Corp., NVIDIA DSX MaxLPS Overview, https://docs.nvidia.com/dsx/maxlps/overview 
+(last visited Nov. 30, 2026). 
+6 
+NVIDIA 
+Corp., 
+DSX 
+Facilities 
+Infrastructure 
+Reference 
+Design 
+Overview, 
+https://docs.nvidia.com/dsx/facilities-infra/reference-design-overview (last visited Nov. 30, 2026).
+--- PAGE 6 ---
+6 
+ 
+NVIDIA is optimistic that the information exchange will flow two ways. MISO and 
+Transmission Owners can identify the grid conditions, model requirements, and performance 
+assumptions that matter to a proposed connection. NVIDIA can help explain what its 
+technology controls, how those controls interact with facility systems, and what must be 
+validated. Early coordination, with appropriate protection of confidential information, can help 
+studies accurately reflect the flexibility that a facility can reliably deliver. 
+B. 
+NVIDIA’s Technology Can Help Make Data Center Flexibility a Grid 
+Asset 
+MISO explains that withdrawal limits must be “observable and enforceable in 
+operations.”7 A data center that can translate an operating instruction into a dependable, 
+observable change in grid withdrawals can provide value to all transmission customers by 
+supporting reliability and more efficient use of shared transmission infrastructure. These 
+benefits extend beyond Large Load Transmission Customers taking service on behalf of large 
+loads. NVIDIA’s technology and computing controls, coordinated with electrical equipment, 
+generation, and storage, can help provide that capability. Flexibility should be assessed through 
+demonstrated electrical performance at the facility’s Point of Withdrawal. 
+NVIDIA’s DSX Flex schema provides a common way to communicate a power target, 
+its timing and scope, and the facility’s reported operating state and exceptions. Facility-side 
+software and workload systems determine how to meet the target using the resources they 
+control. Local energy-management systems coordinate generation, batteries, and electrical 
+equipment, while autonomous protection remains separate from supervisory computing 
+communications. This architecture can help translate an operating instruction, communicated 
+ 
+7 Omnibus Filing at 39.
+--- PAGE 7 ---
+7 
+ 
+through the applicable service arrangements, into a data center facility response while leaving 
+workload management with the data center facility.8 
+For example, a suitably configured facility could respond to a curtailment directive or 
+operating restriction by reducing controllable computing demand and coordinating available 
+on-site generation or storage to sustain essential operations within its withdrawal limit. 
+Supporting supply can sustain computing while withdrawals fall; computing adjustments can 
+reduce the supporting supply needed. The response must reflect the facility’s design, 
+workloads, available resources, operating authority, and applicable operating restrictions. 
+The DSX Flex schema, carried through DSX Exchange, defines structured, signed 
+messages for power targets, reported operating states, and exceptions.9 Records of these 
+messages can support comparisons of expected and reported behavior and help refine future 
+models. These records would complement the metering, telemetry, communications, and 
+control technologies that MISO and the Transmission Owner specify to make withdrawal 
+limits observable and enforceable, and the reconciliation required under the applicable 
+operating arrangements. 
+FSSU would allow NITS to increase in increments as the required capability becomes 
+available, and Interim NITS would permit withdrawals within approved non-firm limits while 
+the remaining upgrades needed for full NITS are completed. Because Interim NITS is subject 
+to non-emergency operating restrictions and to curtailment during Transmission Emergencies, 
+NVIDIA’s tools can help facilities respect each stage’s limits. Validated flexibility can make 
+ 
+8 NVIDIA Corp., NVIDIA DSX Flex Overview, https://docs.nvidia.com/dsx/flex/overview (last visited 
+Nov. 30, 2026). 
+9 NVIDIA Corp., NVIDIA DSX Flex Architecture, https://docs.nvidia.com/dsx/flex/architecture (last 
+visited Nov. 30, 2026) (describing the event model and distinguishing reported target compliance from 
+grid-program compliance).
+--- PAGE 8 ---
+8 
+ 
+controllable withdrawals an operational asset by enabling reliable use of available grid 
+capability. Under MISO’s proposal, Interim NITS is a bridge to full firm service and remains 
+subject to applicable capacity requirements.10 
+Data center flexibility should be evaluated according to each facility’s demonstrated 
+capabilities and operating constraints. Training, batch inference, interactive inference, and 
+other applications have different scheduling and service constraints. Some training and batch-
+processing tasks may permit scheduling adjustments or reduced computing power within 
+completion deadlines. Interactive inference and customer-facing cloud applications may have 
+tighter latency or availability requirements, making their flexibility depend on workload mix, 
+redundancy, and service commitments. For this reason, NVIDIA recommends that service 
+elections and flexibility commitments reflect validated facility-specific performance rather 
+than a uniform performance assumption about data centers.  
+NVIDIA encourages MISO, Transmission Owners, and stakeholders to develop study 
+assumptions, service options, and operating arrangements that recognize validated computing 
+controls and supporting resources, including energy storage and co-located or electrically 
+proximate generation, as reflected in the applicable studies and service arrangements. Early 
+identification of withdrawal limits, response timing, event duration, and restoration conditions 
+will help NVIDIA and other suppliers support facility designs that meet grid operators’ needs.  
+MISO describes its filings as “an important milestone, not an endpoint,”11 and commits 
+to continue evaluating the potential impact and expected benefits of the new transmission 
+ 
+10 Omnibus Filing at 37–39. 
+11 Omnibus Filing at 4.
+--- PAGE 9 ---
+9 
+ 
+services on its planning processes as it gains implementation experience.12 NVIDIA welcomes 
+that approach and is prepared to help MISO, the Commission, and stakeholders understand 
+accelerated computing and its grid impacts. Continued refinement of studies and service 
+offerings can align demonstrated facility performance with reliable grid service while 
+protecting other customers.13 
+IV. 
+REQUESTED CLARIFICATIONS 
+NVIDIA recognizes that the Omnibus Filing represents an important step toward 
+facilitating the integration of Large Loads and making productive use of their flexibility. To 
+help customers translate Interim NITS into workable facility designs and operating 
+arrangements, NVIDIA respectfully requests clarification of the following matters: 
+A. 
+Supporting Resources 
+NVIDIA invites further discussion and clarification as to which combinations of 
+workload controls, on-site storage, and permitted generation may be used to comply with 
+Interim NITS withdrawal limits and interruption instructions, and how compliance will be 
+measured at the applicable point(s) of withdrawal. Data centers can better plan these 
+arrangements if they have a clear understanding of how compliance will be measured at the 
+applicable point(s) of withdrawal consistent with the proposed separate-metering and market-
+participation requirements. MISO could also help developers plan these arrangements by 
+explaining how electrically proximate generation or verified demand-side resources that 
+relieve the same transmission constraint may be reflected in the applicable studies and 
+ 
+12 Omnibus Filing, Tab F, Show Cause Order Briefing Questions and Answers at 2. 
+13 Omnibus Filing at 4.
+--- PAGE 10 ---
+10 
+ 
+operating arrangements. Clear treatment of supporting resources would help developers 
+coordinate facility designs around the electrical performance Interim NITS requires. 
+B. 
+Operating Requirements 
+For Interim NITS, NVIDIA would appreciate MISO’s clarification of the required 
+reduction in grid withdrawals, response time, duration of performance, and conditions for 
+restoring load or recharging storage following an interruption. Clear requirements established 
+before equipment commitments would allow developers to coordinate storage, generation, and 
+workload controls without unnecessarily oversizing supporting resources, while meeting the 
+limits applicable at each stage of service. 
+C. 
+Enforcement 
+NVIDIA would appreciate MISO’s clarification of whether it retains discretion in 
+applying the proposed two-failure termination rule for Interim NITS and how it would treat a 
+failure caused by circumstances outside the customer’s control, such as a failure in the 
+communications path used to transmit an interruption instruction. Greater clarity on these 
+matters would help customers design dependable communications and operating arrangements 
+and understand their continuing service obligations. 
+V. 
+CONCLUSION 
+NVIDIA respectfully requests that the Commission grant its motion to intervene and 
+accept these comments into the record. NVIDIA encourages the Commission and MISO to 
+recognize validated data center facility capabilities in implementing the proposed study and 
+staged-service framework, preserve facility-specific service elections and flexibility 
+commitments, and support continued technical coordination. This approach can help realize
+--- PAGE 11 ---
+11 
+ 
+the value of data center flexibility for all transmission customers while supporting timely, 
+reliable access to the grid. 
+Dated: December 16, 2026 
+ 
+ 
+Respectfully submitted, 
+ 
+/s/ Vladimir Troy 
+Vladimir Troy 
+Vice President of SI Infrastructure 
+/s/ Mario Loyola 
+Mario Loyola 
+Director, Government Affairs 
+/s/ Levi Patterson 
+Levi Patterson 
+Director, Energy, Science and Artificial 
+Intelligence Infrastructure Policy 
+NVIDIA Corporation 
+2788 San Tomas Expressway  
+Santa Clara, CA 95051 
+Tel: (408) 486-2000 
+vtroy@nvidia.com 
+mloyola@nvidia.com 
+lpatterson@nvidia.com
+--- PAGE 12 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this 16th day of December, 2026, served the foregoing 
+document upon each person designated on the official service list compiled by the Secretary 
+in this proceeding. 
+/s/ Mario Loyola 
+Mario Loyola 
+Director, Government Affairs  
+NVIDIA Corporation 
+2788 San Tomas Expressway  
+Santa Clara, CA 95051 
+Tel: (408) 486-2000 
+mloyola@nvidia.com

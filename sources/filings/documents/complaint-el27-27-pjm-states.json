@@ -1,0 +1,52 @@
+{
+ "slug": "complaint-el27-27-pjm-states",
+ "summary": "The governors or states of all 13 PJM states, the District of Columbia and the Organization of PJM States ask FERC to find PJM’s Operating Agreement unjust and unreasonable and to replace its governance rules, preferably by making the stakeholder process advisory.",
+ "ask": "Find the Operating Agreement unjust and unreasonable under section 206, set a replacement rate, and consolidate this case with the Members’ Proposal once PJM files it.",
+ "points": [
+  {
+   "point": "The states say PJM’s governance blocks the reforms its affordability and reliability problems need.",
+   "quote": "PJM’s governing structure prevents it from making the reforms necessary to resolve the region’s affordability and reliability challenges.",
+   "pg": 44
+  },
+  {
+   "point": "A small minority of members can block or delay PJM’s filings, the states say.",
+   "quote": "PJM’s decision-making is incapacitated by a pervasive degree of veto control by a small minority of business interests",
+   "pg": 6
+  },
+  {
+   "point": "Members can effectively remove Board members who act on their own judgment.",
+   "quote": "These market actors control whether Board members are reappointed or removed, and exercise that power to effectively fire Board members for displaying any willingness to act independently",
+   "pg": 7
+  },
+  {
+   "point": "The preferred remedy makes the stakeholder process advisory, with PJM alone filing under section 205.",
+   "quote": "The PJM States strongly recommend that the Commission make the PJM stakeholder process advisory",
+   "pg": 11
+  },
+  {
+   "point": "The states oppose the Members’ package, which they expect PJM to file soon.",
+   "quote": "Members’ Proposal that emerged from that proceeding, which we expect to be filed in the coming weeks, is no solution; in fact, it would worsen the problem.",
+   "pg": 9
+  },
+  {
+   "point": "The states cite BAAJA for FERC’s authority to order governance changes.",
+   "quote": "BAAJA’s enactment eliminates any shred of doubt that the Commission has the authority to require their implementation",
+   "pg": 11
+  },
+  {
+   "point": "If FERC has not acted first, the states ask it to merge the two cases.",
+   "quote": "consolidate this proceeding with the Members’ governance package, which is expected to be filed by PJM in the near future",
+   "pg": 113
+  }
+ ],
+ "throughLine": {
+  "relation": "context",
+  "anchors": [],
+  "text": "A section 206 complaint on who governs PJM, which writes PJM’s large-load filings. It follows the AD26-7 conference and answers no show cause directive."
+ },
+ "themes": [
+  "procedure",
+  "adequacy",
+  "retail"
+ ]
+}

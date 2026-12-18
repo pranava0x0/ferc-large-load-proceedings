@@ -1,0 +1,105 @@
+{
+  "accession": "20261214-5436",
+  "filer": "Multiple Intervenors",
+  "org_type": "industrial",
+  "target": "NYISO's large load filing",
+  "overall_summary": "Multiple Intervenors generally supports NYISO's filing and asks FERC to accept it with targeted changes. It wants more flexibility on ramp-rate rules for non-computational industrial loads, a clearer path to exemptions, and better protection in the transition rules for projects that relied on existing rules.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "As such, MI generally supports the Filing.",
+      "concern": "Generally supports NYISO's filing.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "The Filing does not adequately explain why such facilities should be subject to the same ramp-rate limitation as highly flexible Computational Large Loads.",
+      "concern": "Ramp-rate limits should not treat industrial loads like data centers.",
+      "bins": [
+        "topic:non-computational-load-requirements"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "Accordingly, MI respectfully requests that the Commission direct the NYISO to establish clearer standards for evaluating exemption requests and provide a predictable pathway for Non- Computational Large Loads to demonstrate compliance through alternative approaches that preserve reliability.",
+      "concern": "Clear exemption standards for non-computational loads.",
+      "bins": [
+        "topic:non-computational-load-requirements"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "the proposed transition framework does not provide adequate protection for projects that have made substantial investments in reliance on the NYISO’s existing rules",
+      "concern": "Transition rules fail projects that relied on existing rules.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "Accordingly, MI respectfully requests that the Commission accept the Filing subject to targeted modifications addressing the concerns identified herein.",
+      "concern": "Accept with targeted modifications.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Accept with targeted changes",
+      "stance": "mixed",
+      "description": "Generally supports the filing and asks FERC to accept it subject to targeted modifications.",
+      "quote_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "key": "topic:non-computational-load-requirements",
+      "name": "Tailor rules to industrial loads",
+      "stance": "oppose",
+      "description": "Says uniform ramp-rate limits do not fit manufacturing and process loads and asks for clearer exemption standards and an alternative compliance path.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Protect projects that relied on current rules",
+      "stance": "oppose",
+      "description": "Says the transition framework does not protect projects that invested in reliance on NYISO's existing rules.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5436",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5436_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

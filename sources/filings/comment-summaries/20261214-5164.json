@@ -1,0 +1,115 @@
+{
+  "accession": "20261214-5164",
+  "filer": "AI Infrastructure Association",
+  "org_type": "trade_assoc",
+  "target": "NERC's computational load reliability standards",
+  "overall_summary": "AIIA supports timely approval of NERC's three computational load standards and asks FERC not to delay them. It asks FERC to have NERC use its follow-on work to build one national framework, keep the standards technology neutral and recognize each site's on-site resources.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Operators need certainty to build, and NERC explains that expedited action will help increase regulatory certainty for stakeholders",
+      "concern": "Supports quick approval to give operators certainty.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "None of these comments asks the Commission to delay approval or return the standards to NERC.",
+      "concern": "Refinements should not delay approval.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "AIIA asks the Commission to approve NERC’s standards as one consistent national framework for computational load reliability across the regions under the Commission’s jurisdiction.",
+      "concern": "Approve the standards as one national framework.",
+      "bins": [
+        "topic:consistent-national-framework"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Regional reliability rules, including PJM’s, should align with NERC’s standards rather than add different or conflicting requirements on top of them.",
+      "concern": "Regional rules should align with NERC's standards.",
+      "bins": [
+        "topic:consistent-national-framework",
+        "rg:pjm"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "AIIA asks the Commission to approve the standards now and to have NERC address in that follow-on work how the standards will remain technology neutral, setting the performance the grid needs rather than prescribing particular equipment or designs.",
+      "concern": "Keep the standards technology neutral in follow-on work.",
+      "bins": [
+        "topic:technology-neutral-standards"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Approve now, refine later",
+      "stance": "support",
+      "description": "Supports timely approval of the standards and says its refinements should not delay approval or send the standards back to NERC.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:consistent-national-framework",
+      "name": "One national framework",
+      "stance": "support",
+      "description": "Asks FERC to approve the standards as one national framework and to keep regional reliability rules, including PJM's, aligned with them.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "Regional rules should align",
+      "stance": "oppose",
+      "description": "Says PJM's reliability rules should align with NERC's standards instead of adding different or conflicting requirements.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:technology-neutral-standards",
+      "name": "Standards should stay technology neutral",
+      "stance": "mixed",
+      "description": "Asks NERC to set the performance the grid needs in follow-on work without prescribing particular equipment or designs.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5164",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5164_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

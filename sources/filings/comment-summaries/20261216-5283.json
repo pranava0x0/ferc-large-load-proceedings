@@ -1,0 +1,79 @@
+{
+  "accession": "20261216-5283",
+  "filer": "Electric Power Supply Association",
+  "org_type": "generator_ipp",
+  "target": "MISO's large load filing",
+  "overall_summary": "EPSA asks FERC to reject MISO's filing and lift the abeyance of the show cause proceeding. It says the large load review sets deadlines for applicants but none for transmission owners' pre-application work, leaving room for discrimination, and asks for enforceable timelines, metrics and a dispute process.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Accordingly, EPSA respectfully requests that the Commission reject the instant filing, lift the abeyance in the MISO Show Cause proceeding, and, ultimately, direct the implementation of clear enforceable timelines and metrics for the MISO TOs to ensure that the LLPR process achieves its goals and does not create significant opportunities for undue discrimination against LLPR applicants.",
+      "concern": "Reject the filing and require enforceable timelines.",
+      "bins": [
+        "rg:miso",
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The Commission should further direct MISO to create a dispute resolution process to remedy issues if there are missed TO deadlines.",
+      "concern": "Create a dispute process for missed deadlines.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Open access does not depend, and cannot rely, on good intentions; it rests on clear rules that remove opportunities for discrimination and make performance measurable.",
+      "concern": "Open access needs measurable rules.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Reject and lift the abeyance",
+      "stance": "oppose",
+      "description": "Asks FERC to reject the filing, lift the abeyance and direct enforceable timelines.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Enforceable transmission owner deadlines",
+      "stance": "oppose",
+      "description": "Says the review binds applicants but not transmission owners, affiliated with load or competing generation, so it invites discrimination.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5283",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5283_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

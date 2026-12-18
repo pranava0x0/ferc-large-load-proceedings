@@ -1,0 +1,75 @@
+{
+  "accession": "20261216-5360",
+  "filer": "Xcel Energy Services Inc.",
+  "org_type": "transmission_owner",
+  "target": "MISO's large load filing",
+  "overall_summary": "Xcel protests MISO's filing and asks FERC not to accept it as proposed. It says the filing's pricing for computational load is inconsistent with the new federal statute, and questions whether MISO's 50 MW reliability threshold should carry into transmission pricing and cost allocation.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Commission should find that the Nov. 16 Filing results in unjust and unreasonable rates because its approach to pricing for computational load is inconsistent with BAAJA, and it should not accept the Nov. 16 Filing as proposed.",
+      "concern": "Pricing is inconsistent with the new statute.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 8
+    },
+    {
+      "id": 2,
+      "text": "OMS proposed assigning identifiable incremental transmission upgrade costs in addition to charging the embedded rate to transmission customers connecting large loads.",
+      "concern": "OMS proposed assigning incremental costs plus the embedded rate.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "While a 50 MW threshold may be appropriate for applying reliability criteria, XES questions whether it is appropriate to simply carry that threshold over into transmission service pricing",
+      "concern": "Do not carry the 50 MW threshold into pricing.",
+      "bins": [
+        "topic:non-computational-load-requirements"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Pricing must match the new statute",
+      "stance": "oppose",
+      "description": "Says the filing's pricing for computational load is inconsistent with the new federal statute and should not be accepted as proposed.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:non-computational-load-requirements",
+      "name": "Threshold for pricing",
+      "stance": "mixed",
+      "description": "Questions carrying the 50 MW reliability threshold into pricing and asks MISO to consider the treatment of non-computational large loads.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5360",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5360_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

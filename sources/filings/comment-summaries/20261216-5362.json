@@ -1,0 +1,98 @@
+{
+  "accession": "20261216-5362",
+  "filer": "Constellation Energy Generation, LLC",
+  "org_type": "generator_ipp",
+  "target": "Pacific Gas and Electric's large load tariff filing",
+  "overall_summary": "Constellation generally supports clear and timely large load procedures but protests PG&E's tariff on three points. It says requiring all co-located large loads into cluster studies is unjust, limiting who may perform transmission customer functions is too narrow, and curtailment of interim service lacks standards. It otherwise supports PG&E's framework.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Constellation generally supports the establishment of clear and timely procedures for large- load interconnection.",
+      "concern": "Supports clear and timely procedures.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "PG&E’s proposed TO Tariff requires all Co-Located Large Loads to undergo a lengthy Cluster Study process before receiving interconnection and transmission service.",
+      "concern": "All co-located loads go through cluster study.",
+      "bins": [
+        "pr:colo",
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Constellation otherwise supports PG&E’s proposed framework, subject to these limited modifications.",
+      "concern": "Otherwise supports PG&E's framework.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 24
+    },
+    {
+      "id": 4,
+      "text": "Constellation respectfully requests that the Commission find the identified provisions of PG&E’s proposed TO Tariff unjust and unreasonable and direct PG&E to revise its proposed TO Tariff to",
+      "concern": "Find identified provisions unjust and direct revisions.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 24
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Support with limited modifications",
+      "stance": "mixed",
+      "description": "Generally supports PG&E's framework and asks FERC to direct three revisions.",
+      "quote_ids": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Serial study for co-located loads",
+      "stance": "oppose",
+      "description": "Says categorical cluster study treatment of co-located loads is unjust and asks that loads meeting the electrical independence test qualify for serial study.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study timing",
+      "stance": "oppose",
+      "description": "Says requiring co-located loads to wait for the annual cluster window delays service.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5362",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-513-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5362_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

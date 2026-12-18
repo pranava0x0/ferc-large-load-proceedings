@@ -1,0 +1,160 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA
+BEFORE THE
+FEDERAL ENERGY REGULATORY COMMISSION
+)
+Pacific Gas and Electric Company
+)
+Docket No. ER27-513-000
+)
+COMMENTS OF VERRUS LLC
+Pursuant to Rule 211 of the Federal Energy Regulatory Commission’s (Commission)
+Rules of Practice and Procedure,1 Verrus LLC (Verrus) respectfully submits these comments on
+Pacific Gas and Electric Company’s (PG&E) proposed Transmission Owner Tariff, FERC
+Electric Tariff Volume No. 5 (TO Tariff) revisions in response to the Commission’s Order to
+Show Cause in Docket No. EL26-71-000.2
+PG&E’s proposed Flexible Interim Large Load Interconnection (FILLI) Interconnection
+Service, like the companion Flexible Interim Load Interconnection (FILI) service that the
+California Independent System Operator Corporation (CAISO) has proposed in Docket No.
+ER27-532-000,3 is a constructive near-term step that would allow a large load to begin
+withdrawing energy before the facilities needed for firm service are complete, subject to
+curtailment under conditions specified in a project-specific agreement.4 Verrus supports that
+agreement-based approach.
+PG&E’s proposed tariff language, however, would also allow PG&E to curtail FILLI
+Interconnection Service “as necessary to maintain the reliable operation of the ISO Controlled
+Grid, including during normal operating conditions,”5 without tying that discretion to the
+conditions specified in the customer’s agreement. The Commission should require PG&E to
+5 Id. § 10A.7.3.2.
+4 Proposed TO Tariff §§ 10A.7.1, 10A.7.3.2; id., App. XI, Att. C (pro forma Interim Service Agreement), § 3.
+3 See CAISO, Filing, Docket No. ER27-532-000, Proposed Tariff § 25.7.2 (filed Nov. 16, 2026) (CAISO Proposed
+Tariff).
+2 Cal. Indep. Sys. Operator Corp., 195 FERC ¶ 61,214 (2026) (Show Cause Order).
+1 18 C.F.R. § 385.211.
+1
+--- PAGE 2 ---
+clarify that such curtailment is limited to the circumstances, contingencies, and operating
+conditions specified in Exhibit 1 to the customer’s Interim Service Agreement.
+I.
+VERRUS’S INTEREST IN THE PROCEEDING
+Verrus is a developer, owner, and operator of a first-of-its-kind fleet of purpose-built,
+load-flexible hyperscale data centers. Verrus designs facilities from the ground up to function not
+only as digital infrastructure but also as grid assets—a new class of large customer capable of
+dynamically adjusting electricity consumption to support reliability, efficiency, and affordability.
+Verrus’s facilities can provide these system benefits without disrupting the critical computing
+workloads that increasingly underpin the modern economy. Each Verrus campus integrates on-
+site utility-scale battery energy storage, advanced load-management controls, and grid-aware
+automation that collectively enable real-time coordination with utilities and regional
+transmission operators. Verrus filed a motion to intervene in Docket No. ER27-513-000 on
+December 15, 2026.
+II.
+COMMENTS
+A.
+PG&E Cannot Retain Unfettered Discretion to Curtail FILLI Loads.
+PG&E’s proposed section 10A.7.3.2 provides:
+Exhibit 1 to the Interim Service Agreement shall set forth the
+circumstances, contingencies, and operating conditions under which
+FILLI Interconnection Service will be curtailed. A TCLL receiving
+FILLI Interconnection Service shall be subject to curtailment prior
+to any curtailment of a TCLL receiving Standard Interconnection
+Service. The Participating TO may curtail FILLI Interconnection
+Service as necessary to maintain the reliable operation of the ISO
+Controlled Grid, including during normal operating conditions.6
+The first sentence of section 10A.7.3.2 tracks CAISO’s agreement-based approach, under which
+CAISO, the Participating Transmission Owner, and the large load execute an agreement
+6 Id. (emphasis added).
+2
+--- PAGE 3 ---
+specifying the circumstances in which the large load may be curtailed. 7 The final sentence,
+however, appears to depart from the curtailment conditions specified in the service agreement.
+On its face, it would appear to permit PG&E to curtail FILLI Interconnection Service during
+normal operating conditions whenever PG&E deems curtailment necessary, whether or not the
+circumstances are among those specified in the customer’s agreement. 8
+PG&E should clarify that, consistent with CAISO’s description of its proposed approach,
+the reference in proposed section 10A.7.3.2 to curtailment “including during normal operating
+conditions” refers only to curtailment under the same “circumstances, contingencies, and
+operating conditions” specified in Exhibit 1 to the applicable large load’s Interim Service
+Agreement.9 That is, the final sentence of the provision describes the curtailment circumstances
+contemplated in the service agreement rather than expanding those circumstances. This
+clarification would not affect the curtailment priority established in the second sentence of
+section 10A.7.3.2 or PG&E’s ability to respond to emergencies.
+Absent this clarification, proposed section 10A.7.3.2 would give PG&E entirely
+undefined and unlimited discretion to curtail FILLI customers during normal operating
+conditions, which would substantially undermine the agreement-based approach that underlies
+the CAISO framework. The conditions specified in service agreement Exhibit 1 would impose
+no meaningful limit if PG&E could curtail FILLI customers outside them.
+Such unfettered discretion would also be inconsistent with the Commission’s directives in
+the Show Cause Order. There, the Commission directed CAISO to explain whether its Tariff
+remains just and reasonable without the services described in the PJM December 2025 Co-
+9 That reading is consistent with PG&E’s own definition of FILLI Interconnection Service as “relying on the
+flexibility of the Large Load in the interim to address contingencies on the bulk electric system that otherwise
+present a risk of emergencies under the applicable tariffs and standards.” Proposed TO Tariff § 3.41.
+8 See also Transmittal at 39 (stating that FILLI Interconnection Service “is subject to curtailment at all times”).
+7 CAISO Proposed Tariff § 25.7.2; Proposed TO Tariff § 10A.7.3.2; see also CAISO, Filing, Docket No.
+ER27-532-000, Transmittal Letter at 37 (filed Nov. 16, 2026).
+3
+--- PAGE 4 ---
+Location Order.10 In that order, the Commission directed PJM to establish a non-firm contract
+demand service “available during normal operations and curtailed during emergency
+operations.”11 PG&E’s proposal appears to facially conflict with this requirement.
+PG&E’s proposal appears inconsistent with other well-established Commission non-firm
+transmission service precedent, as well. In Order No. 890, for example, the Commission required
+transmission providers offering conditional firm service to identify the specific system
+conditions under which conditional curtailment may apply, explaining that “[s]pecified system
+conditions give certainty to the customer that it will only be conditionally curtailed when
+forecasted reliability problems actually occur.”12 The Commission also found that conditional
+firm service should be “curtailable only to maintain reliable operation of the transmission
+system,” and that secondary service “cannot be interrupted for economic reasons.” 13 The
+parallels to the non-firm services that the Commission has required in the show cause orders are
+clear. Curtailment must therefore be limited to specified system conditions tied to reliability
+constraints—not to whenever the transmission provider finds it “necessary . . . including during
+normal operating conditions.”14
+Clarification is therefore necessary to ensure that flexible large loads can plan and
+finance their projects without an open-ended and undefined curtailment risk. As Verrus explains
+in its comments on CAISO’s filing in Docket No. ER27-532-000, developers must be able to
+14 Proposed TO Tariff § 10A.7.3.2.
+13 Id. P 1075.
+12 Preventing Undue Discrimination & Preference in Transmission Serv., Order No. 890, 118 FERC ¶ 61,119, at P
+1065, order on reh’g, Order No. 890-A, 121 FERC ¶ 61,297 (2007), order on reh’g, Order No. 890-B, 123 FERC ¶
+61,299 (2008), order on reh’g, Order No. 890-C, 126 FERC ¶ 61,228, order on clarification, Order No. 890-D, 129
+FERC ¶ 61,126 (2009).
+11 PJM Interconnection, L.L.C., 193 FERC ¶ 61,217 at P 215; see also PJM Interconnection, L.L.C., 195 FERC ¶
+61,209, at PP 99, 322 (2026) (PJM June 2026 Co-Location Order) (non-firm contract demand service “will be
+provided during normal operations, on an as-available basis, and curtailed during emergency operations,” and
+“should be available during normal operations and curtailed during emergency operations, similar to existing non-
+firm transmission service options”).
+10 Show Cause Order, 195 FERC ¶ 61,214 at P 105 (referencing PJM Interconnection, L.L.C., 193 FERC ¶ 61,217
+(2025)).
+4
+--- PAGE 5 ---
+evaluate when their facilities may be curtailed to design and finance them. That evaluation is
+possible if curtailment is governed by the conditions specified in Exhibit 1, but not if PG&E
+retains discretion to curtail outside them.
+III.
+CONCLUSION
+For the foregoing reasons, Verrus respectfully requests that the Commission require
+PG&E to clarify that curtailment under the final sentence of proposed section 10A.7.3.2, and
+under the corresponding sentence of section 3 of the pro forma Interim Service Agreement, is
+limited to the circumstances, contingencies, and operating conditions specified in Exhibit 1 to the
+applicable Interim Service Agreement.
+Respectfully submitted,
+/s/ Gabe Tabak
+Gabe Tabak
+Head of Energy Policy
+Jeff Bladen
+Head of Energy and Policy
+Verrus LLC
+gabe@verrusdata.com
+bladen@verrusdata.com
+5
+--- PAGE 6 ---
+CERTIFICATE OF SERVICE
+I hereby certify that I have this day served the foregoing document upon each person
+designated on the official service list compiled by the Secretary of the Commission in this
+proceeding.
+Dated: December 16, 2026
+/s/ Gabe Tabak
+Gabe Tabak
+Head of Energy Policy
+Verrus LLC
+gabe@verrusdata.com
+6

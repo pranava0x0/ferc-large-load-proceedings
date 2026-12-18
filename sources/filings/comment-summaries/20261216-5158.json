@@ -1,0 +1,69 @@
+{
+  "accession": "20261216-5158",
+  "filer": "Northern California Power Agency",
+  "org_type": "other",
+  "target": "the San Diego Gas & Electric large load tariff filing",
+  "overall_summary": "NCPA protests DCR Transmission's tariff revisions and asks FERC to find the tariff still unjust and unreasonable. It says the revisions omit a cost recovery agreement, a minimum revenue contribution, MW thresholds, exit fees and clear accounting to prevent double recovery.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "In fact, DCRT’s tariff revisions are nonresponsive because they omit the fundamental protections against cost shifting concerns that the Commission identified in the Order to Show Cause.",
+      "concern": "Revisions omit the cost shifting protections FERC identified.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "NCPA respectfully requests the Commission find that DCRT’s tariff remains unjust and unreasonable and direct DCRT to revise its tariff to resolve the issues identified below.",
+      "concern": "Find the tariff unjust and direct revisions.",
+      "bins": [
+        "rg:caiso",
+        "pr:cost"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Tariff remains unjust and unreasonable",
+      "stance": "oppose",
+      "description": "Asks FERC to find DCRT's tariff unjust and unreasonable and direct revisions.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Add cost shifting protections",
+      "stance": "oppose",
+      "description": "Says the revisions lack a cost recovery agreement, minimum revenue contribution, MW thresholds, exit fees and a clear accounting mechanism to prevent double recovery.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5158",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-512-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5158_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

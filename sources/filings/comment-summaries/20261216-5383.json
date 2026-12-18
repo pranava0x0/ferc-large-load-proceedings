@@ -1,0 +1,59 @@
+{
+  "accession": "20261216-5383",
+  "filer": "Antora Energy, Inc.",
+  "org_type": "clean_energy",
+  "target": "CAISO and the Participating Transmission Owners' large load filings",
+  "overall_summary": "Antora protests CAISO's filing and asks FERC to reopen the show cause order and find CAISO's tariff not just and reasonable because it lacks a permanent service for loads willing to limit their use of the grid. It asks FERC to order CAISO to file a remedy within 90 days.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "respectfully requests the Commission re-open the Order to Show Cause, issue a final determination that CAISO’s tariff is not just and reasonable because it lacks provisions that recognize on a permanent basis large loads’ ability and willingness to limit their use of the transmission system under certain conditions, and order CAISO to remedy that deficiency with a further filing within 90 days.",
+      "concern": "Reopen the show cause order and require a permanent flexible service.",
+      "bins": [
+        "pr:flex",
+        "rg:caiso"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Permanent non-firm service required",
+      "stance": "oppose",
+      "description": "Asks FERC to reopen the show cause order, find CAISO's tariff not just and reasonable without a permanent service for flexible loads and order a filing within 90 days.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "Reopen the show cause order",
+      "stance": "oppose",
+      "description": "Asks FERC to reopen the order to show cause and order CAISO to file a remedy within 90 days.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5383",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-508-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5383_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

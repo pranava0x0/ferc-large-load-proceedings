@@ -1,0 +1,86 @@
+{
+  "accession": "20261216-5188",
+  "filer": "Constellation Energy Generation, LLC",
+  "org_type": "generator_ipp",
+  "target": "Southern California Edison's large load tariff filing",
+  "overall_summary": "Constellation files a limited protest of Southern California Edison's tariff revisions. It says SCE may defer starting interconnection studies indefinitely and has largely unconstrained discretion to curtail service, and asks FERC to direct SCE to limit pre-study deferrals and set standards for curtailment.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Commission should direct SCE to revise its Tariff to establish a reasonable, enforceable limit on pre-study deferrals to address instances where higher queued study results are necessary to perform the study.",
+      "concern": "Limit pre-study deferrals.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "the proposed TO Tariff affords SCE largely unconstrained discretion to curtail FILI service, undermining the viability of the FILI service and project-specific operating arrangements",
+      "concern": "SCE has unconstrained discretion to curtail service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Constellation respectfully requests that the Commission find the identified provisions of SCE’s proposed TO Tariff unjust and unreasonable as filed and direct SCE to revise",
+      "concern": "Find identified provisions unjust and direct revisions.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Revise the identified provisions",
+      "stance": "oppose",
+      "description": "Asks FERC to find specific provisions of SCE's tariff unjust and unreasonable and direct revisions.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Enforceable study timing",
+      "stance": "oppose",
+      "description": "Says SCE can defer starting studies indefinitely and asks for an enforceable limit with detailed justification for extensions.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Limit discretion to curtail",
+      "stance": "oppose",
+      "description": "Says unconstrained curtailment discretion undermines the viability of flexible interconnection service.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5188",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-508-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5188_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

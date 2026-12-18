@@ -1,0 +1,45 @@
+{
+  "accession": "20261216-5080",
+  "filer": "MCT Global Enterprises LLC d/b/a LIS Analytics",
+  "org_type": "other",
+  "target": "NERC's computational load reliability standards",
+  "overall_summary": "LIS Analytics supports approval of NERC's proposed computational load standards and revised facility standards and asks NERC to address four recording and records questions in its Phase II work. Only the cover letter was available; the enclosed comments were not in the filing text.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The comments support approval and ask that NERC address four recording and records questions in its Phase II work.",
+      "concern": "Supports approval and asks for Phase II records work.",
+      "bins": [
+        "topic:records-and-recording"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:records-and-recording",
+      "name": "Address records questions in Phase II",
+      "stance": "support",
+      "description": "Supports approval of the standards and asks NERC to address four recording and records questions in its Phase II work.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5080",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5080_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

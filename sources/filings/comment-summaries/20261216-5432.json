@@ -1,0 +1,67 @@
+{
+  "accession": "20261216-5432",
+  "filer": "Verrus LLC",
+  "org_type": "demand_flex",
+  "target": "San Diego Gas & Electric's large load tariff filing",
+  "overall_summary": "Verrus supports SDG&E's flexible interim load interconnection but says two aspects expose customers to open-ended risk. It asks FERC to condition acceptance on SDG&E clarifying that curtailment follows the project agreement and that withdrawal limits cannot be revised after commercial operation except by amendment.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Verrus supports that approach.",
+      "concern": "Supports the interim service approach.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Accordingly, Verrus respectfully requests that the Commission condition acceptance on SDG&E’s clarification that:",
+      "concern": "Condition acceptance on clarifications.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The Commission should direct SDG&E to clarify that the withdrawal limits documented in Appendix I may not be revised after COD except by amendment of the IA.",
+      "concern": "Withdrawal limits change only by amendment.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Limit curtailment discretion",
+      "stance": "mixed",
+      "description": "Supports interim service and asks that curtailment follow the project agreement and withdrawal limits change only by amendment.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5432",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-521-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5432_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

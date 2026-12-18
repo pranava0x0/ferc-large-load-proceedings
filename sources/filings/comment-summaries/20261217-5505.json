@@ -1,0 +1,131 @@
+{
+  "accession": "20261217-5505",
+  "filer": "Oracle America, Inc.",
+  "org_type": "data_center",
+  "target": "MISO's large load filing (ER27-526), on creditworthiness, credit support and cost allocation",
+  "overall_summary": "Oracle supports the structure of MISO's cost recovery agreements and credit support as sound in principle. It asks FERC to direct MISO to set common creditworthiness standards, including credit for investment grade guaranties, to review and release collateral as obligations decline, to avoid duplicate security for the same upgrades, and to adjust cost shares when later large loads benefit from upgrades a first mover funded.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Oracle requests that the Commission direct MISO to further revise the Large Load Tariff with respect to creditworthiness, credit support, and cost allocation for transmission upgrades associated with new large loads.",
+      "concern": "Asks FERC to direct further revisions on credit and cost allocation.",
+      "bins": [
+        "rg:miso",
+        "th:credit"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Oracle believes the structure on cost recovery agreements and associated credit support that MISO seeks to put in place is in principle sound, and it supports it.",
+      "concern": "Supports MISO's cost recovery agreement structure in principle.",
+      "bins": [
+        "pr:cost",
+        "rg:miso"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "The “reasonably acceptable to each Transmission Owner” standard is too open-ended.",
+      "concern": "Transmission owner discretion over credit standards is too open-ended.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "Thus, when a Large Load Transmission Customer offers a guaranty from an entity that is rated at least Investment Grade, that rating should be accorded substantial weight",
+      "concern": "An investment grade guaranty should carry substantial weight.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "the Commission should require MISO’s proposed cost recovery agreements to establish a set schedule for Transmission Owners to adjust and release security in excess of the outstanding obligation annually or at another similarly fixed interval set by the Commission.",
+      "concern": "Asks for scheduled release of excess collateral.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 9
+    },
+    {
+      "id": 6,
+      "text": "Oracle does not suggest that no collateral is needed in this circumstance, merely that demonstrably duplicative collateral hinders investment without any genuine corresponding benefit to residential ratepayers.",
+      "concern": "Duplicate security for the same upgrades should be avoided.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 10
+    },
+    {
+      "id": 7,
+      "text": "Later large load customers who benefit from earlier first mover large load investment in transmission upgrades should bear a proportionate share of the costs of such upgrades.",
+      "concern": "Later beneficiaries should bear a proportionate share of first mover upgrades.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Further revisions to MISO's large load tariff",
+      "stance": "mixed",
+      "description": "The filer asks FERC to direct MISO to revise the tariff on creditworthiness, credit support and cost allocation.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Cost recovery agreements and later beneficiaries",
+      "stance": "mixed",
+      "description": "The filer supports the cost recovery agreement structure and asks that later large loads that benefit from first mover upgrades bear a proportionate share, with the first mover's share reduced.",
+      "quote_ids": [
+        2,
+        7
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Standardized, flexible credit support",
+      "stance": "mixed",
+      "description": "The filer asks for common creditworthiness benchmarks including investment grade guaranties, scheduled release of excess collateral, and no duplicate security for the same upgrades.",
+      "quote_ids": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5505",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5505_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

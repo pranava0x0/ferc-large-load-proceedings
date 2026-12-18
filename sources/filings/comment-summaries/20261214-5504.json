@@ -1,0 +1,86 @@
+{
+  "accession": "20261214-5504",
+  "filer": "NVIDIA Corporation",
+  "org_type": "data_center",
+  "target": "NYISO's large load filing",
+  "overall_summary": "NVIDIA welcomes NYISO's new service options for computational large loads and its use of market scheduling for non-firm service. It says the proposal should not be the end state and asks for clarification of which controls, storage and on-site generation can be used to meet curtailment instructions.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NVIDIA appreciates the availability of additional transmission service options for a Transmission Customer serving a Large Load (including Computational Large Load), or a portion of such a load.",
+      "concern": "Welcomes additional service options.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "Equally notable is NYISO’s proposal to integrate non-firm withdrawals into its Day-Ahead and Real-Time market scheduling and dispatch processes, rather than directing curtailment by relying solely on administrative emergency procedures.",
+      "concern": "Welcomes market-based scheduling of non-firm service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "NYISO’s proposal is an important example of that innovation, but should not be viewed as the end state.",
+      "concern": "Service options should keep evolving.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "NVIDIA invites further discussion and clarification as to which combinations of workload controls, on-site storage, and permitted generation may be used to comply with NYISO’s authorized net schedule and curtailment instructions",
+      "concern": "Clarify which on-site tools can meet curtailment instructions.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 14
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Support flexible service options",
+      "stance": "support",
+      "description": "Welcomes firm, non-firm and combined service and market-based scheduling of non-firm withdrawals, and asks that options keep evolving.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Clarify on-site resource use",
+      "stance": "mixed",
+      "description": "Asks NYISO to clarify which workload controls, storage and generation may be used to comply with its schedules and curtailment instructions.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5504",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5504_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "flex"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

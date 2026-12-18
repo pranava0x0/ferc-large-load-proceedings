@@ -1,0 +1,65 @@
+{
+  "accession": "20261216-5301",
+  "filer": "Coalition of MISO Transmission Customers, Industrial Energy Consumers of America, Louisiana Energy Users Group, Illinois Industrial Energy Consumers, Texas Industrial Energy Consumers, Association of Businesses Advocating Tariff Equity and NIPSCO Large Customer Group",
+  "org_type": "industrial",
+  "target": "MISO's large load filing",
+  "overall_summary": "The industrial customer groups protest MISO's filing and ask FERC to reject it. They say it applies new transmission pricing to all large loads although the new federal statute directs pricing changes only for computational loads, and that MISO has not shown the changes are justified for traditional industrial loads.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Consistent with BAAJA, the Commission must not impose unnecessary regulatory requirements and new transmission pricing schemes that effectuate excessive costs on and deter investment in America’s manufacturing and industrial sectors.",
+      "concern": "Do not burden manufacturing and industrial loads.",
+      "bins": [
+        "topic:non-computational-load-requirements"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "the Industrial Customers respectfully request that the Commission reject MISO’s application, consistent with this Protest.",
+      "concern": "Reject MISO's application.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 11
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Reject the application",
+      "stance": "oppose",
+      "description": "Asks FERC to reject MISO's filing.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:non-computational-load-requirements",
+      "name": "Pricing reform limited to computational loads",
+      "stance": "oppose",
+      "description": "Says the new statute directs pricing changes only for computational loads, so MISO should not subject traditional large loads to them.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5301",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5301_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

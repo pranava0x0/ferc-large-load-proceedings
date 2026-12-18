@@ -1,0 +1,97 @@
+{
+  "accession": "20261215-5365",
+  "filer": "Consumers Energy Company and Alliant Energy Corporate Services, Inc.",
+  "org_type": "transmission_owner",
+  "target": "MISO's large load filing",
+  "overall_summary": "Consumers Energy and Alliant support MISO's framework and ask FERC to accept it subject to a compliance filing. They want the cost recovery agreements to state how payment and security are calculated, a defined 20-year period for each upgrade, a termination payment formula in the tariff, and public posting of acceptable security forms.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Consumers Energy and Alliant Energy support a durable framework that requires Large Load projects to demonstrate sufficient readiness and to bear responsibility for the costs their projects cause, rather than shifting those costs to other customers.",
+      "concern": "Supports a framework that makes large loads bear their costs.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Consumers Energy and Alliant Energy therefore ask the Commission to accept the proposed framework under section 205 of the Federal Power Act, subject to the condition that MISO and the Transmission Owners, as applicable, submit a compliance filing making the targeted modifications and clarifications described below.",
+      "concern": "Accept subject to a compliance filing.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "The Commission should direct MISO, in a compliance filing, to revise the Tariff and LL- CRA to clarify that each Large Load Network Upgrade has its own 20-year contribution period, and that the Yearly Required Revenue Commitment declines once the Minimum Contribution for an individual upgrade has been satisfied.",
+      "concern": "Give each upgrade its own 20-year contribution period.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "The Commission should direct MISO and the Transmission Owners, in a compliance filing, to revise the Tariff to require each Transmission Owner to publicly post the forms of security it will accept",
+      "concern": "Post acceptable forms of security publicly.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Accept with a compliance filing",
+      "stance": "mixed",
+      "description": "Supports the framework and asks FERC to accept it subject to targeted modifications in a compliance filing.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Clarify payment and contribution terms",
+      "stance": "mixed",
+      "description": "Asks that the tariff state how minimum contributions are calculated and give each upgrade its own 20-year contribution period.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Transparent security terms",
+      "stance": "mixed",
+      "description": "Asks that the termination payment formula be in the tariff and that transmission owners publicly post the forms of security they accept.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261215-5365",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-15",
+  "source_text": "sources/filings/text/20261215-5365_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

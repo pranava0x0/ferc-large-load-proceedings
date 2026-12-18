@@ -1,0 +1,75 @@
+{
+  "accession": "20261216-5389",
+  "filer": "California Department of Water Resources State Water Project",
+  "org_type": "other",
+  "target": "PG&E's and SCE's large load tariff filings",
+  "overall_summary": "DWR comments on PG&E's and SCE's large load tariffs and says it does not oppose reliability requirements. It asks that the new rules apply to computational load through an adopted definition so its non-computational pumping loads are not swept in.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "To be clear, DWR does not oppose complying with requirements that are necessary to ensure the reliability of California’s grid.",
+      "concern": "Does not oppose needed reliability requirements.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 8
+    },
+    {
+      "id": 2,
+      "text": "DWR thus supports the consideration of additional rules and compliance obligations specific to computational load, which will require adopting a definition of computational load.",
+      "concern": "Apply special rules to computational load with a definition.",
+      "bins": [
+        "topic:computational-load-definition"
+      ],
+      "page": 8
+    },
+    {
+      "id": 3,
+      "text": "DWR respectfully requests that the Commission consider these comments when making any further decisions in these proceedings.",
+      "concern": "Consider these comments.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:computational-load-definition",
+      "name": "Define computational load",
+      "stance": "mixed",
+      "description": "Supports additional rules specific to computational load and asks for a definition so non-computational pumping load is not covered.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Reliability requirements acceptable",
+      "stance": "neutral",
+      "description": "Does not oppose requirements needed for grid reliability and asks FERC to consider its comments.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5389",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-508-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5389_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

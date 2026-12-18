@@ -1,0 +1,89 @@
+{
+  "accession": "20261214-5505",
+  "filer": "Data Center Coalition",
+  "org_type": "data_center",
+  "target": "NYISO's large load filing",
+  "overall_summary": "The Data Center Coalition protests NYISO's filing and asks FERC to reject it. It says conditioning firm service on resource adequacy obligations is discriminatory and outside FERC's jurisdiction, price-based curtailment at $200 per MWh is unjustified, and the State Exempt mechanism and unfiled operating requirements are unjust.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "DCC respectfully requests that the Commission reject NYISO’s proposal for the reasons set forth below.",
+      "concern": "Reject NYISO's proposal.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 9
+    },
+    {
+      "id": 2,
+      "text": "Accordingly, the Commission should reject the proposed restrictions and affirm that Eligible Customers serving Large Loads may take existing firm transmission service on a basis comparable to other Eligible Customers.",
+      "concern": "Large loads should keep access to existing firm service.",
+      "bins": [
+        "pr:flex",
+        "th:retail"
+      ],
+      "page": 16
+    },
+    {
+      "id": 3,
+      "text": "The Commission should reject NYISO’s State Exempt Large Load Project mechanism as unduly discriminatory and preferential and inconsistent with the requirements of the FPA.",
+      "concern": "Reject the State Exempt mechanism.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 23
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:nyiso",
+      "name": "Reject the proposal",
+      "stance": "oppose",
+      "description": "Asks FERC to reject NYISO's proposal.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Keep access to existing firm service",
+      "stance": "oppose",
+      "description": "Says restricting firm service to loads that meet adequacy conditions departs from the pro forma tariff and is discriminatory.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Intrusion on state authority",
+      "stance": "oppose",
+      "description": "Says the adequacy impact standard, new capacity requirement and State Exempt mechanism intrude on state jurisdiction and are discriminatory.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5505",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5505_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "retail"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

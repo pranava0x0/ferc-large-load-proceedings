@@ -1,0 +1,77 @@
+{
+  "accession": "20261216-5340",
+  "filer": "Hoosier Energy Rural Electric Cooperative, Inc.",
+  "org_type": "transmission_owner",
+  "target": "MISO's large load filing",
+  "overall_summary": "Hoosier, a MISO transmission owner that joined the filing to support its cost recovery agreements, asks FERC to accept the filing subject to targeted conditions and clarifications. It asks FERC to direct MISO and the owners to say within 30 days whether they consent to each condition.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Hoosier joined the Omnibus Filing to support the proposed Large Load Cost Recovery Agreement (“LL-CRA”) and Large Load Impacted Transmission Owner Cost Recovery Agreement (“LLITO-CRA”) (collectively, the “CRAs”).",
+      "concern": "Joined the filing to support the cost recovery agreements.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The Commission should accept the cost recovery agreements as the core protection against cost shifting.",
+      "concern": "Accept the agreements as the core protection.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 9
+    },
+    {
+      "id": 3,
+      "text": "The Commission should accept the Omnibus Filing subject to those conditions and direct MISO and the MISO TOs to indicate in a compliance filing within 30 days whether they consent to each condition.",
+      "concern": "Accept subject to conditions with a 30-day response.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Cost recovery agreements protect others",
+      "stance": "support",
+      "description": "Supports the cost recovery agreements as the core protection against cost shifting.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "Accept with conditions",
+      "stance": "mixed",
+      "description": "Asks FERC to accept the filing subject to targeted conditions and a compliance filing on consent.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5340",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5340_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

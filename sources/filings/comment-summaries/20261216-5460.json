@@ -1,0 +1,98 @@
+{
+  "accession": "20261216-5460",
+  "filer": "ENGIE North America Inc.",
+  "org_type": "generator_ipp",
+  "target": "MISO's large load filing",
+  "overall_summary": "ENGIE files amended comments replacing its earlier ones. It supports the Commission's show cause effort and advances five principles for reviewing MISO's proposal, including lowering a load's capacity obligation when on-site resources reduce grid draw, rewarding peak reduction in billing, net metering and letting batteries serve load and markets without double counting.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ENGIE supports the Commission’s efforts through its June 18, 2026, Show Cause Order",
+      "concern": "Supports FERC's show cause effort.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Large load billing should reward peak reduction.",
+      "concern": "Billing should reward peak reduction.",
+      "bins": [
+        "pr:colo",
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "ENGIE supports the principle that large loads pay their fair share of transmission system upgrade costs.",
+      "concern": "Large loads should pay their fair share.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "Netting of load and generation reduces the need for unnecessary system upgrades and associated costs and decreases the need for subsidies which reduces ratepayer costs.",
+      "concern": "Netting reduces upgrades and ratepayer costs.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Supports the effort with principles",
+      "stance": "mixed",
+      "description": "Supports the show cause effort and urges FERC to consider five principles in reviewing MISO's proposal.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "On-site resources and netting",
+      "stance": "support",
+      "description": "Asks that on-site generation, storage and netting reduce grid draw obligations and upgrade needs.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Fair share and peak reduction billing",
+      "stance": "support",
+      "description": "Supports large loads paying their fair share of upgrade costs and billing that credits verified peak reduction.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5460",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5460_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

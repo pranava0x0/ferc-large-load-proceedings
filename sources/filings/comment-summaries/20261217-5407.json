@@ -1,0 +1,207 @@
+{
+  "accession": "20261217-5407",
+  "filer": "QTS Data Centers",
+  "org_type": "data_center",
+  "target": "NERC's petition to approve reliability standards CLO-001-1, CLO-002-1 and CLO-003-1 for computational load (RD27-3)",
+  "overall_summary": "QTS supports approval of the three standards and their implementation plans. It says many of NERC's assurances appear only outside the enforceable text, so it asks FERC to adopt NERC's stated readings in its approval order and to direct limited changes. These include starting the 180-day clock in CLO-001-1 Part 11.2.2 when the owner knows of a change, graduated severity levels for CLO-002-1 R8 and R9, an extension path for R7, extension eligibility for sites in advanced development, and relief for existing sites where no recording device fits.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "QTS supports approval of the proposed Reliability Standards and their implementation plans.",
+      "concern": "Supports approval of the standards and implementation plans.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "An interpretation stated only in a response to comments binds no Regional Entity unless the Commission’s order adopts it.",
+      "concern": "NERC's stated readings should be adopted in the approval order.",
+      "bins": [
+        "topic:evidence-continuity-guidance"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "A phase that draws within a studied capacity and produces the behavior and impact already evaluated therefore need not be studied again.",
+      "concern": "Phases within a studied capacity need not be studied again.",
+      "bins": [
+        "topic:phased-campuses"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "The Commission should direct NERC to modify Part 11.2.2 so that the 180-day period runs from the date the Computational Load Owner knows or reasonably should know of the change",
+      "concern": "Asks that the 180-day clock run from when the owner knows of a change.",
+      "bins": [
+        "topic:compliance-burden"
+      ],
+      "page": 7
+    },
+    {
+      "id": 5,
+      "text": "An operator cannot execute a reduction that requires a party it cannot compel, and it cannot execute a reduction that its installed equipment cannot perform.",
+      "concern": "Asks FERC to say what the R8 physical-impossibility exception covers.",
+      "bins": [
+        "topic:operating-instructions-capability"
+      ],
+      "page": 9
+    },
+    {
+      "id": 6,
+      "text": "The Commission should direct NERC to develop graduated Violation Severity Levels for Requirements R8 and R9.",
+      "concern": "Asks for graduated severity levels for R8 and R9.",
+      "bins": [
+        "topic:compliance-burden"
+      ],
+      "page": 10
+    },
+    {
+      "id": 7,
+      "text": "The Commission should direct NERC to add Requirement R7 to the extension process using the PRC-028-1 model",
+      "concern": "Asks to add R7 to the CLO-002-1 extension process.",
+      "bins": [
+        "topic:implementation-timeline"
+      ],
+      "page": 11
+    },
+    {
+      "id": 8,
+      "text": "The Commission should direct NERC to extend eligibility to sites in advanced development using the PRC- 028-1 extension model or, in the alternative, to set compliance for new sites at 15 months after the in-service date.",
+      "concern": "Asks for extension eligibility for sites in advanced development.",
+      "bins": [
+        "topic:implementation-timeline",
+        "topic:phased-campuses"
+      ],
+      "page": 13
+    },
+    {
+      "id": 9,
+      "text": "The Commission should direct NERC to add a documented, equipment-limited exemption for sites where no device fits that ends when the equipment is replaced.",
+      "concern": "Asks for an exemption where no recording device fits an existing site.",
+      "bins": [
+        "topic:records-and-recording",
+        "topic:compliance-burden"
+      ],
+      "page": 15
+    },
+    {
+      "id": 10,
+      "text": "The Commission should direct NERC to conform its audit worksheets to the standards",
+      "concern": "Asks NERC to conform audit worksheets to the standards.",
+      "bins": [
+        "topic:evidence-continuity-guidance"
+      ],
+      "page": 15
+    },
+    {
+      "id": 11,
+      "text": "so that a tenant controlling only its own workload does not become the Computational Load Operator.",
+      "concern": "A tenant controlling only its own workload should not be the operator.",
+      "bins": [
+        "topic:tenant-control-of-data"
+      ],
+      "page": 16
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Approve the standards and implementation plans",
+      "stance": "support",
+      "description": "The filer supports approval of CLO-001-1, CLO-002-1, CLO-003-1, FAC-001-5 and FAC-002-5 and says each duty should rest with the entity that owns the equipment or controls the demand.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:evidence-continuity-guidance",
+      "name": "Adopt NERC's stated readings and conform documents",
+      "stance": "mixed",
+      "description": "The filer says NERC's answers in the comment responses and FAQ are not enforceable text and asks FERC to adopt them in its order and to direct NERC to conform audit worksheets to the standards.",
+      "quote_ids": [
+        2,
+        10
+      ]
+    },
+    {
+      "key": "topic:phased-campuses",
+      "name": "Phased campuses and restudy",
+      "stance": "mixed",
+      "description": "The filer asks FERC to adopt NERC's reading that phases within studied capacity need not be restudied and to set the in-service date of a phased campus at full readiness.",
+      "quote_ids": [
+        3,
+        8
+      ]
+    },
+    {
+      "key": "topic:compliance-burden",
+      "name": "Clock, severity levels and existing sites",
+      "stance": "oppose",
+      "description": "The filer asks FERC to start the 180-day clock when the owner knows of a change, direct graduated severity levels for R8 and R9, and direct an exemption where no recording device fits.",
+      "quote_ids": [
+        4,
+        6,
+        9
+      ]
+    },
+    {
+      "key": "topic:operating-instructions-capability",
+      "name": "Clarify the R8 exception",
+      "stance": "mixed",
+      "description": "The filer asks FERC to state that an action needing a party the operator cannot compel, or exceeding installed equipment capability, cannot be physically implemented.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:implementation-timeline",
+      "name": "Extension paths for R7 and advanced-development sites",
+      "stance": "mixed",
+      "description": "The filer asks FERC to direct extension eligibility for R7 and for sites in advanced development, or 15 months after in-service for new sites.",
+      "quote_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "key": "topic:records-and-recording",
+      "name": "Recording data custody and fit",
+      "stance": "mixed",
+      "description": "The filer asks FERC to adopt NERC's statements that a load owner without the main power transformer has no recording obligation, and to direct relief for existing sites where no device fits.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "topic:tenant-control-of-data",
+      "name": "Define the operator by control at points of connection",
+      "stance": "mixed",
+      "description": "The filer asks FERC to treat a shared operating function as the single accountable operator and to define control as control at the points of connection.",
+      "quote_ids": [
+        11
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5407",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5407_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

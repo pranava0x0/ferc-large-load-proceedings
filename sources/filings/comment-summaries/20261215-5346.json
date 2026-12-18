@@ -1,0 +1,108 @@
+{
+  "accession": "20261215-5346",
+  "filer": "Corporate Energy Buyers Association",
+  "org_type": "trade_assoc",
+  "target": "ISO-NE's large load filing",
+  "overall_summary": "CEBA answers the December 4 protests and comments on ISO-NE's filing and asks FERC to reject it. It says the filing relies on bring-your-own-new-capacity rules ISO-NE has not filed, may improperly condition service on retail customer attributes, discriminates among customers, and curtails non-firm service at $250 per MWh.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The record in this proceeding makes overwhelmingly clear that ISO- NE’s Filing is deficient because it is centered around Bring Your Own New Capacity (“BYONC”) rules that ISO-NE has yet to file.",
+      "concern": "The filing relies on rules not yet filed.",
+      "bins": [
+        "rg:isone",
+        "th:adequacy"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Second, ISO-NE’s Filing is likely jurisdictionally impermissible because the BYONC proposal appears to improperly condition access to transmission service based on attributes of retail customers.",
+      "concern": "Capacity requirement conditions service on retail customers.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "Fourth, ISO-NE’s proposal to curtail non-firm transmission service for large loads whenever energy market prices exceed $250/MWh is unjust and unreasonable and unduly discriminatory.",
+      "concern": "The $250 per MWh price trigger is unjust.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "For the foregoing reasons, CEBA urges the Commission to reject ISO-NE’s proposal based on the record because it has not been shown to be jurisdictionally permissible or just and reasonable and not unduly discriminatory.",
+      "concern": "Reject ISO-NE's proposal.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 14
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:isone",
+      "name": "Reject the proposal",
+      "stance": "oppose",
+      "description": "Asks FERC to reject the proposal, or alternatively issue a deficiency letter.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Capacity rules not yet filed",
+      "stance": "oppose",
+      "description": "Says the central bring-your-own-new-capacity rules have not been developed or filed, so the proposal cannot be shown just and reasonable.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Conditions service on retail attributes",
+      "stance": "oppose",
+      "description": "Says the capacity condition appears to turn on retail customer characteristics outside FERC's jurisdiction.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Price-triggered curtailment",
+      "stance": "oppose",
+      "description": "Says curtailing non-firm service when prices exceed $250 per MWh is unjust and discriminatory.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261215-5346",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-15",
+  "source_text": "sources/filings/text/20261215-5346_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "adequacy",
+      "retail"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

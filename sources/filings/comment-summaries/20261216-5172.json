@@ -1,0 +1,77 @@
+{
+  "accession": "20261216-5172",
+  "filer": "California Department of Water Resources State Water Project",
+  "org_type": "other",
+  "target": "the San Diego Gas & Electric large load tariff filing",
+  "overall_summary": "The State Water Project protests DCR Transmission's tariff revisions and asks FERC to find the tariff still unjust and unreasonable. It says a large load in Arizona could cause tens of millions of dollars in upgrades to the CAISO grid and pay nothing for them under the revisions.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "But DCRT’s tariff revisions lack the basic protections against cost shifting that the Commission discussed in the Order to Show Cause.",
+      "concern": "Revisions lack basic cost shifting protections.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "DCRT’s tariff will put CAISO ratepayers on the hook for all of these network upgrade costs while the large load interconnection customer pays nothing.",
+      "concern": "CAISO ratepayers would bear upgrade costs.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "DWR respectfully requests the Commission find that DCRT’s tariff remains unjust and unreasonable and direct DCRT to revise its tariff to address the issues identified below.",
+      "concern": "Find the tariff unjust and direct revisions.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "Tariff remains unjust and unreasonable",
+      "stance": "oppose",
+      "description": "Asks FERC to find DCRT's tariff unjust and unreasonable and direct revisions.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Add cost shifting protections",
+      "stance": "oppose",
+      "description": "Says the revisions have no cost recovery agreement or minimum revenue contribution and could leave CAISO ratepayers paying for upgrades.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5172",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-512-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5172_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

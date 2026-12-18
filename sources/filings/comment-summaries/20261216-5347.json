@@ -1,0 +1,88 @@
+{
+  "accession": "20261216-5347",
+  "filer": "Southern California Edison Company",
+  "org_type": "transmission_owner",
+  "target": "the large load tariff filings of DCR Transmission, Viridon Path 15, Horizon West and GridLiance West",
+  "overall_summary": "SCE files a limited protest of other participating transmission owners' large load tariff filings. It says all owners must have some form of enhanced cost shifting protection and asks FERC to set the cost shifting provisions for settlement and hearing procedures and a technical conference, and to decline Viridon's proposed coordination process.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "In the Order to Show Cause, the Commission preliminarily found that the California Independent System Operator (“CAISO”) Tariff and/or the TO Tariffs “appear to be unjust and unreasonable because they lack adequate mechanisms to mitigate the risk of cost shifting among transmission customers.”",
+      "concern": "Show cause order requires cost shifting protection.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "For these reasons, the Commission should set the cost shifting mitigation provisions in the above-captioned section 205 submissions for settlement and hearing procedures and a technical conference.",
+      "concern": "Set cost shifting provisions for settlement and hearing.",
+      "bins": [
+        "pr:cost",
+        "th:procedure"
+      ],
+      "page": 8
+    },
+    {
+      "id": 3,
+      "text": "The Commission should also decline Viridon’s request for a coordination process amongst PTOs as to the siting of new retail large loads.",
+      "concern": "Decline Viridon's coordination process.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 8
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Require enhanced cost shifting protection",
+      "stance": "oppose",
+      "description": "Says every participating transmission owner must have some enhanced protection and asks FERC to set the provisions for settlement and hearing and a technical conference.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Settlement and hearing procedures",
+      "stance": "mixed",
+      "description": "Asks FERC to set the cost shifting provisions for settlement and hearing procedures and a technical conference.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "No coordination process on siting",
+      "stance": "oppose",
+      "description": "Asks FERC to decline Viridon's request for a coordination process on siting new retail large loads.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5347",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-512-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5347_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "procedure",
+      "retail"
+    ],
+    "rg": []
+  }
+}

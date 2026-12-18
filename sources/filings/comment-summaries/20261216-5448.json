@@ -1,0 +1,69 @@
+{
+  "accession": "20261216-5448",
+  "filer": "American Transmission Company LLC",
+  "org_type": "transmission_owner",
+  "target": "MISO's large load filing",
+  "overall_summary": "ATC asks FERC to recognize that MISO's proposed regional review can incorporate the results of ATC's own local planning process. It does not seek delay of MISO's proposal and supports regional oversight that follows its local process.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ATC asks the Commission to recognize that MISO’s proposed regional review can incorporate the results of ATC’s local planning process.",
+      "concern": "Let the regional review use ATC's local planning results.",
+      "bins": [
+        "rg:miso",
+        "th:retail"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "ATC supports this regional oversight following the local planning process.",
+      "concern": "Supports regional oversight after local planning.",
+      "bins": [
+        "rg:miso"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:miso",
+      "name": "Incorporate local planning results",
+      "stance": "mixed",
+      "description": "Asks FERC to recognize the regional review can use ATC's local planning results and does not seek delay.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "State-law planning duties",
+      "stance": "mixed",
+      "description": "Notes that Wisconsin law bars ATC from delegating its planning obligations.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5448",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5448_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "retail"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

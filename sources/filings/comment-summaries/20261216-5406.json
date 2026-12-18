@@ -1,0 +1,57 @@
+{
+  "accession": "20261216-5406",
+  "filer": "California Department of Water Resources State Water Project",
+  "org_type": "other",
+  "target": "the Horizon West and GridLiance West large load tariff filings",
+  "overall_summary": "DWR files a limited protest asking FERC to direct revisions to the NextEra companies' large load tariffs to address cost shifting risks they do not cover. It also notes that the divergent cost responsibility frameworks across California transmission owners raise distinct cost shifting risks.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Commission should direct the NextEra Companies to revise their tariffs to address this additional cost-shifting issue, or else explain why their proposed revisions already do so.",
+      "concern": "Revise tariffs to cover the additional cost shifting issue.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "DWR respectfully requests the Commission issue an order directing tariff revisions to address these issues.",
+      "concern": "Direct tariff revisions.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Close cost shifting gaps",
+      "stance": "oppose",
+      "description": "Says the filings fail to address cost shifting risks and asks FERC to direct tariff revisions or an explanation.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261216-5406",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-530-000",
+  "filed": "2026-12-16",
+  "source_text": "sources/filings/text/20261216-5406_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "accession": "20261217-5199",
+  "filer": "Hoosier Energy Rural Electric Cooperative, Inc.",
+  "org_type": "transmission_owner",
+  "target": "MISO and the MISO transmission owners' omnibus large load filing answering the show cause order (ER27-526, EL26-70)",
+  "overall_summary": "Hoosier Energy supports MISO's omnibus large load filing and its two cost recovery agreements. It asks FERC to accept the filing with conditions that default to full cost assignment, set security at the present value of the full minimum contribution before capital is committed, and require security even when a transmission owner serves the load. If MISO does not consent, it asks FERC to adopt the conditions under section 206.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Hoosier joined the Omnibus Filing to support the proposed Large Load Cost Recovery Agreement (“LL-CRA”) and Large Load Impacted Transmission Owner Cost Recovery Agreement (“LLITO-CRA”) (collectively, the “CRAs”).",
+      "concern": "Hoosier supports the cost recovery agreements.",
+      "bins": [
+        "pr:cost",
+        "rg:miso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Together, the CRAs establish a sound framework for allocating cost responsibility and mitigating the risk of cost shifting associated with the integration of Large Loads.",
+      "concern": "The agreements are a sound base for cost protection.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 10
+    },
+    {
+      "id": 3,
+      "text": "Accordingly, the Commission should require full cost assignment as the default cost allocation and permit a lesser assignment only upon a showing of benefits to other transmission customers and a demonstration that their share of costs is commensurate with those benefits.",
+      "concern": "Full cost assignment should be the default.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 11
+    },
+    {
+      "id": 4,
+      "text": "The Commission should require initial security equal to the present value of the full Minimum Contribution, which, in MISO’s example, would be approximately $142 million at the commencement of service.",
+      "concern": "Security should cover the 20-year contribution, not only capital cost.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 13
+    },
+    {
+      "id": 5,
+      "text": "To avoid exposing other transmission customers to the risk of such expenditures, the Commission should require security to be posted before the Transmission Owner commits capital to the upgrades.",
+      "concern": "Security must come before capital is committed.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 14
+    },
+    {
+      "id": 6,
+      "text": "That default risk should not be borne by other customers that depend on the transmission system.",
+      "concern": "A transmission owner serving its own large load should also post security.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 16
+    },
+    {
+      "id": 7,
+      "text": "The resulting duplication would increase costs and unnecessarily expose the LSE’s credit, even if the security already obtained would adequately protect the Transmission Owner and other transmission customers.",
+      "concern": "Load serving entities should be able to use security posted by the large load owner.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 18
+    },
+    {
+      "id": 8,
+      "text": "The Commission should clarify that remedies under the cross-default provision are limited to drawing on the associated security and terminating transmission service to the Large Load, and may not extend to curtailment or termination of service to the LSE’s other load or delivery points or otherwise impair the LSE’s NITS agreement.",
+      "concern": "Default remedies should reach only the defaulting large load.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 19
+    },
+    {
+      "id": 9,
+      "text": "The roll-in option under the proposed LL-CRA reflects precisely the “or” pricing approach that Congress has rejected for eligible computational load customers.",
+      "concern": "Roll-in pricing conflicts with the new statute, so acceptance should be interim.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 20
+    },
+    {
+      "id": 10,
+      "text": "Accordingly, the Commission should require MISO to: (a) include EPR and MTEP-approved Large Load projects on the Large Load Dashboard;",
+      "concern": "Projects already in the pipeline should be visible on the dashboard.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 12
+    },
+    {
+      "id": 11,
+      "text": "Accordingly, the Commission should build on its existing reporting requirement by directing MISO, in consultation with its Independent Market Monitor, to file an annual informational report assessing and, to the extent practicable, quantifying the effects of Large Load additions on (1) seasonal Planning Resource Auction requirements and clearing prices by Local Resource Zone; (2) day-ahead and real-time energy prices; and (3) transmission congestion costs, ARR allocations, and the funding and effectiveness of FTR congestion hedges.",
+      "concern": "MISO should report annually on market effects of large loads.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 22
+    },
+    {
+      "id": 12,
+      "text": "As drafted, the templates would understate the Minimum Contribution by approximately 19% in MISO’s example.",
+      "concern": "The cost template omits the expense factor.",
+      "bins": [
+        "topic:tariff-corrections"
+      ],
+      "page": 23
+    },
+    {
+      "id": 13,
+      "text": "MISO should clarify or revise the Tariff to ensure that Interim NITS does not operate as an exemption from otherwise applicable capacity obligations.",
+      "concern": "Interim NITS must not escape capacity obligations.",
+      "bins": [
+        "topic:tariff-corrections",
+        "pr:flex"
+      ],
+      "page": 25
+    },
+    {
+      "id": 14,
+      "text": "Accordingly, if MISO and the MISO TOs do not timely consent to a condition or the Commission determines that a condition exceeds its authority under section 205 even with consent, the Commission should find in Docket No. EL26-70-000 that the existing Tariff is unjust and unreasonable in the respect addressed by the condition",
+      "concern": "Alternative request to adopt the conditions under section 206.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 27
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Accept agreements, default to full assignment",
+      "stance": "mixed",
+      "description": "Hoosier supports the cost recovery agreements. It asks for full cost assignment as the default and for FERC to say acceptance does not make roll-in pricing just and reasonable for computational load customers.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        9
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "Support MISO's omnibus filing with conditions",
+      "stance": "mixed",
+      "description": "Hoosier joined the filing to support the agreements and asks FERC to accept it subject to conditions MISO must answer within 30 days.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Security should match the obligation",
+      "stance": "mixed",
+      "description": "Hoosier asks for security equal to the present value of the full contribution, posted before capital is committed, including when a transmission owner serves the load. It also asks that owner-posted security be accepted and default remedies stay with the defaulting load.",
+      "quote_ids": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "Show projects already in the pipeline",
+      "stance": "mixed",
+      "description": "Hoosier asks MISO to add projects already approved through expedited review or the expansion plan to the Large Load Dashboard, with existing cost agreements filed and revenue requirements identified.",
+      "quote_ids": [
+        10
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Report market effects of large loads",
+      "stance": "mixed",
+      "description": "Hoosier asks for an annual MISO report on large load effects on capacity prices, energy prices, congestion, ARRs and FTRs.",
+      "quote_ids": [
+        11
+      ]
+    },
+    {
+      "key": "topic:tariff-corrections",
+      "name": "Fix tariff drafting gaps on compliance",
+      "stance": "mixed",
+      "description": "Hoosier lists corrections: the cost template rate formula, hold-harmless wording, expedited review transfer rules, and Interim NITS capacity treatment.",
+      "quote_ids": [
+        12,
+        13
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Interim service needs capacity obligations",
+      "stance": "mixed",
+      "description": "Hoosier says the tariff should not let the interruptible part of Interim NITS avoid capacity obligations or double count demand response.",
+      "quote_ids": [
+        13
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Use section 206 if MISO declines",
+      "stance": "mixed",
+      "description": "Hoosier asks FERC to set the conditions as the replacement rate in EL26-70 if MISO does not consent or section 205 limits the Commission.",
+      "quote_ids": [
+        14
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5199",
+  "proceeding": "sc-miso",
+  "docket": "EL26-70-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5199_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "adequacy",
+      "credit",
+      "procedure",
+      "registry"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

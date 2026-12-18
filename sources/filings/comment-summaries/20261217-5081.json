@@ -1,0 +1,108 @@
+{
+  "accession": "20261217-5081",
+  "filer": "Vanderpool Energy Design LLC",
+  "org_type": "other",
+  "target": "PJM's proposed tariff revisions on large loads and co-location (ER27-531)",
+  "overall_summary": "Vanderpool Energy Design supports clear engineering standards for large computational loads in PJM's large-load filing. It says tariff rules should look at ramp rates, ride-through and islanding capability, and should rely on auditable metering. It asks for no specific tariff change.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Large computational loads should be evaluated not only by steady-state megawatt demand, but also by ramp rates, step-change behavior, and ride-through / islanding capability.",
+      "concern": "Large loads should be judged on transient behavior as well as megawatts.",
+      "bins": [
+        "rg:pjm",
+        "topic:boundary-engineering-standards"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Conversely, tariff and operational rules that recognize verifiable boundary performance—rather than treating all large loads identically—can reward developers who engineer out grid disturbances at the site perimeter.",
+      "concern": "Tariffs should reward loads that prove they limit disturbances.",
+      "bins": [
+        "topic:boundary-engineering-standards"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Clear Telemetry and Verification: Where large loads claim behind-the-meter support, load-curtailment readiness, or islanding capability, tariff frameworks should rely on transparent, auditable metering and operational verification so reliability expectations match real-world performance.",
+      "concern": "Claimed curtailment or islanding capability should be verified by auditable metering.",
+      "bins": [
+        "pr:flex",
+        "topic:boundary-engineering-standards"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "Reference architectures that pair closed-loop thermal management (zero evaporative water draw) with acoustic and buffer-discharge controls help projects site cleanly near load centers without shifting environmental or community burdens onto surrounding neighbors.",
+      "concern": "Siting of behind-the-meter projects is limited by water, heat and noise.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:pjm",
+      "name": "PJM should rate ramp and ride-through",
+      "stance": "support",
+      "description": "The filer backs PJM's large-load work and says loads should be evaluated on ramp rates, step changes and ride-through, not only on megawatts.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:boundary-engineering-standards",
+      "name": "Tariffs should reward verified boundary performance",
+      "stance": "support",
+      "description": "The filer says tariffs should recognize verifiable site-boundary performance and rely on transparent, auditable metering.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Verify curtailment and islanding claims",
+      "stance": "support",
+      "description": "The filer says claims of curtailment readiness or islanding capability should be backed by auditable metering and operational verification.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Co-location siting hits thermal and noise limits",
+      "stance": "neutral",
+      "description": "The filer describes water, heat-rejection and noise limits that stall behind-the-meter and co-located projects. It points to closed-loop thermal and acoustic designs as a way to site them.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5081",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-531-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5081_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

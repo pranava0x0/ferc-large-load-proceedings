@@ -1,0 +1,55 @@
+{
+  "accession": "20261217-5112",
+  "filer": "Persistence Analytics Group LLC",
+  "org_type": "other",
+  "target": "NERC's petition to approve reliability standards CLO-001-1, CLO-002-1 and CLO-003-1 for computational load",
+  "overall_summary": "This supplemental filing adds a certificate of service to Persistence Analytics Group's comments filed the same day. It attaches an unchanged copy of those comments and makes no new argument.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "PAG recommends practical guidance linking information submissions to the applicable specification and revision, responsible owner or operator, effective date, and any known correction or limitation.",
+      "concern": "The attached comments ask for guidance on traceable information submissions.",
+      "bins": [
+        "topic:evidence-continuity-guidance"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "PAG does not seek to condition approval on these recommendations or mandate independent third-party certification.",
+      "concern": "Approval need not wait on the guidance.",
+      "bins": [
+        "topic:evidence-continuity-guidance"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:evidence-continuity-guidance",
+      "name": "Add traceable evidence guidance",
+      "stance": "mixed",
+      "description": "The attached copy of the comments asks for nonbinding guidance on traceable modeling, operating and disturbance records. It says approval should not depend on it.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5112",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5112_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}
