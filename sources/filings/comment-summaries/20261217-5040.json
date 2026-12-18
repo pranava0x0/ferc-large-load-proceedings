@@ -1,0 +1,185 @@
+{
+  "accession": "20261217-5040",
+  "filer": "Tapestry",
+  "org_type": "other",
+  "target": "CAISO's large load tariff amendment answering the show cause order (ER27-532, EL26-71)",
+  "overall_summary": "This Google business unit that sells grid software takes no position on CAISO's filing. It says file-based, manual study methods slow large load interconnection and asks FERC to judge the study timelines against what current analytic platforms can do and to expect CAISO to use them, including in 2027 initiatives and under sections 2110 and 2111 of the new statute.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Tapestry takes no position on the Filing.",
+      "concern": "The filer does not take a side on CAISO's filing.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The status quo analytic approach—file-based data exchange, sequential, one-at-a-time processing, manual inputs and version control—lacks the necessary speed and information integrity to meet the moment of new grid challenges, including the growth of renewable and inverter-based resources and loads.",
+      "concern": "Current study methods are too slow and error prone.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "Rather, the Commission should factor in what is possible for grid operators to achieve with enhanced data management and analytic approaches in setting the floor for an acceptable response to its orders.",
+      "concern": "FERC should set its bar for responses by what current tools can do.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "Failure to implement widely available analytic capabilities cannot be a basis to lower the bar and not achieve the full potential of the reforms the Commission set forth in the Order to Show Cause.",
+      "concern": "Not adopting available tools should not excuse weaker reforms.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "While manual site control review takes multiple hours per application, the automated review took a median time of just six minutes and fifteen seconds and 99 percent of applications were processed in under an hour.",
+      "concern": "PJM's automated site control review cut review time sharply.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 7
+    },
+    {
+      "id": 6,
+      "text": "A shared, version-controlled model removes the redundant step of reconciling data and reduces risk of error.",
+      "concern": "A single shared model avoids data reconciliation errors.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 8
+    },
+    {
+      "id": 7,
+      "text": "Greater data sharing does not require weaker security.",
+      "concern": "Shared platforms can protect sensitive grid data.",
+      "bins": [
+        "topic:grid-data-security-and-standards"
+      ],
+      "page": 12
+    },
+    {
+      "id": 8,
+      "text": "Without industry-wide data interoperability standards, inefficiencies will persist in translating data shared by external stakeholders to a format that is workable with the grid operator’s analytic tools.",
+      "concern": "Industry-wide data standards are needed.",
+      "bins": [
+        "topic:grid-data-security-and-standards"
+      ],
+      "page": 13
+    },
+    {
+      "id": 9,
+      "text": "Best practice, and Tapestry’s approach, is that a grid operator’s engineers retain complete oversight over final, authoritative compliance and reliability determinations.",
+      "concern": "Engineers keep final authority over study results.",
+      "bins": [
+        "topic:grid-data-security-and-standards"
+      ],
+      "page": 12
+    },
+    {
+      "id": 10,
+      "text": "Grid operators that defer the transition risk paying twice: first by adopting process reforms in response to this Order to Show Cause that are built on legacy data practices, and then by reworking those same processes once BAAJA’s data and automation requirements take effect.",
+      "concern": "Delay risks building reforms twice.",
+      "bins": [
+        "topic:baaja-automation-and-data-duties"
+      ],
+      "page": 17
+    },
+    {
+      "id": 11,
+      "text": "The Commission should therefore assess responses to its Order to Show Cause with an eye toward the capabilities that BAAJA will soon require, and should encourage grid operators to build their reforms on a foundation that will meet those requirements rather than one that will soon need to be replaced.",
+      "concern": "FERC should review responses against the new statute's data and automation duties.",
+      "bins": [
+        "topic:baaja-automation-and-data-duties"
+      ],
+      "page": 17
+    },
+    {
+      "id": 12,
+      "text": "Each of those steps is the kind of multi-party, data-intensive coordination in which file-based, manual approaches create delay and error, and in which advanced analytic platforms deliver their greatest gains.",
+      "concern": "CAISO's 60 to 90 day study framework depends on data coordination that tools can speed.",
+      "bins": [
+        "rg:caiso",
+        "pr:study"
+      ],
+      "page": 18
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:caiso",
+      "name": "No position on CAISO's filing",
+      "stance": "neutral",
+      "description": "The filer says it takes no position on CAISO's filing. It ties CAISO's 60 to 90 day studies and monthly reviews to the quality of the analytic tools used.",
+      "quote_ids": [
+        1,
+        12
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study timelines should reflect modern tools",
+      "stance": "support",
+      "description": "The filer says manual, file-based study work wastes time and invites errors, and that FERC should set expectations for study responses by what advanced platforms can do now.",
+      "quote_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        12
+      ]
+    },
+    {
+      "key": "topic:grid-data-security-and-standards",
+      "name": "Shared platforms need security and open standards",
+      "stance": "support",
+      "description": "The filer says one controlled platform can be more secure than file transfers. It says standard data formats are needed and engineers should keep final authority.",
+      "quote_ids": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "key": "topic:baaja-automation-and-data-duties",
+      "name": "Build reforms for sections 2110 and 2111",
+      "stance": "support",
+      "description": "The filer says the new statute's computing and grid data duties will soon be required. It asks FERC to encourage CAISO to build large load processes on tools that meet them.",
+      "quote_ids": [
+        10,
+        11
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-sonnet-5-5",
+    "generated_at": "2026-12-17",
+    "method": "subagent, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5040",
+  "proceeding": "sc-caiso",
+  "docket": "EL26-71-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5040_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

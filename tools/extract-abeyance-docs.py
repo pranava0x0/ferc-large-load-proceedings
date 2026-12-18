@@ -232,6 +232,11 @@ DOCS = [
          filename="el27-27-20261216-complaint-of-the-pjm-states.pdf",
          source_url="https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5179",
          title="Complaint of the PJM States (governance of PJM Interconnection, L.L.C.)"),
+    # Dec 17 open meeting, item E-1. ferc.gov's PDF (with page numbers); eLibrary serves the same order as DOCX.
+    dict(slug="order-el25-49-003-pjm-colocation", accession="20261217-3080", docket="EL25-49-003", rto="PJM",
+         cite="197 FERC ¶ 61,193", issued="2026-12-17", kind="order", captured_at="2026-12-17",
+         source_url="https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
+         title="Order on Rehearing, Clarification, and Compliance Filing (PJM co-location)"),
 ]
 DOCS.extend(json.loads((ROOT / "sources/filings/refresh-documents.json").read_text(encoding="utf-8")))
 

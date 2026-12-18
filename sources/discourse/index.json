@@ -12,6 +12,7 @@
   "pjm-backstop": "PJM backstop auction",
   "pjm-backstop-rehearing": "PJM auction: rehearing",
   "exelon-prompt-auction": "Exelon complaint",
+  "jca-auction-complaint": "Auction forecast complaint",
   "miso-lars": "MISO LARS",
   "miso-zgia": "MISO zero-injection GIA",
   "miso-irr": "MISO load reliability rules",
@@ -10222,7 +10223,7 @@
    "title": "Voltus asks FERC to accept NYISO's large load filing only with changes for demand-side partner resources",
    "text": "Voltus supports NYISO's use of demand-side resources as partner resources but says the filing limits what they can do. It asks FERC to accept the filing only with modifications that count partner resources in transmission security evaluations, list them among the alternatives studied, and ease the newness and 15-year composition rules.",
    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5514",
-   "locator": "PDF pp. 1 to 28",
+   "locator": "PDF pp. 1 to 30",
    "docs": [
     {
      "slug": "filing-er27-517-nyiso-large-loads",
@@ -11293,7 +11294,7 @@
    "title": "Antora asks FERC to reopen CAISO's show cause order and require permanent flexible transmission service",
    "text": "Antora says CAISO filed nothing to recognize on a permanent basis that some large loads can limit their grid use. It asks FERC to reopen the show cause order, find CAISO's tariff not just and reasonable, and order CAISO to file a remedy within 90 days.",
    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5383",
-   "locator": "PDF pp. 1 to 28",
+   "locator": "PDF pp. 1 to 30",
    "docs": [
     {
      "slug": "e-10-caiso-el26-71-000",
@@ -12076,6 +12077,123 @@
    ],
    "date": null,
    "themes": []
+  },
+  {
+   "id": "filed-d4646272b3",
+   "kind": "filed",
+   "who": "Hoosier Energy Rural Electric Cooperative, Inc.",
+   "title": "Hoosier Energy refiles its conditions on MISO's large load cost recovery agreements",
+   "text": "Hoosier, a MISO transmission owner that joined the filing, backs the two cost recovery agreements. It asks FERC to accept the filing with conditions: full cost assignment as the default, security equal to the present value of the full minimum contribution posted before capital is committed, and security even when the transmission owner serves the load. If MISO does not consent, it asks FERC to set the conditions under section 206 in EL26-70.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5199",
+   "locator": "PDF pp. 1 to 30",
+   "docs": [
+    {
+     "slug": "filing-er27-526-miso-large-loads",
+     "group": "miso-large-load"
+    },
+    {
+     "slug": "rec-20261217-5199",
+     "group": "sc-miso"
+    }
+   ],
+   "groups": [
+    "miso-large-load",
+    "sc-miso"
+   ],
+   "date": null,
+   "themes": [
+    "cost"
+   ]
+  },
+  {
+   "id": "filed-9e41658dba",
+   "kind": "filed",
+   "who": "ThinkLabs AI, Inc.",
+   "title": "ThinkLabs supports CAISO's flexible interconnection option and says full-year studies fit the 60 to 90 day window",
+   "text": "ThinkLabs, a power system study software company, supports CAISO's flexible interim large load interconnection option. It says current tools can run full-year, contingency-level studies within 60 to 90 days, and asks FERC to make such studies the default and to have providers use them to set flexible service terms.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5031",
+   "locator": "PDF pp. 3, 14",
+   "docs": [
+    {
+     "slug": "e-10-caiso-el26-71-000",
+     "group": null
+    },
+    {
+     "slug": "rec-20261116-5343",
+     "group": "caiso-large-load"
+    },
+    {
+     "slug": "rec-20261217-5031",
+     "group": "sc-caiso"
+    }
+   ],
+   "groups": [
+    "caiso-large-load",
+    "sc-caiso"
+   ],
+   "date": null,
+   "themes": [
+    "study",
+    "flex"
+   ]
+  },
+  {
+   "id": "filed-da1c798e5a",
+   "kind": "filed",
+   "who": "Tapestry",
+   "title": "Tapestry takes no position on CAISO's filing and asks FERC to expect modern study tools",
+   "text": "The filer, a Google business unit that sells grid software, takes no position on CAISO's filing. It asks FERC to judge the study timelines against what advanced analytic platforms can do now and to expect CAISO and its transmission owners to build interoperable data and automation into their large load processes.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5040",
+   "locator": "PDF pp. 1, 17 to 18",
+   "docs": [
+    {
+     "slug": "e-10-caiso-el26-71-000",
+     "group": null
+    },
+    {
+     "slug": "rec-20261116-5343",
+     "group": "caiso-large-load"
+    },
+    {
+     "slug": "rec-20261217-5040",
+     "group": "sc-caiso"
+    }
+   ],
+   "groups": [
+    "caiso-large-load",
+    "sc-caiso"
+   ],
+   "date": null,
+   "themes": [
+    "study"
+   ]
+  },
+  {
+   "id": "filed-de7ea3ec5a",
+   "kind": "filed",
+   "who": "Vanderpool Energy Design LLC",
+   "title": "Vanderpool Energy Design asks that PJM's large load rules rate ramp behavior and verified performance",
+   "text": "Vanderpool Energy Design supports clear engineering standards at the boundary between large computational loads and the grid. It asks that tariff rules look at ramp rates, step changes and ride-through, and rely on auditable metering to verify any claimed curtailment or islanding capability. It names no specific tariff language.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5081",
+   "locator": "PDF pp. 1 to 2",
+   "docs": [
+    {
+     "slug": "filing-er27-531-pjm-large-loads",
+     "group": "pjm-large-load"
+    },
+    {
+     "slug": "rec-20261217-5081",
+     "group": "pjm-large-load"
+    }
+   ],
+   "groups": [
+    "pjm-large-load",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "flex"
+   ]
   }
  ]
 }

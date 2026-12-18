@@ -1,0 +1,260 @@
+--- PAGE 1 ---
+FERC EL27-21-000  |  Research reference  |  December 2026
+1
+RESEARCH REFERENCE PAPER | DECEMBER 16, 2026
+PJM capacity planning and large-load
+forecasting
+FERC docket EL27-21-000 | Analysis and comment preparation
+Purpose: Preserve the discussion of reasonable issues for public comments on the Joint Consumer
+Advocates’ Section 206 complaint, with particular attention to independently verifiable infrastructure
+adequacy, risk acceptance and cost causation. This is a reference paper for drafting, not a filed
+submission or legal opinion.
+1. Proceeding and immediate filing requirements
+The preceding research identified December 17, 2026, at 5 p.m. Eastern time as the comment and
+intervention deadline. The auction bidding window was reported as December 9–15, with results
+scheduled for December 22 after 4 p.m. Verify the official docket for any subsequent orders or deadline
+changes before filing. [2, 3, 8, 10]
+The complainants are the Ohio Consumers’ Counsel, Maryland Office of People’s Counsel, Pennsylvania
+Office of Consumer Advocate, Delaware Division of the Public Advocate and Illinois Citizens Utility Board.
+They challenge the treatment of projected large data center load in PJM’s capacity market, seek stronger
+readiness criteria and request changes to procurement treatment and the auction price collar. Their
+claimed costs include more than $29 billion associated with four prior auctions and estimated additional
+costs of $5–10 billion for the challenged auction. These are allegations and modeled estimates, not
+findings of unlawful rates. [2, 4]
+Two complementary concerns deserve attention: overestimating demand can cause excess procurement
+and unnecessary charges; underestimating demand or supply uncertainty can threaten reliability and
+encourage contingency measures that impose costs or environmental impacts on host communities.
+Removing all data center demand without dependable replacement capacity could itself create risk.
+2. Legal framework and evidentiary standard
+Section 206 of the Federal Power Act, 16 U.S.C. § 824e, authorizes FERC to address rates and practices
+affecting rates that are unjust, unreasonable, unduly discriminatory or preferential. The complainants
+generally bear the burden of demonstrating that the existing practice fails the statutory standard. A useful
+comment connects a specific tariff or forecasting deficiency to evidence, financial or reliability
+consequences, and a feasible remedy within FERC’s authority. [1]
+This paper separates issues raised in the complaint from additional matters warranting investigation. The
+latter should be framed as requests for evidence or analysis rather than allegations of proven misconduct.
+PJM already employs probabilistic reliability planning, forecast adjustments and forecast verification; the
+question is whether those processes are adequate for extraordinary large-load growth.
+--- PAGE 2 ---
+FERC EL27-21-000  |  Research reference  |  December 2026
+2
+3.1. Validation of large-load forecasts
+Directly related to the complaint. Distinguish metered demand, facilities under construction, fully permitted
+projects, executed service agreements, preliminary proposals and speculative requests. Site control,
+financing, collateral, permits and realistic commissioning schedules are evidence of project readiness. A
+signed agreement is not proof that all contracted load will materialize. [2, p. 45; 5, 6]
+Potential requested action: Require uniform, independently verifiable readiness criteria and empirically
+calibrated probabilities for future load realization.
+3.2. Material changes to forecast assumptions
+Directly related to the complaint. The earlier discussion identified an apparent inconsistency between the
+use of updated forecasts in a reliability backstop proposal and earlier planning parameters for the regular
+auction. The complaint cites reported utility reductions totaling 6.5 GW in near-term load projections.
+Verify the timing, definitions and applicability of those reductions to the delivery year. [2, p. 29; 3]
+Potential requested action: Establish a predetermined material-change threshold and review process for
+revised demand and supply information, balancing accuracy with market predictability.
+3.3. Quantitative assessment of uncertainty
+A direct analytical extension. A point forecast does not establish the probability of infrastructure adequacy.
+For illustration, a 1,000 MW proposed load with a 60% probability of full realization has an expected value
+of 600 MW under a binary model. That is not necessarily the correct procurement quantity: reliability
+depends on adverse scenarios, reserve requirements, partial realization and correlated risks.
+Potential requested action: Require calibrated demand and supply distributions, sensitivity analysis,
+forecast confidence and explicit risk acceptance criteria for both overprocurement and underprocurement.
+Do not impose an arbitrary percentage without technical justification.
+3.4. Duplicate or mutually exclusive requests
+A plausible risk requiring evidence. Developers may evaluate alternative sites in different utility territories,
+and prospective demand may appear in multiple forecasts or phases. The discussion did not establish
+duplication in the challenged auction.
+Potential requested action: Require documented reconciliation of mutually exclusive requests, overlapping
+forecasts and phased campus demands, with neighboring grid operators where appropriate.
+3.5. Project schedules and demand ramp-up
+A 300 MW campus may initially consume 40 MW, increase to 100 MW in a later year, and reach its
+ultimate capacity only after several years. This is illustrative, not a forecast. Long-term planning must
+consider full buildout, while delivery-year procurement should reflect credible operating demand and
+uncertainty.
+Potential requested action: Require verified phase-by-phase schedules, uncertainty ranges and periodic
+reconciliation against construction progress and metered consumption.
+--- PAGE 3 ---
+FERC EL27-21-000  |  Research reference  |  December 2026
+3
+3.6. Financial risks of forecast error
+The independent Market Monitor reportedly estimated $29.4 billion in capacity market cost increases
+associated with existing and forecast data center demand across four auctions and characterized the
+outcomes as noncompetitive. These are the monitor’s conclusions, not adjudicated findings. Not all
+incremental costs are necessarily attributable to forecast error. [4]
+Potential requested action: Evaluate cost-causation mechanisms such as collateral, reservation charges,
+cancellation obligations and separately financed capacity procurement, consistent with federal and state
+authority.
+3.7. Availability of corresponding supply
+Demand realization is only one side of adequacy. Existing, retiring, approved and proposed generating
+resources have different availability profiles. Financing, equipment, permits, interconnection and
+construction may delay new supply.
+Potential requested action: Require joint probabilistic analysis of demand and deliverable supply, including
+correlated generation and transmission delays and credible contingency measures.
+3.8. Geographic concentration and deliverability
+Regional capacity sufficiency does not establish deliverability at a specific location. PJM already
+incorporates locational capacity requirements and transmission constraints. The issue is whether those
+methods are adequate for concentrated data center development.
+Potential requested action: Evaluate locational reliability and required transmission upgrades under
+plausible demand scenarios; refer separate transmission cost-allocation issues to the appropriate
+proceeding.
+3.9. Contingency generation and load curtailment
+A reduction in grid demand can result from actual reduction of computing operations or from substitution of
+onsite generation. The latter can introduce local emissions and fuel supply dependencies. Virginia’s
+voluntary demand flexibility statute excludes carbon-emitting generation from that program; proposed
+emergency tariffs are a distinct mechanism. [11, 12]
+Potential requested action: Distinguish genuine curtailment from onsite generation substitution and verify
+the legal, technical and operational availability of contingency resources. Coordinate environmental
+questions with DEQ and EPA rather than asking FERC to set air permit limits.
+3.10. Stranded infrastructure investments
+A canceled or delayed project can leave unrecovered generation, transmission or distribution investments.
+Capacity auction commitments and transmission cost recovery are distinct mechanisms; avoid conflating
+them.
+Potential requested action: Require coordination of procurement and infrastructure planning, with explicit
+examination of canceled or reduced load and allocation of unrecovered costs.
+--- PAGE 4 ---
+FERC EL27-21-000  |  Research reference  |  December 2026
+4
+3.11. Transparency and independent verification
+PJM Manual 19 already addresses review of utility adjustments and comparison of earlier submissions
+against actual consumption. The adequacy, consistency, independence and timeliness of this process are
+the relevant questions. [5, 6]
+Potential requested action: Require standardized forecast-versus-actual reporting, cancellation and delay
+rates, errors by utility and horizon, reasons for revisions, and sensitivity of prices and reliability to forecast
+errors. Protect legitimate confidential information while publishing aggregated results.
+3.12. Timeliness of review and corrective remedies
+The preceding discussion identified a November 18 postponement request, November 25 board rejection,
+November 27 complaint, November 30 preliminary answer, December 9–15 bidding window, December
+17 comment deadline and December 22 scheduled results. PJM disputes that proceeding with the auction
+necessarily forecloses relief. [2, 3, 8, 10]
+Potential requested action: Ask FERC to clarify and preserve legally available remedies, including
+applicable refund rights, and evaluate action before results publication. Do not presume that the auction
+timetable extinguishes corrective authority.
+4. Counterarguments and balanced responses
+Forecasts inherently contain uncertainty: assess whether existing processes remain adequate, rather than
+demand perfect forecasts.
+Auction delays create market uncertainty: use predetermined material-change criteria and consider
+market commitments.
+Excluding large loads may impair reliability: require a dependable alternative procurement mechanism
+before excluding actual or committed demand.
+Higher prices can signal genuine scarcity: distinguish legitimate scarcity from forecast-driven distortions.
+PJM has initiated reforms: examine implementation, independent verification and applicability to this
+auction.
+Some protections fall outside FERC’s authority: identify responsible federal, state and local authorities and
+coordinate action.
+A separate FERC commissioner’s concurrence in the reliability backstop procurement proceeding
+reportedly emphasizes cost causation and complementary state-level responsibilities, including tariffs,
+collateral and curtailment priorities. A concurrence is persuasive context, not independently binding law.
+[7]
+--- PAGE 5 ---
+FERC EL27-21-000  |  Research reference  |  December 2026
+5
+5. Priority issues and proposed risk assessment standard
+Core docket issues: forecast validation, material forecast revisions, project readiness, quantitative
+uncertainty analysis, financial consequences of forecast error, independent verification and the availability
+of timely remedies. Complementary issues: deliverable generation and transmission, stranded
+investments, and the environmental consequences of contingency measures. The complementary issues
+may require separate proceedings or state action.
+Project realization: calibrated probability of proceeding, by readiness category.
+Schedule compliance: distribution of commissioning dates and demand ramp-up.
+Demand and supply uncertainty: expected and adverse-case demand, accredited generation and
+deliverable transmission.
+Joint adequacy: probability that required electricity infrastructure is available when needed; consider
+correlated risks.
+Financial exposure: expected and adverse-case costs of overprocurement, underprocurement and
+cancellation.
+Contingencies: reliability, environmental, operational and financial consequences of mitigation measures.
+Residual risk: independently verifiable comparison with technically justified minimum probability and
+consequence-based criteria.
+Accountability: responsible entities, mitigation obligations, cost allocation and periodic reassessment.
+Probability alone is not sufficient where the potential consequences are severe or irreversible. Existing
+reliability metrics must be respected, and additional criteria should be developed through evidence rather
+than arbitrary numerical thresholds.
+6. Copy-ready central proposition
+A projection of future electricity demand and resource availability does not, by itself, constitute a
+comprehensive assessment of infrastructure adequacy. Where extraordinary large-load development
+introduces material uncertainty into electricity demand, generation availability, transmission requirements
+and capacity prices, FERC should examine whether the existing regulatory framework provides sufficiently
+rigorous, independently verifiable risk assessments, measurable risk acceptance criteria and enforceable
+mechanisms assigning the consequences of forecasting errors to the entities responsible for creating
+those risks.
+Existing residential, commercial and other electricity customers should not bear unreasonable financial or
+reliability risks arising from speculative development forecasts. Equally, corrective measures intended to
+reduce capacity costs should not compromise resource adequacy or transfer unacceptable risks to
+communities hosting large-load developments and their supporting infrastructure. The Commission should
+evaluate both overprocurement and underprocurement and preserve legally available corrective remedies.
+--- PAGE 6 ---
+FERC EL27-21-000  |  Research reference  |  December 2026
+6
+7. Copy-ready requested relief
+1. Investigate whether PJM’s existing tariff and large-load forecasting methodology satisfy Section 206 of
+the Federal Power Act.
+2. Require an independent assessment of forecast errors and their effects on capacity auction prices and
+reliability.
+3. Establish uniform, independently verifiable project-readiness criteria.
+4. Require quantitative assessments of uncertainty, including correlated risks and the consequences of
+both excessive and inadequate procurement.
+5. Establish material-change criteria for reassessing auction assumptions.
+6. Evaluate mechanisms allocating incremental forecasting risks and costs to the entities creating them.
+7. Ensure alternative procurement and curtailment arrangements maintain demonstrated resource
+adequacy.
+8. Determine whether legally available corrective measures are necessary for the December 2026 auction.
+9. Establish a transparent implementation schedule, reporting requirements and accountability
+mechanisms.
+10. Coordinate with state authorities on complementary matters beyond FERC’s jurisdiction.
+8. Local and lifecycle implications
+For Isle of Wight County and Suffolk, distinguish actual electricity consumption from ultimate campus
+capacity, contractual commitments and speculative requests. Evaluate regional reliability, deliverability,
+associated transmission infrastructure, exposure of ratepayers and taxpayers, and the environmental
+effects of contingency generation. Local land-use requirements must remain within lawful authority.
+BAAJA’s interaction with permitting timelines and subsequent corrective authority warrants separate legal
+examination; this docket does not establish that federal permitting reform displaces state or local
+protections.
+9. Filing procedure
+Use FERC Online eFiling for the EL-prefixed electric docket. Confirm EL27-21-000 and the current
+deadline in eLibrary. A comment does not automatically confer party status. Review 18 CFR § 385.214 if
+considering a motion to intervene. File early enough to resolve account or technical issues and retain the
+confirmation and accession number. No submission has been filed on your behalf. [8, 13–15]
+10. Sources and verification limitations
+The links and case-specific factual statements below are preserved from the preceding discussion; they
+have not been independently rechecked for this PDF. Verify the complaint, current docket status,
+deadlines, quotations, figures and page references before filing. The Market Monitor modeling has not
+been independently reproduced, and no complete tariff or docket audit has been performed. The
+additional risk assessment criteria and requested remedies are proposals, not existing mandates.
+--- PAGE 7 ---
+FERC EL27-21-000  |  Research reference  |  December 2026
+7
+[1] Federal Power Act, Section 206, 16 U.S.C. § 824e.
+https://www.law.cornell.edu/uscode/text/16/824e
+[2] Joint Consumer Advocates. Complaint, EL27-21-000. Nov. 27, 2026.
+https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261127-el27-21-000.pdf
+[3] PJM. Preliminary answer. Nov. 30, 2026.
+https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261130-el27-21-000.pdf
+[4] Monitoring Analytics. 2026 State of the Market Report, January–September. Nov. 12, 2026.
+https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm.pdf
+[5] PJM. Manual 19: Load Forecasting and Analysis.
+https://learn.pjm.com/-/media/DotCom/documents/manuals/m19.ashx
+[6] PJM. 2026 Load Forecast Report.
+https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.ashx
+[7] FERC Commissioner David Rosner. Reliability Backstop Procurement concurrence, ER26-3380. Sept. 29, 2026.
+https://ferc.gov/news-events/news/commissioner-rosners-concurrence-pjms-reliability-backstop-procurement-er26-3380
+[8] FERC. Federal Register notice. Dec. 8, 2026.
+https://www.govinfo.gov/content/pkg/FR-2026-12-08/html/2026-24850.htm
+[9] Exelon. Separate Section 206 complaint, EL27-11-000. Nov. 3, 2026.
+https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261103-el27-11-000.pdf
+[10] PJM. Capacity auction for 2029–2030 delivery year opens.
+https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/
+[11] Code of Virginia § 56-596.7.
+https://law.lis.virginia.gov/vacode/56-596.7/
+[12] Virginia SCC and Data Center Coalition. Joint written comments to PJM. June 30, 2026.
+https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20260630/20260630-written-comments---va-scc-a
+nd-data-center-coalition.pdf
+[13] FERC. How to eFile comments.
+https://www.ferc.gov/how-to-e-file-comments
+[14] FERC. eLibrary docket search.
+https://elibrary.ferc.gov/eLibrary/search
+[15] Rules of Practice and Procedure, intervention, 18 CFR § 385.214.
+https://www.law.cornell.edu/cfr/text/18/385.214
+[16] FERC Online filing portal.
+https://ferconline.ferc.gov/
+[17] PJM board direction on large-load forecasts, filed Jan. 20, 2026.
+https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260120-el25-49-000.pdf

@@ -1,0 +1,81 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA
+BEFORE THE
+FEDERAL ENERGY REGULATORY COMMISSION
+North American Electric Reliability Corporation
+Docket No. RD27-3-000
+COMMENTS OF NORMAN L. BARFOOT
+Norman L. Barfoot submits these comments on the November 16, 2026 petition of the North
+American Electric Reliability Corporation (NERC) for approval of proposed Reliability
+Standards CLO-001-1, CLO-002-1 and CLO-003-1 for computational loads. I support prompt
+approval of the petition. I ask the Commission to direct that three risks receive specific
+attention in NERC's work plan for the next phase of standards, due March 1, 2027: fast,
+repeating power swings from artificial intelligence (AI) training workloads; their effect on the
+shafts of synchronous generators serving those loads; and coordination of on-site energy
+storage during ride-through.
+I. Interest of the commenter
+I am an independent inventor in Alabaster, Alabama, and founder of AETHEL Logic
+Technologies. I have modeled how large AI training campuses interact with the generators,
+batteries, transformers and cooling that serve them, both connected to the grid and operating
+on their own generation. I hold pending U.S. patent applications related to supervisory control
+of such loads, and I disclose that interest here. These comments do not ask the Commission to
+require any particular product or method. They ask that the standards measure and limit the
+behaviors that create risk, and leave the means to the owners.
+II. Comments
+A. Modeling data under CLO-001-1 should describe how a site's power varies in normal
+operation, not only during faults.
+AI training workloads alternate between computation and communication phases across
+thousands of processors at once. The result can be swings of hundreds of megawatts that
+repeat several times a minute, during normal operation and with no grid disturbance. As
+described, CLO-001-1 requires modeling data on tripping, ride-through and post-disturbance
+recovery. I recommend that the modeling data also include, for each Computational Load Site,
+--- PAGE 2 ---
+the expected magnitude of normal power variation, its fastest ramp rate, and the dominant
+repetition frequencies of the swings. Planners cannot study a behavior the models leave out.
+B. The next phase should address the effect of repeating swings on synchronous generator
+shafts.
+When a large computational load is served by nearby or on-site synchronous generation,
+power swings that repeat near a shaft's natural torsional frequency can stress the shaft. EPRI's
+July 2026 technical update reported that oscillation of only a few percent of rating near a
+shaft's torsional frequency can drive shaft torque to or above its rating. More campuses are
+being built with their own gas turbines, so this risk is growing. I recommend that the work
+plan due March 1, 2027 include screening for torsional interaction between computational
+loads and synchronous generation, including co-located and on-site generation, with Generator
+Owners supplying the torsional frequencies needed for the screen.
+C. Monitoring under CLO-003-1 should be fast enough to see these swings.
+CLO-003-1 requires high-resolution monitoring for disturbance analysis. I recommend that
+NERC specify a recording resolution sufficient to capture sub-second load swings and the
+oscillation frequencies of concern in item B. Without that, the swings that matter most will not
+appear in the data used to analyze events.
+D. Ride-through and recovery requirements should cover the return of load, not only its loss.
+PJM has documented large computational load transfers to backup generation: about 1.5 GW
+on July 10, 2024, about 1.8 GW on February 17, 2025, and about 2.9 GW on July 22, 2026,
+followed by about 1 GW roughly a minute later. The proposed standards defer ride-through
+and post-fault recovery to NERC Project 2026-03. I recommend that Project 2026-03 set a
+maximum rate at which load returns after a disturbance, and that it allow sites to meet ride-
+through and recovery limits with on-site energy storage, so that computing stays online and
+the grid does not see a second step when load comes back.
+E. These requirements appear achievable.
+In my own simulations of a 500 MW-class campus using a supervisory control design,
+generator power oscillation fell from about 18% to about 1.3% of rating. In a grid-connected
+version, swings at the point of interconnection stayed within 10 MW in any 5 seconds in all
+5,000 simulated summer afternoons, and computing stayed online through all 600 simulated
+voltage sags. These are modeled results, not field measurements. They suggest that limits on
+swings, shaft stress and recovery can be met without curtailing useful computing, which
+supports writing such limits as performance requirements.
+--- PAGE 3 ---
+III. Conclusion
+I respectfully ask the Commission to approve the proposed Reliability Standards and to direct
+NERC, in its work plan due March 1, 2027 and in Project 2026-03, to address: (A) modeling
+data on normal power variation; (B) torsional interaction between computational loads and
+synchronous generation, including on-site generation; (C) monitoring resolution sufficient to
+capture sub-second swings; and (D) limits on the rate at which load returns after a disturbance,
+with on-site storage allowed as a means of compliance. I ask that each be written as a
+performance requirement that leaves the method to the site owner.
+Respectfully submitted,
+/s/ Norman L. Barfoot
+Norman L. Barfoot
+AETHEL Logic Technologies
+Alabaster, Alabama
+norman@aethellogic.com · 205-784-6362
+Dated: December 17, 2026

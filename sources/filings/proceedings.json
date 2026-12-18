@@ -245,6 +245,25 @@
    }
   },
   {
+   "id": "jca-auction-complaint",
+   "title": "Consumer advocates' complaint over data center load in PJM's 2029/30 auction",
+   "short": "Auction forecast complaint",
+   "docket": "EL27-21-000",
+   "about": "Five consumer advocates from Ohio, Maryland, Pennsylvania, Delaware and Illinois ask FERC to take forecast data center load out of the load forecast for PJM's 2029/30 capacity auction and to postpone the auction.",
+   "status": "Filed Nov 27, 2026; answers were due Dec 17. PJM asks FERC to deny the complaint. The PJM Power Providers Group and EPSA ask FERC to dismiss the postponement request as moot, since the auction closed Dec 15. West Virginia's commission and Duquesne Light support the complaint, Duquesne on conditions. No FERC ruling as of Dec 17.",
+   "kind": "related",
+   "match": [
+    "EL27-21"
+   ],
+   "link": {
+    "relation": "parallel",
+    "anchors": [
+     "e-7-adequacy-report"
+    ],
+    "text": "A section 206 complaint on how PJM's capacity auction counts data center load; it bears on the resource-adequacy topic of E-7's 30-day report."
+   }
+  },
+  {
    "id": "miso-lars",
    "title": "MISO Large Load Addition Resource Study (LARS)",
    "short": "MISO LARS",

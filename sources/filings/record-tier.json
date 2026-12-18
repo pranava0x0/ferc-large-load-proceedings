@@ -17981,6 +17981,27 @@
   ]
  },
  {
+  "accession": "20261216-5374",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-12-16",
+  "filer": "Public Service Commission of West Virginia",
+  "description": "Comments of Public Service Commission of West Virginia in support of the 11/27/2026 Complaint of the Office of the Ohio Consumers Counsel, et al. v. PJM Interconnection, L.L.C. under EL27-21.",
+  "title": "Comments of Public Service Commission of West Virginia in support of the 11/27/2026 Complaint of the Office of the Ohio Consumers Counsel, et al. v. PJM…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5374",
+  "files": [
+   {
+    "label": "PSC of WV Comments to file in the Ohio Consumers Counsel case.pdf",
+    "bytes": 221682,
+    "sha256": "e2c423101e1e50a6f3b67d23d5b2ca94984ef6a97676f8e04cb3387d89e85f77",
+    "text": "sources/filings/text/20261216-5374_001.txt",
+    "pages": 13
+   }
+  ]
+ },
+ {
   "accession": "20261216-5383",
   "dockets": [
    "ER27-508-000",
@@ -18605,6 +18626,356 @@
     "sha256": "95f2762bae84162bf1e5e10e60e53d2100324fca9122c1d50cd8f88e8ccb56e9",
     "text": "sources/filings/text/20261216-5460_001.txt",
     "pages": 10
+   }
+  ]
+ },
+ {
+  "accession": "20261217-3080",
+  "dockets": [
+   "EL25-49-000",
+   "ER26-1479-001"
+  ],
+  "filed": "2026-12-17",
+  "filer": "SECRETARY OF THE COMMISSION, FERCCOMMISSIONERS AND IMMEDIATE STAFF (THE COMMISSION)",
+  "description": "Order on Rehearing, Clarification, and Compliance Filing re Constellation Energy Generation, LLC v. PJM Interconnection, L.L.C. et al. under EL25-49 et al.",
+  "title": "Order on Rehearing, Clarification, and Compliance Filing re Constellation Energy Generation, LLC v. PJM Interconnection, L.L.C. et al",
+  "kind": "order",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-3080",
+  "files": [
+   {
+    "label": "EL25-49-003.docx",
+    "bytes": 329256,
+    "sha256": "b4e43c326064cb082a2f49da1b9551f3cf53f719507c368dd770dab7775ad8f2",
+    "text": "sources/filings/text/20261217-3080_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5031",
+  "dockets": [
+   "EL26-71-000",
+   "ER27-508-000",
+   "ER27-513-000",
+   "ER27-521-000",
+   "ER27-532-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "ThinkLabs AI, Inc.",
+  "description": "Motion to Intervene and Comments of ThinkLabs AI, Inc. on the California Independent System Operator Corporation's 11/16/2026 filing under ER27-532 et al.",
+  "title": "Motion to Intervene and Comments of ThinkLabs AI, Inc. on the California Independent System Operator Corporation's 11/16/2026 filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5031",
+  "files": [
+   {
+    "label": "ThinkLabs FERC Large-Load Interconnection Comments_December 2026_Final.pdf",
+    "bytes": 189701,
+    "sha256": "fe0efa95a5bab3a05ba55413ff38dc369474cd0de8f019c74a5bc8f232912489",
+    "text": "sources/filings/text/20261217-5031_001.txt",
+    "pages": 15
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5040",
+  "dockets": [
+   "EL26-71-000",
+   "ER27-532-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Tapestry",
+  "description": "Comments of Tapestry re California Independent System Operator Corporation’s 11/16/2026 Large Load Tariff Amendment under ER27-532 et al.",
+  "title": "Comments of Tapestry re California Independent System Operator Corporation’s 11/16/2026 Large Load Tariff Amendment",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5040",
+  "files": [
+   {
+    "label": "Tapestry Comments CAISO ER27-532__vF 1.pdf",
+    "bytes": 3074805,
+    "sha256": "cbe2e33396dc86dff433c861031d6cb6f57a2067ae881293d2aa411c438530c7",
+    "text": "sources/filings/text/20261217-5040_001.txt",
+    "pages": 69
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5066",
+  "dockets": [
+   "RD27-3-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Norman L. Barfoot re North American Electric Reliability Corporation's 11/16/2026 Petition for Approval of Reliability Standards to Support the Integration of Computational Load under RD27-3.",
+  "title": "Comments of Norman L. Barfoot re North American Electric Reliability Corporation's 11/16/2026 Petition for Approval of Reliability Standards to Support the…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5066",
+  "files": [
+   {
+    "label": "Barfoot_Comments_RD27-3.pdf",
+    "bytes": 45599,
+    "sha256": "1c86c08cd93d11572d2e065834daafc4a2aecdefadbe50653639feae2a8690bc",
+    "text": "sources/filings/text/20261217-5066_001.txt",
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5081",
+  "dockets": [
+   "ER27-531-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Vanderpool Energy Design LLC",
+  "description": "Comments of Vanderpool Energy Design LLC re PJM Interconnection, L.L.C.’s proposed tariff revisions addressing large loads under ER27-531.",
+  "title": "Comments of Vanderpool Energy Design LLC re PJM Interconnection, L.L.C.’s proposed tariff revisions addressing large loads",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5081",
+  "files": [
+   {
+    "label": "Untitled document (1) (4).pdf",
+    "bytes": 48686,
+    "sha256": "50319c63db1cc7494a1560b0d11bb240f6c1702d976ef7d65138d455debcd61b",
+    "text": "sources/filings/text/20261217-5081_001.txt",
+    "pages": 2
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5107",
+  "dockets": [
+   "RD27-3-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Persistence Analytics Group LLC regarding evidence continuity and material-change revalidation for computational load reliability standards under RD27-3.",
+  "title": "Comments of Persistence Analytics Group LLC regarding evidence continuity and material-change revalidation for computational load reliability standards",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5107",
+  "files": [
+   {
+    "label": "PAG_Comments_FERC_RD27-3-000_2026-12-17.pdf",
+    "bytes": 33236,
+    "sha256": "7d162b5c0a24dd67a13d06eda9e0b43460ab2428aaf59048080c370b225fb12f",
+    "text": "sources/filings/text/20261217-5107_001.txt",
+    "pages": 3
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5112",
+  "dockets": [
+   "RD27-3-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Individual No Affiliation",
+  "description": "Persistence Analytics Group LLC submits Certificate of Service for the 12/17/2026 comments regarding evidence continuity and material-change revalidation for computational load reliability standards under RD27-3.",
+  "title": "Persistence Analytics Group LLC submits Certificate of Service for the 12/17/2026 comments regarding evidence continuity and material-change revalidation…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5112",
+  "files": [
+   {
+    "label": "PAG_RD27-3-000_Supplemental_Certificate_of_Service.pdf",
+    "bytes": 58133,
+    "sha256": "e0b38b8496dc466e37202951ab3bc5d97b91559b9541f562b037f65c874fdf90",
+    "text": "sources/filings/text/20261217-5112_001.txt",
+    "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5199",
+  "dockets": [
+   "EL26-70-000",
+   "ER27-526-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Hoosier Energy Rural Electric Cooperative, Inc.",
+  "description": "Motion to Intervene and Comments of Hoosier Energy Rural Electric Cooperative, Inc. on the Large Load Review, Cost Recovery and Transmission Services Filing by the Midcontinent Independent System Operator, Inc. et al. under ER27-526 et al.",
+  "title": "Motion to Intervene and Comments of Hoosier Energy Rural Electric Cooperative, Inc. on the Large Load Review, Cost Recovery and Transmission Services Filing…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5199",
+  "files": [
+   {
+    "label": "MTI and Comments in MISO Large Load Filing ER27-526 12-17-26.pdf",
+    "bytes": 216511,
+    "sha256": "515a65e116bdcb1c888c90d35d910af27c336b85660a1dd36c47f06f4b5e014d",
+    "text": "sources/filings/text/20261217-5199_001.txt",
+    "pages": 30
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5210",
+  "dockets": [
+   "RD27-3-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Advocates for Consumer Regulated Electricity",
+  "description": "Comments of Advocates for Consumer Regulated Electricity in response to North American Electric Reliability Corporation's 11/16/2026 Petition for Approval of Reliability Standards to Support the Integration of Computational Load under RD27-3.",
+  "title": "Comments of Advocates for Consumer Regulated Electricity in response to North American Electric Reliability Corporation's 11/16/2026 Petition for Approval…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5210",
+  "files": [
+   {
+    "label": "20261217 FERC Comments re NERC Large Load Integration.pdf",
+    "bytes": 35994,
+    "sha256": "a7ef3314366abc581c0004a1b3fd62972b94bba75e43c5e6245b94fa91afe6c0",
+    "text": "sources/filings/text/20261217-5210_001.txt",
+    "pages": 1
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5216",
+  "dockets": [
+   "RD27-3-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Yung-Fu Chiang in support of approval of the proposed Computational Load Reliability Standards under RD27-3.",
+  "title": "Comments of Yung-Fu Chiang in support of approval of the proposed Computational Load Reliability Standards",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5216",
+  "files": [
+   {
+    "label": "FERC_RD27-3-000_Comments_Yung-Fu_Chiang_FINAL_ORCID_20261218.pdf",
+    "bytes": 71530,
+    "sha256": "a20f48d1b21dae3cba5b3f9e5bcee4f15e140aa082c5bf3d01490404f53c9809",
+    "text": "sources/filings/text/20261217-5216_001.txt",
+    "pages": 1
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5256",
+  "dockets": [
+   "RD27-3-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "EdgeConneX, Inc.",
+  "description": "Motion to Intervene and Comments of EdgeConneX, Inc. re North American Electric Reliability Corporation's Petition for Approval of Reliability Standards to Support the Integration of Computational Load and Request for Expedited Action under RD27-3.",
+  "title": "Motion to Intervene and Comments of EdgeConneX, Inc. re North American Electric Reliability Corporation's Petition for Approval of Reliability Standards to…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5256",
+  "files": [
+   {
+    "label": "ECX FERC RD27-3-000 Motion to Intervene and Comments 12.17.2026.pdf",
+    "bytes": 220002,
+    "sha256": "e1b95a71fa03ffba090e92a41ea9956cfcca8da703f44a3ab2ae487ad87b2756",
+    "text": "sources/filings/text/20261217-5256_001.txt",
+    "pages": 13
+   },
+   {
+    "label": "ECX FERC RD27-3-000 Cover Letter 12.17.26.pdf",
+    "bytes": 150870,
+    "sha256": "8ee843f1884fc165920cb5ce64fbc2f5bc5be1bdf72b6b570d743bcd0e15c5bb",
+    "text": "sources/filings/text/20261217-5256_002.txt",
+    "pages": 1
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5302",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "PJM Power Providers GroupElectric Power Supply Association",
+  "description": "Protest of the PJM Power Providers Group and the Electric Power Supply Association to the Complaint Requesting Fast-Track Processing filed on 11/27/2026, by the Office of the Ohio Consumers’ Counsel et al. under EL27-21.",
+  "title": "Protest of the PJM Power Providers Group and the Electric Power Supply Association to the Complaint Requesting Fast-Track Processing filed on 11/27/2026, by…",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5302",
+  "files": [
+   {
+    "label": "FINAL_P3 and EPSA Protest_JCA Complaint_12.17.26.pdf",
+    "bytes": 273533,
+    "sha256": "e2204452f28a921d74282258e18568d7abdf6bf86de87ff0c3a58df3ac900df0",
+    "text": "sources/filings/text/20261217-5302_001.txt",
+    "pages": 11
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5306",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "PJM Interconnection, L.L.C.",
+  "description": "PJM Interconnection, L.L.C. submits Response to 11/27/2026 Complaint of Office of the Ohio Consumers’ Counsel et al. under EL27-21.",
+  "title": "PJM Interconnection, L.L.C. submits Response to 11/27/2026 Complaint of Office of the Ohio Consumers’ Counsel et al",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5306",
+  "files": [
+   {
+    "label": "20261217-el27-21-000.pdf",
+    "bytes": 361177,
+    "sha256": "5a2d735980b2dcc2e18212043cc6d1b0eb64909665bbb5aeaed5c9b4a8a0a6f0",
+    "text": "sources/filings/text/20261217-5306_001.txt",
+    "pages": 28
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5321",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Charles W. Robinson, Jr. re the capacity planning and large-load forecasting and recommendations for review standards to be used in approving new projects under EL27-21.",
+  "title": "Comments of Charles W. Robinson, Jr. re the capacity planning and large-load forecasting and recommendations for review standards to be used in approving…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5321",
+  "files": [
+   {
+    "label": "FERC_EL27-21_Capacity_Planning_Reference_2026-12-16.pdf",
+    "bytes": 47457,
+    "sha256": "100feae25a382b9412509bb1ca2526c220035378eef45f59f12c9179af513ab4",
+    "text": "sources/filings/text/20261217-5321_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5355",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Sierra ClubNatural Resources Defense CouncilCenter for Progressive Reform ,",
+  "description": "Comments of Sierra Club et al. in support of complaints filed by Exelon Corporation et al. under EL27-11 et al.",
+  "title": "Comments of Sierra Club et al. in support of complaints filed by Exelon Corporation et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5355",
+  "files": [
+   {
+    "label": "Comments of PIOs on Exelon and JCA Complaints.pdf",
+    "bytes": 326578,
+    "sha256": "722fecd87e97f32fda2766053c3e04c2dc0b9212b56da3cfa2749741d0754600",
+    "text": "sources/filings/text/20261217-5355_001.txt",
+    "pages": 28
+   }
+  ]
+ },
+ {
+  "accession": "20261217-5360",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Duquesne Light Company",
+  "description": "Comments of Duquesne Light Company in support of the 11/27/2026 Complaint filed by the Joint Consumer Advocates under EL27-21.",
+  "title": "Comments of Duquesne Light Company in support of the 11/27/2026 Complaint filed by the Joint Consumer Advocates",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5360",
+  "files": [
+   {
+    "label": "Comments of Duquesne Light Company EL27-21.pdf",
+    "bytes": 254719,
+    "sha256": "3835cf6e42bc6d8a3704b9c39e7d147aa2b76fe34a8c7f0a7a6557419886b2a8",
+    "text": "sources/filings/text/20261217-5360_001.txt",
+    "pages": 9
    }
   ]
  }

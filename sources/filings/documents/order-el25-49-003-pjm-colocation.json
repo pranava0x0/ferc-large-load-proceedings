@@ -1,0 +1,74 @@
+{
+ "slug": "order-el25-49-003-pjm-colocation",
+ "summary": "FERC's Dec 17, 2026 order sustains the April 2026 and June 2026 PJM co-location orders on rehearing with a modified discussion, grants in part requests to clarify the June order, and accepts PJM's third compliance filing effective April 16, 2026. Citing the new BAAJA statute, it says FERC will set transmission rates for data centers in later orders.",
+ "ask": null,
+ "points": [
+  {
+   "point": "FERC keeps the results of the April and June 2026 orders while revising their reasoning.",
+   "quote": "we are modifying the discussion in the April 2026 Order and the discussion in the June 2026 Order and continue to reach the same result in these proceedings",
+   "pg": 6
+  },
+  {
+   "point": "FERC accepts PJM's third compliance filing, effective April 16, 2026.",
+   "quote": "PJM’s Third Compliance Filing complies with the directives of the December 2025 Order and April 2026 Order",
+   "pg": 6
+  },
+  {
+   "point": "Citing BAAJA section 2107, FERC defers transmission rates for data centers to later orders, including its rulings on the June compliance filings.",
+   "quote": "the Commission will further evaluate the appropriate rates for transmission services in future orders",
+   "pg": 6
+  },
+  {
+   "point": "FERC rejects Exelon and FirstEnergy's argument that the new services reach into state retail authority.",
+   "quote": "We continue to not be persuaded by their claims that FCD and NFCD transmission services infringe on state retail authority.",
+   "pg": 53
+  },
+  {
+   "point": "Non-firm service keeps a lower maximum rate than firm service.",
+   "quote": "We sustain the Commission’s finding in the June 2026 Order that the just and reasonable replacement rate should not charge the same maximum rate for NFCD transmission service and FCD transmission service.",
+   "pg": 84
+  },
+  {
+   "point": "Transmission owners reviewing a co-located load's controls and protection systems must follow Good Utility Practice.",
+   "quote": "we clarify that transmission owners are bound at all times by Good Utility Practice, including in review of necessary control technologies and/or protection systems.",
+   "pg": 96
+  },
+  {
+   "point": "A suspension after a control or protection misoperation lasts up to 120 days and can end sooner.",
+   "quote": "We clarify that the suspension of service is limited to a period of up to 120 days, but that service may resume earlier than 120 days following PJM’s and the relevant transmission owner’s approval.",
+   "pg": 104
+  },
+  {
+   "point": "An Interim NITS customer may rely on any co-located generator or behind-the-meter generator that is not a capacity resource.",
+   "quote": "Eligible Customers taking Interim NITS on behalf of Eligible Load may rely on any Co-Located Generator or BTMG that is not a Capacity Resource, as defined in PJM’s Tariff.",
+   "pg": 109
+  },
+  {
+   "point": "Asking for Interim NITS does not restart a pending NITS study.",
+   "quote": "the submission of the Interim NITS request does not restart the NITS study process.",
+   "pg": 114
+  }
+ ],
+ "throughLine": {
+  "relation": "implements",
+  "anchors": [
+   "e-2-interim-nits",
+   "e-2-paper-hearing-sets-the-rates",
+   "e-2-retail-btmg-netting-rewritten"
+  ],
+  "text": "Rules on rehearing of the June 18 PJM co-location order (E-2) and of the April compliance order, and accepts the compliance filing that carries out E-2's directives."
+ },
+ "themes": [
+  "colo",
+  "procedure"
+ ],
+ "figures": [
+  {
+   "label": "Longest suspension after a control or protection misoperation",
+   "value": 120,
+   "unit": "days",
+   "quote": "limited to a period of up to 120 days",
+   "pg": 104
+  }
+ ]
+}
