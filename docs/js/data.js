@@ -324,6 +324,15 @@ window.FERC_DATA = (function () {
       note: "CAISO's own notice, first-party. Confirms the straw proposal was posted August 12, 2026 and a public stakeholder meeting held August 19, and states that after the June 18 show cause order the Large Loads Initiative, launched January 2026, is the primary forum for evaluating tariff, policy and process changes. Its listed topics are transmission service to eligible customers on behalf of large loads, cost-shifting risk among transmission customers, co-location and behind-the-meter generation, and extending the new transmission services. Secondary coverage attributes named services and a 50 MW definition to the proposal document itself; that is a lead, not confirmed here, and stays in the verification queue.",
     },
 
+    elibraryRM264sheet: {
+      label: "FERC eLibrary docket sheet: RM26-4-000",
+      org: "FERC eLibrary",
+      tier: "ferc",
+      url: "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=RM26-4&sub_docket=000",
+      captured: "2026-12-19",
+      undated: true,
+      note: "Read in full (453 rows) on Dec 19, 2026. Since Oct 15 the sheet adds four individual comments, Persistence Analytics Group's Dec 2 comments and two Dec 16 interventions cross-filed from MISO's ER27-527 (Appian Way Energy Partners, Energy Trading Institute). No FERC issuance.",
+    },
     // ---- Sources added by the 2026-10-08 refresh --------------------------------------------------
     elibrary1008: {
       label: "FERC eLibrary docket sheets: EL26-67 to EL26-72 (-000 and -001), EL25-49-000 and -002, ER26-1479-002, AD26-7-000, RM26-4-000, ER26-3380-000",
@@ -1838,9 +1847,9 @@ window.FERC_DATA = (function () {
       venue: "FERC Docket RM26-4-000 (the DOE §403 rulemaking)",
       what: "The rulemaking DOE’s §403 directive opened, and the 3,500-plus pages of comment the orders were built on.",
       whySeparate: "Still open. Everything the six orders left unaddressed stays live here, which is what the record-to-rule crosswalk tracks.",
-      status: { asOf: "2026-10-19", line: "Open with no dated next step, and nothing new on it since the June 18 orders. FERC answered the directive with the six §206 orders rather than a rule, and its Oct 15 open meeting agenda carried no RM26-4 item. The record's substance now moves through the regional §205 filings the orders invited; the crosswalk in the ANOPR comments tracks which of the record's issues each order reached." },
+      status: { asOf: "2026-12-19", line: "Open with no dated next step. FERC has issued nothing in the docket since the June 18 orders: through Dec 19 the docket sheet adds only individual and consultant comments and two interventions cross-filed from MISO’s ER27-527. FERC answered the directive with the six §206 orders and has proposed no rule. The record's substance now moves through the regional §205 filings the orders invited; the crosswalk in the ANOPR comments tracks which of the record's issues each order reached." },
       next: { date: null, label: "No dated step" },
-      src: ["fercRM264", "doe403", "fr1014"],
+      src: ["fercRM264", "elibraryRM264sheet", "doe403"],
     },
     context: {
       label: "Market context",

@@ -2758,11 +2758,13 @@
 
   // comments-data.js is ~40% of the page's bytes and only the Comments tab reads it, so index.html
   // holds its stamped URL without downloading it. The script is fetched and executed here on first
-  // open. record-data.js (Filings and Commissioners) works the same way. The render waits for the script;
+  // open. record-data.js (Filings and Commissioners) and timeline-data.js (Timeline) work the same way. The render waits for the script;
   // if the tab was left before it arrived, the next activation renders synchronously instead, so
   // wireComments never writes a Comments hash over another tab's.
   var LAZY = {
     news: { link: "news-data", ready: function () { return !!D.media; }, what: "the news record" },
+    // core-data.js carries each event's date, track and title for the Overview; the bodies come with the tab.
+    timeline: { link: "tl-data", ready: function () { return !(D.timeline || []).some(function (e) { return e.body === undefined; }); }, what: "the timeline" },
     comments: { link: "cm-data", ready: function () { return !!window.FERC_COMMENTS; }, what: "the comment record" },
     filings: { link: "rec-data", ready: function () { return !!window.FERC_RECORD; }, what: "the filings record" },
     commissioners: { link: "rec-data", ready: function () { return !!window.FERC_RECORD; }, what: "the commissioners' record" },

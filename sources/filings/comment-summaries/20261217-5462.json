@@ -107,7 +107,7 @@
     }
   ],
   "provenance": {
-    "model": "claude",
+    "model": "claude-opus-5-5",
     "generated_at": "2026-12-18",
     "method": "main session, body text only",
     "verified": false
