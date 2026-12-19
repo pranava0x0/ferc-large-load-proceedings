@@ -12227,6 +12227,35 @@
    ]
   },
   {
+   "id": "filed-bd433cbe24",
+   "kind": "filed",
+   "who": "Svolgere Group LLC",
+   "title": "Svolgere asks PJM to define curtailment orders and state when suspended service resumes",
+   "text": "Svolgere supports faster service for large loads that accept enforceable curtailment and bear its cost. It asks PJM to define what a curtailment instruction contains, share its record and hear the customer before counting an event toward termination, and write into Part XI how long a suspension lasts and what must be fixed before service resumes. It also asks for an estimated date for firm service and a summary of service limits before a customer signs.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5160",
+   "locator": "PDF pp. 1 to 2",
+   "docs": [
+    {
+     "slug": "filing-er27-531-pjm-large-loads",
+     "group": "pjm-large-load"
+    },
+    {
+     "slug": "rec-20261214-5160",
+     "group": "pjm-large-load"
+    }
+   ],
+   "groups": [
+    "pjm-large-load",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "cost",
+    "flex",
+    "retail"
+   ]
+  },
+  {
    "id": "filed-fbdaeab4da",
    "kind": "filed",
    "who": "Community Organizations and Clean Energy Advocates",
