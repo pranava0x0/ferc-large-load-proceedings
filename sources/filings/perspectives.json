@@ -6424,6 +6424,24 @@
   },
   {
     "slugs": [
+      "filing-er27-531-pjm-large-loads",
+      "rec-20261214-5160"
+    ],
+    "theme": "Curtailment",
+    "title": "Svolgere asks PJM to define curtailment orders and state when suspended service resumes",
+    "speaker": "Svolgere Group LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Svolgere supports faster service for large loads that accept enforceable curtailment and bear its cost. It asks PJM to define what a curtailment instruction contains, share its record and hear the customer before counting an event toward termination, and write into Part XI how long a suspension lasts and what must be fixed before service resumes. It also asks for an estimated date for firm service and a summary of service limits before a customer signs.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5160",
+    "locator": "PDF pp. 1 to 2",
+    "stance": "supports with changes",
+    "quote": "I ask FERC to accept the filing subject to a compliance filing.",
+    "quote_page": 2,
+    "target": "PJM's large load filing"
+  },
+  {
+    "slugs": [
       "e-8-miso-el26-70-000",
       "rec-20261217-5444"
     ],

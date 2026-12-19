@@ -1,0 +1,161 @@
+{
+  "accession": "20261214-5160",
+  "filer": "Svolgere Group LLC",
+  "org_type": "other",
+  "target": "PJM's proposed Part XI transmission service for large loads (ER27-531)",
+  "overall_summary": "Svolgere Group supports letting large loads take service sooner if they meet enforceable curtailment requirements and bear the cost. It asks PJM to spell out what a curtailment instruction contains, to show a customer the record and take its comments before counting an event toward termination, and to state in Part XI how long a suspension lasts and what must be fixed before service resumes. It also asks PJM to give interim customers an estimated date for firm service and to summarize the service limits before a customer signs, and asks FERC to accept the filing subject to a compliance filing.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support giving large-load customers the option to take service sooner if they can meet enforceable curtailment requirements and bear the costs of that choice.",
+      "concern": "Supports faster, curtailable service for large loads that bear its cost.",
+      "bins": [
+        "rg:pjm",
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The operating instructions should include, at minimum, the required reduction or maximum withdrawal (in megawatts), manner in which to acknowledge, a backup channel if the primary channel is unavailable, an approximate length of time, and time at which load may begin to be restored.",
+      "concern": "Curtailment instructions should state the megawatts, a backup channel, the duration and the restore time.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "PJM should furnish the dispatch instruction or equipment record and the data PJM relied on, and provide an opportunity for the customer to comment.",
+      "concern": "Before counting an event toward termination, PJM should share its record and hear the customer.",
+      "bins": [
+        "pr:flex",
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "How long will the suspension last, and what has to be fixed before service resumes? Put those answers in § 719.5.",
+      "concern": "Part XI should state the suspension length and the fixes needed to resume.",
+      "bins": [
+        "pr:flex",
+        "pr:colo"
+      ],
+      "page": 1
+    },
+    {
+      "id": 5,
+      "text": "Neither approval appears in proposed § 719.5.",
+      "concern": "The Co-Location Order's PJM and transmission owner approvals for resumption are missing from the tariff.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 1
+    },
+    {
+      "id": 6,
+      "text": "A customer paying to keep backup generation available needs a date it can plan around.",
+      "concern": "Interim customers need an estimated date for conversion to firm service.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 7,
+      "text": "PJM should provide customers with an overview of these provisions, including order of curtailment, the five-year restriction, the separate eligibility restriction on Contract Demand service, and the changes that may require a new study, prior to entering into an agreement.",
+      "concern": "PJM should summarize the service limits before a customer signs.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 8,
+      "text": "I ask FERC to accept the filing subject to a compliance filing.",
+      "concern": "Asks FERC to accept the filing subject to a compliance filing.",
+      "bins": [
+        "rg:pjm"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:pjm",
+      "name": "Accept PJM's filing subject to compliance",
+      "stance": "support",
+      "description": "The filer supports faster service for large loads that accept enforceable curtailment and bear its cost, and asks FERC to accept the filing subject to a compliance filing that adds suspension, resumption, operating and disclosure terms.",
+      "quote_ids": [
+        1,
+        8
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Define curtailment instructions and review before termination",
+      "stance": "mixed",
+      "description": "The filer asks that curtailment instructions state the reduction in megawatts, how to acknowledge, a backup channel, the expected length and the restore time. Before an event counts toward termination, PJM should share its record, take the customer's comments and explain its decision in writing, and Part XI should state how long a suspension lasts and what must be fixed to resume.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Put the Co-Location Order's resumption approvals in the tariff",
+      "stance": "mixed",
+      "description": "For co-located load suspended after equipment misoperation, the filer says paragraph 524 of the Co-Location Order calls for PJM to approve resumption and the transmission owner to approve the controls, and neither approval appears in proposed section 719.5.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Give interim customers a date for firm service",
+      "stance": "mixed",
+      "description": "The filer asks PJM to list remaining tasks once upgrades are in service, estimate when firm service begins, and explain any change to that date and who is responsible.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Disclose service limits before signing",
+      "stance": "mixed",
+      "description": "The filer asks PJM to summarize the order of curtailment, the five-year restriction, the Contract Demand eligibility limit and the changes that can force a new study before a customer signs, and to apply the same disclosure and review steps to similar customers.",
+      "quote_ids": [
+        3,
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-19",
+    "method": "main session, body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5160",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-531-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5160_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "pjm"
+    ]
+  }
+}
