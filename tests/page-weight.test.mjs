@@ -18,7 +18,7 @@ const html = readFileSync(join(docs, "index.html"), "utf8");
 const app = readFileSync(join(docs, "js", "app.js"), "utf8");
 
 test("secondary records have stamped URLs but are not fetched on Overview", () => {
-  for (const [id, file] of [["news-data", "news-data.js"], ["cm-data", "comments-data.js"], ["rec-data", "record-data.js"]]) {
+  for (const [id, file] of [["news-data", "news-data.js"], ["tl-data", "timeline-data.js"], ["cm-data", "comments-data.js"], ["rec-data", "record-data.js"]]) {
     const refs = html.split("\n").filter(line => line.includes("js/" + file + "?"));
     assert.equal(refs.length, 1, file + " must have just one reference");
     assert.ok(refs[0].includes('<template id="' + id + '" data-src="js/' + file + '?v='));
@@ -39,7 +39,9 @@ test("blocking first-load assets stay under the gzip budget", () => {
   // Raised from 228 to 232 KB on 2026-12-17: the Dec 17 sweep and its evening pass (the E-1 order, the EL27-21
   // answers, the RD27-3 comments) measure 229.3 KB (index 12, styles 24, data 127, route 1, app 65). Moving
   // older timeline events or source notes out of core-data.js is still the backlog item; this is not a fix.
-  const BUDGET = 232 * 1024;
+  // Lowered from 232 to 204 KB on 2026-12-19: Timeline event bodies (33 KB gzip) moved to timeline-data.js,
+  // loaded when the Timeline tab opens. First load measured 197.9 KB (index 12, styles 24, data 95, route 1, app 65).
+  const BUDGET = 204 * 1024;
   assert.ok(gz <= BUDGET, `blocking first-load weight is ${Math.round(gz / 1024)} KB gzip across ${files.join(", ")}; budget ${BUDGET / 1024} KB`);
 });
 

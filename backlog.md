@@ -347,7 +347,7 @@ Recommended next steps, in order:
 - **Read the Dec 8 consolidation motion (2026-12-13, low).** The motion to consolidate ER27-25, ER27-526 and
   ER26-3552 is in the reading room and not on the Timeline. (The two court petitions on the backstop order are
   on the Timeline since the Dec 11 refresh.)
-- **First-load budget headroom (2026-12-14, medium).** `tests/page-weight.test.mjs` caps index, styles, core
+- ~~**First-load budget headroom (2026-12-14, medium).**~~ Done 2026-12-19 (see the high item at the end). `tests/page-weight.test.mjs` caps index, styles, core
   data, route and app at 220 KB gzip. Main reached 219.7 KB on Dec 11 and the Dec 13 merge sits under it by
   well under 1 KB after trimming new copy. Each refresh adds timeline text to `core-data.js`; move older
   timeline events or source notes out of the first-load file, or raise the budget on purpose with a note.
@@ -378,6 +378,6 @@ Recommended next steps, in order:
   `#compare`, so the opened row cannot be shared.
 - **Section tests read the source text (low).** Two tests in `tests/sections.test.mjs` assert that a
   rule or redirect is written, not that it works; `tools/uat-playwright.mjs` is the working check.
-- **First-load weight is 224 KB gzip against a cap raised to 228 KB (high).** `core-data.js` is 122 KB of it.
-  Move a table that only one lazy panel reads (the filing matrix, the comment-date board's history, or the
-  commissioner statements) into its own deferred script, as `news-data.js` already is, then lower the cap.
+- ~~**First-load weight is 224 KB gzip against a cap raised to 228 KB (high).**~~ Done 2026-12-19: Timeline event
+  bodies (33 KB gzip) moved from `core-data.js` to `timeline-data.js`, loaded when the Timeline tab opens. First
+  load is 197.9 KB gzip and the cap is 204 KB.
