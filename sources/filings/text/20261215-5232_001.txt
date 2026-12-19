@@ -1,0 +1,886 @@
+--- PAGE 1 ---
+December 15, 2026 
+ 
+The Honorable Debbie-Anne A. Reese 
+Secretary 
+Federal Energy Regulatory Commission 
+888 First Street, N.E. 
+Washington, D.C.  20426 
+ 
+Re: 
+Southwest Power Pool, Inc., Docket No. ER27-____-000 
+Submission of Tariff Revisions to Implement Uninstructed Load Deviation 
+Charges for Conditional High Impact Large Loads 
+ 
+Dear Secretary Reese:  
+ 
+ 
+Pursuant to Section 205 of the Federal Power Act (“FPA”), 16 U.S.C. § 824d, 
+and Section 35.13 of the Federal Energy Regulatory Commission’s (“Commission”) 
+Regulations, 18 C.F.R. § 35.13, Southwest Power Pool, Inc. ("SPP"), as authorized by 
+its independent Board of Directors, submits revisions to Attachment AE of the Open 
+Access Transmission Tariff (“Tariff”)1 to incentivize Conditional High Impact Large 
+Loads (“CHILL”) to comply with a Maximum Load Withdrawal Instruction, by 
+instituting Uninstructed Load Deviation (“ULD”)2 charges should CHILLs fail to 
+comply with an issued instruction. 
+ 
+SPP is requesting that the Commission issue an order in this docket as soon as 
+practicable, but not later than March 15, 2027, which is approximately 90 days after 
+submission of this filing. SPP requests an effective date of “12/31/9998”3 for the Tariff 
+Records submitted in this filing in order to allow SPP staff to develop, test, and move 
+the proposed revisions into the production phase of SPP’s software systems. SPP will 
+ 
+1  
+Southwest Power Pool, Inc., Open Access Transmission Tariff, Sixth Revised 
+Volume No. 1.  References in this filing to "Tariff" refer to the version of SPP’s 
+Tariff currently in effect.  "Proposed Tariff" refers to a version reflecting the 
+revisions proposed in this filing. All capitalized terms not otherwise defined in 
+this filing shall have the definitions assigned by the Tariff. 
+2  
+Uninstructed Load Deviation is defined as “[t]he Megawatt quantity by which 
+a CHILL’s Reported Load at the end of a Dispatch Interval deviates from the 
+instruction issued by the local transmission operator or Transmission Provider.” 
+Proposed Tariff, Attachment AE, Section 1.1 U. 
+3  
+See, e.g., Implementation Guide for Electronic Filing of Parts 35, 154, 284, 300, 
+and 341 Tariff Filings at 10 (Nov. 14, 2016) (“If the effective date is not known 
+at the time of the filing, such as the effective date is contingent on FERC 
+approval . . . the date of 12/31/9998 must be used.”).
+--- PAGE 2 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 2 
+ 
+ 
+submit a filing with the Commission specifying a precise effective date prior to 
+implementation.  SPP will work as quickly as practicable to technologically implement 
+the Tariff revisions proposed herein. As of the date of this filing, implementation is 
+targeted for the second quarter of 2028. 
+ 
+SPP respectfully requests waiver of the Commission’s timing requirements to 
+allow these tariff revisions to be effective more than 120 days after the date of filing.    
+ 
+I. 
+STAKEHOLDER APPROVAL 
+ 
+The proposed Tariff revisions were reviewed and approved through the SPP 
+stakeholder process, including meetings of the: Market Working Group (“MWG”) on 
+August 18-19, 2026 and November 18, 2026;4 Operating Reliability Working Group 
+(“ORWG”) on September 2, 2026;5 Regional Tariff Working Group ("RTWG") on 
+September 24, 2026;6 and Markets and Operations Policy Committee (“MOPC”) on 
+ 
+4  
+See MWG Minutes, dated August 18-19, 2026, at Agenda Item 9 posted at: 
+https://www.spp.org/documents/77583/mwg%20minutes%2020260818-
+19.pdf. See also MWG Minutes, dated November 18, 2026, at Agenda Item 10 
+posted at: 
+ 
+https://spp.org/Documents/78445/MWG%20Meeting%20Minutes%20202611
+18.pdf. The MWG develops and oversees policies and procedures related to the 
+Integrated Marketplace protocols that define SPP’s wholesale markets, 
+including energy and operating reserve, congestion management, congestion 
+hedging, demand response and market power mitigation. The MWG proposes 
+changes to the SPP Tariff and other governing documents to implement 
+suggested market changes. 
+5  
+See ORWG Minutes, dated September 2, 2026, at Agenda Item 6 posted at: 
+https://www.spp.org/documents/77750/orwg%20meeting%20minutes%20202
+60902.pdf. The ORWG develops and oversees policies and procedures related 
+to the reliable and secure operation of the Bulk Electric System within SPP’s 
+Reliability Coordinator, Balancing Authority and Reserve Sharing Group 
+footprints. The ORWG ensures these operating policies are consistent with 
+North American Electric Reliability Corporation and regional reliability 
+standards. 
+6  
+See RTWG Minutes, dated September 24, 2026, at Agenda Item 9a posted at: 
+https://www.spp.org/documents/77942/rtwg%20meeting%20minutes%20202
+60924.pdf. The RTWG develops, implements and oversees SPP’s Open Access 
+Transmission Tariff. The RTWG provides input on regulatory or 
+implementation issues not specifically covered by the tariff and issues where 
+there may be conflicting or differing interpretations of the Tariff.
+--- PAGE 3 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 3 
+ 
+ 
+October 13-14, 2026.7 While SPP recognizes that stakeholder approval does not by 
+itself cause a filing to be just and reasonable, SPP requests that the Commission extend 
+appropriate deference to the wishes of SPP’s stakeholders, consistent with Commission 
+precedent.8 
+ 
+II.  
+BACKGROUND, PURPOSE, AND JUSTIFICATION FOR PROPOSED 
+TARIFF REVISIONS  
+ 
+On February 10, 2026, SPP submitted revisions to the Tariff to add Conditional 
+High Impact Large Load Service (“CHILLS”), which is available to a portion of a High 
+Impact Large Load (“HILL”) eligible to connect to the Transmission System and 
+willing to be served with non-firm conditional transmission service.9 A key condition 
+of CHILLS is that CHILLs agree to be curtailable under certain conditions.10 On June 
+ 
+7  
+See MOPC Meeting Minutes, dated October 13-14, 2026, at Agenda Item 2.b.vi 
+posted at: https://www.spp.org/spp-documents-filings/?id=532303. The MOPC 
+consists of a representative officer or employee from each SPP Member and 
+reports to the SPP Board. Its responsibilities include recommending 
+modifications to the SPP Tariff. See Southwest Power Pool, Inc., Bylaws, First 
+Revised Volume No. 4 at Section 6.1. 
+8  
+The Commission has previously recognized that provisions approved through 
+RTO stakeholder processes are due deference. See Sw. Power Pool, Inc., 127 
+FERC ¶ 61,283, at P 33 (2009) (noting that the Commission "accord[s] an 
+appropriate degree of deference to RTO stakeholder processes"); New Eng. 
+Power Pool, 105 FERC ¶ 61,300, at P 34 (2003) (Commission approval of 
+transmission cost allocation proposal based upon an extensive and thorough 
+stakeholder process); Policy Statement Regarding Regional Transmission 
+Groups, 1991-1996 FERC Stats. & Regs., Preambles ¶ 30,976, at 30,872 (1993) 
+(the Commission will afford the appropriate degree of deference to the 
+stakeholder approval process). The Commission’s deference to RTO 
+stakeholder processes has been upheld by the courts. See Pub. Serv. Comm’n of 
+Wis. v. FERC, 545 F.3d 1058, 1062-63 (D.C. Cir. 2008) (noting the 
+Commission often gives weight to RTO proposals that reflect the position of 
+the majority of the RTO’s stakeholders) (quoting Am. Elec. Power Serv. Corp. 
+v. Midwest Indep. Transmission Sys. Operator, Inc., 122 FERC ¶ 61,083, at P 
+172 (2008)). 
+ 
+9  
+Submission of Tariff Revisions to Add Conditional High Impact Large Load 
+Service of Southwest Power Pool, Inc., Docket No. ER26-1323-000 (Feb. 10, 
+2026) (“CHILLS Filing”). 
+10  
+Tariff, Attachment AE, Sections 2.22.1(c)-(d).
+--- PAGE 4 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 4 
+ 
+ 
+5, 2026, the Commission issued an order accepting the CHILLS Filing, to be effective 
+July 1, 2026, subject to SPP submitting a compliance filing.11 
+ 
+On November 19, 2026,12 SPP submitted revisions to the Tariff to establish 
+Price Adaptive Load Service (“PALS”), 13 another new non-firm transmission service. 
+A key part of SPP’s PALS proposal is to allow flexible loads (i.e., Price Adaptive Loads 
+(“PALs”))14 to participate in the Integrated Marketplace as fully dispatchable demand 
+in both the Day-Ahead Market and Real-Time Balancing Market (“RTBM”). That 
+filing is currently pending with the Commission. The PALS filing included a ULD 
+mechanism to provide a significant deterrent for a PAL’s failure to operate within their 
+established operating tolerance.  
+ 
+ 
+With these proposed Tariff changes, SPP seeks to establish a ULD mechanism 
+for CHILLs that fail to comply with an instruction to reduce their withdrawals. PALS 
+and CHILLS are similar in that each is a non-firm transmission service that provides a 
+mechanism for SPP to limit the associated load’s Energy withdrawal. In both cases, 
+SPP may instruct the load (CHILLs or PALs) to reduce its withdrawals. For CHILLs, 
+there are currently no immediate settlement consequences for noncompliance with 
+instructions to reduce withdrawals, and the costs of noncompliance are generally 
+absorbed by the market as a whole.  
+ 
+SPP proposes to adapt and include some core elements of the PALS ULD 
+proposal for CHILLS. Throughout the stakeholder process for ULD, SPP staff 
+proceeded with the intent that ULD would include mechanisms for both CHILLs and 
+PALs. As there was an earlier Commission deadline to file PALS, SPP filed that first 
+ 
+11  
+Sw. Power Pool, Inc., 195 FERC ¶ 61,196 (2026) (“CHILLS Order”). SPP 
+submitted its compliance filing on July 6, 2026, which was accepted by the 
+Commission on October 26, 2026. 
+12  
+Submission of Tariff Revisions to Add Price Adaptive Load Service of 
+Southwest Power Pool, Inc., Docket No. ER27-578-000 (Nov. 19, 2026) 
+(“PALS Filing”). 
+13  
+PALS Filing at Proposed Tariff, Part I, Section 1, Definition of Price Adaptive 
+Load Service (“A type of transmission service available to serve a Price 
+Adaptive Load at a delivery point, in whole or in part, as described in 
+Attachment BG and Part VIII of the Tariff.”).  
+14  
+PALS Filing at Proposed Tariff, Part I, Section 1, Definition of Price Adaptive 
+Load (“A commercial or industrial load, or a portion of a commercial or 
+industrial load, at a delivery point that is eligible to connect to the Transmission 
+System and receive PALS as defined in Attachment BG and Part VIII of the 
+Tariff.”)."
+--- PAGE 5 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 5 
+ 
+ 
+and separately from ULD for CHILLS. SPP is independently submitting the ULD 
+proposal for CHILLS in the instant filing. In the event that the Commission accepts 
+both the instant filing and the PALS Filing, SPP will submit a clean-up filing to ensure 
+that both PALS-specific and CHILLS-specific ULD language are included in the 
+Tariff. 
+ 
+ 
+For CHILLS, SPP proposes to define a Maximum Load Withdrawal Instruction 
+as “[a]n instruction issued to a CHILL by the local transmission operator or the 
+Transmission Provider containing the load withdrawal maximum to be achieved and 
+maintained, until otherwise directed.”15 SPP proposes to use this definition to clarify 
+the expectations for CHILLs that receive an instruction to reduce their withdrawals, 
+replacing Curtailment instruction in Attachment AE, Section 2.22.1(e) with Maximum 
+Load Withdrawal Instruction.16 SPP proposes to clarify that following the issuance of 
+a Maximum Load Withdrawal Instruction, the CHILL must ramp down to the load 
+withdrawal maximum at a rate, as outlined in the Market Protocols, and maintain an 
+output lower than the load withdrawal maximum, until otherwise directed by SPP or a 
+local transmission operator.17 SPP also proposes to clarify that if following the issuance 
+of an initial Maximum Load Withdrawal Instruction a subsequent Maximum Load 
+Withdrawal Instruction is issued, the CHILL may adjust its withdrawals to the new 
+load withdrawal maximum.18 These changes are just and reasonable and not unduly 
+discriminatory or preferential because they provide specificity in when ULD charges 
+are applied, and they only apply after the Market Participant has been issued a 
+Maximum Load Withdrawal Instruction. 
+ 
+ 
+One of the differences between CHILLS and PALS is that CHILLs receive 
+Maximum Load Withdrawal Instructions, which contain load withdrawal maximums 
+but no minimums, and PALs receive Dispatch Instructions and must withdraw inside 
+of an operating tolerance. While ULD for CHILLS does not propose that CHILLs be 
+penalized for withdrawing less than the load withdrawal maximum issued by the 
+Maximum Load Withdrawal Instruction,19 SPP does propose to require the Market 
+Participant to notify SPP when it anticipates the CHILL’s Real-Time load withdrawal 
+amount will be at least 10 Megawatts less than directed by the Maximum Load 
+ 
+15  
+Proposed Tariff, Attachment AE, Section 1.1 M. 
+16  
+Proposed Tariff, Attachment AE, Section 2.22.1(e). 
+17  
+Id. 
+18  
+Proposed Tariff, Attachment AE, Section 2.22.1(e)(i). 
+19  
+Proposed Tariff, Attachment AE, Section 6.7.2(2)(a).
+--- PAGE 6 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 6 
+ 
+ 
+Withdrawal Instruction in a Dispatch Interval.20 This notification requirement is just 
+and reasonable and not unduly discriminatory as unexpectedly large decreases in load 
+may cause reliability challenges, especially with large loads that have a large effect on 
+system operations.  
+ 
+SPP proposes a new Section 6.7.1 of Attachment AE to clarify when the ULD 
+charge applies.21 Under Section 6.7.1, a ULD charge applies when a CHILL deviates 
+from a Maximum Load Withdrawal Instruction issued by the Transmission Provider, 
+or issued by a local transmission operator and communicated to the Transmission 
+Provider. The charge is calculated under Attachment AE, Section 8.6.49 and distributed 
+under Attachment AE, Section 8.6.50. 
+ 
+ SPP proposes new Section 6.7.2 of Attachment AE that describe special rules 
+for ULD charges for CHILLs. Here, SPP proposes to specify that if the Maximum Load 
+Withdrawal Instruction (including a subsequent Maximum Load Withdrawal 
+Instruction) becomes effective inside of a Dispatch Interval, the ULD charge will not 
+apply until the next interval.22 A ULD charge applies beginning with the first full 
+Dispatch Interval that starts at or after the effective time of the Maximum Load 
+Withdrawal Instruction. until such instruction is no longer in effect.23 Further, a ULD 
+charge will only apply when a CHILL’s Reported Load exceeds the load withdrawal 
+maximum in the Maximum Load Withdrawal Instruction.24 SPP proposes to specify 
+that the ULD MW amount in a Dispatch Interval will be equal to the greater of zero 
+and the difference between the CHILL's Reported Load in the Dispatch Interval and 
+the load withdrawal maximum, divided by 12.25 Dividing by 12 converts the five-
+minute MW deviation into a MWh quantity so that it can be settled against a $/MWh 
+price. These changes are just and reasonable as they specify the first reasonably 
+available Dispatch Interval for ULD application and reasonable clarifications on the 
+calculations. 
+ 
+ 
+20  
+Proposed Tariff, Attachment AE, Section 2.22.1(e)(ii). 
+21  
+SPP also filed a version of this section as Proposed Tariff, Attachment AE, 
+Section 6.7.1 as part of the ULD language for PALS. If the Commission accepts 
+both the instant filing and the PALS filing, SPP will submit a clean-up filing to 
+unify the proposals.  
+22  
+Proposed Tariff, Attachment AE, Section 6.7.2(1). 
+23  
+Id. 
+24  
+Proposed Tariff, Attachment AE, Section 6.7.2(2). 
+25  
+Proposed Tariff, Attachment AE, Section 6.7.2(3).
+--- PAGE 7 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 7 
+ 
+ 
+SPP proposes to modify the Reliability Unit Commitment (“RUC”) make whole 
+payment deviation distribution MW calculations in Attachment AE, Section 
+8.6.7(A)(2)(a). RUC make whole payment distribution is how SPP determines who 
+pays for RUC make whole payments. SPP proposes that when a CHILL is issued a 
+Maximum Load Withdrawal Instruction requiring the CHILL to deviate from its Day-
+Ahead Market cleared amounts, for any Dispatch Interval between the issuance of the 
+Maximum Load Withdrawal Instruction and the time the Maximum Load Withdrawal 
+Instruction is no longer in effect, the deviation distribution MW calculations will limit 
+a CHILL’s deviations from its Day-Ahead Market cleared amounts to Real-Time load 
+in excess of Day-Ahead Market cleared amounts.26 This means that this section applies 
+from the time that the Maximum Load Withdrawal Instruction is issued until the 
+instruction is no longer in effect. The modification is just and reasonable and not unduly 
+discriminatory because if a Maximum Load Withdrawal Instruction has been issued, 
+then it is because of an identified need for the CHILL to reduce MW withdrawals, so a 
+downward load deviation from a Day-Ahead Market cleared amount that results from 
+the CHILL achieving the load withdrawal maximum progressively, as directed by the 
+Maximum Load Withdrawal Instruction is helping the system and avoiding RUC 
+commitments.  
+ 
+Similar to PALS, the penalty for ULD is intended to provide a significant 
+deterrent for failing to follow Maximum Load Withdrawal Instructions. Withdrawal 
+beyond the load withdrawal maximum will be charged at a bounded Locational 
+Marginal Price (“LMP”) (floored at $50/MWh and capped at $2,000/MWh) multiplied 
+by a deviation factor that increases from 2.0 to 5.0 as the CHILL’s deviation from the 
+load withdrawal maximum issued by the Maximum Load Withdrawal Instruction 
+grows relative to the CHILL’s Reserved Capacity.27 The lower bound is intended to 
+maintain the deterrence factor during low LMPs.28 The upper bound is equal to the hard 
+cap on Energy Offers that can set LMP.29  
+ 
+When the Real-Time LMP is negative, a load is paid for each additional MWh 
+it withdraws through the RTBM energy settlement. To remove this incentive, a net 
+revenue adjustment equal to the absolute value of the negative LMP is added to the 
+ULD charge, offsetting the RTBM payment so that a CHILL cannot profit from 
+ 
+26  
+Proposed Tariff, Attachment AE, Section 8.6.7(A)(2)(a). 
+27  
+Proposed Tariff, Attachment AE, Section 8.6.49. 
+28  
+Proposed Tariff, Attachment AE, Section 8.6.49(1)(b)(i). 
+29  
+Proposed Tariff, Attachment AE, Section 8.6.49(1)(b)(iii). The $2,000 hard cap 
+on Offers used to set LMP is found at Attachment AF, Section 3.2(K) of the 
+Tariff.
+--- PAGE 8 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 8 
+ 
+ 
+withdrawing above its load withdrawal maximum.30 The $50/MWh floor on the 
+bounded LMP then makes sure the CHILL still faces a meaningful penalty. 
+ 
+The value of the deviation factor is calculated as the ULD MW quantity for a 
+Dispatch Interval divided by the CHILL’s Reserved Capacity.31 If the result of the 
+calculation is: (1) less than or equal to twenty five percent (25%), a deviation factor of 
+2.0 will apply; or (2) greater than twenty-five percent (25%), but less than or equal to 
+fifty percent (50%), a deviation factor of 3.0 will apply; or (3) greater than fifty percent 
+(50%), but less than or equal to seventy-five percent (75%), a deviation factor of 4.0 
+will apply; or (4) greater than seventy-five percent (75%), a deviation factor of 5.0 will 
+apply. The result is a range of penalty values from $100/MWh to $10,000/MWh. This 
+deviation factor is just and reasonable because using an LMP-based driver ensures that 
+the ULD charge is proportional to the locational value of the energy being withdrawn 
+and reflects underlying market scarcity, with higher LMPs resulting in higher charges. 
+ 
+ULD charges are credited to Asset Owners based on a load ratio share basis, 
+that excludes Asset Owners charged ULD.32 To accomplish this, SPP proposes a new 
+defined term, Uninstructed Load Deviation Adjusted Real-Time Load Ratio Share.33 
+The defined term removes the withdrawals of excluded Asset Owners from the load 
+ratio-share calculation so that the remaining shares are re-normalized. As a result, all 
+ULD charges collected are distributed in full to non-deviating Asset Owners, and the 
+mechanism remains revenue neutral to SPP. It is just and reasonable and not unduly 
+discriminatory to exclude Asset Owners charged ULD as to do otherwise would dilute 
+the deterrence impact of the charge by returning some of the money back to those 
+deviating Asset Owners who are paying the charge. Distribution of ULD charges will 
+help compensate other loads for increased LMPs should the CHILLs fail to follow the 
+Maximum Load Withdrawal Instruction. These charges also give CHILLs a strong 
+financial incentive not to exceed the Maximum Load Withdrawal Instruction and 
+ensure that other Market Participants do not bear the cost of CHILL deviations. 
+Because CHILLS is a transmission service, failure to curtail when directed may 
+constitute a Tariff violation, which carries additional penalties that incent CHILLs to 
+follow SPP’s instructions.  
+ 
+ 
+30  
+Proposed Tariff, Attachment AE, Section 8.6.49(1)(d). 
+31  
+Proposed Tariff, Attachment AE, Section 8.6.49(1)(c)(i). This calculation of a 
+ULD MW quantity does not divide by 12 and is only used in the Deviation 
+Factor calculations found in Attachment AE, Section 8.6.49(1)(c).   
+32  
+Proposed Tariff, Attachment AE, Section 8.6.50. 
+33  
+Proposed Tariff, Attachment AE, Section 1.1 U.
+--- PAGE 9 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 9 
+ 
+ 
+These changes are just and reasonable and not unduly discriminatory or 
+preferential because they provide a significant, immediate, and reasonable financial 
+deterrent against CHILLs failing to reduce load when instructed. Following these 
+instructions is important to maintain reliability as CHILLs need to reduce their load 
+when instructed.34 
+ 
+III.  
+DESCRIPTION OF TARIFF REVISIONS 
+ 
+A. 
+Attachment AE Section 1.1 (Definitions) 
+ 
+SPP proposes to add the following new definitions to Attachment AE: 
+ 
+Maximum Load Withdrawal Instruction 
+An instruction issued to a CHILL by the local transmission operator or 
+the Transmission Provider containing the load withdrawal maximum to 
+be achieved and maintained, until otherwise directed.35 
+ 
+Uninstructed Load Deviation (“ULD”) 
+The Megawatt quantity by which a CHILL’s Reported Load at the end 
+of a Dispatch Interval deviates from the instruction issued by the local 
+transmission operator or Transmission Provider. 
+ 
+Uninstructed Load Deviation Adjusted Real-Time Load Ratio 
+Share 
+The Real-Time Load Ratio Share that excludes all withdrawal MWs for 
+each Asset Owner that has a ULD charge.36  
+ 
+B. 
+Attachment AE Section 2.22.1 (Conditional High Impact Large 
+Load) 
+ 
+SPP proposes revisions to Section 2.22.1(e) of Attachment AE to specify that 
+in cases where the CHILL receives a Maximum Load Withdrawal Instruction, the 
+CHILL must (1) initiate a reduction in the Megawatts being withdrawn within the 
+amount of time specified in the Market Protocols, and ramp down to the instructed load 
+withdrawal maximum at a rate as outlined in the Market Protocols, and (2) maintain 
+ 
+34  
+CHILLS Filing at 28. 
+35  
+Proposed Tariff, Attachment AE, Section 1.1 M. 
+36  
+Proposed Tariff, Attachment AE, Section 1.1 U.
+--- PAGE 10 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 10 
+ 
+ 
+the load withdrawal maximum until otherwise directed by the Transmission Provider 
+or local transmission operator.37 The language further states: 
+ 
+(i)  
+Following the issuance of an initial Maximum Load Withdrawal 
+Instruction, if the CHILL receives a subsequent Maximum Load 
+Withdrawal Instruction with a load withdrawal maximum that 
+may allow, but does not require, the CHILL to increase its 
+withdrawal of Energy, the CHILL may increase its withdrawal 
+of Energy so long as it does not exceed the load withdrawal 
+maximum issued by the subsequent instruction.  
+(ii)  
+When a Market Participant anticipates that the CHILL’s load 
+withdrawal maximum minus the CHILL’s Real-Time load 
+withdrawal amount will be greater than or equal to 10 
+Megawatts in a Dispatch Interval, the Market Participant must 
+notify SPP as outlined in the Operating Criteria.38 
+ 
+C. 
+Attachment AE Section 6.7 (Load Deviation) 
+ 
+SPP proposes to add new Section 6.7 to Attachment AE to contain language for 
+ULD and ULD for CHILLs. 
+ 
+Section 6.7.1 (Uninstructed Load Deviation) sets forth the rules that apply to 
+the calculation of ULD: 
+ 
+(1) 
+ULD applies to the following load classifications:  
+(a) 
+CHILLs, as defined in Attachment BB of the Tariff. 
+(2) 
+A ULD charge will be issued for any Dispatch Interval when an 
+applicable load deviates from the instruction issued by the Transmission 
+Provider or the instruction a local transmission operator has issued and 
+communicated to the Transmission Provider.  
+(3) 
+The ULD charge will be calculated as described in Section 8.6.49 of this 
+Attachment AE. 
+(4) 
+The ULD charge will be distributed as described in 8.6.50 of this 
+Attachment AE.39 
+ 
+ 
+ 
+37  
+Proposed Tariff, Attachment AE, Section 2.22.1(e). 
+38  
+Id. 
+39  
+Proposed Tariff, Attachment AE, Section 6.7.1.
+--- PAGE 11 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 11 
+ 
+ 
+Section 6.7.2 (Uninstructed Load Deviation for CHILLs) lists special rules that 
+apply to the calculation of ULD for a CHILL: 
+ 
+ 
+(1) 
+If the Maximum Load Withdrawal Instruction issued contains a  
+ 
+load withdrawal maximum that becomes effective within a 
+Dispatch Interval, then a ULD charge applies only to Dispatch 
+Intervals following that Dispatch Interval. If the Maximum Load 
+Withdrawal Instruction issued contains a load withdrawal 
+maximum that becomes effective at the beginning or end of a 
+Dispatch Interval, a ULD charge applies to Dispatch Intervals 
+following the effective time of the load withdrawal maximum.   
+(a) 
+In cases where subsequent Maximum Load Withdrawal 
+Instructions are issued, unless the CHILL has been 
+issued a null load withdrawal maximum as part of the 
+most recent Maximum Load Withdrawal Instruction 
+issued, then a ULD charge applies to any Dispatch 
+Interval following the effective time of the subsequent  
+Maximum Load Withdrawal Instruction.  
+(2) 
+A ULD charge only applies when a CHILL’s Reported Load 
+exceeds the load withdrawal maximum issued as part of the 
+Maximum Load Withdrawal Instruction. 
+(a) 
+A ULD charge does not apply when a CHILL’s Reported 
+Load is less than or equal to the load withdrawal 
+maximum issued as part of the Maximum Load 
+Withdrawal Instruction.  
+(3) 
+The ULD MW amount will be equal to the maximum of zero 
+and the difference between (a) the CHILL’s Reported Load in 
+an applicable Dispatch Interval; and (b) the load withdrawal 
+maximum issued as part of the Maximum Load Withdrawal 
+Instruction over the same Dispatch Interval divided by 12.  
+(a) 
+Except in certain Emergency Conditions as specified in 
+the Market Protocols, if a Maximum Load Withdrawal 
+Instruction issued to a CHILL is in response to a capacity 
+shortage and the Market Participant representing the 
+CHILL offsets the load withdrawal maximum with 
+Megawatts from a designated supporting Resource, then 
+the ULD MW amount will be equal to the maximum of 
+zero and the difference between (a) the CHILL’s 
+Reported Load in an applicable Dispatch Interval; and 
+(b) the sum of (i) supporting Resource’s actual MW 
+output over the Dispatch Interval; and (ii) the load 
+withdrawal maximum issued by the Maximum Load 
+Withdrawal Instruction.
+--- PAGE 12 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 12 
+ 
+ 
+(4) 
+The ULD charge will be calculated in accordance with Section 
+8.6.49 of this Attachment AE. Charges collected will be 
+distributed in accordance with Section 8.6.50 of this Attachment 
+AE.40 
+ 
+D. 
+Attachment AE Section 8.6.7 (Reliability Unit Commitment Make 
+Whole Payment Distribution Amount) 
+ 
+SPP proposes the following revisions to Section 8.6.7(A)(2) of Attachment AE: 
+ 
+(2) 
+An Asset Owner’s SPP Balancing Authority Area RUC Make 
+Whole Payment Distribution Volume at a Settlement Location 
+for an hour is equal to the sum of the following values that are 
+calculated for each Dispatch Interval within the hour in the 
+applicable SPP Balancing Authority Area: 
+(a) 
+The absolute value of the sum of actual Real-Time 
+Settlement Location deviations from Day-Ahead Market 
+cleared amounts for load (excluding withdrawals by 
+Resources not providing a market service), virtual offer 
+transactions and interchange transactions except that, (1) 
+during any Dispatch Interval in which the Transmission 
+Provider has declared an Emergency Condition due to a 
+capacity shortage, Real-Time actual load deviations 
+from Day-Ahead Market cleared amounts shall be 
+limited to deviations associated with actual Real-Time 
+load and actual Real-Time Self-Charging MSRs in 
+excess of amounts cleared in the Day-Ahead Market; and 
+(2) for any Dispatch Interval between the issuance of  a 
+Maximum Load Withdrawal Instruction to a CHILL and 
+the time the Maximum Load Withdrawal Instruction is 
+no longer in effect, the CHILL’s Real-Time actual load 
+deviations from Day-Ahead Market cleared quantities 
+will be limited to deviations associated with actual Real-
+Time load in excess of quantities cleared in the Day-
+Ahead Market[.]41 
+ 
+ 
+ 
+ 
+ 
+40  
+Proposed Tariff, Attachment AE, Section 6.7.2. 
+41  
+Proposed Tariff, Attachment AE, Section 8.6.7(A)(2).
+--- PAGE 13 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 13 
+ 
+ 
+SPP also proposes to add new subsection (2)(i): 
+ 
+(i) 
+The applicable CHILL’s ULD if that CHILL deviated 
+from the load withdrawal maximum issued through a 
+Maximum Load Withdrawal Instruction.42 
+ 
+E. 
+Attachment AE Section 8.6.49 (Real-Time Uninstructed Load 
+Deviation Amount) 
+ 
+SPP proposes to add new Section 8.6.49 of Attachment AE as follows: 
+8.6.49 Real-Time Uninstructed Load Deviation Amount 
+An RTBM charge will be calculated within each SPP Balancing 
+Authority Area for any Dispatch Interval in which a load eligible for 
+ULD has a Reported Load that deviates from an instruction issued by 
+the Transmission Provider or an instruction a local transmission 
+operator has issued and communicated to the Transmission Provider. 
+An Asset Owner’s ULD charge is calculated as follows: 
+(1)  
+Real-Time Uninstructed Load Deviation Dispatch 
+Interval Amount = (The MW value of the ULD) * (((The 
+bounded value of the Real-Time LMP) *(The value of 
+the deviation factor)) + (The value of the net revenue 
+adjustment)). 
+(a) 
+The MW value of ULD as described in Section 
+6.7.2(3) of this Attachment AE. 
+(b) 
+The bounded value of the Real-Time LMP will 
+be set as follows: 
+(i) 
+If the Real-Time LMP is less than or 
+equal to $50/MWh, the bounded value of 
+the RTLMP will be equal to $50 in the 
+calculation of the ULD RTBM charge.   
+(ii) 
+If the Real-Time LMP is greater than 
+$50/MWh, but less than $2,000/MWh, 
+the bounded value of the RTLMP will be 
+equal to the value of the RTLMP in the 
+calculation of the ULD RTBM charge.  
+(iii) 
+If the Real-Time LMP is greater than or 
+equal to $2,000/MWh, the bounded value 
+of the RTLMP will be equal to 
+$2,000/MWh in the calculation of the 
+ULD RTBM charge. 
+ 
+42  
+Proposed Tariff, Attachment AE, Section 8.6.7(A)(2)(i).
+--- PAGE 14 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 14 
+ 
+ 
+(c) 
+The value of the deviation factor is a multiplier 
+in the ULD charge calculation. 
+(i) 
+If the applicable load is a CHILL, the 
+value of the deviation factor will be based 
+on the result of a calculation wherein the 
+ULD MW quantity for a Dispatch 
+Interval subject to a Maximum Load 
+Withdrawal Instruction is divided by the 
+CHILL’s Reserved Capacity and that 
+result is then multiplied by 100. If the 
+result of the calculation is: 
+(1)  
+less than or equal to twenty five 
+percent (25%), a deviation factor 
+of 2.0 will apply; or  
+(2)  
+greater than twenty-five 25%, but 
+less than or equal to fifty percent 
+(50%), a deviation factor of 3.0 
+will apply; or  
+(3)  
+greater than fifty (50%), but less 
+than or equal to seventy-five 
+percent, a deviation factor of 4.0 
+will apply; or  
+(4)  
+greater than seventy-five (75%), a 
+deviation factor of 5.0 will apply. 
+(d) 
+The net revenue adjustment will be set as 
+follows: 
+(i) 
+If the Real-Time LMP is less than 
+$0/MWh, the net revenue adjustment will 
+be equal to the absolute value of the 
+RTLMP.  
+(ii) 
+If the Real-Time LMP is greater than or 
+equal to $0/MWh, the net revenue 
+adjustment will be equal to zero.43  
+ 
+ 
+ 
+43  
+Proposed Tariff, Attachment AE, Section 8.6.49.
+--- PAGE 15 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 15 
+ 
+ 
+F. 
+Attachment AE Section 8.6.50 (Real-Time Uninstructed Load 
+Deviation Distribution Amount) 
+ 
+ 
+ 
+SPP proposes to add new Section 8.6.50 of Attachment AE as follows: 
+8.6.50  Real-Time Uninstructed Load Deviation Distribution 
+Amount 
+An RTBM amount is calculated hourly for each Asset Owner at 
+each Settlement Location within each SPP Balancing Authority Area to  
+distribute amounts collected under Section 8.6.49 of this Attachment 
+AE. Asset Owners with a load Settlement Location that received a ULD 
+charge during the operating hour are excluded from this distribution 
+amount. The calculation is as follows: 
+(1)  
+Real-Time Uninstructed Load Deviation Distribution Amount = 
+[(Real-Time 
+Uninstructed 
+Load 
+Deviation 
+Amount) 
+* 
+(Uninstructed Load Deviation Adjusted Real-Time Load Ratio 
+Share)] * (-1) 
+(a)  
+The Real-Time Uninstructed Load Deviation Amount 
+shall be equal to the sum of all the amounts collected 
+under Section 8.6.49 of this Attachment AE for the hour. 
+(b)  
+Uninstructed Load Deviation Adjusted Real-Time Load 
+Ratio Share is as defined under Section 1 of this 
+Attachment AE.44 
+ 
+IV. 
+EFFECTIVE DATE AND REQUEST FOR WAIVER 
+ 
+ 
+SPP is requesting an effective date of “12/31/9998” for the Tariff Records 
+included with this filing. The expected effective date of the Tariff revisions included 
+herein is currently in the second quarter of 2028, which is more than 120 days after 
+filing. Therefore, SPP requests waiver of the Commission’s notice requirements.45  
+Good cause exists for the proposed revisions to be effective in the second quarter of 
+2028 in accordance with the Commission’s waiver of notice requirement codified in 
+Section 35.11 of the Commission’s regulations46 because SPP will need a number of 
+months to develop, test, and implement the software system changes for the Tariff 
+revisions proposed herein. SPP requests the Commission issue an order by March 15, 
+2027, to allow SPP sufficient time to make the necessary software changes prior to 
+implementation.  
+ 
+ 
+44  
+Proposed Tariff, Attachment AE, Section 8.6.50. 
+45  
+18 C.F.R. § 35.3(a)(1). 
+46  
+18 C.F.R. § 35.11.
+--- PAGE 16 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 16 
+ 
+ 
+V. 
+ADDITIONAL INFORMATION 
+ 
+ 
+A. 
+Documents submitted with this filing: 
+ 
+ 
+In addition to this Transmittal Letter, Clean and Redlined Tariff 
+revisions under the Sixth Revised Volume No. 1. 
+ 
+ 
+ 
+B. 
+Service: 
+ 
+SPP has electronically served a copy of this filing on all its Members, 
+Transmission Customers and Market Participants.  A complete copy of 
+this filing will be posted on the SPP web site, www.spp.org, and is also 
+being served on all affected state commissions. 
+ 
+C. 
+Requisite agreements: 
+ 
+There are none.  
+ 
+D. 
+Communications 
+ 
+Correspondence and communications with respect to this filing should 
+be sent to, and SPP requests the Secretary to include on the official 
+service list, the following: 
+ 
+Emon O. Mahony 
+Senior Attorney 
+Southwest Power Pool, Inc. 
+201 Worthen Drive 
+Little Rock, AR 72223 
+Telephone: (501) 482-2506 
+emahony@spp.org 
+Christopher M. Nolen 
+Associate General Counsel 
+Southwest Power Pool, Inc. 
+201 Worthen Drive 
+Little Rock, AR 72223 
+Telephone: (501) 614-3200 
+cnolen@spp.org
+--- PAGE 17 ---
+The Honorable Debbie-Anne A. Reese 
+December 15, 2026 
+Page 17 
+ 
+ 
+VI. 
+CONCLUSION 
+ 
+ 
+For all of the foregoing reasons, SPP respectfully requests that the Commission 
+issue an order accepting the Tariff revisions proposed herein as soon as practicable but 
+not later than March 15, 2027. SPP will submit a filing with the Commission specifying 
+a precise effective date when that date is known and not less than seven days before 
+that date. 
+ 
+Respectfully submitted, 
+ 
+/s/ Emon O. Mahony  
+Emon O. Mahony 
+Senior Attorney 
+Southwest Power Pool, Inc. 
+201 Worthen Drive 
+Little Rock, AR  72223-4936 
+(501) 482-2506 
+emahony@spp.org  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Attorney for 
+Southwest Power Pool, Inc.
