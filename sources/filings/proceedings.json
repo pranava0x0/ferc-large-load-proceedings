@@ -312,7 +312,7 @@
     "ER26-3650"
    ],
    "about": "MISO proposed reliability requirements that large loads must meet to connect. State regulators, consumer advocates and clean-energy groups protested; data centers, industrial customers and municipal utilities answered.",
-   "status": "Answers through Nov 3, 2026; no FERC order as of Nov 12.",
+   "status": "FERC staff sent a deficiency letter on Dec 1, 2026. MISO answered on Dec 18 (ER26-3650-001), explaining when facilities at one substation count as one Large Load, and renewed its request for a Dec 4, 2026 effective date. Comments on the answer are due Jan 8, 2027 at 5 p.m. Eastern.",
    "link": {
     "relation": "responds",
     "anchors": [
@@ -331,7 +331,7 @@
     "ER26-3531"
    ],
    "about": "American Transmission Company, which plans its own local system inside MISO, filed large-load interconnection criteria for loads of 100 MW or more in its Wisconsin, Illinois, Minnesota and Michigan footprint. Microsoft protested that large retail customers are left out of the process; MISO filed comments and a limited protest. ATC agreed in its answer to apply some criteria from 50 MW.",
-   "status": "FERC staff sent a deficiency letter on Oct 15, 2026 asking about load aggregation, storage charging load and which reliability rules govern when ATC's and MISO's differ. No response on the docket sheet as of Nov 18.",
+   "status": "FERC staff sent a deficiency letter on Oct 15, 2026 asking about load aggregation, storage charging load and which reliability rules govern when ATC's and MISO's differ. ATC and MISO answered on Dec 14 (ER26-3531-001): ATC's large-load definition moves to 50 MW and counts aggregated loads, and the more restrictive of ATC's and MISO's criteria governs. Comments are due Jan 4, 2027 at 5 p.m. Eastern.",
    "link": {
     "relation": "responds",
     "anchors": [
@@ -386,7 +386,7 @@
    "short": "Reliability conference",
    "docket": "AD26-8-000",
    "about": "FERC's annual reliability conference, run by the commissioners. Its first panel covered running the grid with fast-growing large loads such as data centers.",
-   "status": "Held Oct 21, 2026, with Panel 1 on integrating large loads.",
+   "status": "Held Oct 21, 2026, with Panel 1 on integrating large loads. Post-conference comments from PJM, the Digital Power Network and three storage developers (Dec 3 and 4) address large loads and are in the reading room.",
    "kind": "related",
    "match": [
     "AD26-8"
@@ -465,7 +465,7 @@
     "ER27-520"
    ],
    "about": "The PJM Transmission Owners filed rates, a pro forma cost recovery agreement and a cost allocation method for upgrades serving large and co-located loads. PJM’s own companion filings are separate.",
-   "status": "Filed Nov 16, 2026. A Nov 18 errata notice moved comments from Dec 7 to Jan 15, 2027 at 5 p.m. Eastern, matching PJM’s ER27-531.",
+   "status": "Filed Nov 16, 2026. A Nov 18 errata notice moved comments from Dec 7 to Jan 15, 2027 at 5 p.m. Eastern, matching PJM’s ER27-531. A Dec 4 amendment (ER27-520-001) adds two omitted Schedule 12 subsections on the Generator Reliability Reinforcement Fee; a Dec 15 errata notice set its comments for Jan 15 as well.",
    "link": {
     "relation": "responds",
     "anchors": [
@@ -569,7 +569,7 @@
     "ER27-518"
    ],
    "about": "NYISO filed Large Load Integration Procedures, Firm and Non-Firm Withdrawal Service in place of the three PJM-style services, and market rules for large loads. The New York transmission owners (ER27-529) and LS Power Grid New York (ER27-518) filed cost recovery terms separately.",
-   "status": "Filed Nov 16, 2026. A Nov 18 errata notice moved comments on ER27-517 from Dec 7 to Dec 14 at 5 p.m. Eastern. The New York transmission owners’ ER27-529 comments are due Dec 7.",
+   "status": "Filed Nov 16, 2026. Comments on ER27-517 and ER27-529 closed Dec 14. On Dec 14 the New York transmission owners moved the effective date of their Attachment LL revisions from Feb 1 to April 1, 2027 (ER27-529-001). Comments on that amendment are due Jan 11, 2027 at 5 p.m. Eastern, after a Dec 18 errata notice.",
    "link": {
     "relation": "responds",
     "anchors": [
@@ -589,10 +589,11 @@
    "match": [
     "ER27-559",
     "ER27-577",
-    "ER27-578"
+    "ER27-578",
+    "ER27-815"
    ],
-   "about": "SPP filed three sets of tariff changes it says answer E-9: transmission service and operating rules for High Impact Large Loads (ER27-559), a Load Safe Harbor Limit on network upgrade costs (ER27-577), and Price Adaptive Load Service, a non-firm service for loads that bid as dispatchable demand (ER27-578).",
-   "status": "Filed Nov 18 and 19, 2026. Comments are due Dec 9 on ER27-559 and Dec 10 on ER27-577 and ER27-578, at 5 p.m. Eastern.",
+   "about": "SPP filed three sets of tariff changes it says answer E-9: transmission service and operating rules for High Impact Large Loads (ER27-559), a Load Safe Harbor Limit on network upgrade costs (ER27-577), and Price Adaptive Load Service, a non-firm service for loads that bid as dispatchable demand (ER27-578). A fourth filing on Dec 15 (ER27-815) charges conditional large loads that do not follow curtailment instructions.",
+   "status": "Filed Nov 18 and 19, 2026. On Dec 1 FERC moved comments on all three to Jan 5, 2027. On Dec 15 SPP filed a fourth, ER27-815, adding Uninstructed Load Deviation charges for Conditional High Impact Large Loads that do not follow a curtailment instruction; its comments are also due Jan 5, 2027 at 5 p.m. Eastern.",
    "link": {
     "relation": "responds",
     "anchors": [
