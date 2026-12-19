@@ -1,0 +1,899 @@
+--- PAGE 1 ---
+Legal Department 
+Direct Line: (262) 506-6170 
+E-Mail: sneitzel@atcllc.com 
+ 
+December 14, 2026 
+ 
+VIA ELECTRONIC FILING 
+ 
+The Honorable Debbie-Anne A. Reese 
+Secretary 
+Federal Energy Regulatory Commission 
+888 First Street, NE 
+Washington, DC  20426 
+ 
+Re:  
+American Transmission Company LLC, Midcontinent Independent System Operator, 
+Inc., Docket No. ER26-3531-000 
+ 
+Response to Deficiency Letter 
+ 
+Dear Secretary Reese: 
+ 
+ 
+On August 17, 2026, Midcontinent Independent System Operator, Inc. (“MISO”),1 on 
+behalf of American Transmission Company LLC (“ATC”), submitted proposed revisions to 
+Attachment FF-ATCLLC of the MISO Open Access Transmission, Energy and Operating 
+Reserve Markets Tariff (“Tariff”) (“August 17 Filing”).  The proposed revisions to Attachment 
+FF-ATCLLC were submitted to comply with the Commission’s directives in the MISO Large 
+Load Show Cause Order.2 
+ 
+On October 15, 2026, Commission staff issued a deficiency letter in the above docket 
+requesting additional information to process the filing (“Deficiency Letter”).  This submittal 
+responds to the Deficiency Letter (“Deficiency Response”).  
+ 
+As discussed in the August 17 Filing and below, ATC has already completed the 
+development of its study-based ATCLLC Local Planning Criteria, as defined by Attachment 
+FF-ATCLLC, which includes planning and operational criteria for large loads.  Currently, 
+MISO is still engaged in studies to develop its planning and operational criteria for large loads.  
+ATC has been actively engaged with MISO in the development of MISO’s criteria.  Further, 
+ATC and MISO have committed to jointly determining what, if any, differences there may be in 
+ 
+1 MISO joins the filing as administrator of the MISO Tariff, and reserves the right to comment or protest.  
+2 Midcontinent Indep. Sys. Operator, Inc., 195 FERC ¶ 61,212 (2026) (“Large Load Show Cause Order”).
+--- PAGE 2 ---
+December 14, 2026 
+Page 2 
+ 
+the future among the highly technical interconnection criteria.  At this time, ATC believes that 
+there will be minimal, if any, differences between ATC’s criteria and MISO’s criteria.  
+ 
+The proposed revisions to Attachment FF-ATCLLC described in the August 17 Filing 
+and in this Deficiency Response largely codify ATC’s existing practices and in particular, its 
+existing practice of applying specific planning and operational criteria to large loads.  
+Therefore, ATC and MISO respectfully request that the Commission allow ATC’s proposed 
+amendments to Attachment FF-ATCLLC to become effective to provide certainty to ATC and 
+its Distribution Customers currently serving large loads.   
+ 
+To address any possible differences in planning and operational criteria, ATC and MISO 
+commit to working together to make any necessary revisions once MISO’s Interconnection 
+Reliability Requirements Filing in Docket No. ER26-36503 and Omnibus Filing in Docket No. 
+ER27-5264 are finalized and become effective.  At that time, ATC and MISO will be able to 
+determine whether any of ATC’s existing criteria raise concerns that need to be addressed.  As 
+discussed in detail below, to the extent any differences between ATC’s criteria and MISO’s 
+criteria exist, the more restrictive or conservative of the criteria shall govern, with a narrow 
+exception to grandfather in ATC’s existing oscillation criteria for in-flight projects.   
+ 
+3 Midcontinent Indep. Sys. Operator, Inc., Filing, Docket No. ER26-3650-000 (Aug. 28, 2026) (“IRR Filing”). 
+4 Midcontinent Indep. Sys. Operator, Inc., Filing, Docket No. ER27-526-000 (Nov. 16, 2026) (“Omnibus Filing”).
+--- PAGE 3 ---
+December 14, 2026 
+Page 3 
+ 
+I. 
+RESPONSE TO DEFICIENCY LETTER 
+ 
+1. In section IV (Definitions) of Attachment FF-ATCLLC, ATC proposes to define 
+“[ATC] Large Load,” in part, as “loads greater than or equal to 100 MW.”5  
+However, in its answer, ATC states that it agrees to modify Attachment FF-
+ATCLLC and its Business Practices to eliminate any perceived operational gaps 
+between large load thresholds.6  Specifically, ATC states that it agrees to change 
+the ATC Large Load definition threshold to 50 MW for certain operational 
+processes, including:  (1) requiring loads that are greater than 50 MW that are 
+connecting to ATC’s system to “comply with MISO’s [Interconnection Reliability 
+Requirements for Large Loads proposal] requirements when they become effective 
+if ATC does not have applicable criteria on a given topic”;7 (2) ensuring that 
+ATC’s large load planning and interconnection criteria will apply to all ATC 
+Large Loads over 50 MW; and (3) distinguishing between computational loads and 
+other large loads for power factor and other requirements as deemed necessary by 
+ATC for all ATC Large Loads over 50 MW.8 
+ 
+a. Please explain whether and how ATC will consider aggregations of load under 
+its proposed ATC Large Load definition.   
+ 
+b. Please clarify whether the proposed ATC Large Load definition includes load 
+used exclusively for charging an electric storage resource, when those loads 
+may be excluded from MISO’s large load definition and therefore may be 
+studied as a large load only in ATC’s planning process.9 
+ 
+c. If the Commission were to accept MISO’s Interconnection Reliability 
+Requirements for Large Loads proposal submitted in Docket No. ER26-3650, 
+and ATC has applicable reliability criteria for an ATC Large Load, please 
+explain whether the Distribution Customer10 serving the large load and acting 
+ 
+5 MISO, Proposed Tariff, attach. FF-ATCLLC, § IV (Definitions) (32.0.0). 
+6 ATC Answer at 8; see Midcontinent Indep. Sys. Operator, Inc., Filing, Docket No. ER26-3650-000 (filed Aug. 
+28, 2026); MISO, Proposed Tariff, module A.II.1.L (Definitions – L) (52.0.0) (“Large Load:  Load with Demand 
+of 50 MW or more . . . .”). 
+7 ATC Answer at 8; see Midcontinent Indep. Sys. Operator, Inc., Filing, Docket No. ER26-3650-000 (filed Aug. 
+28, 2026). 
+8 ATC Answer at 8-9. 
+9 See Midcontinent Indep. Sys. Operator, Inc., Filing, Docket No. ER26-3650-000 (filed Aug. 28, 2026); MISO, 
+Proposed Tariff, module A.II.1.L (Definitions L) (52.0.0) (“Large Load does not include Load used exclusively for 
+charging an Electric Storage Resource.”). 
+10 ATC defines a Distribution Customer as “any entity whose Distribution Facilities are directly interconnected to 
+the Transmission Facilities of [ATC] and who has entered into a Distribution – Transmission Interconnection 
+Agreement with [ATC] or will, following the Distribution – Transmission Interconnection Request planning 
+analysis, be required to enter into a Distribution – Transmission Interconnection Agreement with [ATC].”  MISO, 
+Proposed Tariff, attach. FF-ATCLLC, § IV (Definitions) (32.0.0).
+--- PAGE 4 ---
+December 14, 2026 
+Page 4 
+ 
+as the Eligible Customer11 taking transmission service on behalf of the large 
+load would be required to comply with ATC’s reliability criteria, MISO’s 
+reliability requirements, or both.  In particular, if one of ATC’s applicable 
+criteria is different than MISO’s requirements for the same attribute, please 
+explain which criteria/requirements the Distribution Customer (acting as the 
+Eligible Customer) taking transmission service on behalf of a large load would 
+be expected to follow and how such requirements would be made clear to the 
+Distribution Customer (acting as the Eligible Customer) taking transmission 
+service on behalf of a large load. 
+ 
+ATC’s Response to Question 1: 
+ 
+Exhibit 2 hereto contains a redline of the proposed changes to the version of Attachment FF-
+ATCLLC as filed on August 17, 2026, that address the Commission’s questions as discussed in 
+this Deficiency Response and the changes ATC agreed to in ATC’s Answer, filed on September 
+23, 2026.12   
+ 
+The changes discussed in ATC’s September 23 answer include the following proposed changes: 
+ 
+• The definition of ATCLLC Large Load in Section IV of Attachment FF-
+ATCLLC is revised to include loads greater than or equal to 50 MW; 
+• Section V.F. of Attachment FF-ATCLLC is revised to indicate that in the event 
+MISO has developed interconnection criteria on a topic for which ATC does not 
+have applicable criteria, large loads over 50 MW connecting to ATC’s system 
+will be required to comply with MISO’s Interconnection Reliability 
+Requirements on that topic; and, 
+• Section V.E. of Attachment FF-ATCLLC is revised to note that ATC may 
+distinguish between computational loads and other large loads for certain 
+requirements as necessary. 
+ 
+ 
+11 ATC asserts that, in ATC’s footprint, an Eligible Customer includes ATC’s Distribution Customers with which 
+ATC has a Commission-accepted Distribution-Transmission Interconnection Agreement.  Transmittal at 6 n.15.  
+MISO’s Tariff defines an Eligible Customer as: 
+Any electric utility (including the Transmission Owner(s), ITC Participants(s), and any power 
+marketer), Market Participant, Federal Power Marketing Agency, or any person generating 
+electric Energy for sale or resale is an Eligible Customer . . . ; or (ii) Any retail customer taking 
+unbundled transmission service pursuant to a state requirement that a Transmission Owner or 
+ITC Participant offer the transmission service, or pursuant to a voluntary offer of such service 
+by a Transmission Owner or ITC Participant, that is an Eligible Customer under this Tariff.  
+Unbundled retail customers that seek to take local distribution service cannot be Eligible 
+Customers under this Tariff with respect to that service.  
+MISO Tariff, Module A, § 1.E (Definitions E) (95.0.0). 
+12 Exhibit 3 includes a redline showing the full set of proposed changes to Attachment FF-ATCLLC compared to 
+the currently effective version.
+--- PAGE 5 ---
+December 14, 2026 
+Page 5 
+ 
+In addition, ATC is proposing additional changes to address the Commission’s questions as 
+discussed in this Deficiency Response.  
+ 
+a. ATC is also proposing changes (shown in Exhibit 2) to the definition of ATCLLC 
+Large Load to indicate that ATC will consider aggregations of loads if the loads are 
+proposed by a Distribution Customer located at a single substation or point of 
+withdrawal.  For additional clarity, ATC has proposed additional language to Section 
+III of Attachment FF-ATCLLC, as shown in Exhibit 2, to indicate that all policies 
+that are applicable to ATCLLC Large Loads described in Attachment FF-ATCLLC 
+will apply to Distribution-Transmission Interconnection Requests received on or 
+after the proposed updates are made effective.  However, as described above, ATC 
+already applies many policies described in Attachment FF-ATCLLC, and the 
+proposed language largely codifies existing practices.   
+ 
+ATC’s Load Interconnection Request Form (“LIRF”) requires the Distribution 
+Customer to describe the characteristics of its interconnection request, including 
+whether the Distribution Customer is making the request to serve multiple end-use 
+customers.  As a transmission-only company, ATC does not coordinate with or 
+facilitate coordination of end-use customers.  ATC manages requests to interconnect 
+to its transmission system from Distribution Customers, which may or may not 
+aggregate load into one LIRF it submits to ATC.  If the load, as submitted to ATC in 
+the LIRF, exceeds the 50 MW threshold when aggregated and is located behind a 
+single substation or point of withdrawal, ATC’s large load procedures would be 
+applicable.   
+ 
+b. ATC is also proposing additional revisions (shown in Exhibit 2) to the definition of 
+ATCLLC Large Load to indicate that ATC’s large load interconnection procedures 
+would not apply to load used to exclusively charge Electric Storage Resources as 
+defined by the MISO Tariff.13  Energy storage resources are studied in a separate 
+resource interconnection process.  Generally, energy storage resources are studied 
+through MISO’s generator interconnection process.  Additionally, for transmission 
+connected storage facilities that require transmission service to charge, ATC 
+facilitates coordination with the interconnection customer and MISO, and ATC 
+studies the transmission service request through a separate process, outlined in 
+ATC’s Generator Interconnection Guide.14 
+ 
+c. Under Attachment FF-ATCLLC all ATCLLC Large Loads will be required to 
+comply with the ATCLLC Local Planning Criteria, as defined in Attachment FF-
+ATCLLC.  Additionally, as described in Attachment FF-ATCLLC, all loads in ATC’s 
+footprint must comply with NERC reliability standards.  ATC proposes additional 
+ 
+13 MISO Tariff, Module A “Electric Storage Resources”.  
+14 Available at:  https://www.atcllc.com/wp-content/uploads/GFIG_REV15.1-082225_Final.pdf.  See Section 2.2.4 
+“Storage Charging from the Transmission System”.
+--- PAGE 6 ---
+December 14, 2026 
+Page 6 
+ 
+language in Section V.F of Attachment ATCLLC (shown in Exhibit 2) to establish 
+the applicability of MISO’s criteria in ATC’s footprint, which is under development.   
+The proposed language demonstrates ATC’s commitment to work with MISO to 
+ensure reliability across MISO’s footprint if MISO’s not-yet-developed criteria is 
+different than ATC’s already developed criteria.  In the event that MISO’s criteria on 
+any given topic becomes effective, the proposed language in Attachment FF-
+ATCLLC requires ATC and MISO to jointly determine whether a material difference 
+among the criteria exists.  To the extent a difference does exist, the more restrictive 
+or conservative of MISO’s criteria and ATC’s criteria on that topic shall apply.  
+However, as explained further below, the proposed language in Attachment FF-
+ATCLLC grandfathers in existing and in-flight projects in ATC’s footprint regarding 
+the applicability of oscillation criteria until MISO’s criteria on oscillation is 
+effective. 
+ 
+At this time, based on known work and studies completed and/or currently 
+underway by MISO, ATC believes there will be minimal, if any, differences between 
+ATC’s criteria and MISO’s criteria.  However, MISO is still evaluating potential 
+criteria related to oscillation.  Notably, ATC is publicly identified as a benchmark in 
+many of MISO’s ongoing studies to develop its criteria.15  As an industry leader, 
+ATC began implementing specific, study-based large load criteria, including criteria 
+addressing oscillation, prior to the issuance of the Large Load Show Cause Order.  
+Several existing and developing projects within ATC’s footprint are already subject 
+to ATC’s study-based oscillation criteria. 
+ 
+Recognizing the importance of regulatory certainty for ATC’s Distribution 
+Customers and their end-use customers, ATC has proposed language in Section V.F 
+of Attachment ATCLLC requiring the exclusive application of ATCLLC Local 
+Planning Criteria addressing oscillation to all projects included in Appendix A of 
+MTEP at the time of Commission approval of MISO’s yet-to-be-determined 
+oscillation criteria.  While MISO may ultimately establish criteria consistent with 
+ATC’s existing oscillation criteria, retroactive changes to the applicable 
+requirements for projects already underway would be inequitable to existing 
+customers.  Those customers have already made substantial investments in facilities 
+designed in accordance with ATC’s oscillation criteria.16  Altering the applicable 
+ 
+15 For example, in MISO’s ongoing large load power-fluctuation propagation study, ATC is engaged in MISO’s 
+study and ATC’s EMT results and industry experience will serve as a benchmark for MISO to refine its 
+methodology and bound its assumptions.  See Oct. 29 Large Load Working Group Item 07, Slides 12-13, 
+https://cdn.misoenergy.org/20261029%20LLWG%20Item%2007%20Interconnection%20Reliability%20Requirem
+ents%20Stability%20Assessment%20(LLWG-2026-3)791412.pdf. 
+16 For example, ATC has applied for a Certificate of Public Convenience and Necessity to the Public Service 
+Commission of Wisconsin for the Ozaukee County Distribution Interconnection Project.  The need for this project 
+is driven by a load interconnection request from one of ATC’s Distribution Customers to serve a new large load 
+associated with Oracle America Cloud Services, LLC (Oracle).  This new large load will not be able to meet ATC’s 
+robust oscillation criteria on its own, and therefore ATC’s Distribution Customer has elected for ATC to construct 
+an E-STATCOM.  The E-STATCOM is exclusively necessary to mitigate the concerns related to Oracle’s inability 
+to meet ATC’s oscillation criteria.  Because the E-STATCOM is specialized equipment necessary only for the load
+--- PAGE 7 ---
+December 14, 2026 
+Page 7 
+ 
+criteria at this stage would effectively change the requirements upon which those 
+investments were made, creating an unfair result for customers that have proceeded 
+in reliance on ATC’s established criteria.  Therefore, ATC proposes an equitable 
+solution – that ATC’s criteria on oscillation will govern in its footprint for all 
+projects in Appendix A of MTEP until such time MISO’s oscillation criteria 
+becomes effective.  Subsequently, to the extent MISO’s oscillation criteria differs 
+from ATC’s existing oscillation criteria, the more restrictive or conservative of the 
+criteria shall apply. 
+ 
+Additionally, as described in the proposed revisions to Attachment FF-ATCLLC, 
+ATC’s robust load interconnection process involves close coordination with ATC’s 
+customers and end-use customers, which includes in-depth technical discussions on 
+the applicability of ATCLLC Local Planning Criteria.  As prescribed by Attachment 
+FF-ATCLLC, ATC shall work with MISO and its Distribution Customers to ensure 
+clarity and transparency of applicable criteria.   
+With respect to operating criteria, ATC’s proposed Attachment FF-ATCLLC does 
+not prevent MISO from obtaining information necessary to maintain reliable system 
+operations.  The proposed revisions do not alter otherwise applicable MISO 
+requirements concerning load forecasting, telemetry, real-time information, or 
+operational visibility.  Nor do they alter ATC’s authority and responsibilities as the 
+Transmission Operator to reliably operate ATC’s Transmission System, including 
+implementing operating actions on ATC-owned facilities.  MISO may direct 
+reliability actions consistent with its applicable authority, while ATC retains 
+responsibility for implementing actions involving ATC-controlled transmission 
+facilities. 
+ 
+Importantly, all projects resulting from ATC’s local planning process, including 
+those for large loads, must be evaluated by MISO through MISO’s MTEP process.  
+Currently, ATC submits all locally planned projects to MISO for review either 
+through the regular planning cycle or through the Expedited Project Review 
+(“EPR”) process for inclusion in Appendix A of the MTEP regional plan.   
+In connection with MISO’s recent Omnibus Filing in Docket No. ER27-526, which 
+includes its Large Load Project Review (“LLPR”) proposal, ATC intends to 
+coordinate with MISO by submitting projects to MISO for review through the 
+proposed LLPR process similar to ATC’s existing practice associated with the EPR 
+process.  ATC and MISO are actively coordinating to ensure that ATC’s process as 
+laid out in Attachment FF-ATCLLC works with MISO’s regional oversight in the 
+proposed LLPR process.   
+ 
+to meet ATC’s criteria, Oracle will pay directly for the E-STATCOM.  The cost of the E-STATCOM is significant, 
+approximately $1,099,366,000.  Additional information is available at:  
+https://psc.wi.gov/Pages/CommissionActions/CasePages/OzaukeeDIP.aspx.
+--- PAGE 8 ---
+December 14, 2026 
+Page 8 
+ 
+ATC’s process for submitting projects that result from Distribution – Transmission 
+Interconnection Requests to MISO for review to be included in Appendix A of the 
+MTEP regional plan is highlighted by additional language added to Section VI.A.3 
+or Attachment FF-ATCLLC, as shown in Exhibit 2.  As discussed above, depending 
+on the load size and other factors, ATC may submit projects to MISO through the 
+regular MTEP planning cycle, through the EPR process for out-of-cycle review, or 
+through MISO’s proposed LLPR process, upon its effectiveness.   
+ 
+2. ATC explains that its local planning process in Attachment FF-ATCLLC for 
+Distribution-Transmission Interconnections applies to all ATC customers (i.e. 
+Eligible Customers) seeking transmission service on ATC’s transmission system.17  
+ATC proposes to revise the definition of “Distribution-Transmission 
+Interconnection Agreement” (D-TIA) in section IV (Definitions) of Attachment 
+FF-ATCLLC, which is an agreement that sets forth the terms and conditions 
+applicable to the interconnection of one or more distribution systems to the 
+transmission facilities of ATC, to state that a form of the D-TIA is publicly posted 
+on ATC’s website.18  In other words, the D-TIA applies to interconnection requests 
+to modify or change an existing Distribution Interconnection19 or to interconnect 
+proposed new distribution facilities at one or more locations (i.e., a new 
+Distribution Interconnection).  ATC asserts that, in ATC’s footprint, MISO’s 
+definition of Eligible Customer includes ATC’s Distribution Customers with which 
+ATC has a D-TIA.20  ATC asserts that the D-TIA serves the same function as a pro 
+forma transmission service agreement and explains that any new Distribution 
+Customer is required to enter into a D-TIA prior to interconnecting to ATC’s 
+transmission system.21  Please clarify whether the provisions in a D-TIA between 
+ATC and a Distribution Customer taking transmission service on behalf of ATC 
+Large Load will memorialize terms for ongoing operational requirements (e.g., 
+equipment requirements, data requirements, remote disconnect capability) in the 
+D-TIA.22   
+ 
+17 Transmittal at 6. 
+18 MISO, Proposed Tariff, attach. FF-ATCLLC, § IV (Definitions) (32.0.0). 
+19 ATC proposes to define a Distribution Interconnection as:   
+the point at which the Transmission Facilities owned by ATCLLC that operate at 50 kV and 
+above interconnect to the Distribution Facilities owned by others that operate at a voltage below 
+50 kV which serve the purpose of distributing energy to residential, commercial and or 
+industrial end users through one or more distribution systems, or which are intended to support 
+or otherwise enhance the other entity’s ability requesting such Distribution Interconnection to 
+render service to one or more residential, industrial or commercial end users. 
+Id. 
+20 Transmittal at n.15.   
+21 Id. at 14. 
+22 Large Load Show Cause Order, 195 FERC ¶ 61,212 at P 65.
+--- PAGE 9 ---
+December 14, 2026 
+Page 9 
+ 
+ 
+ATC’s Response to Question 2:  
+ 
+For the avoidance of doubt, ATC’s D-TIAs do not provide transmission service.  Transmission 
+Service is provided by MISO under Module B of the MISO Tariff.23  Eligible Customers 
+connected to ATC’s transmission system and who execute a D-TIA still must comply with 
+MISO’s Transmission Service requirements.24  Therefore, a D-TIA is not the exclusive 
+mechanism by which ongoing operational requirements are memorialized.   
+ 
+The provisions in a D-TIA between ATC and a Distribution Customer govern the physical 
+interconnection between ATC’s Transmission Facilities and a Distribution Customer’s 
+Distribution Facilities.  ATC’s proposed revisions to Attachment FF-ATCLLC do not alter the 
+existing D-TIAs.  Although a D-TIA is principally an interconnection agreement and does not 
+provide Transmission Service, it establishes continuing reliability and operating obligations 
+applicable to the physical interconnection.  These include compliance with Applicable Laws 
+and Regulations, Applicable Reliability Standards, the MISO Tariff, Good Utility Practice, 
+ATC’s Interconnection Standards, and applicable requests, orders, directives, and requirements 
+issued by ATC, including when ATC implements directives of the Reliability Coordinator.  
+However, Eligible Customers connected to ATC’s transmission system remain subject to 
+applicable MISO Transmission Service requirements.     
+ 
+For example, the D-TIAs contain general operating requirements that require Distribution 
+Customers to comply with applicable standards:  
+ 
+Section 2.3 Performance Standards.  
+Each Party shall perform all of its rights, duties, responsibilities, and obligations 
+under this Agreement in accordance with Applicable Laws and Regulations, 
+Applicable Reliability Standards, the MISO Tariff, and Good Utility Practice. To 
+the extent a Party is required, prevented or limited in taking any action by such 
+regulations and standards, or if the obligations of any Party may become limited 
+by a change in Applicable Laws and Regulations, Applicable Reliability 
+Standards, the MISO Tariff, and Good Utility Practice after the execution of this 
+Agreement, that Party shall not be deemed to be in Breach of this Agreement. The 
+ 
+23 See D-TIA Section 1.26 (“Interconnection Service shall mean the services provided by the Transmission Owner 
+for the interconnection of the Distribution System with the Transmission System.  Interconnection Service does 
+not include the right to Transmission Service on the Transmission System, which service shall be obtained in 
+accordance with the provisions of the MISO Tariff.”); Section 1.52 (“Transmission Service shall have the same 
+meaning as that term is defined under the MISO Tariff.”); and Section 2.7.1 (“Local Distribution Company, or any 
+designated agent that is an Eligible Customer under the MISO Tariff, shall be responsible for making arrangements 
+under the MISO Tariff for Transmission Service and any ancillary services associated with the delivery of capacity 
+and/or energy purchased or produced by the Local Distribution Company, which services shall not be provided 
+under this Agreement.”).   
+24 For example, D-TIA Section 2.6.3 states “If directed to do so by MISO or the Transmission Owner, the Local 
+Distribution Company shall shed load to maintain the reliability and integrity of the Transmission System, in 
+accordance with the MISO Tariff.”).
+--- PAGE 10 ---
+December 14, 2026 
+Page 10 
+ 
+Party so limited shall notify the other Party orally or in writing as applicable 
+whereupon the Parties shall amend this Agreement to the extent required. Each Party 
+shall comply in all respects with the requests, orders, directives and requirements of 
+the other Party, including those issued from the Transmission Owner in its role of 
+implementing the directives of the Reliability Coordinator. Any such requests, 
+orders, directives or requirements of Transmission Owner must be (a) not unduly 
+discriminatory, and (b) reasonably necessary to maintain the integrity of the 
+Transmission System. 
+ 
+2.6 Load Shedding 
+2.6.1 Local Distribution Company shall comply with the applicable under-frequency 
+load shedding program, with installation of automatic under-frequency load 
+shedding equipment and shall maintain such capability in compliance with the 
+applicable Reliability Standards. Alternatively, Local Distribution Company may 
+designate another interconnected party or other entity coordinating load shedding 
+functions to fulfill any under-frequency load shedding obligation required by 
+Transmission Owner or the Transmission Operator provided Local Distribution 
+Company provides Transmission Owner with written notification of the means and 
+manner by which such under-frequency load shedding is to be provided, and 
+provided further that such under-frequency load shedding can be accomplished when 
+such under-frequency load shedding is required in the amount necessary to assure 
+the reliable operation of Transmission Owner's facilities. 
+ 
+The D-TIAs also state that Distribution Customers must comply with ATC’s Interconnection 
+Standards, which include ATC’s Business Practices.  For example:  
+ 
+2.5 The Local Distribution Company shall comply with Transmission Owner's 
+Interconnection Standards, for any new Interconnection Points established after the 
+Effective Date of this Agreement, and for any modifications to existing 
+Interconnection Points made after the Effective Date of this Agreement. In the event 
+that the Interconnection Standards are inconsistent with or otherwise conflict with 
+the requirements of Attachment FF-ATCLLC of the MISO Tariff, the provisions of 
+Attachment FF-ATCLLC of the MISO Tariff shall govern. 
+ 
+For a new ATCLLC Large Load, project-specific requirements concerning equipment, 
+telemetry, data, communications, control capabilities, and remote-disconnect capability will be 
+identified and memorialized, as applicable, through Attachment FF-ATCLLC, ATC’s 
+Interconnection Standards and Business Practices, the applicable D-TIA, and any other 
+applicable project-specific agreement.  The specific agreement or other instrument used will 
+depend on the nature of the requirement and the facilities to which it applies. 
+ 
+A requirement that an Eligible Customer facility possesses remote-disconnect capability does 
+not, by itself, grant MISO or ATC direct supervisory control over those facilities or alter the 
+respective operating responsibilities of MISO and ATC.  MISO may, as it always has, issue 
+reliability directives consistent with its applicable authority, while actions involving ATC-
+controlled Transmission Facilities are implemented through ATC’s established operating
+--- PAGE 11 ---
+December 14, 2026 
+Page 11 
+ 
+authority and procedures.  Nothing in the proposed revisions changes the existing coordination 
+between MISO and ATC regarding reliability-directed operating actions. 
+ 
+As discussed above, in light of MISO’s recent Omnibus Filing, ATC and MISO are actively 
+engaged in discussions related to applicability of operational requirements on Eligible 
+Customers seeking to take transmission service for a large load in ATC’s footprint.  In its 
+Omnibus Filing, MISO has proposed that Eligible Customers must amend existing Network 
+Integration Transmission Service Agreements (“NITSA”) or execute a NITSA to take 
+transmission service, which will memorialize compliance with MISO’s planning and 
+operational requirements.  ATC and MISO are determining what, if any, differences exist 
+between ATC’s existing criteria and the criteria that MISO is still developing. 
+   
+3. ATC states in its transmittal that any new distribution interconnection request 
+that exceeds the large load threshold shall be required to pay an initial non-
+refundable deposit, in the amount of $50,000, which will be established by the 
+applicable ATC Business Practice.25  However, ATC’s proposed Tariff revisions do 
+not specify that the study request charge is non-refundable.  Proposed section 
+VI.A.5 (ATCLLC Large Load Distribution-Transmission Interconnection Study 
+Request Charge) of Attachment FF-ATCLLC states that a Distribution Customer 
+requesting to interconnect an ATC Large Load shall pay an initial deposit in an 
+amount set forth in the applicable ATC Business Practice and “shall be invoiced 
+by [ATC] for costs of time and materials necessary to complete the System Impact 
+Study that exceeds the initial deposit.”26   
+ 
+a. Please explain how the study request charge’s initial deposit amount of $50,000 
+was determined. 
+ 
+b. Please clarify whether the study request charge is non-refundable and where 
+such information is located in the Tariff.  If it is, please explain where any 
+excess initial deposit funds will be applied in the event that the system impact 
+study costs less than the study request charge and which provisions in the 
+Tariff authorize the disbursement of those funds. 
+ 
+ATC’s Response to Question 3:  
+ 
+a. The study request deposit of $50,000 was developed based on ATC’s experience 
+regarding the time and expense of completing system impact studies.  The non-
+refundable deposit of $50,000 will allow ATC to begin work on required studies and 
+deter speculative requests without imposing an unreasonable burden on new 
+potential loads.  ATC will specify the amount required for the study deposit in its 
+applicable Business Practice.  
+ 
+25 Transmittal at 8. 
+26 MISO, Proposed Tariff, attach. FF-ATCLLC, § VI.A.5 (ATCLLC Large Load Distribution-Transmission 
+Interconnection Study Request Charge) (32.0.0).
+--- PAGE 12 ---
+December 14, 2026 
+Page 12 
+ 
+ 
+b. In the Large Load Show Cause Order, the Commission directed MISO to explain 
+whether the Tariff is just and reasonable without, among other things a non-
+refundable application fee to deter duplicative or speculative requests for 
+transmission service.27  ATC’s proposed $50,000 deposit for any new distribution 
+interconnection request is intended to be non-refundable in compliance with the 
+Large Load Show Cause Order.  The revised Attachment FF-ATCLLC (as shown in 
+Exhibit 2) revises the language in Section VI.A.5 to clearly indicate that the deposit 
+is non-refundable.   
+ 
+Additionally, Attachment FF-ATCLLC provides that ATC shall invoice the 
+Distribution Customer for costs of time and materials necessary to complete the 
+System Impact Study if the costs exceed the initial non-refundable deposit.  ATC 
+will invoice the Distribution Customer after completion of the study and costs are 
+known, so that the Distribution Customer is not over-charged and pays the actual 
+amount.  In the event the System Impact Study does not cost more than $50,000 to 
+complete, any excess funds will be treated as a revenue credit in Attachment O-
+ATC.28  A revision to Attachment FF-ATCLLC making this clear is shown in Exhibit 
+2.  
+ 
+4. In proposed section VI.A.4 (Readiness Requirements) of Attachment FF-
+ATCLLC, ATC proposes to establish readiness requirements that the Distribution 
+Customer must meet prior to ATC’s initiation of a system impact study, which will 
+be set forth in the applicable ATC Business Practice.29  ATC also proposes Tariff 
+revisions to require Distribution Customers to submit a Load Interconnection 
+Request Form (LIRF), as prescribed in the Load Interconnection Business 
+Practice.  In addition to the LIRF, ATC proposes that a Distribution Customer 
+requesting to interconnect an ATC Large Load must also provide a completed 
+Large Load Interconnection Criteria Confirmation Form “and/or any other 
+documentation necessary prior to [ATC’s] initiation of phase 1 of the System 
+Impact Study.”30  Please explain how ATC will determine if any additional 
+documentation is necessary for ATC Large Loads and when and how Distribution 
+Customers will be informed of the need for additional documentation. 
+ 
+ATC’s Response to Question 4:  
+ 
+ATC will determine if any additional information is necessary based on ATC’s review of the 
+completed LIRF and the Large Load Interconnection Criteria Confirmation Form.  ATC’s 
+applicable Business Practices will further detail any additional process after ATC’s review of 
+ 
+27 Large Load Show Cause Order at P 59. 
+28 ATC will include these revenues in the Account 456.1 revenue credits line in Attachment O. 
+29 MISO, Proposed Tariff, attach. FF-ATCLLC, § VI.A.4 (Readiness Requirements) (32.0.0). 
+30 Id., §§ IV (Definitions), VI.A.4 (Readiness Requirements) (32.0.0).
+--- PAGE 13 ---
+December 14, 2026 
+Page 13 
+ 
+the materials submitted.  Generally, if a LIRF does not contain all technical detail needed for 
+ATC to initiate its studies, ATC may request additional information from the Distribution 
+Customer.  While there may not be any additional documentation needed, the language gives 
+ATC the ability to request additional documentation if any information provided is unclear or 
+insufficient.  As discussed above, ATC’s robust planning process facilitates dynamic 
+relationships between ATC and Distribution Customers.  Therefore, ATC frequently engages in 
+conversations and discussions with Distribution Customers and end-use customers to ensure 
+ATC has all necessary information prior to engaging in interconnection studies.   
+The revised Attachment FF-ATCLLC (as shown in Exhibit 2) adds language to Section V.3 to 
+indicate that upon review of the LIRF and, if required, the Large Load Interconnection Criteria 
+Confirmation Form, ATC will provide the Distribution Customer with any request for 
+additional information.  
+ 
+5. ATC states that it has created a Large Load Cost Allocation Business Practice and 
+developed two new agreements for Distribution Customers, a Large Load Project 
+Commitment Agreement (LLPCA) and a Minimum Transmission Charge 
+Agreement (MTCA), to provide cost shifting protection in ATC’s footprint.31  ATC 
+states that these agreements are required if a new load exceeds 100 MW or if it 
+requires more than $100 million in distribution interconnection projects to enable 
+its interconnection.  ATC also proposes that templates of the LLPCA and MTCA 
+will be posted on ATC’s public website and, when executed, filed for acceptance 
+with the Commission.32 
+ 
+In its answer, ATC states that it will use a 100 MW threshold for cost shifting 
+protections, such that all Distribution Customers seeking transmission service on 
+behalf of large loads at or above 100 MW will be subject to the LLPCA and 
+MTCA requirements.33  ATC asserts that it should not require Distribution 
+Customers serving ATC Large Loads that are greater than 50 MW but less than 
+100 MW to execute LLPCAs and MTCAs because the Distribution Customers will 
+be unable, at the retail level, to directly assign the ATC Large Loads their upgrade 
+costs given the Public Service Commission of Wisconsin’s established threshold of 
+100 MW or greater for large load retail tariffs in ATC’s footprint,34 thus spreading 
+any upgrade costs to the Distribution Customer’s other retail customers.35  ATC 
+also asserts that templates of the LLPCA and MTCA achieve comparable 
+transparency and consistency to a pro forma agreement “without foreclosing 
+ 
+31 Transmittal at 15, 17. 
+32 Id. at 17; see also MISO, Proposed Tariff, attach. FF-ATCLLC, § VI.A.12.B (32.0.0). 
+33 ATC Answer at 3-4. 
+34 See Order Docket 6630-TE-113, Final Decision (Pub. Serv. Comm’n of Wisc. May 21, 2026), 
+https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=591873; Order Docket 6630-TE-115, Final Decision 
+(Pub. Serv. Comm’n of Wisc. June 18, 2026), https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=594678. 
+35 ATC Answer at 3-4.
+--- PAGE 14 ---
+December 14, 2026 
+Page 14 
+ 
+project-specific adjustments that may be needed given the individualized nature of 
+large load projects.”36  
+ 
+a. Please explain how costs will be allocated among ATC’s customers for 
+upgrades necessary to enable Distribution Customers to interconnect ATC 
+Large Loads that are greater than 50 MW but less than 100 MW to ATC’s 
+transmission system if the Distribution Customer (acting as the Eligible 
+Customer) serving the large load takes less transmission service than 
+requested.   
+ 
+i. 
+Please clarify whether any of those costs may be allocated to ATC’s 
+customers that are not the Distribution Customer seeking 
+interconnection to serve an ATC Large Load greater than 50 MW but 
+less than 100 MW if the Distribution Customer (acting as the Eligible 
+Customer) serving the large load takes less transmission service than 
+requested. 
+ 
+b. Please explain how ATC will document with sufficient clarity and consistency 
+any “project-specific adjustments” in the LLPCAs and MTCAs. 
+ 
+ATC’s Response to Question 5:  
+ 
+a.i. 
+Network upgrades constructed for a Distribution Customer seeking 
+interconnection of a load that is less than 100 MW will be allocated as any other 
+load-driven network upgrade, which is to roll in the costs to ATC’s Attachment 
+O rates.37  To adequately protect against cost shifts, ATC has a dual threshold to 
+determine applicability of its cost shifting protection measures for large loads.  If 
+the load is less than 100 MW, but drives $100 million or more in network 
+upgrades, the cost shifting protection mechanisms discussed in Attachment FF-
+ATCLLC apply.  As stated in ATC’s Transmittal Letter,38 ATC will require 
+distribution customers to enter into an LLPCA and MTCA if they intend to serve 
+a Large Load that is greater than 100 MW or if they intend to serve a load that is 
+less than 100 MW and it requires $100 million or more in network upgrades.   
+ 
+The $100 million threshold was initially proposed to be included in ATC’s 
+Business Practices, but ATC is now proposing to include that $100 million 
+threshold in the revised Attachment FF-ATCLLC in Section V.12.B (see Exhibit 
+2).  Thus, for large loads between 50 and 100 MW that require significant 
+transmission facilities to serve them – i.e., those cost greater than $100 million – 
+will be required to enter into an LLPCA and MTCA.  
+ 
+36 Id. at 12. 
+37 See D-TIA Section 7.1. 
+38 August 17 Filing, Transmittal at 15.
+--- PAGE 15 ---
+December 14, 2026 
+Page 15 
+ 
+ 
+The dual threshold was developed based on directives that Distribution 
+Customers have received from the Wisconsin Public Service Commission39 
+(mandating 100 MW or above) and based on ATC’s longstanding history of 
+connecting loads in its footprint, including loads less than 100 MW that may be 
+located on less developed parts of ATC’s system and could drive substantial 
+upgrades ($100 million or above).  In ATC’s experience, requiring an LLPCA 
+and MTCA for any load less than 100 MW that drives over $100 million in 
+project costs will provide adequate cost shifting protections.  Moreover, ATC’s 
+dual threshold is in effort to protect customers from cost shifts associated with 
+not only large load projects, but also expensive projects.  Cost shifting concerns 
+are not necessarily driven only by the type or size of load – but more 
+importantly the cost of the network upgrades needed to serve the load.  ATC’s 
+proposed dual threshold strikes a proper balance of protecting customers from 
+cost shifts for large load projects and for projects with higher costs.  
+ 
+Additionally, ATC has long employed various ratepayer protection mechanisms 
+to prevent cost shifting.  ATC’s various protection mechanisms apply not only to 
+large loads, but also to other loads that drive specific costs that other ratepayers 
+should not bear.  For example, ATC’s Project Commitment Agreements provide 
+cost protection during the construction phase should the distribution customer 
+cancel the project before it goes into service.40  In addition, Project Acceleration 
+Agreements require end-use customers to pay for costs associated with 
+acceleration of certain services on a timeline in advance of that which typically 
+occurs for projects on an expedited timeline.41  Also, for elective facilities that 
+go beyond what is necessary in ATC’s Best Value Planning Analysis, or other 
+customer-specific facilities that are not categorized as network upgrades, ATC 
+will directly assign those costs to that Distribution Customer.42   
+ 
+The proposed updates to Section Attachment FF-ATCLLC in Section V.12.B 
+(shown in Exhibit 2) also reflect that ATC’s Distribution Customers may be 
+ 
+39 See Order Docket 6630-TE-113, Final Decision (Pub. Serv. Comm’n of Wisc. May 21, 2026), 
+https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=591873; Order Docket 6630-TE-115, Final Decision 
+(Pub. Serv. Comm’n of Wisc. June 18, 2026), https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=594678. 
+40 See e.g., Am. Transmission Co., Project Commitment Agreement, MISO Original Service Agreement No. 4822, 
+Docket No. ER26-3416 (Letter Order September 18, 2026) (accepting an agreement requiring Distribution 
+Customer to reimburse ATC for project costs actually incurred in the event of project cancellation).   
+41 See e.g., Am. Transmission Co. LLC, First Revised Project Acceleration Agreement, MISO First Revised Service 
+Agreement No. 4566, Docket No. ER26-1289 (Letter Order April 1, 2026) (accepting an agreement to directly 
+assign costs associated with acceleration of work to meet an end-use customer’s expedited schedule).   
+42 See e.g., Midcontinent Indep. Sys. Operator, Inc., Elective Facilities Construction Agreement, MISO Original 
+Service Agreement No. 3199, Docket No. ER19-186 (Letter Order December 19, 2018) (accepting an agreement 
+to directly assign costs associated with elective undergrounding of transmission facilities).  ATC will employ a 
+similar method of directly assigning costs in the event an end use customer requires certain facilities necessary to 
+mitigate non-compliance with the ATCLLC Local Planning Criteria, as defined in Attachment FF-ATCLLC.
+--- PAGE 16 ---
+December 14, 2026 
+Page 16 
+ 
+required to enter into a cost recovery agreement with another transmission 
+owner to ensure appropriate cost allocation in the event a project drives the need 
+for upgrades on another transmission owner’s system.  Likewise, ATC may enter 
+into cost recovery agreement with other Eligible Customers to ensure 
+appropriate allocation of costs associated with a project in another transmission 
+owner’s pricing zone that drives the need for upgrades on ATC’s system.  ATC’s 
+process will be included in the ATC Large Load Cost Allocation Business 
+Practice.   
+ 
+b. 
+ATC has publicly posted templates of its LLPCA and MTCA on its website.43  
+Changes to the template generally must work through ATC’s stakeholder 
+process, and any template updates would be re-posted to the website after 
+discussion with stakeholders.  Minor, project-specific adjustments to ATC’s 
+template LLPCA and MTCA will be documented in the executed version of the 
+LLPCAs and MTCAs and filed with the Commission.  ATC consistently has 
+used templates for many of its standard, but not pro forma agreements, and 
+routinely informs Distribution Customers that significant template changes to 
+standard template agreements will not be permitted outside of ATC’s stakeholder 
+approval process.  
+ 
+6. ATC proposes to add a new section V.E (Planning Criteria and Business Practices) 
+to Attachment FF-ATCLLC that outlines a list of “performance criteria” to be 
+included in ATC’s local transmission planning criteria.44   
+ 
+In section V.F (Controlling Planning Criteria; Modifications to Planning Criteria), 
+ATC proposes Tariff revisions to state that the ATC local transmission planning 
+criteria and requirements established in ATC’s Business Practices “shall govern in 
+[ATC’s] footprint” and define system performance requirements.45  ATC’s 
+proposed Tariff revisions also provide that ATC’s local transmission planning 
+criteria and requirements established by ATC’s Business Practices may be 
+“revised from time to time in response to changes in industry standards, new 
+system conditions, new technologies and new operating procedures, as appropriate 
+and subject to change at any time at ATC’s discretion.”46 
+ 
+a. Please explain how ATC’s proposed local transmission planning criteria, 
+studies, assessments, and requirements will govern in the event that those 
+ 
+43 Available at: https://www.atcllc.com/customer-engagement/.   
+44 ATC’s proposed definition of “[ATC] Local Planning Criteria” provides that:  (1) the transmission system 
+planning criteria that define system performance requirements for the ATC service area will be posted on ATC’s 
+website; (2) the local transmission planning criteria will apply to the ATC transmission system operated at 69 kV 
+and above, unless noted otherwise in the criteria; and (3) certain criteria will apply exclusively to ATC Large 
+Loads.  MISO, Proposed Tariff, attach. FF-ATCLLC, § IV (Definitions) (32.0.0). 
+45 Id., § V.F (Controlling Planning Criteria; Modifications to Planning Criteria) (32.0.0). 
+46 Id.
+--- PAGE 17 ---
+December 14, 2026 
+Page 17 
+ 
+local transmission planning criteria, studies, assessments, and requirements 
+conflict with those in the MISO Tariff.   
+ 
+b. Please explain whether, and if so, how, ATC will inform Distribution 
+Customers and MISO if changes to the Business Practices create diverging 
+transmission planning criteria, studies, assessments, and requirements 
+between ATC and MISO.  Please also explain what standardized process 
+ATC will follow to reconcile these differences in a way that maintains 
+system reliability. 
+ 
+ATC’s Response to Question 6:  
+ 
+a. 
+As discussed in the response to Question 1, the ATCLLC Local Planning 
+Criteria, as defined in Attachment FF-ATCLLC, will apply in ATC’s footprint, 
+but is supplemental to MISO’s criteria, upon its effectiveness.  ATC has always 
+had its own local planning criteria that apply in ATC’s footprint.  As described in 
+the Transmittal Letter,47 ATC has recently developed criteria through rigorous 
+studies designed to address concerns related to interconnection of large loads.  
+The general planning criteria and large load criteria are already in effect in 
+ATC’s footprint.  The changes proposed in Attachment FF-ATCLLC are 
+intended to codify ATC’s existing practice in the MISO Tariff. 
+As explained above, given ATC’s earlier-developed experience, ATC and MISO 
+are working in close coordination as MISO develops its criteria.  ATC and MISO 
+will continue their close coordination to determine what differences, if any, there 
+may be among MISO’s proposed criteria and ATCLLC’s Local Planning 
+Criteria, which includes both planning and operational criteria.  As explained in 
+the response to Question 1, to the extent differences between the criteria exist, 
+the more conservative or restrictive criteria shall govern, with an exception to 
+grandfather in existing ATC in-flight projects regarding oscillation.     
+ 
+b. 
+ATC will follow its internal policies for stakeholder review and applicable 
+business practices (e.g., Load Interconnection Guide/Business Practice) 
+regarding the process for stakeholder review of changes to business 
+practices/guides.  Distribution Customers will be active participants in ATC’s 
+process to update any of its criteria.  As discussed in response to Question 1, 
+ATC’s robust process has created working relationships between ATC and 
+Distribution Customers, such that ATC engages in frequent discussions with 
+Distribution Customers to make clear what criteria apply and what information 
+is necessary.   
+ 
+7. ATC proposes a new section VI.A.3 (System Impact Studies) to require steady 
+state analysis and “applicable special studies” (i.e., the special studies phase or 
+ 
+47 August 17 Filing, Transmittal at 4-5.
+--- PAGE 18 ---
+December 14, 2026 
+Page 18 
+ 
+phase 2), as needed.48  ATC states that projects that exceed ATC’s Large Load 
+threshold or display unique characteristics will require additional studies during 
+the special studies phase, after completing the steady state analysis required in 
+phase 1.49  ATC states that the special studies phase includes, but is not limited to, 
+analysis of transfer, reactive power, angular and voltage stability of nearby 
+generators, load voltage stability, voltage ride through of both generators and 
+loads, power quality, short-circuit, and other transient study analyses that may be 
+required to define reliability metrics for ATC Large Loads.50   
+ 
+a. Please clarify the process for determining which, if any, special studies in 
+phase 2 will be required. 
+ 
+b. Please explain the timeline for ATC to (1) inform Distribution Customers of 
+their additional requirements to complete the special studies and (2) 
+complete the special studies. 
+ 
+ATC’s Response to Question 7: 
+ 
+a. 
+The process for determining which, if any, special studies in Phase 2 will be 
+required is necessarily a case-by-case determination based on the characteristics 
+of the new large load.  ATC will focus on the characteristics of the load as 
+indicated in the Large Load Interconnection Criteria Confirmation Form to 
+determine what special studies are required.  The results of the steady state 
+analysis in Phase 1 will determine the next steps required for Phase 2.  This 
+process will be detailed in ATC’s applicable Business Practices.  Further, ATC 
+will maintain regular communication with Distribution Customers to ensure 
+transparency throughout the study process.  
+ 
+b. 
+Upon a Distribution Customer’s completion of all readiness requirements noted 
+in Attachment FF-ATCLLC Section VI.A.4., ATC will review the materials 
+provided.  Phase 1 of the System Impact Study will not commence until ATC 
+has received a complete LIRF, the requirements of which will be set forth in 
+ATC’s applicable Business Practice.  At that time, ATC will provide the 
+Distribution Customer with an estimated timeline for completion of required 
+studies.  No later than the date that ATC completes the steady state analysis 
+(phase 1), ATC will notify the Distribution Customer whether any special studies 
+are needed (phase 2).  The timeline for completion of phase 2 will be driven by 
+the nature of the special studies required, which ATC will communicate with the 
+Distribution Customer.  Additional language has been proposed in Attachment 
+FF-ATCLLC, as shown in Exhibit 2.  
+ 
+48 MISO, Proposed Tariff, attach. FF-ATCLLC, § VI.A.3 (System Impact Studies) (32.0.0). 
+49 Transmittal at 9.   
+50 Id.; MISO, Proposed Tariff, attach. FF-ATCLLC, § VI.A.3 (System Impact Studies) (32.0.0).
+--- PAGE 19 ---
+December 14, 2026 
+Page 19 
+ 
+ 
+ 
+II. 
+DOCUMENTS SUBMITTED WITH THIS FILING  
+ 
+The documents submitted with this filing include this transmittal letter and:  
+ 
+ 
+Exhibit 1 Clean version of Attachment FF-ATCLLC 
+ 
+Exhibit 2 Redline version of Attachment FF-ATCLLC showing changes proposed to 
+the version filed on August 17, 2026.   
+ 
+Exhibit 3 Redline version of Attachment FF-ATCLLC showing changes proposed to 
+the currently effective version. 
+ 
+ 
+III. 
+CONCLUSION 
+ 
+ATC’s proposed revisions to Attachment FF-ATCLLC as modified with this Deficiency 
+Response are just and reasonable and will provide greater clarity and transparency for the 
+immediate and reliable interconnection of large loads in ATC’s footprint.  ATC respectfully 
+requests that the Commission accept the proposed revisions to Attachment FF-ATCLLC as just 
+and reasonable, effective October 17, 2026.   
+ 
+Respectfully submitted, 
+ 
+/s/ Stephanie Neitzel 
+Stephanie Neitzel 
+Senior Counsel 
+ATC Management Inc. corporate manager of 
+American Transmission Company LLC 
+ 
+Ellen Nowak 
+Vice President, State and Federal Affairs  
+ATC Management Inc. corporate manager of 
+American Transmission Company LLC 
+ 
+Linda Walsh 
+Husch Blackwell LLP
