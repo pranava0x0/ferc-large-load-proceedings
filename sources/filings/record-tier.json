@@ -16170,6 +16170,27 @@
   ]
  },
  {
+  "accession": "20261214-5160",
+  "dockets": [
+   "ER27-531-000"
+  ],
+  "filed": "2026-12-14",
+  "filer": "Svolgere Group LLC",
+  "description": "Comments of Svolgere Group LLC on PJM Interconnection, L.L.C.’s proposed Part XI transmission service for large loads filing under ER27-531.",
+  "title": "Comments of Svolgere Group LLC on PJM Interconnection, L.L.C.’s proposed Part XI transmission service for large loads filing",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5160",
+  "files": [
+   {
+    "label": "PJM_ER27-531-000_Svolgere_Comments_Edited.pdf",
+    "bytes": 32766,
+    "sha256": "c026ef5ab3cfdf36f51483793ead753404a04ad92ea6bc0cda707177f3b1004e",
+    "text": "sources/filings/text/20261214-5160_001.txt",
+    "pages": 2
+   }
+  ]
+ },
+ {
   "accession": "20261214-5164",
   "dockets": [
    "RD27-3-000"
