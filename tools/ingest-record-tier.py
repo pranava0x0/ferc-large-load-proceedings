@@ -2,6 +2,7 @@
 """Add substantive docket filings to the reading room as page text, without committing the originals.
 
 Usage: python3 tools/ingest-record-tier.py SHEETS_DIR CAPTURE_DIR [--dry-run]
+       python3 tools/ingest-record-tier.py --rekind [--dry-run]   recompute kind() for every stored entry
 
 SHEETS_DIR holds one tools/sweep-show-cause.mjs checkpoint per docket. CAPTURE_DIR holds one
 tools/fetch-filing-originals.mjs directory per accession. For each captured accession this keeps the
@@ -55,14 +56,38 @@ def relevant(row: dict, first_text: str, base: set[str]) -> bool:
     return bool(TOPIC.search(row["desc"]) or TOPIC.search(first_text[:20000]))
 
 
-def kind(desc: str) -> str:
-    d = desc.lower()
+# eLibrary descriptions open with the document type, then the filer, then what it answers:
+# "Motion for Leave to Answer and Answer of Buckeye Power, Inc. to certain Comments and Protests re …".
+# Matching the whole description read "Protests" and "rehearing" from the thing answered, so 34 of 846
+# filings carried the wrong kind (2026-12-20, tools/extract-filing-details.mjs against each heading).
+# Only the document type, before " of <Filer>" and before any " re/under/in response to …", decides.
+FILER_OF = re.compile(r"\s+of\s+(?!(?:Intervention|Denial|Extension|(?:Partial )?Withdrawal|Partial|Late|Time|Rehearing|Law|Answer|Comments?|Protest|Leave)\b)(?:the\s+)?(?=[A-Z0-9])")
+ABOUT = re.compile(r"\s+(?:[Rr]e|[Rr]egarding|[Uu]nder|in [Rr]esponse to|in [Ss]upport of|in [Oo]pposition to|responding to|addressing|concerning|on the)\b")
+ORDER = re.compile(r"^(?:order|letter order|delegated letter|notice of denial|notice (?:of |granting |denying )?extension|notice (?:granting|denying))", re.I)
+
+
+def doc_type(desc: str) -> str:
+    """The description's leading document type: "Motion to Intervene and Comments of X re Y" → "Motion to Intervene and Comments"."""
+    s = re.sub(r"^.*?\bsubmits\s+", "", desc) if re.search(r"\bsubmits\b", desc[:140]) else desc
+    return ABOUT.split(FILER_OF.split(s, 1)[0], 1)[0]
+
+
+def _kind(d: str) -> str:
+    d = d.lower()
     for k, p in [("order", r"^(order|letter order|delegated letter)"), ("protest", r"protest"), ("rehearing request", r"rehearing|clarification"),
-                 ("answer", r"\banswer\b"), ("comments", r"comment"), ("motion", r"motion"), ("notice", r"^\S.{0,60}\bsubmits notice\b|^notice\b"),
+                 ("answer", r"\banswer\b|\band (?:limited )?(?:reply|response)\b"), ("motion", r"\bextension of (?:time|comment)|\bmotion\b.{0,40}\bextension\b"), ("comments", r"comment"), ("motion", r"motion"), ("notice", r"^\S.{0,60}\bsubmits notice\b|^notice\b"),
                  ("tariff filing", r"tariff filing|compliance"), ("brief", r"brief"), ("testimony", r"statement|testimony|transcript")]:
         if re.search(p, d):
             return k
     return "filing"
+
+
+def kind(desc: str) -> str:
+    lead = doc_type(desc)
+    if ORDER.search(lead):
+        return "order"
+    k = _kind(lead)
+    return k if k != "filing" else _kind(desc)
 
 
 def title(desc: str) -> str:
@@ -91,7 +116,37 @@ def ocr_pages(path: Path) -> list[str] | None:
     return pages if WORDS.search("\n".join(pages)) else None
 
 
+def elibrary_fields(api: dict | None) -> dict:
+    """The eLibrary API row's own fields worth keeping: its category, every filer it lists, and any due date or cite."""
+    if not api:
+        return {}
+    real = lambda d: d if isinstance(d, str) and not d.startswith("0001-") else None
+    out = {"category": api.get("category") or None,
+           "filers": [a.strip() for a in api.get("Affiliation_Organization") or [] if a and a.strip()] or None,
+           "commentsDue": (real(api.get("comments_due_date")) or "")[:10] or None,
+           "fercCite": api.get("FERC_CITE") or None}
+    return {"elibrary": {k: v for k, v in out.items() if v}} if any(out.values()) else {}
+
+
+def rekind(dry_run: bool) -> int:
+    """Recompute every entry's kind from its stored description; prints each change."""
+    entries = json.loads(OUT.read_text())
+    changed = 0
+    for e in entries:
+        k = kind(e["description"])
+        if k != e["kind"]:
+            logging.info("%s  %s → %s  | %s", e["accession"], e["kind"], k, doc_type(e["description"])[:70])
+            e["kind"] = k
+            changed += 1
+    logging.info("%d of %d kinds changed%s", changed, len(entries), " (dry run)" if dry_run else "")
+    if changed and not dry_run:
+        OUT.write_text(json.dumps(entries, ensure_ascii=False, indent=1) + "\n")
+    return 0
+
+
 def main() -> int:
+    if "--rekind" in sys.argv:
+        return rekind("--dry-run" in sys.argv)
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("sheets", type=Path)
     ap.add_argument("capture", type=Path)
@@ -169,7 +224,8 @@ def main() -> int:
             if f["status"] != "captured":
                 files.append({"label": f.get("label", ""), "skipped": f["status"]})
         existing[acc] = {"accession": acc, "dockets": sorted(set(row["dockets"])), "filed": row["filed"], "filer": row["org"].strip(),
-                         "description": row["desc"], "title": title(row["desc"]), "kind": kind(row["desc"]), "url": ELI + acc, "files": files}
+                         "description": row["desc"], "title": title(row["desc"]), "kind": kind(row["desc"]), "url": ELI + acc, "files": files,
+                         **elibrary_fields(row.get("api"))}
         kept += 1
     if not a.dry_run:
         data = json.dumps(sorted(existing.values(), key=lambda e: e["accession"]), ensure_ascii=False, indent=1) + "\n"
