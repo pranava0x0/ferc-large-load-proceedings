@@ -1471,6 +1471,61 @@ window.FERC_DATA = (function () {
       url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-3066", published: "2026-12-04", captured: "2026-12-11",
       note: "Read against the original. Comments in six dockets stay due Dec 7.",
     },
+    pjmtos1204: {
+      label: "PJM Transmission Owners, amendment to filing, ER27-520-001", short: "PJM owners’ amendment", org: "PJM Transmission Owners", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5136", published: "2026-12-04", captured: "2026-12-19",
+      note: "Read against the original (transmittal letter). Adds Schedule 12 subsections (f)(6)(C) and (D), omitted from the Nov 16 tariff records, and asks FERC to keep the Jan 15, 2027 comment date.",
+    },
+    cnf1204: {
+      label: "FERC Combined Notice of Filings #1, December 4, 2026", short: "FERC combined notice", org: "FERC", tier: "ferc",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-3084", published: "2026-12-04", captured: "2026-12-19",
+      note: "Read against the original. Sets 5 p.m. Eastern, Dec 28, 2026 for comments on ER27-520-001.",
+    },
+    errata1215: {
+      label: "FERC errata notice extending comment period, ER27-520-001", short: "FERC errata notice", org: "FERC", tier: "ferc",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261215-3013", published: "2026-12-15", captured: "2026-12-19",
+      note: "Read against the original. Corrects the ER27-520-001 comment date from Dec 28, 2026 to 5 p.m. Eastern, Jan 15, 2027.",
+    },
+    atc1214: {
+      label: "ATC and MISO, response to deficiency letter, ER26-3531-001", short: "ATC deficiency response", org: "American Transmission Company and MISO", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5330", published: "2026-12-14", captured: "2026-12-19",
+      note: "Read against the original (transmittal letter, pages 1 to 4 and the answers on aggregation). Moves the ATC Large Load definition to 50 MW and says the more restrictive of ATC’s and MISO’s criteria governs.",
+    },
+    nyto1214: {
+      label: "New York Transmission Owners, effective date amendment, ER27-529-001", short: "New York owners’ amendment", org: "New York Transmission Owners", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5309", published: "2026-12-14", captured: "2026-12-19",
+      note: "Read against the original. Moves the Attachment LL revisions and pro forma Facilities Study Agreement from Feb 1 to April 1, 2027; the other agreements keep May 1, 2028.",
+    },
+    cnf1214: {
+      label: "FERC Combined Notice of Filings #1, December 14, 2026", short: "FERC combined notice", org: "FERC", tier: "ferc",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-3083", published: "2026-12-14", captured: "2026-12-19",
+      note: "Read against the original. Lists ER27-529-001 with comments due 5 p.m. Eastern, Jan 4, 2027.",
+    },
+    errata1218: {
+      label: "FERC errata to the Dec 14 combined notice, ER27-529-001", short: "FERC errata notice", org: "FERC", tier: "ferc",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-3029", published: "2026-12-18", captured: "2026-12-19",
+      note: "Read against the original. Corrects the ER27-529-001 comment date to 5 p.m. Eastern, Jan 11, 2027.",
+    },
+    cnf1215: {
+      label: "FERC Combined Notice of Filings #1, December 15, 2026", short: "FERC combined notice", org: "FERC", tier: "ferc",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261215-3085", published: "2026-12-15", captured: "2026-12-19",
+      note: "Read against the original. Comments due 5 p.m. Eastern: ER26-3531-001 Jan 4, 2027; ER27-815-000 Jan 5, 2027.",
+    },
+    spp815: {
+      label: "SPP, Uninstructed Load Deviation charges for CHILLs, ER27-815-000", short: "SPP deviation charges", org: "Southwest Power Pool", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261215-5232", published: "2026-12-15", captured: "2026-12-19",
+      note: "Read against the original (transmittal letter, pages 1 to 5). Asks for an order by March 15, 2027; implementation targeted for the second quarter of 2028.",
+    },
+    miso1218: {
+      label: "MISO, response to deficiency letter on large-load reliability requirements, ER26-3650-001", short: "MISO deficiency response", org: "Midcontinent Independent System Operator", tier: "secondary",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-5230", published: "2026-12-18", captured: "2026-12-19",
+      note: "Read against the original (transmittal letter, pages 1 to 3). Explains the coordination test for aggregating facilities and renews the Dec 4, 2026 effective date.",
+    },
+    cnf1218: {
+      label: "FERC Combined Notice of Filings #1, December 18, 2026", short: "FERC combined notice", org: "FERC", tier: "ferc",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-3086", published: "2026-12-18", captured: "2026-12-19",
+      note: "Read against the original. Comments on ER26-3650-001 due 5 p.m. Eastern, Jan 8, 2027.",
+    },
     ext529: {
       label: "FERC notice of extension of time, ER27-529-000", short: "FERC extension notice", org: "FERC", tier: "ferc",
       url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-3045", published: "2026-12-07", captured: "2026-12-11",
@@ -2565,6 +2620,13 @@ window.FERC_DATA = (function () {
       src: ["cnf1113", "isone1113", "pioext1124", "isoneden1201", "neca1204"],
     },
     {
+      date: "Dec 4, 2026", iso: "2026-12-04b", kind: "milestone", track: "e2",
+      title: "PJM’s transmission owners add two omitted fee provisions to their large-load filing",
+      body: "The PJM Transmission Owners amended their Nov 16 filing (ER27-520-001) to add two Schedule 12 subsections left out of the tariff records: PJM would invoice the Generator Reliability Reinforcement Fee monthly and credit it to firm transmission customers in the zones that pay for the related upgrades. They asked FERC to keep the Jan 15, 2027 comment date. FERC’s Dec 4 combined notice set Dec 28; a Dec 15 errata notice corrected it to Jan 15, 2027.",
+      doc: "pjm-tos-large-load/rec-20261204-5136",
+      src: ["pjmtos1204", "cnf1204", "errata1215"],
+    },
+    {
       date: "Dec 7, 2026", iso: "2026-12-07", kind: "milestone", track: "e2",
       title: "Comments close on PJM’s ride-through filing; Microsoft and the Data Center Coalition ask FERC to reject it",
       body: "FERC’s Nov 16 and Nov 18 combined notices set 5 p.m. Eastern on Dec 7 for comments on CAISO’s first filing (ER27-506, which CAISO moved on Nov 18 to withdraw), LS Power Grid New York’s (ER27-518), the New York Transmission Owners’ (ER27-529), PJM’s ride-through filing (ER27-522), MISO’s GRITS filing (ER27-527) and the smaller California transmission owners’ filings. The date has since moved for the largest ones. Two Nov 18 errata notices put NYISO’s ER27-517 on Dec 14 and the PJM Transmission Owners’ ER27-520 on Jan 15, 2027. A Nov 25 notice put the PG&E, SCE and SDG&E filings on Dec 16, where CAISO’s refiled ER27-532 already sat. MISO asked on Nov 24 to move its own GRITS date to Jan 15, and FERC granted that on Dec 1. SCE, PG&E and SDG&E asked on Dec 1 to move eight smaller California owners’ dates to Dec 16. On Dec 4 FERC granted that for DCR Transmission (ER27-512) and Viridon Path 15 (ER27-523) and denied it for the other six. NYISO asked on Dec 2 to move the New York Transmission Owners’ date to Dec 18; on Dec 7 FERC extended it to Dec 14 instead. On PJM’s ride-through filing (ER27-522), Microsoft asked FERC to “reject the November 2026 Filing without prejudice” and the Data Center Coalition warned against standards met only by “halting construction of a data center for years at a cost of hundreds of millions or even billions of dollars.”",
@@ -2599,6 +2661,27 @@ window.FERC_DATA = (function () {
       title: "Comments close on NYISO’s and the New York Transmission Owners’ large-load filings",
       body: "Comments on NYISO’s ER27-517 and the New York Transmission Owners’ ER27-529 were due Dec 14, after a Nov 18 errata notice and a Dec 7 extension. The sheets list protests of ER27-517 that day from the Data Center Coalition, Vistra, EPSA with other generator groups and Bayonne Energy Center, and a limited protest from the New York Public Service Commission. These filings are named from the sheets and were not read for this entry.",
       src: ["errata1118", "ext529", "elibrary1217"],
+    },
+    {
+      date: "Dec 14, 2026", iso: "2026-12-14b", kind: "milestone", track: "sc6",
+      title: "ATC answers FERC staff and lowers its large-load threshold to 50 MW",
+      body: "American Transmission Company and MISO answered FERC staff’s Oct 15 deficiency letter on ATC’s large-load planning criteria (ER26-3531-001). ATC’s Large Load definition moves to loads of 50 MW or more and counts aggregated loads toward that threshold. Where ATC’s and MISO’s criteria differ once MISO’s own requirements take effect, the more restrictive governs, with an exception for ATC’s existing oscillation criteria on projects already under way. Comments are due Jan 4, 2027.",
+      doc: "atc-large-load/rec-20261214-5330",
+      src: ["atc1214", "cnf1215"],
+    },
+    {
+      date: "Dec 14, 2026", iso: "2026-12-14c", kind: "milestone", track: "sc6",
+      title: "New York’s transmission owners move their large-load effective date to April 1",
+      body: "The New York Transmission Owners amended their Nov 16 filing (ER27-529-001) to move the effective date of their Attachment LL revisions and pro forma Facilities Study Agreement from Feb 1 to April 1, 2027, saying they and NYISO need more time to align the two proposals. NYISO supports the change. The security, interconnection and cost recovery agreements keep their May 1, 2028 date. FERC’s Dec 14 notice set Jan 4 for comments; a Dec 18 errata notice moved that to Jan 11, 2027.",
+      doc: "nyiso-large-load/rec-20261214-5309",
+      src: ["nyto1214", "cnf1214", "errata1218"],
+    },
+    {
+      date: "Dec 15, 2026", iso: "2026-12-15", kind: "milestone", track: "sc6",
+      title: "SPP proposes charges for conditional large loads that ignore curtailment instructions",
+      body: "SPP filed tariff revisions (ER27-815-000) to charge Uninstructed Load Deviation when a Conditional High Impact Large Load does not follow a Maximum Load Withdrawal Instruction. SPP says noncompliance now carries no immediate settlement consequence and its cost is absorbed by the market as a whole. The charge adapts the one in its pending Price Adaptive Load Service filing (ER27-578). SPP asks for an order by March 15, 2027 and targets implementation in the second quarter of 2028. Comments are due Jan 5, 2027.",
+      doc: "spp-large-load/rec-20261215-5232",
+      src: ["spp815", "cnf1215"],
     },
     {
       date: "Dec 16, 2026", iso: "2026-12-16", kind: "milestone", track: "sc6",
@@ -2638,6 +2721,13 @@ window.FERC_DATA = (function () {
       title: "PJM presents a road map to redesign its capacity market",
       body: "Two days after the 2029/30 auction window closed, and before PJM posted its results, Adam Keech, PJM’s senior vice president for market services, writes on PJM Inside Lines: “Today, PJM has presented a comprehensive road map to redesign its capacity market.” The changes it lists for 2027 include procuring capacity closer to need, seasonal auctions and longer-term commitments.",
       src: ["pjmil1217"],
+    },
+    {
+      date: "Dec 18, 2026", iso: "2026-12-18", kind: "milestone", track: "sc6",
+      title: "MISO answers FERC staff on its large-load reliability requirements",
+      body: "MISO answered FERC staff’s deficiency letter on its Interconnection Reliability Requirements for Large Loads (ER26-3650-001). Facilities behind one substation count as one Large Load toward the 50 MW threshold only when their load profile is coordinated, for example through shared controls or a combined forecast; common ownership or a shared substation alone does not make them one. MISO renews its request for a Dec 4, 2026 effective date. Comments are due Jan 8, 2027.",
+      doc: "miso-irr/rec-20261218-5230",
+      src: ["miso1218", "irrdef1201", "cnf1218"],
     },
     {
       date: "Dec 21, 2026", iso: "2026-12-21", kind: "deadline", track: "context",
