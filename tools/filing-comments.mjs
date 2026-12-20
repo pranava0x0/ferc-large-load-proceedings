@@ -57,7 +57,7 @@ export function buildCorpus() {
   for (const g of recordGroups()) {
     if (!ROUNDS.includes(g.id)) continue;
     for (const d of g.docs) {
-      if (!KINDS.has(d.kind) || !d.accession || seen.has(d.accession) || /Secretary of the Commission/i.test(d.filer) || PROCEDURE.test(d.title)) continue;
+      if (!KINDS.has(d.kind) || !d.accession || seen.has(d.accession) || /Secretary of the Commission|^FERC$/i.test(d.filer) || PROCEDURE.test(d.title)) continue;
       // The text the quotes come from: the filing's own file, unless that is a cover letter with the
       // argument in an attached file.
       const textOf = (c) => (c && /\.txt$/.test(c.file || "") ? c.file : c && existsSync(join(ROOT, "sources", "text", "abeyance", c.slug + ".txt")) ? "sources/text/abeyance/" + c.slug + ".txt" : null);

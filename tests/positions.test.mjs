@@ -43,7 +43,10 @@ test("the queue treats requests for more time and FERC notices as procedure", ()
 test("every response to MISO's LARS filing shows which side it takes", () => {
   const g = record.groups.find((x) => x.id === "miso-lars");
   // MISO is the applicant. Its later answers arrive from eLibrary under its full name.
-  const responses = g.docs.filter((d) => !/^(?:MISO$|Midcontinent Independent System Operator)/.test(d.filer) && !/^Individual/i.test(d.filer) && d.kind !== "filing");
+  // Members of the public stay out of this check: eLibrary lists them as "Individual No Affiliation", and the
+  // record shows the name from the filing's title instead, so the catalog's raw filer is what identifies them.
+  const individual = new Set(JSON.parse(read("docs", "reading", "catalog.json")).filter((c) => /^Individual No Affiliation/i.test(c.filer || "")).map((c) => c.accession));
+  const responses = g.docs.filter((d) => !/^(?:MISO$|Midcontinent Independent System Operator)/.test(d.filer) && !individual.has(d.accession) && d.kind !== "filing");
   assert.ok(responses.length >= 20, `only ${responses.length} LARS responses`);
   for (const d of responses) assert.ok(d.side || d.stance, `${d.filer} (${d.accession}) shows no side`);
   // A party's own comments or protest carries a stance read from its text, so the list reads one way.

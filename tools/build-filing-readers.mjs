@@ -1,6 +1,7 @@
 // Rebuild the HTML reading room from the per-document source index and reviewed evidence.
 // node tools/build-filing-readers.mjs [--check]
-import {filerList} from './build-record-data.mjs';
+import {filerNames} from './build-record-data.mjs';
+import {captionDockets} from './extract-filing-details.mjs';
 import {existsSync, readFileSync,writeFileSync,copyFileSync,mkdirSync,readdirSync,unlinkSync} from 'node:fs';
 import {basename,dirname,join} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -11,6 +12,8 @@ import {proceduralFiling} from './curation-queue.mjs';
 const root=join(dirname(fileURLToPath(import.meta.url)),'..'), out=join(root,'docs/reading');
 const read=p=>JSON.parse(readFileSync(p,'utf8')), seed=f=>read(join(root,'sources/filings',f));
 const catalog=read(join(out,'catalog.json')), groups=seed('tenets.json').groups;
+// Base dockets this site sweeps, and each record-tier filing's sheet dockets, for the "Also captioned in" line.
+const TRACKED=new Set(Object.keys(seed('sheet-baseline.json')).map(d=>d.replace(/-\d{3}$/,''))), recDockets=new Map(seed('record-tier.json').map(e=>[e.accession,e.dockets.map(d=>d.replace(/-\d{3}$/,''))]));
 const SITE='https://pranava0x0.github.io/ferc-large-load-proceedings/reading/';
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
@@ -251,8 +254,11 @@ for(const r of catalog){
  const raw='https://github.com/pranava0x0/ferc-large-load-proceedings/blob/main/'+r.file.split('/').map(encodeURIComponent).join('/');
  const description=short(curated[0]?.take||curated[0]?.title||r.title);
  // eLibrary runs joint filers together with no separator; filerList splits them at name boundaries.
- const who=filerList(r.filer||''),byline=who.length>3?who.slice(0,2).join(', ')+' and '+(who.length-2)+' others':who.join(', ');
- const summary='<p class="meta">'+esc(r.docket)+' · '+esc(r.issued)+(byline?' · '+esc(byline):'')+'</p><h1>'+esc(r.title)+'</h1>';
+ const who=filerNames(r.filer||'',r.title),byline=who.length>3?who.slice(0,2).join(', ')+' and '+(who.length-2)+' others':who.join(', ');
+ // A filing's caption can name tracked dockets its eLibrary sheet row does not carry (a California TO's ER27
+ // filing captioned in EL26-71 too). Name them, so a reader of the show cause docket can find it.
+ const also=r.tier==='record'&&!r.parent?captionDockets(pages.slice(0,2).map(p=>p.text).join('\n')).filter(d=>TRACKED.has(d)&&!(recDockets.get(r.accession)||[]).includes(d)):[];
+ const summary='<p class="meta">'+esc(r.docket)+' · '+esc(r.issued)+(byline?' · '+esc(byline):'')+'</p><h1>'+esc(r.title)+'</h1>'+(also.length?'<p class="meta">Also captioned in '+esc(also.join(', '))+'</p>':'');
  // A record-tier document keeps its original on eLibrary only; the page names the hash the text came from.
  const pdf=servedPdf.get(r.slug);
  const originals='<a href="'+esc(r.url)+'">Official source ('+esc(sourceHost(r.url))+')</a>'+(pdf?'<a href="'+pdf+'">Original PDF</a>':r.tier==='record'?'':'<a href="'+raw+'">Archived original</a>')+(r.mirror?'<a href="'+esc(r.mirror)+'">Also at '+esc(sourceHost(r.mirror))+'</a>':'');
