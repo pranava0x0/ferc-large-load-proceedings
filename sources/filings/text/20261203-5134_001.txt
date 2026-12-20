@@ -1,0 +1,228 @@
+--- PAGE 1 ---
+For Public Use 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Post-Technical Conference Comments 
+from PJM Interconnection, L.L.C. 
+FERC Reliability Technical Conference, Docket No. AD26-8-000 
+Dec. 3, 2026
+--- PAGE 2 ---
+Post-Technical Conference Comments from PJM Interconnection, L.L.C. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+i | P a g e  
+Contents 
+Introduction and Summary ......................................................................................................................................... 1 
+Comments .................................................................................................................................................................... 1 
+A. Large Loads Are Different in Kind and Scale from Traditional Customers, and Serving Them May 
+Require Novel Approaches ..................................................................................................................................... 1 
+B. Large Loads Pose Challenges Year-Round Because of Their High Load Factor and Sustained  
+Utilization .................................................................................................................................................................. 3 
+Conclusion ................................................................................................................................................................... 5
+--- PAGE 3 ---
+Reliability Technical Conference Comments from PJM Interconnection, L.L.C. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+1 | P a g e  
+Introduction and Summary  
+PJM is working with stakeholders to address the reliable integration of large loads and anticipates that the Commission 
+will have occasion to consider related matters in other proceedings. To assist the Commission in its consideration of the 
+issues raised at the technical conference, PJM offers two foundational observations about the operational and planning 
+realities that any framework for large loads must address: 
+1. Large loads are fundamentally different from traditional customers. Their energy density and rapidly 
+growing size mean that serving them reliably may require novel approaches rather than incremental 
+extensions of existing processes. 
+2. Large loads challenge the system year-round, not only on peak days. Their high load factor and 
+sustained utilization, which declines only minimally in off-peak hours and shoulder periods, are unlike the load 
+shapes of existing customers. 
+PJM offers these observations to help ensure the Commission has a complete record of these characteristics, which 
+bear on the reliability of the system and the interests of all customers. 
+Comments 
+A. Large Loads Are Different in Kind and Scale from Traditional Customers, and 
+Serving Them May Require Novel Approaches 
+The existing framework for interconnecting and serving load was designed around customers whose demand is small 
+relative to the system, grows gradually, and is distributed across a diverse customer base. Large loads, including data 
+centers and other large-scale industrial facilities, do not fit that model. The Commission's own large load docket 
+generally treats loads above 20 MW as large loads.1 Hyperscale data center facilities regularly exceed 100 MW each, 
+with many exceeding 500MW and proposing sites of 1GW or more. These facilities can represent2 demand on the 
+scale of a power plant. Developers also seek to energize these facilities on timelines far shorter than those needed to 
+build the generation and transmission required to serve them. 
+The scale of this change is already visible on the PJM system. On July 2, 2026, while serving more than 67 million 
+people in 13 states and the District of Columbia, PJM reached an all-time peak load estimated at 168,158 MW, 
+surpassing the prior record of 165,563 MW set in August 2006, which had stood for twenty years.3 Serving that peak 
+required PJM to use every available generator, to call on approximately 6,113 MW of emergency demand response, 
+and to obtain Department of Energy emergency orders under section 202(c) of the Federal Power Act, including 
+authority, as a last resort, to direct data centers and other large loads with backup generation to utilize it to reduce 
+ 
+1 Interconnection of Large Loads to the Interstate Transmission System, Docket No. RM26-4-000, https://www.ferc.gov/rm26-4. 
+2 Lawrence Berkeley National Laboratory, Data Center Energy Use & Grid Impacts (Nov. 2026), https://eta-
+publications.lbl.gov/sites/default/files/2026-
+11/data_center_energy_use_and_grid_impacts_eif_seminar_3_hoffman_lbnl_110426_final.pdf. 
+3 PJM Inside Lines, PJM Serves Load Through Record-Breaking July Heat (July 10, 2026), https://insidelines.pjm.com/pjm-serves-
+load-through-record-breaking-july-heat/.
+--- PAGE 4 ---
+Reliability Technical Conference Comments from PJM Interconnection, L.L.C. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+2 | P a g e  
+reliance on the grid.4 Ultimately, PJM did not need to direct data centers/large loads to use backup generation, but an 
+“Emergency Use of Backup Generation Warning” was issued in the Mid Atlantic and Dominion zones, which is an 
+indication that use of the 202(c) authority was close to being implemented.  The extreme heat that day contributed to 
+the record, but the trend is not weather alone: PJM's June 2025 peaks of more than 160,000 MW were nearly 10,000 
+MW above the 2024 peak, a result of growing demand predominantly from data centers.5 
+The expected growth is substantial. PJM's 2026 Long-Term Load Forecast projects summer peak load of 
+approximately 183,000 MW in 2030 and average annual summer peak growth of 3.6 percent over the next ten years.6 
+The 2026 Load Forecast Report identifies data centers as the primary driver of this growth, applying large load 
+adjustments for data center load in zones including AEP, ATSI, APS, BGE, ComEd, Dayton, DQE, JCPL, METED, 
+PECO, PEPCO, PL, PS, and Dominion.7 Utilities in the region report the same pattern; for example, AEP has reported 
+that its data processing demand has grown approximately 13 times since 2022.8 This growth is occurring even after 
+PJM tightened its vetting of large load requests to require firm commitments in the near term, a minimum 36-month 
+ramp, and a default 70 percent utilization assumption.9 As PJM has observed, the growth rate remains higher than 
+anything seen in recent decades.10 
+Because of this size and growth rate, PJM believes that the ability to serve new large loads reliably will be challenging 
+and may impact the reliability of service to existing NITS customers under the status quo. The supply side is already 
+tight: resources procured in PJM's 2027/2028 capacity auction were 6,517 MW short of the reliability requirement, 
+leaving a reserve margin of 14.4 percent.11 Novel approaches may include new mechanisms for coordinating load and 
+resource availability, new expectations for how large loads are studied and connected, and tools that allow load to 
+participate in maintaining reliability. PJM does not suggest that traditional customers be treated differently, but it does 
+ 
+4 Id. 
+5 PJM Inside Lines, Maintaining Grid Reliability Through Highest Peaks in a Decade (July 14, 2025), 
+https://insidelines.pjm.com/maintaining-grid-reliability-through-highest-peaks-in-a-decade/. 
+6 PJM Inside Lines, PJM's Updated 20-Year Forecast Continues To See Significant Long-Term Load Growth (Jan. 14, 2026), 
+https://insidelines.pjm.com/pjms-updated-20-year-forecast-continues-to-see-significant-long-term-load-growth/; see also PJM, 2026 
+Load Forecast Report (Jan. 14, 2026), https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-
+report.pdf. 
+7 PJM, 2026 PJM Load Forecast Report (Jan. 14, 2026), https://www.pjm.com/-/media/DotCom/library/reports-notices/load-
+forecast/2026-load-report.pdf; see also PJM Inside Lines, PJM’s Updated 20-Year Forecast Continues To See Significant Long-
+Term Load Growth (Jan. 14, 2026), https://insidelines.pjm.com/pjms-updated-20-year-forecast-continues-to-see-significant-long-
+term-load-growth/. 
+8 AEP, 2026 Load Forecast Adjustments, PJM Load Analysis Subcommittee (Sept. 29, 2026), https://www.pjm.com/-
+/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5f---aep.pdf. 
+9 PJM, 2026 Long-Term Load Forecast, Load Analysis Subcommittee (Jan. 23, 2026), https://www.pjm.com/-
+/media/DotCom/committees-groups/subcommittees/las/2026/20260123/20260123-item-03---pjm-2026-long-term-load-forecast---
+presentation.pdf. 
+10 PJM Inside Lines (Jan. 14, 2026) (statement of Jason Connell, Vice President – Planning), https://insidelines.pjm.com/pjms-
+updated-20-year-forecast-continues-to-see-significant-long-term-load-growth/. 
+11 PJM 2025 Annual Report, Letter from the Board, https://services.pjm.com/annualreport2025/board-letter/.
+--- PAGE 5 ---
+Reliability Technical Conference Comments from PJM Interconnection, L.L.C. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+3 | P a g e  
+ask the Commission to recognize that applying existing constructs unchanged to loads of this size may not produce 
+reliable or efficient outcomes, and furthermore, could jeopardize the reliable service to existing customers.  
+B. Large Loads Pose Challenges Year-Round Because of Their High Load Factor and 
+Sustained Utilization 
+Resource adequacy and operational challenges are often framed around peak days, and large loads certainly add to 
+peak demand. However, the challenge they present is not limited to the highest-demand hours. Large loads, particularly 
+data centers, operate at a very high load factor and use a substantial portion of their capacity nearly continuously. 
+PJM's own forecast process assumes that large load additions will reach at least 70 percent utilization of their final 
+capacity unless otherwise supported, and third-party analysis of PJM's 2026 forecast describes data centers as 
+drawing consistent, round-the-clock power at a steady level.12 
+Traditional customer load exhibits pronounced daily and seasonal variation. Demand falls meaningfully overnight, on 
+weekends, and in mild shoulder seasons, and those lower-demand periods give the system the opportunity to perform 
+maintenance, to schedule generation and transmission outages, to recharge storage, and to rely on lower-cost 
+resources. By contrast, large load demand decreases only minimally in off-peak hours and shoulder periods. As shown 
+in the EIS’s analysis of the “Average hourly load by ending hour in PJM’s Dominion zone (2019-2025)”13, it can be seen 
+that the hourly profile is rising, consistent with data center usage increasing year over year. PJM's forecast reflects this 
+difference: winter peak load is projected to grow 4.0 percent per year over the next ten years, faster than summer peak 
+growth, reaching 172,202 MW in 2030/31 from a record of roughly 143,800 MW set in January 2025.14  The practical 
+consequences include: 
+• 
+Reduced margin throughout the year. Higher baseline demand in every hour narrows the gap between 
+available supply and load outside of peak conditions, increasing exposure when resources are unavailable 
+due to outages or low renewable output. 
+• 
+Less flexibility for maintenance and outage coordination. A flatter load shape reduces the off-peak 
+windows that PJM and its members have traditionally relied on to schedule planned outages for generation 
+and transmission. 
+• 
+Greater energy and capacity needs. High utilization means large loads require significantly more energy per 
+megawatt of peak demand, which affects the volume of resources needed in all seasons and not only at the 
+annual peak. 
+• 
+Limits on conventional peak-focused tools. Approaches designed to manage a short number of high-
+demand hours may not address a load that is elevated in most hours of the year. 
+ 
+12 PJM, 2026 PJM Long-Term Load Forecast, Load Analysis Subcommittee (Jan. 23, 2026) (applying a minimum 36-month ramp 
+and a 70 percent utilization assumption unless otherwise supported), https://www.pjm.com/-/media/DotCom/committees-
+groups/subcommittees/las/2026/20260123/20260123-item-03---pjm-2026-long-term-load-forecast---presentation.pdf; Modo Energy, 
+Data centers define PJM's 2046 load forecast, https://modoenergy.com/research/en/pjm-load-forecast-data-centers-2046 
+(analyzing PJM's 2026 Long-Term Load Forecast). 
+13 U.S. Energy Information Administration, Today in Energy, “Commercial electricity sales have soared in Virginia, driven by data 
+centers,” May 5, 2026, https://www.eia.gov/todayinenergy/detail.php?id=67664. 
+14 PJM Inside Lines (Jan. 14, 2026), https://insidelines.pjm.com/pjms-updated-20-year-forecast-continues-to-see-significant-long-
+term-load-growth/; PJM 2025 Annual Report, Letter from the Board (all-time winter peak of 143,848 MW on Jan. 22, 2025).
+--- PAGE 6 ---
+Reliability Technical Conference Comments from PJM Interconnection, L.L.C. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+4 | P a g e  
+Spring and Fall Load Growth Relative to Summer and Winter 
+Spring and fall have historically been PJM's lowest-load seasons. Neither heating nor cooling dominates demand, and 
+that has allowed generation and transmission owners to take facilities out of service for maintenance and construction, 
+typically from mid-September through early December, so that they are fully available for winter peaks.15 Large loads 
+erode this pattern. Because data centers operate at a nearly flat, round-the-clock level, they add roughly the same 
+megawatts in every season. The same megawatts represent a much larger percentage increase in a low-load spring or 
+fall hour than at a summer afternoon peak. Third-party analysis of PJM's forecast reaches the same conclusion, finding 
+annual energy growing much faster than summer peak demand because large loads lift overnight and shoulder hours 
+by a larger percentage than the summer peak.16 
+PJM's load forecast reports include spring and fall peak forecasts alongside summer and winter peaks.17 To the extent 
+shoulder-season peaks are growing as fast as or faster than summer and winter peaks, the seasons in which PJM has 
+relied on lower demand to prepare the system for its highest-risk periods are shrinking. 
+October 2026 Emergency Procedures 
+The effect was visible this October. Amid unseasonably warm weather and planned equipment outages for 
+maintenance and construction, PJM issued a Capacity Advisory for October 12 through 14, an emergency procedure its 
+Members endorsed in June for circumstances in which an approaching capacity shortfall is projected. PJM then issued 
+a Maximum Generation Alert and Load Management Alert (NERC EEA 1) for October 13 and 14, recalled all active 
+generation maintenance outage tickets effective noon on October 14, and called pre-emergency demand response. 
+PJM also requested and received a U.S. Department of Energy emergency order under section 202(c) of the Federal 
+Power Act, effective October 13 through 16, that provided temporary relief from environmental permit restrictions and 
+authorized PJM to direct data centers and other large loads to switch to backup generation if necessary.18 Ultimately 
+this authority was not utilized, but it is anticipated that it will be in the near future. 
+These procedures were driven by the combination of necessary maintenance outages, coupled with load growth and 
+just slightly higher than normal temperatures, rather than by extreme heat. PJM expected generation outages of 
+approximately 62,000 MW while forecasting loads of roughly 103,000 MW to 112,000 MW for October 12 through 14, 
+ 
+15 PJM Inside Lines, PJM Issues Maximum Generation Alert for Oct. 13, Extends Capacity Advisory to Oct. 14 (Oct. 12, 2026), 
+https://insidelines.pjm.com/pjm-extends-capacity-advisory-to-oct-14/. 
+16 Modo Energy, Data centers define PJM's 2046 load forecast, https://modoenergy.com/research/en/pjm-load-forecast-data-
+centers-2046 (secondary analysis of PJM's 2026 Long-Term Load Forecast; to be verified against PJM's report). 
+17 PJM, 2026 PJM Load Forecast Report (Jan. 14, 2026) (including spring and fall peak forecast tables), https://www.pjm.com/-
+/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf. 
+18 PJM Inside Lines (Oct. 12, 2026), https://insidelines.pjm.com/pjm-extends-capacity-advisory-to-oct-14/; PJM, System Operations 
+Subcommittee, PJM Operations Summary October 2026, https://www.pjm.com/-/media/DotCom/committees-
+groups/subcommittees/sos/2026/20261029/20261029-item-02---october-2026-operations-summary.pdf; U.S. Department of 
+Energy, Order No. 202-26-50 (Oct. 12, 2026).
+--- PAGE 7 ---
+Reliability Technical Conference Comments from PJM Interconnection, L.L.C. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+5 | P a g e  
+which are more than 30 percent below this summer's all-time peak of 168,158 MW.19 On October 19, PJM issued a 
+further Capacity Advisory with a load forecast of about 94,573 MW against approximately 72,000 MW of expected 
+generation outages.20 PJM has recalled or canceled outages to the extent possible, but outages for maintenance and 
+construction cannot be deferred indefinitely without increasing risk in the winter. As demand from large loads that run 
+year-round grows, the weeks available to complete this work shrink, and PJM must choose between deferring 
+maintenance and accepting tighter shoulder-season operations. PJM encourages the Commission to keep these 
+characteristics in view as it considers large load issues, including in matters that may come before it in the future. 
+Conclusion 
+PJM appreciates the Commission's attention to these issues and respectfully requests that it consider these comments 
+in this proceeding. PJM looks forward to continued engagement with the Commission, stakeholders, and state partners 
+on the reliable integration of large loads. 
+ 
+ 
+19 PJM Inside Lines, PJM Serves Load Through Record-Breaking July Heat (July 10, 2026), https://insidelines.pjm.com/pjm-serves-
+load-through-record-breaking-july-heat/; PJM Inside Lines (Oct. 12, 2026), https://insidelines.pjm.com/pjm-extends-capacity-
+advisory-to-oct-14/ (generation outage and load forecast figures). 
+20 PJM Inside Lines, Operations Update: PJM Issues Capacity Advisory for Oct. 19 (Oct. 16, 2026), 
+https://insidelines.pjm.com/operations-update-pjm-issues-capacity-advisory-for-oct-19/.
