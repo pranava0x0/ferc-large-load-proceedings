@@ -1,9 +1,5 @@
 # backlog.md
 
-- **Add EL27-21 and EL27-27 to the sweep baseline (2026-12-17, medium).** The auction-forecast complaint and the
-  PJM states' governance complaint are outside `sources/filings/sheet-baseline.json`, so `refresh.sh --sweep` does
-  not read them. Read each full sheet with `tools/sweep-show-cause.mjs` from its filing date, reconcile, and add the
-  candidate baseline entries. Until then, sweep them by hand each run.
 - **Collect RM26-4 comments filed after June 24 (2026-09-24, medium; carried from closed PR #21).** The analyzed
   corpus ends June 24. September accessions `20260908-5076` and `20260914-0001` were seen on the docket sheet
   and are not in `sources/`. Reconcile the whole period since, download bodies, assign manifest buckets, then
@@ -33,36 +29,28 @@
   into `llms.txt` and the docket pages; add the dated steps outside those filings (ER27-454 on Nov 30, EL27-11 on
   Dec 21, the EL26-108 briefs on Jan 11); add RD27-3's Dec 17 date (now a Timeline deadline only). Done 2026-11-29: the Nov 13 notice is committed and
   ER27-484's date is tested.
-- **Contract terms side by side (2026-11-28, HIGH).** A table of the security and minimum-commitment terms in
-  each region's filing: SPP's $500,000 per MW and $25 million cap, the PJM owners' 80% to 100% benchmark, MISO's
-  two cost recovery agreements, the three California utilities' security terms, ISO-NE's and NYISO's. The
-  California and New York owner filings were read on 2026-11-29 and their terms are in `perspectives.json`
-  (SCE, PG&E and SDG&E: security of five years of a minimum annual revenue obligation; New York: 15-year
-  recovery with a residual charge on early exit). The table itself is the remaining work.
 - **NERC lane (2026-11-29, medium).** The registry (RR27-1) and standards (RD27-3) are on the Timeline and in
   Filings as context. Worth a card on the Now tab if FERC acts: it is the first time end-use customers would be
   registered, and data center groups contest the authority. Read the Dec 17 comments on the standards.
-- **Unread from the Nov 16 week (2026-11-29, medium).** LS Power Grid New York, the smaller California owners,
+- **Unread from the Nov 16 week (2026-11-29, low; was medium).** LS Power Grid New York, the smaller California owners,
   SPP's deficiency response (20261119-5176), PJM's EL25-49 withdrawal motion, Rep. Spartz's Nov 10 comment
-  (20261110-4002), three short RR27-1 comments.
+  (20261110-4002), three short RR27-1 comments. As of 2026-12-19 LS Power (20261116-5286), SPP's deficiency response and
+  Rep. Spartz's comment are in the reading room; the rest were not checked.
 - **Retail agreements filed at FERC out of caution (2026-11-29, low).** Cheyenne Light filed Microsoft's three
   facility agreements citing the PJM order. Search for other utilities doing the same; it would show the orders
   reaching past the six RTOs.
 - **Intervenor matrix (2026-11-28, medium).** Who intervened where: Google in about 17 regional dockets, API in 6,
   SEIA in every California owner docket. The doc-less intervention rows are already in `sheet-baseline.json`.
-- **Legislation lane (2026-11-28, medium).** Four motions cite a pending bill (the Bipartisan American
-  Affordability and Jobs Act, section 2107 on transmission cost allocation) as a reason to wait past Jan 3. Read
-  the bill text before adding a track; the site has only the motions' description of it.
-- **Curtailment triggers compared (2026-11-28, low).** NYISO's $200/MWh, CAISO's interim service agreement,
-  SPP's price-adaptive bids, MISO's GRITS conditions, in one table.
 - **Read SPP's EL26-68 response when it posts,** and run the SPP applicant search skipped on Nov 28.
-- **Watch the Nov 30 comment filings in ER26-3515-002 and ER27-454-000**, any ER26-3515-001 rehearing action and any actual withdrawal in ER27-330. PJM’s registry compliance and Ohio’s Nov 9 rehearing request are now on Filings. These are separate from the Nov 16 show cause deadline.
 
 - **idea (2026-07-14, LOW) — let the "from record to rule" strip collapse.** UAT: the strip is always
   expanded (~260px, ~0.3 viewport) above the stance groups, so a reader who just wants the letters scrolls
   past it every time. It is intentionally the expert's first read, but a remembered collapse toggle (or
   auto-collapse on repeat visits within a session) would cut scroll for browse-heavy use. Low priority.
-- **planned 2026-07-14 (HIGH) — policy-options layer + record-to-rule crosswalk: see [policy-analysis-spec.md](policy-analysis-spec.md).**
+- **planned 2026-07-14 (medium; was HIGH, partly built) — policy-options layer + record-to-rule crosswalk: see [policy-analysis-spec.md](policy-analysis-spec.md).**
+  Status 2026-12-19: phase C shipped (`policyMap` in `data.js`, the "from record to rule" strip in `app.js`), and
+  the camp heatmap covers part of H. Phase B (option cards from the clustered quotes) and the camp profiles are
+  not built. Demoted because the site's center moved to the November filings; RM26-4 is now one track of several.
   The next comment-analysis increment, aimed at SMEs and regulatory experts: the current analysis stops at
   topic × stance (69% of bins read "support"), while ~1,200 concrete policy asks already sit extracted in the
   summaries-v2 quotes with no surface. The spec: (B) cluster each issue's quotes into auditable **policy
@@ -82,10 +70,6 @@
   Sequences and supersedes several open items below (issue-outline navigation, multi-select token filter,
   procedural status board, Discourse freshness filter, comments-tool benchmark ideas) into one prioritized
   P0/P1/P2 roadmap with specs. Work those items from the plan, not from their older entries here.
-- **medium — OCR the 4 image-only scans.** `20251121-5224`, `20251121-5521` (Data Center Coalition),
-  `20251121-5140` (Yurok Nation), `20251205-5005` are downloaded but have no text layer (`validate-comments.py`
-  flags them). Needs an OCR tool (no `ocrmypdf`/`tesseract` installed locally — install one, or use macOS
-  Vision). Once OCR'd, re-run organize/validate; they drop out of the scanned set into the text-analyzed corpus.
 - **low — re-fetch the ETI holdout** (`20251121-5225`, Energy Trading Institute): renders + clicks but won't download
   (served inline). Inventoried + re-downloadable; the corpus reads 272/273. See `issues.md`.
 - **requested 2026-06-26 / medium — explore a multi-select / token search on the All-comments filter.** Today
@@ -109,9 +93,6 @@
   five were distilled from the verified directive set, not read end-to-end).
 - **medium** — Add the FERC "Items E-7–E-12: RTO/ISO Show Cause Orders" presentation deck and the
   Quick Reference one-pager once retrievable (both currently Cloudflare-gated / not archived).
-- **medium** — Track the 30-day informational reports and 60-day filings as they land in eLibrary;
-  add a "compliance tracker" sub-view per docket (filed / pending / abeyance).
-- **low** — `og:image` social card (JPG) rendered from the masthead for link previews.
 - **low** — Dark theme token set (palette is defined; wire the toggle + JS re-paint).
 
 - **low — `procedural.filings` rows that cover several filers carry one `accession`** (from the 2026-08-04
@@ -147,18 +128,8 @@ analyst pieces (Bloomberg Law) and consumer coverage (Consumer Reports). Reddit/
 indexable thread-level signal; the lay concern they carry ("who pays on my bill?", "is this federal
 overreach?") is folded into ideas 2 and 5.
 
-- **high — a live "What happens next" procedural status board.** Every practitioner thread and law-firm
-  alert ends on the same calendar, and the site is still a frozen "as of June 18" snapshot. Build a dated,
-  per-RTO tracker of the post-order clock: **intervene by Jul 9**, **generation-adequacy report Jul 20**
-  (30-day), **rehearing ~Jul 18** (30-day), **abeyance request by Aug 3** (45-day, FERC says it will
-  heavily scrutinize and cap at 90 days), **show-cause / tariff filing by Aug 17** (60-day), then a 30-day
-  public-comment window after each filing. Surface "next deadline" prominently and a per-RTO status
-  (report filed? abeyance requested? tariff filing landed?). This unifies and supersedes the older
-  "procedural clock" (per-docket A–F timeline) and "compliance tracker" leads above into one prioritized
-  deliverable. Dates corroborated across Day Pitney, McGuireWoods, Husch Blackwell, V&E. Note SPP is
-  furthest along (its HILL / HILLGA expedited process is the template others are told to adapt).
 
-- **high — a "who pays" cost-shift explainer that lands the bill stakes.** Cost allocation is the single
+- **medium (was high; demoted 2026-12-19, no work since June) — a "who pays" cost-shift explainer that lands the bill stakes.** Cost allocation is the single
   most-discussed angle, but the public frame is the household bill, not the tariff. Ground the existing
   transmission-vs-retail bifurcation in the concrete story the discourse runs on: the March 2026 tech
   "ratepayer protection pledge" (Microsoft, Anthropic and others to build/buy and pay for their own
@@ -177,16 +148,6 @@ Konveio, the federal CDO Council "Comment Analysis" pilot, ICF/CommentWorks, and
 literature). Patterns worth borrowing for our read-only, static RM26-4 Comments tab, ranked by value/effort
 for a zero-dependency site:
 
-- **HIGH — Stance-by-reform aggregate visualization (diverging stacked bar / heatmap).** Every tool leads
-  with a "level of support" rollup: support / oppose / mixed per issue, sliceable by stakeholder type. We
-  already store per-bin stances on the audited letters; surface an at-a-glance diverging bar per reform
-  principle (and an org-type × reform heatmap). Blocked on coverage — only ~9 flagships carry full stances
-  today; depends on extending audited stances to more letters (see the model-delta note). Pure SVG, no dep.
-- **HIGH — Issue-outline ("by issue") navigation.** DocketScope's core view is a hierarchical issue
-  outline: click an issue, see every comment that raised it with its quotes. We have the three lenses
-  (ANOPR questions / reform principles / regions) and per-letter bins; add a "browse by issue" mode that
-  inverts the current "by comment" list — pick a principle/question/region and read the binned quotes
-  across all letters. Reuses existing data; mostly a render mode + index.
 - **MEDIUM — Form-letter / near-duplicate clustering with collapse + count.** The single biggest UX win in
   every federal tool: detect mass-campaign/identical submissions and collapse them into one row with an
   "N identical/near-identical" badge so they don't drown the unique substance. Our 273 are mostly distinct
@@ -250,11 +211,6 @@ Recommended next steps, in order:
 
 ---
 
-- **MEDIUM (2026-07-28)** — **Close the eLibrary verification queue** (REFRESH.md items 1 to 4).
-  Needs a manual browser session: the six 30-day report accessions (only ISO-NE is observed, and only
-  as press-reported), the reported Jul 17 ratepayer-advocate filing's procedural type and filers, any
-  rehearing requests on or before Jul 20, and EL25-49's Feb 2026 compliance filing effective date.
-  Until these land, nothing in the filing matrix can reach `filed-verified`.
 
 - **LOW (2026-07-28)** — **Revisit the `none-observed` legend wording.** PJM's 30-day report was
   reported filed in trade press but could not be verified this pass, so its cell derives to
@@ -280,7 +236,7 @@ Recommended next steps, in order:
   `datePublished` and the FERC cite, and the comment corpus arguably qualifies as a `Dataset` (273
   filings, structured, openly licensed), which is a rich-result type worth testing.
 
-- **MEDIUM (2026-08-09)** — **A "rehearing" column for the filing matrix.** `procedural.steps` already
+- **LOW (2026-08-09; was medium, demoted 2026-12-19: rehearing requests now show as Filings rows by proceeding)** — **A "rehearing" column for the filing matrix.** `procedural.steps` already
   has a `rehearing` step (statutory 30-day deadline, Jul 20), but `procedural.filings.steps` only
   tracks `report` / `abeyance` / `showcause`. This sweep found real rehearing requests (PJM's docket
   and the E-2 docket, confirmed via Constellation's Aug 4 answer), which currently live only as
@@ -290,17 +246,10 @@ Recommended next steps, in order:
   direct accession (see `REFRESH.md`'s gotcha on multi-docket filings not cross-listing); a future
   session should also try to find their own accession numbers before adding the column.
 
-- **LOW (2026-08-09)** — **Should PJM's capacity backstop auction (Docket ER26-3380) get its own
-  track?** It started as pure market context (the Jul 14 auction result) but is now a real FERC
-  docket with its own filing, intervenors, and a Sept 30 to Oct 21 auction window: more than the
-  `context` track's "auction results and market events... none of these are filings" framing was
-  built for. Currently described under `context` anyway to avoid a mid-refresh schema change; if it
-  keeps generating docket-level developments (protests, a FERC order), promote it to a sixth track
-  with its own venue and next-step clock.
 
 ## From the 2026-11-09 refresh (Filings and Commissioners tabs)
 
-- **High:** validate and ship the Nov 2 to Nov 9 news findings (Rosner at DERVOS Nov 5, NERC's computational-load
+- **Low (was high; demoted 2026-12-19, six weeks stale; NERC's standards are on the Timeline since):** validate and ship the Nov 2 to Nov 9 news findings (Rosner at DERVOS Nov 5, NERC's computational-load
   standards Oct 26, ICF on the backstop refiling, the Nov 3 midterms) through the Sonnet validation pass.
 - **Medium:** add tenets for documents already in the corpus but not on the Filings tab (the DOE §403 letter,
   the CEBA/DCC letter, PJM's Nov 5 MC materials once posted).
@@ -340,23 +289,12 @@ Recommended next steps, in order:
   new accessions, positions, checks). A script could fill it from the worklist, the diff stat and the refresh log.
 - **Position packets on pleading paper** (low). `position-packet.mjs` keeps line numbers from numbered-line PDFs
   (Tesla, 20261130-5296) and splits their paragraphs poorly; strip the margin numbers when most lines start with one.
-- **Add EL27-21 to the swept dockets (2026-12-13, medium).** The consumer advocates' auction complaint against
-  PJM. It needs a key in `sheet-baseline.json`, a `dockets` entry in `refresh-coverage.json` and a `match` in
-  `proceedings.json`, then a first full sweep (39 rows on Dec 13). The complaint and FERC's Dec 3 notice are
-  cited from pjm.com and eLibrary for now; PJM's Nov 30 preliminary answer (20261130-5432) is unread.
 - **Read the Dec 8 consolidation motion (2026-12-13, low).** The motion to consolidate ER27-25, ER27-526 and
   ER26-3552 is in the reading room and not on the Timeline. (The two court petitions on the backstop order are
   on the Timeline since the Dec 11 refresh.)
-- ~~**First-load budget headroom (2026-12-14, medium).**~~ Done 2026-12-19 (see the high item at the end). `tests/page-weight.test.mjs` caps index, styles, core
-  data, route and app at 220 KB gzip. Main reached 219.7 KB on Dec 11 and the Dec 13 merge sits under it by
-  well under 1 KB after trimming new copy. Each refresh adds timeline text to `core-data.js`; move older
-  timeline events or source notes out of the first-load file, or raise the budget on purpose with a note.
-  Raised again on Dec 17, from 228 to 232 KB, for the Dec 17 evening pass; the structural move is still open.
 
 ## From the 2026-12-13 redesign (four sections)
 
-- ~~**Decide what happens to `D.meta.spotlight`**~~ Done 2026-12-14: drawn at the top of Compare as a closed
-  disclosure (`details.filing-brief`). Drawn open it failed the navigation budget.
 - **Reading room header** (medium). `docs/reading/` pages carry their own header with a "Filings" link to
   `../#filings`. Give them the four section links the docket pages now copy from `docs/index.html`.
 - **Compare is 9.2 screens on a phone** (medium). Reaching DOE's proposal on flexible service costs 8.79 from Now
@@ -378,11 +316,37 @@ Recommended next steps, in order:
   `#compare`, so the opened row cannot be shared.
 - **Section tests read the source text (low).** Two tests in `tests/sections.test.mjs` assert that a
   rule or redirect is written, not that it works; `tools/uat-playwright.mjs` is the working check.
-- ~~**First-load weight is 224 KB gzip against a cap raised to 228 KB (high).**~~ Done 2026-12-19: Timeline event
-  bodies (33 KB gzip) moved from `core-data.js` to `timeline-data.js`, loaded when the Timeline tab opens. First
-  load is 197.9 KB gzip and the cap is 204 KB.
+
+## Pruned 2026-12-19
+
+Checked each open item against `docs/js/app.js`, `docs/js/data.js` and `sources/filings/`. Removed as done:
+
+- EL27-21 and EL27-27 in the sweep baseline (two entries): added in this refresh, with ER27-520-001, ER27-529-001,
+  ER26-3531-001, ER26-3650-001 and ER27-815-000.
+- Procedural status board (high): the comment-date board (`procedural.commentDates`, `#timeline/dates`) and the
+  masthead's next-deadline chip. The older 30-day report tracker it superseded went with it.
+- Contract terms compared (high) and curtailment triggers compared (low): the `commit` and `flex` rows of
+  `sources/filings/response-parameters.json`, filled for all six markets on Compare.
+- Stance-by-reform visualization (high) and issue-outline navigation (high): "Where commenters land on each reform"
+  stance bars and the By-issue reader on the Comments tab.
+- Legislation lane (medium): BAAJA is traced to Pub. L. 119-155 and on the Timeline.
+- Nov 30 comment watch: those filings were read in the Nov 30 and Dec 3 refreshes.
+- OCR of the four image-only RM26-4 scans: done, with OCR sidecars (issues.md, 2026-06-24 entry).
+- `og:image` card: `docs/og-card.png` and its meta tags ship.
+- eLibrary verification queue (2026-07-28): the informational reports are in the record tier from the full sheet sweeps.
+- ER26-3380 as its own track: it is a proceeding on Filings with its own group.
+- Three struck items whose fixes are recorded (first-load budget twice, `D.meta.spotlight`).
+
+Demoted: the policy-options layer (high to medium; phase C shipped), the "who pays" explainer (high to medium), the
+Nov 2 to 9 news validation (high to low), the Nov 16 week reading (medium to low; three of its filings are now captured), the rehearing column
+(medium to low).
 
 ## 2026-12-20: from `tools/extract-filing-details.mjs`
-- ~~**Show the party named in the filing's heading where the sheet's filer is a placeholder** (medium).~~ Done 2026-12-20: `filerNames()` in `build-record-data.mjs` takes the party from the title for "Individual No Affiliation" and Earthjustice, and folds FERC's sheet aliases into "FERC". One lower-case title (20260803-5143) keeps the placeholder. The sheet says "Individual No Affiliation" on 46 filings, names the law firm on others (EARTHJUSTICE for Public Interest Organizations, Forman Shapiro & Rosenfeld for the Colusa tribes), and runs co-filers together without spaces ("Sierra ClubNatural Resources Defense Council…"). The heading names the party on 70% of filings; 84 disagree with the sheet. Needs a curator pass on the list before any display change.
-- ~~**Keep the eLibrary API's full row, not four grid columns** (medium).~~ Done 2026-12-20 in code: the sweep attaches each row's `DocumentsItem` as `api`, and ingest keeps `elibrary: {category, filers, commentsDue, fercCite}`. Not yet run in a real sweep; the next sweep on the Mac is the first test. `sweep-show-cause.mjs` already waits on `GetSingleDocketSheet` and discards its JSON; saving `DataList` would give eLibrary's own category, class and type for each row. Needs one sweep on the Mac to see which fields exist.
-- ~~**Cross-listing gaps** (low).~~ Done 2026-12-20 as a reader-page line, "Also captioned in …", on 40 filings. They still join one proceeding group, by their first sheet docket. 40 filings name a tracked docket in their caption that their record does not carry (most: California TO filings captioned EL26-71, PJM compliance protests captioned EL25-49). Decide whether a filing should join every captioned proceeding.
+- ~~**Show the party a filing names where the sheet's filer is a placeholder** (medium).~~ Done 2026-12-20:
+  `filerNames()` in `build-record-data.mjs` takes the party from the title for "Individual No Affiliation" and
+  Earthjustice, and folds FERC's sheet aliases into "FERC". One lower-case title (20260803-5143) keeps the placeholder.
+- **First real sweep with eLibrary's API row** (medium). The sweep now attaches each row's `DocumentsItem` as `api`,
+  and ingest keeps `elibrary: {category, filers, commentsDue, fercCite}`. Check `apiRows` in the next sweep's
+  checkpoints and that new record-tier entries carry `elibrary`. Then consider `elibrary.filers` as the filer list.
+- **Cross-listing** (low). Reader pages say "Also captioned in …" on 40 filings, which still join one proceeding group
+  by their first sheet docket. Decide whether a filing should join every captioned proceeding.

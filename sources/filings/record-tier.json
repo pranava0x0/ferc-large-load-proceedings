@@ -12600,6 +12600,27 @@
   ]
  },
  {
+  "accession": "20261127-5060",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-11-27",
+  "filer": "Office of the Ohio Consumers' CounselMaryland People's CounselPennsylvania Office of Consumer Advocate ,Illinois Citizens Utility Board ,Delaware Division of the Public Advocate ,",
+  "description": "Complaint of Office of the Ohio Consumers’ Counsel, Maryland Office of People’s Counsel, Pennsylvania Office of Consumer Advocate, Delaware Division of the Public Advocate, and Illinois Citizens Utility Board v. PJM Interconnection, L.L.C. under EL27-21.",
+  "title": "Complaint of Office of the Ohio Consumers’ Counsel, Maryland Office of People’s Counsel, Pennsylvania Office of Consumer Advocate, Delaware Division of the…",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261127-5060",
+  "files": [
+   {
+    "label": "FINAL Complaint_attachments.pdf",
+    "bytes": 3427868,
+    "sha256": "8fba5d369bdf06b5d709d44e6783ba9bc8c76eb9f23575199426d7a5f6d55d8a",
+    "text": "sources/filings/text/20261127-5060_001.txt",
+    "pages": 104
+   }
+  ]
+ },
+ {
   "accession": "20261130-3007",
   "dockets": [
    "ER26-3380-001"
@@ -13108,6 +13129,27 @@
     "sha256": "178cee89e70f51a551e3a8aa74a21cbd75f1298db0e2656d8d5702bfc6df0e03",
     "text": "sources/filings/text/20261130-5423_001.txt",
     "pages": 6
+   }
+  ]
+ },
+ {
+  "accession": "20261130-5432",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-11-30",
+  "filer": "PJM Interconnection, L.L.C.",
+  "description": "Preliminary Answer of PJM Interconnection L.L.C. and in the alternative, Objection to Fast-Track Processing; Objection to the Joint Consumer Advocates’ Motion for Shortened Comment Period; and Motion for Extension of Time to Answer under EL27-21.",
+  "title": "Preliminary Answer of PJM Interconnection L.L.C. and in the alternative, Objection to Fast-Track Processing; Objection to the Joint Consumer Advocates’…",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5432",
+  "files": [
+   {
+    "label": "20261130-el27-___-000.pdf",
+    "bytes": 175512,
+    "sha256": "a81208afa8733e17cf746ecfaecc4454e446c4a370c6cc2526b17e91797be29c",
+    "text": "sources/filings/text/20261130-5432_001.txt",
+    "pages": 14
    }
   ]
  },
@@ -13858,6 +13900,27 @@
   ]
  },
  {
+  "accession": "20261203-3090",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Notice Establishing Comment Period re The Office of the Ohio Consumers’ Counsel, et al. v. PJM Interconnection, L.L.C. under EL27-21.",
+  "title": "Notice Establishing Comment Period re The Office of the Ohio Consumers’ Counsel, et al. v. PJM Interconnection, L.L.C",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-3090",
+  "files": [
+   {
+    "label": "EL27-21-000 Est Comm Per.docx",
+    "bytes": 47485,
+    "sha256": "79f7cf9fdb6cb7029aeee654b6592e3dfdcfbee3e68952e332958aa50e23d193",
+    "text": "sources/filings/text/20261203-3090_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
   "accession": "20261203-5018",
   "dockets": [
    "ER27-484-000"
@@ -13965,6 +14028,27 @@
   ]
  },
  {
+  "accession": "20261203-5058",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "Office of the Ohio Consumers' CounselDelaware Division of the Public AdvocatePennsylvania Office of Consumer Advocate ,Illinois Citizens Utility Board ,Maryland Office of People's Counsel ,",
+  "description": "Motion for Leave to Answer and Answer of the Joint Consumer Advocates to PJM Interconnection, L.L.C.’s Preliminary Answer to Complaint filed on 11/30/2026 under EL27-21.",
+  "title": "Motion for Leave to Answer and Answer of the Joint Consumer Advocates to PJM Interconnection, L.L.C.’s Preliminary Answer to Complaint filed on 11/30/2026",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5058",
+  "files": [
+   {
+    "label": "FIN Answer to PJM Answer EL27-21.pdf",
+    "bytes": 121189,
+    "sha256": "a58acedda7151d4f2d6061dbaf0b4f145a2d07bc90b647300f21e4d593bad203",
+    "text": "sources/filings/text/20261203-5058_001.txt",
+    "pages": 31
+   }
+  ]
+ },
+ {
   "accession": "20261203-5061",
   "dockets": [
    "ER27-508-000",
@@ -14025,6 +14109,27 @@
   ]
  },
  {
+  "accession": "20261203-5134",
+  "dockets": [
+   "AD26-8-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "PJM Interconnection L.L.C",
+  "description": "Post-Technical Conference Comments of PJM Interconnection L.L.C re the 10/21/2026 Commissioner-led Reliability Technical Conference under AD26-8.",
+  "title": "Post-Technical Conference Comments of PJM Interconnection L.L.C re the 10/21/2026 Commissioner-led Reliability Technical Conference",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5134",
+  "files": [
+   {
+    "label": "2026-12-03 Post-Conference Comments of PJM (AD26-8-000).pdf",
+    "bytes": 502897,
+    "sha256": "00041cee27bd17a697e834a7e300a074d6f916424255a8f8170b418912d41e21",
+    "text": "sources/filings/text/20261203-5134_001.txt",
+    "pages": 7
+   }
+  ]
+ },
+ {
   "accession": "20261203-5163",
   "dockets": [
    "ER27-532-000"
@@ -14042,6 +14147,27 @@
     "sha256": "3b97b85918b624e7826714ca5f814057602adbcff653366f45b8248fe0973cec",
     "text": "sources/filings/text/20261203-5163_001.txt",
     "pages": 5
+   }
+  ]
+ },
+ {
+  "accession": "20261203-5175",
+  "dockets": [
+   "AD26-8-000"
+  ],
+  "filed": "2026-12-03",
+  "filer": "Plus Power, LLCSpearmint EnergyEolian, LP ,",
+  "description": "Comments of Joint Storage Parties: Plus Power Services, LLC, Spearmint Energy, and Eolian Energy, LP on the 10/21/2026 Commissioner-led Reliability Technical Conference under AD26-8.",
+  "title": "Comments of Joint Storage Parties: Plus Power Services, LLC, Spearmint Energy, and Eolian Energy, LP on the 10/21/2026 Commissioner-led Reliability…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5175",
+  "files": [
+   {
+    "label": "Joint Storage Parties_ Comments_ FERC Reliability Technical Conference_12.3.26.pdf",
+    "bytes": 439797,
+    "sha256": "e2c0c4593894bf89f2010d1562305d2a20bfa5e2fcf762dfb1a773e38a1214b6",
+    "text": "sources/filings/text/20261203-5175_001.txt",
+    "pages": 13
    }
   ]
  },
@@ -14136,6 +14262,27 @@
   ]
  },
  {
+  "accession": "20261204-3084",
+  "dockets": [
+   "ER27-520-001"
+  ],
+  "filed": "2026-12-04",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Combined Notice of Filings #1, December 4, 2026: This notice contains information concerning multiple filings received by FERC.",
+  "title": "Combined Notice of Filings #1, December 4, 2026: This notice contains information concerning multiple filings received by FERC",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-3084",
+  "files": [
+   {
+    "label": "CNF120426.docx",
+    "bytes": 34050,
+    "sha256": "9eb3b8a5f0b173fba0071ff3d8374bb65b5c73c87df29e2db26894042ca44095",
+    "text": "sources/filings/text/20261204-3084_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
   "accession": "20261204-5017",
   "dockets": [
    "ER27-531-000"
@@ -14160,6 +14307,27 @@
     "sha256": "973c8ec79cb36d7e05a61cbce1a99bbc4452c26a7bf0c70be8e957c1bb9727e4",
     "text": "sources/filings/text/20261204-5017_002.txt",
     "pages": 10
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5020",
+  "dockets": [
+   "AD26-8-000"
+  ],
+  "filed": "2026-12-04",
+  "filer": "Digital Power Network",
+  "description": "Post-Technical Conference Comments of Digital Power Network with summary of recommendations re the 10/21/2026 Commissioner-led Reliability Technical Conference under AD26-8.",
+  "title": "Post-Technical Conference Comments of Digital Power Network with summary of recommendations re the 10/21/2026 Commissioner-led Reliability Technical Conference",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5020",
+  "files": [
+   {
+    "label": "DPN_FERC_1203_AD26-8_3 (1).pdf",
+    "bytes": 459823,
+    "sha256": "93b7afb4c35fd7926c7c89c3ca8458b641db830aae5ef1c3b8ee97d9358ba84b",
+    "text": "sources/filings/text/20261204-5020_001.txt",
+    "pages": 6
    }
   ]
  },
@@ -14245,6 +14413,45 @@
     "sha256": "0a2265ce312bcd5cf671b604f35d09d0f595a7a3196dd5b316327846e4e8fd8a",
     "text": "sources/filings/text/20261204-5089_001.txt",
     "pages": 9
+   }
+  ]
+ },
+ {
+  "accession": "20261204-5136",
+  "dockets": [
+   "ER27-520-001"
+  ],
+  "filed": "2026-12-04",
+  "filer": "PECO Energy CompanyPJM Interconnection, L.L.C.",
+  "description": "PECO Energy Company submits tariff filing per 35.17(b): PJM TOs Amendment to Revisions for Service to Co-Located Loads and Large Loads to be effective 12/31/9998 under ER27-520 Filing Type : 130",
+  "title": "PJM TOs Amendment to Revisions for Service to Co-Located Loads and Large Loads",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5136",
+  "files": [
+   {
+    "label": "Transmittal Letter.pdf",
+    "bytes": 33063,
+    "sha256": "58b7cc37e8d03134c2f15468d3ddff367f175c802708c06214a33ae6e0976164",
+    "text": "sources/filings/text/20261204-5136_001.txt",
+    "pages": 5
+   },
+   {
+    "label": "Attachment A - Clean.pdf",
+    "bytes": 971440,
+    "sha256": "7cf39d5600bf099a239019c0952fb3c8b762c7aeef07484f9c9f9cce164812f9",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Attachment B - Marked.pdf",
+    "bytes": 977400,
+    "sha256": "2de3f5bc6b66ccd1b082a4012ada174cf4ddf1fb9ade23e6225ae938e731ed84",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 287580,
+    "sha256": "0b8d13ed4285851ad028872155e2fb714b44cb56d83e4d74e7aed9d0229cf4aa",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
    }
   ]
  },
@@ -14524,6 +14731,27 @@
   ]
  },
  {
+  "accession": "20261207-5027",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Bonnie and Dwayne Holleron in support of consumer protections and review of PJM electricity demand forecasts under EL27-21.",
+  "title": "Comments of Bonnie and Dwayne Holleron in support of consumer protections and review of PJM electricity demand forecasts",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5027",
+  "files": [
+   {
+    "label": "Holleron_FERC_Comment_EL27-21-000.pdf",
+    "bytes": 29279,
+    "sha256": "bdaf40fb9fe81b7146fda8140f11c92983fdde99944ae02b0b67387b35559bcb",
+    "text": "sources/filings/text/20261207-5027_001.txt",
+    "pages": 1
+   }
+  ]
+ },
+ {
   "accession": "20261207-5037",
   "dockets": [
    "ER27-526-000"
@@ -14627,6 +14855,27 @@
     "sha256": "0c581ae7d9cb05f158d2d541cdb5dfb8a79ddc2215f9ebf2d45358d94210267d",
     "text": "sources/filings/text/20261207-5121_001.txt",
     "pages": 8
+   }
+  ]
+ },
+ {
+  "accession": "20261207-5129",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "UNION OF CONCERNED SCIENTISTS",
+  "description": "Motion to Intervene and Comments of Union of Concerned Scientists on the 11/27/2026 Complaint filed by the Office of the Ohio Consumers’ Counsel et al. under EL27-21.",
+  "title": "Motion to Intervene and Comments of Union of Concerned Scientists on the 11/27/2026 Complaint filed by the Office of the Ohio Consumers’ Counsel et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5129",
+  "files": [
+   {
+    "label": "EL27-21 UCS Comments .pdf",
+    "bytes": 144266,
+    "sha256": "d9bcb58b8f1f4ea8e2f621ace15f04de382132bc83a5ae94989b3feefbd5bc24",
+    "text": "sources/filings/text/20261207-5129_001.txt",
+    "pages": 4
    }
   ]
  },
@@ -15293,6 +15542,27 @@
   ]
  },
  {
+  "accession": "20261208-5014",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-12-08",
+  "filer": "THIRD ACT MDCENTER FOR PROGRESSIVE REFORM",
+  "description": "Comments of Third Act MD and the Center for Progressive Reform in support of the 11/27/2026 Complaint of the Office of the Ohio Consumers Counsel, et al. under EL27-21.",
+  "title": "Comments of Third Act MD and the Center for Progressive Reform in support of the 11/27/2026 Complaint of the Office of the Ohio Consumers Counsel, et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5014",
+  "files": [
+   {
+    "label": "Comments of Third Act MD and The Center for Progressive Reform.pdf",
+    "bytes": 809932,
+    "sha256": "df80b77ba7b447908317a75f6f8801219c873a3557b8b401aa940a4797cd2f81",
+    "text": "sources/filings/text/20261208-5014_001.txt",
+    "pages": 8
+   }
+  ]
+ },
+ {
   "accession": "20261208-5026",
   "dockets": [
    "RD27-3-000"
@@ -15624,6 +15894,27 @@
     "sha256": "492a7aeecb0d624ffcf464cee1cee0c186e728cae8777dd2369f6bc47b2cdeb4",
     "text": "sources/filings/text/20261208-5273_001.txt",
     "pages": 25
+   }
+  ]
+ },
+ {
+  "accession": "20261209-5018",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-12-09",
+  "filer": "Loudoun Data Center Watch",
+  "description": "Comments of Loudoun Data Center Watch requesting FERC to address the forecast and cost-allocation issues on the merits and set a public timetable for any changes before the next auction under EL27-21.",
+  "title": "Comments of Loudoun Data Center Watch requesting FERC to address the forecast and cost-allocation issues on the merits and set a public timetable for any…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261209-5018",
+  "files": [
+   {
+    "label": "LDCW-EL27-21-000-Comment.pdf",
+    "bytes": 4877,
+    "sha256": "e9dbee68872b133f3f9a8c0fdcbf533103def77d3cf28f926d6988792f7dba55",
+    "text": "sources/filings/text/20261209-5018_001.txt",
+    "pages": 1
    }
   ]
  },
@@ -16170,6 +16461,48 @@
   ]
  },
  {
+  "accession": "20261214-3083",
+  "dockets": [
+   "ER27-529-001"
+  ],
+  "filed": "2026-12-14",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Combined Notice of Filings #1, December 14, 2026: This notice contains information concerning multiple filings received by FERC.",
+  "title": "Combined Notice of Filings #1, December 14, 2026: This notice contains information concerning multiple filings received by FERC",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-3083",
+  "files": [
+   {
+    "label": "CNF121426.docx",
+    "bytes": 35843,
+    "sha256": "60006796457ff84b6c91f4dc8848d7fe124de438fa3ada03799a68dc4b36d1f7",
+    "text": "sources/filings/text/20261214-3083_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261214-5127",
+  "dockets": [
+   "EL27-21-000"
+  ],
+  "filed": "2026-12-14",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Persistence Analytics Group LLC regarding Large-Load Demand Evidence, Capacity Procurement Reliance and Material-Change Revalidation under EL27-21.",
+  "title": "Comments of Persistence Analytics Group LLC regarding Large-Load Demand Evidence, Capacity Procurement Reliance and Material-Change Revalidation",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5127",
+  "files": [
+   {
+    "label": "PAG-EL27-21-000_Substantive_Comments_FINAL_SIGNED.pdf",
+    "bytes": 111729,
+    "sha256": "81688a00d0899eb4798a746d2f5cc995f88ef3fb11373b3601400d1716432f67",
+    "text": "sources/filings/text/20261214-5127_001.txt",
+    "pages": 8
+   }
+  ]
+ },
+ {
   "accession": "20261214-5160",
   "dockets": [
    "ER27-531-000"
@@ -16313,6 +16646,90 @@
     "sha256": "1ce88a6f37417f496b161d851f1b4e4eebaa60045cce018f28d899d2c7ce348e",
     "text": "sources/filings/text/20261214-5284_001.txt",
     "pages": 4
+   }
+  ]
+ },
+ {
+  "accession": "20261214-5309",
+  "dockets": [
+   "ER27-529-001"
+  ],
+  "filed": "2026-12-14",
+  "filer": "Central Hudson Gas & Electric CorporationNew York State Electric & Gas CorporationRochester Gas and Electric Corporation ,Consolidated Edison Company of New York, Inc. ,Niagara Mohawk Power Corporation ,Orange and Rockland Utilities, Inc. ,New York Independent System Operator, Inc. ,",
+  "description": "New York Independent System Operator, Inc. submits tariff filing per 35.17(b): NYTOs' Effective Date Amendment re: Integration of Large Loads to be effective 4/1/2027 under ER27-529 Filing Type : 130",
+  "title": "NYTOs' Effective Date Amendment re: Integration of Large Loads",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5309",
+  "files": [
+   {
+    "label": "20261214_NYTOsFlngLtr_AmndmntAttLLEffctvDt_ER27-529.pdf",
+    "bytes": 228776,
+    "sha256": "b18bb21e6e901abe46e606ec0a7f227368764b8c21886f16c7f5d2db909669ae",
+    "text": "sources/filings/text/20261214-5309_001.txt",
+    "pages": 5
+   },
+   {
+    "label": "Att A - Clean Tariff.pdf",
+    "bytes": 1152888,
+    "sha256": "de035c21accfecfa442b53f6450650e018f9c519084c27ccc65fcf3e858592fd",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Att B - Marked Tariff.pdf",
+    "bytes": 1168094,
+    "sha256": "b3a7a86ab948acd8b7f45ad0dee6f6f855e1ecfe7f3c275683e01410c123e2e8",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 1540180,
+    "sha256": "5abdbf0c199d1532e37844b08c7edb946690ddb520c4764e7287da0947694c0f",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   }
+  ]
+ },
+ {
+  "accession": "20261214-5330",
+  "dockets": [
+   "ER26-3531-001"
+  ],
+  "filed": "2026-12-14",
+  "filer": "Midcontinent Independent System Operator, Inc.American Transmission Company LLC",
+  "description": "American Transmission Company LLC submits tariff filing per 35.17(b): 2026-12-14_Deficiency Response to Attachment FF-ATCLLC for Show Cause Order to be effective 10/17/2026 under ER26-3531 Filing Type : 180",
+  "title": "2026-12-14_Deficiency Response to Attachment FF-ATCLLC for Show Cause Order",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5330",
+  "files": [
+   {
+    "label": "Final Transmittal Letter Deficiency Response.pdf",
+    "bytes": 329401,
+    "sha256": "23046db84834bd6c45a5b8bf1a287a975d4557b6dacb33bd5db424942cdee5a2",
+    "text": "sources/filings/text/20261214-5330_001.txt",
+    "pages": 19
+   },
+   {
+    "label": "Exhibit 1 Clean Tariff.pdf",
+    "bytes": 251328,
+    "sha256": "4e22bc313bf1999a8a27363571dba6155a67f72f800ae1f7ec20b3ad707ac127",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Exhibit 2 Redline Tariff.pdf",
+    "bytes": 270314,
+    "sha256": "233f8d6c29d520e98c1388b700737eedbdbe3b7fe39d9031bb7e332179ca1c0c",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Exhibit 3 Redline current eff AttFF-ATCLLC.pdf",
+    "bytes": 601177,
+    "sha256": "ec5629f6fa713a3dd2c34396367c75eb8549ca6f8eb266f8dfe3b30fb36ff3b1",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 422821,
+    "sha256": "46f620a97f4ac8ccc6ad3b65d773d061cc9947ab3526aec9f9cb1ab43302f6bb",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
    }
   ]
  },
@@ -17011,6 +17428,49 @@
   ]
  },
  {
+  "accession": "20261215-3013",
+  "dockets": [
+   "ER27-520-001"
+  ],
+  "filed": "2026-12-15",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Errata Notice Extending Comment Period re PECO Energy Company under ER27-520.",
+  "title": "Errata Notice Extending Comment Period re PECO Energy Company",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261215-3013",
+  "files": [
+   {
+    "label": "ER27-520-001 Errata.docx",
+    "bytes": 33162,
+    "sha256": "4d38989183bddc833ba6fb85610f4865e64e474f2dc753a8d367bb9447fc9d44",
+    "text": "sources/filings/text/20261215-3013_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261215-3085",
+  "dockets": [
+   "ER26-3531-001",
+   "ER27-815-000"
+  ],
+  "filed": "2026-12-15",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Combined Notice of Filings #1, December 15, 2026: This notice contains information concerning multiple filings received by FERC.",
+  "title": "Combined Notice of Filings #1, December 15, 2026: This notice contains information concerning multiple filings received by FERC",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261215-3085",
+  "files": [
+   {
+    "label": "CNF121526.docx",
+    "bytes": 41117,
+    "sha256": "6a4075bfdbb2e4b4ba9f864338f0a03325ea857bbf511fea437df2b505cf8105",
+    "text": "sources/filings/text/20261215-3085_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
   "accession": "20261215-5129",
   "dockets": [
    "ER27-454-000"
@@ -17077,6 +17537,45 @@
     "sha256": "8ab479bb87d1d6f003348debcb16684d8e1b8504a70822f26549ab600930dedb",
     "text": "sources/filings/text/20261215-5231_002.txt",
     "pages": 10
+   }
+  ]
+ },
+ {
+  "accession": "20261215-5232",
+  "dockets": [
+   "ER27-815-000"
+  ],
+  "filed": "2026-12-15",
+  "filer": "Southwest Power Pool, Inc.",
+  "description": "Southwest Power Pool, Inc. submits tariff filing per 35.13(a)(2)(iii: Revisions to Implement Uninstructed Load Deviation Charges for CHILLs to be effective 12/31/9998 under ER27-815 Filing Type : 10",
+  "title": "Revisions to Implement Uninstructed Load Deviation Charges for CHILLs",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261215-5232",
+  "files": [
+   {
+    "label": "RR 800_ULD_Transmittal Letter.pdf",
+    "bytes": 594588,
+    "sha256": "bdd347d684707294ea755581643b0bcc59b94fe1ce945fe8e456a22b44acf458",
+    "text": "sources/filings/text/20261215-5232_001.txt",
+    "pages": 17
+   },
+   {
+    "label": "Clean Tariff.pdf",
+    "bytes": 177868,
+    "sha256": "21df3e6496906e5bb2aa360a22e0d38adc424d9216c8f72da96037bcf4f3b314",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Marked Tariff.pdf",
+    "bytes": 187718,
+    "sha256": "40bbe67f440f2527667cb5fcc87e43114d7d657cf0062bf3bc712b9d3b9dc97d",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 1255484,
+    "sha256": "d6b522f24fbe2dbb5a078feeae3b216c07332b6be01e085c4a3b5cea187736bd",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
    }
   ]
  },
@@ -19208,6 +19707,87 @@
     "sha256": "60c82fc153904a71246387aeb5357cd9dfef9473e5e7b26247bc38c135e72d55",
     "text": "sources/filings/text/20261217-5505_001.txt",
     "pages": 13
+   }
+  ]
+ },
+ {
+  "accession": "20261218-3029",
+  "dockets": [
+   "ER27-529-001"
+  ],
+  "filed": "2026-12-18",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Errata to the 12/14/2026 Combined Notice of Filings #1; correcting comments due dates re New York Independent System Operator, Inc. et al. under ER27-529. For notice see accession number 20261214-3083.",
+  "title": "Errata to the 12/14/2026 Combined Notice of Filings #1; correcting comments due dates re New York Independent System Operator, Inc. et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-3029",
+  "files": [
+   {
+    "label": "ER27-529-001 Errata.docx",
+    "bytes": 28756,
+    "sha256": "e2c9e1af298f088a34cedc3a2e561519e030dd52b4bac31f684c2ee0de694796",
+    "text": "sources/filings/text/20261218-3029_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261218-3086",
+  "dockets": [
+   "ER26-3650-001"
+  ],
+  "filed": "2026-12-18",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Combined Notice of Filings #1, December 18, 2026: This notice contains information concerning multiple filings received by FERC.",
+  "title": "Combined Notice of Filings #1, December 18, 2026: This notice contains information concerning multiple filings received by FERC",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-3086",
+  "files": [
+   {
+    "label": "CNF121826.docx",
+    "bytes": 31387,
+    "sha256": "f6d7897a8374166f288995f421355003614c15983298ad6f839578647a5105c9",
+    "text": "sources/filings/text/20261218-3086_001.txt",
+    "pages": null
+   }
+  ]
+ },
+ {
+  "accession": "20261218-5230",
+  "dockets": [
+   "ER26-3650-001"
+  ],
+  "filed": "2026-12-18",
+  "filer": "Midcontinent Independent System Operator, Inc.",
+  "description": "Midcontinent Independent System Operator, Inc. submits tariff filing per 35.17(b): 2026-12-18_Deficiency Response to IRR for Large Loads to be effective 12/4/2026 under ER26-3650 Filing Type : 180",
+  "title": "2026-12-18_Deficiency Response to IRR for Large Loads",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-5230",
+  "files": [
+   {
+    "label": "Deficiency Response IRR Transmittal Letter.pdf",
+    "bytes": 355735,
+    "sha256": "20b52186619e02c308f66199a4fe665737160b800a03b36f58b6a4386faa59ff",
+    "text": "sources/filings/text/20261218-5230_001.txt",
+    "pages": 15
+   },
+   {
+    "label": "Tab A - Redline Tariff IRR.pdf",
+    "bytes": 150536,
+    "sha256": "dfcd9b28009ab120f6ab0cf7089037ed397e4fc8b2e6d0875d915b6358309240",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Tab B - Clean Tariff IRR.pdf",
+    "bytes": 150115,
+    "sha256": "a452c8854de6005bc870ef3ed62f358441265e64e673236756acc6f8b5286392",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 283403,
+    "sha256": "d61e141949cd20058f32c822f38a7070819f977dd43f9d352200501b4f2d195e",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
    }
   ]
  }

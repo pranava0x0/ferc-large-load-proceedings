@@ -1,0 +1,185 @@
+--- PAGE 1 ---
+Reliability Technical Conference 
+Docket No. AD26-8-000 
+POST-TECHNICAL CONFERENCE COMMENTS OF THE DIGITAL POWER 
+NETWORK 
+Introduction 
+The Digital Power Network (DPN), an initiative of The Digital Chamber, the world’s first and 
+largest trade association representing the blockchain, digital assets and artificial intelligence 
+industry, respectfully submits these comments in response to the Commission’s Notice Inviting 
+Post-Technical Conference Comments in this docket.1 
+DPN advances policies that support the responsible development of energy and computational 
+infrastructure, including Bitcoin mining, artificial intelligence, and high-performance computing. 
+Our members own and operate data centers and mining facilities that adjust their electricity use in 
+response to grid conditions, and several provide demand response and ancillary services in 
+organized markets today. 
+Several panelists at the October 21 conference raised the concern that operators cannot plan around 
+a large load’s flexibility unless they can verify and enforce it. DPN members already make 
+curtailment commitments that operators can verify, and these comments describe how the 
+Commission can make them enforceable. The comments respond to the questions in the 
+Commission’s agenda,2 organized by panel. They do not address the merits of any proceeding 
+pending before the Commission. 
+Summary of Recommendations 
+1. Define verifiable flexibility. Treat flexible large loads as a reliability resource where 
+their flexibility is registered with the operator, telemetered, and enforceable, and direct 
+RTOs and ISOs to set those terms. 
+2. Separate flexible and firm load in forecasts. Require large-load forecasts used in 
+resource adequacy and transmission planning to report flexible and firm load separately, 
+and support independent review of the projects utilities include. 
+ 
+1Reliability Technical Conference, Notice Inviting Post-Technical Conference Comments, Docket No. 
+AD26-8-000 (FR Doc. 2026-22762, published Nov. 9, 2026). 
+2Third Supplemental Notice of Commissioner-Led Technical Conference, Docket No. AD26-8-000 (Oct. 
+15, 2026), https://www.ferc.gov/sites/default/files/2026-10/20261015-3040_AD26-8-
+000%20Technical%20Conference.pdf.
+--- PAGE 2 ---
+3. Keep coincident-peak price signals. Support transmission rate designs that charge large 
+customers by their demand at coincident peaks, because those charges pay loads to step 
+down when the system is most stressed. 
+4. Build on one baseline. Align any flexibility requirement with the large-load Reliability 
+Standards and registry criteria NERC files by December 31, 2026, and with regional ride-
+through rules already in effect, so a site does not answer to three versions of the same 
+rule. 
+Panel 1, Question 1: Planning for Large Loads 
+Verifiable flexibility. A curtailment commitment registered with the operator in advance, stating 
+its trigger, size, response time, and duration, and telemetered in real time, can be modeled in 
+planning studies. The Commission should direct RTOs and ISOs to define verifiable flexibility on 
+those terms, with performance testing and a defined response when a site fails to deliver, so that 
+planners can count it. SPP’s Conditional High Impact Large Load Service, which the Commission 
+accepted in June, offers one example: it serves new large loads on the condition that SPP can 
+curtail them when the system is constrained.3 
+Dispatched reductions and load loss. NERC’s Large Loads Working Group is addressing 
+uncontrolled load loss through ride-through requirements. In its comments on NERC Project 2026-
+03, DPN asked NERC to define customer-initiated load reduction by its cause, so that reductions 
+made under operator instruction, ancillary service obligations, or market programs are never 
+counted as ride-through failures.4 The Commission should draw the same distinction in any 
+flexibility requirement, and treat a reduction made under registered parameters as a resource 
+available to planners. 
+Winter Storm Fern. During Winter Storm Fern in January 2026, DPN member MARA 
+voluntarily curtailed roughly 770 MW across three markets: about 550 MW in ERCOT, 120 MW 
+in PJM, and 100 MW in SPP.5 Working from a seven-day forecast window, MARA notified 
+ERCOT before peak conditions and took its Texas load offline more than a day before real-time 
+prices at the ERCOT North Hub reached about $1,200/MWh. MARA stayed offline through the 
+ 
+3Southwest Power Pool, Inc., Docket No. ER26-1323-000 (June 5, 2026) (order accepting Conditional 
+High Impact Large Load Service). 
+4Digital Power Network, Comments on NERC Project 2026-03, Computational Loads Disturbance 
+Performance Standard Authorization Request (Nov. 20, 2026) [hereinafter DPN Project 2026-03 
+Comments]. 
+5MARA, MARA in Action: Winter Storm Fern (Feb. 2026). Pricing data are from the ERCOT North Hub 
+as reported by MARA.
+--- PAGE 3 ---
+event, delayed reenergization after prices normalized, and returned within the operators’ ramp 
+rates so that its return did not add stress during recovery. 
+ 
+Figure 1. MARA data center activity in ERCOT and ERCOT North Hub prices, January 23–28, 2026. Source: 
+MARA. 
+Reenergization needs the same coordination. A large load that returns all at once can stress the 
+system during recovery. Commitments should include a coordinated return that follows the 
+operator’s ramp rates, as MARA’s did. 
+Flexibility in day-to-day operations. The flexibility operators can call on in an emergency is the 
+same flexibility a co-located load exercises every day. A load-following control system lets a data 
+center match its consumption to the energy available on the system in real time, absorbing 
+generation when it is plentiful and stepping down when the system is short. The following 
+describes how one MARA facility operates on an ordinary day. 
+● Flexibility is continuous, not only an emergency measure. MARA’s load-following 
+system adjusts the consumption of its co-located data center within seconds and at sub-
+hourly intervals, in response to grid conditions and real-time prices. The same capability 
+that curtailed roughly 770 MW during Winter Storm Fern operates every day, not only 
+during declared events. A response that is exercised continuously is one that planners can 
+observe, test, and count — the verifiable flexibility panelists described. 
+● Flexible load absorbs surplus generation and reduces curtailment. When renewable 
+output exceeds what the grid will economically take and prices fall to low or negative 
+levels, the system directs that generation to behind-the-meter load rather than letting it be 
+curtailed. This puts energy that would otherwise be spilled to productive use, relieves
+--- PAGE 4 ---
+oversupply, and improves the utilization and economics of intermittent resources — 
+supporting the continued operation of renewable assets that would otherwise be curtailed 
+— all without drawing power from the grid. 
+● Flexible load steps down to support the system when it is tightest. As prices rise and 
+supply tightens, the data center promptly reduces its load and lets that energy flow to the 
+grid when it is most valuable. On October 13, 2026 (Figure 2), the facility ran load behind 
+the meter through the early-morning hours of negative prices and curtailed that load to near 
+zero during the afternoon scarcity interval, when the real-time nodal price reached 
+approximately $762/MWh. The result is a load that leans away from the grid exactly when 
+the system is most stressed — a routine, price-responsive form of the demand flexibility 
+this docket seeks to make count. 
+ 
+Figure 2. Hourly energy settlement at a MARA co-located wind–data center facility, October 13, 2026. Behind-the-
+meter load (black) consumes generation during the low- and negative-price hours; during the afternoon scarcity 
+interval the data center curtails and energy is delivered to the grid (yellow) as the real-time node price peaks near 
+$762/MWh. Source: MARA. 
+Panel 1, Question 1 (continued): Price Signals That Produce Flexibility 
+Flexibility at peak also depends on rate design. Coincident-peak transmission charges tie a large 
+customer’s transmission charges to its demand during the system’s peak intervals. That design 
+follows cost causation: a customer that reduces load at the peak drives less of the transmission 
+investment sized to serve that peak and pays less. It also gives large loads a direct financial reason 
+to step down when the grid is most stressed. 
+An audit prepared for the staff of the Public Utilities Commission of Ohio estimated that AEP 
+Ohio’s coincident-peak transmission pilot produced a net benefit of approximately $12.6 million 
+over five years, about $2.5 million a year, through lower transmission costs and wholesale energy 
+prices. The auditor recommended extending the same billing approach to all general service
+--- PAGE 5 ---
+customers with demand meters.6 Keeping large flexible loads in coincident-peak pricing preserves 
+the signal that produces the flexibility panelists asked for. The Commission should support 
+transmission rate designs, in RTO tariffs and in coordination with states, that charge customers by 
+their contribution to coincident peaks. 
+Panel 1, Question 6: Fuel Security as the Load Curve Flattens 
+The question asks how utilities and RTOs/ISOs are securing fuel for capacity resources as high-
+load-factor data centers flatten the load duration curve. Flexible loads reduce that pressure from 
+the demand side. Load that steps down during winter peaks frees gas-fired generation and pipeline 
+capacity for heating and other firm demand in the hours when fuel is tightest. The Winter Storm 
+Fern curtailments came during those hours. Planners should count dispatchable reductions by large 
+loads as an option for fuel-constrained winter hours, alongside fuel procurement and firm supply. 
+Panel 2, Questions 2 and 5: Load Forecasts 
+The second panel focused on the West, but its questions on resource adequacy modeling and 
+forecasting apply nationally. Capacity planning in every region starts from the load forecasts 
+utilities submit, and large-load forecasts have proven unreliable. AEP Ohio, for example, cut some 
+disputed customer load forecasts by as much as 33% after the Ohio Manufacturers’ Association 
+challenged them and staff of the Public Utilities Commission of Ohio found several were 
+significantly overstated, including classes that counted on data center growth that was unlikely to 
+happen.7 Forecasts that double-count projects or include speculative requests push planners to 
+procure capacity that may never be needed, and retail customers pay for it. 
+DPN recommends two changes. First, large-load forecasts should be subject to independent review 
+of the projects they include, such as evidence of site control, signed service agreements, and 
+financial commitments, before those forecasts drive capacity procurement. Second, forecasts 
+should report flexible and firm load separately. Load that has committed to curtail at system peak 
+does not need firm capacity planned for it in those hours, and planning firm capacity for it raises 
+procurement costs and electricity bills. DPN members accept the reliability obligations that come 
+with flexible service, and ask that planners treat their load according to those obligations. 
+ 
+6Exeter Associates, Inc., Review of the Basic Transmission Cost Rider and Associated Pilot Program 
+Established by Ohio Power Company, Case No. 24-0493-EL-RDR (Feb. 24, 2025) at 5–6, 44. 
+7Ohio Manufacturers’ Association, AEP Slashes Forecasts After OMA Challenge (July 31, 2026), 
+https://www.ohiomfg.com/our-communities/aep-slashes-forecasts-after-oma-challenge/. 120
+--- PAGE 6 ---
+Alignment With NERC Large-Load Standards 
+The Commission directed NERC to file initial Reliability Standards addressing large-load risks, 
+registry criteria for identifying those loads, and a work plan by December 31, 2026.8 RTOs, ISOs, 
+and utilities are writing ride-through and interconnection requirements in parallel; ERCOT’s ride-
+through rule for large computational loads has been in effect since August 1, 2026.9 Any 
+requirement the Commission sets for flexible large loads should use the same definitions, 
+thresholds, and data as those baselines. Where requirements differ, the NERC standard should set 
+the floor, regional rules may exceed it, and a site that meets its region’s stricter rule should be 
+deemed compliant with the national one. DPN made the same request of NERC in Project 2026-
+03.10 A site should not have to register, model, and report the same capability three different ways 
+for NERC, its RTO, and the Commission. DPN has filed comments with NERC on Projects 2026-
+02 and 2026-03 and will continue that work with the drafting teams. 
+Conclusion 
+As Winter Storm Fern showed, flexible computational load can come off the system within 
+minutes when operators need it. DPN asks the Commission to define verifiable flexibility, separate 
+flexible and firm load in forecasts, preserve coincident-peak price signals, and align its approach 
+with NERC’s large-load standards. DPN members are prepared to share additional operational 
+data with Commission staff as needed and appropriate. 
+Respectfully submitted, 
+ 
+Zunera Mazhar 
+Vice President of Policy & Government Relations, The Digital Chamber 
+Cc: Jean-Philippe Beaudet, Jonathan Rufrano 
+ 
+8FERC, FERC Insight, July/August 2026 (summarizing the Commission’s direction to NERC to file 
+large-load Reliability Standards, registry criteria, and a work plan by December 31, 2026). 
+9 ERCOT, Nodal Operating Guide Revision Request 282, Large Computational Load Ride-Through 
+Requirements, PUCT Report (approved July 9, 2026), 
+https://www.ercot.com/files/docs/2026/07/11/282NOGRR-45-PUCT-Report-070926.docx.  
+10DPN Project 2026-03 Comments, supra, Question 2.
