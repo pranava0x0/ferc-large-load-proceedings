@@ -340,3 +340,13 @@ Checked each open item against `docs/js/app.js`, `docs/js/data.js` and `sources/
 Demoted: the policy-options layer (high to medium; phase C shipped), the "who pays" explainer (high to medium), the
 Nov 2 to 9 news validation (high to low), the Nov 16 week reading (medium to low; three of its filings are now captured), the rehearing column
 (medium to low).
+
+## 2026-12-20: from `tools/extract-filing-details.mjs`
+- ~~**Show the party a filing names where the sheet's filer is a placeholder** (medium).~~ Done 2026-12-20:
+  `filerNames()` in `build-record-data.mjs` takes the party from the title for "Individual No Affiliation" and
+  Earthjustice, and folds FERC's sheet aliases into "FERC". One lower-case title (20260803-5143) keeps the placeholder.
+- **First real sweep with eLibrary's API row** (medium). The sweep now attaches each row's `DocumentsItem` as `api`,
+  and ingest keeps `elibrary: {category, filers, commentsDue, fercCite}`. Check `apiRows` in the next sweep's
+  checkpoints and that new record-tier entries carry `elibrary`. Then consider `elibrary.filers` as the filer list.
+- **Cross-listing** (low). Reader pages say "Also captioned in …" on 40 filings, which still join one proceeding group
+  by their first sheet docket. Decide whether a filing should join every captioned proceeding.
