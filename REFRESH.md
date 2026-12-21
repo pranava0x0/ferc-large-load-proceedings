@@ -60,9 +60,15 @@ Driven by real dates, not a calendar interval:
 | 2026-12-21 | Answers in SPP's show cause docket (EL26-68), per the Aug 14 abeyance order. SPP's Nov 20 response was still not on the public sheet on Dec 18. |
 | 2026-12-21 | EL27-11 (Exelon complaint): PJM's answer, comments and interventions (notice 20261113-3006, read). |
 | ~~2026-11-30~~ | ~~ER26-3515-002, ER27-454-000 and ER27-330 comments~~ (merged into the Nov 30 rows above). FERC's rehearing notice in ER26-3380-001 came the same day. |
+| 2026-12-19 | Dockets and backlog pass. Seven dockets joined the sheet baseline (EL27-21-000, EL27-27-000, ER27-520-001, ER27-529-001, ER26-3531-001, ER26-3650-001, ER27-815-000), each read in full; 23 documents captured. ER27-815 (SPP ULD charges for CHILLs, 20261215-5232) is in scope because it adapts the ULD charge in SPP's PALS filing (ER27-578). AD26-8: three post-conference comments ingested (PJM 20261203-5134, Digital Power Network 20261204-5020, Joint Storage Parties 20261203-5175); the docket stays out of the baseline because the conference covered mixed topics and is over. |
+| 2027-01-04 | Comments on ATC's amendment (ER26-3531-001, threshold moved to 50 MW). |
+| 2027-01-05 | Comments on SPP's ER27-815 (ULD charges for CHILLs), plus the three SPP filings. |
+| 2027-01-08 | Comments on MISO's IRR deficiency response (ER26-3650-001). |
+| 2027-01-11 | Comments on the New York TOs' amendment (ER27-529-001, effective date April 1, 2027; errata 20261218-3029). |
+| 2027-01-15 | Comments on the PJM TOs' amendment (ER27-520-001; errata 20261215-3013 corrected the date). |
 | 2027-01-11 | EL26-108 backstop paper-hearing initial briefs (reply briefs Jan 26), per FERC's Oct 23 notice. |
 | 2027-01-29 | MISO's answer to the LARS deficiency letter (ER27-25), 60 days from Nov 30. A new filing date follows, then a new comment date. |
-| open | PJM governance: the states filed a complaint on Dec 16 in **EL27-27-000** (20261216-5179, read) anticipating the Members' package "in the coming weeks". Watch EL27-27 for FERC's answer date and AD26-7 for PJM's filing. EL27-27 is not in the sheet baseline. |
+| open | PJM governance: the states filed a complaint on Dec 16 in **EL27-27-000** (20261216-5179, read) anticipating the Members' package "in the coming weeks". Watch EL27-27 for FERC's answer date and AD26-7 for PJM's filing. EL27-27 joined the sheet baseline on Dec 19. |
 | 2027-03-03 | BAAJA (Pub. L. 119-155, enacted Dec 3) sec. 2107: FERC's 90 days to revise the 1994 transmission pricing policy statement for computational load and issue a NOPR. Watch for a FERC policy statement or NOPR docket. |
 | **2026-11-16** | **The reset deadline (first check after it: look for NEW ER27 dockets, not only the EL26 sheets).** Show-cause responses in five of the six §206 dockets, AND PJM's and the PJM TOs' full co-location compliance filing in EL25-49. PJM, CAISO and others have said they will instead make FPA §205 filings by this date, which suspends the obligation to respond. |
 | ~~2026-11-20~~ | ~~SPP's show-cause response~~. Filed Nov 18–19 as three §205 filings in NEW dockets ER27-559, ER27-577, ER27-578 (read). The letters also promise a response in EL26-68 itself on co-location rates; not on that sheet through Nov 20, so check EL26-68 first on the next run (likely indexed Nov 23). |
