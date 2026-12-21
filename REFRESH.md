@@ -116,6 +116,13 @@ A docket outside `sheet-baseline.json` is kept only when its filing's own text m
 order (a swept ER range also holds market-rate applications). A new docket needs a `match` entry in
 `sources/filings/proceedings.json` or `build-record-data.mjs` fails with "no proceeding for".
 
+Since 2026-12-20 each swept record also carries `api`, eLibrary's own row (category, every filer it lists, comment
+due date, FERC cite), and ingest keeps those as `elibrary` on the record-tier entry. A sheet whose records have no
+`api` (`apiRows: 0` in its checkpoint) means the API response was not captured; the grid columns still work.
+After an ingest, `node tools/extract-filing-details.mjs` compares each filing's heading, caption dockets and
+filer with the sheet and lists disagreements; use it to check `kind` and filer names. Rebuild only with
+`pymupdf==1.26.4` (requirements-ci.txt): another version re-extracts committed text differently.
+
 ## The loop
 
 ### 1. Sweep

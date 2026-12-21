@@ -30,7 +30,7 @@ export function filerList(raw) {
   const fixed = String(raw || "").replace("FERCCOMMISSIONERS", "FERC, COMMISSIONERS");
   // Split only at a seam after a word that ends an organization's name, so camel-case names
   // (SunZia, DesertLink, FirstEnergy) survive. Commas inside parentheses are not separators.
-  const END = "CORPORATION|COMMISSION(?!ERS)|Change|Consumers|Services|Company|Commission|Counsel|Club|Council|Association|Agency|Authority|Office|Coalition|Board|Advocate|Corporation|Center|Committee|Group|Alliance|General|Cooperative|Project|States|Customers|Owners|Inc\\.|COUNSEL|ADVOCATE|AGENCY|GENERAL";
+  const END = "Fund|Affiliation|EARTHJUSTICE|\\(the Commission\\)|CORPORATION|COMMISSION(?!ERS)|Change|Consumers|Services|Company|Commission|Counsel|Club|Council|Association|Agency|Authority|Office|Coalition|Board|Advocate|Corporation|Center|Committee|Group|Alliance|General|Cooperative|Project|States|Customers|Owners|Inc\\.|COUNSEL|ADVOCATE|AGENCY|GENERAL";
   const seam = new RegExp(",(?![^()]*\\))|(?<=(?:" + END + "))(?=[A-Z])");
   const parts = fixed.replace(/\s+,/g, ",").split(seam).map((x) => prettyName(x.trim())).filter(Boolean);
   const out = [];
@@ -45,6 +45,34 @@ const SMALL = new Set(["of", "and", "the", "for", "on", "in"]);
 export function prettyName(x) {
   if (!x || /[a-z]/.test(x)) return x;
   return x.split(/(\s+)/).map((w, i) => w === "GRIDLIANCE" ? "GridLiance" : /^\s+$/.test(w) || ACRONYMS.has(w.replace(/[(),]/g, "")) ? w : (i && SMALL.has(w.toLowerCase())) ? w.toLowerCase() : w.charAt(0) + w.slice(1).toLowerCase().replace(/(['’-])(\w)/g, (m, a, b) => a + b)).join("");
+}
+// FERC's own issuances arrive under several sheet names ("SECRETARY OF THE COMMISSION, FERC",
+// "Commissioners and Immediate Staff (the Commission)", "FERC (Secretary …)"). They are all FERC.
+const FERC_NAME = /^(?:FERC\b.*|Secretary of the Commission.*|Commissioners and Immediate Staff.*|Office of the Secretary.*)$/i;
+// A sheet filer that names no party: an unaffiliated individual, or counsel filing for a coalition.
+const PLACEHOLDER = /^(?:Individual No Affiliation|Earthjustice)$/i;
+// "Comments of Olabanji John Ogunyemi in response to …" → "Olabanji John Ogunyemi". The party follows the
+// document type's " of " (or comes before " submits"), and ends at the first word that starts what it is about.
+export function partyFromTitle(title) {
+  const t = String(title || "");
+  const sub = t.match(/^(.+?)\s+submits?\b/);
+  let m = sub ? sub[1] : (t.match(/^(?:[A-Z][\w-]*\s+){0,8}?(?:Comments?|Protest|Motion[\w ]*?|Answer|Request[\w ]*?|Statement|Brief|Response)\s+of\s+(?:the\s+)?(.+)$/) || [])[1];
+  if (!m) return null;
+  m = m.replace(/\s+(?:o\/b\/o|on behalf of)\s+(.+?)(?=\s+(?:re|regarding|in|on|to|concerning|under)\b|$).*/, " for $1")
+    .replace(/^.*?\s+d\/b\/a\s+/, "")
+    .replace(/\s+(?:re|regarding|in response to|in support of|in opposition to|in Docket|on|to|concerning|supporting|asking|providing|for (?:the|\d)|under)\b.*$/, "")
+    .replace(/(?<!\b(?:Jr|Sr|Inc|Ltd|Co|Corp|Ph\.D|al))\.$/, "").replace(/[,;:]+$/, "").trim();
+  return m && m.length <= 90 && /^[A-Z]/.test(m) ? m : null;
+}
+// The names to show for a filing: the sheet's list, with FERC's aliases folded and a placeholder replaced
+// by the party its own title names.
+export function filerNames(raw, title) {
+  const list = filerList(raw);
+  if (list.length && list.every((n) => FERC_NAME.test(n))) return ["FERC"];
+  const cleaned = list.filter((n) => !/^Individual No Affiliation$/i.test(n));
+  const party = partyFromTitle(title);
+  if (party && (!cleaned.length || cleaned.every((n) => PLACEHOLDER.test(n)) && !new RegExp("^" + cleaned[0] + "$", "i").test(party))) return [party];
+  return cleaned.length ? cleaned : list;
 }
 export function filerLabel(list) {
   if (!list.length) return null;
@@ -112,7 +140,7 @@ export function build() {
     if (c.parent || /^e-\d+-/.test(c.slug)) continue;
     const cur = curated.get(c.slug) || {};
     const dm = docMeta.get(c.slug) || {};
-    const list = filerList(c.filer);
+    const list = filerNames(c.filer, c.title);
     const file = join(ROOT, "sources", "filings", "documents", c.slug + ".json");
     const r = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : null;
     if (r) { readings++; points += r.points.length; useAnchors(r.throughLine.anchors); }

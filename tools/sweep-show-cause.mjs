@@ -20,6 +20,10 @@ try {
     const page=await browser.newPage();
     const url="https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number="+docket.slice(0,-4)+"&sub_docket="+docket.slice(-3);
     const result={docket,url,since:start,through:end};
+    // Every docket-sheet API response on this page (the grid pages through more than one), kept whole so the
+    // record carries eLibrary's own fields, not only the four grid columns the snippet reads.
+    const apiRows=[];
+    page.on("response",async r=>{if(r.request().method()==="POST"&&r.url().includes("/api/Docket/GetSingleDocketSheet")){try{const j=await r.json();if(Array.isArray(j.DataList))apiRows.push(...j.DataList);}catch{}}});
     try {
       const [response]=await Promise.all([
         page.waitForResponse(r=>r.request().method()==="POST" && r.url().includes("/api/Docket/GetSingleDocketSheet"),{timeout:45000}),
@@ -37,7 +41,12 @@ try {
       // own "no data" banner on such a response is insufficient evidence.
       if(sweep.total<(floors.get(docket)??0)) throw Error("Official row count "+sweep.total+" below prior verified "+floors.get(docket)+"; retry later or review deletions.");
       if(!sweep.total && !/0\s*of\s*0|No data was found/i.test(await page.locator("body").first().innerText()))throw Error("No explicit empty result");
-      Object.assign(result,{status:"checked",total:sweep.total,rowsSeen:sweep.rowsSeen,records:sweep.rows.filter(r=>r.filed<=end)});
+      // Each API row is {DocumentsItem:[{accession_no, category, Affiliation_Organization, comments_due_date,
+      // FERC_CITE, …}], AuthorsItem, FedCitesItem} (probed on EL26-71, 2026-12-20). Unset dates are 0001-01-01.
+      const byAcc=new Map();
+      for(const item of apiRows){const doc=item.DocumentsItem?.[0];if(doc?.accession_no&&!byAcc.has(doc.accession_no))byAcc.set(doc.accession_no,{...doc,authors:item.AuthorsItem||[],fedCites:item.FedCitesItem||[]});}
+      const records=sweep.rows.filter(r=>r.filed<=end).map(r=>byAcc.has(r.acc)?{...r,api:byAcc.get(r.acc)}:r);
+      Object.assign(result,{status:"checked",total:sweep.total,rowsSeen:sweep.rowsSeen,apiRows:byAcc.size,records});
     }catch(error){Object.assign(result,{status:"incomplete",error:String(error)});process.exitCode=1;}
     finally{await page.close();}
     const path=join(resolve(out),docket+".json");await writeFile(path+".part",JSON.stringify(result,null,2)+"\n");await rename(path+".part",path);
