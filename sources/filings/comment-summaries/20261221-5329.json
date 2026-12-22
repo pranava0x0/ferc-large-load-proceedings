@@ -1,0 +1,119 @@
+{
+  "accession": "20261221-5329",
+  "filer": "Southwest Power Pool Transmission Owner Group",
+  "org_type": "transmission_owner",
+  "target": "SPP's Nov 20 response to the show cause order (EL26-68)",
+  "overall_summary": "AEP, Evergy, Oklahoma Gas and Electric and Xcel Energy's Southwestern Public Service support SPP's response. They say the response, the three tariff filings and the existing tariff satisfy the show cause order in full. They ask FERC to end the case now and take up the merits in each tariff filing, where they may raise differences with SPP.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The Section 205 Filings, paired with the existing provisions of SPP’s Tariff, fully address the requirements of the Show Cause Order.",
+      "concern": "The filings and the existing tariff answer the order.",
+      "bins": [
+        "rg:spp"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "the Tariff already charges all load, including co-located load and load with Behind-the-Meter Generation, for transmission and ancillary services",
+      "concern": "The tariff already charges co-located load.",
+      "bins": [
+        "pr:colo",
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Together, CHILLS and PALS provide Eligible Customers multiple options for providing transmission service to flexible large loads.",
+      "concern": "Two services give flexible loads options.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "the SPP TO Group respectfully requests that the Commission terminate this proceeding, rather than hold it in abeyance",
+      "concern": "End the show cause case now.",
+      "bins": [
+        "th:procedure",
+        "rg:spp"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:spp",
+      "name": "SPP's response satisfies the order",
+      "stance": "support",
+      "description": "The group asks FERC to find that SPP's response, its three filings and its existing tariff satisfy the show cause order in full.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "End the case instead of holding it",
+      "stance": "support",
+      "description": "The group asks FERC to terminate the show cause case while the merits are decided in each tariff filing.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Existing charges for co-located load",
+      "stance": "support",
+      "description": "The group says the tariff already charges co-located load for transmission and ancillary services.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Charges apply to all load",
+      "stance": "support",
+      "description": "The group says all load is already charged for transmission and ancillary services.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Interim and permanent non-firm service",
+      "stance": "support",
+      "description": "The group says the interim and price-based services give flexible large loads enough options.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261221-5329",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-12-21",
+  "source_text": "sources/filings/text/20261221-5329_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

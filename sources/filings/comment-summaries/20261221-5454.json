@@ -1,0 +1,121 @@
+{
+  "accession": "20261221-5454",
+  "filer": "Invenergy",
+  "org_type": "generator_ipp",
+  "target": "SPP's Nov 20 response to the show cause order (EL26-68)",
+  "overall_summary": "Three Invenergy development companies ask FERC to require SPP to clarify whether customers serving co-located load can reserve firm or non-firm service below the load's gross demand when controls enforce the lower limit. If SPP cannot show that, Invenergy asks FERC to encourage SPP to revise its tariff to offer contract demand service.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "SPP’s Show Cause Order Response and corresponding FPA Section 205 filings fail to fully address",
+      "concern": "SPP's filings do not fully answer the order.",
+      "bins": [
+        "rg:spp"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "That approach would align transmission charges with the customer’s approved contract demand, maintaining consistency with the Commission’s cost causation principle.",
+      "concern": "Contract demand service would match charges to use.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "SPP has not explained whether that quantity may be in an amount below the co-located load’s gross demand without requiring additional transmission reservations for the portion supplied by co-located generation.",
+      "concern": "It is unclear whether PALS can be reserved below gross demand.",
+      "bins": [
+        "pr:colo",
+        "pr:flex"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "where enforceable controls limit an eligible customer’s withdrawals, that customer should be permitted to reserve transmission consistent with that limit rather than for demand it will not place on the system",
+      "concern": "Reservations should match enforceable withdrawal limits.",
+      "bins": [
+        "pr:colo",
+        "pr:cost"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "the Commission should encourage SPP to consider Tariff revisions that would provide the missing option",
+      "concern": "FERC should encourage SPP to add the missing service.",
+      "bins": [
+        "pr:flex",
+        "rg:spp"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:spp",
+      "name": "SPP should clarify its service options",
+      "stance": "mixed",
+      "description": "Invenergy says SPP's response and filings do not fully address the show cause order and asks FERC to encourage tariff revisions if SPP cannot show the option exists.",
+      "quote_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Allow reservations below a co-located load's gross demand",
+      "stance": "mixed",
+      "description": "Invenergy says it is unclear whether PALS can be reserved below gross demand. It says customers with enforceable limits should be able to reserve at that limit.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Match charges to contract demand",
+      "stance": "mixed",
+      "description": "Invenergy says contract demand service would align charges with the customer's approved level and with cost causation.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Add firm and non-firm contract demand service",
+      "stance": "mixed",
+      "description": "Invenergy asks FERC to encourage SPP to add the option if existing and proposed services do not provide it.",
+      "quote_ids": [
+        3,
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261221-5454",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-12-21",
+  "source_text": "sources/filings/text/20261221-5454_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "flex"
+    ],
+    "th": [],
+    "rg": [
+      "spp"
+    ]
+  }
+}

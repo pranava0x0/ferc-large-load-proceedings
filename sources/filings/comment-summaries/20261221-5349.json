@@ -1,0 +1,129 @@
+{
+  "accession": "20261221-5349",
+  "filer": "Luminary Strategies, LLC",
+  "org_type": "other",
+  "target": "SPP's Nov 20 response to the show cause order (EL26-68)",
+  "overall_summary": "Luminary supports Silverton Power's proposed Conditional Firm Service. It asks FERC to direct SPP to develop, through its stakeholder process, a permanent transmission service that credits enforceable load dispatchability in planning and protects that service from later firm load additions, and to decline SPP's request to end the show cause case.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "SPP does not offer a permanent transmission service that credits enforceable load dispatchability in transmission planning studies while protecting the contracted transmission service level against cannibalization by subsequent firm load additions.",
+      "concern": "SPP lacks a permanent service that credits flexible load in planning and protects its capacity.",
+      "bins": [
+        "pr:flex",
+        "rg:spp"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "If the tariff ultimately requires the load to transition to unrestricted firm service, the load may effectively finance both the constraint mitigation solution and the transmission upgrade that its solution was designed to obviate.",
+      "concern": "A forced move to firm service makes the load pay twice.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "Private capital can compete as a transmission constraint mitigation solution only if transmission service studies identify the conventional upgrades otherwise necessary and the system conditions driving those investments.",
+      "concern": "Studies should show the upgrades and conditions a flexible load could replace.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "It is commercially unrealistic to expect durable investments in load flexibility where the transmission service afforded in exchange is temporary or susceptible to erosion by subsequent load additions.",
+      "concern": "Temporary or eroding service will not draw lasting investment in flexibility.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "Luminary further requests that the Commission decline SPP’s request to terminate this Section 206 proceeding following disposition of its pending Section 205 filings.",
+      "concern": "FERC should not end the show cause case after ruling on SPP's filings.",
+      "bins": [
+        "th:procedure",
+        "rg:spp"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:spp",
+      "name": "Keep SPP's show cause case open",
+      "stance": "mixed",
+      "description": "Luminary says SPP still lacks a permanent service that credits flexible load in planning. It asks FERC to decline SPP's request to end the section 206 case.",
+      "quote_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Create a permanent conditional firm service",
+      "stance": "mixed",
+      "description": "Luminary says SPP has no permanent service that both credits enforceable flexibility in planning and protects the contracted level. It says temporary or eroding service will not support lasting investment.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Avoid making flexible loads pay twice",
+      "stance": "mixed",
+      "description": "Luminary says a load forced onto firm service may pay for its own constraint solution and for the upgrade that solution was meant to avoid.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Show loads which upgrades they could avoid",
+      "stance": "mixed",
+      "description": "Luminary says studies must name the conventional upgrades and the system conditions behind them so private solutions can compete.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Do not end the show cause case yet",
+      "stance": "oppose",
+      "description": "Luminary asks FERC to decline SPP's request to end the section 206 proceeding once its section 205 filings are decided.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261221-5349",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-12-21",
+  "source_text": "sources/filings/text/20261221-5349_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

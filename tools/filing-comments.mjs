@@ -32,6 +32,8 @@ const KINDS = new Set(["comments", "protest", "answer", "rehearing request", "br
 // A bare motion to intervene ("Motion to Intervene [Out-of-Time] of X") carries none either; one that
 // also protests, comments, answers or requests does.
 const PROCEDURE = /extension|abeyance|shortened answer|comment period|comment deadline|denial of rehearing|errata|request the comm|^motion to intervene(?: out-of-time)? of (?!.*\b(?:protest|comment|answer|request))/i;
+// Comments on the reforms whose eLibrary description only sounds like a schedule request.
+const SUBSTANTIVE = new Set(["20261221-5455"]); // Clean Energy Advocates on SPP's show cause response, described as "related to abeyance"
 // Short letters whose own text carries the requests, where the longer attachment is only background.
 // Without this the body rule below would summarize the attachment.
 const OWN_TEXT = new Set(["20261202-5030"]); // Holleron letter; the attachment is PJM correspondence
@@ -57,7 +59,7 @@ export function buildCorpus() {
   for (const g of recordGroups()) {
     if (!ROUNDS.includes(g.id)) continue;
     for (const d of g.docs) {
-      if (!KINDS.has(d.kind) || !d.accession || seen.has(d.accession) || /Secretary of the Commission|^FERC$/i.test(d.filer) || PROCEDURE.test(d.title)) continue;
+      if (!KINDS.has(d.kind) || !d.accession || seen.has(d.accession) || /Secretary of the Commission|^FERC$/i.test(d.filer) || (PROCEDURE.test(d.title) && !SUBSTANTIVE.has(d.accession))) continue;
       // The text the quotes come from: the filing's own file, unless that is a cover letter with the
       // argument in an attached file.
       const textOf = (c) => (c && /\.txt$/.test(c.file || "") ? c.file : c && existsSync(join(ROOT, "sources", "text", "abeyance", c.slug + ".txt")) ? "sources/text/abeyance/" + c.slug + ".txt" : null);
