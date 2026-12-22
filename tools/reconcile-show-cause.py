@@ -22,9 +22,9 @@ def main() -> int:
     parser.add_argument("--baseline-output", type=Path, help="Write a candidate updated full accession list for manual review")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
-    ledger = json.loads((ROOT / "sources/filings/refresh-coverage.json").read_text())
+    ledger = json.loads((ROOT / "pipeline/filings/refresh-coverage.json").read_text())
     docs = {d["docket"]: d for d in ledger["dockets"]}
-    baseline = json.loads((ROOT / "sources/filings/sheet-baseline.json").read_text())
+    baseline = json.loads((ROOT / "pipeline/filings/sheet-baseline.json").read_text())
     results = []
     files = sorted(args.snapshots.glob("*.json"))
     if not files:

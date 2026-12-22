@@ -6,9 +6,9 @@
 //   node tools/refresh-worklist.mjs SHEETS_DIR [--since YYYY-MM-DD] [--json]
 //
 // SHEETS_DIR is the output of tools/sweep-show-cause.mjs (one JSON file per docket). "New" means not in
-// sources/filings/sheet-baseline.json for that docket. "To fetch" means a row with a document whose
+// pipeline/filings/sheet-baseline.json for that docket. "To fetch" means a row with a document whose
 // accession is in neither the record tier nor the reading-room catalog, and is not listed in
-// sources/filings/not-public.json (filings whose every file is privileged). Exits 1 when a sheet is
+// pipeline/filings/not-public.json (filings whose every file is privileged). Exits 1 when a sheet is
 // incomplete or when no sheet was read, so a partial sweep never reads as a clean one.
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname, resolve } from "node:path";
@@ -45,7 +45,7 @@ export function render(w, sheetsDir) {
     for (const i of w.incomplete) out.push(`  ${i.docket}: ${i.error}`);
     out.push(`  node tools/sweep-show-cause.mjs ${sheetsDir} SINCE THROUGH ${w.incomplete.map((i) => i.docket).join(" ")}`);
   }
-  out.push("", `To fetch (${w.toFetch.length}): rows with a document that is in neither the record tier nor the catalog` + (w.notPublic ? ` (${w.notPublic} more listed in sources/filings/not-public.json).` : "."));
+  out.push("", `To fetch (${w.toFetch.length}): rows with a document that is in neither the record tier nor the catalog` + (w.notPublic ? ` (${w.notPublic} more listed in pipeline/filings/not-public.json).` : "."));
   for (const r of w.toFetch) out.push(`  ${r.filed}  ${r.acc}  ${r.dockets.join(",")}  ${(r.org || "").slice(0, 40)}  ${(r.desc || "").slice(0, 90)}`);
   if (w.toFetch.length) out.push("", `node tools/fetch-filing-originals.mjs --out CAPTURE_DIR ${w.toFetch.map((r) => r.acc).join(" ")}`);
   if (!w.incomplete.length) out.push("", `Record the sweep: node tools/update-coverage.mjs ${sheetsDir} --note "<what the sweep found>" --write`);
@@ -60,8 +60,8 @@ if (fileURLToPath(import.meta.url) === resolve(process.argv[1] || "")) {
   const sheets = readdirSync(dir).filter((f) => f.endsWith(".json") && !f.includes("new-rows") && !f.includes("candidate")).map((f) => JSON.parse(readFileSync(join(dir, f), "utf8"))).filter((s) => s.docket);
   if (!sheets.length) { console.error("refresh-worklist: no sheet files in " + dir + "; nothing was checked"); process.exit(1); }
   const known = new Set([...listOf(readJSON("sources", "filings", "record-tier.json")).map((r) => r.accession), ...listOf(readJSON("docs", "reading", "catalog.json")).map((c) => c.accession)]);
-  const notPublic = new Set(Object.keys(readJSON("sources", "filings", "not-public.json").accessions));
-  const w = buildWorklist(sheets, { baseline: readJSON("sources", "filings", "sheet-baseline.json"), known, notPublic, since });
+  const notPublic = new Set(Object.keys(readJSON("pipeline", "filings", "not-public.json").accessions));
+  const w = buildWorklist(sheets, { baseline: readJSON("pipeline", "filings", "sheet-baseline.json"), known, notPublic, since });
   console.log(args.includes("--json") ? JSON.stringify(w, null, 2) : render(w, dir));
   process.exit(w.incomplete.length ? 1 : 0);
 }

@@ -31,6 +31,7 @@ import fitz
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "sources/filings"
+PIPE = ROOT / "pipeline/filings"
 TEXT = SRC / "text"
 OUT = SRC / "record-tier.json"
 ELI = "https://elibrary.ferc.gov/eLibrary/filelist?accession_number="
@@ -45,7 +46,7 @@ TOPIC = re.compile(r"large[- ]load|show cause|co-locat|EL2[56]-(?:49|6[7-9]|7[0-
 
 
 def tracked() -> set[str]:
-    return set(json.loads((SRC / "sheet-baseline.json").read_text()))
+    return set(json.loads((PIPE / "sheet-baseline.json").read_text()))
 
 
 def relevant(row: dict, first_text: str, base: set[str]) -> bool:

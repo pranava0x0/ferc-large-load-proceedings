@@ -28,7 +28,7 @@ import fitz
 ROOT = Path(__file__).resolve().parents[1]
 S = ROOT / "sources"
 C = S / "comments"
-OUT = S / "filings/archive-validation.json"
+OUT = ROOT / "pipeline/filings/archive-validation.json"
 SCAN = ("20251121-5140", "20251121-5224", "20251121-5521", "20251205-5005")
 ETI = "20251121-5225"
 MARK = re.compile(r"^--- PAGE (\d+) ---[ \t]*\r?$", re.M)

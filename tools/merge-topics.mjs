@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Merge emergent topic: bins that name the same issue (sources/comments/topic-merges.json) across the
+// Merge emergent topic: bins that name the same issue (pipeline/comments/topic-merges.json) across the
 // v2 comment summaries. Only keys change; each bin keeps its own name, description and quotes. A merge that
 // would leave two bins on one key in the same letter is skipped for that letter and reported.
 //
@@ -11,7 +11,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DIR = join(ROOT, "sources", "comments", "summaries-v2");
-export const MERGES = JSON.parse(readFileSync(join(ROOT, "sources", "comments", "topic-merges.json"), "utf8")).merges;
+export const MERGES = JSON.parse(readFileSync(join(ROOT, "pipeline", "comments", "topic-merges.json"), "utf8")).merges;
 
 // Returns { summary, renamed, skipped } for one parsed summary; `summary` is a new object.
 export function mergeOne(s) {

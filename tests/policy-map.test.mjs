@@ -1,4 +1,4 @@
-/* Contract for the record-to-rule crosswalk (docs/js/data.js → policyMap; policy-analysis-spec.md
+/* Contract for the record-to-rule crosswalk (docs/js/data.js → policyMap; notes/policy-analysis-spec.md
  * Part 5 #2). Every curator claim has to trace: order quotes verbatim, forward links resolve to the
  * procedural clock and the Section IV questions, enums closed, no guessed status.
  * Run: node --test tests/policy-map.test.mjs   (node: built-ins only) */
