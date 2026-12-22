@@ -1,6 +1,6 @@
 # UAT log — FERC Large Load Interconnection microsite
 
-Learned-pathways log for the `ferc-uat` skill (`~/.claude/skills/ferc-uat/SKILL.md`). Do not
+Learned-pathways log for the `ferc-uat` skill (`.claude/skills/ferc-uat/SKILL.md`). Do not
 delete the "Learned pathways log" section below — it's the skill's memory across runs.
 
 _Last run: 2026-12-13_
