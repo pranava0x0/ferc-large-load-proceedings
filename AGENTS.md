@@ -200,7 +200,7 @@ on `main` is what is live, so **merging to `main` is the release** and needs the
 | `notes/agent-runs.md` | One row per session: agents, models, token use, what was worth it. Append when you wrap up. |
 | `sources/` | The data people take, guide in its README. Paths are linked from the live site; do not move them. |
 | `pipeline/` | What the build tracks for itself: sweep baselines, coverage, worklists. New bookkeeping goes here. `docs/` is build output. |
-| `notes/` | Plans, retrospectives, design notes. New plans go here. |
+| `notes/` | Plans still in use, design notes, run log. New plans go here; delete one when it ships and carry open items to `backlog.md`. |
 
 ## Commands
 

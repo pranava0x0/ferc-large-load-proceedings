@@ -16,9 +16,9 @@ cd ferc-large-load-proceedings && git sparse-checkout set sources
 
 | You want | File |
 |---|---|
-| Every filing collected, with docket, filer, date, type and eLibrary link | [`filings/record-tier.json`](filings/record-tier.json) |
-| One index of every readable document on the site, with page counts and SHA-256 hashes | [`docs/reading/catalog.json`](../docs/reading/catalog.json) |
-| Who holds which position, with a quote and a page | [`filings/perspectives.json`](filings/perspectives.json) |
+| Every document on the site, with docket, filer, date, type, source link, page count and SHA-256 hash | [`docs/reading/catalog.json`](../docs/reading/catalog.json) |
+| The filings kept as text only (most of them), with eLibrary's own description and the file list | [`filings/record-tier.json`](filings/record-tier.json) |
+| Who holds which position, in summary, with a source link and page | [`filings/perspectives.json`](filings/perspectives.json) |
 | What each operator proposed, reform by reform | [`filings/reform-matrix.json`](filings/reform-matrix.json) |
 | The numbers in those proposals (thresholds, deadlines, deposits) | [`filings/response-parameters.json`](filings/response-parameters.json) |
 | What the June 18, 2026 orders direct, quoted by page | [`orders-extract.json`](orders-extract.json) |
