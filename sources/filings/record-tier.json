@@ -12102,6 +12102,33 @@
   ]
  },
  {
+  "accession": "20261120-5436",
+  "dockets": [
+   "EL26-68-000"
+  ],
+  "filed": "2026-11-20",
+  "filer": "Southwest Power Pool, Inc.",
+  "description": "Response of Southwest Power Pool, Inc. to 06/18/2026 Order Instituting Proceeding Under Section 206 of The Federal Power Act and Responses to Briefing Questions under EL26-68.",
+  "title": "Response of Southwest Power Pool, Inc. to 06/18/2026 Order Instituting Proceeding Under Section 206 of The Federal Power Act and Responses to Briefing Questions",
+  "kind": "brief",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5436",
+  "files": [
+   {
+    "label": "Show Cause Response 206 Docket EL26-68.pdf",
+    "bytes": 486347,
+    "sha256": "c4a4ad5ee9541db192d831f5098edf1b89ddd4578cba66b86f3ad2d6af200d69",
+    "text": "sources/filings/text/20261120-5436_001.txt",
+    "pages": 37
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Southwest Power Pool, Inc."
+   ]
+  }
+ },
+ {
   "accession": "20261123-5061",
   "dockets": [
    "ER27-532-000"
@@ -19460,7 +19487,8 @@
  {
   "accession": "20261217-5355",
   "dockets": [
-   "EL27-11-000"
+   "EL27-11-000",
+   "EL27-21-000"
   ],
   "filed": "2026-12-17",
   "filer": "Sierra ClubNatural Resources Defense CouncilCenter for Progressive Reform ,",
@@ -19476,7 +19504,15 @@
     "text": "sources/filings/text/20261217-5355_001.txt",
     "pages": 28
    }
-  ]
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Sierra Club",
+    "Natural Resources Defense Council",
+    "Center for Progressive Reform"
+   ]
+  }
  },
  {
   "accession": "20261217-5360",
@@ -19903,10 +19939,7 @@
  {
   "accession": "20261221-5203",
   "dockets": [
-   "EL26-68-000",
-   "ER27-559-000",
-   "ER27-577-000",
-   "ER27-578-000"
+   "EL26-68-000"
   ],
   "filed": "2026-12-21",
   "filer": "Information Technology Industry Council",
@@ -19927,6 +19960,33 @@
    "category": "Submittal",
    "filers": [
     "Information Technology Industry Council"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5231",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "EASTON UTILITIES COMMISSION",
+  "description": "Comments of Easton Utilities Commission on the 11/03/2026 Complaint and Request for Fast Track Processing of Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Comments of Easton Utilities Commission on the 11/03/2026 Complaint and Request for Fast Track Processing of Exelon Corporation against PJM Interconnection,…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5231",
+  "files": [
+   {
+    "label": "EL27-11 Exelon v PJM complaint comments 20261221.pdf",
+    "bytes": 188002,
+    "sha256": "403c97b27b4d6379002bc280f2e082a8c96a86eb27a681f166daf6bce6f57a86",
+    "text": "sources/filings/text/20261221-5231_001.txt",
+    "pages": 8
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "EASTON UTILITIES COMMISSION"
    ]
   }
  },
@@ -20036,6 +20096,60 @@
    "category": "Submittal",
    "filers": [
     "Individual No Affiliation"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5329",
+  "dockets": [
+   "EL26-68-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Southwest Power Pool Transmission Owner Group",
+  "description": "Comments of the Southwest Power Pool Transmission Owner Group in support of Southwest Power Pool, Inc.'s 11/20/2026 Response under EL26-68.",
+  "title": "Comments of the Southwest Power Pool Transmission Owner Group in support of Southwest Power Pool, Inc.'s 11/20/2026 Response",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5329",
+  "files": [
+   {
+    "label": "EL26-68 202601221 Comments to SPP Response.pdf",
+    "bytes": 171830,
+    "sha256": "c263f137c2d275a46d9d6b739d0427e557b23a2be226cb94e0e1d476b77587d0",
+    "text": "sources/filings/text/20261221-5329_001.txt",
+    "pages": 6
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Southwest Power Pool Transmission Owner Group"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5334",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Vistra Corp.",
+  "description": "Protest of Vistra Corp. re the 11/03/2026 Complaint filed by Exelon Corporation under EL27-11.",
+  "title": "Protest of Vistra Corp. re the 11/03/2026 Complaint filed by Exelon Corporation",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5334",
+  "files": [
+   {
+    "label": "Vistra Protest (EL27-11).pdf",
+    "bytes": 215098,
+    "sha256": "cde7760057d1cbd6b389e421ba7410cd2cd4be07dcccf64f7af723e906e13cd7",
+    "text": "sources/filings/text/20261221-5334_001.txt",
+    "pages": 17
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Vistra Corp."
    ]
   }
  },
@@ -20182,6 +20296,60 @@
    "category": "Submittal",
    "filers": [
     "Crusoe Technologies LLC"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5374",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Office of the Ohio Consumers' Counsel",
+  "description": "Comments of Office of the Ohio Consumers' Counsel in Support of the 11/03/2026 Complaint filed by Exelon Corporation and Request for Alternative Remedy under EL27-11.",
+  "title": "Comments of Office of the Ohio Consumers' Counsel in Support of the 11/03/2026 Complaint filed by Exelon Corporation and Request for Alternative Remedy",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5374",
+  "files": [
+   {
+    "label": "FIN OCC Comments EL27-11.pdf",
+    "bytes": 26590,
+    "sha256": "9a679f5aadc4f7cfed4cf18b4e8b1e2959e9133f9bbb7cbffdc2ee5e8a1e0db6",
+    "text": "sources/filings/text/20261221-5374_001.txt",
+    "pages": 8
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Office of the Ohio Consumers' Counsel"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5375",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "American Electric Power Service Corporation",
+  "description": "Comments of American Electric Power Service Corporation et al. on the 11/03/2026 Complaint filed by Exelon Corporation under EL27-11.",
+  "title": "Comments of American Electric Power Service Corporation et al. on the 11/03/2026 Complaint filed by Exelon Corporation",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5375",
+  "files": [
+   {
+    "label": "AEP Comments - EL27-11 - FINAL.pdf",
+    "bytes": 35460,
+    "sha256": "39f7193871bf48f9f91957904a14f52041d53e3062b70fa42756ed07f8931e82",
+    "text": "sources/filings/text/20261221-5375_001.txt",
+    "pages": 11
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "American Electric Power Service Corporation"
    ]
   }
  },
@@ -20463,6 +20631,87 @@
    "category": "Submittal",
    "filers": [
     "Monitoring Analytics, LLC"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5461",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "East Kentucky Power Cooperative, Inc.",
+  "description": "Comments of East Kentucky Power Cooperative, Inc. addressing the complaint filed by Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Comments of East Kentucky Power Cooperative, Inc. addressing the complaint filed by Exelon Corporation against PJM Interconnection, L.L.C",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5461",
+  "files": [
+   {
+    "label": "EKPC  - EL27-11 - Comments on Exelon Complaint (final 2026-12-21).pdf",
+    "bytes": 2141669,
+    "sha256": "dd4332ada14c4c84fbd5a06b8d38ef6280b6bd1241a6a829d3091d6c5db49034",
+    "text": "sources/filings/text/20261221-5461_001.txt",
+    "pages": 60
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "East Kentucky Power Cooperative, Inc."
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5477",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Constellation Energy Generation, LLC",
+  "description": "Protest of Constellation Energy Generation, LLC re the 11/03/2026 Complaint filed by Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Protest of Constellation Energy Generation, LLC re the 11/03/2026 Complaint filed by Exelon Corporation against PJM Interconnection, L.L.C",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5477",
+  "files": [
+   {
+    "label": "Final Docket No. EL27-11_Constellation Protest.pdf",
+    "bytes": 290740,
+    "sha256": "2396a3102e3c1129a697e1ace494eb7212ae5d057750741107723e42eea2a4aa",
+    "text": "sources/filings/text/20261221-5477_001.txt",
+    "pages": 21
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Constellation Energy Generation, LLC"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5479",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "CPV Power Holdings, LP",
+  "description": "Motion to Intervene and Protest of CPV Power Holdings, LP in response to the 11/03/2026 Complaint of Exelon Corporation against PJM Interconnection, L.L.C. re Reliability Pricing Model’s forward design under EL27-11.",
+  "title": "Motion to Intervene and Protest of CPV Power Holdings, LP in response to the 11/03/2026 Complaint of Exelon Corporation against PJM Interconnection, L.L.C.…",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5479",
+  "files": [
+   {
+    "label": "2026 1221 CPV Protest of Exelon Complaint EL27-11.pdf",
+    "bytes": 203669,
+    "sha256": "81fdb7dc030e172b75e4480bb45e751896719fd358507462d34236c8c5f22cad",
+    "text": "sources/filings/text/20261221-5479_001.txt",
+    "pages": 19
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "CPV Power Holdings, LP"
    ]
   }
  },

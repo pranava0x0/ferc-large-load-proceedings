@@ -1,0 +1,1398 @@
+--- PAGE 1 ---
+1 
+ 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+Southwest Power Pool, Inc., et al. 
+) 
+Docket No. EL26-68-000 
+ 
+RESPONSE OF SOUTHWEST POWER POOL, INC. TO ORDER INSTITUTING 
+PROCEEDING UNDER SECTION 206 OF THE FEDERAL POWER ACT AND 
+RESPONSES TO BRIEFING QUESTIONS 
+Southwest Power Pool, Inc. (“SPP”) respectfully submits this response (“Response”) to the 
+Federal Energy Regulatory Commission’s (“Commission”) June 18, 2026, Order Instituting 
+Proceeding Under Section 206 of the Federal Power Act (“FPA”) (“Show Cause Order”) in the 
+above-captioned docket, 1  consistent with the Commission’s order holding this proceeding, 
+including the deadline to respond to the Show Cause Order and the accompanying briefing 
+questions, in abeyance through November 20, 2026.2  
+I. 
+INTRODUCTION 
+ 
+In the Show Cause Order, the Commission preliminarily found that SPP’s Open Access 
+Transmission Tariff (“Tariff”)3 governing service to large loads appears to be unjust, unreasonable, 
+or unduly discriminatory or preferential, and directed SPP and the jurisdictional Transmission 
+Owners either to show cause why the Tariff remains just and reasonable or to explain what Tariff 
+changes would remedy the Commission’s concerns.4 The Commission identified concerns in four 
+areas: transmission service to Eligible Customers on behalf of large loads; the risk of cost shifting 
+among transmission customers; co-location arrangements and load with Behind-The-Meter 
+ 
+1 
+Sw. Power Pool, Inc., 195 FERC ¶ 61,213 (2026) (“Show Cause Order”). 
+2 
+Sw. Power Pool, Inc., 196 FERC ¶ 61,128 (2026) (“Abeyance Order”).  
+3 
+Southwest Power Pool, Inc., Open Access Transmission Tariff, Sixth Revised Volume No. 1. 
+4 
+Show Cause Order at PP 3, 29.
+--- PAGE 2 ---
+2 
+Generation; and transmission services for flexible large loads. 5  The Commission strongly 
+encouraged SPP to address its concerns through filings under Section 205 of the FPA.6 
+SPP shares the Commission’s goal of integrating large loads in a manner that preserves 
+reliability, maintains resource adequacy, and protects existing customers from unreasonable costs. 
+As the Commission recognized, SPP has already taken significant steps to address the influx of 
+large loads, including the High Impact Large Load (“HILL”) study process, the High Impact Large 
+Load Generation Assessment (“HILLGA”), and Conditional High Impact Large Load Service 
+(“CHILLS”).7 Building on that foundation, and consistent with the Commission’s encouragement, 
+SPP used the abeyance period to develop Tariff revisions through its stakeholder process. Those 
+revisions were approved by SPP’s Board of Directors (“Board”), and SPP has submitted them 
+under Section 205 of the FPA in Docket Nos. ER27-559-000 (Combined Filing), ER27-577-000 
+(LSHL Filing), and ER27-578-000 (PALS Filing) (collectively, the “Section 205 Filings”).  
+This Response (1) provides background regarding SPP and the evolution of its large load 
+framework; (2) summarizes the procedural history of this proceeding; (3) identifies, for each 
+directive in the Show Cause Order, the Section 205 Filing (or existing Tariff provision) that 
+addresses the directive and explains how it resolves the Commission’s concerns, as the 
+Commission requested;8 (4) to the extent SPP is not proposing Tariff revisions, shows cause why 
+the Tariff remains just and reasonable; (5) responds to the Commission’s briefing questions and (6) 
+ 
+5  
+Id. at PP 35–46 (transmission service to Eligible Customers on behalf of large loads), 47–66 (cost shifting 
+risk among transmission customers), 67–84 (co-location arrangements and load with Behind-The-Meter 
+Generation), 85–88 (transmission services for flexible large loads). 
+6  
+Id. at P 32. 
+7  
+Id. at PP 2, 15–18. 
+8  
+Id. at P 32 (directing that any FPA section 205 filing explain which directives it addresses and how it resolves 
+them, explain how the proposal will avoid disrupting existing commercial arrangements, and identify a 
+reasonable effective date).
+--- PAGE 3 ---
+3 
+requests that the Commission continue to hold this proceeding in abeyance pending action on the 
+Section 205 Filings.  
+II. 
+BACKGROUND 
+A. 
+SPP 
+SPP is a Commission-approved Regional Transmission Organization (“RTO”).9 It is an 
+Arkansas non-profit corporation with its principal place of business in Little Rock, Arkansas. As 
+an RTO, SPP (1) administers, across the facilities of SPP’s Transmission Owners, open access 
+transmission service over approximately 85,000 miles of transmission lines in the Eastern and 
+Western Interconnections covering portions of Arizona, Arkansas, Colorado, Iowa, Kansas, 
+Louisiana, Minnesota, Missouri, Montana, Nebraska, New Mexico, North Dakota, Oklahoma, 
+South Dakota, Texas, Utah, and Wyoming; and (2) administers the Integrated Marketplace, a 
+centralized day-ahead and real-time Energy and Operating Reserve market with locational 
+marginal pricing and market-based congestion management.10 SPP also administers a resource 
+adequacy program under Attachment AA of the Tariff. 
+B. 
+SPP’s Stakeholder Process and the Role of the Regional State Committee 
+ 
+SPP operates under a stakeholder-driven governance model in which proposed revisions to 
+the Tariff are developed through an open, collaborative process before being considered by the 
+Board and, where applicable, the Regional State Committee (“RSC”), and filed with the 
+Commission. Consistent with the SPP Bylaws, stakeholder input is developed primarily through 
+SPP’s Organizational Groups, and the Markets and Operations Policy Committee (“MOPC”), 
+through its designated Organizational Groups, develops and recommends policies and procedures 
+ 
+9  
+Sw. Power Pool, Inc., 109 FERC ¶ 61,009 (2004), order on reh’g, 110 FERC ¶ 61,137 (2005). 
+10  
+Sw. Power Pool, Inc., 146 FERC ¶ 61,130 (2014) (order approving the start-up and operation of the Integrated 
+              Marketplace effective March 1, 2014).
+--- PAGE 4 ---
+4 
+governing the administration of the Tariff for the Board’s consideration. 11  Proposed Tariff 
+revisions are developed through SPP’s Revision Request (“RR”) process, 12  under which 
+stakeholders evaluate draft language, identify operational and implementation concerns, and 
+develop recommendations before proposals are considered by MOPC and, ultimately, the Board. 
+The SPP RSC holds defined authority under the SPP Bylaws, including authority over 
+regional cost allocation methodology and the approach for resource adequacy across the region.13 
+Because cost shifting and the allocation of Network Upgrade costs directly implicate the RSC’s 
+responsibilities, the RSC and SPP’s Cost Control and Allocation Review & Evaluation Team 
+(“CARE Team”)14 have played a central role in developing SPP’s response. 
+C. 
+SPP’s Existing Framework for Evaluating and Serving Large Loads 
+ 
+Over the past eighteen months, SPP and its stakeholders have developed a coordinated set 
+of planning, interconnection, transmission service, and resource adequacy reforms to 
+accommodate unprecedented large load growth while preserving the reliable operation of the 
+Transmission System. These reforms, described in detail in SPP’s July 20, 2026, Informational 
+Report,15 include: 
+• Expedited Resource Adequacy Study (“ERAS”): a one-time, accelerated study 
+process for generating resources needed to address near-term resource adequacy 
+needs, accepted July 21, 2025 (Tariff, Attachment AW);16 
+ 
+11  
+Southwest Power Pool, Inc., Bylaws, First Revised Volume No. 4, Sections 1.0, 6.1 (“Bylaws”).  
+12  
+Revision Requests are available on SPP’s website at: https://www.spp.org/spp-documents-filings/?id=21033.  
+13  
+Bylaws, Section 7.2. 
+14  
+The CARE Team was established in November 2025 to review, evaluate, and recommend refinements or    
+alternatives to SPP’s transmission cost controls and cost allocation methodologies, including cost allocation    
+challenges associated with large load growth. See CARE Team Organizational Group Scope Statement (Nov. 
+2025) posted at: https://www.spp.org/spp-documents-filings/?id=552360. 
+15  
+Informational Report of Southwest Power Pool, Inc., Docket No. EL26-68-000 (July 20, 2026) 
+(“Informational Report”). 
+16  
+Sw. Power Pool, Inc., 192 FERC ¶ 61,062 (2025).
+--- PAGE 5 ---
+5 
+• Provisional Load Process: permits SPP to study proposed delivery point additions 
+using planned generation expected to serve the new load, with Network Upgrade 
+costs directly assigned until firm transmission service for the planned generation is 
+obtained, accepted October 10, 2025 (Tariff, Attachment AX);17 
+• HILL study process and HILLGA: establishes HILLs as a new category of load 
+subject to enhanced study and ongoing operational requirements, and creates an 
+expedited, limited interconnection service for generation serving an identified 
+HILL, accepted January 14, 2026 (Tariff, Attachments BA and BB);18 
+• CHILLS: a transitional, non-firm transmission service of up to seven years for 
+HILLs awaiting Designated Resources or Network Upgrades, accepted June 5, 
+2026 (Tariff, Part VII and Attachment BC);19  
+• Peak Demand Assessment and Demand Response reforms: strengthen resource 
+adequacy accountability through a post-season assessment based on actual, 
+weather-normalized peak demand and expand participation of Demand Response 
+Resources (pending in Docket No. ER26-2249-000).  
+The Commission commended the “bold and proactive steps” SPP has taken, particularly 
+its enhanced HILL study processes and CHILLS, and stated its expectation that SPP “will be able 
+to demonstrate” that it has resolved several of the Commission’s concerns about a lack of clarity 
+and consistency in other regions’ tariffs.20  
+D. 
+The Show Cause Order 
+ 
+On June 18, 2026, as one of six concurrent orders directed to each Commission-
+jurisdictional RTO/Independent System Operator,21 the Commission instituted this proceeding 
+under Section 206 of the FPA. For purposes of the Show Cause Order, the Commission adopted 
+SPP’s Tariff definition of HILL as the definition of “large load.”22 The Commission directed SPP 
+ 
+17  
+Sw. Power Pool, Inc., 193 FERC ¶ 61,018 (2025); Tariff, Attachment J, Section V. 
+18  
+Sw. Power Pool, Inc., 194 FERC ¶ 61,031 (2026) (“HILL Order”). 
+19  
+Sw. Power Pool, Inc., 195 FERC ¶ 61,196 (2026) (“CHILLS Order”). 
+20  
+Show Cause Order at P 2. 
+21  
+Cal. Indep. Sys. Operator Corp., 195 FERC ¶ 61,214 (2026); ISO New Eng. Inc., 195 FERC ¶ 61,215 (2026); 
+Midcontinent Indep. Sys. Operator, Inc., 195 FERC ¶ 61,212 (2026); N.Y. Indep. Sys. Operator, Inc., 195 
+FERC ¶ 61,216 (2026); PJM Interconnection, L.L.C., 195 FERC ¶ 61,211 (2026); see also Show Cause Order 
+(Swett, Chairman, concurring) at P 2. 
+22  
+Show Cause Order at P 1, n.2.
+--- PAGE 6 ---
+6 
+and the Transmission Owners, within 60 days, to either (1) show cause why the Tariff remains just 
+and reasonable and not unduly discriminatory or preferential without provisions that: 
+(a) 
+require the evaluation of alternative transmission technologies, and 
+memorialize ongoing operational requirements in a transmission 
+service agreement between SPP and the transmission customer 
+taking transmission service on behalf of a large load; 
+(b) 
+address additional transparency concerning the Network Upgrade 
+costs to provide transmission service to Eligible Customers on 
+behalf of large loads, establish a pro forma cost recovery agreement 
+between SPP, the relevant transmission owner, and Eligible 
+Customer taking transmission service on behalf of the large load to 
+mitigate the risk of cost shifting among transmission customers, and 
+establish a mechanism to ensure such payments are appropriately 
+credited toward transmission owners’ transmission revenue 
+requirements consistent with the Commission’s cost-of-service 
+regulations; 
+(c) 
+address the rates, terms, and conditions of service that apply to co-
+location arrangements; and 
+(d) 
+address transmission services that reflect Eligible Customers taking 
+transmission service on behalf of co-located loads, load with behind 
+the meter generation, and flexible large loads that are willing and 
+able to limit their use of the transmission system under certain 
+conditions; 
+or (2) explain what changes to the Tariff would remedy the identified concerns.23 
+The Commission also directed SPP to submit, within 30 days, an informational report on 
+how SPP intends to ensure adequate generation will be available to serve existing and new large 
+loads,24 and sought further briefing on four questions: (1) protection of existing commercial 
+arrangements, including a reasonable implementation period; (2) impacts of new transmission 
+services on regional and local transmission planning; (3) potential structures for cost recovery 
+agreements, including an appropriate minimum level of cost recovery and financial security; and 
+ 
+23  
+Id. at PP 3, 29. 
+24  
+Id. at PP 4, 89–91.
+--- PAGE 7 ---
+7 
+(4) whether specific characteristics of providing transmission service to Eligible Customers on 
+behalf of large loads warrant requirements beyond those contemplated for evaluating alternative 
+transmission technologies.25 The Commission also sought briefing on whether a cost recovery 
+agreement between a transmission owner and the large load customer itself could substitute for the 
+Eligible Customer cost recovery agreement if it provides comparable or greater protection against 
+cost shifting.26 The Commission further stated that this proceeding is not intended to disrupt 
+existing commercial arrangements but rather to establish prospective reforms, and that any 
+proposed Tariff revisions should include a reasonable implementation period, allow reasonable 
+time to finalize agreements nearing completion, and propose a reasonable effective date.27 
+III. 
+PROCEDURAL HISTORY 
+ 
+On July 20, 2026, SPP timely submitted its Informational Report, describing SPP’s existing 
+processes supporting resource adequacy for new large loads, including ERAS, the Provisional 
+Load Process, HILL/HILLGA, CHILLS, and the Peak Demand Assessment, and providing the 
+anticipated stakeholder schedule for SPP’s Price Adaptive Load (“PAL”) and Price Adaptive Load 
+Service (“PALS”) proposal.28 
+On August 3, 2026, as amended on the same day, SPP and certain Transmission Owners 
+(collectively, “Joint Movants”)29 moved to hold this proceeding, including the deadline to respond 
+ 
+25  
+Id. at PP 92–95. 
+26  
+Id. at P 64. 
+27  
+Id. at P 5. 
+28  
+Informational Report at 2–25.  
+29  
+Joint Movants comprised SPP, American Electric Power Service Corporation, Evergy, Inc., GridLiance High 
+Plains LLC, ITC Great Plains, LLC, Mountrail-Williams Electric Cooperative, NextEra Energy Transmission 
+Southwest, LLC, NorthWestern Energy, Upper Missouri G. & T. Electric Cooperative, Inc. d/b/a Upper 
+Missouri Power Cooperative, Oklahoma Gas and Electric Company, Tri-State Generation and Transmission
+--- PAGE 8 ---
+8 
+to the briefing questions, in abeyance for 95 days, through November 20, 2026, to permit SPP to 
+complete its stakeholder process and submit comprehensive Section 205 filings.30 Joint Movants 
+explained that the additional five days beyond the 90 days contemplated by the Show Cause Order 
+was necessary because the SPP Board meeting at which the Section 205 filings would be 
+considered had been rescheduled to November 17, 2026, to avoid conflicts with Election Day and 
+the 2026 NARUC Annual Meeting, ensuring full participation by RSC members.31 Following the 
+Commission’s notice setting an August 7, 2026 answer deadline, the RSC, the Missouri Public 
+Service Commission, and the Corporate Energy Buyers Association filed timely answers 
+supporting the motion.32 
+On August 14, 2026, the Commission granted the Abeyance Motion and held this 
+proceeding in abeyance through November 20, 2026.33  
+SPP completed its stakeholder process during the abeyance period and has submitted the 
+resulting Section 205 Filings.34 
+ 
+Association, Inc., and Xcel Energy Services, Inc. Deseret Generation & Transmission Co-operative, Inc. 
+indicated it did not object. 
+30  
+Joint Movants’ Amended Motion to Hold Section 206 Proceeding in Abeyance, Docket No. EL26-68-000 
+(Aug. 3, 2026) (“Abeyance Motion”).  
+31  
+Abeyance Motion at 6–7. 
+32  
+Comments in Support of the Joint Movants’ Request for Abeyance of the Public Service Commission of the 
+State of Missouri; Answer in Support of the Motion for Abeyance of Corporate Energy Buyers Association; 
+Letter of Support of Southwest Power Pool Regional State Committee, Docket No. EL26-68-000 (Aug. 7, 
+2026).  
+ 
+33  
+Abeyance Order at PP 2, 12.  
+34  
+Sw. Power Pool, Inc., Submission of Tariff Revisions to Enhance Transmission Service Provisions for High 
+Impact Large Loads and Clarify Interconnection and Market Registration Requirements for Non-
+Transmission Facilities in Response to Show Cause Order, Docket No. ER27-559-000 (Nov. 18, 2026) 
+(“Combined Filing”); Sw. Power Pool, Inc., Submission of Tariff Revisions to Establish Load Safe Harbor 
+Limit for Delivery Point Costs, Docket No. ER27-577-000 (Nov. 19, 2026) (“LSHL Filing”); Sw. Power Pool, 
+Inc., Submission of Tariff Revisions to Add the Price Adaptive Load Service, Docket No. ER27-578-000 
+(Nov. 19, 2026) (“PALS Filing”).
+--- PAGE 9 ---
+9 
+ 
+IV. 
+OVERVIEW OF SPP’S SECTION 205 FILINGS AND RESPONSE TO THE 
+COMMISSION’S DIRECTIVES 
+ 
+Consistent with the Commission’s request that any Section 205 filing identify which 
+directives it addresses and how,35 the following table maps each directive in the Show Cause Order 
+to the corresponding Section 205 Filing or to the portion of this Response in which SPP shows 
+cause why the existing Tariff remains just and reasonable. 
+Show Cause Order Directive  
+Show 
+Cause 
+Order ¶¶  
+SPP Response / Filing  
+Docket 
+No(s).  
+Evaluation of alternative 
+transmission technologies in large 
+load transmission service studies  
+44–45  
+Combined Filing (HILL 
+Transmission Service 
+Revisions) (Section 
+III.A); Response Section 
+VI.E 
+ER27-559-
+000  
+Pro forma transmission service 
+agreement provisions memorializing 
+ongoing HILL operational 
+requirements  
+46  
+Combined Filing (HILL 
+Transmission Service 
+Revisions) (Section 
+III.B)  
+ER27-559-
+000  
+Public posting of large load 
+additions, Network Upgrades, and 
+cost estimates  
+52–58  
+Combined Filing (HILL 
+Transmission Service 
+Revisions) (Section 
+III.C)  
+ER27-559-
+000  
+Pro forma cost recovery agreement, 
+minimum contribution, and 
+financial security  
+59–65  
+LSHL Filing (Sections 
+IV.B–IV.C); Response 
+Sections IV.B, VI.C–
+VI.D 
+ER27-577-
+000  
+Crediting of cost recovery payments 
+to transmission revenue 
+requirements  
+66  
+LSHL Filing (Section 
+IV.C)  
+ER27-577-
+000  
+Rates, terms, and conditions for 
+interconnection customers serving 
+co-located load  
+75–79  
+Combined Filing (Non-
+Transmission Facility 
+Revisions) (Section 
+III.D)  
+ER27-559-
+000  
+Designated Eligible Customer and 
+transmission charges for co-located 
+load and load with Behind-The-
+Meter Generation 
+76–77, 80 
+Response Section V.B.2 
+(existing Tariff 
+provisions, as clarified by 
+EL26-68-
+000; ER27-
+559-000 
+ 
+35  
+Show Cause Order at P 32.
+--- PAGE 10 ---
+10 
+the Non-Transmission 
+Facility Revisions) 
+Regulation and black start charges 
+on a gross demand basis for Eligible 
+Load  
+80–81  
+Response Sections 
+V.B.3–V.B.6 (existing 
+Tariff provisions remain 
+just and reasonable)  
+EL26-68-
+000  
+Interim Network Integration 
+Transmission Service (“NITS”) and 
+firm/non-firm contract demand 
+services for Eligible Load and 
+flexible large loads  
+82–88  
+CHILLS (accepted in 
+CHILLS Order); PALS 
+Filing (Section III.B.10); 
+Response Section V.C 
+ER26-1323-
+000 
+(CHILLS); 
+ER27-578-
+000 
+(PALS)  
+Briefing questions  
+64, 92–95  
+Response Section VI 
+EL26-68-
+000  
+Implementation period, effective 
+date, and protection of existing 
+commercial arrangements  
+5, 32, 92  
+Response Sections V.D, 
+VI.A; Combined Filing 
+(Sections IV–V); LSHL 
+Filing (Sections V, VII); 
+PALS Filing (Sections 
+III.B.11, VI)  
+EL26-68-
+000; ER27-
+559-000; 
+ER27-577-
+000; ER27-
+578-000 
+ 
+A. 
+Combined Filing: HILL Transmission Service Revisions (RR 808) and Non-
+Transmission Facility Revisions (RR 805) – Docket No. ER27-559-000 
+ 
+SPP submitted, under FPA Section 205, a combined filing that proposes two related sets of 
+Tariff revisions: the HILL Transmission Service Revisions, and the Non-Transmission Facility 
+Revisions (together, the “Combined Filing”). The Combined Filing addresses Directive (1)(a) of 
+the Show Cause Order, the transparency component of Directive (1)(b), and the clarity, 
+interconnection, and market participation components of Directive (1)(c).36 
+The HILL Transmission Service Revisions build on SPP’s existing HILL framework and 
+respond directly to three gaps the Commission identified.37 First, new provisions in Attachment 
+BA, Section 2.1.3.4 require every HILL Delivery Point Study to evaluate grid-enhancing 
+ 
+36  
+Combined Filing at Sections I, III.A–III.D. 
+37  
+Show Cause Order at PP 43–46, 52–58; Combined Filing at Section I.
+--- PAGE 11 ---
+11 
+technologies,38 without the need for a customer request, and require the study report to explain the 
+results of that evaluation.39 Second, new Section 6.0 of the Attachment A Firm Point-to-Point 
+Service Agreement and new Section 3.0 of the Attachment F Network Integration Transmission 
+Service Agreement bind the Transmission Customer to the ongoing HILL operational requirements 
+in Attachment BA, Section 2.2, and both pro forma agreements now identify the delivery points 
+that include a HILL.40 Third, revisions to Attachment O, Section V require the SPP Transmission 
+Expansion Plan (“STEP”) to be publicly available in a searchable and filterable format, and new 
+Attachment BA, Section 2.1.3.6 requires the Host Transmission Owner to provide SPP with the 
+Network Upgrades and costs identified for each HILL delivery point for inclusion in the STEP.41  
+The Non-Transmission Facility Revisions respond to the Commission’s preliminary 
+finding that the Tariff should provide greater clarity about how co-located resources and Behind-
+The-Meter Generation are treated, including when those resources are subject to the Tariff’s 
+transmission service, interconnection, and market participation requirements. 42  The revisions 
+establish a new defined term, “Non-Transmission Facility,” in Attachment V, Attachment AY, and 
+Attachment BB. They also revise the definitions of “Affected System Interconnection Customer,” 
+“Affected System Study,” and “Transmission System.” Attachment V, Section 9.1 and Attachment 
+ 
+38  
+As explained in Section III.A.2 of the Combined Filing, SPP Business Practice 7850 applies to all nine 
+alternative transmission technologies listed in the Show Cause Order at n.14. Southwest Power Pool, Inc., 
+Open Access Transmission Tariff Business Practices, at Business Practice 7850, available at: 
+https://spp.org/spp-documents-filings/?id=472252.  
+39  
+Combined Filing at Section III.A.2; Proposed Tariff, Attachment BA, Section 2.1.3.4; RR 808 at Business 
+Practice 7850, Sections A, C. 
+40  
+Combined Filing at Section III.B.2; Proposed Tariff, Attachment A, Section 6.0 & Specifications for Long-
+Term Firm Point-To-Point Transmission Service, Section 4.0; Attachment F, Attachment 1, Section 3.0 & 
+Appendix 3. 
+41  
+Combined Filing at Section III.C.2; Proposed Tariff, Attachment O, Section V; Attachment BA, Section 
+2.1.3.6.  
+42  
+Show Cause Order at PP 75–79; Combined Filing at Section III.D.1.
+--- PAGE 12 ---
+12 
+AY, Section V.9.1 identify when generation interconnecting to a Non-Transmission Facility is 
+subject to SPP’s interconnection study requirements, and Attachment BB, Section 3.1.3(4) routes 
+High Impact Large Load Generation Assessment requests on Non-Transmission Facilities to that 
+same process.43 The revisions further amend Attachment AE, Section 2.2(6) to identify the party 
+under whose name SPP will file an unexecuted service agreement if a Resource (including Behind-
+The-Meter Generation or generation on a Non-Transmission Facility) fails or refuses to register in 
+the Integrated Marketplace. 44  As explained below, the Combined Filing does not address 
+transmission and ancillary service rates for co-located load; SPP addresses those issues in this 
+Response.45  
+B. 
+Load Safe Harbor Limit Revisions (RR 814) – Docket No. ER27-577-000 
+ 
+SPP submitted, under FPA Section 205, Tariff revisions that establish a Load Safe Harbor 
+Limit (“LSHL”) for Network Upgrades needed to add or modify load delivery points (the “LSHL 
+Filing”).46 The LSHL Filing responds to the Commission’s preliminary finding that the Tariff lacks 
+adequate mechanisms to mitigate the risk of cost shifting among transmission customers, and that 
+Eligible Customers taking service on behalf of large loads should provide a minimum financial 
+contribution and financial security sufficient to mitigate that risk.47 
+Currently, Network Upgrades identified through the delivery point study processes in 
+Attachments AQ and AX of the Tariff (including supplemental HILL studies under Attachment 
+ 
+43  
+Combined Filing at Sections III.D.2.a–b; Proposed Tariff, Attachment V, Sections 1, 9.1; Attachment AY, 
+Sections II, V.9.1; Attachment BB, Sections 1, 3.1.3(4); RR 805 at Business Practice 7250, Section 6. 
+44  
+Combined Filing at Section III.D.2.c; Proposed Tariff, Attachment AE, Section 2.2(6); RR 805 at Business 
+Practice 7250, Section 6.1. 
+45  
+See Show Cause Order at PP 76–77, 80–81; infra Section V.B; Combined Filing at Sections III.D.1, III.E. 
+46  
+LSHL Filing at Sections I, IV.B. 
+47  
+Show Cause Order at PP 59–65.
+--- PAGE 13 ---
+13 
+BA) are Base Plan funded through SPP’s regional, subregional, and zonal rates (in the case of 
+Attachment AX, once the planned generation becomes a Designated Resource), with no per-MW 
+or total limit.48 Under the LSHL Filing, Network Upgrade costs for each delivery point request 
+will receive Base Plan funding only up to the lesser of (1) $500,000 per MW of requested load or 
+(2) $25 million. 49  Any costs above that limit will be directly assigned to the Transmission 
+Customer that requested the delivery point addition or modification.50 Direct assignment lasts no 
+more than forty (40) years (less if the Transmission Owner recovers the upgrade’s full service-life 
+revenue requirement sooner), after which any remaining revenue requirement reverts to Base Plan 
+allocation.51 The responsible Transmission Customer must provide financial security tied to the 
+directly assigned amount.52 Required security declines as the associated assets depreciate, and SPP 
+will draw on it only if the responsible entity defaults.53 The LSHL will apply prospectively, to 
+delivery point additions or modifications requested for study under Attachments AQ, AX, or BA 
+on or after the effective date the Commission accepts.54 
+Rather than adopting a separate pro forma cost recovery agreement, SPP proposes the 
+LSHL as the “other just and reasonable method[]” the Commission invited.55 The LSHL ensures 
+ 
+48  
+Tariff, Part I, Section 1 (definition of Base Plan Upgrades); Attachment J, Sections III.A, V.F; LSHL Filing 
+at Section III.A. 
+49  
+LSHL Filing at Section IV.B; Proposed Tariff, Attachment J, Section V.G. 
+50  
+LSHL Filing at Sections IV.B, VI.A–B; Proposed Tariff, Part I, Section 1 (definitions of Directly Assigned 
+Upgrade Costs and Load Safe Harbor Limit); Part III, Sections 31.2c, 31.2d. 
+51  
+LSHL Filing at Sections IV.B, VI.C; Proposed Tariff, Attachment J, Sections V.F, V.G. 
+52  
+LSHL Filing at Section IV.B; Proposed Tariff, Attachment AQ, Section 4.0; Attachment AX, Section 3.0. 
+53  
+LSHL Filing at Section IV.B; Proposed Tariff, Attachment AQ, Section 4.0; Attachment AX, Section 3.0. 
+54  
+LSHL Filing at Section V; Proposed Tariff, Attachment J, Section V.G; see Show Cause Order at P 92. 
+55   
+Show Cause Order at P 65.
+--- PAGE 14 ---
+14 
+that Eligible Customers bear, backed by financial security, the costs of large load-driven Network 
+Upgrades above a defined level of regional funding. Because the LSHL ties the costs exceeding 
+Base Plan funding to the customer whose request causes the upgrades, it mitigates the risk that 
+other Transmission Customers will bear those costs if a large load is reduced, delayed, or never 
+materializes.56 Because the directly assigned obligation is a fixed payment that begins when the 
+Transmission Owner establishes a revenue requirement for the upgrade and does not depend on 
+whether, when, or at what level the load is energized, the LSHL also addresses the timing concern 
+in Paragraph 65. 57  The LSHL also addresses Paragraph 66. Amounts above the LSHL are 
+recovered from the responsible Transmission Customer through a revenue requirement calculated 
+under the Transmission Owner’s existing methodology for Schedule 9 or Schedule 11 upgrades, 
+and those amounts are excluded from the Base Plan Upgrade revenue requirements charged to 
+other customers.58 Because the directly assigned cost is never rolled into other customers’ rates 
+during the direct assignment term, there is no double recovery to credit.  
+C. 
+Price Adaptive Load Service Revisions (RR 791) – Docket No. ER27-578-000 
+ 
+SPP submitted, under FPA Section 205, Tariff revisions that establish a new market 
+participation model for Price Adaptive Loads (“PALs”) and a corresponding non-firm transmission 
+service, Price Adaptive Load Service (“PALS”).59 The PALS Filing responds to Directive (1)(d) of 
+the Show Cause Order, which preliminarily found the Tariff unjust and unreasonable because it 
+does not include transmission services reflecting Eligible Customers taking service on behalf of 
+ 
+56  
+See LSHL Filing at Sections IV.B–C; Show Cause Order at P 59. 
+57   
+LSHL Filing at Section IV.C; Show Cause Order at P 65. 
+58  
+LSHL Filing at Sections IV.B–C, VI.C.ii; Proposed Tariff, Attachment J, Section V.G. 
+59  
+PALS Filing at Section III.A; Proposed Tariff, Part VIII, Schedule 16, Attachment BG.
+--- PAGE 15 ---
+15 
+flexible large loads that are willing and able to limit their use of the Transmission System under 
+certain conditions.60 In the Show Cause Order, the Commission specifically noted the PALS 
+proposal, then under stakeholder development, and urged SPP to consider whether PALS would 
+address this concern.61  
+Under the PALS Filing, a PAL may participate as fully dispatchable demand in both the 
+Day-Ahead Market and Real-Time Balancing Market by submitting price-sensitive demand bids, 
+subject to a $25/MWh cap on PAL Energy Bids.62 PAL participation is not limited to large loads. 
+PALs are dispatched to 0 MW when the Locational Marginal Price (“LMP”) at the PAL Settlement 
+Location exceeds $25/MWh, and PALs must follow Dispatch Instructions and Curtailment 
+directives.63 Compliance is incentivized through Uninstructed Load Deviation charges, which are 
+credited to other Asset Owners on a load ratio share basis, and, when a PAL exceeds its PALS 
+Usage Limit, unreserved use charges under Part VIII, Section 54.4.64 PALS has lower priority than 
+all firm transmission service and CHILLS and is subject to Curtailment and Load Shedding when 
+the Transmission System is constrained or under any other condition that threatens reliability.65  In 
+the Reliability Unit Commitment (“RUC”) process, the market clearing engine does not consider 
+the incremental benefit of meeting PAL Energy Bids, so PAL bids do not drive RUC commitment 
+decisions; this limitation does not apply to the Day-Ahead Market.66 PALs are also assigned RUC 
+ 
+60  
+Show Cause Order at PP 82–88. 
+61  
+Id. at P 88. 
+62  
+PALS Filing at Section III.C.2; Proposed Tariff, Attachment AE, Sections 4.3.4, 4.3.4.1. 
+63  
+PALS Filing at Section III.C.3; Proposed Tariff, Attachment AE, Sections 6.7.1, 6.7.3, 8.6.49, 8.6.50. 
+64  
+PALS Filing at Sections III.B.9, III.C.3; Proposed Tariff, Attachment AE, Sections 6.7.3, 8.6.49, 8.6.50; 
+Part VIII, Section 54.4. 
+65  
+PALS Filing at Section III.B.1; Proposed Tariff, Part VIII, Sections 54.2, 58.1. 
+66  
+PALS Filing at Section III.C.4; Proposed Tariff, Attachment AE, Sections 5.2.2(1), 6.1.2(1).
+--- PAGE 16 ---
+16 
+make whole payment distribution when they deviate from Dispatch Instructions or when their bid 
+parameters cause real-time deviations from Day-Ahead Market results.67 
+PALS is a long-term, non-firm, as-available transmission service. 68  SPP studies each 
+request through a PAL Delivery Point Limitations Assessment (“PDPLA”), issued within 90 days 
+after study assumptions are agreed, and grants the PALS Capacity that can be accommodated 
+without new Network Upgrades. 69  A PAL Load Connection Study (“PALCS”) by the Host 
+Transmission Owner is still required and may identify transmission facilities needed to enable 
+service.70 PALS has a minimum term of one year and a maximum of ten, may be renewed through 
+restudy, may be terminated after twelve months of non-use, and may not be redirected, resold, 
+reassigned, or transferred.71 Under new Schedule 16, each hour’s PALS Usage is charged at the 
+applicable on-peak or off-peak hourly Non-Firm Point-To-Point Transmission Service rate, and 
+monthly charges are capped at the monthly Non-Firm Point-To-Point rate multiplied by the 
+maximum hourly PALS Usage in the month, plus other applicable Tariff charges.72 PALS revenues 
+are distributed to the Transmission Owners in the Zone where the PAL is located, in proportion to 
+their zonal revenue requirements, and are credited against those revenue requirements (and, for 
+Schedule 11 revenues, against the applicable Base Plan revenue requirements), which reduces rates 
+ 
+67  
+PALS Filing at Section III.C.3; Proposed Tariff, Attachment AE, Section 8.6.7(A)(2)(i)–(k). 
+68  
+PALS Filing at Section III.B.1; Proposed Tariff, Part VIII, Sections 54.1, 54.2; Attachment BG. 
+69   
+PALS Filing at Sections III.B.3–4; Proposed Tariff, Attachment BG, Sections 1.0, 3.2; Part VIII, Section 
+57.7. 
+70  
+PALS Filing at Sections III.B.1, III.B.3; Proposed Tariff, Attachment BG, Section 3.1; Part VIII, Section 
+59.2. 
+71  
+PALS Filing at Sections III.B.1, III.B.5; Proposed Tariff, Part VIII, Sections 54.1, 54.5; Attachment BG, 
+Addendum 2, Sections 9.0, 14.0. 
+72  
+PALS Filing at Section III.B.9; Proposed Tariff, Schedule 16, Sections 1–2.
+--- PAGE 17 ---
+17 
+for other Transmission Customers.73 Because PALS is non-firm and interruptible, it creates no new 
+resource adequacy obligations under Attachment AA.74 
+Together with CHILLS, PALS gives Eligible Customers serving flexible large loads a range 
+of transmission service options. CHILLS provides a transitional, non-firm path to firm service for 
+HILLs awaiting Designated Resources or Network Upgrades, which serves the same bridging 
+function as the interim NITS described in the PJM Co-Location Order.75 PALS, by contrast, 
+provides an ongoing non-firm, dispatchable service for loads that do not seek firm service. PALS 
+is substantially similar to the non-firm contract demand service described in the PJM Co-Location 
+Order. As explained in Section V.C, CHILLS and PALS address the Commission’s concerns 
+regarding interim and permanent non-firm services, and the Tariff remains just and reasonable 
+without the remaining transmission service the Commission identified. SPP requested an effective 
+date of 12/31/9998 for the PALS Filing and waiver of the 120-day notice requirement; SPP will 
+file the actual effective date before implementation, currently targeted for the second quarter of 
+2028. 
+V. 
+RESPONSE TO THE SHOW CAUSE ORDER  
+ 
+A. 
+The Section 205 Filings and This Response Address the Commission’s 
+Concerns  
+ 
+ 
+The Show Cause Order did not prescribe a single remedy. It strongly encouraged Section 
+205 filings, invited new transmission services “with regional variation as appropriate,” and 
+ 
+73  
+PALS Filing at Sections III.B.9, IV; Proposed Tariff, Attachment L, Section II.C; Part III, Sections 34.1–34.3; 
+Schedule 11, Sections II.A, VI. 
+74  
+PALS Filing at Section III.B.10; RR 791 at Business Practice 8100, Sections 1.0, 3.0. 
+75  
+PJM Interconnection, L.L.C., 193 FERC ¶ 61,217 (2025) (“PJM Co-Location Order”), order on reh’g, 195 
+FERC ¶ 61,209 (2026) (“PJM Co-Location Rehearing Order”).
+--- PAGE 18 ---
+18 
+recognized that RTOs may adopt “other just and reasonable methods” to mitigate cost shifting.76 
+Under Section 205, SPP must show only that its proposals are just and reasonable. It need not show 
+that they are the only or the best option.77 Where SPP shows cause that existing Tariff provisions 
+remain just and reasonable, the Commission bears the Section 206 burden of proving both that the 
+existing rate is unjust and unreasonable and that any replacement rate is just and reasonable.78 
+SPP’s proposals also advance the four objectives Commissioner Rosner identified in his 
+concurrence: 79  protecting consumers, because the LSHL directly assigns large load-driven 
+Network Upgrade costs above a defined level of regional support, backed by financial security, 
+and every HILL Delivery Point Study must evaluate grid-enhancing technologies; safeguarding 
+reliability, because HILL operational requirements become contractual obligations in the pro forma 
+service agreements, generation interconnecting to Non-Transmission Facilities is studied, and 
+CHILLS and PALS loads are curtailable and dispatchable; enhancing transparency, because the 
+STEP becomes searchable and filterable, and Host Transmission Owners must report HILL 
+delivery point Network Upgrades and costs; and fostering innovation, through CHILLS, PALS, 
+HILLGA, and the Non-Transmission Facility pathway for HILLGA. 
+Each proposal builds on frameworks the Commission has already accepted as just and 
+reasonable, which include HILL and HILLGA, CHILLS, the Provisional Load Process, and SPP’s 
+existing safe harbor cost limit for designated resource-driven upgrades. SPP’s stakeholders, 
+including state regulators, developed each proposal in an open process. The cost allocation 
+ 
+76  
+Show Cause Order at PP 32, 65, 82, 87. 
+77  
+Cities of Bethany v. FERC, 727 F.2d 1131, 1136 (D.C. Cir. 1984); OXY USA, Inc. v. FERC, 64 F.3d 679, 692 
+(D.C. Cir. 1995).  
+78  
+16 U.S.C. § 824e(b); Emera Me. v. FERC, 854 F.3d 9, 24–25 (D.C. Cir. 2017). 
+79  
+Show Cause Order (Rosner, Comm’r, concurring) at P 2.
+--- PAGE 19 ---
+19 
+proposals were approved by the RSC under its primary authority over regional cost allocation, and 
+SPP requests that the Commission give them the appropriate deference.80  All the proposals apply 
+prospectively, consistent with the Commission’s direction that this proceeding not disrupt existing 
+commercial arrangements.81 Together, the Section 205 Filings and the existing Tariff provisions 
+discussed below address each of the Commission’s preliminary concerns. 
+B. 
+Transmission and Ancillary Service Charges for Eligible Load  
+1. 
+Commission’s Preliminary Findings (PP 76–77, 80–81) 
+The Commission was concerned that, without an Eligible Customer designated to take 
+transmission service on behalf of co-located load, SPP has no mechanism to address that load’s 
+withdrawals, and that Eligible Load may avoid paying for wholesale services it uses.82 In the Show 
+Cause Order, the Commission expressed concern that the Tariff does not appear to include a 
+mechanism to charge Eligible Customers, on behalf of Eligible Load, for ancillary services 
+commensurate with their use, particularly when the load does not withdraw energy from the 
+Transmission System. 83  The Commission also preliminarily found that the Tariff does not 
+specifically address payment for regulation or black-start service, which creates a risk that Eligible 
+Load could benefit from these ancillary services without contributing to their cost recovery.84  As 
+ 
+80  
+See RSC Meeting Materials, dated November 16, 2026, at Agenda Items 6.D and 7A, posted at: 
+https://spp.org/spp-documents-filings/?id=20623. Meeting Minutes will be posted when they become 
+available; LSHL Filing at Section II.D; PALS Filing at Section II.C; Bylaws, Section 7.2. 
+81  
+Show Cause Order at P 5.  
+82  
+Id. at PP 77, 80. “Eligible Load” refers to co-located load and load with Behind-The-Meter Generation. Id. 
+at P 72. 
+83  
+Id. at P 80. (“SPP’s Tariff does not appear to include a mechanism by which an Eligible Customer, on behalf 
+of Eligible Load, would be charged for ancillary services commensurate with its usage of such services, 
+particularly if such customer did not withdraw energy from the transmission system.”). 
+84  
+Id. at P 81 (“Therefore, we preliminarily find that SPP’s Tariff appears to be unjust and unreasonable because 
+it does not address whether and how Eligible Customers taking one of the new transmission services on 
+behalf of Eligible Loads will be charged for their use of regulation and black start services, which introduces
+--- PAGE 20 ---
+20 
+explained below, the existing Tariff already charges all load, including Eligible Load, for regulation 
+and other ancillary services through load ratio share allocations, and the registration rules limit the 
+ability of Eligible Load to avoid those charges. SPP’s Tariff contains no black start charge for any 
+customer. Eligible Load is therefore treated the same as all other load, and there is no cost shift or 
+undue discrimination. 
+2. 
+Eligible Load is Registered Under a Responsible Eligible Customer and 
+Is Not Netted Against Generation 
+The existing Tariff, as clarified by the Non-Transmission Facility Revisions, already 
+addresses both concerns. First, every load in SPP must be registered, and a failure or refusal to 
+register a load will result in SPP filing an unexecuted service agreement under the name of the 
+Network Customer, Transmission Customer, or Transmission Owner serving that load. Every co-
+located load and every load with Behind-The-Meter Generation that withdraws from the 
+Transmission System therefore has an identified Eligible Customer responsible for transmission 
+and ancillary service charges. The Non-Transmission Facility Revisions close the corresponding 
+gap on the generation side by identifying the party under whose name SPP will file if a Resource, 
+including Behind-The-Meter Generation or generation on a Non-Transmission Facility, fails or 
+refuses to register.85 
+Second, SPP generally does not allow netting of NITS billing. Load may not be aggregated 
+with a registered Resource for settlement except in the three narrow circumstances described in 
+Section V.B.6 below. As the Commission recognized, SPP does not allow Eligible Customers to 
+ 
+the risk that Eligible Load may benefit from regulation and black start services without contributing to cost 
+recovery for such services.”). 
+85  
+Tariff, Attachment AE, Sections 2.2(2), 2.2(6); Proposed Tariff, Attachment AE, Section 2.2(6); Combined 
+Filing at Section III.D.2.c.
+--- PAGE 21 ---
+21 
+reduce NITS charges by netting Behind-The-Meter Generation output. The HILL and HILLGA 
+processes treat a large load and any associated generation as distinct for Tariff and metering 
+purposes and assess transmission service on the large load’s gross withdrawals. Registered Behind-
+The-Meter Generation must be separately metered and telemetered and may not be netted with a 
+HILL, and a HILL may not withdraw from the Transmission System without appropriate 
+transmission service. The PALS Filing likewise requires each PAL to be metered separately from 
+any firm load and any generation at the same delivery point.86 
+Because co-located load and load with Behind-The-Meter Generation in SPP take 
+transmission service through an identified Eligible Customer and are charged on their own metered 
+withdrawals rather than on a net basis, the Tariff remains just and reasonable without additional 
+provisions designating an Eligible Customer for co-located load. 
+3. 
+Regulation and Other Operating Reserves 
+ 
+SPP procures regulation and other reserves through Operating Reserve products in the 
+Integrated Marketplace. Attachment AE defines Operating Reserve as Resource capacity for six 
+products: Regulation-Up, Regulation-Down, Contingency Reserve (Spinning Reserve and 
+Supplemental Reserve), Ramp Capability Up, Ramp Capability Down, and Uncertainty Reserve.87 
+Table 1 identifies the Attachment AE provisions that allocate the cost of each product. 
+Table 1: Attachment AE Operating Reserve Distribution Provisions 
+Product 
+Day-Ahead 
+Real-Time 
+Regulation-Up 
+§8.5.5 Day-Ahead 
+Regulation-Up Service 
+Distribution Amount 
+§8.6.8 Real-Time Regulation 
+Service Distribution Amount 
+ 
+86  
+Tariff, Attachment AE, Sections 2.2(3), 2.22(6); Attachment BA, Section 2.2; Market Protocols, Section 6.2.9; 
+Show Cause Order at P 21 & P 67, n.140; PALS Filing at Section III.B.5; Proposed Tariff, Attachment BG, 
+Addendum 2, Section 17.0. 
+87  
+Tariff, Attachment AE, Section 1.1 (definition of Operating Reserve) O.
+--- PAGE 22 ---
+22 
+Regulation-Down 
+§8.5.6 Day-Ahead 
+Regulation-Down Service 
+Distribution Amount 
+§8.6.8 Real-Time Regulation 
+Service Distribution Amount  
+Spinning Reserve 
+§8.5.7 Day-Ahead Spinning 
+Reserve Distribution Amount 
+§8.6.9 Real-Time Spinning 
+Reserve Distribution Amount 
+Supplemental Reserve 
+§8.5.8 Day-Ahead 
+Supplemental Reserve 
+Distribution Amount 
+§8.6.10 Real-Time 
+Supplemental Reserve 
+Distribution Amount 
+Ramp Capability Up 
+§8.5.27 Day-Ahead Ramp 
+Capability Up Distribution 
+Amounts 
+§8.6.26 Real-Time Ramp 
+Capability Distribution 
+Amount 
+Ramp Capability Down 
+§8.5.28 Day-Ahead Ramp 
+Capability Down Distribution 
+Amounts 
+§8.6.26 Real-Time Ramp 
+Capability Distribution 
+Amount 
+Uncertainty Reserve 
+§8.5.30 Day-Ahead 
+Uncertainty Reserve 
+Distribution Amount 
+§8.6.30 Real-Time 
+Uncertainty Reserve 
+Distribution Amount 
+ 
+SPP recovers the cost of these products from load. Each Day-Ahead distribution is 
+allocated by Asset Owner Reserve Zone Load Ratio Share, and each Real-Time distribution is 
+allocated by Real-Time Load Ratio Share, so all load, including Eligible Load, pays for regulation 
+and other Operating Reserves. 
+4. 
+Other Order No. 888 Ancillary Services 
+ 
+In Order No. 888, the Commission required six ancillary services in the pro forma Open 
+Access Transmission Tariff: (1) Scheduling, System Control and Dispatch Service, (2) Reactive 
+Supply and Voltage Control from Generation Sources Service, (3) Regulation and Frequency 
+Response Service, (4) Energy Imbalance Service, (5) Operating Reserve – Spinning Reserve 
+Service, and (6) Operating Reserve – Supplemental Reserve Service.88 With Order No. 890, the 
+Commission added Generator Imbalance Service.89 
+ 
+88  
+Promoting Wholesale Competition Through Open Access Non-discriminatory Transmission Services by 
+Public Utilities, Order No. 888, FERC Stats. & Regs. ¶ 31,036, at p. 199 (1996). 
+89  
+Preventing Undue Discrimination and Preference in Transmission Service, Order No. 890, 72 FR 12266 (Mar. 
+15, 2007), FERC Stats. & Regs. ¶ 31,241, at P 72 (2007).
+--- PAGE 23 ---
+23 
+SPP provides the remaining Order No. 888 services as follows. Scheduling, system control, 
+and dispatch functions are recovered under Schedule 1 and the four Schedule 1-A administrative 
+services (Transmission Administration, Transmission Congestion Rights Administration, 
+Integrated Marketplace Clearing Administration, and Integrated Marketplace Facilitation 
+Administration), which apply to all Transmission Customers and Market Participants. Reactive 
+supply and voltage control from generation sources is provided under Schedule 2, which the 
+Commission recently accepted.90 Energy imbalance is provided through the Real-Time Balancing 
+Market under Schedule 4, 91 which the Commission accepted in lieu of a separate generator 
+imbalance service in SPP’s Order No. 890 compliance proceeding.92 
+5. 
+Black Start Service 
+ 
+Black start is not one of the Order No. 888 pro forma ancillary services, and the 
+Commission has addressed black start compensation case by case in individual RTO/ISO tariffs. 
+SPP’s Tariff does not include a black start service or charge for that service from any customer. 
+CHILLS customers today, and PALS customers under the PALS Filing, are treated the same as all 
+other load. Because no customer pays a black start charge in SPP, there is no black start cost that 
+Eligible Load could shift to other customers. 
+6. 
+Eligible Load Pays for Ancillary Services on the Same Basis as Other 
+Load 
+ 
+Because these charges are allocated to load, the question is whether Eligible Load can avoid 
+being measured as load. Generally, it cannot: SPP requires all load to register.93 Load is only 
+ 
+90  
+Sw. Power Pool, Inc., Docket No. ER25-1801-000 (Oct. 16, 2025) (delegated letter order). 
+91  
+Tariff, Schedule 4. 
+92  
+Sw. Power Pool, Inc., 123 FERC ¶ 61,176, at P 37 (2008).  
+93  
+Tariff, Attachment AE, Section 2.2(2).
+--- PAGE 24 ---
+24 
+allowed to be aggregated with a registered Resource under three exceptions. They are (1) auxiliary 
+load,94 (2) load directly served by, and located at the same physical and electrically equivalent 
+injection point as, a registered Resource exercising its rights under the Public Utility Regulatory 
+Policy Act (PURPA), and (3) load directly served by, and located at the same point as, a registered 
+Resource and configured to be physically isolated and prevented from withdrawing from the 
+Transmission System.95 Exception (3) is narrow: it applies only where the load is physically 
+isolated and prevented from withdrawing from the Transmission System. While the Tariff allows 
+load to be aggregated with unregistered Behind-the-Meter Generation, such as residential rooftop 
+solar panels, all Resources of 10 MW or greater must register.96 
+The Tariff assigns ancillary services charges based on load, so load may only avoid 
+ancillary service charges under the limited circumstances that allow aggregation. SPP’s 10 MW 
+threshold that allows small Behind-The-Meter Generation not to register has been in place since 
+the Integrated Marketplace began,97 and SPP has not found that it has impaired procurement of 
+ancillary services or resulted in inappropriate cost shifting.  
+Large loads registered with SPP, and those SPP expects to register, are generally well above 
+10 MW. CHILLS is available only to HILLs, which are loads of at least 10 MW at 69 kV or below 
+or at least 50 MW above 69 kV, so generation sized to support a CHILL will generally meet the 10 
+MW registration threshold. PALS is not limited to large loads, but the PALS Filing requires each 
+ 
+94  
+The Tariff does not define auxiliary load, but the Integrated Marketplace Market Protocols define Auxiliary 
+Load as “The power used to operate auxiliary equipment in the facility necessary for power generation, 
+including equipment such as pumps, blowers, fuel preparation machinery, and exciters.” Market Protocols, 
+Section 1. 
+95  
+Tariff, Attachment AE, Section 2.2(3). 
+96  
+Tariff, Attachment AE, Section 2.2(6). 
+97  
+Submission of Tariff Revisions to Implement SPP Integrated Marketplace, Docket No. ER12-1179-000 (Feb. 
+29, 2012). Accepted without comment at Sw. Power Pool, Inc., 141 FERC ¶ 61,048 (2012).
+--- PAGE 25 ---
+25 
+PAL to be separately metered from any firm load, and any generation at the same delivery point to 
+be metered separately from the PAL. The PALS Filing also requires PALS customers to take 
+Schedules 1, 1-A1, 2, 3, 4, 5, and 6 ancillary services and revises Schedules 1 and 2 to charge 
+PALS on the same per-kilowatt basis as PALS transmission service.98 
+Neither CHILLS nor PALS change the existing load-based mechanisms to pay for ancillary 
+services. No CHILLS- or PALS-specific ancillary service provision is needed because the same 
+allocation applies to all load. Eligible Load is charged for regulation and other ancillary services, 
+and the opportunity to use small, unregistered Behind-The-Meter Generation to reduce metered 
+load is minor relative to the size of HILLs. SPP’s Tariff treats loads under its new transmission 
+services the same as other loads, and that mechanism is just and reasonable and not unduly 
+discriminatory or preferential. 
+ 
+C. 
+Transmission Services for Eligible Load and Flexible Large Loads 
+1. 
+CHILLS Provides the Interim Non-Firm Service Described in 
+Paragraphs 83–84 and 87–88 
+The Commission accepted CHILLS on June 5, 2026, less than two weeks before it issued 
+the Show Cause Order.99 CHILLS already provides the interim non-firm service the Commission 
+described in Paragraphs 83–84 and 87–88, and in one respect goes further. Interim NITS bridges 
+only the period before Network Upgrades are completed. CHILLS bridges both unfinished 
+Network Upgrades and shortfalls in Designated Resources.100 It is a transitional path to firm 
+service, not a substitute for it. A CHILLS customer whose delivery point was established under 
+ 
+98  
+PALS Filing at Sections III.B.5, IV.3; Proposed Tariff, Attachment BG, Addendum 2, Section 20.0; 
+Schedules 1, 2. 
+99  
+See CHILLS Order.  
+100  
+Tariff, Part VII, Section 44.1; Show Cause Order at PP 84, 88.
+--- PAGE 26 ---
+26 
+Attachment BC must request firm service under Attachment AQ or AX within one year of 
+executing its CHILLS agreement or the agreement terminates, and CHILLS service is capped at 
+seven years. CHILLS also requires the load to be supported by Designated Resources or other 
+accredited generation in commercial operation, so it does not add load without supply supporting 
+it.101  
+CHILLS also satisfies the control-technology condition the Commission noted in 
+Paragraphs 83 and 87. CHILLS loads are subject to HILL remote disconnect capability, real-time 
+telemetry, ramp limits, and a mandatory response to Load Shedding and Curtailment instructions. 
+They must install the equipment required by the CHILLS Operating Agreement, be separately 
+metered, and pay unreserved-use charges for exceedances.102 CHILLS is also available to HILLs 
+with Behind-The-Meter Generation. The Commission expressly invited services “with regional 
+variation as appropriate,” so a recently accepted service does not become unjust and unreasonable 
+because it differs in design from those required in the PJM Co-Location Order.103 
+2. 
+PALS Provides a Permanent, Non-Firm Service Comparable to Non-
+Firm Contract Demand Service 
+ 
+PALS is SPP’s regional counterpart to the non-firm contract demand service required in 
+the PJM Co-Location Order, with PALS Capacity functioning as the contract level. The 
+transmission service is non-firm, curtailable, priced on actual usage, and requires no directly 
+assigned Network Upgrades to accommodate the service.104 SPP did not adopt a design under 
+which the operator curtails non-firm load outside the market. After the Day-Ahead Market, SPP 
+ 
+101  
+Tariff, Part VII, Section 44.4; Attachment BA, Sections 4.1 and 4.5; Attachment BC. 
+102  
+Tariff, Attachment BA, Section 2.2; Attachment BC; Show Cause Order at P 87. 
+103  
+Show Cause Order at P 82.  
+104  
+See PALS Filing at Sections III.B.1, III.B.9–10; Proposed Tariff, Part VIII; Schedule 16.
+--- PAGE 27 ---
+27 
+relies on a load forecast, so operator-curtailed load would be invisible to market clearing and could 
+distort prices and commitments. PALS instead builds load flexibility into economic dispatch. A 
+PAL is dispatched to 0 MW when the LMP at its PAL Settlement Location exceeds the $25/MWh 
+PAL Energy Bid cap, and it is subject to Uninstructed Load Deviation charges if it fails to follow 
+Dispatch Instructions.105 Like non-firm contract demand service, PALS is available only when 
+transmission capacity exists, is curtailed before firm service, carries penalties for unreserved use, 
+and does not count toward resource adequacy. It differs in that customers pay for actual hourly 
+usage (capped at the monthly rate) rather than a reservation, and terms run from one to ten years 
+rather than one hour to one month. 
+Like the Commission-approved PJM services, PALS requires the Eligible Customer to 
+have control technologies and/or protection systems, which may include a special protection 
+scheme, to keep withdrawals within its PALS Usage Limit, Curtailment limit, or Interruption 
+limit.106 These design differences reflect the regional variation the Commission invited. SPP has 
+no centralized capacity market, and PALs carry no resource adequacy obligation and are added 
+without supporting generation. The pairing of non-firm service with economic dispatch and a 
+$25/MWh bid cap confines PAL withdrawals to periods when supply is ample, which protects 
+existing customers from the price and reliability effects of adding load without supply. Eligible 
+Customers that need higher availability can take CHILLS, if supported by generation, or firm 
+service.107 
+ 
+ 
+105  
+PALS Filing at Section III.C.3; Proposed Tariff, Attachment AE, Sections 6.7.1, 6.7.3, 8.6.49, 8.6.50. 
+106  
+PALS Filing at Section III.B.5; Proposed Tariff, Part VIII, Section 56.1(g); Attachment BG, Addendum 2, 
+Section 11.0; Show Cause Order at PP 83, 87; PJM Co-Location Rehearing Order at P 480. 
+107  
+PALS Filing at Section III.C.2; Show Cause Order at PP 82, 87; see also Tariff, Part VII; Attachment BA.
+--- PAGE 28 ---
+28 
+3. 
+Firm Contract Demand Service 
+ 
+SPP is not proposing a firm contract demand service because the design of that service 
+depends on a feature SPP’s market does not have. As required in the PJM Co-Location Order, firm 
+contract demand service must be supported by capacity procured through PJM’s forward capacity 
+auction at the contract demand level.108 SPP has no centralized capacity market. Instead, all firm 
+load in SPP is supported by each Load Responsible Entity’s resource adequacy obligation under 
+Attachment AA of the Tariff, which is met with Resources acquired through ownership or bilateral 
+contracts. 
+SPP’s existing Long-Term Firm Point-To-Point Transmission Service already provides 
+firm service up to a reserved MW amount, which serves the same function as a firm contract level, 
+but, like all firm service in SPP, it requires the customer to have ownership or contractual rights to 
+a supporting Resource. The Tariff therefore remains just and reasonable without a separate firm 
+contract demand service. 
+D. 
+Implementation Period, Effective Date, and Protection of Existing 
+Commercial Arrangements 
+ 
+ 
+Consistent with Paragraphs 5, 32, and 92, each Section 205 Filing applies prospectively 
+and requests an effective date that allows time to finalize pending arrangements, as summarized 
+in Table 2. 
+Table 2: Effective Dates and Protection of Existing Arrangements 
+ 
+Filing 
+Requested Effective Date 
+Protection of Existing 
+Arrangements 
+Combined Filing  
+February 16, 2027 (90 days 
+after filing) 
+GETs evaluation applies to 
+HILL delivery point requests 
+submitted on or after the 
+effective date; service 
+agreement provisions 
+ 
+108  
+PJM Co-Location Order at P 208.
+--- PAGE 29 ---
+29 
+memorialize existing Att. BA 
+§ 2.2 obligations, and existing 
+agreements will be 
+conformed at their next 
+amendment; Non-
+Transmission Facility study 
+pathways apply to requests 
+noticed on or after the 
+effective date; studies in 
+progress are not re-
+performed. The searchable 
+STEP format and Host 
+Transmission Owner 
+reporting begin with the first 
+STEP update after the 
+effective date, and the RMS 
+question and meeting process 
+applies to Affected System 
+Study Reports posted on or 
+after the effective date. 
+LSHL Filing  
+February 17, 2027 (90 days 
+after filing) 
+Applies only to delivery point 
+requests submitted for study 
+on or after the effective date; 
+ongoing and completed 
+studies are unaffected 
+PALS Filing 
+12/31/9998 with waiver of 
+120-day notice; actual date to 
+be filed before 
+implementation (target Q2 
+2028) 
+New, voluntary service; does 
+not change any existing 
+service or agreement 
+ 
+ 
+As for the non-public utility Transmission Owners whose rate provisions are on file as part 
+of the SPP Tariff, the proposed revisions apply uniformly in every Zone, including those of non-
+public utility Transmission Owners. 109 The LSHL relies on each Transmission Owner’s own 
+revenue requirement methodology, so no separate revisions to their rate provisions are required.  
+ 
+109  
+Show Cause Order at P 3, n.13.
+--- PAGE 30 ---
+30 
+VI. 
+RESPONSES TO BRIEFING QUESTIONS 
+A. 
+Protection of Existing Commercial Arrangements (Show Cause Order P 92) 
+The Commission directed further briefing on how SPP and the Transmission Owners 
+should protect existing commercial arrangements in responding to the Show Cause Order.110 
+Specifically, the Commission asked (1) what implementation period would be reasonable to keep 
+disruption to those arrangements to a minimum, and (2) how to give parties a reasonable amount 
+of time to finalize ongoing agreements that are nearing completion when the Tariff revisions are 
+filed.111 
+SPP’s proposed revisions apply prospectively. The LSHL applies only to delivery point 
+additions or modifications requested for study on or after its effective date. The GETs evaluation 
+requirement applies to HILL delivery point requests submitted on or after the effective date. The 
+new service agreement provisions only memorialize operational obligations that already apply 
+under Attachment BA, Section 2.2. The Combined Filing and LSHL Filing each request an 
+effective date 90 days after filing, and the PALS Filing will not take effect until implementation, 
+currently targeted for the second quarter of 2028. These dates give parties with nearly finished 
+arrangements time to complete them under existing rules. Because the LSHL applies based on 
+when a delivery point request is submitted for study, no pending study or agreement will be 
+retroactively subject to it.112 
+ 
+ 
+110  
+Id. at P 92. 
+111  
+Id. 
+112  
+Combined Filing at Sections IV–V; LSHL Filing at Sections IV.B, V, VII; PALS Filing at Sections III.B.11, 
+VI.
+--- PAGE 31 ---
+31 
+B. 
+Impacts of New Transmission Services on Regional and Local Transmission 
+Planning (P 93) 
+ 
+The Commission noted that, as part of a potential replacement rate, the Show Cause Order 
+proposes new transmission services that recognize flexible large loads' ability and willingness to 
+limit their use of the Transmission System under certain conditions.113 To understand how these 
+services might affect other parts of SPP's Tariff and processes, the Commission asked what impacts, 
+if any, they would have on regional and local transmission planning. 114 As an example, the 
+Commission asked how transmission providers and planners would account for flexible large 
+loads' potential preference for the new services when planning for load growth, including 
+uncertainty about the type, location, and quantity of those loads.115 
+Neither CHILLS nor PALS results in Network Upgrades built to serve the non-firm load, 
+so neither shifts transmission planning costs to other customers. SPP and the Transmission Owners 
+have no obligation to plan the Transmission System to have capacity for PALS, although a Host 
+Transmission Owner’s PAL Load Connection Study may identify facilities needed to enable 
+service at the customer’s cost.116 SPP’s planning processes account for these loads as follows:  
+• Load taking CHILLS or PALS is excluded from the firm load forecasts used in the 
+Integrated Transmission Planning and Consolidated Planning Process assessments; 
+HILL load is included once a service agreement for the HILL delivery point is 
+executed under Attachment AQ or AX. 
+• CHILLs and PALs are still represented in planning models with distinct load 
+identifiers, set offline at their approved seasonal values, so planners see their 
+location and size and can study them when appropriate. 
+• Persistent operational needs affected by CHILLS or PALS load are brought to the 
+Economic Studies Working Group (ESWG) and Transmission Working Group 
+ 
+113  
+Show Cause Order at P 93. 
+114  
+Id. 
+115  
+Id. 
+116  
+PALS Filing at Section III.B.1; Proposed Tariff, Part VIII, Sections 54.4, 59.2; Attachment BG, Section 3.1.
+--- PAGE 32 ---
+32 
+(TWG) for review and potential endorsement for inclusion in the Integrated 
+Transmission Plan. 
+• For resource adequacy, CHILL and PAL demand is treated as non-controllable, non-
+dispatchable demand response and reported separately from firm load, and PALs 
+are excluded from SPP’s operational load forecasts. 
+When CHILLS load converts to firm service under Attachment AQ or AX, it is studied, 
+included in the firm load forecast, and reflected in the STEP. The HILL load forecast requirements 
+and the new searchable, filterable STEP further improve visibility of large load additions for 
+regional and local planning.117  
+C. 
+Structures for Cost Recovery Agreements, Minimum Cost Recovery, and 
+Financial Security (P 94) 
+ 
+Recognizing that there may be a variety of ways to protect customers from significant cost 
+shifts associated with Network Upgrades triggered by large loads, the Commission directed 
+respondents to describe potential structures for agreements between the transmission owner or 
+provider and an Eligible Customer that would prevent unjust and unreasonable cost shifts among 
+transmission customers.118 The Commission also asked what minimum level of cost recovery and 
+financial security from an Eligible Customer would be appropriate under any such agreement.119 
+The LSHL is the “other just and reasonable method” the Commission invited in Paragraph 
+65. It is tied to the MW of load requested, and it creates a fixed obligation regardless of whether 
+or when the load energizes, which addresses the Commission’s concern about delayed or cancelled 
+loads. The responsible Transmission Customer must post security tied to the directly assigned 
+amount. That security declines as the assets depreciate, and SPP draws on it only if the customer 
+ 
+117  
+RR 791 at Integrated Transmission Planning (ITP) Manual, Sections 2.1.3, 2.2.1.2, 4.4; Consolidated 
+Planning Process (CPP) Manual, Sections 2.3.1.1, 4.4; Model Development Procedure Manual, Section 3; 
+Business Practice 8100, Sections 1.0, 3.0; Market Protocols, Section 4.1.2.1.4. 
+118  
+Show Cause Order at P 94. 
+119  
+Id.
+--- PAGE 33 ---
+33 
+defaults. The $500,000/MW limit is grounded in data. Historical delivery point upgrade costs, 
+supported by Exhibit Nos. SPP-0001 and SPP-0002 to the LSHL Filing, have a median of 
+$177,000/MW, a 75th percentile of $378,000/MW, and a 95th percentile of $1.018 million/MW. 
+SPP’s embedded transmission investment is $422,000/MW (net) and $572,000/MW (gross). 
+Regional support under the LSHL therefore roughly matches what existing load already carries, 
+and the $25 million cap, tied to the 50 MW HILL threshold, limits regional exposure and 
+discourages gaming.120 If the Commission directs, SPP will annually assess delivery point upgrade 
+costs and regional plant values with the RSC and stakeholders and report the results in its existing 
+annual Safe Harbor Cost Limit filing.121 
+D. 
+Substitution of Large Load Customer Cost Recovery Agreements (P 64) 
+ 
+SPP does not oppose allowing a filed agreement between a Transmission Owner and a large 
+load customer to satisfy the LSHL security requirement if it provides comparable or greater 
+protection against cost shifting. The Transmission Customer should remain liable for any shortfall 
+so that other customers stay protected. This approach would avoid duplicative credit requirements, 
+consistent with the Commission’s observation that an Eligible Customer may rely on credit support 
+a large load posts under a retail agreement.122 
+E. 
+Requirements Regarding Alternative Transmission Technologies Beyond 
+Those Proposed (PP 45, 95) 
+ 
+The Commission directed SPP to explain whether the Tariff remains just and reasonable 
+without provisions requiring (1) evaluation of these technologies in every large load transmission 
+service study, without a customer request, using models capable of accurately representing them, 
+ 
+120  
+LSHL Filing at Section IV.B & Exhibit Nos. SPP-0001–SPP-0002. 
+121  
+LSHL Filing at Section IV.D. 
+122  
+Show Cause Order at PP 64–65.
+--- PAGE 34 ---
+34 
+and (2) if traditional Network Upgrades are selected, a clear explanation in the study report of why 
+the alternatives are infeasible or would not lower costs or speed service.123 The Commission also 
+sought briefing on whether large load service warrants requirements beyond these.124 
+No requirements beyond those SPP propose are needed. Every HILL Delivery Point Study 
+must evaluate grid-enhancing technologies, regardless of whether the customer requests it.125 
+Business Practice 7850 covers all nine technologies listed in the Show Cause Order and requires 
+the study report to explain the results for each one. Evaluation is mandatory, but deployment is not, 
+so SPP can select the solution that best meets the identified need consistent with Good Utility 
+Practice and Applicable Reliability Standards. The HDPS evaluation uses models and study tools 
+capable of representing the applicable characteristics of each technology identified in Business 
+Practice 7850, consistent with the Commission's direction that the evaluation use models capable 
+of accurately accounting for advanced transmission technologies.126 Depending on the constraint 
+identified, SPP uses steady-state power flow, short-circuit, RMS/transient stability, and, when 
+necessary, electromagnetic transient ("EMT") analyses. SPP uses PSS®E and TSAT™ for power 
+flow and RMS dynamic studies, and PSCAD™ for detailed EMT studies. Where SPP selects 
+traditional Network Upgrades, the HDPS report will explain, technology by technology, whether 
+the alternative would not resolve the reliability need, would not lower costs, or would not provide 
+a faster timeline.127 Where sufficient validated models or data are unavailable, the report will say 
+ 
+123  
+Show Cause Order at P 45. 
+124  
+Id. at P 95. 
+125  
+Combined Filing at Section III.A.2; Proposed Tariff, Attachment BA, Section 2.1.3.4. 
+126  
+Show Cause Order at P 45; Combined Filing at Section III.A.2. 
+127  
+Combined Filing at Section III.A.2; Proposed Tariff, Attachment BA, Section 2.1.3.4; Business Practice 
+7850, Section C.
+--- PAGE 35 ---
+35 
+so and explain how that limitation affected the evaluation.128 SPP will continue to refine the 
+evaluation through its stakeholder process as experience accumulates. 
+VII. 
+REQUEST TO CONTINUE ABEYANCE PENDING COMMISSION ACTION ON 
+THE SECTION 205 FILINGS 
+ 
+SPP respectfully requests that the Commission hold this Section 206 proceeding in 
+abeyance pending its issuance of orders on the Section 205 Filings.129 SPP is not asking to extend 
+its deadline to respond. This Response and the Section 205 Filings fully respond to the Show Cause 
+Order and the briefing questions. SPP asks only that the Commission act on the Section 205 Filings 
+before, or together with, any further action in this docket. The Section 205 Filings address the same 
+issues raised in the Show Cause Order, and Commission action on those filings may resolve or 
+substantially narrow the issues remaining in this proceeding. Continued abeyance will promote 
+administrative efficiency, avoid duplicative litigation of the same issues in parallel dockets, and 
+will not prejudice any party. Continued abeyance also follows the Commission’s stated preference 
+for Section 205 filings and will not delay relief, because the Section 205 Filings request effective 
+dates in early 2027 (or, for PALS, upon implementation).130 
+VIII. CONCLUSION 
+ 
+For the foregoing reasons, SPP respectfully requests that the Commission (1) accept this 
+Response as SPP’s timely response to the Show Cause Order and the accompanying briefing 
+questions; (2) find that, with the Tariff revisions proposed in the Section 205 Filings, the Tariff is 
+ 
+128  
+Id. 
+129  
+Abeyance Order at P 13 (“If SPP or Transmission Owners submit an FPA section 205 filing addressing the 
+Commission’s preliminary findings in the Show Cause Order on or before November 20, 2026, then the 
+obligation of the respondent(s) who have made such an FPA section 205 filing to file a response to the Show 
+Cause Order will be suspended, and this proceeding will continue to be held in abeyance pending further 
+Commission directive in this proceeding.”). 
+ 
+130  
+Show Cause Order at PP 32–33.
+--- PAGE 36 ---
+36 
+just and reasonable and not unduly discriminatory or preferential, and that the existing Tariff 
+remains just and reasonable with respect to directives not addressed by Tariff revisions; (3) 
+continue to hold this proceeding in abeyance pending Commission action on the Section 205 
+Filings and thereafter terminate this proceeding without establishing replacement Tariff provisions; 
+and (4) grant such other relief as the Commission deems appropriate. 
+ 
+Respectfully submitted, 
+ 
+/s/ Meredith Powell 
+ 
+ 
+Meredith Powell 
+Justin A. Hinton 
+Emon O. Mahony 
+Southwest Power Pool, Inc. 
+201 Worthen Drive 
+Little Rock, AR 72223 
+ 
+Attorneys for Southwest Power Pool, Inc. 
+ 
+Dated: November 20, 2026
+--- PAGE 37 ---
+37 
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served the foregoing document upon each person 
+designated on the official service list compiled by the Secretary in this proceeding. 
+Dated at Little Rock, Arkansas, this 20th day of November, 2026. 
+/s/ Cassie Butler 
+Cassie Butler 
+Southwest Power Pool, Inc. 
+201 Worthen Drive 
+Little Rock, AR 72223-4936 
+(501) 614-3200
