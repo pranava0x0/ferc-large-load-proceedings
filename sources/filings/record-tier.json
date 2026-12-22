@@ -20157,6 +20157,33 @@
   }
  },
  {
+  "accession": "20261221-5337",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Pennsylvania Office of Consumer Advocate",
+  "description": "Comments of Pennsylvania Office of Consumer Advocate re Exelon Corporation's 11/03/2026 Complaint against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Comments of Pennsylvania Office of Consumer Advocate re Exelon Corporation's 11/03/2026 Complaint against PJM Interconnection, L.L.C",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5337",
+  "files": [
+   {
+    "label": "PA OCA Comments re Exelon Complaint in EL27-11.pdf",
+    "bytes": 475924,
+    "sha256": "edd538ee3b6bec43f106a77450723906336f4c24f6c38655f111d565452061e2",
+    "text": "sources/filings/text/20261221-5337_001.txt",
+    "pages": 35
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Pennsylvania Office of Consumer Advocate"
+   ]
+  }
+ },
+ {
   "accession": "20261221-5340",
   "dockets": [
    "ER27-484-000"
