@@ -1,0 +1,1300 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+) 
+North American Electric Reliability Corporation 
+) 
+Docket No. RD27-3-000
+) 
+ 
+MOTION TO INTERVENE AND COMMENTS 
+OF THE DATA CENTER COALITION 
+ 
+Pursuant to Rules 212 and 214 of the Rules of Practice and Procedure of the Federal Energy 
+Regulatory Commission (“FERC” or the “Commission”)1 and the Commission’s November 16, 
+2026 Notice of Filing,2 the Data Center Coalition (“DCC”)3 hereby moves to intervene and submits 
+these comments on the petition filed by the North American Electric Reliability Corporation 
+(“NERC”) seeking approval of Reliability Standards related to the integration of Computational 
+Load in the above-captioned proceeding.4  
+I. 
+BACKGROUND 
+In the Petition, NERC proposes to adopt a new family of standards referred to as 
+“Computational Load Ownership and Operations” (“CLO”) that focus on the mitigation of 
+“potential risks related to computational load integration with the Bulk Power System.”5  NERC 
+proposes three distinct reliability standards that address six “essential elements”: planning and 
+operational data sharing; interconnection processes and requirements; interconnection studies and 
+ 
+1 18 C.F.R. §§ 385.212, 385.214. 
+2 N. Am. Elec. Reliability Corp., Docket No. RD27-3-000, Notice of Filing #1 (Nov. 16, 2026). 
+3 DCC is a membership organization of leading data center owners and operators.  Public testimony and 
+written comments submitted by DCC do not necessarily reflect the views of each individual DCC member.  A list of 
+current DCC members is accessible at https://www.datacentercoalition.org/members. 
+4 N. Am. Elec. Reliability Corp., Docket No. RD27-3-000, Petition of the North American Electric Reliability 
+Corporation for Approval of Reliability Standards to Support the Integration of Computational Load and Request for 
+Expedited Action (filed Nov. 16, 2026) (“Petition”). 
+5 Id. at 23-25.
+--- PAGE 2 ---
+2 
+modeling; protection coordination and high-resolution monitoring; commissioning; and operations 
+communications and response.6   
+A. 
+CLO-001-1 (Computational Load Interconnection, Studies, & Modeling 
+Data) 
+Proposed Reliability Standard CLO-001-1 establishes interconnection, study, and 
+modeling requirements for Computational Load Sites.  NERC explains that its requirements were 
+modeled on existing Reliability Standards FAC-001-4, FAC-002-4, MOD-026-2, and MOD-032-
+2.7  Requirements R1 through R3 require Transmission Owners, Distribution Providers, and 
+Generator Owners to document Computational Load Site interconnection requirements, including 
+procedures for coordinated studies, notification of affected systems, and coordination of 
+commissioning activities.8  Requirements R4 through R6 require Transmission Planners and 
+Planning Coordinators to study the reliability impact of new Computational Load Sites and of 
+existing sites “seeking to make a qualified change,” and require Computational Load Owners, 
+Transmission Owners, Generator Owners, and Distribution Providers to coordinate and cooperate 
+on those studies.9  Requirement R7 requires each Planning Coordinator to “maintain a publicly 
+available definition of qualified change for the purposes of interconnection of Computational Load 
+Sites.”10 
+Requirements R8 through R11 address modeling.  Requirement R8 requires each Planning 
+Coordinator and its Transmission Planners to jointly develop steady-state, dynamics, and short 
+circuit modeling data requirements and reporting procedures for Computational Load Sites, which 
+ 
+6 Id. at 24. 
+7 Petition at 28 n.66. 
+8 Id. at 28-31; Petition, Ex. A1 (CLO-001-1, Requirements R1-R3). 
+9 Petition at 32-33; Petition, Ex. A1 (CLO-001-1, Requirements R4-R6). 
+10 Petition, Ex. A1 (CLO-001-1, Requirement R7); Petition at 33-34.
+--- PAGE 3 ---
+3 
+must include, at a minimum, parameters related to cessation, tripping, ride-through, and post-
+disturbance recovery; the amount or percentage of information technology infrastructure; and the 
+expected uses or behaviors of that infrastructure.11  Requirement R9 requires each Computational 
+Load Owner to provide modeling data in accordance with those requirements, and Requirement 
+R10 requires it to respond within 90 calendar days to technical concerns identified by its Planning 
+Coordinator or Transmission Planner.12  Requirement R11 requires each Computational Load 
+Owner to provide documentation of Model Verification demonstrating that the configurable, site-
+specific parameters of its models are representative of the design and settings of the in-service 
+equipment, initially within 365 calendar days after the in-service date, within 180 calendar days 
+after a change that alters the site’s dynamic response, and within ten calendar years of the most 
+recent transmittal thereafter.13  NERC states that Requirement R11 applies the Model Verification 
+requirements of MOD-026-2 to Computational Load Sites.14 
+Existing Reliability Standard FAC-001 requires Transmission Owners and applicable 
+Generator Owners to document and make available Facility interconnection requirements, 
+including requirements for end-user Facilities, and FAC-002 requires Planning Coordinators and 
+Transmission Planners to study the reliability impact of interconnecting new or changed 
+generation, transmission, and electricity end-user Facilities.  Because a Computational Load Site 
+could also be treated as an end-user or third-party Facility under those standards, NERC proposes 
+conforming revisions to FAC-001 and FAC-002, under which the terms “end-user Facilities” and 
+“third-party Facilities” would exclude Computational Load Sites subject to CLO-001-1, so that 
+ 
+11 Petition, Ex. A1 (CLO-001-1, Requirement R8). 
+12 Petition, Ex. A1 (CLO-001-1, Requirements R9-R10); see also Petition at 37-38. 
+13 Petition, Ex. A1 (CLO-001-1, Requirement R11, Parts 11.2.1-11.2.3); see also Petition at 38. 
+14 Petition at 38.
+--- PAGE 4 ---
+4 
+these sites would be subject only to CLO-001-1 rather than to duplicative obligations under the 
+FAC standards.15 
+B. 
+CLO-002-1 (Computational Load Operational Data and Communications) 
+Proposed Reliability Standard CLO-002-1 addresses operational data, Operating 
+Instructions, and communications.  Requirements R1 through R3 require each Transmission 
+Operator, Balancing Authority, and Reliability Coordinator to maintain documented specifications 
+for the Computational Load Site data and information it needs to perform its operational planning 
+analyses, real-time monitoring, and real-time assessments, including a list of data and information 
+“as deemed necessary” by that entity.16  Requirements R4 through R6 require those entities to 
+distribute their specifications “to entities that have data and information required by” their 
+analyses, and Requirement R7 requires each Computational Load Owner and Computational Load 
+Operator receiving a specification to “satisfy the obligations of the documented specifications.”17  
+These requirements are derived from TOP-003 and IRO-010.18 
+Requirements R8 and R9, derived from TOP-001 and IRO-001, address Operating 
+Instructions.  Requirement R8 requires each Computational Load Operator to “comply with each 
+Operating Instruction issued by its Transmission Operator(s), Balancing Authority, or Reliability 
+Coordinator unless such action cannot be physically implemented or it would violate safety, 
+equipment, regulatory, or statutory requirements,” and carries a High Violation Risk Factor.19  
+Requirement R9 requires the Computational Load Operator to inform the issuing entity of its 
+ 
+15 Petition, Ex. A4 (FAC-001-5, Section 4.2, Requirements R1-R2); Petition, Ex. A5 (FAC-002-5, Section 
+4.2, Requirement R1); Petition, Ex. D1 (Technical Rationale for CLO-001-1, Rationale for Applicability Section - 
+Facilities). 
+16 Petition, Ex. A2 (CLO-002-1, Requirements R1-R3); Petition at 41. 
+17 Petition, Ex. A2 (CLO-002-1, Requirements R4-R7). 
+18 See Petition at 41-42 & n.93. 
+19 Petition, Ex. A2 (CLO-002-1, Requirement R8).
+--- PAGE 5 ---
+5 
+inability to comply.20  Requirements R10 through R13, derived from COM-001-3, require 
+Interpersonal Communication capability between Computational Load Operators and their 
+Transmission Operators and Balancing Authorities and address notification and restoration when 
+that capability fails, and Requirements R14 and R15, derived from COM-002-4, require initial 
+training for operating personnel who may receive oral Operating Instructions and three-part 
+communication during Emergencies.21 
+To accompany this standard, NERC also proposes to update the definition of Operating 
+Instruction to account for Computational Load Sites.  As revised, Operating Instruction would be 
+defined as “[a] command by operating personnel responsible for the Real-time operation of the 
+interconnected Bulk Electric System to change or preserve the state, status, output, or input of an 
+Element of the Bulk Electric System or Facility of the Bulk Electric System or a Computational 
+Load Site.”22  
+C. 
+CLO-003-1 (Computational Load Protection Coordination & Disturbance 
+Monitoring) 
+Proposed Reliability Standard CLO-003-1 addresses disturbance monitoring and 
+protection coordination, and NERC explains that it draws on the disturbance monitoring 
+requirements of PRC-028-1 for inverter-based resources.23  Requirement R1 requires each 
+Computational Load Owner to have sequence of events recording (“SER”) data for circuit breakers 
+“associated with equipment it owns including bus(es), and, as applicable, the main power 
+ 
+20 Id. (CLO-002-1, Requirement R9). 
+21 Id. (CLO-002-1, Requirements R10-R15); Petition at 44-45; Petition, Ex. D2 (Technical Rationale for 
+CLO-002-1, Rationale for Requirements R10-R15). 
+22 Petition at 26. 
+23 Petition at 47-48; Petition, Ex. D3 (Technical Rationale for CLO-003-1, Rationale for Applicability Section 
+- Functional Entities).
+--- PAGE 6 ---
+6 
+transformer(s), on-site generation, shunt static and dynamic reactive device(s).”24  Requirements 
+R2 through R5 require the Computational Load Owner, Transmission Owner, Distribution 
+Provider, or Generator Owner that owns the main power transformer that supplies a Computational 
+Load Site to have fault recording (“FR”) and continuous dynamic disturbance recording (“DDR”) 
+data at the high side of the main power transformer or the common point of connection, meeting 
+specified record length, sampling, and recording rates.25  Requirements R6 through R8 address 
+time synchronization, the retrieval and provision of data on request, and the restoration of failed 
+recording capability within 90 calendar days or under a Corrective Action Plan.26  Requirements 
+R9 and R10, based on PRC-027-1, require each Computational Load Owner to establish and use a 
+process for developing Protection System settings that are coordinated with the owners of 
+electrically joined equipment.27 
+II. 
+INTRODUCTION 
+Maintaining grid reliability is a top priority for DCC and its members.  Data centers depend 
+on a reliable grid to deliver services that are essential to maintaining America’s position at the 
+forefront of the global economy.  DCC and its members have supported efforts to develop 
+reliability requirements that facilitate the integration of large loads while preserving the reliable 
+operation of the transmission system.  DCC was an active participant in the standards development 
+process that led to the reliability standards proposed in the Petition, and supports the creation of 
+ 
+24 Petition, Ex. A3 (CLO-003-1, Requirement R1, Part 1.1). 
+25 Id. (CLO-003-1, Requirements R2-R5); Petition at 48-51. 
+26 Petition, Ex. A3 (CLO-003-1, Requirements R6-R8); Petition at 51-52. 
+27 Petition, Ex. A3 (CLO-003-1, Requirements R9-R10); Petition at 52-53.
+--- PAGE 7 ---
+7 
+standards that provide clear notice of applicable obligations and respect the jurisdictional 
+boundaries established by Congress.28  
+As the industry continues to mature and reliability requirements become more common, 
+data centers naturally will account for any standards that are adopted when designing their facilities 
+and entering material project contracts.  But it is important to recognize that thousands of data 
+centers across the country have designed, financed, and/or constructed their facilities without the 
+capabilities necessary to comply with the Reliability Standards that have been proposed in this 
+Petition.  This does not reflect any failing on the part of these data centers; it reflects that only 
+recently has there been a push to subject data centers and large loads to discrete reliability and 
+operational standards.  Large loads did not have any reason to incorporate the capabilities 
+necessary to comply with the standards that have been proposed in this proceeding because no 
+such standards existed at the time that these customers designed, financed, and/or constructed their 
+facilities. 
+The same goes for the key contracts that data centers executed with equipment 
+manufacturers and individual tenants.   While the Reliability Standards proposed in this proceeding 
+would require Computational Load Owners to provide modeling information in accordance with 
+specifications issued by Transmission Planners and Planning Coordinators, Computational Load 
+Owners may not have any right to receive necessary modeling information from equipment 
+manufacturers.  Likewise, the leases that data center developers have executed with tenants often 
+provide them with no right to exercise control over tenants’ computing activities.  
+ 
+28 DCC’s comments in this proceeding are without prejudice to its objections to NERC’s proposed 
+computational load registration criteria in Docket No. RR27-1-000, including concerns regarding the scope of NERC’s 
+authority under section 215 of the Federal Power Act, the lack of clear and objective criteria for identifying entities 
+subject to registration, the proposed 50 MW registration threshold, and the treatment of multi-tenant and phased 
+developments.  See N. Am. Elec. Reliability Corp., Docket No. RR27-1-000, Motion to Intervene and Comments of 
+the Data Center Coalition (filed Nov. 20, 2026).
+--- PAGE 8 ---
+8 
+DCC’s members are willing to make the investments necessary to mitigate the reliability 
+impacts of their facilities.  But the implementation plans for any applicable reliability standards 
+must be based on a realistic assessment of the time that will be required to bring facilities into 
+compliance.  For a customer who has placed its facility into operation or made critical investment 
+decisions, complying with the standards that have been proposed in this proceeding may require a 
+customer to redesign its facility, procure and retrofit new equipment, establish new operational 
+and communication capabilities, and attempt to renegotiate contracts with its suppliers and tenants.  
+And in some cases, a data center may have no way of complying with these standards due to 
+physical constraints at its facility, a lack of control over equipment or information, or an 
+unwillingness on the part of suppliers and tenants to renegotiate contracts.  
+DCC acknowledges NERC’s desire to promptly move forward with the standards that have 
+been proposed in this proceeding.  But the implementation plans that NERC has proposed fail to 
+account for the constraints that Computational Load Owners and Operators will face in attempting 
+to comply with these standards.  For example, CLO-003-1 will require Computational Load 
+Owners and the owners of main power transformers to install SER, FR, and DDR equipment at 
+each Computational Load Site, which may require new instrument transformers, recording 
+devices, time sources, and communications links, as well as outages to install them. Many sites 
+coming online shortly after the effective date will already be under construction, with equipment 
+specified and ordered, and commenters explained that compliance at these sites may require 
+detailed engineering assessments and the procurement and installation of new equipment.  Yet 
+under NERC’s implementation plan, these sites would have 15 months or less to comply, even 
+though disturbance monitoring equipment has become a long lead time item that has made the
+--- PAGE 9 ---
+9 
+prompt installation of new monitoring equipment challenging.29 
+But equipment and operating capabilities are only part of the problem. To comply with 
+CLO-001-1, a Computational Load Owner must provide steady-state, dynamics, and short circuit 
+models of each of its sites and then document that those models match the design and settings of 
+equipment at the site.  Data center owners have never had to do this work, and most do not employ 
+the engineers who know how to do it. They will need to hire that expertise or contract for it at the 
+same time that other data center developers, generators, and transmission owners nationwide are 
+competing for the same consultants and manufacturer support to meet their own modeling 
+obligations. Even with the right people in place, Computational Load Owners often will not have 
+the information they need. Much of the technical detail about how a site’s equipment behaves 
+belongs to the manufacturers that built it or to the tenants that run it, and contracts signed before 
+these standards were proposed rarely give the site owner a right to that information.  Yet, despite 
+these challenges, NERC proposes only to give Computational Load Owners a total of six months 
+after relevant Transmission Planners and Planning Coordinators issue their specifications to 
+comply.  
+DCC’s concerns are not limited to implementation timing.  Several requirements are built 
+on assumptions borrowed from standards written for generators and transmission owners: that the 
+registered entity controls the facility it operates, owns the equipment it must monitor, and holds 
+the information it must report. Those assumptions do not hold at Computational Load Sites. At a 
+multi-tenant or colocation facility, the site operator typically controls the electrical infrastructure, 
+while tenants control the computing equipment that determines how much power the site draws. 
+ 
+29 See, e.g., Petition, Ex. F, Consideration of Comments, Project 2026-02, CLO-003-1, at 246 (Oct. 9, 2026) 
+(comments of Constellation) (“CLO-003-1 Consideration of Comments”); id. at 392 (comments of Rowan Digital 
+Infrastructure); id. at 226 (comments of MidAmerican Energy Co.); id. at 240 (comments of PacifiCorp); see also id. 
+at 223 (comments of Equinix).
+--- PAGE 10 ---
+10 
+CLO-002-1 nonetheless would hold the operator accountable for Operating Instructions it may 
+have no authority to carry out.  
+As discussed below, DCC respectfully requests that the Commission direct NERC to make 
+targeted modifications that would address the concerns described herein, including (1) providing 
+reasonable implementation schedules and extension and exemption mechanisms; (2) clarifying 
+how obligations apply at multi-tenant facilities; (3) defining a Computational Load Operator’s 
+responsibility under the Operating Instruction requirements by reference to its actual authority and 
+capability, and bounding the revised definition of Operating Instruction as applied to 
+Computational Load Sites; (4) clarifying the disturbance-monitoring and protection-coordination 
+obligations of CLO-003-1; and (5) establishing minimum modeling data requirements and 
+clarifying the scope of operational data obligations. Where a targeted modification cannot be 
+developed, the Commission should remand the relevant standard to NERC with guidance.  These 
+modifications would make the standards clear, enforceable, and achievable, and would advance 
+the reliability objectives that NERC and DCC share. 
+III. 
+COMMENTS 
+A. 
+The Implementation Plans Do Not Provide Sufficient Time To Comply 
+1. 
+CLO-001-1 Does Not Allow Sufficient Time to Develop and Verify 
+Models 
+CLO-001-1 imposes its most significant obligations on Computational Load Owners 
+through Requirements R9 through R11.  Requirement R9 requires each Computational Load 
+Owner to provide steady-state, dynamics, and short circuit modeling data in accordance with the 
+data requirements and reporting procedures that its Planning Coordinator and Transmission 
+Planners develop under Requirement R8.30  Requirement R10 requires the Computational Load 
+ 
+30 Petition at 37; Petition, Ex. A1 (CLO-001-1, Requirements R8-R9).
+--- PAGE 11 ---
+11 
+Owner to respond to any written notice of technical concerns with that data within 90 calendar 
+days, unless the Planning Coordinator or Transmission Planner agrees to a longer period.  
+Requirement R11 requires it to document Model Verification, demonstrating that the configurable, 
+site-specific parameters of its models are representative of the design and settings of the in-service 
+equipment, initially within 365 calendar days after the in-service date, within 180 calendar days 
+after a change that alters the site’s dynamic response, and within ten calendar years of the most 
+recent transmittal thereafter.31 
+The implementation plan compresses these obligations into a short window.  Planning 
+Coordinators and Transmission Planners must issue their Requirement R8 specifications three 
+months after the effective date, and Computational Load Owners must comply with Requirements 
+R9 through R11 six months later, nine months after the effective date.32  In other words, the 
+proposed implementation plan contemplates that a Computational Load Owner will have 
+approximately six months from the date it learns what modeling information is required to develop 
+and provide that data for every one of its existing sites and to begin satisfying the associated Model 
+Verification obligations. 
+In practice, there is no assurance that Computational Load Owners will be given even the 
+full six months contemplated by the implementation plan.  The implementation plans tie 
+compliance dates to the standard’s effective date rather than to the date an entity is registered, and 
+NERC expects to commence registering Computational Load Owners and Operators only 
+ 
+31 Petition, Ex. A1 (CLO-001-1, Requirements R10-R11, Parts 10.1-10.2, 11.2.1-11.2.3); see also Petition at 
+38. 
+32 Petition, Ex. B1 (CLO-001-1 Implementation Plan, Effective Dates and Phased-In Compliance Dates) at 
+3-4.
+--- PAGE 12 ---
+12 
+“beginning in 2027.”33  NERC has stated that “[a]n entity is not held to NERC reliability standards 
+until they are registered” and that registration timing “is a NERC ROP and registration matter,” 
+but the implementation plans do not say how the compliance dates apply to an entity registered 
+after the effective date of the standard.34  An entity that is registered after the implementation clock 
+begins to run may have far less than six months.  Indeed, an entity that is registered after the nine-
+month phase-in period has ended would appear to be required to comply with these standards 
+immediately upon registration. 
+Time may be particularly short for facilities that already have been placed in service.  As 
+noted above, Requirement R11 requires that a Computational Load Owner provide documentation 
+of Model Verification within “365 calendar days after the in-service date.”35  For a Computational 
+Load Owner whose site went into service more than three months prior to the effective date of the 
+standard, the implementation plan would require the Computational Load Owner to complete, and 
+provide documentation of, Model Verification no later than nine months after the standard 
+becomes effective (i.e., only six months after receiving specifications from the applicable Planning 
+Coordinator or Transmission Planner).  
+Six months or less is not enough time for a Computational Load Owner to comply with 
+these requirements.  Before a Computational Load Owner can comply with Requirements R9 
+through R11, it must review and understand the Requirement R8 specifications, which may differ 
+from one Planning Coordinator to the next; collect site-specific information about equipment, 
+ 
+33 Petition, Ex. B2 (CLO-002-1 Implementation Plan, General Considerations) at 3; see also Petition, Ex. B1 
+(CLO-001-1 Implementation Plan, General Considerations) at 3. 
+34 Petition, Ex. F, Consideration of Comments, Project 2026-02, CLO-002-1, at 280 (Oct. 9, 2026) (response 
+to Meta) (“CLO-002-1 Consideration of Comments”); see also CLO-003-1 Consideration of Comments at 242 
+(response to AWS: “registration timing is governed by the NERC ROP”). 
+35 Petition, Ex. A1 (CLO-001-1, Requirement R11, Part 11.2.1).
+--- PAGE 13 ---
+13 
+controls, and settings; and develop the steady-state, dynamic, and short-circuit models that those 
+specifications require for each site. Model Verification may then require review of as-built 
+specifications and commissioning records and coordination with equipment vendors and 
+consultants, particularly at sites where the information technology infrastructure is owned and 
+configured by tenants.  As utilities, data centers, and other parties pointed out during the standards 
+development process, the work necessary to complete these steps is likely to require substantially 
+more time than the implementation plan allows, particularly for parties that own multiple data 
+center sites.36  
+These challenges will only be compounded by the fact that Computational Load Owners 
+are unlikely to have access to the information or the resources necessary to provide and verify the 
+required modeling information.  In many cases, Computational Load Owners may not directly 
+possess the dynamic modeling information required to comply with the specifications that are 
+developed and will need to rely on original equipment manufacturers (“OEMs”) and tenants to 
+provide this information as well as enlist the support of consultants to help compile, create, and 
+verify this data.37  To the extent that a Computational Load Owner’s agreements with 
+manufacturers and tenants were negotiated prior to when the standards were proposed, it may not 
+ 
+36 See Petition, Ex. F, Consideration of Comments, Project 2026-02, CLO-001-1, at 477-78 (Oct. 9, 2026) 
+(comments of EdgeCore Digital Infrastructure) (“CLO-001-1 Consideration of Comments”) (verification “may 
+require review of as-built equipment specifications, operational settings, commissioning records, and, in some cases, 
+coordination with equipment vendors or specialized consultants”); id. at 483 (comments of PacifiCorp) (requesting 
+12 months for Requirements R9 through R11); id. at 491-92 (comments of Meta) (nine-month timeline “is aggressive 
+for a Computational Load Owner with a large portfolio of existing sites”); id. at 495 (comments of DCC). 
+37 See CLO-001-1 Consideration of Comments at 342 (comments of STACK Infrastructure) (Computational 
+Load Owners “may not presently possess all dynamic-model information,” some of which “may reside with OEMs or 
+customers”); id. at 493 (comments of Equinix) (“[I]n many cases, the development of the required models and data 
+may depend on entities such as OEMs and consulting firms not subject to penalties for non-compliance and outside 
+the direct control of the CLO”); id. at 485 (comments of Solar Energy Industries Association) (“Some amount of work 
+will need to be done by the GO’s EPC or Consultant, and defining that scope of work and performing it may take a 
+year or more[.]”).
+--- PAGE 14 ---
+14 
+have any legal entitlement to receive this information.38  Consequently, obtaining the modeling 
+information required may entail months of commercial negotiations with vendors and tenants 
+before a framework is established for sharing this information.  
+Notably, the work that will be required to comply with these standards is comparable to 
+the work that Generator Owners and Transmission Owners perform under the standards on which 
+Requirements R8 through R11 were modeled: MOD-032-2 and MOD-026-2.  Under MOD-032-
+2, Planning Coordinators and Transmission Planners develop modeling data requirements and 
+reporting procedures, supported by a defined minimum data set in Attachment 1, and data owners 
+then provide the required data.39  CLO-001-1 Requirements R8 and R9 follow the same structure 
+for Computational Load Sites, but without a comparable nationally defined minimum data set, a 
+point addressed below.  Requirement R11 likewise adopts MOD-026-2’s concept of Model 
+Verification, which confirms that a model’s structure and parameters are representative of the 
+installed equipment’s design and settings, but not its separate obligation of Model Validation 
+against measured performance.40   
+Yet the implementation plans for MOD-032-2 and MOD-026-2 differ materially from the 
+plan proposed for CLO-001-1.  MOD-032-2 becomes effective 24 months after Commission 
+approval, giving Planning Coordinators and Transmission Planners time to revise their 
+ 
+38 See CLO-001-1 Consideration of Comments at 109 (comments of EdgeConneX) (information may be 
+“only in the hands of a tenant” and subject to “strict confidentiality agreements”); id. at 342 (comments of STACK 
+Infrastructure) (compliance “may therefore require changes to procurement specifications, vendor agreements, and 
+potentially customer agreements”). 
+39 See Reliability Standard MOD-032-2, Requirements R1-R2 & Attachment 1; Petition at 37-38 & nn.86-
+87. 
+40 N. Am. Elec. Reliability Corp., 194 FERC ¶ 61,125, at P 24 (2026) (“February 2026 Modeling Order”) 
+(quoting N. Am. Elec. Reliability Corp., Docket No. RD26-3-000, Petition for Approval of Proposed Reliability 
+Standard MOD-026-2, at 25 (filed Nov. 4, 2025)); Reliability Standard MOD-026-2, Requirements R1-R2 & 
+Attachment 2; Petition at 28 n.66, 38; CLO-001-1 Consideration of Comments at 557 (stating that Requirement R11 
+“stops at verification of configurable parameters against installed equipment and does not import MOD-026-2, Part 
+2.3 Model Validation”).
+--- PAGE 15 ---
+15 
+requirements, and data owners then have an additional 12 months to comply.41  NERC described 
+the result as a full 36 months “from FERC approval until data is required to be reported under the 
+revised requirements.”42  MOD-026-2 is phased in similarly.  Planning Coordinators and 
+Transmission Planners have 12 months after the effective date to develop model requirements, and 
+Generator Owners and Transmission Owners are not required to provide models until 36 months 
+after the effective date.43 
+NERC’s rationale for proposing a shorter period in this case is that the multi-year periods 
+in the MOD standards “reflect staged field testing and measured-response validation of generator 
+dynamic models,” whereas Requirement R11 requires documentation of configurable parameters 
+and permits a written statement identifying parameters that cannot be verified.44  That distinction 
+goes to the nature of verification, not to the time needed to develop the models in the first place.  
+Every Computational Load Owner must still build the models needed to provide the data that 
+Requirement R9 requires under the applicable specifications before it can verify them under 
+Requirement R11, and may be required to do so concurrently across its entire portfolio of existing 
+sites.   
+NERC also states that CLO-001-1 requirements are “documentation, study, data-
+submission, and Model Verification activities that can be prepared during the regulatory approval 
+ 
+41 N. Am. Elec. Reliability Corp., Docket No. RD26-1-000, Petition for Approval of Proposed Reliability 
+Standards MOD-032-2, IRO-010-6, and TOP-003-8, at 68-70 (filed Nov. 4, 2025) (“MOD-032 Petition”).  See also 
+February 2026 Modeling Order, 194 FERC ¶ 61,125 (2026) (approving implementation plan).  
+42 MOD-032 Petition, Ex. B, MOD-032-2 Implementation Plan, General Considerations, at 3 (“this 
+implementation plan would provide a full 36 months for MOD-032 Requirements R2, R3, R4, IRO-010, and TOP-
+003 from FERC approval until data is required to be reported under the revised requirements”). 
+43 N. Am. Elec. Reliability Corp., Docket No. RD26-3-000, Petition for Approval of Proposed Reliability 
+Standard MOD-026-2, at 51-52 (filed Nov. 4, 2025); id., Ex. B-1, MOD-026-2 Implementation Plan, Compliance 
+Dates, at 3. 
+44 CLO-001-1 Consideration of Comments at 486.
+--- PAGE 16 ---
+16 
+period.”45  But a Computational Load Owner is limited in its ability to prepare models to 
+specifications that do not yet exist, and the Requirement R8 specifications will not be issued until 
+three months after the effective date.  Until those specifications are issued, a Computational Load 
+Owner will not know, among other things, which modeling software and model versions it may be 
+required to use, what model quality tests it may be required to perform, whether individual 
+transmission utilities will require electromagnetic transient (“EMT”) models, or what other 
+information may need to be included in its final modeling submission.  And because Requirement 
+R8 leaves these matters to each Planning Coordinator and its Transmission Planners, the resulting 
+specifications are likely to vary across the country, requiring Computational Load Owners to 
+understand and satisfy many different sets of modeling specifications in a very limited time. 
+The CLO-001-1 Implementation Plan must be modified to give Computational Load 
+Owners the time necessary to comply with these requirements.  Order No. 672 requires the 
+Commission to consider whether a proposed standard’s implementation timetable is reasonable, 
+balancing the urgency of the reliability need against “the reasonableness of the time allowed for 
+those who must comply to develop the necessary procedures, software, facilities, staffing or other 
+relevant capability.”46  Order No. 901 reaffirmed that the Commission will “consider the justness 
+and reasonableness of each new or modified Reliability Standard’s implementation plan when it 
+is submitted for Commission approval.”47   
+ 
+45 Id. at 491. 
+46 Rules Concerning Certification of the Electric Reliability Organization; and Procedures for the 
+Establishment, Approval, and Enforcement of Electric Reliability Standards, Order No. 672, 114 FERC ¶ 61,104, at 
+P 333 (2006), order on reh’g, Order No. 672-A, 114 FERC ¶ 61,328 (2006). 
+47 Reliability Standards to Address Inverter-Based Res., Order No. 901, 185 FERC ¶ 61,042, at P 226 (2023); 
+see also February 2026 Modeling Order, 194 FERC ¶ 61,125, at PP 33, 35, 38.
+--- PAGE 17 ---
+17 
+Applying those principles to modeling standards, the Commission has repeatedly credited 
+the practical constraints that the CLO-001-1 schedule ignores.  For instance, in approving MOD-
+026-1 and MOD-027-1, the Commission relied on evidence that many entities would need 
+consultants to perform model verification at substantial per-unit cost when accepting NERC’s 
+proposal to increase the applicability thresholds of these standards, and it approved an 
+implementation plan that phased in compliance over a period of years.48  In the February 2026 
+Modeling Order, the Commission declined to require owners of legacy facilities to develop EMT 
+models that their equipment manufacturers no longer support, crediting NERC’s explanation that 
+doing so would impose “a significant financial, technical, and time burden.”49  And when the 
+Commission directed NERC to register previously unregistered inverter-based resource owners 
+and operators, it adopted a framework that phased in identification and registration over 36 months, 
+recognizing that newly registered entities need time to come into compliance.50 
+Each of those considerations applies with greater force here.  Unlike Generator Owners, 
+which already have established compliance programs, trained personnel, and experience providing 
+modeling data, Computational Load Owners are a new class of entity.  They have never been 
+subject to registration or required to generate or report the types of information these standards 
+demand.  They must develop the very “procedures, software, facilities, staffing or other relevant 
+capability” that Order No. 672 contemplates, while simultaneously complying with three new 
+standards and relying on the same scarce consultants and manufacturer support the Commission 
+has credited in prior proceedings.  Yet nine months from the effective date, and six months from 
+ 
+48 Generator Verification Reliability Standards, Order No. 796, 146 FERC ¶ 61,213, at PP 9, 27, 32-33 
+(2014). 
+49 February 2026 Modeling Order, 194 FERC ¶ 61,125, at P 37. 
+50 Registration of Inverter-Based Res., 181 FERC ¶ 61,124, at PP 1, 6 (2022); N. Am. Elec. Reliability Corp., 
+183 FERC ¶ 61,116, at PP 2, 52 (2023).
+--- PAGE 18 ---
+18 
+the issuance of the Requirement R8 specifications, is a fraction of the time the Commission has 
+approved for comparable entities and comparable modeling obligations.   
+DCC therefore respectfully requests that the Commission direct NERC to modify the CLO-
+001-1 Implementation Plan to provide Computational Load Owners at least 18 months following 
+issuance of the Requirement R8 specifications to comply with Requirements R9 and R11 for 
+Computational Load Sites already in service on the effective date and sites entering service during 
+an appropriate transition period thereafter.  This relief is particularly important for sites entering 
+service within approximately nine to 12 months after the effective date, whose equipment and 
+design commitments will have been established before the applicable modeling specifications 
+become available.  The owners of those sites will face the same difficulty in developing new 
+models to newly issued specifications as the owners of sites already in service. 
+In addition to extending the period for compliance, the CLO-001-1 Implementation Plan 
+should be modified to provide relief where circumstances beyond an entity’s control prevent timely 
+compliance.  Notably, the implementation plans for CLO-002-1 and CLO-003-1 include processes 
+where an entity can request an extension of the compliance deadlines where factors beyond the 
+entity’s control limit its ability to comply.51  The Commission should direct NERC to add to the 
+CLO-001-1 Implementation Plan an extension process for Requirements R9 through R11 to 
+provide Computational Load Owners a comparable opportunity for relief under this standard. 
+2. 
+CLO-002-1 Does Not Allow Sufficient Time For Establishing New 
+Communication And Operating Capabilities  
+The CLO-002-1 Implementation Plan suffers from a similar flaw.  Like the CLO-001-1 
+plan, it requires newly registered entities to satisfy specifications that other entities have not yet 
+ 
+51 Petition, Ex. B2 (CLO-002-1 Implementation Plan, Process for Requesting an Extension); Petition, Ex. B3 
+(CLO-003-1 Implementation Plan, Process for Requesting an Extension).
+--- PAGE 19 ---
+19 
+issued, and it leaves too little time between receipt of those specifications and the compliance date.  
+CLO-002-1 will require Computational Load Owners and Operators to build capabilities that most 
+Computational Load Sites do not have today.  Under Requirement R7, each Computational Load 
+Owner and Operator that receives a data specification from its Transmission Operator, Balancing 
+Authority, or Reliability Coordinator must “satisfy the obligations of the documented 
+specifications,” which may include real-time data, deadlines and periodicity for submissions, and 
+performance criteria for data availability and accuracy.52  Under Requirements R8 through R15, 
+each Computational Load Operator must be able to receive and comply with Operating 
+Instructions, maintain Interpersonal Communication capability with its Transmission Operator and 
+Balancing Authority, manage communication failures, and train its operating personnel in three-
+part communication.53  NERC itself recognizes that the standard “is expected to have wide ranging 
+impact on Computational Load Operators, as existing and new Computational Load Sites would 
+be required to implement interpersonal communications capabilities with Balancing Authorities . 
+. . and Transmission Operators.”54 
+The implementation plan requires Transmission Operators, Balancing Authorities, and 
+Reliability Coordinators to develop and distribute their data specifications under Requirements R1 
+through R6 six months after the effective date, and requires Computational Load Owners and 
+Operators to comply with Requirement R7 and with Requirements R8 through R15 12 months 
+after the effective date.55  As a practical matter, that leaves six months between the receipt of a 
+specification and full compliance with it.  The problem is that many existing and in-development 
+ 
+52 Petition, Ex. A2 (CLO-002-1, Requirement R1, Part 1.3 & Requirement R7). 
+53 Id. (CLO-002-1, Requirements R8-R15). 
+54 Petition, Ex. B2 (CLO-002-1 Implementation Plan, General Considerations). 
+55 Petition, Ex. B2 (CLO-002-1 Implementation Plan, Compliance Dates).
+--- PAGE 20 ---
+20 
+Computational Load Sites were not commissioned with the telemetry, communications 
+infrastructure, metering, data retention capability, or operations structure needed to satisfy new 
+specifications.  Compliance may require procurement and installation of new equipment and 
+communications systems, modification of existing systems, establishment of operating positions, 
+and coordination with numerous tenants before the required data can be provided.  And compliance 
+with these requirements will require not only that Computational Load Owners and Operators 
+procure and install new equipment, but also that they build out an operating function with 
+identified, trained personnel capable of communicating with Transmission Operators and 
+Balancing Authorities. 
+The extension process in the CLO-002-1 Implementation Plan does not fill this gap.  That 
+process is available only for Requirements R8 through R15—not Requirement R7—and only 
+where circumstances beyond the entity’s control, such as “supply chain delays associated with the 
+procurement, engineering, installation, or commissioning of Interpersonal Communication 
+equipment,” prevent the establishment of Interpersonal Communication capability.56  It does not 
+address the time needed to install telemetry and metering to satisfy a data specification provided 
+under Requirement R7, to restructure contracts with tenants, or to hire and train operating 
+personnel.   
+Commenters across the industry, including the system operators that will receive the data, 
+confirmed that the proposed implementation plan is not achievable.  Among other things, parties 
+explained that, “NERC compliant operations centers can take years to develop, integrate, and 
+receive operational approval,” and that Computational Load Operators may need up to 36 months 
+ 
+56 Petition, Ex. B2 (CLO-002-1 Implementation Plan, Process for Requesting an Extension).
+--- PAGE 21 ---
+21 
+to comply.57  Other parties explained that addressing equipment limitations and contractual barriers 
+at existing sites may require renegotiated tenant agreements “on the contract renewal cycle rather 
+than the compliance cycle.”58  Notably, the Electric Reliability Council of Texas (“ERCOT”) itself 
+expects to need 18 to 24 months to implement CLO-002-1, particularly the Interpersonal 
+Communication requirements, because implementation requires a sequential process that depends 
+on the registration of Computational Load Owners and Operators.59  If the Reliability Coordinator 
+and Balancing Authority for the Texas Interconnection requires 18 to 24 months to implement the 
+counterpart obligations, newly registered Computational Load Operators cannot reasonably be 
+expected to do so in 12. 
+NERC’s response to these concerns was that the 12 months reflect industry support and 
+that, where more time is required, an extension “is available on a case-by-case [basis] for a 
+Computational Load Operator whose circumstances beyond its control prevent establishing 
+Interpersonal Communication capability and its protocols on time.”60  That response confirms the 
+gap: the extension process reaches only one category of the work that existing sites must perform. 
+DCC respectfully requests that the Commission direct NERC to modify the CLO-002-1 
+Implementation Plan to provide Computational Load Owners and Computational Load Operators 
+at least 18 months following receipt of the applicable data specifications to comply with 
+Requirement R7.  DCC further requests that Computational Load Operators at existing 
+Computational Load Sites be afforded 24 months following the effective date to comply with 
+ 
+57 CLO-002-1 Consideration of Comments at 282 (comments of Equinix). 
+58 Id. at 268-69 (comments of QTS Data Centers); see also id. at 285-86 (comments of The Digital Chamber) 
+(requirements will require new registrants to hire and train operating personnel and establish redundant 
+communication capability with each Balancing Authority and Transmission Operator); id. at 326 (comments of Digital 
+Infrastructure Network) (requesting 18 to 24 months for first-time Computational Load Operators). 
+59 CLO-002-1 Consideration of Comments at 287 (comments of ERCOT). 
+60 CLO-002-1 Consideration of Comments at 266, 274.
+--- PAGE 22 ---
+22 
+Requirements R8 through R15.  These periods would provide approximately 24 months from the 
+effective date for the applicable obligations, while recognizing that compliance with Requirement 
+R7 cannot meaningfully begin until the relevant specifications have been issued. 
+These periods are similar to the implementation periods that have been provided in other 
+cases.  In 2021, the Commission approved cold weather revisions to Reliability Standards IRO-
+010-4 and TOP-003-5, which require Reliability Coordinators, Transmission Operators, and 
+Balancing Authorities to include generator cold weather data in their data specifications, together 
+with EOP-011-2.  NERC explained that its proposed 18-month implementation plan accounted 
+for, among other things, the time needed for those entities “to develop, issue, and receive data 
+specifications with cold weather parameters,” and the Commission approved the plan, finding it 
+“reasonable to accommodate entities that may need time to perform various engineering analysis; 
+provide the required training; and develop the necessary capabilities to satisfy revised data 
+specifications.”61   
+While the cold weather revisions implementation plan provided affected entities with 18 
+months, it is important to recognize that entities subject to the 2021 IRO-010-4 and TOP-003-5 
+revisions were already specifying and exchanging operational data under prior versions of those 
+standards.  Computational Load Owners and Operators, in contrast, will be newly registered and 
+must build those capabilities from the ground up.  As a result, providing Computational Load 
+Owners and Operators with 18 to 24 months appropriately reflects the fact that these entities have 
+never been subject to registration or reliability standards.  
+ 
+61 N. Am. Elec. Reliability Corp., 176 FERC ¶ 61,119, at PP 1, 5-6, 18 & n.24 (2021).
+--- PAGE 23 ---
+23 
+3. 
+The CLO-003-1 Implementation Plan Will Disrupt Existing 
+Commercial Arrangements 
+CLO-003-1 Requirements R1 through R8 will require Computational Load Owners and 
+the owners of main power transformers to procure, install, and commission SER, FR, and DDR 
+equipment at each Computational Load Site.  Requirement R1 requires SER for specified circuit 
+breakers.  Requirements R2 and R4 require the owner of the main power transformer to have 
+triggered FR and continuous DDR on the high side of the main power transformer or at the 
+common point of connection, capturing phase-to-neutral voltage for each phase, each phase current 
+and the residual or neutral current, three-phase real and reactive power, and, for DDR, frequency.62  
+Requirements R3 and R5 set performance criteria for that data: fault records must include at least 
+two cycles of pre-trigger data and two seconds in total, recorded at a minimum of 64 samples per 
+cycle, and dynamic disturbance recording requires an input sampling rate of at least 960 samples 
+per second and an output recording rate of at least 60 times per second.  Requirement R6 requires 
+synchronization to Coordinated Universal Time with device clock accuracy within ±1 millisecond.  
+Requirement R7 requires the data to remain retrievable for 20 calendar days and to be provided 
+within 15 calendar days of a request, in specified formats.  And Requirement R8 requires 
+restoration of failed recording capability within 90 calendar days or submission of a Corrective 
+Action Plan.63   
+For sites placed in service prior to the effective date, the implementation plan provides 
+entities with 36 months after the effective date to comply with Requirements R1 through R8.64  
+Sites placed into service after the effective date, however, would have a much shorter window for 
+ 
+62 Petition, Ex. A3 (CLO-003-1, Requirements R2, R4). 
+63 Id. (CLO-003-1, Requirements R3, R5-R8). 
+64 Petition, Ex. B3 (CLO-003-1 Implementation Plan, General Considerations) at 3.
+--- PAGE 24 ---
+24 
+coming into compliance.  Under NERC’s proposed implementation plan, assuming an effective 
+date of April 1, 2027, Computational Load Sites placed in service after April 1, 2027, but on or 
+before July 1, 2028, would be required to comply with Requirements R1 through R8 by July 1, 
+2028, and sites placed in service after July 1, 2028, would be required to comply upon entering 
+service.65  In other words, Computational Load Sites placed in service after the effective date will 
+have 15 months or less to comply with Requirements R1 through R8.66 
+Meeting the requirements established by CLO-003-1 is likely to require Computational 
+Load Owners to install new instrument transformers, recording devices, time sources, 
+communications links, and data storage and retrieval systems, and take outages to complete this 
+work.  NERC itself acknowledges that the standard “is expected to have wide ranging impact,” 
+because “existing and new Computational Load Sites would be required to have Disturbance 
+Monitoring Equipment,” and that the implementation plan must account for “scheduling outages 
+needed to implement fault recording and dynamic disturbance recording capability” and “any 
+increase in requests to vendors to acquire this technology.”67   
+Adopting a requirement that provides new Computational Load Sites 15 months or less to 
+install disturbance monitoring equipment has the potential to disrupt existing commercial 
+arrangements and delay the timely integration of new large loads.  Facility design, equipment 
+specification and procurement, and commercial arrangements with tenants are all set well before 
+a site is energized.  As a result, sites coming online shortly after the effective date “may already 
+ 
+65 Id. 
+66 Id. 
+67 Petition, Ex. B3 (CLO-003-1 Implementation Plan, General Considerations) at 2-3.
+--- PAGE 25 ---
+25 
+be in construction with equipment already specified and ordered,” and obtaining alternative 
+equipment takes time.68   
+Indeed, during the standards development process, numerous parties expressed concern 
+about the impact of the proposed implementation plan on facilities scheduled to come online in 
+the near term.  Pacific Gas and Electric Company warned that facilities scheduled to energize 
+between April 2027 and July 2028 “may not have adequate time to procure, install, and 
+commission the required recording and time-synchronization equipment,” and urged transition 
+provisions for “projects where compliance equipment could not reasonably have been incorporated 
+into the original design.”69  Commenters explained that compliance at these sites will require 
+“updated design and procurement of additional metering and recording equipment.”70  Compliance 
+may also require “detailed engineering evaluation, procurement, design changes, and installation 
+planning” coordinated with outages “scheduled several years in advance.”71  Commenters also 
+cited the need for “material redesign, procurement, commissioning, and retrofits.”72  The potential 
+for disruptions and delay is only compounded by the fact that disturbance monitoring equipment 
+“has become a long lead time item with the implementation of PRC-028 and will continue for the 
+coming years.”73  Industry experience shows that “shorter timelines (e.g., 15 months) for installing 
+new monitoring equipment have proven challenging.”74 
+ 
+68 CLO-003-1 Consideration of Comments at 223 (comments of Equinix). 
+69 Id. at 229 (comments of PG&E). 
+70 Id. at 230 (comments of Meta). 
+71 Id. at 246 (comments of Constellation). 
+72 Id. at 392 (comments of Rowan Digital Infrastructure). 
+73 Id. at 226 (comments of MidAmerican Energy Co.). 
+74 Id. at 240 (comments of PacifiCorp).
+--- PAGE 26 ---
+26 
+Although the implementation plan for CLO-003-1 permits entities to request an extension 
+of the compliance timeline if circumstances beyond the entity’s control prevent the installation of 
+disturbance monitoring equipment, this process does not address the concerns expressed by 
+commenters because it is limited to “Computational Load Sites in service no later than twelve (12) 
+months after the effective date of this standard[.]”75 Sites energizing after the end of this 12-month 
+period would have no avenue for relief no matter how unavoidable any delay in their ability to 
+comply may be.  
+Nor does the extension process provide any relief for a Computational Load Owner that 
+simply cannot install the required equipment.  Requirements R1 through R8 assume that 
+monitoring equipment can be installed wherever the standard requires it, but at some legacy 
+facilities that assumption may not hold.  Buildings and substations were designed around the 
+equipment available at the time, and commenters report that in some cases no manufactured current 
+transformer or monitoring device fits the available space.76  For instance, existing relaying may 
+use a single coupling capacitor voltage transformer where CLO-003-1 requires one on each phase, 
+and existing stations “may not have the space.”77  At some older sites, “no manufactured current 
+transformer fits the available space.”78  Compliance may also require upgrades to communications 
+infrastructure and to data retrieval and storage systems.79  Where these challenges arise, the 
+problem is one of physical and technical feasibility, not cost or schedule, and additional time alone 
+will not solve it.  Many sites that will enter service after the effective date face a related but distinct 
+ 
+75 Petition, Ex. B3 (CLO-003-1 Implementation Plan, Process for Requesting an Extension). 
+76 See CLO-003-1 Consideration of Comments at 171-72 (comments of QTS Data Centers). 
+77 CLO-003-1 Consideration of Comments at 378 (comments of ACES Power Marketing on behalf of 
+ODEC). 
+78 Id. at 378 (comments of DCC). 
+79 Id. at 353 (comments of Entergy).
+--- PAGE 27 ---
+27 
+problem: they have already made engineering, design, and procurement decisions, including the 
+layout of substations and electrical rooms, that could be revisited only through substantial redesign. 
+NERC did not dispute that this problem exists.  Instead, it took the position that a technical 
+infeasibility exception “is not supported but has been considered and the [drafting team] feels has 
+been addressed through the implementation plan with the limited extension request.”80  But the 
+extension process is limited to sites in service no later than 12 months after the effective date, 
+requires a plan and timetable for installation, and addresses only circumstances that delay 
+installation.81  It provides no path for a site where installation cannot occur at all, leaving the owner 
+of such a site in violation from the day the requirements attach, with no means of curing it. 
+The limited time period for implementation that has been proposed in this proceeding 
+stands in contrast to phased compliance and extension processes that have been adopted for 
+comparable disturbance monitoring obligations.  PRC-028-1, on which CLO-003-1 is modeled, 
+requires Generator Owners of inverter-based resources to have SER, FR, and DDR data for their 
+facilities, which in many cases requires the installation of new disturbance monitoring 
+equipment.82  NERC proposed what it described as a “risk-based, phased-in compliance approach” 
+under which disturbance monitoring equipment is installed in phases, with full installation for 
+existing resources by January 1, 2030, and resources entering service after the effective date 
+required to comply by the later of 15 calendar months after the effective date or their commercial 
+operation date, together with a process by which owners may request an extension “because of 
+ 
+80 CLO-003-1 Consideration of Comments at 172-73. 
+81 Petition, Ex. B3 (CLO-003-1 Implementation Plan, Process for Requesting an Extension). 
+82 N. Am. Elec. Reliability Corp., 190 FERC ¶ 61,098, at P 5 (2025).
+--- PAGE 28 ---
+28 
+potential constraints outside of a generator owner’s control, such as supply chain delays.”83  No 
+party protested that approach, and the Commission approved the implementation plan as filed, 
+while encouraging entities capable of complying earlier to do so.84 
+Similarly, in Order No. 909, after commenters explained that PRC-029-1’s exemption for 
+hardware-limited resources in service by the effective date85 ignored the years between design 
+commitments and energization,86 the Commission directed NERC to determine whether and how 
+to account for “the long-lead time between adopting IBR design specifications and placing the IBR 
+in-service,” and suggested that any such exemption rely on objective showings, such as “proof of 
+executed interconnection agreements and executed design, procurement, and/or construction 
+agreements, and a clearly stated cut-off date.”87  In response, NERC revised PRC-029-1 to expand 
+the availability of documented hardware-limitation exemptions for certain projects with 
+preexisting procurement and interconnection commitments, and the Commission approved the 
+resulting PRC-029-2 on September 30, 2026.88  Under Requirement R4, a resource placed in 
+service after the effective date of PRC-029-1 (October 1, 2026, in the United States) is eligible for 
+the expanded exemption only if it had an interconnection agreement executed by that date and an 
+equipment procurement contract for the limiting hardware executed before September 1, 2025; the 
+owner must also document the specific hardware limitation, and the exemption ends if that 
+ 
+83 Id. at P 7; see also N. Am. Elec. Reliability Corp., Docket No. RD25-2-000, Petition for Approval of 
+Proposed Reliability Standards PRC-002-5 and PRC-028-1, Ex. B, Implementation Plan, Project 2021-04, at 2-3 (filed 
+Nov. 4, 2024). 
+84 N. Am. Elec. Reliability Corp., 190 FERC ¶ 61,098, at PP 11-13. 
+85 Reliability Standards for Frequency and Voltage Protection Settings and Ride-Through for Inverter-Based 
+Res., Order No. 909, 192 FERC ¶ 61,076, at PP 3, 23, 78 (2025). 
+86 Id. at PP 3, 78-79, 83. 
+87 Id. at PP 87-88. 
+88 N. Am. Elec. Reliability Corp., Docket No. RD26-10-000 (Sept. 30, 2026) (delegated letter order).
+--- PAGE 29 ---
+29 
+hardware is replaced.89  The Commission therefore accepted that a facility whose design and 
+equipment were fixed by binding commitments made before a new requirement took effect should 
+not necessarily be required to undertake substantial redesign to satisfy the new requirements, even 
+as it made clear that future projects “must fully satisfy the ride-through performance 
+requirements.”90 
+DCC requests that Computational Load Owners be given a comparable opportunity to 
+comply with the standards that are being proposed in this proceeding.  At a minimum, for 
+Computational Load Sites that are placed in service within the 15 months after the effective date, 
+DCC requests that the Commission direct NERC to modify the implementation plan to require a 
+deadline for compliance that is the later of (i) the date that is 15 months after the effective date or 
+(ii) 15 months after the date that a Computational Load Site is placed into service. 
+In addition, the implementation plan should be modified such that all Computational Load 
+Owners will be permitted to request an extension of time from the requirements of CLO-003-1 for 
+a Computational Load Site, regardless of the site’s in-service date.  In particular, NERC should 
+establish a process under which a Computational Load Owner that demonstrates that it is unable 
+to comply with the requirements due to circumstances beyond its control may obtain relief, 
+including, where compliance is feasible, relief that allows it to take the steps necessary to comply, 
+including procuring necessary equipment, scheduling outages, and taking any other necessary 
+steps.  Where feasible, interim arrangements, such as obtaining data from an interconnected 
+ 
+89 Reliability Standard PRC-029-2, Requirement R4 & Measure M4; see also N. Am. Elec. Reliability Corp., 
+Docket No. RD26-10-000, Petition of the North American Electric Reliability Corporation for Approval of Proposed 
+Reliability Standard PRC-029-2 (filed Aug. 28, 2026). 
+90 Order No. 909, 192 FERC ¶ 61,076, at P 5.
+--- PAGE 30 ---
+30 
+entity’s existing disturbance monitoring equipment, may further mitigate reliability concerns 
+during that period, but they should not be a prerequisite for relief. 
+Finally, the implementation plan also should include a narrow technical infeasibility 
+exemption process to address sites where physical or engineering constraints prevent installation 
+of compliant equipment.  The availability of one form of relief should not foreclose consideration 
+of the other where a facility’s circumstances warrant it.  The process would (i) permit a 
+Computational Load Owner to demonstrate to its Compliance Enforcement Authority, with 
+supporting engineering documentation, that installation of equipment meeting Requirements R1 
+through R8 is not technically feasible at a particular facility; (ii) require the owner to provide that 
+documentation to its Transmission Owner, Planning Coordinator, Transmission Planner, and 
+Transmission Operator and to implement any feasible alternative means of providing the required 
+data; (iii) require approval by the Compliance Enforcement Authority rather than self-
+implementation; and (iv) lapse when later modifications to the facility make installation feasible. 
+B. 
+CLO-002-1 Requirement R8 Is Not Just and Reasonable As Applied to Multi-
+Tenant And Existing Sites 
+Requirement R8 requires each Computational Load Operator to comply with each 
+Operating Instruction issued by its Transmission Operator, Balancing Authority, or Reliability 
+Coordinator “unless such action cannot be physically implemented or it would violate safety, 
+equipment, regulatory, or statutory requirements.”91  NERC assigned the requirement a High 
+Violation Risk Factor.92   
+ 
+91 Petition, Ex. A2 (CLO-002-1, Requirement R8). 
+92 Id.; Petition, Ex. E2 (Analysis of Violation Risk Factors and Violation Severity Levels for CLO-002-1, 
+Requirement R8).
+--- PAGE 31 ---
+31 
+Requirement R8 fails to account for the realities of how Computational Load Sites operate.  
+NERC explains that Requirement R8 is based on TOP-001-6 and IRO-001-4, which “ensure 
+actions are taken in response to Operating Instructions by other functional entities like [Generator 
+Operators] that can have comparable reliability impact[s] to the BPS.”93  But there are critical 
+differences between the way that Computational Load Sites and generation facilities operate.  
+Generator Operators control the facilities they operate.  Many Computational Load Operators—
+which NERC has proposed to define as the “entity that operates a Computational Load Site”—do 
+not.94    
+In practice, in a multi-tenant or colocation data center, the entity that owns and operates 
+the electrical infrastructure at the site may have neither the contractual authority nor the technical 
+ability to direct the computing activity of its tenants, which determines the site’s electrical demand.  
+Leases and service agreements at these facilities typically guarantee tenants power at agreed levels 
+and reliability; they do not give the site operator a right to curtail or reconfigure tenants’ equipment 
+on command.  And many existing facilities—whether multi-tenant or single-tenant—were not 
+designed, staffed, contracted, or configured to respond to reliability-based Operating 
+Instructions.95 
+The failure to account for the realities of how the ownership, operation, and use of 
+Computational Load Sites are structured threatens to put Computational Load Operators in a 
+compliance trap where they will be issued Operating Instructions with which they have no ability 
+ 
+93 Petition, Ex. D2 (Technical Rationale for CLO-002-1, Rationale for Requirement R8) at 4. 
+94 N. Am. Elec. Reliability Corp., Docket No. RR27-1-000, Petition of the North American Electric Reliability 
+Corporation for Approval of Revisions to the NERC Rules of Procedure Regarding Computational Load and Request 
+for Expedited Action, Attach. 2-A, Appendix 2 Clean, Definitions Used in the Rules of Procedure (filed Oct. 21, 
+2026). 
+95 See Petition, Ex. D2 (Technical Rationale for CLO-002-1, Rationale for Requirement R8).
+--- PAGE 32 ---
+32 
+to comply.  Even where a Computational Load Operator has the technical ability to disrupt service 
+to its tenants, it may be unable to do so without violating the terms of its agreements with its tenants 
+and subjecting itself to both legal and financial liability.  
+The limitations on the obligation to comply with an Operating Instruction in Requirement 
+R8 do not mitigate these concerns.  Requirement R8 states that a Computational Load Operator 
+shall comply with each Operating Instruction “unless such action cannot be physically 
+implemented or it would violate safety, equipment, regulatory, or statutory requirements.”96  But 
+a Computational Load Operator that cannot compel a tenant to reduce load, or that is bound by a 
+pre-existing contract, does not face a “safety, equipment, regulatory, or statutory requirement” that 
+it could produce as evidence.  Yet Measure M8 requires a Computational Load Operator that does 
+not comply with an Operating Instruction to “have and provide copies of the safety, equipment, 
+regulatory, or statutory requirements as evidence for not complying.”97  Nor is it clear that the 
+“cannot be physically implemented” exception reaches a site where the load could be reduced as 
+a physical matter, but only by a tenant whose action the operator cannot compel or where doing so 
+would constitute a breach of a contractual obligation.   
+DCC respectfully requests that the Commission direct NERC to modify Requirement R8 
+to clarify that a Computational Load Operator is not in violation of the standard if it is unable to 
+comply with an Operating Instruction because the entity lacks the contractual or operational 
+authority or ability to implement the directive under an agreement executed before the effective 
+date of CLO-002-1 or because compliance with the instruction would exceed the capabilities of 
+the equipment at the Computational Load Site.  This modification would preserve the operator’s 
+ 
+96 Petition, Ex. A2 (CLO-002-1, Requirement R8). 
+97 Petition, Ex. A2 (CLO-002-1, Measure M8).
+--- PAGE 33 ---
+33 
+obligation to take actions within its authority and capability while accounting for the constraints 
+that these entities face.    
+Granting the requested relief would be consistent with Commission precedent recognizing 
+that standards should account for the physical and contractual limits that may exist on the ability 
+of registered entities to comply with applicable standards.  For example, in Order No. 901, the 
+Commission directed NERC to require transmission owners and distribution providers to provide 
+the data they could obtain about unregistered inverter-based resources connected to their systems, 
+with an explanation of the limitations and of the method used to develop any estimate, rather than 
+holding them to an obligation they could not meet.98  Additionally, the Commission previously has 
+recognized that entities should not be penalized for violations outside of their control.99 
+C. 
+CLO-003-1 Assigns Monitoring And Coordination Obligations Without 
+Adequate Justification 
+1. 
+Requirement R1 Should Be Limited To The Circuit Breakers That 
+Enable Connection Of The Site 
+Requirement R1 of CLO-003-1 is drawn from Requirement R1 of PRC-028-1, the 
+disturbance monitoring standard for inverter-based resources that the Commission approved in 
+2025.100  The comparison is instructive because NERC chose PRC-028-1 as the model for CLO-
+003-1’s monitoring requirements, explaining that, like inverter-based resources, Computational 
+Load Sites interact rapidly with the Bulk-Power System through computer-driven controls.101  
+PRC-028-1 requires each Generator Owner of an inverter-based resource to have SER data for a 
+ 
+98 Order No. 901, 185 FERC ¶ 61,042, at PP 103-105; February 2026 Modeling Order, 194 FERC ¶ 61,125, 
+at P 9. 
+99 Order No. 672, 114 FERC ¶ 61,104, at P 636; Order No. 672-A, 114 FERC ¶ 61,328, at PP 53, 57. 
+100 See Petition at 47-48 & n.102; N. Am. Elec. Reliability Corp., 190 FERC ¶ 61,098, at PP 4-5. 
+101 Petition at 47-48 n.102; Petition, Ex. D3 (Technical Rationale for CLO-003-1, Rationale for Applicability 
+Section - Functional Entities).
+--- PAGE 34 ---
+34 
+defined list of Elements that it owns: circuit breakers “associated with the main power 
+transformer(s), collector bus(es), shunt static and dynamic reactive device(s), and AC-DC and DC-
+AC converters.”102  The requirement is bounded by an enumerated list of equipment at the plant’s 
+interface with the transmission system.   
+CLO-003-1, in contrast, is not so bounded.  CLO-003-1 instead requires SER data for 
+circuit breakers “associated with equipment it owns including bus(es), and, as applicable, the main 
+power transformer(s), on-site generation, shunt static and dynamic reactive device(s).”103  By its 
+terms, the word “including” makes the list illustrative, and the requirement could be read to reach 
+circuit breakers associated with any equipment the Computational Load Owner owns—from the 
+high-voltage substation through the medium- and low-voltage distribution within the site, down to 
+the breakers in individual equipment racks.   
+NERC states that Requirement R1 focuses “principally on circuit breakers associated with 
+the Computational Load Site buses that the Computational Load Owner owns that enable 
+connection of the Computational Load Site to the Bulk Power System,” and that “[t]here is no 
+expectation that all downstream circuit breakers within the Computational Load Site require 
+sequence event recording data.”104  DCC agrees with that intent.  But the limitation appears in the 
+Petition and the Technical Rationale, not in the requirement, and it is the requirement that 
+registered entities must comply with and that auditors will enforce.  NERC’s response to 
+comments—that Part 1.1 “bounds the circuit breakers in scope to those associated with equipment 
+the Computational Load Owner owns, rather than an open-ended voltage sweep”—does not 
+ 
+102 Reliability Standard PRC-028-1, Requirement R1, Part 1.1. 
+103 Petition, Ex. A3 (CLO-003-1, Requirement R1, Part 1.1) (emphasis added). 
+104 Petition at 48.
+--- PAGE 35 ---
+35 
+resolve the problem, because ownership is precisely what makes the obligation open-ended at a 
+site where the Computational Load Owner owns the internal electrical infrastructure.105 
+DCC respectfully requests that the Commission direct NERC to modify Requirement R1, 
+Part 1.1 to make clear, consistent with NERC’s stated intent, that the requirement is limited to 
+circuit breakers that enable the connection of the Computational Load Site to the Bulk-Power 
+System—for example, by applying it to circuit breakers associated “only with the” bus(es), main 
+power transformer(s), on-site generation, and shunt static and dynamic reactive device(s) “that it 
+owns, as applicable,” that connect the site to the Bulk-Power System. 
+2. 
+The Standard Leaves Coordination Gaps Where Ownership Is Split 
+Requirement R9 of CLO-003-1 is based on the protection coordination process in PRC-
+027-1.106  PRC-027-1 establishes a reciprocal process among Transmission Owners, Generator 
+Owners, and Distribution Providers: under Requirement R1, Part 1.3.1 of PRC-027-1, each entity 
+must provide its proposed Protection System settings to the owners of electrically joined Facilities, 
+and Parts 1.3.2 through 1.3.4 then require those owners to respond, resolve coordination issues, 
+and communicate revised settings.107   
+CLO-003-1 Requirement R9 is similar to PRC-027-1 in the sense that it imposes an 
+obligation on each Computational Load Owner to establish a process for responding to any entity 
+(e.g., a Transmission Owner, Generator Owner, or Distribution Provider) that owns equipment that 
+“electrically join[s]” the Computational Load Site and that has provided “its proposed Protection 
+System settings by identifying any coordination issue(s) or affirming that no coordination issue(s) 
+ 
+105 CLO-003-1 Consideration of Comments at 136. 
+106 Petition, Ex. D3 (Technical Rationale for CLO-003-1, Rationale for Requirement R9). 
+107 Reliability Standard PRC-027-1, Requirement R1, Parts 1.3.1-1.3.4; see also CLO-003-1 Consideration 
+of Comments at 146-47 (comments of ACES).
+--- PAGE 36 ---
+36 
+were identified.”108  What CLO-003-1 Requirement R9 is missing, however, is any corresponding 
+obligation requiring owners of electrically joined equipment to provide their proposed settings to 
+the Computational Load Owner.  The coordination process in Requirement R9 therefore depends 
+on an action that no entity is clearly required to take.   
+Commenters raised precisely this question and asked whether a conforming revision to 
+PRC-027-1 is needed.109  NERC’s response was that the Requirement R9 process “was 
+intentionally structured differently from PRC-027-1 based on extensive industry feedback.”110  
+That response does not explain how the process is supposed to work when the Transmission 
+Owner, Generator Owner, or Distribution Provider does not share its settings. 
+DCC respectfully requests that the Commission direct NERC to establish a reciprocal 
+obligation requiring Transmission Owners, Generator Owners, and Distribution Providers that 
+own electrically joined equipment to provide their proposed Protection System settings to the 
+affected Computational Load Owner, consistent with the coordination framework established in 
+PRC-027-1, Requirement R1, Part 1.3.1. 
+3. 
+Computational Load Owners Should Be Permitted to Satisfy the 
+Monitoring Requirements Through Coordination Rather Than 
+Installation Of Duplicative Equipment 
+CLO-003-1 also risks requiring Computational Load Owners to install duplicative 
+monitoring equipment.  Requirements R2 and R4 assign the FR and DDR obligations to whichever 
+entity owns the main power transformer, and NERC’s Technical Rationale recognizes that the 
+most appropriate location for this data to be measured may be the common point of connection, 
+ 
+108 Petition, Ex. A3 (CLO-003-1, Requirement R9, Part 9.1.1). 
+109 CLO-003-1 Consideration of Comments at 147 (comments of ACES); id. at 126-27 (comments of 
+Eversource). 
+110 CLO-003-1 Consideration of Comments at 149.
+--- PAGE 37 ---
+37 
+which may be owned by a different entity.111  At many Computational Load Sites, the 
+interconnecting Transmission Owner or another registered entity already operates disturbance 
+monitoring equipment at or near that location, including equipment installed to comply with PRC-
+002.  NERC’s position is that existing PRC-002 equipment may be used if it meets the applicable 
+requirements.112  But that guidance appears in the development record rather than in the 
+requirements, and it does not address the common situation in which the existing equipment 
+belongs to another entity.  Absent an express provision, a Computational Load Owner that is the 
+responsible entity may conclude that it must install its own equipment to obtain data that another 
+entity is already recording at the same location to an equivalent specification. 
+DCC respectfully requests that the Commission direct NERC to modify Requirements R2 
+and R4 to provide that a Computational Load Owner may satisfy its FR and DDR obligations by 
+obtaining, through agreement with another entity, data from existing disturbance monitoring 
+equipment at the main power transformer or common point of connection that meets the applicable 
+requirements, rather than by installing its own equipment.  Granting this clarification would be 
+consistent with the flexibility that NERC afforded to entities under legacy standard PRC-002-2, 
+which provided registered entities the flexibility to meet their disturbance monitoring and reporting 
+obligations by “either install[ing] devices on their systems or, to reduce their financial burden, 
+ 
+111 See Petition, Ex. D3 (Technical Rationale for CLO-003-1, Figure 1, Example C, and Figure 3, Example 
+B); CLO-003-1 Consideration of Comments at 395-96 (comments of STACK Infrastructure). 
+112 CLO-003-1 Consideration of Comments at 246; see also Petition, Ex. D3 (Technical Rationale for CLO-
+003-1, Rationale for Applicability Section - Functional Entities) (“nothing precludes functional entities from 
+establishing other arrangements for who installs, owns, and maintains the FR and DDR equipment”).
+--- PAGE 38 ---
+38 
+obtain[ing] the necessary data through other means (e.g., by working with their interconnected 
+neighbors).”113   
+D. 
+The Standards Do Not Clearly Define The Entities And Actions Subject To 
+Compliance Obligations 
+1. 
+Data And Performance Obligations Should Be Limited To Information 
+And Equipment Within The Registered Entity’s Possession Or Control 
+As discussed above, at many multi-tenant and colocation facilities, the registered 
+Computational Load Owner or Operator controls the site’s electrical infrastructure, while 
+independent tenants control the computing equipment, its operating characteristics, and much of 
+the associated data.  Other sites are leased to a single tenant that operates the information 
+technology load, or are owned by one entity and maintained by another.  Yet none of the three 
+standards clearly or consistently limits the obligations of the Computational Load Owner or 
+Operator to information and equipment within its possession or control.   
+Commenters ranging from data center owners to Regional Entities and ERCOT asked 
+NERC to explain how the Computational Load Owner and Operator roles apply where ownership 
+and operation are split.114  NERC’s primary response was to state that “nothing precludes a 
+centralized or shared operating function from serving as the single accountable Computational 
+Load Operator for a multi-tenant site,” and that how responsibility is divided “is dependent on 
+entities that are registered and the determination of operational responsibilities at the 
+Computational Load Site.”115  In other words, the allocation of compliance responsibility at multi-
+ 
+113 Disturbance Monitoring & Reporting Requirements Reliability Standard, Order No. 814, 152 FERC ¶ 
+61,198, at P 34 (2015); see also id. at P 31 (describing NERC’s explanation that transmission owners need not install 
+devices if they can obtain the required data from other sources). 
+114 See, e.g., CLO-002-1 Consideration of Comments at 13-16 (comments of Western Power Pool, Manitoba 
+Hydro, and Idaho Power); CLO-001-1 Consideration of Comments at 33-35 (comments of STACK Infrastructure), 
+50 (comments of Prologis). 
+115 CLO-002-1 Consideration of Comments at 214; see also id. at 14.
+--- PAGE 39 ---
+39 
+tenant sites will be worked out later, through registration and enforcement, rather than stated in 
+the standards. 
+That approach is inconsistent with Order No. 672, which requires that users, owners, and 
+operators “know what they are required to do to maintain reliability.”116  It also risks imposing 
+obligations on a registered entity that depend on the conduct of unregistered tenants, contrary to 
+the principle that a Reliability Standard may impose requirements on users, owners, and operators 
+of the Bulk-Power System, “but not on others.”117 
+Order No. 901 addressed a comparable concern.  In that case, transmission owners and 
+distribution providers explained that they could not provide data about unregistered inverter-based 
+resources that they did not have and had no ability to collect.118  Rather than requiring registered 
+entities to provide information they could not obtain, the Commission directed NERC to require 
+them to provide the data they could obtain, an estimate where they could not, and an explanation 
+of the limitations.119  Although that directive concerned data collection rather than real-time 
+operating obligations, it illustrates the importance of defining a registered entity’s obligations by 
+reference to actions and information within its control. 
+DCC therefore respectfully requests that the Commission direct NERC to modify each 
+standard to include language recognizing that a Computational Load Owner’s and Computational 
+Load Operator’s data and performance obligations extend only to information and equipment 
+within its possession or control.   
+ 
+116 Order No. 672, 114 FERC ¶ 61,104, at P 325. 
+117 Id. at P 322. 
+118 Order No. 901, 185 FERC ¶ 61,042, at P 99. 
+119 Id. at PP 103-105.
+--- PAGE 40 ---
+40 
+2. 
+The Modified Definition Of Operating Instruction Has No Limiting 
+Principle When Applied To A Computational Load Site 
+NERC proposes to amend the Glossary definition of Operating Instruction.120  Under the 
+currently effective definition, an Operating Instruction is a command “to change or preserve the 
+state, status, output, or input of an Element of the Bulk Electric System or Facility of the Bulk 
+Electric System.”121  The existing definition is bounded by its reference to Elements and Facilities 
+of the Bulk Electric System, whereas NERC’s proposed revision would extend the definition to 
+Computational Load Sites, a separately defined category.122  “Computational Load Site” is defined 
+as “[o]ne or more buildings, structures, or installations at a single location”; NERC confirms that 
+the term is intentionally distinct from the Bulk Electric System and Facility definitions.123 
+The revision does not include any limitation on the permissible scope of an Operating 
+Instruction directed to a Computational Load Site.  As written, the definition could be read to reach 
+commands directed at a building, a structure, or an installation as a whole—including decisions 
+about cooling, backup generation, and even the computing activity at the site—matters well 
+beyond the electrical interface between the site and the grid and beyond the reliable operation of 
+the Bulk-Power System to which NERC’s authority extends. 
+NERC’s position is that the scope of Operating Instructions is “already established by IRO-
+001-4 and TOP-001-6” and that Requirements R8 and R9 “already state the operative limits.”124  
+ 
+120 Petition at 26; Petition, Ex. A2 (CLO-002-1, New or Modified Term(s)). 
+121 NERC, Glossary of Terms Used in NERC Reliability Standards (updated Feb. 27, 2026) (definition of 
+“Operating Instruction”); see also Commc’ns Reliability Standards, Order No. 808, 151 FERC ¶ 61,039, at P 2 n.2 
+(2015). 
+122 NERC, Glossary of Terms Used in NERC Reliability Standards (updated Feb. 27, 2026) (definitions of 
+“Operating Instruction,” “Element,” and “Facility”); Petition, Ex. A2 (CLO-002-1, New or Modified Term(s)) 
+(proposed modified definition of “Operating Instruction”); Petition, Ex. B2 (CLO-002-1 Implementation Plan, 
+Proposed Modified Definition(s)). 
+123 Petition at 25-26; CLO-001-1 Consideration of Comments at 19. 
+124 CLO-002-1 Consideration of Comments at 143-44.
+--- PAGE 41 ---
+41 
+But those standards were written for the operators of Bulk Electric System Elements and Facilities, 
+and the exceptions in Requirement R8 address physical, safety, equipment, regulatory, and 
+statutory limits on compliance. They do not address the scope of what a command to a building 
+may direct. 
+The definition should be revised so that it is consistent with the scope of NERC’s authority 
+by focusing on the electrical demand withdrawn at the site’s points of connection.  DCC therefore 
+respectfully requests that the Commission direct NERC to bound the definition by providing that 
+a command issued to a Computational Load Site establishes the electrical demand required at its 
+points of connection and does not direct the computing activity of any party other than the 
+Computational Load Operator.  If the Commission concludes that a bounded definition cannot be 
+developed through a targeted modification, it should remand the modified definition to NERC with 
+guidance. 
+3. 
+CLO-002-1 Requirements R1 Through R6 Do Not Sufficiently Define 
+the Scope of Required Data 
+CLO-002-1 adopts the data-specification framework established in TOP-003 and IRO-010, 
+under which Transmission Operators, Balancing Authorities, and Reliability Coordinators identify 
+the data necessary to perform their reliability functions and distribute specifications to entities 
+responsible for providing that information.125  CLO-002-1 extends a comparable framework to 
+Computational Load Owners and Computational Load Operators, which may not have established 
+processes for obtaining and transmitting the requested information.  This distinction is particularly 
+significant where relevant information is held by independent tenants or other third parties. 
+ 
+125 Reliability Standards TOP-003-8 and IRO-010-6; February 2026 Modeling Order, 194 FERC ¶ 61,125, 
+at PP 32-33 (approving TOP-003-8 and IRO-010-6); Petition, Ex. A2 (CLO-002-1, Requirements R1-R7).
+--- PAGE 42 ---
+42 
+Although the requirements of CLO-002-1 identify the reliability functions for which data 
+may be requested, they do not establish sufficiently objective criteria for determining what 
+information is necessary to perform those functions.  This creates two problems.  First, a 
+Computational Load Owner subject to three requesting entities could receive three different 
+specifications, each binding under Requirement R7, with no objective standard against which an 
+auditor could test whether a particular request was “necessary.”  Because a single company may 
+receive differing specifications from multiple entities for functionally identical facilities in 
+different regions, the absence of objective limits also undermines the consistency that Order No. 
+672 requires.126  Second, because Requirements R4 through R6 identify recipients by reference to 
+possession of the requested information rather than by defined functional responsibilities, 
+uncertainty may arise as to which Computational Load Owners and Operators must receive and 
+respond to particular specifications. 
+NERC’s position is that each specification “is limited to the data necessary for the functions 
+named[.]”127  The requirement text does not say that; it defers to what the requesting entity deems 
+necessary.  The Commission confronted a similar problem in Order No. 901.  There, the 
+Commission explained that TOP-003 and IRO-010—the standards on which CLO-002-1 
+Requirements R1 through R7 are modeled—require each data recipient to specify a list of data to 
+be provided and obligate other registered entities to provide it, but do not ensure that planners and 
+operators receive the inverter-based resource data they need.128  The Commission responded by 
+directing NERC to determine through its standards development process “the minimum categories 
+or types of data” that must be provided, specifically “to ensure that compliance obligations are 
+ 
+126 Order No. 672, 114 FERC ¶ 61,104, at PP 327, 331. 
+127 CLO-002-1 Consideration of Comments at 213. 
+128 Order No. 901, 185 FERC ¶ 61,042, at PP 66-67.
+--- PAGE 43 ---
+43 
+clear.”129  Order No. 901 underscores the importance of defining data obligations with sufficient 
+clarity that registered entities can determine what information they must provide.   
+CLO-002-1 should likewise establish objective limits on the scope of requested 
+information and identify the entities responsible for providing it.  In particular, DCC respectfully 
+requests that the Commission direct NERC to clarify that specifications under Requirements R1 
+through R3 are limited to data necessary for the enumerated reliability functions, and to identify 
+with specificity the entities to which specifications must be distributed under Requirements R4 
+through R6. 
+E. 
+CLO-001-1 Leaves Key Planning Obligations Undefined 
+Requirement R8 requires each Planning Coordinator and its Transmission Planners to 
+develop their own modeling data requirements for Computational Load Sites.  Beyond three 
+specified categories of information—ride-through and tripping parameters, the amount of 
+information technology infrastructure, and its expected uses—the requirement does not identify 
+the data and parameters required for steady-state, dynamics, or short circuit modeling.130  By 
+contrast, MOD-032-2 includes an attachment that identifies the minimum steady-state, dynamics, 
+and short circuit data that data owners must provide.131   
+DCC respectfully requests that the Commission direct NERC to modify CLO-001-1 to 
+establish a minimum data set comparable to MOD-032 Attachment 1.  As the Commission 
+acknowledged in Order No. 901, establishing a common set of modeling data requirements helps 
+ensure that “all entities use the same set of minimum requirements.”132  Promoting standardization 
+ 
+129 Order No. 901, 185 FERC ¶ 61,042, at P 108 (citing Order No. 672, 114 FERC ¶ 61,104, at PP 322, 325). 
+130 Petition, Ex. A1 (CLO-001-1, Requirement R8, Part 8.1). 
+131 See Reliability Standard MOD-032-2, Requirement R1, Part 1.1 & Attachment 1; Petition at 37 n.86. 
+132 Order No. 901, 185 FERC ¶ 61,042, at P 143.
+--- PAGE 44 ---
+44 
+would help reduce compliance burdens by ensuring that registered entities are subject to a common 
+set of standards that provide them with clear notice of their obligations. 
+IV. 
+MOTION TO INTERVENE 
+DCC respectfully moves to intervene in this proceeding.  DCC is the membership 
+organization for the U.S. data center industry, representing leading data center owners and 
+operators that develop, operate, and maintain data center infrastructure and teams across the 
+country.  DCC members own and operate Computational Load Sites that would be subject to the 
+proposed Reliability Standards, and their affiliates would be required to register as Computational 
+Load Owners and Computational Load Operators under the registry criteria NERC has proposed 
+in Docket No. RR27-1-000. DCC participated in the development of each of the standards at issue 
+in this proceeding. 
+DCC’s member companies provide the essential digital infrastructure that underpins the 
+modern economy and supports critical public services, including cloud computing, artificial 
+intelligence, emergency response systems, and public safety operations.  DCC supports grid 
+reforms that facilitate responsible load growth and enhance the reliability of the Bulk-Power 
+System without imposing unnecessary burdens on customers or registered entities. 
+For the above reasons, DCC has a substantial interest in the outcome of this proceeding 
+that cannot be represented adequately by any other participant.  DCC’s intervention is in the public 
+interest, and its motion to intervene should be granted.
+--- PAGE 45 ---
+45 
+V. 
+CORRESPONDENCE AND COMMUNICATIONS 
+DCC requests that the following names be placed on the official service list for this 
+proceeding by the Commission and that all correspondence and communications with respect to 
+this proceeding be addressed to the following:133 
+Morgan A. Sipple 
+Director, Energy Policy – FERC and RTOs 
+DATA CENTER COALITION 
+1250 H Street, NW 
+Washington, DC  20005 
+morgan@datacentercoalition.org  
+ 
+ 
+Stephen J. Hug 
+Christopher Hargett 
+AKIN GUMP STRAUSS HAUER & FELD LLP 
+2001 K Street, N.W. 
+Washington, D.C.  20006 
+Tel: (202) 887-4000 
+shug@akingump.com  
+chargett@akingump.com  
+ 
+VI. 
+CONCLUSION 
+For the reasons set out above, DCC respectfully requests that the Commission grant DCC’s 
+motion to intervene and issue an order consistent with these comments. 
+ 
+Respectfully submitted, 
+ 
+ 
+ 
+/s/ Stephen J. Hug 
+Morgan A. Sipple 
+Director, Energy Policy – FERC and RTOs 
+DATA CENTER COALITION 
+1250 H Street, NW 
+Washington, DC  20005 
+morgan@datacentercoalition.org  
+ 
+Data Center Coalition 
+Stephen J. Hug 
+Christopher Hargett 
+AKIN GUMP STRAUSS HAUER & FELD LLP 
+2001 K Street, N.W. 
+Washington, D.C.  20006 
+Tel: (202) 887-4000 
+shug@akingump.com 
+chargett@akingump.com  
+ 
+ 
+ 
+ 
+ 
+Dated: December 17, 2026 
+ 
+ 
+Counsel for the Data Center Coalition 
+ 
+ 
+133 DCC respectfully requests waiver of Rule 203(b)(3) of the Commission’s regulations, 18 C.F.R. § 
+385.203(b)(3), to permit the designation of more than two persons for service in this proceeding.
+--- PAGE 46 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served a copy of the foregoing document on the persons 
+designated on the official service list compiled by the Secretary in this proceeding. 
+ 
+Dated at Washington, D.C., this 17th day of December 2026. 
+/s/ Stephen J. Hug 
+ 
+ 
+ 
+Stephen J. Hug
