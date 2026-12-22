@@ -25,6 +25,9 @@ from zipfile import ZipFile
 
 import fitz
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # the tests load this file with runpy
+from mask_contacts import mask_filing  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 S = ROOT / "sources"
 C = S / "comments"
@@ -115,7 +118,8 @@ def match_name(name: str) -> str:
     return normalized(stem).casefold() + p.suffix.casefold()
 
 
-def compare(path: Path, text: Path, header: bool = False) -> dict:
+def compare(path: Path, text: Path, header: bool = False, accession: str | None = None) -> dict:
+    """The committed text drops private contact details, so the original is masked the same way first."""
     result = {"file": relative(path), "text": relative(text)}
     if path.is_file():
         result["sha256"] = fingerprint(path)
@@ -127,12 +131,12 @@ def compare(path: Path, text: Path, header: bool = False) -> dict:
     ext = path.suffix.lower()
     if ext == ".pdf":
         with fitz.open(path) as doc:
-            result.update(pdf_comparison([p.get_text() for p in doc], body))
+            result.update(pdf_comparison([mask_filing(p.get_text(), accession) for p in doc], body))
     elif ext == ".docx":
         if header:
             # Two provenance lines and blank line(s) precede the extracted Word document.
             body = body.partition("\n\n")[2]
-        src = docx_words(path)
+        src = words(mask_filing(" ".join(docx_words(path)), accession))
         result.update(status="matches" if src and src == words(body) else "different", words=len(src))
     elif ext == ".html":
         payload = path.read_bytes()
@@ -234,7 +238,7 @@ def comment_archive(only: str | None = None) -> list[dict]:
                     row.update(file=relative(p), sha256=fingerprint(p), status="original-text" if p.read_text().strip() else "empty-original-text")
                 else:
                     t = p.with_suffix(".txt")
-                    row.update(compare(p, t))
+                    row.update(compare(p, t, accession=acc))
                     seen.add(t)
                     if acc in SCAN and row["status"] in {"matches","no-text-layer"}:
                         o = sidecar(acc)
@@ -319,7 +323,7 @@ def original_archive() -> dict:
         raise ValueError("No order inventory")
     result["juneOrders"] = orders
     result["postOrderFilings"] = [dict(accession=r["accession"],slug=r["slug"],
-                                      **compare(S/"originals"/r["source_file"],ROOT/r["text"],True))
+                                      **compare(S/"originals"/r["source_file"],ROOT/r["text"],True,r["accession"]))
                                   for r in read(S/"abeyance-manifest.json")["documents"]]
     manifest = read(S/"manifest.json")["sources"]
     result["archivedHTML"] = [dict(id=r["id"],**compare(S/"archived"/(Path(r["text"]).stem+".html"),ROOT/r["text"]))

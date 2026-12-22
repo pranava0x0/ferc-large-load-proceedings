@@ -43,6 +43,8 @@ cd ferc-large-load-proceedings && git sparse-checkout set sources
 
 ## Before you rely on it
 
+- Private people's emails, phone numbers and street addresses are masked in the text files, as in `[email removed]`.
+  The original PDFs are as FERC published them.
 - An **accession number** such as `20261123-5061` is eLibrary's ID for one filing, and it joins these files together.
 - eLibrary is the official record. This collection covers selected dockets up to its last refresh, and some
   filings are privileged or could not be read. [The coverage page](https://pranava0x0.github.io/ferc-large-load-proceedings/reading/coverage.html)

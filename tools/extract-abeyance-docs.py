@@ -30,6 +30,9 @@ import subprocess
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # the tests load this file with runpy
+from mask_contacts import mask_filing  # noqa: E402
+
 log = logging.getLogger("extract-abeyance-docs")
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -343,6 +346,9 @@ def build(rec: dict, src: Path) -> tuple[str, dict]:
         body = extract_docx(src)
         tool = "textutil"
     body = normalize(body)
+    masked = mask_filing(body, rec["accession"])
+    verbatim = "Verbatim" if masked == body else "Verbatim, with private contact details removed"
+    body = masked
 
     cite = f" — {rec['cite']}" if rec.get("cite") else ""
     pg = f" — {pages} pp" if pages else ""
@@ -351,7 +357,7 @@ def build(rec: dict, src: Path) -> tuple[str, dict]:
         f"{cite} — {rec['title']} — Issued {rec['issued']}{pg}\n"
         + (f"Extracted locally with {tool} from the document downloaded from {rec.get('source_url', 'its eLibrary accession')}. "
            if not tool.startswith("no local extraction") else f"Text {tool}. ")
-        + "Verbatim; source text layer preserved.\n\n\n"
+        + f"{verbatim}; source text layer preserved.\n\n\n"
     )
     meta = dict(rec, source_file=src.name, pages=pages, chars=len(body), tool=tool,
                 text=str((OUT_DIR / f"{rec['slug']}.txt").relative_to(ROOT)))
@@ -398,7 +404,7 @@ def main() -> int:
                 continue
             committed = dest.read_text(encoding="utf-8").split("\n\n\n", 1)[-1]
             compared.append(rec["accession"])
-            if words_of(committed) == docx_words(src):
+            if words_of(committed) == words_of(mask_filing(" ".join(docx_words(src)), rec["accession"])):
                 wordlevel.append(rec["accession"])
                 same.append(rec["accession"])
             else:

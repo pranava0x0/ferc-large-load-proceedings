@@ -29,6 +29,9 @@ from pathlib import Path
 
 import fitz
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # the tests load this file with runpy
+from mask_contacts import FILED_BY_ORGANIZATIONS, UNAFFILIATED, mask  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "sources/filings"
 PIPE = ROOT / "pipeline/filings"
@@ -210,6 +213,7 @@ def main() -> int:
                 name = f"{acc}_{f['file'][:3]}.txt"
                 pdf = f["file"].lower().endswith(".pdf")
                 body = "".join(f"--- PAGE {i} ---\n{t}\n" for i, t in enumerate(texts[f["file"]], 1)) if pdf else texts[f["file"]][0] + "\n"
+                body = mask(body, individual=bool(UNAFFILIATED.search(row["org"])) and acc not in FILED_BY_ORGANIZATIONS)
                 entry.update(text=f"sources/filings/text/{name}", pages=len(texts[f["file"]]) if pdf else None)
                 if cut and total > cut and f is main_files[0]:
                     entry["partial"] = f"Pages 1 to {cut} of {total:,}, the petition itself. The exhibits are in the eLibrary original."
