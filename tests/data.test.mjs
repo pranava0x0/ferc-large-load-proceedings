@@ -718,7 +718,7 @@ test("abeyance step scopes to all six orders (issues.md 2026-07-28 regression)",
   }
 });
 
-/* ---- The tracks layer (news-tracks-plan.md Part 5 #1, #4) ------------------------------------- */
+/* ---- The tracks layer (notes/news-tracks-plan.md Part 5 #1, #4) ------------------------------------- */
 
 test("every timeline event declares a track that resolves in the registry", () => {
   const ids = Object.keys(D.tracks || {});
@@ -765,7 +765,7 @@ test("the context track stays free of docket framing", () => {
 });
 
 test("sources cited from a track surface carry a publication date", () => {
-  // news-tracks-plan.md 2.3. On a track card "when was this said" is load-bearing: a June status line
+  // notes/news-tracks-plan.md 2.3. On a track card "when was this said" is load-bearing: a June status line
   // sourced to a May article is a different claim than one sourced the same week.
   const cited = new Set();
   for (const t of Object.values(D.tracks)) for (const s of t.src || []) cited.add(s);
@@ -806,7 +806,7 @@ test("the AD26-7 governance track is sourced to the Federal Register, not to tra
   assert.ok((conf.src || []).includes("frAD267"), "the notice event cites the FR notice");
 });
 
-/* ---- The filing matrix (news-tracks-plan.md Part 5 #2) ---------------------------------------- */
+/* ---- The filing matrix (notes/news-tracks-plan.md Part 5 #2) ---------------------------------------- */
 
 const FILING_VOCAB = ["filed-verified", "filed-reported", "signaled", "none-observed", "upcoming", "na"];
 
@@ -877,7 +877,7 @@ test("no filing claims eLibrary verification while eLibrary is unchecked", () =>
   }
 });
 
-/* ---- Discourse waves (news-tracks-plan.md Part 5 #4, #6) -------------------------------------- */
+/* ---- Discourse waves (notes/news-tracks-plan.md Part 5 #4, #6) -------------------------------------- */
 
 test("every Discourse theme declares a wave, and wave 1 never shrinks", () => {
   const themes = D.voiceThemes || [];

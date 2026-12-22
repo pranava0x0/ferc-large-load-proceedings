@@ -2,7 +2,7 @@
 
 Durable, reusable lessons from building this microsite. Scoped to things that cost real time or
 tokens here and will recur. Project-specific retrieval notes also live in the session memory; the
-run-by-run numbers are in [`agent-runs.md`](agent-runs.md); per-bug detail is in [`issues.md`](issues.md).
+run-by-run numbers are in [`agent-runs.md`](notes/agent-runs.md); per-bug detail is in [`issues.md`](issues.md).
 
 ## Retrieval — Cloudflare-gated government documents
 

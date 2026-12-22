@@ -10,22 +10,22 @@ import {loadData} from './build-seo.mjs';
 // FERC's own notices and requests for more time are procedure, not positions, whatever eLibrary's type says.
 import {proceduralFiling} from './curation-queue.mjs';
 const root=join(dirname(fileURLToPath(import.meta.url)),'..'), out=join(root,'docs/reading');
-const read=p=>JSON.parse(readFileSync(p,'utf8')), seed=f=>read(join(root,'sources/filings',f));
+const read=p=>JSON.parse(readFileSync(p,'utf8')), seed=f=>read(join(root,'sources/filings',f)), pipe=f=>read(join(root,'pipeline/filings',f));
 const catalog=read(join(out,'catalog.json')), groups=seed('tenets.json').groups;
 // Base dockets this site sweeps, and each record-tier filing's sheet dockets, for the "Also captioned in" line.
-const TRACKED=new Set(Object.keys(seed('sheet-baseline.json')).map(d=>d.replace(/-\d{3}$/,''))), recDockets=new Map(seed('record-tier.json').map(e=>[e.accession,e.dockets.map(d=>d.replace(/-\d{3}$/,''))]));
+const TRACKED=new Set(Object.keys(pipe('sheet-baseline.json')).map(d=>d.replace(/-\d{3}$/,''))), recDockets=new Map(seed('record-tier.json').map(e=>[e.accession,e.dockets.map(d=>d.replace(/-\d{3}$/,''))]));
 const SITE='https://pranava0x0.github.io/ferc-large-load-proceedings/reading/';
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 const slug=s=>s.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const pin=s=>'read-'+slug(s);
-const all=Object.assign({},...['pjm-sections.json','new-sections.json','regional-sections.json'].filter(f=>existsSync(join(root,'sources/filings',f))).map(seed));
-const voices=seed('perspectives.json'),coverage=seed('refresh-coverage.json');
+const all=Object.assign({},...['pjm-sections.json','new-sections.json','regional-sections.json'].filter(f=>existsSync(join(root,'pipeline/filings',f))).map(pipe));
+const voices=seed('perspectives.json'),coverage=pipe('refresh-coverage.json');
 const bySlug=new Map(catalog.map(r=>[r.slug,r]));
 const check=process.argv.includes('--check'), writes=[];
 function emit(name,data){const p=join(out,name);if(existsSync(p)&&readFileSync(p,'utf8')===data)return;if(check)throw Error('stale '+name);writeFileSync(p,data);writes.push(name);}
 if(!all['compliance-er26-3515-pjm']?.length||!all['refiling-er27-454-pjm-backstop']?.length||!voices.length)throw Error('Missing PJM readings or public perspectives');
-for(const k of ['pjm-sections.json','new-sections.json'])if(!Object.keys(seed(k)).length)throw Error('Empty section file '+k);
+for(const k of ['pjm-sections.json','new-sections.json'])if(!Object.keys(pipe(k)).length)throw Error('Empty section file '+k);
 for(const s of Object.keys(all))if(!bySlug.has(s))throw Error('No original for readings: '+s);
 // Name the publisher a source link actually goes to: eLibrary for FERC filings, the host otherwise.
 const sourceHost=u=>{const h=new URL(u).hostname.replace(/^www\./,'');return h==='elibrary.ferc.gov'?'FERC eLibrary':h;};

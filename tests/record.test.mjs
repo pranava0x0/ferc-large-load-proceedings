@@ -62,7 +62,7 @@ test("tenet copy carries no em dashes and no AI-register words", () => {
 });
 
 test("data.js prose carries no em dashes outside verbatim quotes and source titles", () => {
-  // design-notes.md Voice rule. A quote (q, t) or a source's own title (label) is copied as written.
+  // notes/design-notes.md Voice rule. A quote (q, t) or a source's own title (label) is copied as written.
   const lines = read("docs", "js", "data.js").split("\n");
   const code = lines.map((l, i) => [i + 1, l.replace(/^\s*(?:\/\/|\/?\*).*$/, "").replace(/\s\/\/ .*$/, "")]).filter(([, l]) => l.includes("—"));
   for (const [n, l] of code) assert.match(l, /\b(?:q|t|label): "[^"]*—/, `data.js:${n} em dash in site prose: ${l.trim().slice(0, 120)}`);
@@ -171,7 +171,7 @@ test("docketKey drops only a sub-docket suffix", () => {
 });
 
 test("a letter in the stakeholder record is attributed to whoever wrote it", () => {
-  const cat = JSON.parse(read("sources", "filings", "other-originals.json"));
+  const cat = JSON.parse(read("pipeline", "filings", "other-originals.json"));
   const REC = loadWindow("record-data.js").FERC_RECORD;
   assert.ok(cat.length >= 8, "the catalog is not empty");
   cat.forEach((c) => assert.ok(c.filer, c.slug + " names its author; the builder's fallback would call it PJM"));

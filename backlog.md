@@ -43,11 +43,13 @@
   SEIA in every California owner docket. The doc-less intervention rows are already in `sheet-baseline.json`.
 - **Read SPP's EL26-68 response when it posts,** and run the SPP applicant search skipped on Nov 28.
 
+- **Theme chips on market pages (2026-12-14, low; carried from the redesign plan).** They are hidden there because they
+  filter every market at once, and still show at `#record/other`. Decide whether they belong on a cross-market search page.
 - **idea (2026-07-14, LOW) — let the "from record to rule" strip collapse.** UAT: the strip is always
   expanded (~260px, ~0.3 viewport) above the stance groups, so a reader who just wants the letters scrolls
   past it every time. It is intentionally the expert's first read, but a remembered collapse toggle (or
   auto-collapse on repeat visits within a session) would cut scroll for browse-heavy use. Low priority.
-- **planned 2026-07-14 (medium; was HIGH, partly built) — policy-options layer + record-to-rule crosswalk: see [policy-analysis-spec.md](policy-analysis-spec.md).**
+- **planned 2026-07-14 (medium; was HIGH, partly built) — policy-options layer + record-to-rule crosswalk: see [policy-analysis-spec.md](notes/policy-analysis-spec.md).**
   Status 2026-12-19: phase C shipped (`policyMap` in `data.js`, the "from record to rule" strip in `app.js`), and
   the camp heatmap covers part of H. Phase B (option cards from the clustered quotes) and the camp profiles are
   not built. Demoted because the site's center moved to the November filings; RM26-4 is now one track of several.
@@ -69,7 +71,7 @@
   #10a, replaces P2 #11, extends P1 #6; P1 #10 (OCR + Haiku re-author) becomes its gating phase A.
   Sequences and supersedes several open items below (issue-outline navigation, multi-select token filter,
   procedural status board, Discourse freshness filter, comments-tool benchmark ideas) into one prioritized
-  P0/P1/P2 roadmap with specs. Work those items from the plan, not from their older entries here.
+  P0/P1/P2 roadmap with specs. (That July 2026 roadmap, `ux-improvement-plan.md`, was deleted 2026-12-22 after the December redesign; it is in git history.)
 - **low — re-fetch the ETI holdout** (`20251121-5225`, Energy Trading Institute): renders + clicks but won't download
   (served inline). Inventoried + re-downloadable; the corpus reads 272/273. See `issues.md`.
 - **requested 2026-06-26 / medium — explore a multi-select / token search on the All-comments filter.** Today

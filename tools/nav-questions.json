@@ -1,5 +1,5 @@
 {
- "note": "The questions this site exists to answer, and the shortest current route from the home page to each answer. tools/nav-budget.mjs walks every route at phone, tablet and desktop size and counts taps, typed entries and screens scrolled. navigation.md explains the hierarchy; questions the site cannot answer yet are listed there as gaps. Each step is [label, selector] or [label, selector, text to type]. The leaf is [selector, pattern its text must match].",
+ "note": "The questions this site exists to answer, and the shortest current route from the home page to each answer. tools/nav-budget.mjs walks every route at phone, tablet and desktop size and counts taps, typed entries and screens scrolled. notes/navigation.md explains the hierarchy; questions the site cannot answer yet are listed there as gaps. Each step is [label, selector] or [label, selector, text to type]. The leaf is [selector, pattern its text must match].",
  "questions": [
   {
    "id": "next-deadline",

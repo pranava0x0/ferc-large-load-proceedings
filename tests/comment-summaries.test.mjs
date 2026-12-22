@@ -29,7 +29,7 @@ test("a bin name has one spelling across the corpus (casing drift splits one pos
   assert.deepEqual(binCaseCollisions(), []);
 });
 
-test("merged topic keys stay merged (sources/comments/topic-merges.json)", () => {
+test("merged topic keys stay merged (pipeline/comments/topic-merges.json)", () => {
   assert.ok(Object.keys(MERGES).length >= 20);
   for (const [from, to] of Object.entries(MERGES)) assert.ok(!MERGES[to], `${from} -> ${to} chains into another merge`);
   const files = readdirSync(DIR).filter((f) => f.endsWith(".json"));

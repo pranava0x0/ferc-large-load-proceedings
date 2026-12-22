@@ -13,7 +13,7 @@ This skill is a **chunk loop**: it processes a budget-sized batch, validates, lo
 
 | Tool | Job |
 |------|-----|
-| `build-comment-worklist.mjs` | Builds `sources/comments/.worklist.json` (gitignored scratch) of comments still needing a **valid** v2 summary. `--next N` prints the next N accessions (smallest body first). "Done" = passes the full validator, so a corrupt/partial file re-queues (self-heals). |
+| `build-comment-worklist.mjs` | Builds `pipeline/comments/.worklist.json` (gitignored scratch) of comments still needing a **valid** v2 summary. `--next N` prints the next N accessions (smallest body first). "Done" = passes the full validator, so a corrupt/partial file re-queues (self-heals). |
 | `summarize-comments.workflow.mjs` | The Workflow: per comment, extract verbatim quotes → bins → self-critique → write → `fix-lenses` → validate → flag. Independent **audit only on flagged** comments. `args`: `{accs:[...], date:"YYYY-MM-DD", extractModel, auditModel}`. |
 | `validate-summaries.mjs` | Deterministic checks: verbatim-quote coverage (≥92%, tolerates footnote/`--- PAGE N ---` splices), controlled vocab, `lenses = union(bins)`, AI-register/em-dash/boilerplate lint. `node tools/validate-summaries.mjs [<acc>]`. Exit 1 on hard errors; low-coverage is a non-blocking WARN. |
 | `fix-lenses.mjs` | Recomputes `lenses` from `bins` deterministically (agents never hand-author it). |
@@ -40,7 +40,7 @@ node tools/validate-summaries.mjs > /tmp/v.txt 2>&1; VEXIT=$?; tail -1 /tmp/v.tx
 COUNT=$(grep -oE '^[0-9]+ summaries checked' /tmp/v.txt | grep -oE '^[0-9]+')
 if [ "$VEXIT" -eq 0 ]; then
   # append the run's usage (from the completion notification's `usage` block) for later analysis:
-  node -e 'require("fs").appendFileSync("sources/comments/workflow-runs.jsonl", JSON.stringify({
+  node -e 'require("fs").appendFileSync("pipeline/comments/workflow-runs.jsonl", JSON.stringify({
     run_id:"<wf_id>", label:"chunk", date:"<today>", extract_model:"sonnet", audit_model:"sonnet",
     comments_in:5, written:<n>, flagged:<n>, audited:<n>, agents:<n>, tool_uses:<n>,
     subagent_tokens:<n>, duration_s:<n>, note:"" })+"\n")'
@@ -64,7 +64,7 @@ The user watches their **5-hour session budget** (see memory `respect-session-bu
 
 ## Model choice (measured)
 
-- **Use `extractModel: "sonnet"`.** Haiku is cheaper per token but **over-reports writes on larger filings** (claims "written" with no file on disk), causing ~10–40% re-runs that erase the savings; it also loops more on the validate→fix cycle. Sonnet: ~9 tool calls/agent, ~45–55K tokens/comment, reliable writes. Net cheaper once re-runs are counted. See `agent-runs.md` Runs 8–9 and the `workflow-runs.jsonl` `extract_model` column.
+- **Use `extractModel: "sonnet"`.** Haiku is cheaper per token but **over-reports writes on larger filings** (claims "written" with no file on disk), causing ~10–40% re-runs that erase the savings; it also loops more on the validate→fix cycle. Sonnet: ~9 tool calls/agent, ~45–55K tokens/comment, reliable writes. Net cheaper once re-runs are counted. See `notes/agent-runs.md` Runs 8–9 and the `workflow-runs.jsonl` `extract_model` column.
 - Audit always runs on Sonnet (`auditModel` default), but only on the ~5–10% flagged comments.
 
 ## Resume after any interruption
