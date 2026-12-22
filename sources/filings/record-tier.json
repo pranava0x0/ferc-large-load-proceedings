@@ -19939,7 +19939,10 @@
  {
   "accession": "20261221-5203",
   "dockets": [
-   "EL26-68-000"
+   "EL26-68-000",
+   "ER27-559-000",
+   "ER27-577-000",
+   "ER27-578-000"
   ],
   "filed": "2026-12-21",
   "filer": "Information Technology Industry Council",
@@ -20211,6 +20214,33 @@
   }
  },
  {
+  "accession": "20261221-5352",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Southern Maryland Electric Cooperative, Inc.",
+  "description": "Comments of Southern Maryland Electric Cooperative, Inc. on the 11/03/2026 Complaint of Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Comments of Southern Maryland Electric Cooperative, Inc. on the 11/03/2026 Complaint of Exelon Corporation against PJM Interconnection, L.L.C",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5352",
+  "files": [
+   {
+    "label": "SMECO EL27-11 Exelon 206 Comments-Final.pdf",
+    "bytes": 204374,
+    "sha256": "b8be4000aa565c68001666e2b247e10f576274412c51e483df10a67af0504fce",
+    "text": "sources/filings/text/20261221-5352_001.txt",
+    "pages": 16
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Southern Maryland Electric Cooperative, Inc."
+   ]
+  }
+ },
+ {
   "accession": "20261221-5353",
   "dockets": [
    "EL27-11-000"
@@ -20296,6 +20326,33 @@
    "category": "Submittal",
    "filers": [
     "Crusoe Technologies LLC"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5371",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "New Jersey Board of Public Utilities",
+  "description": "Comments of New Jersey Board of Public Utilities in support of the Complaint filed by Exelon Corporation under EL27-11.",
+  "title": "Comments of New Jersey Board of Public Utilities in support of the Complaint filed by Exelon Corporation",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5371",
+  "files": [
+   {
+    "label": "EL27-11 NJBPU Comments to Exelon Complaint.pdf",
+    "bytes": 255409,
+    "sha256": "d32b489dc92b63748548f0f060c0e6c32d9a9dd52e3690c8b6785fb1941bd6a0",
+    "text": "sources/filings/text/20261221-5371_001.txt",
+    "pages": 14
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "New Jersey Board of Public Utilities"
    ]
   }
  },
@@ -20408,6 +20465,49 @@
   }
  },
  {
+  "accession": "20261221-5391",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "NRG Business Marketing LLCAspen Gen Funding, LLCDirect Energy Business, LLC ,Doswell, LLC ,Energy Plus Holdings LLC ,Enerwise Global Technologies, LLC dba CPower ,Green Mountain Energy Company ,Helix Ironwood, LLC ,Independence Energy Group LLC ,LSP University Park, LLC ,Midwest Generation LLC ,NRG Curtailment Solutions, Inc. ,Reliant Energy Northeast LLC ,Riverside Generating Company, LLC ,Stream Energy Pennsylvania, LLC ,University Park Energy, LLC ,XOOM Energy, LLC ,",
+  "description": "Protest of NRG Business Marketing LLC, et al. in opposition to the 11/03/2026 Complaint filed by Exelon Corporation under EL27-11.",
+  "title": "Protest of NRG Business Marketing LLC, et al. in opposition to the 11/03/2026 Complaint filed by Exelon Corporation",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5391",
+  "files": [
+   {
+    "label": "FINAL NRG protest to EL27-11 complaint.pdf",
+    "bytes": 520280,
+    "sha256": "8a984cac74752aa8aa6c83a19302661cae8882bcc071c36293397391977f0997",
+    "text": "sources/filings/text/20261221-5391_001.txt",
+    "pages": 34
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "NRG Business Marketing LLC",
+    "Aspen Gen Funding, LLC",
+    "Direct Energy Business, LLC",
+    "Doswell, LLC",
+    "Energy Plus Holdings LLC",
+    "Enerwise Global Technologies, LLC dba CPower",
+    "Green Mountain Energy Company",
+    "Helix Ironwood, LLC",
+    "Independence Energy Group LLC",
+    "LSP University Park, LLC",
+    "Midwest Generation LLC",
+    "NRG Curtailment Solutions, Inc.",
+    "Reliant Energy Northeast LLC",
+    "Riverside Generating Company, LLC",
+    "Stream Energy Pennsylvania, LLC",
+    "University Park Energy, LLC",
+    "XOOM Energy, LLC"
+   ]
+  }
+ },
+ {
   "accession": "20261221-5394",
   "dockets": [
    "EL27-11-000"
@@ -20516,6 +20616,33 @@
    "category": "Submittal",
    "filers": [
     "PJM Interconnection, L.L.C."
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5437",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Pennsylvania State Representative, Danielle Friel Otten in support of the 11/03/2026 Complaint of Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Comments of Pennsylvania State Representative, Danielle Friel Otten in support of the 11/03/2026 Complaint of Exelon Corporation against PJM…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5437",
+  "files": [
+   {
+    "label": "FERC Comment EL27-11-000 Friel Otten.pdf",
+    "bytes": 384522,
+    "sha256": "d271184c49d5f6be4ea6b23b9d9be87befc679b8e4fc69f52c75733128abf2aa",
+    "text": "sources/filings/text/20261221-5437_001.txt",
+    "pages": 3
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Individual No Affiliation"
    ]
   }
  },

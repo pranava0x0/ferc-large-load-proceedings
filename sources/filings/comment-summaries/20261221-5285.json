@@ -1,0 +1,170 @@
+{
+  "accession": "20261221-5285",
+  "filer": "Voltus, Inc.",
+  "org_type": "demand_flex",
+  "target": "SPP's Nov 20 response to the show cause order (EL26-68)",
+  "overall_summary": "Voltus accepts gross billing for network service but says SPP offers no permanent alternative for loads that can hold withdrawals to a set level or reduce them when the grid is stressed. CHILLS is a bridge to firm service, and PALS turns on price. It asks FERC to order a firm contract demand option and a permanent non-firm option curtailed for transmission and reliability conditions, and to keep those show cause findings open.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Voltus does not oppose SPP’s request that the Commission act on SPP’s section 205 filings before taking further action in this proceeding.",
+      "concern": "FERC may rule on SPP's tariff filings first.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "CHILLS is a bridge to firm service.",
+      "concern": "CHILLS is transitional.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "Under gross NITS, a load with on-site generation pays transmission charges on its full load, even if it rarely draws that amount from the grid.",
+      "concern": "Gross billing charges loads for power they rarely draw.",
+      "bins": [
+        "pr:cost",
+        "pr:colo"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "It does not fit a load that needs to run at a high load factor but can reduce its withdrawals when the system is stressed, through its own operations, on-site generation or storage, or demand response.",
+      "concern": "PALS does not suit loads that are flexible only under grid stress.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 7
+    },
+    {
+      "id": 5,
+      "text": "Pointing back to one of those existing services does not answer that finding.",
+      "concern": "Existing point-to-point service does not answer FERC's finding.",
+      "bins": [
+        "rg:spp"
+      ],
+      "page": 8
+    },
+    {
+      "id": 6,
+      "text": "SPP does not explain why that same obligation could not support firm service at a contract level, as PJM’s capacity market does for firm contract demand service there.",
+      "concern": "SPP's resource adequacy rules could support firm contract demand.",
+      "bins": [
+        "th:adequacy",
+        "rg:spp"
+      ],
+      "page": 9
+    },
+    {
+      "id": 7,
+      "text": "Regional variation goes to how a firm contract demand option is designed. It is not a reason to offer none.",
+      "concern": "SPP should offer a firm contract demand option.",
+      "bins": [
+        "pr:flex",
+        "rg:spp"
+      ],
+      "page": 9
+    },
+    {
+      "id": 8,
+      "text": "Keeping these findings open would not delay any of SPP’s section 205 proposals",
+      "concern": "FERC can keep the findings open without delaying SPP's filings.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Offer firm and non-firm contract demand service",
+      "stance": "oppose",
+      "description": "Voltus says CHILLS is a bridge to firm service and PALS does not suit loads that must run often but can cut back under grid stress. It asks for two permanent contract demand options.",
+      "quote_ids": [
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Give loads an alternative to gross network billing",
+      "stance": "mixed",
+      "description": "Voltus accepts gross billing for network service but says loads with on-site generation then pay on power they rarely draw. It wants a contract level as an alternative.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Fit charges to loads with on-site generation",
+      "stance": "mixed",
+      "description": "Voltus says a load with on-site generation should be able to pay for the service it reserves.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "SPP's response leaves a gap",
+      "stance": "oppose",
+      "description": "Voltus says pointing to existing services does not answer FERC's finding and that regional variation is not a reason to offer no firm contract demand option.",
+      "quote_ids": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Resource adequacy rules can support contract demand",
+      "stance": "mixed",
+      "description": "Voltus says SPP has not explained why its existing resource adequacy obligation could not support firm service at a contract level.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Keep the transmission service findings open",
+      "stance": "mixed",
+      "description": "Voltus does not oppose FERC ruling on the section 205 filings first but asks it to keep the show cause findings on transmission services open.",
+      "quote_ids": [
+        1,
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261221-5285",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-12-21",
+  "source_text": "sources/filings/text/20261221-5285_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}
