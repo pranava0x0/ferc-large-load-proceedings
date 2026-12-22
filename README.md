@@ -43,7 +43,7 @@ The rest builds and maintains the site:
 | `docs/` | The published site. Mostly generated. |
 | `tools/`, `tests/` | Scripts that collect, build and check. |
 | [`pipeline/`](pipeline/README.md) | What the scripts track for themselves: sweep baselines, coverage, worklists. |
-| `notes/` | Plans, retrospectives, design notes and run logs. |
+| `notes/` | Plans still in use, design notes and run logs. |
 | `REFRESH.md`, `issues.md`, `backlog.md`, `LEARNINGS.md`, `DESIGN.md`, `uat.md`, `AGENTS.md` | Working files for whoever maintains the site. |
 
 ## Run locally
