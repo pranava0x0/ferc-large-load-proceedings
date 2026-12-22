@@ -39,7 +39,7 @@ Measured with `tools/nav-budget.mjs` at 375×812, 768×1024 and 1280×800 agains
 route that costs more than its baseline.
 
 - A tracked question costs at most 6 (taps plus screens scrolled) at every size, and no more than 0.3 over its
-  baseline. The questions are in `tools/nav-questions.json`; `navigation.md` has the cost table.
+  baseline. The questions are in `tools/nav-questions.json`; `notes/navigation.md` has the cost table.
 - No page needs more than **three screen-heights of scrolling** at 375 px to reach its last primary item. Past
   that, split it into sub-tabs or collapse it behind a `<details>`.
 - A clickable thing looks clickable: underlined link text or a bordered chip. A row of plain text is not a link.

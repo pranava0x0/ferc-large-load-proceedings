@@ -170,11 +170,11 @@ test("update-coverage: a sweep of some dockets keeps asOf unless --partial, whic
 test("refresh-status: a section whose tool fails, prints only to stderr or prints nothing reads couldn't check", () => {
   const dir = tmp();
   try {
-    for (const d of ["tools", "sources/filings", "docs/js"]) mkdirSync(join(dir, d), { recursive: true });
+    for (const d of ["tools", "pipeline/filings", "docs/js"]) mkdirSync(join(dir, d), { recursive: true });
     writeFileSync(join(dir, "tools", "refresh-status.mjs"), readFileSync(join(ROOT, "tools", "refresh-status.mjs")));
     writeFileSync(join(dir, "tools", "check-staleness.mjs"), 'console.error("nothing to check"); process.exit(1);');
     writeFileSync(join(dir, "tools", "curation-queue.mjs"), "");
-    writeFileSync(join(dir, "sources", "filings", "refresh-coverage.json"), JSON.stringify({ asOf: "2026-11-30", dockets: [] }));
+    writeFileSync(join(dir, "pipeline", "filings", "refresh-coverage.json"), JSON.stringify({ asOf: "2026-11-30", dockets: [] }));
     writeFileSync(join(dir, "docs", "js", "data.js"), 'newsCapture: "2026-11-30"');
     writeFileSync(join(dir, "REFRESH.md"), "| 2099-01-01 | later |\n");
     const r = spawnSync(process.execPath, [join(dir, "tools", "refresh-status.mjs")], { cwd: dir, encoding: "utf8" });

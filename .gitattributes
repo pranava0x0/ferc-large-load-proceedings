@@ -10,7 +10,7 @@ sources/comments/ocr/*.txt -whitespace
 docs/reading/** linguist-generated=true
 docs/js/core-data.js linguist-generated=true
 docs/js/news-data.js linguist-generated=true
-sources/filings/archive-validation.json linguist-generated=true
+pipeline/filings/archive-validation.json linguist-generated=true
 *.pdf binary
 *.PDF binary
 *.docx binary

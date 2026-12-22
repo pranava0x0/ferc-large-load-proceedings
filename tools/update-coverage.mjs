@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Record a completed sweep in sources/filings/refresh-coverage.json: move `asOf` to the sweep's end date
+// Record a completed sweep in pipeline/filings/refresh-coverage.json: move `asOf` to the sweep's end date
 // and each docket's totalRows/rowsRead to the count its sheet reported. The sweep uses those counts as
 // floors (a sheet that later reports fewer rows fails), so a refresh that skips this step leaves the
 // floors and the next sweep's start date behind. Classification counts are curator work and stay as
@@ -14,7 +14,7 @@ import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const FILE = join(ROOT, "sources", "filings", "refresh-coverage.json");
+const FILE = join(ROOT, "pipeline", "filings", "refresh-coverage.json");
 
 export function applySweep(coverage, sheets, note = null, { partial = false } = {}) {
   if (!sheets.length) throw Error("no sheets; nothing was checked");
@@ -56,6 +56,6 @@ if (fileURLToPath(import.meta.url) === resolve(process.argv[1] || "")) {
   let changes;
   try { changes = applySweep(coverage, sheets, note, { partial: args.includes("--partial") }); } catch (e) { console.error("update-coverage: " + e.message); process.exit(1); }
   console.log(`${sheets.length} sheets; ${changes.length} change(s):\n  ` + changes.join("\n  "));
-  if (args.includes("--write")) { writeFileSync(FILE, JSON.stringify(coverage, null, 2) + "\n"); console.log("Wrote sources/filings/refresh-coverage.json"); }
+  if (args.includes("--write")) { writeFileSync(FILE, JSON.stringify(coverage, null, 2) + "\n"); console.log("Wrote pipeline/filings/refresh-coverage.json"); }
   else console.log("Dry run; add --write to apply.");
 }

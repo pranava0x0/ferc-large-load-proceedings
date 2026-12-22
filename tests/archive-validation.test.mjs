@@ -29,7 +29,7 @@ test('each flagship shows its audited quotation, on the cited page or in an unpa
   const text = file => readFileSync(join(cwd,file), 'utf8');
   const ctx = {window:{}};
   vm.runInNewContext(text('docs/js/data.js'),ctx);
-  const digest = JSON.parse(text('sources/comments/rm26-4-flagships-digest.json'));
+  const digest = JSON.parse(text('pipeline/comments/rm26-4-flagships-digest.json'));
   const clean = s => s.trim().replace(/\s+/g,' ');
   for (const card of ctx.window.FERC_DATA.comments.flagships) {
     const seed=JSON.parse(text('sources/comments/summaries/'+card.acc+'.json'));

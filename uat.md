@@ -59,7 +59,7 @@ phone / tablet / desktop. "Before" is the 2026-11-18 run on the seven-tab layout
 - **Dearer:** a filing's page citation (p, p2) went from 1 to 3 taps to 4 to 7. The spotlight and the operator
   table's "Read the filing" link opened the document directly; the market summary has no such link. The newest
   dated event (e) lost its place on the home page. DOE's proposal (y) sits deep in Compare, which is 9.2 screens on
-  a phone. All three are in `backlog.md` or noted in `plan-2026-12-13-redesign.md`.
+  a phone. The open ones are in `backlog.md`.
 - **Found and fixed:** docket pages asked the host for `/favicon.ico` and logged a 404; they now carry the app's
   icon line. Docket pages also had the old masthead; they carry the four section links, checked on all seven.
   A look at the PJM docket page at 375 px found "L.L.C.. 195 FERC" under the title; the harness did not catch

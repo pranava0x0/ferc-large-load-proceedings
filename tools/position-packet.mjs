@@ -2,7 +2,7 @@
 // Print a capped reading packet per filing for whoever writes its position in
 // sources/filings/perspectives.json: the sheet row, then the passages that carry a filing's position
 // (the conclusion, the paragraphs asking for relief, then the opening), each with its page. Reading
-// agents that printed whole filings spent ~235K tokens on 14 filings (agent-runs.md, Nov 29 and 30).
+// agents that printed whole filings spent ~235K tokens on 14 filings (notes/agent-runs.md, Nov 29 and 30).
 // The packet is a starting point: open the full text when the excerpts do not settle the stance.
 //
 //   node tools/position-packet.mjs ACC [ACC ...] [--words N]    (default cap 900 words per filing)

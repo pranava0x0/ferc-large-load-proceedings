@@ -53,7 +53,7 @@ if (fileURLToPath(import.meta.url) === resolve(process.argv[1] || "")) {
     return r.status === 0 ? ["preflight ok"] : fails.length ? fails : [`preflight exited ${r.status}: ${last(r.stderr || r.stdout || "no output")}`];
   });
   section("Coverage", () => {
-    const cov = JSON.parse(readFileSync(join(ROOT, "sources", "filings", "refresh-coverage.json"), "utf8"));
+    const cov = JSON.parse(readFileSync(join(ROOT, "pipeline", "filings", "refresh-coverage.json"), "utf8"));
     const data = readFileSync(join(ROOT, "docs", "js", "data.js"), "utf8");
     const cap = data.match(/newsCapture: "(\d{4}-\d\d-\d\d)"/)?.[1];
     return [`docket sweep through ${cov.asOf} (${days(cov.asOf, today)} day(s) ago); site newsCapture ${cap}`,

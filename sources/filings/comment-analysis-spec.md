@@ -6,7 +6,7 @@ opened in answer to them, and on NERC's computational-load dockets. The verbatim
 Bins are built on quotes, and each bin's name, stance and description come only from its own quotes.
 
 Which filings are in scope is generated, never hand-kept: `node tools/filing-comments.mjs corpus` writes
-`sources/filings/comment-corpus.json` from the proceedings named in `ROUNDS` in that tool. Requests about
+`pipeline/filings/comment-corpus.json` from the proceedings named in `ROUNDS` in that tool. Requests about
 the schedule (extensions, abeyance, comment periods) are left out; the comment-date board holds them.
 
 ## Vocabulary (bin keys)

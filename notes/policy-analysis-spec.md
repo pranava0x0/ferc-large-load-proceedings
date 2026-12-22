@@ -13,7 +13,7 @@ traceability; domain accuracy **without losing context** — no quote read or sy
 from its letter's surrounding context; accurate, *descriptive* bin and option names; and an
 understanding of respondent types and how industry trends impact them. Context is key.
 
-Relationship to [ux-improvement-plan.md](ux-improvement-plan.md): **complements, does not
+Relationship to `ux-improvement-plan.md` (deleted 2026-12-22, in git history): **complements, does not
 supersede.** That plan fixed the *flow* (issue-first reading, workbench filters, permalinks,
 procedural clock — P0 #1–5, shipped). This spec addresses the *analysis ceiling* the flow work
 exposed, and it upgrades two of that plan's open items rather than duplicating them: P1 #10a

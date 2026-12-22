@@ -42,7 +42,7 @@ if (fileURLToPath(import.meta.url) === process.argv[1]) {
   const sumPath = join(ROOT, "sources", "comments", "summaries-v2", `${acc}.json`);
   if (!existsSync(sumPath)) { console.log(JSON.stringify({ flagged: true, reasons: ["summary file missing"] })); process.exit(0); }
   const s = JSON.parse(readFileSync(sumPath, "utf8"));
-  const wlPath = join(ROOT, "sources", "comments", ".worklist.json");
+  const wlPath = join(ROOT, "pipeline", "comments", ".worklist.json");
   const row = existsSync(wlPath) ? (JSON.parse(readFileSync(wlPath, "utf8")).rows || []).find((r) => r.acc === acc) : null;
   // Without its worklist row the gate has no body size and no keyword prior, so the size and prior rules
   // cannot fire and an unflagged result would mean "not evaluated". Route it to the audit instead.

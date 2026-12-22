@@ -1,4 +1,4 @@
-// Advisory staleness checker for the news-refresh loop (news-tracks-plan.md Part 4 step 4).
+// Advisory staleness checker for the news-refresh loop (notes/news-tracks-plan.md Part 4 step 4).
 //
 //   node tools/check-staleness.mjs            # report
 //   node tools/check-staleness.mjs --strict   # exit 1 if anything is flagged

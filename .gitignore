@@ -45,7 +45,7 @@ Thumbs.db
 .claude/launch.json
 
 # Regenerable scratch: the summarization workflow's per-comment task list
-sources/comments/.worklist.json
+pipeline/comments/.worklist.json
 
 # coding-best-practices checkers write their LLM review queue here
 .cbp/tells/review-queue/
