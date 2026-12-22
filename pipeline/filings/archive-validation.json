@@ -681,7 +681,7 @@
       "file": "sources/originals/20260629-5029_01.pdf",
       "text": "sources/text/abeyance/filing-20260629-5029.txt",
       "sha256": "34eaa0ac7837b5a717c2ba1f6229afd54463bdcfe62354720db3e2acff57a8c1",
-      "textSha256": "1bded0d16ee81bdae72e9f40090da9a882a84a84a0d5ae9f48ca3708051d6eaf",
+      "textSha256": "8893f4931970947f3f8a331818b30199b4cf0be79c1ddcc1e1f107dccdd9e9bb",
       "status": "matches",
       "pages": 2
     },
@@ -691,7 +691,7 @@
       "file": "sources/originals/20260708-5011_01.pdf",
       "text": "sources/text/abeyance/filing-20260708-5011.txt",
       "sha256": "19d1d3a444195fc4bac958ec025b3dc691b37a72f2dc1fb4057bf9859bbd9419",
-      "textSha256": "c9016404c2ea85b3036dbfb25da1ccee037a7d64998568d41d2e4874b36f9007",
+      "textSha256": "49a51943600ba5cd1f10353b4265612a77116f1a8e731fc1b2f50e7a06ddc3e8",
       "status": "matches",
       "pages": 16
     },
@@ -701,7 +701,7 @@
       "file": "sources/originals/20260708-5012_01.pdf",
       "text": "sources/text/abeyance/filing-20260708-5012.txt",
       "sha256": "19d1d3a444195fc4bac958ec025b3dc691b37a72f2dc1fb4057bf9859bbd9419",
-      "textSha256": "90659f0dcdadadc403ff5946a6e1c765f0dd865f944890cb055ad40fbfb695f2",
+      "textSha256": "ad8d0eff8f1844046ab8f56c955f783c8ccfdcaff9101b863e8f19aeb6f64fdd",
       "status": "matches",
       "pages": 16
     },
@@ -711,7 +711,7 @@
       "file": "sources/originals/20260708-5018_01.pdf",
       "text": "sources/text/abeyance/filing-20260708-5018.txt",
       "sha256": "285f5579e6e030bcf4c281d0903d66d6e18b5915b0a5aac529c9ad235ae0348d",
-      "textSha256": "4dcb80739728b2b805fa81d86c667ea69c42de39aa521913db7d3cf21aad7c44",
+      "textSha256": "39c978d89a609932706809d27a8cc87e658f13cb8095987ecba51cdb8318fc21",
       "status": "matches",
       "pages": 9,
       "emptyTextLayerPages": [
@@ -734,7 +734,7 @@
       "file": "sources/originals/20260708-5207_01.pdf",
       "text": "sources/text/abeyance/filing-20260708-5207.txt",
       "sha256": "590f7636faf25554a4cdfc3a18e673f13e52b227497083d37bb1b2de3465b1b5",
-      "textSha256": "f987a3fedddc90204f0104ac4b94251225dd1872a1ee81e164bd61bed8593c65",
+      "textSha256": "8bbc8a7702bcc6322f743e74d2ff202518eccc9864fd9f58cd33f3f8b2e3c05d",
       "status": "matches",
       "pages": 3
     },
@@ -754,7 +754,7 @@
       "file": "sources/originals/20260709-5023_01.pdf",
       "text": "sources/text/abeyance/filing-20260709-5023.txt",
       "sha256": "a6f3babf59b0d2d1c7f92f8a31a21d890d468b0a589b8640e7c3a78a7e2fa727",
-      "textSha256": "ae1fb11f7cdbe62ae5f092a11493e2d7a3912b736075f85d18033670c6276e9f",
+      "textSha256": "cde36bb440659542dfaeebcc818046eea27525ffcefe0e254151a445818bda70",
       "status": "matches",
       "pages": 4
     },
@@ -1604,7 +1604,7 @@
       "file": "sources/originals/20261002-5120_01.pdf",
       "text": "sources/text/abeyance/filing-20261002-5120.txt",
       "sha256": "f9439d379cc07295f47b1e4a6167f5fadd488759b3210d51232dff9a8a1d08da",
-      "textSha256": "045a3ee5a458b95c3a9c59f21f9dda64d24640c973b951baad8f2171d7b3eed9",
+      "textSha256": "026d4c0d74f475edb0a3e70a30356062ad0b867b0cfcfb8e2bc711cef593d06c",
       "status": "matches",
       "pages": 11
     },
@@ -1734,7 +1734,7 @@
       "file": "sources/originals/20261113-5103_01.pdf",
       "text": "sources/text/abeyance/motion-el26-71-valley-electric-rescind.txt",
       "sha256": "d1ca6d9459e78db0cc2e6914dc59b24cb8fe9fd8405db1eadd8271f8b103ee49",
-      "textSha256": "e18b30abd891433aad5777df6355edb6e467ddea72db154f31db476dffcee504",
+      "textSha256": "81429a3ac6e0c900e12dc1c3e769831df8363b6056c1ba4cbd834d5e3c19f1aa",
       "status": "matches",
       "pages": 43
     },
@@ -1982,7 +1982,7 @@
       "file": "sources/comments/files/20251112-5194__Individual-No-Affiliation/Demand Reduction - McKinley.pdf",
       "text": "sources/comments/files/20251112-5194__Individual-No-Affiliation/Demand Reduction - McKinley.txt",
       "sha256": "ec0ee694bcb7c27328ae8487dbaef9ef32aa4e90bd52c048ca8a25624e6c07f3",
-      "textSha256": "266288274cdc625ab8fa219369158a19ea8f22c52f3ae02dd1e4cb1d58128ecd",
+      "textSha256": "b5a08e3a7c0382ba42c84176b79476461e433543a207288fe0e57ae1a70e302d",
       "status": "matches",
       "pages": 3
     },
@@ -3741,7 +3741,7 @@
       "file": "sources/comments/files/20251124-5130__ENGIE-North-America-Inc/RM26-4 ENGIE ANOPR Initial Comments.pdf",
       "text": "sources/comments/files/20251124-5130__ENGIE-North-America-Inc/RM26-4 ENGIE ANOPR Initial Comments.txt",
       "sha256": "a065e82e2ae5c9eb3a2a49db2c125a0e6503fc42ab8db651e7828f9ab296f157",
-      "textSha256": "5d6e77f41af781e31a6b71893f11ac0c8c52cdb01542384fe6bde111aeab56fb",
+      "textSha256": "b0a2bc40c8136c68aab4274a2cbd5f14f29d7ab41d1de04ed098902eee7dd484",
       "status": "matches",
       "pages": 17
     },
@@ -3818,7 +3818,7 @@
       "file": "sources/comments/files/20251204-5048__Individual-No-Affiliation/Comments of Herb Schrayshuen in DOE Large Load  ANOPR 12-4-2025.pdf",
       "text": "sources/comments/files/20251204-5048__Individual-No-Affiliation/Comments of Herb Schrayshuen in DOE Large Load  ANOPR 12-4-2025.txt",
       "sha256": "a0d91b3942237f75a72046d06cc70e6832bcf3869957273dabd6eb12a8a1d818",
-      "textSha256": "64cae0cabd5aec53d6b5d192e42b1c90272b7e87704f139fdb221f3d9c8109c7",
+      "textSha256": "6dc004f9fd3b61d93bcfa50cdf8983b371e21ebb778e22f53f779c565a08df97",
       "status": "matches",
       "pages": 8
     },
@@ -4390,7 +4390,7 @@
       "file": "sources/comments/files/20251208-5087__ENGIE-North-America-Inc/RM26-4 ENGIE ANOPR Reply Comments.pdf",
       "text": "sources/comments/files/20251208-5087__ENGIE-North-America-Inc/RM26-4 ENGIE ANOPR Reply Comments.txt",
       "sha256": "eafb88bd1836f519bfc66169e751e097448b2044c27665187bf10c2e1fc12987",
-      "textSha256": "61aca480c965c0c5bf1dc4ebe84966512d228cfbec4960389a4e0086608bbd2e",
+      "textSha256": "dd7ca1ff8dc4d64cc8d02777308aa1ca63689093681910d8fcd29ec5a36df8eb",
       "status": "matches",
       "pages": 5
     },
@@ -4430,7 +4430,7 @@
       "file": "sources/comments/files/20260203-5043__Individual-No-Affiliation/FERC_RM26-4_000_Cover_Letter.md.pdf",
       "text": "sources/comments/files/20260203-5043__Individual-No-Affiliation/FERC_RM26-4_000_Cover_Letter.md.txt",
       "sha256": "57c958ed8fddb0c5e80e81d8a7094d2827e156c35edd1a0cb66538cc77ca3e0c",
-      "textSha256": "189ca7194aa4a8bb15449d3b140e0dbd58c2ee3478310d880036e0922366d826",
+      "textSha256": "d1f30ecb05a8381d8b4b9aea43ae6308512eb830333c3304da5bc0099a0a3e3d",
       "status": "matches",
       "pages": 1
     },
@@ -4440,7 +4440,7 @@
       "file": "sources/comments/files/20260203-5043__Individual-No-Affiliation/FERC_RM26-4_000_FrontDoorTechnologies2.3.26.pdf",
       "text": "sources/comments/files/20260203-5043__Individual-No-Affiliation/FERC_RM26-4_000_FrontDoorTechnologies2.3.26.txt",
       "sha256": "3ee2bc33d66eb641218bbde1eb095acf38fa184785c95df63ca74baff3aaafed",
-      "textSha256": "27bf9cc88a64f6ae50d3937fdd68d1e9f46a64bf773012435958142ea8f12125",
+      "textSha256": "6a0ef82111fb4d2e419621515ea1477361b1a418e4828b83e69f03db508c3aa5",
       "status": "matches",
       "pages": 12
     },
@@ -4726,7 +4726,7 @@
       "file": "sources/comments/files/20260526-5028__Individual-No-Affiliation/Section 106.pdf",
       "text": "sources/comments/files/20260526-5028__Individual-No-Affiliation/Section 106.txt",
       "sha256": "128d7d15780d0f8e742c94142677f8998156d77e121d9b833d596fcf68ca8c3e",
-      "textSha256": "5845148d457adc682b6f501344be8c51d9bd1d4daf855073afebd0cdadab3395",
+      "textSha256": "abb58c4834491a8ec58f06791702ba8fc0a984a1f5275539d42a6e70a4a253ff",
       "status": "matches",
       "pages": 2
     },
@@ -4823,7 +4823,7 @@
       "file": "sources/comments/files/20260622-5122__Individual-No-Affiliation/Cover_Letter_RM26-4-000.pdf",
       "text": "sources/comments/files/20260622-5122__Individual-No-Affiliation/Cover_Letter_RM26-4-000.txt",
       "sha256": "cf61b0316fe21b23ca5845e2563694af6db53acc63617c8146bdec90c0b8bc23",
-      "textSha256": "d17f495614ea9e7e4112c1886ad19e229c18715fad23b7ae33264ad345e79d1b",
+      "textSha256": "0f33ee68f619b6887b2e3d176e921de0818ff422072bdf15f61507b847ad14e1",
       "status": "matches",
       "pages": 1
     },
@@ -4833,7 +4833,7 @@
       "file": "sources/comments/files/20260622-5122__Individual-No-Affiliation/Comments_of_Annesha_Chowdhury_RM26-4-000.pdf",
       "text": "sources/comments/files/20260622-5122__Individual-No-Affiliation/Comments_of_Annesha_Chowdhury_RM26-4-000.txt",
       "sha256": "97ad2590d6624962f2b1414953e6f98f041253bb65e184f59465cce7f010ddf7",
-      "textSha256": "bba03d4f56cc5db1b7c2fe5d1e53cc11a0b1c4888230b3dc89c13a0d817b51c5",
+      "textSha256": "94d8bd5d54daa73f42b0909f28299664b2226d9308c5855b230e917eb6520bb4",
       "status": "matches",
       "pages": 3
     },
@@ -4843,7 +4843,7 @@
       "file": "sources/comments/files/20260624-5020__Individual-No-Affiliation/Cunningham_Interconnection_Governance_FERC_Format231.pdf",
       "text": "sources/comments/files/20260624-5020__Individual-No-Affiliation/Cunningham_Interconnection_Governance_FERC_Format231.txt",
       "sha256": "29f8df4039180a70df57f2462c49b747bcce70c7ef85275b3e4a9caac0fd0e9e",
-      "textSha256": "abbf3033eba079ea92af387cfd44b407581eb76bfb2b52eed708daa9a502096f",
+      "textSha256": "63cfa64bb013d278460d8282b272e87812fd511f1fed49e94f99be9fbe6b7de0",
       "status": "matches",
       "pages": 35
     },

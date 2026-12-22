@@ -6,6 +6,7 @@ it also migrates any older bare "<accession>" directory to the submitter-named f
 import re, shutil, subprocess, json, sys
 from pathlib import Path
 import fitz  # PyMuPDF
+from mask_contacts import mask_filing
 
 DL = Path.home() / "Downloads"
 ROOT = Path(__file__).resolve().parent.parent
@@ -76,7 +77,7 @@ for p in sorted(DL.iterdir()):
             try:
                 doc = fitz.open(target)
                 parts = [f"--- PAGE {i+1} ---\n{pg.get_text()}" for i, pg in enumerate(doc)]
-                txt.write_text("\n".join(parts), encoding="utf-8")
+                txt.write_text(mask_filing("\n".join(parts), acc), encoding="utf-8")
                 extracted += 1
             except Exception as e:
                 failed += 1
@@ -87,7 +88,7 @@ for p in sorted(DL.iterdir()):
             try:
                 out = subprocess.run(["textutil", "-convert", "txt", "-stdout", str(target)],
                                      capture_output=True, text=True, check=True)
-                txt.write_text(out.stdout, encoding="utf-8")
+                txt.write_text(mask_filing(out.stdout, acc), encoding="utf-8")
                 extracted += 1
             except Exception as e:
                 failed += 1

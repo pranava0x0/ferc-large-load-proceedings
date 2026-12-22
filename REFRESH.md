@@ -18,6 +18,10 @@ Each mechanical step has a script; the sections below explain the judgment calls
 3. `node tools/fetch-filing-originals.mjs --out DIR ACC ...` with the worklist's accessions, then
    `python3 tools/ingest-record-tier.py SHEETS_DIR DIR`. A filing whose every file is privileged goes in
    `pipeline/filings/not-public.json` so the worklist stops listing it.
+   Private people's emails, phone numbers and street addresses are masked as the text is written
+   (`tools/mask_contacts.py`, and `tests/mask-contacts.test.mjs` fails on any that got through). When eLibrary
+   lists a company's filing under "Individual No Affiliation", add it to `FILED_BY_ORGANIZATIONS` there;
+   when a private filer uses their own email domain, add the domain to `OWN_DOMAIN`.
 4. `node tools/update-coverage.mjs SHEETS_DIR --note "..." --write`: moves `refresh-coverage.json`'s `asOf` and
    row floors to the sweep. Skipping this leaves the next sweep starting from the old date. It refuses a sweep
    that missed any docket; for a re-sweep of a few dockets, `--partial` raises their floors and leaves `asOf`.

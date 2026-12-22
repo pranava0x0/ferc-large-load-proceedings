@@ -834,7 +834,7 @@
   "filed": "2026-12-16",
   "title": "Protest of Coalition of MISO Transmission Customers et al. to Midcontinent Independent System Operator, Inc.’s proposed tariff revisions",
   "source_text": "sources/filings/text/20261216-5301_001.txt",
-  "tokens": 3798
+  "tokens": 3797
  },
  {
   "accession": "20261216-5312",
@@ -1032,7 +1032,7 @@
   "filed": "2026-11-02",
   "title": "Comments of Persistence Analytics Group LLC re North American Electric Reliability Corporation's Petition for Approval of Revisions to the NERC Rules of…",
   "source_text": "sources/filings/text/20261102-5143_001.txt",
-  "tokens": 659
+  "tokens": 658
  },
  {
   "accession": "20261109-5054",
@@ -1164,7 +1164,7 @@
   "filed": "2026-12-08",
   "title": "Technical Comments of Seyed Mahmoud Sajjadi Mohammadabadi, Ph.D., on the computational load model validation, operational flexibility evidence, and…",
   "source_text": "sources/filings/text/20261208-5026_001.txt",
-  "tokens": 1354
+  "tokens": 1352
  },
  {
   "accession": "20261214-5164",
@@ -1263,7 +1263,7 @@
   "filed": "2026-12-17",
   "title": "Persistence Analytics Group LLC submits Certificate of Service for the 12/17/2026 comments regarding evidence continuity and material-change revalidation…",
   "source_text": "sources/filings/text/20261217-5112_001.txt",
-  "tokens": 1280
+  "tokens": 1279
  },
  {
   "accession": "20261217-5210",
@@ -1285,7 +1285,7 @@
   "filed": "2026-12-17",
   "title": "Comments of Yung-Fu Chiang in support of approval of the proposed Computational Load Reliability Standards",
   "source_text": "sources/filings/text/20261217-5216_001.txt",
-  "tokens": 350
+  "tokens": 349
  },
  {
   "accession": "20261217-5256",
@@ -1307,7 +1307,7 @@
   "filed": "2026-12-17",
   "title": "Comments of EQ Systems Inc. supporting the approval of CLO-003-1 on the expedited schedule North American Electric Reliability Corporation requested in the…",
   "source_text": "sources/filings/text/20261217-5366_001.txt",
-  "tokens": 1205
+  "tokens": 1203
  },
  {
   "accession": "20261217-5386",
@@ -1450,7 +1450,7 @@
   "filed": "2026-12-14",
   "title": "Comments of Kristen Shuey re New York Independent System Operator Inc.’s proposed 500 MW data center load etc",
   "source_text": "sources/filings/text/20261214-5259_001.txt",
-  "tokens": 820
+  "tokens": 818
  },
  {
   "accession": "20261214-5263",
@@ -1472,7 +1472,7 @@
   "filed": "2026-12-14",
   "title": "Comments of Kristen Shuey re the proposed 500 MW data center load at the former Remington site etc",
   "source_text": "sources/filings/text/20261214-5264_001.txt",
-  "tokens": 478
+  "tokens": 476
  },
  {
   "accession": "20261214-5284",
@@ -1616,7 +1616,7 @@
   "filed": "2026-12-14",
   "title": "Protest of People First in opposition to redevelopment of the former Remington Arms facility in Ilion, New York and to the Motion to Intervene filed by…",
   "source_text": "sources/filings/text/20261214-5450_001.txt",
-  "tokens": 472
+  "tokens": 469
  },
  {
   "accession": "20261214-5458",
@@ -1990,7 +1990,7 @@
   "filed": "2026-11-13",
   "title": "Valley Electric asks FERC to rescind the CAISO show cause order as to it",
   "source_text": "sources/text/abeyance/motion-el26-71-valley-electric-rescind.txt",
-  "tokens": 8902
+  "tokens": 8899
  },
  {
   "accession": "20261116-5301",
@@ -2221,7 +2221,7 @@
   "filed": "2026-11-20",
   "title": "Comments of Olabanji John Ogunyemi on the Midcontinent Independent System Operator, Inc.’s 11/16/2026 Large Load filing and the 06/18/2026 Show Cause Order",
   "source_text": "sources/filings/text/20261120-5248_001.txt",
-  "tokens": 1435
+  "tokens": 1434
  },
  {
   "accession": "20261208-5273",
@@ -2354,7 +2354,7 @@
   "filed": "2026-06-29",
   "title": "Comments of Lisa Melton concerning the integration of large, high-density electric loads and the associated deterministic stability and cost-allocation methodologies",
   "source_text": "sources/text/abeyance/filing-20260629-5029.txt",
-  "tokens": 442
+  "tokens": 440
  },
  {
   "accession": "20260708-5103",
@@ -2376,7 +2376,7 @@
   "filed": "2026-07-08",
   "title": "Motion of L.M. Marlowe for the Establishment of Settlement Procedures and Convening of a Settlement Conference, or, in the Alternative, for the Appointment of a Settlement Judge",
   "source_text": "sources/text/abeyance/filing-20260708-5207.txt",
-  "tokens": 1083
+  "tokens": 1081
  },
  {
   "accession": "20260715-5011",
@@ -2486,7 +2486,7 @@
   "filed": "2026-07-08",
   "title": "Comments of Maven Solutions on the Commission's Show Cause Order regarding large-load interconnection tariff provisions",
   "source_text": "sources/text/abeyance/filing-20260708-5011.txt",
-  "tokens": 4986
+  "tokens": 4984
  },
  {
   "accession": "20260708-5012",
@@ -2497,7 +2497,7 @@
   "filed": "2026-07-08",
   "title": "Comments of Maven Solutions on the Show Cause Order regarding Civic Bankability Rating Standard to FERC's Five Reform Categories",
   "source_text": "sources/text/abeyance/filing-20260708-5012.txt",
-  "tokens": 4986,
+  "tokens": 4984,
   "duplicate_of": "20260708-5011"
  },
  {
@@ -2542,7 +2542,7 @@
   "filed": "2026-11-19",
   "title": "Comments of Olabanji John Ogunyemi in response to the 06/18/2026 Show Cause Order",
   "source_text": "sources/filings/text/20261119-5133_001.txt",
-  "tokens": 1551
+  "tokens": 1550
  },
  {
   "accession": "20261208-5007",
@@ -2663,7 +2663,7 @@
   "filed": "2026-12-21",
   "title": "Comments of Luminary Strategies, LLC in response to the Commission’s Show Cause Order and the 11/20/2026 Response of Southwest Power Pool, Inc. in support…",
   "source_text": "sources/filings/text/20261221-5349_001.txt",
-  "tokens": 3086
+  "tokens": 3085
  },
  {
   "accession": "20261221-5369",
@@ -2707,7 +2707,7 @@
   "filed": "2026-12-21",
   "title": "Response Comments and Request for Clarification of Advanced Power Alliance, et al. related to abeyance in response to FERC’s 06/18/2026 order to show cause etc",
   "source_text": "sources/filings/text/20261221-5455_001.txt",
-  "tokens": 1905
+  "tokens": 1904
  },
  {
   "accession": "20261202-5032",
@@ -2718,7 +2718,7 @@
   "filed": "2026-12-02",
   "title": "Comments of Persistence Analytics Group LLC on Southwest Power Pool, Inc.’s 11/18/2026 tariff filing to enhance transmission service provisions for High…",
   "source_text": "sources/filings/text/20261202-5032_002.txt",
-  "tokens": 836
+  "tokens": 835
  },
  {
   "accession": "20261202-5035",
@@ -2729,7 +2729,7 @@
   "filed": "2026-12-02",
   "title": "Comments of Persistence Analytics Group LLC on Southwest Power Pool, Inc.’s 11/19/2026 tariff proposal to establish a Load Safe Harbor Limit for delivery…",
   "source_text": "sources/filings/text/20261202-5035_002.txt",
-  "tokens": 827
+  "tokens": 826
  },
  {
   "accession": "20261203-5043",
