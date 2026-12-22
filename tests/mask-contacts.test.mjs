@@ -52,3 +52,23 @@ test("no committed filing text carries a private contact detail", () => {
   const checked = Number(run.stderr.match(/(\d+) files checked, 0 with/)?.[1]);
   assert.ok(checked > 1400, `checked ${checked} files`);
 });
+
+test("both DOCX checkers keep paragraphs apart, so a firm named elsewhere does not stop the masking", () => {
+  const run = spawnSync("python3", ["-c", `
+import pathlib, runpy, sys, tempfile, zipfile
+sys.path.insert(0, "tools")
+from mask_contacts import mask
+lines = ["Example Utility LLC", "a", "b", "c", "d", "e", "Pat Example", "12 Sample Lane", "pat.example@gmail.com", "555-010-1234"]
+w = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+with tempfile.TemporaryDirectory() as d:
+    p = pathlib.Path(d) / "x.docx"
+    with zipfile.ZipFile(p, "w") as z:
+        z.writestr("word/document.xml", f'<w:document xmlns:w="{w}"><w:body>' + "".join(f"<w:p><w:r><w:t>{x}</w:t></w:r></w:p>" for x in lines) + "</w:body></w:document>")
+    want = mask("\\n".join(lines)).split()
+    assert "555-010-1234" not in want and "LLC" in want
+    for tool in ("revalidate-archive", "extract-abeyance-docs"):
+        got = mask(runpy.run_path(f"tools/{tool}.py")["docx_text"](p)).split()
+        assert got == want, (tool, got)
+`], { cwd: ROOT, encoding: "utf8" });
+  assert.equal(run.status, 0, run.stderr);
+});
