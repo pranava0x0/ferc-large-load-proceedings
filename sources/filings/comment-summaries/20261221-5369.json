@@ -1,0 +1,139 @@
+{
+  "accession": "20261221-5369",
+  "filer": "Crusoe Technologies LLC",
+  "org_type": "data_center",
+  "target": "SPP's Nov 20 response to the show cause order (EL26-68)",
+  "overall_summary": "Crusoe supports SPP's progress but asks FERC to require answers before it finds SPP's response sufficient or ends the case. It wants SPP to explain how enforceable withdrawal limits change transmission and ancillary service charges, what service is available before PALS starts, and when a facility may keep running on its own generation while grid service is curtailed.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Crusoe supports SPP’s progress and does not ask the Commission simply to substitute a preferred service design for an otherwise just and reasonable framework.",
+      "concern": "Crusoe supports SPP's progress.",
+      "bins": [
+        "rg:spp"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Crusoe supports charges that reflect the grid services a customer uses and the transmission capability it reserves.",
+      "concern": "Charges should follow use and reserved capability.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "SPP should explain, service by service, the billing quantity and benefits supporting the charge, including when grid withdrawals are zero",
+      "concern": "SPP should justify each ancillary service charge.",
+      "bins": [
+        "pr:cost",
+        "pr:colo"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "SPP should therefore explain what currently available service accommodates generation-backed or flexible loads before PALS implementation",
+      "concern": "SPP should say what service exists before PALS starts.",
+      "bins": [
+        "pr:flex",
+        "rg:spp"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "SPP should explain when continued on-site supply is permitted, both with the facility disconnected from the grid and while it remains connected.",
+      "concern": "SPP should say when on-site supply may continue during curtailment.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 6
+    },
+    {
+      "id": 6,
+      "text": "Those questions may be resolved through orders in the related dockets or further proceedings here; they should not be treated as resolved solely by acceptance of proposals that do not answer them.",
+      "concern": "FERC should resolve these questions before ending the case.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:spp",
+      "name": "Require SPP to answer open billing and operating questions",
+      "stance": "mixed",
+      "description": "Crusoe supports SPP's progress and asks it to explain what service generation-backed and flexible loads can use before PALS starts.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Explain how withdrawal limits change charges",
+      "stance": "mixed",
+      "description": "Crusoe supports charges for the services used and the capability reserved. It asks SPP to justify each charge, including when a load draws nothing from the grid.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Allow on-site supply during grid curtailment",
+      "stance": "mixed",
+      "description": "Crusoe asks SPP to say when a facility may keep running on its own generation while grid service is curtailed.",
+      "quote_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Identify service available before PALS",
+      "stance": "mixed",
+      "description": "Crusoe asks what service flexible loads can take before PALS is in place.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Resolve these questions before ending the case",
+      "stance": "mixed",
+      "description": "Crusoe says its questions can be settled in the related dockets or here, but not by accepting proposals that do not answer them.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261221-5369",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-12-21",
+  "source_text": "sources/filings/text/20261221-5369_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

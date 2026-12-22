@@ -56,6 +56,7 @@ FILED_BY_ORGANIZATIONS = {
     "20260709-5287",  # New Era Energy & Digital Inc.
     "20260821-5315",  # joint statement of PJM sector representatives
     "20260903-5195",  # Virginia's Chief Energy Officer
+    "20261221-5323",  # Ohio Federal Energy Advocate
     "20251110-5121",  # Texas Blockchain Council
     "20251114-5063",  # VEIR
 }

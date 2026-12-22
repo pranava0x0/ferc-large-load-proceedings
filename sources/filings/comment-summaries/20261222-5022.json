@@ -1,0 +1,70 @@
+{
+  "accession": "20261222-5022",
+  "filer": "Waydell D. Carvalho",
+  "org_type": "individual",
+  "target": "PJM's large load filing (ER27-531)",
+  "overall_summary": "An individual commenter asks FERC to have PJM model what happens when several large interruptible customers draw power at once, on ordinary and strained days, and to publish the results by zone before FERC acts.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "please ask PJM to model what happens when several large customers on interruptible service draw power at once.",
+      "concern": "PJM should model several interruptible customers drawing power together.",
+      "bins": [
+        "rg:pjm",
+        "pr:flex",
+        "pr:study"
+      ],
+      "page": 1
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Model combined use of interruptible service",
+      "stance": "neutral",
+      "description": "The commenter asks for a study of several large interruptible customers drawing power at once.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Publish study results by zone first",
+      "stance": "neutral",
+      "description": "The commenter asks for the results on ordinary and strained days, by zone, before FERC acts.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "rg:pjm",
+      "name": "PJM's large load filing",
+      "stance": "neutral",
+      "description": "The commenter asks for more information and does not ask FERC to accept or reject the filing.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261222-5022",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-531-000",
+  "filed": "2026-12-22",
+  "source_text": "sources/filings/text/20261222-5022_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "pjm"
+    ]
+  }
+}

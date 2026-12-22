@@ -12102,6 +12102,33 @@
   ]
  },
  {
+  "accession": "20261120-5436",
+  "dockets": [
+   "EL26-68-000"
+  ],
+  "filed": "2026-11-20",
+  "filer": "Southwest Power Pool, Inc.",
+  "description": "Response of Southwest Power Pool, Inc. to 06/18/2026 Order Instituting Proceeding Under Section 206 of The Federal Power Act and Responses to Briefing Questions under EL26-68.",
+  "title": "Response of Southwest Power Pool, Inc. to 06/18/2026 Order Instituting Proceeding Under Section 206 of The Federal Power Act and Responses to Briefing Questions",
+  "kind": "brief",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5436",
+  "files": [
+   {
+    "label": "Show Cause Response 206 Docket EL26-68.pdf",
+    "bytes": 486347,
+    "sha256": "c4a4ad5ee9541db192d831f5098edf1b89ddd4578cba66b86f3ad2d6af200d69",
+    "text": "sources/filings/text/20261120-5436_001.txt",
+    "pages": 37
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Southwest Power Pool, Inc."
+   ]
+  }
+ },
+ {
   "accession": "20261123-5061",
   "dockets": [
    "ER27-532-000"
@@ -19460,7 +19487,8 @@
  {
   "accession": "20261217-5355",
   "dockets": [
-   "EL27-11-000"
+   "EL27-11-000",
+   "EL27-21-000"
   ],
   "filed": "2026-12-17",
   "filer": "Sierra ClubNatural Resources Defense CouncilCenter for Progressive Reform ,",
@@ -19476,7 +19504,15 @@
     "text": "sources/filings/text/20261217-5355_001.txt",
     "pages": 28
    }
-  ]
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Sierra Club",
+    "Natural Resources Defense Council",
+    "Center for Progressive Reform"
+   ]
+  }
  },
  {
   "accession": "20261217-5360",
@@ -19711,6 +19747,33 @@
   ]
  },
  {
+  "accession": "20261217-5511",
+  "dockets": [
+   "RD27-3-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "Data Center Coalition",
+  "description": "Motion to Intervene and Comments of the Data Center Coalition on the Petition filed by North American Electric Reliability Corporation re the Proposed Computational Load Reliability Standards under RD27-3.",
+  "title": "Motion to Intervene and Comments of the Data Center Coalition on the Petition filed by North American Electric Reliability Corporation re the Proposed…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5511",
+  "files": [
+   {
+    "label": "Final MTI and Comments RD27-3.pdf",
+    "bytes": 447515,
+    "sha256": "8f8b33c416c3673336fba2af8e02e2e5c9070ddacb8fbe0628020ab9e6dcbdba",
+    "text": "sources/filings/text/20261217-5511_001.txt",
+    "pages": 46
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Data Center Coalition"
+   ]
+  }
+ },
+ {
   "accession": "20261218-3029",
   "dockets": [
    "ER27-529-001"
@@ -19790,5 +19853,1020 @@
     "skipped": "tariff sheet or service list; read it on eLibrary"
    }
   ]
+ },
+ {
+  "accession": "20261218-5263",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-18",
+  "filer": "New England States Committee on Electricity",
+  "description": "Motion for Leave to Answer and Limited Answer of the New England States Committee on Electricity to various protests filed under ER27-484.",
+  "title": "Motion for Leave to Answer and Limited Answer of the New England States Committee on Electricity to various protests filed",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-5263",
+  "files": [
+   {
+    "label": "NESCOE Motion for Leave and Limited Answer to Protests ER27-484-000.pdf",
+    "bytes": 293354,
+    "sha256": "658d02fa24d1ce785a154734dca160c7e7ee6480be65d41fe6bcf9b2fc5b13d4",
+    "text": "sources/filings/text/20261218-5263_001.txt",
+    "pages": 13
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "New England States Committee on Electricity"
+   ]
+  }
+ },
+ {
+  "accession": "20261218-5407",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-18",
+  "filer": "Eversource Energy on behalf of the Participating TransmissioISO New England Inc.",
+  "description": "Motion for Leave to Answer and Answer of ISO New England Inc. et al. in response to the Comments and Protests re the Markets and Services Tariff Revisions under ER27-484.",
+  "title": "Motion for Leave to Answer and Answer of ISO New England Inc. et al. in response to the Comments and Protests re the Markets and Services Tariff Revisions",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-5407",
+  "files": [
+   {
+    "label": "ISO NE Answer_ER27-484-000 .pdf",
+    "bytes": 653704,
+    "sha256": "3764cf63992e40c663a88d8d2c245b61052d7a174cde288f0228955ec76d6b45",
+    "text": "sources/filings/text/20261218-5407_001.txt",
+    "pages": 86
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Eversource Energy on behalf of the Participating Transmissio",
+    "ISO New England Inc."
+   ]
+  }
+ },
+ {
+  "accession": "20261221-3102",
+  "dockets": [
+   "EL27-27-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Combined Notice of Filings #1, December 21, 2026: This notice contains information concerning multiple filings received by FERC.",
+  "title": "Combined Notice of Filings #1, December 21, 2026: This notice contains information concerning multiple filings received by FERC",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-3102",
+  "files": [
+   {
+    "label": "CNF122126.docx",
+    "bytes": 41874,
+    "sha256": "374005290221774c54c14078eb0a446492ddfd6e258023a6ef146d6e0c034b64",
+    "text": "sources/filings/text/20261221-3102_001.txt",
+    "pages": null
+   }
+  ],
+  "elibrary": {
+   "category": "Issuance",
+   "filers": [
+    "SECRETARY OF THE COMMISSION, FERC"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5203",
+  "dockets": [
+   "EL26-68-000",
+   "ER27-559-000",
+   "ER27-577-000",
+   "ER27-578-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Information Technology Industry Council",
+  "description": "Motion to Intervene and Comments of the Information Technology Industry Council on Southwest Power Pool, Inc.’s filings under ER27-559, et al.",
+  "title": "Motion to Intervene and Comments of the Information Technology Industry Council on Southwest Power Pool, Inc.’s filings",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5203",
+  "files": [
+   {
+    "label": "Comments of ITI; SPP Show Cause Filing.pdf",
+    "bytes": 188566,
+    "sha256": "480efba70d8e586415d71449975db48538d12ac8245a3efe1e6779c1b1bdad9b",
+    "text": "sources/filings/text/20261221-5203_001.txt",
+    "pages": 9
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Information Technology Industry Council"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5231",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "EASTON UTILITIES COMMISSION",
+  "description": "Comments of Easton Utilities Commission on the 11/03/2026 Complaint and Request for Fast Track Processing of Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Comments of Easton Utilities Commission on the 11/03/2026 Complaint and Request for Fast Track Processing of Exelon Corporation against PJM Interconnection,…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5231",
+  "files": [
+   {
+    "label": "EL27-11 Exelon v PJM complaint comments 20261221.pdf",
+    "bytes": 188002,
+    "sha256": "403c97b27b4d6379002bc280f2e082a8c96a86eb27a681f166daf6bce6f57a86",
+    "text": "sources/filings/text/20261221-5231_001.txt",
+    "pages": 8
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "EASTON UTILITIES COMMISSION"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5255",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "PJM Power Providers GroupElectric Power Supply Association",
+  "description": "Protest of the PJM Power Providers Group, et al. re the 11/03/2026 Complaint filed by Exelon Corporation under EL27-11.",
+  "title": "Protest of the PJM Power Providers Group, et al. re the 11/03/2026 Complaint filed by Exelon Corporation",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5255",
+  "files": [
+   {
+    "label": "P3 EPSA Protest Exelon Complaint EL27-11 12.21.2026.pdf",
+    "bytes": 538234,
+    "sha256": "5fa27379060ac399e4d8769894a5297bac2192154252e57cf05d001965263b1e",
+    "text": "sources/filings/text/20261221-5255_001.txt",
+    "pages": 15
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "PJM Power Providers Group",
+    "Electric Power Supply Association"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5285",
+  "dockets": [
+   "EL26-68-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Voltus, Inc.",
+  "description": "Answer of Voltus, Inc. to the 11/20/2026 Show Cause Response filed by Southwest Power Pool, Inc. under EL26-68.",
+  "title": "Answer of Voltus, Inc. to the 11/20/2026 Show Cause Response filed by Southwest Power Pool, Inc",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5285",
+  "files": [
+   {
+    "label": "Voltus Answer EL26-68 SPP Show Cause Response.pdf",
+    "bytes": 180607,
+    "sha256": "16098eb1b40b5e3372417c05621aade55049ca7b605e585d2c3eac72e29a98c7",
+    "text": "sources/filings/text/20261221-5285_001.txt",
+    "pages": 12
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Voltus, Inc."
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5309",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Advanced Energy United",
+  "description": "Protest of Advanced Energy United to the Complaint of Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Protest of Advanced Energy United to the Complaint of Exelon Corporation against PJM Interconnection, L.L.C",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5309",
+  "files": [
+   {
+    "label": "PJM Exelon Complain EL27-11 - Final Comments.pdf",
+    "bytes": 267548,
+    "sha256": "c01e392c677eb2c7e6cf44c14ac1c3c7eb87342e169b2da14945600fa23eeef9",
+    "text": "sources/filings/text/20261221-5309_001.txt",
+    "pages": 18
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Advanced Energy United"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5323",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Public Utilities Commission of Ohio's Office of the Federal Energy Advocate on the 11/03/2026 Complaint of Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Comments of Public Utilities Commission of Ohio's Office of the Federal Energy Advocate on the 11/03/2026 Complaint of Exelon Corporation against PJM…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5323",
+  "files": [
+   {
+    "label": "FEA Comments - Exelon Complaint EL27-11 (003).pdf",
+    "bytes": 217789,
+    "sha256": "97728d32fc7cdacd5fdc7fbd6e16ec0cad82e30a734c8d2e5aff4f4651c10ec7",
+    "text": "sources/filings/text/20261221-5323_001.txt",
+    "pages": 11
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Individual No Affiliation"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5329",
+  "dockets": [
+   "EL26-68-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Southwest Power Pool Transmission Owner Group",
+  "description": "Comments of the Southwest Power Pool Transmission Owner Group in support of Southwest Power Pool, Inc.'s 11/20/2026 Response under EL26-68.",
+  "title": "Comments of the Southwest Power Pool Transmission Owner Group in support of Southwest Power Pool, Inc.'s 11/20/2026 Response",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5329",
+  "files": [
+   {
+    "label": "EL26-68 202601221 Comments to SPP Response.pdf",
+    "bytes": 171830,
+    "sha256": "c263f137c2d275a46d9d6b739d0427e557b23a2be226cb94e0e1d476b77587d0",
+    "text": "sources/filings/text/20261221-5329_001.txt",
+    "pages": 6
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Southwest Power Pool Transmission Owner Group"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5334",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Vistra Corp.",
+  "description": "Protest of Vistra Corp. re the 11/03/2026 Complaint filed by Exelon Corporation under EL27-11.",
+  "title": "Protest of Vistra Corp. re the 11/03/2026 Complaint filed by Exelon Corporation",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5334",
+  "files": [
+   {
+    "label": "Vistra Protest (EL27-11).pdf",
+    "bytes": 215098,
+    "sha256": "cde7760057d1cbd6b389e421ba7410cd2cd4be07dcccf64f7af723e906e13cd7",
+    "text": "sources/filings/text/20261221-5334_001.txt",
+    "pages": 17
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Vistra Corp."
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5340",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Connecticut Municipal Electric Energy CooperativeMassachusetts Municipal Wholesale Electric CompanyNew Hampshire Electric Cooperative, Inc. ,Vermont Public Power Supply Authority ,",
+  "description": "Motion for Leave to Answer and Answer of Connecticut Municipal Electric Energy Cooperative, et al. in support of the 12/04/2026 Joint Partial Protest of the Consumer Advocates of New England under ER27-484.",
+  "title": "Motion for Leave to Answer and Answer of Connecticut Municipal Electric Energy Cooperative, et al. in support of the 12/04/2026 Joint Partial Protest of the…",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5340",
+  "files": [
+   {
+    "label": "ER27-484 Motion for Leave to Answer and Answer.pdf",
+    "bytes": 167009,
+    "sha256": "72397d997a5d2177691ddbf3a83d180affa681cc484d89c5b72bdbb47de6ba3c",
+    "text": "sources/filings/text/20261221-5340_001.txt",
+    "pages": 7
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Connecticut Municipal Electric Energy Cooperative",
+    "Massachusetts Municipal Wholesale Electric Company",
+    "New Hampshire Electric Cooperative, Inc.",
+    "Vermont Public Power Supply Authority"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5349",
+  "dockets": [
+   "EL26-68-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Luminary Strategies, LLC",
+  "description": "Comments of Luminary Strategies, LLC in response to the Commission’s Show Cause Order and the 11/20/2026 Response of Southwest Power Pool, Inc. in support of a Conditional Firm Service framework proposed by Silverton Power, Inc. under EL26-68.",
+  "title": "Comments of Luminary Strategies, LLC in response to the Commission’s Show Cause Order and the 11/20/2026 Response of Southwest Power Pool, Inc. in support…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5349",
+  "files": [
+   {
+    "label": "Luminary_Strategies_Comments_EL26-68-000.pdf",
+    "bytes": 179543,
+    "sha256": "9e437402d7f51e4f71447c573f5246eb613c6877b38ff468c6238094bdd13cdd",
+    "text": "sources/filings/text/20261221-5349_001.txt",
+    "pages": 9
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Luminary Strategies, LLC"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5352",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Southern Maryland Electric Cooperative, Inc.",
+  "description": "Comments of Southern Maryland Electric Cooperative, Inc. on the 11/03/2026 Complaint of Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Comments of Southern Maryland Electric Cooperative, Inc. on the 11/03/2026 Complaint of Exelon Corporation against PJM Interconnection, L.L.C",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5352",
+  "files": [
+   {
+    "label": "SMECO EL27-11 Exelon 206 Comments-Final.pdf",
+    "bytes": 204374,
+    "sha256": "b8be4000aa565c68001666e2b247e10f576274412c51e483df10a67af0504fce",
+    "text": "sources/filings/text/20261221-5352_001.txt",
+    "pages": 16
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Southern Maryland Electric Cooperative, Inc."
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5353",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "FirstEnergy Utility CompaniesOhio Edison CompanyCleveland Electric Illuminating Company ,Toledo Edison Company, The ,FirstEnergy Pennsylvania Electric Company ,Jersey Central Power & Light Company ,Monongahela Power Company ,The Potomac Edison Company ,FirstEnergy Service Company ,",
+  "description": "Comments of FirstEnergy Utility Companies, et al. re the Complaint of Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Comments of FirstEnergy Utility Companies, et al. re the Complaint of Exelon Corporation against PJM Interconnection, L.L.C",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5353",
+  "files": [
+   {
+    "label": "FirstEnergy Comments_EL27-11_12_21_26 (002).pdf",
+    "bytes": 265684,
+    "sha256": "5b3bfc994082cd852dcd06e0e9c7c72ac85547a02bd747dc2c94f69fb4810f35",
+    "text": "sources/filings/text/20261221-5353_001.txt",
+    "pages": 12
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "FirstEnergy Utility Companies",
+    "Ohio Edison Company",
+    "Cleveland Electric Illuminating Company",
+    "Toledo Edison Company, The",
+    "FirstEnergy Pennsylvania Electric Company",
+    "Jersey Central Power & Light Company",
+    "Monongahela Power Company",
+    "The Potomac Edison Company",
+    "FirstEnergy Service Company"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5356",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "American Clean Power Association",
+  "description": "Comments of American Clean Power Association on the 11/03/2026 complaint filed by Exelon Corporation under EL27-11.",
+  "title": "Comments of American Clean Power Association on the 11/03/2026 complaint filed by Exelon Corporation",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5356",
+  "files": [
+   {
+    "label": "ACP Comments - EL27-11 - Exelon Complaint - FINAL.pdf",
+    "bytes": 248132,
+    "sha256": "eadc741dad6f73703941edf035892442814a151e1ee581c3ae468b3a8600454a",
+    "text": "sources/filings/text/20261221-5356_001.txt",
+    "pages": 14
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "American Clean Power Association"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5369",
+  "dockets": [
+   "EL26-68-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Crusoe Technologies LLC",
+  "description": "Comments of Crusoe Technologies LLC in response to Southwest Power Pool, Inc.’s response to Order Instituting Proceeding under Section 206 of the Federal Power Act et al. under EL26-68",
+  "title": "Comments of Crusoe Technologies LLC in response to Southwest Power Pool, Inc.’s response to Order Instituting Proceeding under Section 206 of the Federal…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5369",
+  "files": [
+   {
+    "label": "Crusoe - EL26-68-000 Comments.pdf",
+    "bytes": 197099,
+    "sha256": "f030538f441a570998be352b5dbed067f92cddf354888b4a04672bb8a348c7f3",
+    "text": "sources/filings/text/20261221-5369_001.txt",
+    "pages": 9
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Crusoe Technologies LLC"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5371",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "New Jersey Board of Public Utilities",
+  "description": "Comments of New Jersey Board of Public Utilities in support of the Complaint filed by Exelon Corporation under EL27-11.",
+  "title": "Comments of New Jersey Board of Public Utilities in support of the Complaint filed by Exelon Corporation",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5371",
+  "files": [
+   {
+    "label": "EL27-11 NJBPU Comments to Exelon Complaint.pdf",
+    "bytes": 255409,
+    "sha256": "d32b489dc92b63748548f0f060c0e6c32d9a9dd52e3690c8b6785fb1941bd6a0",
+    "text": "sources/filings/text/20261221-5371_001.txt",
+    "pages": 14
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "New Jersey Board of Public Utilities"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5374",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Office of the Ohio Consumers' Counsel",
+  "description": "Comments of Office of the Ohio Consumers' Counsel in Support of the 11/03/2026 Complaint filed by Exelon Corporation and Request for Alternative Remedy under EL27-11.",
+  "title": "Comments of Office of the Ohio Consumers' Counsel in Support of the 11/03/2026 Complaint filed by Exelon Corporation and Request for Alternative Remedy",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5374",
+  "files": [
+   {
+    "label": "FIN OCC Comments EL27-11.pdf",
+    "bytes": 26590,
+    "sha256": "9a679f5aadc4f7cfed4cf18b4e8b1e2959e9133f9bbb7cbffdc2ee5e8a1e0db6",
+    "text": "sources/filings/text/20261221-5374_001.txt",
+    "pages": 8
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Office of the Ohio Consumers' Counsel"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5375",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "American Electric Power Service Corporation",
+  "description": "Comments of American Electric Power Service Corporation et al. on the 11/03/2026 Complaint filed by Exelon Corporation under EL27-11.",
+  "title": "Comments of American Electric Power Service Corporation et al. on the 11/03/2026 Complaint filed by Exelon Corporation",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5375",
+  "files": [
+   {
+    "label": "AEP Comments - EL27-11 - FINAL.pdf",
+    "bytes": 35460,
+    "sha256": "39f7193871bf48f9f91957904a14f52041d53e3062b70fa42756ed07f8931e82",
+    "text": "sources/filings/text/20261221-5375_001.txt",
+    "pages": 11
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "American Electric Power Service Corporation"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5377",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "PJM Industrial Customer Coalition",
+  "description": "Comments of PJM Industrial Customer Coalition in response to the 11/03/2026 Complaint filed by Exelon Corporation against PJM Interconnection, L.L.C under EL27-11.",
+  "title": "Comments of PJM Industrial Customer Coalition in response to the 11/03/2026 Complaint filed by Exelon Corporation against PJM Interconnection, L.L.C",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5377",
+  "files": [
+   {
+    "label": "PJMICC Comments on Exelon Complaint (EL27-11).pdf",
+    "bytes": 97934,
+    "sha256": "3553a49d328d939d25ade585e2e52c27a0977b74b4448bf87ee3b98e6e5a0243",
+    "text": "sources/filings/text/20261221-5377_001.txt",
+    "pages": 12
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "PJM Industrial Customer Coalition"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5383",
+  "dockets": [
+   "EL26-68-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Silverton Power, Inc.",
+  "description": "Comments of Silverton Power, Inc. in response to the FERC’s Show Cause Order and the 11/20/2026 response filed by Southwest Power Pool, Inc. under EL26-68.",
+  "title": "Comments of Silverton Power, Inc. in response to the FERC’s Show Cause Order and the 11/20/2026 response filed by Southwest Power Pool, Inc",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5383",
+  "files": [
+   {
+    "label": "Silverton Power Comments on EL26-68 SPP Show Cause Response.pdf",
+    "bytes": 193426,
+    "sha256": "dca6510f267ddc605ce1aa8da9802ad414fec30801e5ddf640641f23ab8d226a",
+    "text": "sources/filings/text/20261221-5383_001.txt",
+    "pages": 22
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Silverton Power, Inc."
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5391",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "NRG Business Marketing LLCAspen Gen Funding, LLCDirect Energy Business, LLC ,Doswell, LLC ,Energy Plus Holdings LLC ,Enerwise Global Technologies, LLC dba CPower ,Green Mountain Energy Company ,Helix Ironwood, LLC ,Independence Energy Group LLC ,LSP University Park, LLC ,Midwest Generation LLC ,NRG Curtailment Solutions, Inc. ,Reliant Energy Northeast LLC ,Riverside Generating Company, LLC ,Stream Energy Pennsylvania, LLC ,University Park Energy, LLC ,XOOM Energy, LLC ,",
+  "description": "Protest of NRG Business Marketing LLC, et al. in opposition to the 11/03/2026 Complaint filed by Exelon Corporation under EL27-11.",
+  "title": "Protest of NRG Business Marketing LLC, et al. in opposition to the 11/03/2026 Complaint filed by Exelon Corporation",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5391",
+  "files": [
+   {
+    "label": "FINAL NRG protest to EL27-11 complaint.pdf",
+    "bytes": 520280,
+    "sha256": "8a984cac74752aa8aa6c83a19302661cae8882bcc071c36293397391977f0997",
+    "text": "sources/filings/text/20261221-5391_001.txt",
+    "pages": 34
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "NRG Business Marketing LLC",
+    "Aspen Gen Funding, LLC",
+    "Direct Energy Business, LLC",
+    "Doswell, LLC",
+    "Energy Plus Holdings LLC",
+    "Enerwise Global Technologies, LLC dba CPower",
+    "Green Mountain Energy Company",
+    "Helix Ironwood, LLC",
+    "Independence Energy Group LLC",
+    "LSP University Park, LLC",
+    "Midwest Generation LLC",
+    "NRG Curtailment Solutions, Inc.",
+    "Reliant Energy Northeast LLC",
+    "Riverside Generating Company, LLC",
+    "Stream Energy Pennsylvania, LLC",
+    "University Park Energy, LLC",
+    "XOOM Energy, LLC"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5394",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Maryland Public Service Commission",
+  "description": "Comments of Maryland Public Service Commission on Exelon Corporation’s 11/03/206 Complaint under EL27-11.",
+  "title": "Comments of Maryland Public Service Commission on Exelon Corporation’s 11/03/206 Complaint",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5394",
+  "files": [
+   {
+    "label": "2026.12.21 - MD PSC Comments_Exelon Prompt Auction - EL27-11-000 .pdf",
+    "bytes": 169147,
+    "sha256": "40926bf75e8675580773c8b67d7053e6e5d609d8c72a5b61f485eb001d480743",
+    "text": "sources/filings/text/20261221-5394_001.txt",
+    "pages": 7
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Maryland Public Service Commission"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5396",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Talen Energy Corporation",
+  "description": "Protest of Talen Energy Corporation re Exelon Corporation’s 11/03/206 Complaint under EL27-11.",
+  "title": "Protest of Talen Energy Corporation re Exelon Corporation’s 11/03/206 Complaint",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5396",
+  "files": [
+   {
+    "label": "EL27-11 - Talen Protest (Final).pdf",
+    "bytes": 453879,
+    "sha256": "695b1eed8a0648ea9bfd3de2083c54b57ad238bb2263f33c5c7dc3d87ab59883",
+    "text": "sources/filings/text/20261221-5396_001.txt",
+    "pages": 20
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Talen Energy Corporation"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5417",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Office of Illinois Attorney GeneralMaryland Office of People's CounselNew Jersey Division of Rate Counsel ,Delaware Public Advocate ,Illinois Citizens Utility Board ,",
+  "description": "Comments of the Joint Consumer Advocates re the 11/03/2026 Complaint filed by Exelon Corporation under EL27-11.",
+  "title": "Comments of the Joint Consumer Advocates re the 11/03/2026 Complaint filed by Exelon Corporation",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5417",
+  "files": [
+   {
+    "label": "EL27-11 Comments of the Joint Consumer Advocates.pdf",
+    "bytes": 315213,
+    "sha256": "d21c3d5be32b168ca04f468485065dd61075b313ccadf97a2f1d2ea56b56f4ad",
+    "text": "sources/filings/text/20261221-5417_001.txt",
+    "pages": 20
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Office of Illinois Attorney General",
+    "Maryland Office of People's Counsel",
+    "New Jersey Division of Rate Counsel",
+    "Delaware Public Advocate",
+    "Illinois Citizens Utility Board"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5435",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "PJM Interconnection, L.L.C.",
+  "description": "PJM Interconnection, L.L.C. submits Response to 11/03/2026 Complaint of Exelon Corporation under EL27-11.",
+  "title": "PJM Interconnection, L.L.C. submits Response to 11/03/2026 Complaint of Exelon Corporation",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5435",
+  "files": [
+   {
+    "label": "PJM Answer to Exelon Complaint.pdf",
+    "bytes": 191046,
+    "sha256": "0c5035ef420910592a54f67fce9b90a7a81fee7edf89e9b48b9600583a384dd8",
+    "text": "sources/filings/text/20261221-5435_001.txt",
+    "pages": 15
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "PJM Interconnection, L.L.C."
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5437",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Pennsylvania State Representative, Danielle Friel Otten in support of the 11/03/2026 Complaint of Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Comments of Pennsylvania State Representative, Danielle Friel Otten in support of the 11/03/2026 Complaint of Exelon Corporation against PJM…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5437",
+  "files": [
+   {
+    "label": "FERC Comment EL27-11-000 Friel Otten.pdf",
+    "bytes": 384522,
+    "sha256": "d271184c49d5f6be4ea6b23b9d9be87befc679b8e4fc69f52c75733128abf2aa",
+    "text": "sources/filings/text/20261221-5437_001.txt",
+    "pages": 3
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Individual No Affiliation"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5447",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "American Municipal Power, Inc.",
+  "description": "Comments of American Municipal Power, Inc. re the 11/03/2026 Complaint of Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Comments of American Municipal Power, Inc. re the 11/03/2026 Complaint of Exelon Corporation against PJM Interconnection, L.L.C",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5447",
+  "files": [
+   {
+    "label": "AMP_Comments_EL27-11.pdf",
+    "bytes": 705895,
+    "sha256": "c88a2d2a9c4acef334ad5291d3429a56bd13b9351d6c3dc2d04b5686037fd975",
+    "text": "sources/filings/text/20261221-5447_001.txt",
+    "pages": 24
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "American Municipal Power, Inc."
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5454",
+  "dockets": [
+   "EL26-68-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Invenergy Wind Development North America LLCInvenergy Solar Development North America LLCInvenergy Thermal Development Holdings LLC ,",
+  "description": "Request for Clarification and Comments of Invenergy Wind Development North America LLC, et al. on the response of Southwest Power Pool, Inc. filed on 11/20/2026 under EL26-68.",
+  "title": "Request for Clarification and Comments of Invenergy Wind Development North America LLC, et al. on the response of Southwest Power Pool, Inc. filed on 11/20/2026",
+  "kind": "rehearing request",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5454",
+  "files": [
+   {
+    "label": "2026 1221 Invenergy Request for Clarification and Comments in Docket No. EL26-68.pdf",
+    "bytes": 143778,
+    "sha256": "2f4561655b0c085fb0a126862d1c507fed645243791e0f3f71ec5e0fde1ad598",
+    "text": "sources/filings/text/20261221-5454_001.txt",
+    "pages": 8
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Invenergy Wind Development North America LLC",
+    "Invenergy Solar Development North America LLC",
+    "Invenergy Thermal Development Holdings LLC"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5455",
+  "dockets": [
+   "EL26-68-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Advanced Power AllianceEARTHJUSTICEFresh Energy ,Natural Resources Defense Council ,Sustainable FERC Project ,Sierra Club ,",
+  "description": "Response Comments and Request for Clarification of Advanced Power Alliance, et al. related to abeyance in response to FERC’s 06/18/2026 order to show cause etc. under EL26-68.",
+  "title": "Response Comments and Request for Clarification of Advanced Power Alliance, et al. related to abeyance in response to FERC’s 06/18/2026 order to show cause etc",
+  "kind": "rehearing request",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5455",
+  "files": [
+   {
+    "label": "EL26-68 response comments Clean Energy Advocates.pdf",
+    "bytes": 220332,
+    "sha256": "24ecc7496baf5ce4e61f271be2f9e2d5eb12fb223152a1075b26c6b98bcc6464",
+    "text": "sources/filings/text/20261221-5455_001.txt",
+    "pages": 8
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Advanced Power Alliance",
+    "EARTHJUSTICE",
+    "Fresh Energy",
+    "Natural Resources Defense Council",
+    "Sustainable FERC Project",
+    "Sierra Club"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5458",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Monitoring Analytics, LLC",
+  "description": "Comments of the Independent Market Monitor for PJM in response to the Complaint of Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Comments of the Independent Market Monitor for PJM in response to the Complaint of Exelon Corporation against PJM Interconnection, L.L.C",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5458",
+  "files": [
+   {
+    "label": "2026-12-21 IMM Comments re Exelon Prompt Auction Complaint (EL27-11)-AS FILED.pdf",
+    "bytes": 261738,
+    "sha256": "aa341f7bae4c2b6441f23da74cf8fffa192c19def88905c3b1767392962fd239",
+    "text": "sources/filings/text/20261221-5458_001.txt",
+    "pages": 22
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Monitoring Analytics, LLC"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5461",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "East Kentucky Power Cooperative, Inc.",
+  "description": "Comments of East Kentucky Power Cooperative, Inc. addressing the complaint filed by Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Comments of East Kentucky Power Cooperative, Inc. addressing the complaint filed by Exelon Corporation against PJM Interconnection, L.L.C",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5461",
+  "files": [
+   {
+    "label": "EKPC  - EL27-11 - Comments on Exelon Complaint (final 2026-12-21).pdf",
+    "bytes": 2141669,
+    "sha256": "dd4332ada14c4c84fbd5a06b8d38ef6280b6bd1241a6a829d3091d6c5db49034",
+    "text": "sources/filings/text/20261221-5461_001.txt",
+    "pages": 60
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "East Kentucky Power Cooperative, Inc."
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5477",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "Constellation Energy Generation, LLC",
+  "description": "Protest of Constellation Energy Generation, LLC re the 11/03/2026 Complaint filed by Exelon Corporation against PJM Interconnection, L.L.C. under EL27-11.",
+  "title": "Protest of Constellation Energy Generation, LLC re the 11/03/2026 Complaint filed by Exelon Corporation against PJM Interconnection, L.L.C",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5477",
+  "files": [
+   {
+    "label": "Final Docket No. EL27-11_Constellation Protest.pdf",
+    "bytes": 290740,
+    "sha256": "2396a3102e3c1129a697e1ace494eb7212ae5d057750741107723e42eea2a4aa",
+    "text": "sources/filings/text/20261221-5477_001.txt",
+    "pages": 21
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Constellation Energy Generation, LLC"
+   ]
+  }
+ },
+ {
+  "accession": "20261221-5479",
+  "dockets": [
+   "EL27-11-000"
+  ],
+  "filed": "2026-12-21",
+  "filer": "CPV Power Holdings, LP",
+  "description": "Motion to Intervene and Protest of CPV Power Holdings, LP in response to the 11/03/2026 Complaint of Exelon Corporation against PJM Interconnection, L.L.C. re Reliability Pricing Model’s forward design under EL27-11.",
+  "title": "Motion to Intervene and Protest of CPV Power Holdings, LP in response to the 11/03/2026 Complaint of Exelon Corporation against PJM Interconnection, L.L.C.…",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5479",
+  "files": [
+   {
+    "label": "2026 1221 CPV Protest of Exelon Complaint EL27-11.pdf",
+    "bytes": 203669,
+    "sha256": "81fdb7dc030e172b75e4480bb45e751896719fd358507462d34236c8c5f22cad",
+    "text": "sources/filings/text/20261221-5479_001.txt",
+    "pages": 19
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "CPV Power Holdings, LP"
+   ]
+  }
+ },
+ {
+  "accession": "20261222-5022",
+  "dockets": [
+   "ER27-531-000"
+  ],
+  "filed": "2026-12-22",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Waydell D. Carvalho re PJM Interconnection, L.L.C.’s proposed rules for large electricity users under ER27-531.",
+  "title": "Comments of Waydell D. Carvalho re PJM Interconnection, L.L.C.’s proposed rules for large electricity users",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261222-5022",
+  "files": [
+   {
+    "label": "Carvalho_Comment_ER27-531-000.pdf",
+    "bytes": 14883,
+    "sha256": "679ba6f1496ea11c57a408626475b74b620bf5ec2daa22edaee038d1a1164e0d",
+    "text": "sources/filings/text/20261222-5022_001.txt",
+    "pages": 1
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Individual No Affiliation"
+   ]
+  }
  }
 ]

@@ -1,0 +1,139 @@
+{
+  "accession": "20261217-5511",
+  "filer": "Data Center Coalition",
+  "org_type": "trade_assoc",
+  "target": "NERC's proposed computational load reliability standards",
+  "overall_summary": "The Data Center Coalition says it supports standards that give clear notice of obligations, but that NERC's proposal would bind owners who built without the capabilities it requires. It asks FERC to direct targeted changes on implementation time, multi-tenant sites, operating instructions, disturbance monitoring and modeling data, and to remand a standard where a targeted change cannot be made.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "thousands of data centers across the country have designed, financed, and/or constructed their facilities without the capabilities necessary to comply with the Reliability Standards that have been proposed in this Petition",
+      "concern": "Existing data centers were built without the capabilities the standards need.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "the leases that data center developers have executed with tenants often provide them with no right to exercise control over tenants’ computing activities",
+      "concern": "Site owners often cannot control tenants' computing.",
+      "bins": [
+        "th:registry",
+        "topic:multi-tenant"
+      ],
+      "page": 7
+    },
+    {
+      "id": 3,
+      "text": "NERC proposes only to give Computational Load Owners a total of six months after relevant Transmission Planners and Planning Coordinators issue their specifications to comply",
+      "concern": "Six months is too short to meet the modeling standard.",
+      "bins": [
+        "pr:study",
+        "th:procedure"
+      ],
+      "page": 9
+    },
+    {
+      "id": 4,
+      "text": "CLO-002-1 nonetheless would hold the operator accountable for Operating Instructions it may have no authority to carry out.",
+      "concern": "Operators could be held to instructions they cannot carry out.",
+      "bins": [
+        "topic:multi-tenant",
+        "pr:flex"
+      ],
+      "page": 10
+    },
+    {
+      "id": 5,
+      "text": "Where a targeted modification cannot be developed, the Commission should remand the relevant standard to NERC with guidance.",
+      "concern": "Remand a standard if a targeted change cannot be made.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 10
+    },
+    {
+      "id": 6,
+      "text": "DCC respectfully requests that the Commission direct NERC to modify CLO-001-1 to establish a minimum data set comparable to MOD-032 Attachment 1.",
+      "concern": "The modeling standard should set a minimum data set.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 43
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Standards for data centers in principle",
+      "stance": "mixed",
+      "description": "The coalition supports standards with clear notice of obligations but says these assume an owner controls equipment and information it often does not.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Targeted changes or a remand",
+      "stance": "mixed",
+      "description": "It asks FERC to direct targeted changes, longer implementation schedules and exemption mechanisms, and to remand a standard where a change cannot be developed.",
+      "quote_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "key": "topic:multi-tenant",
+      "name": "Clarify duties at multi-tenant sites",
+      "stance": "support",
+      "description": "It asks FERC to have NERC clarify how the obligations apply where tenants control the computing equipment.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Set minimum modeling data and allow more time",
+      "stance": "support",
+      "description": "It asks for a minimum modeling data set and says six months after specifications issue is too short.",
+      "quote_ids": [
+        3,
+        6
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Limit operating instructions to actual authority",
+      "stance": "support",
+      "description": "It asks that an operator's duty be defined by its actual authority and capability.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261217-5511",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filed": "2026-12-17",
+  "source_text": "sources/filings/text/20261217-5511_001.txt",
+  "lenses": {
+    "pr": [
+      "flex",
+      "study"
+    ],
+    "th": [
+      "procedure",
+      "registry"
+    ],
+    "rg": []
+  }
+}

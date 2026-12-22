@@ -1,0 +1,692 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+PJM Interconnection, L.L.C. 
+Docket No. EL27-11-000 
+ 
+COMMENTS OF THE JOINT CONSUMER ADVOCATES 
+Pursuant to the Federal Energy Regulatory Commission’s (“Commission”) November 13, 
+2026, Notice,1 the Delaware Division of the Public Advocate, Illinois Citizens Utility Board, 
+Office of the Illinois Attorney General, Maryland Office of the People’s Counsel, and New Jersey 
+Division of Rate Counsel (“Joint Consumer Advocates”)2 submit this comment on the November 
+3, 2026 Complaint by Exelon Corporation (“Exelon”) under Section 206 of the Federal Power Act 
+(“FPA”).3 
+SUMMARY 
+The Joint Consumer Advocates agree with the Complaint’s assertion that the status quo 
+Reliability Pricing Model (“RPM”) as set forth in Attachment DD to PJM’s Open Access 
+Transmission Tariff (the “Tariff”) is unjust and unreasonable. The Base Residual Auction (“BRA”) 
+for the 2030/2031 Delivery Year that is scheduled to be held in May 2027 must be postponed given 
+the likelihood of vastly overstated load forecasts and the inability for new supply to meet the 
+expected demand. The Commission’s “first and foremost duty” under the FPA is to “protect 
+ 
+1 Exelon Corporation v. PJM Interconnection, L.L.C., Docket No. EL27-11-000, Notice Establishing Comment Period 
+(Nov. 13, 2026) (“Notice”). 
+2 Each of the Consumer Advocates has separately and timely moved for leave to intervene in this proceeding. 
+3 Exelon Corporation v. PJM Interconnection, L.L.C., Docket No. EL27-11-000, Complaint Requesting Fast Track 
+Processing of Exelon Corporation (Nov. 3, 2026) (“Complaint”).
+--- PAGE 2 ---
+2 
+ 
+consumers from unjust and unreasonable rates.”4 If the 2030/2031 BRA is allowed to proceed 
+under existing rules, it will result in excessive capacity charges that will be paid for by all 
+customers in the PJM region, resulting in a massive wealth transfer based on shortage pricing 
+caused by potentially overstated data center demand.5 The PJM Tariff is unjust and unreasonable, 
+and the Commission cannot let the BRA proceed in May 2027 without a delay to allow for the 
+necessary incorporation of multiple reforms to its structure. 
+At root, the issue is massive amounts of speculative demand from large data centers and 
+the inability of new entry to meet that demand. When the fundamental premise underlying the 
+BRA—the three-year forward load forecast, providing an adequate lead time for supply resources, 
+including new entrants, to participate—has broken down, it is not sending a meaningful price 
+signal. Indeed, in approving the price collar extension to the Base Residual Auction for the 
+2029/2030 Delivery Year (“the December 2026 BRA”), the Commission refused to entertain the 
+fiction that the BRA price is just and reasonable when it results from a market where the demand 
+forecast is a moving target with extreme and uncertain trajectories and supply is barely moving at 
+all.6 For the reasons explained in these Comments, the Commission should likewise find that the 
+Base Residual Auction for the 2030/2031 Delivery Year, which is scheduled to be held in May 
+2027 (referred to herein as the “May 2027 Auction” or “May 2027 BRA”), cannot proceed as 
+scheduled under the current terms of the PJM Tariff. The same infirmities affecting the December 
+2026 BRA similarly taint the May 2027 BRA, given its current schedule and structure. 
+ 
+4 Morgan Stanley Cap. Grp. v. Pub. Util. Dist. No. 1 of Snohomish Cty., 554 U.S. 527, 551 (2008). See also Atl. Ref. 
+Co. v. Pub. Serv. Comm’n of N.Y., 360 U.S. 378, 388 (1959) (The FPA’s sister Act, the Natural Gas Act, was “framed 
+as to afford consumers a complete, permanent and effective bond of protection from excessive rates and charges.”). 
+5 Monitoring Analytics, LLC, Independent Market Monitor for PJM, State of the Market Report for PJM: January 
+through September (Nov. 12, 2026) (hereinafter, “IMM State of the Market Report”), page 3. 
+6 See PJM Interconnection, L.L.C., 195 FERC ¶ 61,076.
+--- PAGE 3 ---
+3 
+ 
+COMMENTS 
+I. 
+THE EXELON COMPLAINT DEMONSTRATES THAT THE PJM TARIFF IS 
+UNJUST AND UNREASONABLE. 
+Exelon is correct that the current three-year forward period of PJM’s Reliability Pricing 
+Model (“RPM”) is no longer just and reasonable. The Complaint demonstrates that the 
+fundamental premises underlying the BRA have buckled under the weight of massive and 
+speculative data center demand. As a result, holding the 2030/2031 BRA in May 2027 would result 
+in excessive capacity charges.  
+The current RPM construct was established based on a fundamental balancing of risks.7 
+Uncertainty, even inaccuracy, is inherent when forecasting demand three years into the future.8 
+But historically, such inaccuracy did not materially impair market outcomes because load growth 
+was relatively modest, even flat, for much of the period since the RPM’s inception. Moreover, the 
+risks associated with inaccurate load forecasts were offset by providing supply resources, including 
+new entrants, sufficient lead time, through a three year forward procurement (ahead of the 
+beginning of the commitment period, i.e., the delivery year), to participate in the BRA and respond 
+to its clearing price signal. The Complaint demonstrates that the findings underlying this balancing 
+of risks no longer hold. 
+First, the load forecasts upon which the three-year forward BRA is based are simply 
+unreliable as a result of speculative data center demand. PJM acknowledges that load growth from 
+data centers is expected to be immense. PJM already “hosts the largest concentration of data center 
+load in the world” and it has predicted that its system peak, which it measured at more than 168 
+GW in 2026, will grow “32 [GW] from 2024 to 2030, 30 GW of which is projected to be from 
+ 
+7 See Complaint at 13–14 and the documents cited therein. 
+8 Complaint at 14.
+--- PAGE 4 ---
+4 
+ 
+data centers.”9 Recent history has shown that the timing and magnitude of this expected load 
+growth is also extremely uncertain. The Complaint, supported by the Nicholson Affidavit, shows 
+that BRAs held on the full three-year forward schedule have been less accurate, have had a clear 
+tendency to overestimate demand, and have resulted in significant downward adjustments by the 
+time of the third Incremental Auction, which is typically held four months prior to the start of the 
+delivery year.10 BRAs held closer to the beginning of the delivery year have seen much smaller 
+adjustments, indicating that the forecasts for such BRAs have been more accurate.11  
+Although load forecasts conducted closer to the start of the delivery year have tended to be 
+more accurate, even near-term forecasts are highly uncertain as a result of data center load. As Dr. 
+Nicholson explains, PJM is in the process of collecting Load Adjustments for the January 2027 
+load forecast, which will be used in the May 2027 BRA. These Load Adjustments are changes to 
+load for the delivery year that electric distribution companies are aware of or anticipate but which 
+may not be captured in the load forecast.12 They are overwhelmingly comprised of increased 
+interconnection requests from data centers.13 An analysis conducted for PJM by Charles River 
+Associates modeled a range of data center forecasts based on certain variables, including the 
+impact of data center moratoria, changes in demand for data center compute capacity, and supply 
+chain and siting constraints.14 The “Hard Supply Constraint” scenario, which assumes that 
+ 
+9 IRAS Transmittal Letter at 13. See also “PJM Serves Load Through Record-Breaking July Heat,” PJM Inside Lines 
+(Jul. 10, 2026) (“PJM reached an all-time peak load estimated 168,158 MW between 5-6 p.m. July 2 according to 
+preliminary figures that factor in demand response programs that serve to suppress electricity demand.”) 
+10 Complaint at 17 (citing Nicholson Aff. ¶¶ 15–16, Figure 2).  
+11 Id. at 17–18. 
+12 PJM Manual 19: Load Forecasting and Analysis, Revision 39, Effective Date June 30, 2026, page 14. 
+13 Nicholson Aff. ¶ 25. 
+14 Id. ¶ 26 (citing Charles River Associates, Load Analysis Subcommittee Meeting, at 13, 17 (Nov. 2, 2026), 
+https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20261102/20261102-item-03---
+charles-river-associates-review-of-data-center-forecast.pdf).
+--- PAGE 5 ---
+5 
+ 
+constraints to building new supply will limit data center demand growth, shows that data center 
+peak demand could be as much as 20 GW lower in 2030 than PJM’s current projections.15  
+More concretely, several utilities have revised their data center demand forecasts 
+downward recently. For example, PPL Electric, FirstEnergy, and AES Ohio reduced their near-
+term large load forecasts by 6.5 GW,16 and Exelon reduced its “high probability” data center 
+forecast by 7 GW between the end of 2025 and July 2026.17 Just this month, a data center developer 
+in West Virginia postponed a potential 8 GW project due to an inability to shore up financing.18 
+Simply put, the prevalence of projected data center load has made PJM’s load forecast subject to 
+a wide range of uncertainty, and it is likely that the amount of data center load growth expected by 
+2030 is greatly overstated. 
+Second, it is physically impossible under current circumstances for new supply resources 
+to be built within BRA’s intended three-year forward period in time to meet the forecasted demand. 
+As PJM itself has acknowledged, “The three-year forward timeline was originally established 
+because it aligned with the construction schedule of many of the resources that could be built to 
+meet the system’s resource adequacy needs, including both combustion turbine and combined 
+cycle gas turbine resources,” but now that “foundational assumption of the RPM design has been 
+ 
+15 Charles River Associates, Load Analysis Subcommittee Meeting, at 13, 17 (Nov. 2, 2026), 
+https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20261102/20261102-item-03---
+charles-river-associates-review-of-data-center-forecast.pdf. 
+16 “PJM’s revised data center backstop procurement plan reduces utility risks: ICF,” Utility Dive (Nov. 3, 2026, 
+updated Nov 4, 2026), available at https://www.utilitydive.com/news/pjm-reviseddata-center-backstop-procurement-
+ferc/873551/.  
+17 “Exelon ‘high probability’ data center load falls 40%,” Utility Dive (July 31, 2026), 
+https://www.utilitydive.com/news/exelon-data-center-load-new-jersey-battery-earnings/826686/.  
+18 “NScale’s Anthropic data center on hold as Nvidia’s austerity bites,” YahooFinance (Dec. 10, 2026), 
+https://finance.yahoo.com/technology/ai/articles/nscale-anthropic-data-center-hold-145802163.html.
+--- PAGE 6 ---
+6 
+ 
+physically broken.”19 The Complaint notes that a recent analysis found that “new large natural gas-
+fired generation projects built between 2015 and 2024 had an average timeline of 10.8 years 
+between initial submission into the queue and commercial operation.”20 In sum, constructing new 
+generation takes far longer than the three-year forward period and far longer than the estimated 
+timeline to construct a new data center.21 Thus, the new generation that the BRA is designed to 
+incentivize cannot physically respond to the price signal sent by the BRA, and it cannot respond 
+on the timeline needed to meet the forecasted demand of data centers, which are driving the 
+shortage pricing. 
+The Complaint raises important questions as to whether the foundational assumptions 
+underlying the three-year forward capacity market remain valid under current market conditions. 
+With the magnitude and uncertainty of data center load forecasts, and the inability of new supply 
+to meet those forecasts, the current BRA will not result in just and reasonable prices for customers 
+in the PJM region. The Commission must intervene to prevent inaccurate load forecasts and the 
+inability for new supply to respond to purported price signals from resulting in excessive capacity 
+charges. 
+And without such intervention, there is no question that the flaws in the existing RPM 
+described above will result in customers across the PJM footprint paying billions of dollars in 
+excessive charges for capacity. The Complaint shows that reducing the Reliability Requirement22 
+by 1% would reduce the capacity price by $120/UCAP MW-day, and reducing the Reliability 
+ 
+19 PJM, Powering Reliability Through Market Design at 18, available at https://www.pjm.com/-
+/media/DotCom/library/reports-notices/special-reports/2026/20260506-powering-reliability-through-market-
+design.pdf (hereinafter, “PJM Whitepaper”). 
+20 Complaint at 22. See also Nicholson Aff. ¶ 34 (internal citations omitted).  
+21 PJM Whitepaper at 18. 
+22 The Reliability Requirement is essentially the amount of capacity that PJM must procure through the BRA and is 
+based on the peak load forecast.
+--- PAGE 7 ---
+7 
+ 
+Requirement by 2% would reduce the price by $120-220/UCAP MW-day.23 In other words, 
+overestimating the load forecast by 1-2% could result in an increase in capacity prices of $120-
+220/UCAP MW-day. A 1-2% overestimation of expected load is “consistent with historically 
+observed forecast errors within a three-year forecast horizon in the 2016/17 through 2022/23 
+BRAs,” and this is all but certain to be exacerbated with the rapid addition of data center loads to 
+the forecast.24 Thus, the current terms of the PJM Tariff will likely result in customers paying at 
+least $6 to $12 billion more in capacity charges than they would have if the forecasts were 
+accurate.25  
+The PJM Independent Market Monitor’s (“IMM”) most recent State of the Market report 
+backs this up. According to the IMM, “The inclusion of data centers in PJM’s Capacity Market 
+has resulted in an irreversible increase of $29.4 billion in capacity market costs for all customers 
+to date, with more costs to come.”26 The IMM warned that holding the 2029/2030 BRA, even 
+subject to the cap, would result in $5 billion to $10 billion in higher capacity costs to all 
+customers.27 These excessive costs could only be expected to rise in the 2030/2031 Delivery Year 
+if the BRA is allowed to proceed in May 2027 given that it is currently not subject to a cap. As the 
+Complaint makes clear, this is not sending a meaningful price signal because of the uncertainty 
+around the load forecast and the physical impossibility for new entrants to respond under current 
+market conditions. Thus, the Commission cannot simply allow capacity prices to rise unchecked. 
+ 
+ 
+23 Complaint at 21. 
+24 Id. at 20. 
+25 Id. at 21. 
+26 IMM State of the Market Report at 1.  
+27 Id.
+--- PAGE 8 ---
+8 
+ 
+ 
+II. 
+THE COMMISSION MUST DELAY THE MAY 2027 BRA FOR DELIVERY YEAR 
+2030/2031 UNTIL A JUST AND REASONABLE RATE CAN BE IMPLEMENTED. 
+The 2030/2031 BRA cannot proceed as scheduled in May 2027 given the flaws in its 
+existing design. PJM appears to agree. On December 16, PJM released a “Powering Reliability 
+Through Market Design Road Map” in which it states it will file a proposal by February 2027 to 
+reform the auction schedule and move to a prompt auction for the 2030/2031 Delivery Year.28 
+PJM has chosen the timing of this filing, in part, for the same reasons that led Exelon to file the 
+Complaint. Rather than blindly forge ahead with a flawed auction in May 2027, PJM intends to 
+seek time to holistically reconsider the design of the BRA.  
+A. 
+A decisive move to a prompt auction in response to this Complaint would be 
+premature. 
+The Joint Consumer Advocates take no position at this time on whether a prompt auction 
+would be just and reasonable. But given that PJM itself intends to propose a move to a prompt 
+auction as part of a broader framework of reforms to the capacity market, Joint Consumer 
+Advocates advise caution in establishing a prompt auction as a replacement rate in response to the 
+Complaint in this docket. Changing this one aspect of the market design without considering the 
+impact on the market framework as a whole may have unintended consequences. This Section 
+introduces just of some of the important issues that would need thorough review and evaluation 
+before changing the current design of PJM’s capacity auction to a prompt market.  
+ 
+28 PJM Interconnection, LLC, Powering Reliability Through Market Design Road Map, page 4 (Dec. 16, 2026), 
+available at https://www.pjm.com/-/media/DotCom/committees-groups/committees/mrc/2026/20261216/20261216-
+item-07---1-powering-reliability-through-market-design-road-map.pdf.
+--- PAGE 9 ---
+9 
+ 
+1. 
+A prompt auction design exacerbates inefficient retirement and 
+maintenance decisions. 
+A prompt capacity auction creates a fundamental disconnect between capacity price 
+formation and the timing of decisions concerning resource retirement, major maintenance and 
+capital refurbishment. These decisions frequently must be made a year or more before the start of 
+the delivery period. Under a forward auction (i.e., one conducted well in advance of the start of 
+the commitment period for resources clearing in the auction), generation owners have more timely 
+price information and better visibility into the capacity revenues that will be available to justify 
+critical expenditures to complete necessary maintenance and capital improvements and, ultimately, 
+to support decisions about whether to continue operations or retire. Under a prompt auction by 
+contrast, resource owners must make these decisions based on uncertain expectations of future 
+capacity revenues. Their investment decisions are only timely for the delivery period when made 
+before the prompt auction occurs and, therefore, before the future capacity revenues are known. 
+Consequently, economically valuable resources may retire that would otherwise have remained 
+operational, while other resources may incur expenditures that subsequent capacity revenues do 
+not justify.  
+2. 
+A prompt market design diminishes the forward capacity investment signal 
+and forward commitment. 
+The three-year-forward capacity auction (or a longer advance commitment than that 
+afforded by a prompt procurement) provides both a forward investment signal and a financially 
+binding commitment to purchase capacity for a future delivery year. Although a single year of 
+guaranteed capacity revenues (a feature of the current RPM design) is unlikely, by itself, to support 
+the financing of new generation, it nevertheless reduces investment uncertainty and provides 
+information concerning the prospective value of capacity when compared to a prompt 
+procurement. Eliminating this advance commitment and shifting to a prompt auction design
+--- PAGE 10 ---
+10 
+ 
+increases developers' dependence on forecasts of future capacity prices, which are themselves 
+subject to considerable market and regulatory uncertainty.  
+In a prompt auction, high capacity prices indicate that investment should already have 
+occurred, rather than providing a timely economic signal to undertake that investment. In contrast, 
+high prices in a forward auction provide a firm financial indication of future resource inadequacy. 
+While three years may be too short a period to construct most types of new capacity, a prompt 
+auction eliminates this opportunity entirely. Without some type of forward procurement, PJM may 
+be compelled to fall back on additional administrative reliability backstop procurements. 
+3. 
+The net Energy and Ancillary Services (“E&AS”) revenue offset to Net 
+CONE must be revisited. 
+Transitioning to a prompt auction requires reconsideration of the methodology for 
+calculating the E&AS Revenue Offset, a fundamental determinant of Net CONE and the Variable 
+Resource Requirement (VRR) curve, which comprise critical parameters of the BRA. In 
+calculating the E&AS offset to Net CONE, PJM currently employs forward electricity and natural 
+gas prices averaged over thirty trading days ending 180 days before the BRA. Retaining this 
+methodology under a prompt auction could result in using forward contracts six months in advance 
+of a six-month delivery period, while much more recent forward contracts are traded which would 
+result in more accurate forecasts. As a result, the E&AS offset rules would have to be revisited.  
+4. 
+A prompt auction exacerbates the market power problems infecting the 
+RPM. 
+The IMM has observed many times that the RPM, as a matter of structure, is rife with the 
+potential for the exercise of undue market power by generator resources.29 A prompt market could 
+ 
+29  See, e.g., IMM State of the Market Report at 10 (“Structural market power is endemic to the capacity market.”). 
+The RPM procurement for locational deliverability areas and the overall PJM capacity market failed the three pivotal 
+supplier test. Id. Lack of any new entry (or its potential), as a practical matter entrenched by a prompt auction, could 
+embed this failure into the market design).
+--- PAGE 11 ---
+11 
+ 
+significantly exacerbate this problem in circumstances (such as those that appear to be facing PJM 
+currently) where demand outruns supply. Running of the prompt auction immediately before the 
+beginning of the delivery year effectively precludes the development of additional supply to 
+participate in the BRA and to provide competitive alternatives to existing supply bidding into the 
+BRA. 
+These potentially adverse aspects of a prompt market weigh against the benefits asserted 
+by Exelon to arise from a prompt market design. At the very least, they demonstrate the risks of 
+switching to a prompt auction without considering the impact of such a change on other aspects of 
+the market’s design. Accordingly, the Commission, under the authority granted it by Section 206 
+of the FPA, should conduct an investigation of, and otherwise direct PJM to undertake a thorough 
+and robust review of, alternatives to the current RPM auction design, including but not necessarily 
+limited to adoption of the prompt market design advanced by Exelon.  
+B. 
+The Commission should postpone the May 2027 Auction to allow time to improve 
+the load forecast and consider proposed changes to the BRA design. 
+While the Complaint’s preferred solution is a prompt auction, it properly acknowledges 
+that the Commission has broad discretion to order a just and reasonable replacement rate.30 Such 
+a rate would, at the very least, delay the May 2027 BRA until the load forecast issues identified in 
+the Complaint can be addressed. There are several recent developments, including pending and 
+forthcoming filings, that could materially impact the May 2027 BRA, especially the core 
+uncertainty of data center loads. While we highlight certain of these developments in this Section, 
+we also provide a table, attached hereto as Appendix A, which contains a non-exclusive list of 
+ongoing efforts by PJM to address various aspects of its capacity market. A rationally structured 
+ 
+30 Complaint at 6 (citing Niagara Mohawk Power Corp. v. FPC, 379 F.2d 153, 159 (D.C. Cir. 1967) (“[T]he breadth 
+of agency discretion is, if anything, at zenith when the action assailed relates primarily . . . to the fashioning of policies, 
+remedies and sanctions . . . in order to arrive at maximum effectuation of Congressional objectives.”)).
+--- PAGE 12 ---
+12 
+ 
+BRA needs to account for the outcome of these proceedings. The current schedule in the PJM 
+Tariff, under which the BRA for the 2030/2031 Delivery Year will be held in May 2027, does not 
+afford adequate time to account for these developments and reconfigure the BRA accordingly. 
+Therefore, the auction must be delayed. 
+Among the benefits of delaying the auction is allowing protections against speculative data 
+center load to take effect, which would ensure a more accurate load forecast for the BRA. For 
+example, PJM has discussed filing an updated Interim Resource Adequacy Service (“IRAS”) 
+proposal.31 As presented to stakeholders, this proposal would separate firm and non-firm 
+transmission service for delivery years beginning with the 2030/2031 Delivery Year.32 While this 
+proposal is not yet final, PJM is contemplating a process by which the Eligible Customers for 
+Large Loads that go into service after June 1, 2027, would be required to bring their own new 
+capacity or be subject to interruptible service.33 Crucially, Large Loads that do not have firm 
+transmission service (i.e., that do not bring their own new capacity) would not be included in the 
+RPM modeling.34 Thus, IRAS could significantly impact the 2030/2031 BRA by ensuring that 
+data center load, which is the overwhelming source of load growth and forecast uncertainty, is 
+either matched with the capacity needed to serve it or excluded from RPM modeling.35 
+ 
+31 Presentation of Tim Horger, Sr. Director, Forward Market Options, titled Interim Resource Adequacy Service 
+(IRAS) Workshop Updated Proposal (Dec. 14, 2026), https://www.pjm.com/-/media/DotCom/committees-
+groups/cifp-rbp/2026/20261214/20261214-item-01---interim-resource-adequacy-service-updated-proposal---
+presentation.pdf.  
+32 Id. at 18. 
+33 Id. at 10. Under PJM’s proposal, beginning in 2028 all large loads would be studied under its proposed Fast 
+Energization process and would select one of PJM’s four transmission products (NITS, I-NITS, FCD, and NFCD). To 
+receive firm transmission service, a large load must bring its own new capacity, which will be studied together with 
+the load addition as part of PJM’s proposed Fast Energization process. Prior to the implementation of the Fast 
+Energization process, PJM proposes a transition period which would likewise require the large load to bring its own 
+new capacity (which will be studied through existing generator interconnection processes) or be subject to interruptible 
+service. 
+34 Id. at 5. 
+35 Id.
+--- PAGE 13 ---
+13 
+ 
+The recently enacted Bipartisan American Affordability and Jobs Act of 2026 (“BAAJA”) 
+implements changes to transmission cost allocation and establishes a Ratepayer Protection Floor.36 
+This new legislation will require computational load entities (i.e., data centers) to pay both 
+embedded and incremental transmission costs.37 It further provides that the “all costs to construct, 
+own, and operate power generation or storage resource and electric transmission and distribution 
+services associated with serving the computational load site” cannot be allocated to any customer 
+other than a computational load owner or computational load operator.38 By requiring standardized 
+and secured commitments from data centers that they will pay for the infrastructure needed to 
+serve them, BAAJA will likely reduce speculative load requests and improve load forecasts once 
+implemented. 
+Several states in the PJM footprint have also established, or are considering, requirements 
+that data centers and other large loads bring their own new capacity. For example, the Illinois 
+Commerce Commission (“ICC”) has opened an investigation in Commonwealth Edison 
+Company’s large load tariffs under which the ICC is considering additional protections against 
+cost-shifting as well as potential bring-your-own-new-capacity (“BYONC”) requirements.39 
+Similarly, the Illinois General Assembly is considering legislation to impose BYONC 
+requirements and other consumer protections on data centers.40  Maryland has enacted legislation 
+and is developing regulations addressing large loads, paralleling efforts made in Illinois and 
+ 
+36 See BAAJA, Section 2107. 
+37 BAAJA, Section 2107(a) 
+38 BAAJA, Section 2107(b). 
+39 See Investigation of possible ratepayer protections and cost recovery mechanisms for servicing large demand 
+project applicants or customers of Commonwealth Edison Company, ICC Docket No. 26-0364. 
+40 See, e.g. Illinois HB 5846, available at 
+https://www.ilga.gov/Legislation/BillStatus?DocNum=5846&GAID=18&DocTypeID=HB&LegId=169310&Sessio
+nID=114.
+--- PAGE 14 ---
+14 
+ 
+elsewhere.41 Delaware has enacted cost shifting, load forecasting, and BYONC legislation, is in 
+the process of promulgating regulations to implement the legislation, and has an open large load 
+tariff docket before its Public Service Commission (currently stayed pending issuance of 
+regulations).42 Even as the Commission takes bold actions of its own to address the impact of data 
+centers, postponing the May 2027 BRA would allow these efforts and others to succeed. 
+C. 
+If the Commission does not postpone the May 2027 BRA, it must extend the price 
+cap. 
+An alternative to delaying the auction would be to extend the price cap (a component of 
+the previously approved price collar) that has applied to the past four BRAs. The Commission 
+previously accepted the price collar as a response to the very conditions that the Exelon Complaint 
+once again highlights. In a recent letter to the PJM Board, the Organization of PJM States, Inc. 
+(“OPSI”) stated that running the May 2027 BRA on schedule but extending the price collar to the 
+2030/2031 Delivery Year would be its “first preference.”43 Joint Consumer Advocates agree that, 
+if the May 2027 BRA were to move forward as scheduled, the cap should be extended to mitigate 
+the concerns that are at the heart of the Complaint, namely the likelihood that the load forecast is 
+overstated and the inability in any case for new supply to meaningfully respond to the inflated 
+clearing price.  
+ 
+41 See, Maryland Public Utilities Article, §4-212, enacted by the Maryland 2025 Next Generation Energy Act as 
+revised by the Maryland 2026 Utility Relief Act; Maryland Public Service Commission, Administrative Docket PC72 
+(Large Load Customer Regulations and Tariffs for Interconnecting to the Electric System Servicing Maryland). 
+42 
+See 
+Delaware 
+House 
+Bill 
+445 
+(passed 
+and 
+signed 
+in 
+2026), 
+available 
+at 
+https://legis.delaware.gov/BillDetail?LegislationId=143386; Delaware Senate Bill 308 (passed and signed in 2026), 
+available at https://legis.delaware.gov/BillDetail?LegislationId=143252; Delaware House Bill 233 (passed and signed 
+in 2026), available at https://legis.delaware.gov/BillDetail?LegislationId=143381; Delaware Public Service 
+Commission docket 25-0826; Delaware Public Service Commission docket Reg. 3015; Delaware Public Service 
+Commission docket Reg. 3016. 
+43 OPSI Letter to PJM Board of Managers dated Dec. 14, 2026, available at https://www.pjm.com/-
+/media/DotCom/about-pjm/who-we-are/public-disclosures/2026/20261215-opsi-letter-to-the-pjm-board-re-the-may-
+2027-bra.pdf. In the alternative, OPSI recommends a one-year delay to May 2028.
+--- PAGE 15 ---
+15 
+ 
+The underlying conditions and rationale that led to the BRA price collar in previous 
+auctions remain applicable, but rather than extend the status quo for yet another delivery year, the 
+Commission should take this opportunity to examine root causes. In April 2026, the Commission 
+recognized the need for a comprehensive review of PJM’s capacity market design, rather than a 
+patchwork approach.44 It was in this context that the Commission accepted PJM's proposal to 
+extend the capacity market price collar through the 2029/2030 Delivery Year.  The Commission 
+explicitly recognized the need for temporary price stability while PJM reviewed its market design.   
+Thus, if the Commission does not postpone the May 2027 BRA, it must extend the price 
+cap component of the price collar. The circumstances that justified that extension have not 
+ameliorated, as both supply and demand conditions are unchanged. As explained above, the supply 
+chain for generation remains highly constrained. Likewise, PJM’s efforts to address large load 
+additions and the distorting impacts they have had on the capacity market remain ongoing. PJM 
+has filed, or intends to file, responses to the Commission’s orders regarding its Reliability 
+Backstop Procurement and IRAS proposals. Thus, PJM has not yet completed the Reliability 
+Backstop Procurement, obtained approval of its revised IRAS proposal, or developed the 
+substantive reforms identified in its Powering Reliability Through Market Design Road Map. Yet 
+each of these is visible on the horizon. The Commission has also not resolved the pending 
+complaint filed by certain consumer advocates’ offices regarding the treatment of data center 
+demand.45 Allowing the May 2027 BRA to proceeding without the price cap before these issues 
+ 
+44 PJM Interconnection, L.L.C., 195 FERC ¶ 61,076 at P 51 (Docket No. ER26-1556-000). 
+45 See Office of Ohio Consumers’ Counsel et al. v. PJM Interconnection, L.L.C., Docket No. EL27-21-000, Complaint 
+of Joint Consumer Advocates and Urgent Requests for Shortened Response and Fast Track Processing (filed Nov. 27, 
+2026).
+--- PAGE 16 ---
+16 
+ 
+have been resolved would be inconsistent with the transitional economic rationale underlying the 
+Commission’s previous decision to extend the price collar. 
+Extending the price cap would provide the Commission with time and flexibility to address 
+the underlying conditions while avoiding excessive capacity charges. If the Commission does not 
+postpone the BRA for Delivery Year 2030/2031, the Commission and PJM could effectively 
+confront two unsatisfactory alternatives. One is that PJM conducts the May 2027 BRA under 
+existing rules, exposing consumers to immense price increases and a substantial wealth transfer. 
+Another would be to move to a prompt auction, and postpone procurement for the 2030/2031 
+Delivery Year until approximately 2030, before completing the evaluation of complementary 
+market reforms. 
+Extending the price cap is another alternative. It would permit the Commission to maintain 
+transitional price protections without committing prematurely to either a prompt or a forward 
+capacity market. Importantly, an extension of the price cap need not predetermine the date on 
+which the 2030/2031 BRA is conducted. The determination of auction timing could remain a 
+separate regulatory question. This would preserve the ability of the Commission, PJM and 
+stakeholders to consider a wider range of alternatives, including prompt auctions, intermediate 
+forward periods, staged procurement, long-term contracting and hybrid capacity market designs. 
+The price cap should be temporary and expire when a comprehensive redesign of the capacity 
+market is approved for PJM.  
+As the IMM has stated, addressing the core issue of speculative data center loads “does not 
+require a continued massive wealth transfer through ongoing shortage pricing.”46 Accordingly, the 
+Commission should (1) find that the PJM Tariff in its current form is unjust and unreasonable, (2) 
+ 
+46 IMM State of the Market Report at 3.
+--- PAGE 17 ---
+17 
+ 
+postpone the May 2027 BRA, and (3) order PJM to propose revisions that would address the 
+infirmities addressed in the Complaint. In the alternative, if the Commission does not postpone the 
+May 2027 BRA, the Commission should extend the price cap for the 2030/2031 Delivery Year. 
+As the Complaint has demonstrated, running the BRA for the 2030/2031 Delivery Year under the 
+existing terms of PJM Tariff would be manifestly unjust and unreasonable. 
+CONCLUSION 
+WHEREFORE, for the foregoing reasons, Joint Consumer Advocates respectfully request 
+that the Commission grant the Complaint in part by finding that the PJM Tariff in its current form 
+is unjust and unreasonable and order a just and reasonable replacement rate that would address the 
+concerns raised in the Complaint, consistent with this Comment. 
+Respectfully submitted, 
+  /s/      Scott Metzger      
+                
+/s/   Philip Sussler 
+Susan L. Satter 
+Chief, Public Utilities Bureau 
+Scott Metzger 
+Public Utilities Policy Counsel 
+Kimberly B. Janas 
+Counsel to the Attorney General 
+OFFICE OF THE ILLINOIS 
+ATTORNEY GENERAL 
+115 South LaSalle Street, 25th Floor 
+Chicago, IL 60603 
+susan.satter@ilag.gov  
+scott.metzger@ilag.gov 
+kimberly.janas@ilag.gov 
+ 
+ 
+David S. Lapp  
+PEOPLE’S COUNSEL  
+William Fields,  
+Deputy People’s Counsel  
+Philip L. Sussler,  
+Senior Assistant People’s Counsel  
+MARYLAND OFFICE OF PEOPLE’S 
+COUNSEL  
+6 St. Paul Street, Suite 2102  
+Baltimore, Maryland 21202  
+William.Fields@maryland.gov 
+Philip.sussler@maryland.gov
+--- PAGE 18 ---
+18 
+ 
+ 
+/s/ David T. Crumplar            
+        
+DELAWARE DIVISION  
+OF THE PUBLIC ADVOCATE  
+Jameson Tweedie 
+PUBLIC ADVOCATE  
+David T. Crumplar (DE #5876)  
+Deputy Attorney General  
+820 N. French Street  
+Wilmington, DE 19801  
+Telephone: 302-577-8400  
+David.crumplar@delaware.gov    
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+December 21, 2026 
+ 
+ 
+ 
+/s/ Sarah Moskowitz           
+ 
+       
+Sarah Moskowitz 
+Executive Director 
+Eric DeBellis 
+General Counsel 
+ILLINOIS CITIZENS UTILITY BOARD 
+309 W. Washington St., Ste. 800 
+Chicago, IL 60606 
+smoskowitz@citizensutilityboard.org 
+edebellis@citizensutilityboard.org 
+ 
+ 
+ 
+ 
+/s/ T. David Wand_________ 
+Brian O. Lipman, Esq. 
+Director 
+T. David Wand, Esq. 
+Deputy Rate Counsel 
+NEW JERSEY DIVISION OF RATE 
+COUNSEL 
+140 East Front Street, 4th Fl 
+P.O. Box 003 
+Trenton, New Jersey 08625 
+blipman@rpa.nj.gov  
+dwand@rpa.nj.gov 
+dlayugan@rpa.nj.gov
+--- PAGE 19 ---
+CERTIFICATE OF SERVICE 
+ 
+I hereby certify that I have this day caused the foregoing document to be served upon each 
+person designated on the official service list compiled by the Secretary in this proceeding. 
+Dated on this 21st day of December, 2026. 
+ 
+/s/  Scott Metzger 
+ 
+Office of the Illinois Attorney General: 
+Scott Metzger 
+Public Utilities Policy Counsel 
+115 South LaSalle Street, 25th Floor 
+Chicago, IL 60603
+--- PAGE 20 ---
+APPENDIX A 
+ 
+Multiple Simultaneous Capacity Market Modification Activities 
+Exelon’s complaint comes at a time when virtually every major component of PJM’s resource 
+adequacy framework is under review. These changes will have a material impact on the parameters 
+for the conduct of any BRA. The active capacity market modification activities and their relevance 
+to EL27-11 are listed in Table 1. 
+Table 1: Outstanding Capacity Market Modification Activities 
+Initiative 
+Status 
+Relevance to EL27-11 
+Interim Resource 
+Adequacy Service 
+(IRAS) 
+Revised proposal presented 
+December 14, 2026 to 
+stakeholders; FERC filing 
+targeted for January 2027 
+Fundamentally changes the 
+determination of capacity demand 
+and the relationship between large-
+load growth and capacity supply. 
+Reliability Backstop 
+Procurement (RBP) 
+Pending proceedings in ER26-
+3380, EL26-108 and ER27-
+454 
+Provides an alternative mechanism 
+for incentivizing new generation, 
+potentially reducing the need for 
+forward capacity procurement. 
+Existing Reliability 
+Backstop Auction 
+(RBA) 
+Conditional tariff waiver 
+requested in ER27-454 
+Raises questions about how 
+prospective capacity shortages would 
+be identified and addressed under a 
+prompt auction. 
+Joint Consumer 
+Advocates' 
+complaint  
+Pending before FERC (EL27-
+21) 
+Challenges the underlying 
+determination of capacity demand, 
+independently of the timing of the 
+auction. 
+Large-load 
+transmission service 
+and Fast 
+Energization  
+Filed November 16, 2026 
+(ER27-531) (ER27-520) 
+Changes the timing and conditions 
+under which new large loads obtain 
+firm service and enter the capacity 
+market. 
+Powering Reliability 
+Through Market 
+Design Road Map 
+PJM Publication December 
+16, 2026 
+Proposes a comprehensive 
+restructuring of RPM, of which the 
+prompt auction is only one 
+component. 
+ 
+These concurrent initiatives could fundamentally change capacity supply, capacity demand, 
+resource accreditation, investment incentives and the allocation of capacity costs. It would 
+therefore be inappropriate to evaluate the merits of a prompt capacity auction, as requested by 
+Exelon, as though the remaining elements of the Reliability Pricing Model (RPM) were expected 
+to remain unchanged. 
+Absent addressing these initiatives holistically and instead considering them one-by-one will 
+require duplicative efforts by staff and intervenors. Addressing them one-by-one may also result 
+in a patchwork of solutions that do not work together.
