@@ -1,0 +1,151 @@
+{
+  "accession": "20261218-5407",
+  "filer": "ISO New England and the Participating Transmission Owners",
+  "org_type": "transmission_owner",
+  "target": "Comments and protests on ISO-NE's large load filing (ER27-484)",
+  "overall_summary": "ISO-NE and the New England transmission owners ask FERC to accept their large load filing without changes and end the show cause case. ISO-NE defends the requirement that loads bring new capacity to get firm service, with details to be filed in 2027 and service starting June 1, 2028, and commits to review the $250/MWh redispatch price. The transmission owners say their cost recovery charge prevents cost shifts under FERC's current pricing policy.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The BYONC requirement for Large Loads is central to the ISO’s plan to maintain resource adequacy for New England should Large Loads materialize.",
+      "concern": "The new capacity requirement is central to resource adequacy.",
+      "bins": [
+        "th:adequacy",
+        "rg:isone"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "BYONC is therefore not a departure from the pro forma OATT but a return to its core design, adapted for customers serving a class of load that sits outside New England’s pooled capacity construct.",
+      "concern": "The requirement fits FERC's standard tariff.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 47
+    },
+    {
+      "id": 3,
+      "text": "although the ISO commits to filing the details of the BYONC proposal in 2027, nothing stops the Commission from evaluating and accepting the just and reasonable Tariff Revisions, recognizing that the ISO does not intend to start providing the new transmission services until June 1, 2028",
+      "concern": "FERC can accept the framework now with details to follow.",
+      "bins": [
+        "th:procedure",
+        "rg:isone"
+      ],
+      "page": 50
+    },
+    {
+      "id": 4,
+      "text": "the ISO commits to reviewing the Large Load Re-Dispatch Price to ensure that it continues to be an appropriate mechanism to achieve flexibility for non-firm transmission services",
+      "concern": "ISO-NE will review the redispatch price.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 58
+    },
+    {
+      "id": 5,
+      "text": "this directive only extends to computational loads and not large loads generally, which are also covered by the Tariff Revisions",
+      "concern": "The new federal pricing directive covers computational loads only.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 74
+    },
+    {
+      "id": 6,
+      "text": "large loads would receive transmission service at a discounted rate while the applicable revenue requirement for which RNS/LNS is charged remains the same",
+      "concern": "Discounted rates would shift costs to other customers.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 84
+    },
+    {
+      "id": 7,
+      "text": "issue an order accepting the Tariff Revisions without modifications or conditions to become effective on November 14, 2026, and terminate the show cause proceeding in full",
+      "concern": "FERC should accept the filing unchanged and end the show cause case.",
+      "bins": [
+        "th:procedure",
+        "rg:isone"
+      ],
+      "page": 85
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:isone",
+      "name": "Accept the filing without changes",
+      "stance": "support",
+      "description": "ISO-NE and the transmission owners ask FERC to accept the tariff revisions without modifications or conditions.",
+      "quote_ids": [
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Keep the new capacity requirement",
+      "stance": "support",
+      "description": "ISO-NE says requiring large loads to bring new capacity is central to resource adequacy and consistent with FERC's standard tariff.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Keep price-based redispatch, with a review",
+      "stance": "support",
+      "description": "ISO-NE defends its redispatch price for non-firm service and commits to review it.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Current cost recovery prevents cost shifts",
+      "stance": "support",
+      "description": "The transmission owners say the new federal pricing directive covers computational loads only, and that discounted rates would shift costs.",
+      "quote_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Accept the framework now and end the show cause case",
+      "stance": "support",
+      "description": "ISO-NE says FERC can accept the framework before the 2027 details and asks it to end the show cause proceeding in full.",
+      "quote_ids": [
+        3,
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261218-5407",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-18",
+  "source_text": "sources/filings/text/20261218-5407_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "adequacy",
+      "procedure"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

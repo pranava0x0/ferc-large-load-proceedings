@@ -1,0 +1,164 @@
+{
+  "accession": "20261120-5436",
+  "filer": "Southwest Power Pool, Inc.",
+  "org_type": "rto_iso",
+  "target": "FERC's June 18 show cause order (EL26-68)",
+  "overall_summary": "SPP says three tariff filings and its existing tariff answer FERC's show cause order. It defends its current charges for co-located load, saying load must register, is billed on its own metered withdrawals and pays for regulation and reserves. It is not proposing a firm contract demand service, saying it has no centralized capacity market to support one. It asks FERC to hold the case until it rules on the filings and then end it.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the existing Tariff already charges all load, including Eligible Load, for regulation and other ancillary services through load ratio share allocations",
+      "concern": "Existing charges already reach co-located load.",
+      "bins": [
+        "pr:colo",
+        "pr:cost"
+      ],
+      "page": 20
+    },
+    {
+      "id": 2,
+      "text": "SPP’s Tariff contains no black start charge for any customer.",
+      "concern": "No customer pays a black start charge.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 20
+    },
+    {
+      "id": 3,
+      "text": "SPP generally does not allow netting of NITS billing.",
+      "concern": "Load generally cannot net its generation against its bill.",
+      "bins": [
+        "pr:colo",
+        "pr:cost"
+      ],
+      "page": 20
+    },
+    {
+      "id": 4,
+      "text": "SPP is not proposing a firm contract demand service because the design of that service depends on a feature SPP’s market does not have.",
+      "concern": "SPP proposes no firm contract demand service.",
+      "bins": [
+        "pr:flex",
+        "rg:spp"
+      ],
+      "page": 28
+    },
+    {
+      "id": 5,
+      "text": "Evaluation is mandatory, but deployment is not",
+      "concern": "Studies must evaluate grid technologies but need not use them.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 34
+    },
+    {
+      "id": 6,
+      "text": "Rather than adopting a separate pro forma cost recovery agreement, SPP proposes the LSHL",
+      "concern": "SPP proposes a cost cap on shared funding in place of a cost recovery agreement.",
+      "bins": [
+        "pr:cost",
+        "rg:spp"
+      ],
+      "page": 13
+    },
+    {
+      "id": 7,
+      "text": "SPP asks only that the Commission act on the Section 205 Filings before, or together with, any further action in this docket.",
+      "concern": "Rule on the three filings first.",
+      "bins": [
+        "th:procedure",
+        "rg:spp"
+      ],
+      "page": 35
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:spp",
+      "name": "SPP's filings and existing tariff",
+      "stance": "support",
+      "description": "SPP asks FERC to find the tariff just and reasonable with its three proposed filings.",
+      "quote_ids": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Keep existing rules for co-located load",
+      "stance": "support",
+      "description": "SPP says co-located load must register and is charged on its own metered withdrawals.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Charge upgrade costs above a limit to the customer",
+      "stance": "support",
+      "description": "SPP says upgrade costs above the lesser of $500,000 per MW or $25 million would be charged to the customer that caused them.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "No firm contract demand service",
+      "stance": "oppose",
+      "description": "SPP says its interim and price-based non-firm services are enough and that firm contract demand service depends on a capacity market it does not have.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study grid technologies for every large load",
+      "stance": "support",
+      "description": "SPP says each large load study must evaluate grid-enhancing technologies, with the choice of solution left to SPP.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Hold the case, then end it",
+      "stance": "support",
+      "description": "SPP asks FERC to keep the case in abeyance until it rules on the three filings, then terminate it.",
+      "quote_ids": [
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261120-5436",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-11-20",
+  "source_text": "sources/filings/text/20261120-5436_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}
