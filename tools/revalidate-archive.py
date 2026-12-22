@@ -80,12 +80,17 @@ def pdf_comparison(actual: list[str], saved: str) -> dict:
 
 
 def docx_words(path: Path) -> list[str]:
+    return words(docx_text(path))
+
+
+def docx_text(path: Path) -> str:
+    """One line per paragraph, which contact masking needs to tell one signature block from the next."""
     ns = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
     with ZipFile(path) as source:
         root = ET.fromstring(source.read("word/document.xml"))
-    runs = (el.text or "" if el.tag == ns + "t" else " " if el.tag in {ns+"p", ns+"tab", ns+"br"} else ""
+    runs = (el.text or "" if el.tag == ns + "t" else "\n" if el.tag in {ns+"p", ns+"br"} else " " if el.tag == ns+"tab" else ""
             for el in root.iter())
-    return words("".join(runs))
+    return "".join(runs)
 
 
 def words(text: str) -> list[str]:
@@ -136,7 +141,7 @@ def compare(path: Path, text: Path, header: bool = False, accession: str | None 
         if header:
             # Two provenance lines and blank line(s) precede the extracted Word document.
             body = body.partition("\n\n")[2]
-        src = words(mask_filing(" ".join(docx_words(path)), accession))
+        src = words(mask_filing(docx_text(path), accession))
         result.update(status="matches" if src and src == words(body) else "different", words=len(src))
     elif ext == ".html":
         payload = path.read_bytes()

@@ -250,7 +250,12 @@ def find_source(in_dir: Path, accession: str) -> Path | None:
 
 
 def docx_words(path: Path) -> list[str]:
-    """Portable DOCX reader (zipfile + the document XML, no macOS textutil), reduced to a word sequence.
+    return words_of(docx_text(path))
+
+
+def docx_text(path: Path) -> str:
+    """Portable DOCX reader (zipfile + the document XML, no macOS textutil), one line per paragraph: contact
+    masking reads nearby lines as one signature block.
     textutil's exact line layout cannot be reproduced off macOS, so on Linux `--check` compares DOCX
     sources word for word with this instead of byte for byte, and says so in its report."""
     import zipfile
@@ -262,9 +267,11 @@ def docx_words(path: Path) -> list[str]:
     for el in root.iter():
         if el.tag == w + "t" and el.text:
             parts.append(el.text)
-        elif el.tag in (w + "tab", w + "br", w + "p"):
+        elif el.tag == w + "tab":
             parts.append(" ")
-    return words_of("".join(parts))
+        elif el.tag in (w + "br", w + "p"):
+            parts.append("\n")
+    return "".join(parts)
 
 
 def words_of(text: str) -> list[str]:
@@ -404,7 +411,7 @@ def main() -> int:
                 continue
             committed = dest.read_text(encoding="utf-8").split("\n\n\n", 1)[-1]
             compared.append(rec["accession"])
-            if words_of(committed) == words_of(mask_filing(" ".join(docx_words(src)), rec["accession"])):
+            if words_of(committed) == words_of(mask_filing(docx_text(src), rec["accession"])):
                 wordlevel.append(rec["accession"])
                 same.append(rec["accession"])
             else:
