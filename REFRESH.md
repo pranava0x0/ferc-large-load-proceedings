@@ -1,7 +1,7 @@
 # REFRESH.md — the news refresh loop
 
 How to bring this site current. Written for the `data-refresh` skill and for a human doing it by hand.
-The design behind it is `news-tracks-plan.md` Part 4; this file is the runbook.
+The design behind it is `notes/news-tracks-plan.md` Part 4; this file is the runbook.
 
 **The site is static and baked.** There is no runtime fetching, no RSS, no cron. Freshness comes from
 running this loop and committing the result. That is deliberate (plan Part 7).
@@ -17,7 +17,7 @@ Each mechanical step has a script; the sections below explain the judgment calls
    doc-less rows, and any sheet that did not read completely, with the re-sweep command.
 3. `node tools/fetch-filing-originals.mjs --out DIR ACC ...` with the worklist's accessions, then
    `python3 tools/ingest-record-tier.py SHEETS_DIR DIR`. A filing whose every file is privileged goes in
-   `sources/filings/not-public.json` so the worklist stops listing it.
+   `pipeline/filings/not-public.json` so the worklist stops listing it.
 4. `node tools/update-coverage.mjs SHEETS_DIR --note "..." --write`: moves `refresh-coverage.json`'s `asOf` and
    row floors to the sweep. Skipping this leaves the next sweep starting from the old date. It refuses a sweep
    that missed any docket; for a re-sweep of a few dockets, `--partial` raises their floors and leaves `asOf`.
@@ -105,7 +105,7 @@ Docket rows marked "(doc-less)" are interventions with no document. Every other 
 substantive ones enter the reading room as page text; the originals stay on eLibrary (a sha256 per file is recorded).
 
 ```bash
-node tools/sweep-show-cause.mjs /tmp/sheets 2025-01-01 YYYY-MM-DD $(python3 -c "import json;print(' '.join(json.load(open('sources/filings/sheet-baseline.json'))))")
+node tools/sweep-show-cause.mjs /tmp/sheets 2025-01-01 YYYY-MM-DD $(python3 -c "import json;print(' '.join(json.load(open('pipeline/filings/sheet-baseline.json'))))")
 # list the accessions not yet in docs/reading/catalog.json, then:
 node tools/fetch-filing-originals.mjs --out /tmp/capture ACC [ACC ...]
 python3 tools/ingest-record-tier.py /tmp/sheets /tmp/capture   # prints ✓ kept · − unrelated · ✗ failed
@@ -220,10 +220,10 @@ PJM's E-2 extension request (granted Aug 14, and the promised partial filing lan
 ### Refresh the filing reading room
 
 1. Run `node tools/sweep-show-cause.mjs /tmp/ferc-sheets 2026-06-18 YYYY-MM-DD` for the six roots and their -001 subdockets. Append explicit docket numbers to check companion cases. This uses the installed Playwright and stable Chrome; set `NODE_PATH` to the installed modules if necessary. Each dated result records how many rows the portal reported and how many the browser read. A zero that contradicts an earlier count is a failure. Run `python3 tools/reconcile-show-cause.py /tmp/ferc-sheets --output /tmp/new-rows.json --baseline-output /tmp/candidate-baseline.json` and review all accession differences, including late-indexed filings dated before the last capture. Update the baseline and classification ledger only after that review.
-2. Download each new *public* accession and its attachments: `node tools/fetch-filing-originals.mjs --out /tmp/ferc-originals 20261109-5216` (one or more accessions). Review the staged inventory, file signatures and SHA-256 hashes. Record the disposition of every public attachment, including duplicates; never substitute a related accession for an inaccessible original. Update `sources/filings/refresh-documents.json`, the attachment manifests and `refresh-coverage.json`. Preserve restricted and unavailable statuses.
+2. Download each new *public* accession and its attachments: `node tools/fetch-filing-originals.mjs --out /tmp/ferc-originals 20261109-5216` (one or more accessions). Review the staged inventory, file signatures and SHA-256 hashes. Record the disposition of every public attachment, including duplicates; never substitute a related accession for an inaccessible original. Update `pipeline/filings/refresh-documents.json`, the attachment manifests and `refresh-coverage.json`. Preserve restricted and unavailable statuses.
 3. Add cited section readings and any attributable responses to `sources/filings/`. Store the document, physical page, a verbatim quote and the speaker’s actual action. A vote on a coalition filing does not establish a vote on a later refiling. For video, use `python3 tools/fetch-video-transcripts.py --help`; keep caption source, original posting date, recording date and official hearing text separate.
 4. Run `sh tools/refresh-reading-room.sh --build`, inspect the change in the catalog and archive report, then run `sh tools/refresh-reading-room.sh --check`. The latter re-extracts the sources and compares the generated output without changing it. Use `python3 tools/index-filing-text.py --only SLUG --check` for one original, `--tokens SLUG` for token/page/character offsets, or `python3 tools/revalidate-archive.py --comment ACCESSION` for a historical RM26-4 submission. `--check-ocr` also replays the image pages on macOS.
-5. Run the test suite and the browser checks below. `node tools/uat-filing-readers.mjs SITE_URL /tmp/ferc-reading-uat` starts at `reading/` and tests all three screen sizes, reader leads landing on their findings, source page anchors, the state roll call on `positions.html`, and the JavaScript-free keyboard path through a footnote. In a cloud container set `PW_CHROME=/opt/pw-browsers/chromium` and `NODE_PATH=$(npm root -g)`. First-load weight is `tests/page-weight.test.mjs`. To measure how many taps, typed entries and screens of scrolling each reader question takes, run `node tools/nav-budget.mjs SITE_URL /tmp/nav --check` (see navigation.md). CI runs the same check on every PR and fails on any regression against `tools/nav-baseline.json`. With the shared writing tools available, run `node tools/check-filing-prose.mjs --print | python3 .cbp/tools/slop_writing.py --stdin --profile public-copy --no-review` and `python3 .cbp/tools/slop_design.py --no-review docs/css/reading.css docs/reading/compliance-er26-3515-pjm/index.html`. Source quotes and official titles are not editorial copy.
+5. Run the test suite and the browser checks below. `node tools/uat-filing-readers.mjs SITE_URL /tmp/ferc-reading-uat` starts at `reading/` and tests all three screen sizes, reader leads landing on their findings, source page anchors, the state roll call on `positions.html`, and the JavaScript-free keyboard path through a footnote. In a cloud container set `PW_CHROME=/opt/pw-browsers/chromium` and `NODE_PATH=$(npm root -g)`. First-load weight is `tests/page-weight.test.mjs`. To measure how many taps, typed entries and screens of scrolling each reader question takes, run `node tools/nav-budget.mjs SITE_URL /tmp/nav --check` (see notes/navigation.md). CI runs the same check on every PR and fails on any regression against `tools/nav-baseline.json`. With the shared writing tools available, run `node tools/check-filing-prose.mjs --print | python3 .cbp/tools/slop_writing.py --stdin --profile public-copy --no-review` and `python3 .cbp/tools/slop_design.py --no-review docs/css/reading.css docs/reading/compliance-er26-3515-pjm/index.html`. Source quotes and official titles are not editorial copy.
 
 ### 4. Check, test, regenerate
 
@@ -307,14 +307,14 @@ node tools/build-record-data.mjs      # bake docs/js/record-data.js (then stamp-
 
 Tenets and video contents are written by extraction agents working from a brief (one proceeding or two or three
 videos each) and a closed loop: the agent runs `tools/verify-record.mjs` on its own draft until it prints ✓. The
-briefs used on 2026-11-09 are in `agent-runs.md`. YouTube rate-limits caption requests (HTTP 429 after about
+briefs used on 2026-11-09 are in `notes/agent-runs.md`. YouTube rate-limits caption requests (HTTP 429 after about
 eight in a row) and some videos need a PO token the android/ios clients do not have; for those, read the
 transcript panel in Chrome or try the same event's other upload.
 
 ### 5. Log
 
-Append to `issues.md` anything found broken, and to `agent-runs.md` a row for any sweep agent, with its
-token usage. Update the progress log at the top of `news-tracks-plan.md`.
+Append to `issues.md` anything found broken, and to `notes/agent-runs.md` a row for any sweep agent, with its
+token usage. Update the progress log at the top of `notes/news-tracks-plan.md`.
 
 ## Scheduled sweeps
 
@@ -342,7 +342,7 @@ INTEGRATE: give the validated set to ONE Opus agent (model opus) to place it (ti
 
 GATES (all must pass): node tools/check-staleness.mjs; node tools/build-delivery-data.mjs; node tools/build-llms.mjs; node tools/build-seo.mjs; node tools/build-docket-pages.mjs; node tools/verify-record.mjs; node tools/build-record-data.mjs; node tools/stamp-assets.mjs; node --test tests/*.test.mjs; node tools/verify-quotes.mjs; python3 tools/extract-abeyance-docs.py --check; then serve docs/ on 127.0.0.1:8131 and run the REFRESH.md console check (or tools/uat-playwright.mjs).
 
-FINISH: update REFRESH.md (queue, When-to-run table, Learned), issues.md and agent-runs.md (agents and token use). Commit in small focused commits with plain messages, and never add Co-Authored-By or "Generated with" lines. Push the branch and open a PR. Do NOT merge; the user reviews. End with a short summary of what changed, what is still open, and the PR link.
+FINISH: update REFRESH.md (queue, When-to-run table, Learned), issues.md and notes/agent-runs.md (agents and token use). Commit in small focused commits with plain messages, and never add Co-Authored-By or "Generated with" lines. Push the branch and open a PR. Do NOT merge; the user reviews. End with a short summary of what changed, what is still open, and the PR link.
 
 ## Search Console
 
@@ -543,7 +543,7 @@ figure in a bullet or value must appear in the quote under it. An empty paramete
 
 ### 2026-11-15
 
-- **A respondent's answer to a show cause order can land in a docket that did not exist the day before.** ISO-NE's filing is in ER27-484-000, and the EL26-72 sheet shows nothing. The six-docket sweep alone would have reported "no filing". Run the eLibrary general search for the respondent's name over the window on every refresh near a deadline, then add the new docket to `sources/filings/sheet-baseline.json` and to `dockets` in `refresh-coverage.json` so `refresh.sh --sweep` picks it up. The baseline holds 31 dockets as of this date.
+- **A respondent's answer to a show cause order can land in a docket that did not exist the day before.** ISO-NE's filing is in ER27-484-000, and the EL26-72 sheet shows nothing. The six-docket sweep alone would have reported "no filing". Run the eLibrary general search for the respondent's name over the window on every refresh near a deadline, then add the new docket to `pipeline/filings/sheet-baseline.json` and to `dockets` in `refresh-coverage.json` so `refresh.sh --sweep` picks it up. The baseline holds 31 dockets as of this date.
 - **A docket added to the baseline needs its whole sheet listed once.** The reconciler diffs accessions against the baseline, so a new docket's first sweep must start at the docket's first filing date, and its coverage entry says the rows were listed in full and not individually reviewed.
 - **FERC's combined notice sets the comment date, and it can differ from what the filer asked for.** ISO-NE asked for Dec 7; the notice says Dec 4. Ship the notice's date and say the request is pending.
 - **An interview date is the day the person spoke.** Utility Dive published LaCerte's Q&A on Nov 11 and the text says "on Monday", which is Nov 9. Read the dateline sentence before stamping an event.
@@ -556,7 +556,7 @@ figure in a bullet or value must appear in the quote under it. An empty paramete
 - **A promised response can be split across dockets, and the letters say so.** SPP's three §205 transmittals each end with a "Directives Addressed in Separate Filings" section naming the others and a fourth piece, "SPP's response to the Show Cause Order in Docket No. EL26-68-000". Read that section before calling a respondent's answer complete. The applicant search (Southwest Power Pool, Nov 18–21, 16 results) found the three; the 65-sheet sweep could not, since the dockets were new.
 - **Combined notices are not the last word on comment dates.** Two errata notices on Nov 18 (20261118-3050, -3051) moved NYISO's ER27-517 to Dec 14 and the PJM TOs' ER27-520 to Jan 15. Errata rows sit on the affected docket's sheet, not in the combined notice; scan for "Errata Notice Extending Comment Period".
 - **The record-tier ingester's tariff-sheet filter missed SPP's file names.** `Clean8548-…pdf` and `Marked8548-…pdf` slipped past `\bclean\b` because a digit is a word character. Fixed to `(?<![a-z])(?:clean|redline[ds]?|marked)(?![a-z])`. After a wrong ingest, delete the orphan `docs/reading/<slug>/` folders or `build-filing-readers` refuses to run.
-- **A new docket needs three ledger entries before the reconciler will write a baseline:** an (empty) key in `sheet-baseline.json`, an entry in `refresh-coverage.json` `dockets`, and a `match` in `proceedings.json`.
+- **A new docket needs three ledger entries before the reconciler will write a baseline:** an (empty) key in `pipeline/filings/sheet-baseline.json`, an entry in `pipeline/filings/refresh-coverage.json` `dockets`, and a `match` in `proceedings.json`.
 - **`timeout` is not on macOS.** A sweep wrapped in it exited instantly and left the previous run's checkpoint directory looking fresh; check file mtimes before trusting a sheets directory.
 - **The eLibrary full-text box ORs words.** "large load" returned 361 rows and a quoted OR query 802; the applicant search plus the docket sweep is the reliable route.
 
@@ -574,7 +574,7 @@ figure in a bullet or value must appear in the quote under it. An empty paramete
 
 ### 2026-11-29 (dockets around the Nov 16 filing date)
 - **Find untracked dockets with the general search, then sweep them.** `tools/search-elibrary.mjs OUT.json START END '"phrase"'` posts to eLibrary's own search API from a loaded search page. Unquoted words are ORed, so quote the phrase. Phrases that worked for Nov 13 to Nov 25: "large load", "show cause", "computational load", "data center". The hits named five dockets the sweep did not hold: RR27-1, RD27-3, ER27-634, ER27-506-001 and ER26-3552-001.
-- **A new docket needs three ledger entries before ingest will take its filings:** a key in `sheet-baseline.json`, an entry under `dockets` in `refresh-coverage.json`, and a `match` in `proceedings.json`. Without the first, `ingest-record-tier` skips comments as "not about large loads". Without the third, `build-record-data` stops at "no proceeding for". `sweep-show-cause.mjs` now accepts RD and RR dockets.
+- **A new docket needs three ledger entries before ingest will take its filings:** a key in `pipeline/filings/sheet-baseline.json`, an entry under `dockets` in `pipeline/filings/refresh-coverage.json`, and a `match` in `proceedings.json`. Without the first, `ingest-record-tier` skips comments as "not about large loads". Without the third, `build-record-data` stops at "no proceeding for". `sweep-show-cause.mjs` now accepts RD and RR dockets.
 - **NERC made two filings.** RR27-1-000 (Oct 21) is the registry: Rules of Procedure revisions creating Computational Load Owner and Operator. RD27-3-000 (Nov 17) is the five reliability standards, with comments due Dec 17. Both sit in the `nerc-computational-load` proceeding.
 - **Cap a filing whose exhibits dwarf its argument.** The RD27-3 petition is 66 pages followed by 4,840 pages of standards drafts and ballots (8.7 MB of text, a 17 MB reader). `BODY_PAGES` in `ingest-record-tier.py` keeps the petition only and the reader says so ("Pages 1 to 66 of 4,906"). Check `wc -c` on new text files before building readers.
 - **A position's quote can sit in a filing's second file.** EdgeConneX filed a one-page cover letter and put its comments in the next file. Set `quote_slug` on the position to the reading that holds the quote; the readers, `record-data` and the app link there. It must be a reading of the same accession.
@@ -587,7 +587,7 @@ figure in a bullet or value must appear in the quote under it. An empty paramete
 - **A deadline event can be load-bearing for a different track.** Re-dating SPP's Dec 9 comment event broke "every track's next date has a timeline entry": the context track's Dec 9 auction date had been resting on it. Give each track's `next` its own event.
 - **Comment-date board: two new FERC outcomes.** `outcome: "denied"` with `ruling: { date, src, doc }` (the notice must be committed and say denied), and `moved.how: "set"` when FERC picks a date neither request asked for (asks then read `outcome: "FERC set <Mon D>"`). Both are tested in `tests/procedural.test.mjs`.
 - **PJM's Board Communications page held the news again.** The Nov 25 Board reply to the advocates was the week's most consequential item and was found by web search for the PDF name, not on eLibrary. A web search summary said the Board's reply "does not commit to postponing"; the letter itself says it will proceed. Read the PDF.
-- **A stakeholder PDF committed to `sources/originals/` must be registered** in `sources/filings/other-originals.json` with a reading in `sources/filings/documents/<slug>.json` (`throughLine`, 1 to 4 `themes`), or `index-filing-text.py` stops on "unindexed originals".
+- **A stakeholder PDF committed to `sources/originals/` must be registered** in `pipeline/filings/other-originals.json` with a reading in `sources/filings/documents/<slug>.json` (`throughLine`, 1 to 4 `themes`), or `index-filing-text.py` stops on "unindexed originals".
 - **The Nov 18 MC voting-results file covers the reserve item, not governance.** `20261118-mc-voting-results---agenda-item-1.pdf` is the Reserve Certainty vote (passed). No governance tally was found; item-2 to -5 URLs return the soft 404. Do not guess further.
 - **An outage can clear the same day.** The eleven sheets and sixteen documents that failed four times over two hours all read on one try about three hours later. Retry once late in the session before shipping a partial sweep.
 - **The reconciler's candidate baseline is safe to adopt once every sheet reads.** Check it only adds (`dropped 0`) and write it with indent 2.

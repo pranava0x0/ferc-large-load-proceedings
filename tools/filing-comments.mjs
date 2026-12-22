@@ -4,7 +4,7 @@
  * the unit; bins are built on quotes), over the record tier's page text. Spec:
  * sources/filings/comment-analysis-spec.md.
  *
- *   node tools/filing-comments.mjs corpus            write sources/filings/comment-corpus.json
+ *   node tools/filing-comments.mjs corpus            write pipeline/filings/comment-corpus.json
  *   node tools/filing-comments.mjs worklist          filings with no summary that passes validation
  *   node tools/filing-comments.mjs fix <accession>   fill derived fields (pages, quote_ids, lenses), then validate
  *   node tools/filing-comments.mjs validate [acc]    validate every summary, or one
@@ -19,7 +19,7 @@ import { buildPageIndex, pageForQuote } from "./stamp-comment-pages.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DIR = join(ROOT, "sources", "filings", "comment-summaries");
-const CORPUS = join(ROOT, "sources", "filings", "comment-corpus.json");
+const CORPUS = join(ROOT, "pipeline", "filings", "comment-corpus.json");
 const OUT = join(ROOT, "docs", "data", "comment-analysis.json");
 const readJSON = (...p) => JSON.parse(readFileSync(join(ROOT, ...p), "utf8"));
 

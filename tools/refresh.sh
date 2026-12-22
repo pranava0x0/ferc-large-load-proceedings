@@ -17,10 +17,10 @@ case "$mode" in
 esac
 if [ "$mode" = "--sweep" ]; then
   out="${TMPDIR:-/tmp}/ferc-sheets"
-  since=$(node -e 'console.log(require("./sources/filings/refresh-coverage.json").asOf || "2026-06-18")')
+  since=$(node -e 'console.log(require("./pipeline/filings/refresh-coverage.json").asOf || "2026-06-18")')
   # Sweep exactly the dockets that have a reconciliation baseline; a docket without one cannot be
-  # reconciled. Add a docket to sources/filings/sheet-baseline.json (REFRESH.md) before sweeping it.
-  dockets=$(node -e 'console.log(Object.keys(require("./sources/filings/sheet-baseline.json")).join(" "))')
+  # reconciled. Add a docket to pipeline/filings/sheet-baseline.json (REFRESH.md) before sweeping it.
+  dockets=$(node -e 'console.log(Object.keys(require("./pipeline/filings/sheet-baseline.json")).join(" "))')
   np=$(sh tools/preflight.sh --node-path) || { echo "Playwright not found; run sh tools/preflight.sh" >&2; exit 1; }
   export NODE_PATH="$np"
   # shellcheck disable=SC2086

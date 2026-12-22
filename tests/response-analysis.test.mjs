@@ -79,7 +79,7 @@ test("the comparison data on the site carries the status and parameters from the
 });
 
 test("every filing in the comment corpus has a summary that validates, and the corpus is current", () => {
-  const corpus = json("sources/filings/comment-corpus.json");
+  const corpus = json("pipeline/filings/comment-corpus.json");
   assert.ok(corpus.length >= 30, "the corpus is not empty (" + corpus.length + ")");
   assert.deepEqual(buildCorpus(), corpus, "comment-corpus.json is stale: run node tools/filing-comments.mjs corpus");
   const res = validateAll(), byAcc = new Map(res.map((r) => [r.acc, r]));

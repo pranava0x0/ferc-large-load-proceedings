@@ -106,7 +106,7 @@ const flagships = summaries
     file: s.files && s.files[0] ? s.files[0].name : null,
     elibrary: s.elibrary,
   }));
-writeFileSync(join(C, "rm26-4-flagships-digest.json"), JSON.stringify(flagships, null, 2));
+writeFileSync(join(here, "..", "pipeline", "comments", "rm26-4-flagships-digest.json"), JSON.stringify(flagships, null, 2));
 
 console.log(`comments=${comments.length} summarized=${summaries.length} with_files=${index.filter((r) => r.downloaded).length}`);
 console.log("stances by reform category (across summaries):");

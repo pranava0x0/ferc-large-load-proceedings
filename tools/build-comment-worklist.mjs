@@ -1,4 +1,4 @@
-/* Build sources/comments/.worklist.json — the per-comment task list the summarization workflow reads.
+/* Build pipeline/comments/.worklist.json — the per-comment task list the summarization workflow reads.
  * One row per RM26-4 comment that has a real extracted body but no summaries-v2/<acc>.json yet, with
  * the routing a subagent needs (body dir + .txt paths, primary = largest) and the keyword-lens prior
  * (aq/pr/rg) reused verbatim from the already-baked docs/js/comments-data.js — no regex duplication.
@@ -87,7 +87,7 @@ if (noPrior.length) fail(`${noPrior.length} summarizable comment(s) have no keyw
 rows.sort((a, b) => a.chars - b.chars); // small bodies first → fast feedback when the workflow runs
 if (!rows.length && !skippedDone) fail(`nothing summarized and nothing to summarize (${skippedNoText} of ${cj.comments.length} skipped as no-text).`);
 
-writeFileSync(join(C, ".worklist.json"), JSON.stringify({ generated_for: "summaries-v2", count: rows.length, rows }, null, 2));
+writeFileSync(join(ROOT, "pipeline", "comments", ".worklist.json"), JSON.stringify({ generated_for: "summaries-v2", count: rows.length, rows }, null, 2));
 
 // `--next N` prints the next N accessions (smallest-first) as a JSON array — the chunk to feed the
 // workflow's args.accs. Driven entirely by on-disk state, so it is interruption-safe and resumable.
