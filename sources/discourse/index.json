@@ -13117,6 +13117,33 @@
    ]
   },
   {
+   "id": "filed-5487344287",
+   "kind": "filed",
+   "who": "Pennsylvania Office of Consumer Advocate",
+   "title": "Pennsylvania's consumer advocate says the May 2027 auction cannot run without a price cap",
+   "text": "The office agrees with Exelon on the problems and calls a prompt auction insufficient on its own. It takes no position on the long-term merits of one. It asks FERC to extend the price collar to 2030/31, take data center load without its own new capacity out of the auction, and assign that load the cost of its capacity.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5337",
+   "locator": "PDF pp. 5 to 7",
+   "docs": [
+    {
+     "slug": "complaint-el27-11-exelon",
+     "group": "exelon-prompt-auction"
+    },
+    {
+     "slug": "rec-20261221-5337",
+     "group": "exelon-prompt-auction"
+    }
+   ],
+   "groups": [
+    "exelon-prompt-auction"
+   ],
+   "date": null,
+   "themes": [
+    "cost",
+    "adequacy"
+   ]
+  },
+  {
    "id": "filed-5f7366a419",
    "kind": "filed",
    "who": "NRG Companies",
