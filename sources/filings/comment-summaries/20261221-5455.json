@@ -1,0 +1,132 @@
+{
+  "accession": "20261221-5455",
+  "filer": "Clean Energy Advocates",
+  "org_type": "clean_energy",
+  "target": "SPP's Nov 20 response to the show cause order (EL26-68)",
+  "overall_summary": "The Advanced Power Alliance, Earthjustice, Fresh Energy, NRDC, Sierra Club and the Sustainable FERC Project oppose ending the show cause case once SPP's section 205 filings are decided. They ask FERC to keep it in abeyance, retain its authority to order more tariff changes, and clarify what must be filed in this docket. They plan to answer the section 205 filings by Jan 5, 2027.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Clean Energy Advocates request that the Commission continue to hold this proceeding in abeyance until the Commission issues an order addressing the merits of the Related Dockets",
+      "concern": "Keep the case paused until FERC rules on SPP's three filings.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Clean Energy Advocates also request that the Commission clarify what information need be included specifically in this docket, above and beyond responses that are anticipated in the Related Dockets.",
+      "concern": "FERC should say what belongs in this docket.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "we disagree that this docket may be terminated following resolution of the Related Dockets",
+      "concern": "The case should not end when the section 205 filings are decided.",
+      "bins": [
+        "th:procedure",
+        "rg:spp"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "Clean Energy Advocates disagree with SPP's assertion that its existing Tariff is necessarily just and reasonable, and not unduly discriminatory or preferential with respect to the Commission's preliminary findings for which SPP has not proposed Tariff revisions.",
+      "concern": "SPP's unchanged tariff terms are not necessarily just and reasonable.",
+      "bins": [
+        "rg:spp"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "questions remain regarding the adequacy and comparability of transmission service available to flexible loads, including loads served by co-located generation or storage",
+      "concern": "Service for flexible and co-located loads may still be inadequate.",
+      "bins": [
+        "pr:flex",
+        "pr:colo"
+      ],
+      "page": 5
+    },
+    {
+      "id": 6,
+      "text": "Acceptance of proposed Tariff revisions under Section 205 should not, by itself, constitute a determination that the Commission's requirements in the Show Cause Order have been resolved.",
+      "concern": "Accepting SPP's filings should not by itself settle the show cause order.",
+      "bins": [
+        "th:procedure",
+        "rg:spp"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Keep the show cause case open",
+      "stance": "oppose",
+      "description": "The advocates want the case held in abeyance until FERC rules on SPP's three filings and oppose ending it after that. They ask FERC to say what belongs in this docket and to decide expressly whether the filings resolve the show cause order.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "key": "rg:spp",
+      "name": "SPP's existing tariff may still fall short",
+      "stance": "oppose",
+      "description": "The advocates dispute SPP's claim that its unchanged tariff terms are just and reasonable, and say acceptance of its filings would not settle the show cause order by itself.",
+      "quote_ids": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Service for flexible loads remains in question",
+      "stance": "oppose",
+      "description": "The advocates say questions remain about whether transmission service for flexible loads is adequate and comparable.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Service for co-located loads remains in question",
+      "stance": "oppose",
+      "description": "The advocates include loads served by co-located generation or storage in their questions about adequate service.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261221-5455",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-12-21",
+  "source_text": "sources/filings/text/20261221-5455_001.txt",
+  "lenses": {
+    "pr": [
+      "colo",
+      "flex"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

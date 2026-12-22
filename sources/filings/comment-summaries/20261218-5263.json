@@ -1,0 +1,151 @@
+{
+  "accession": "20261218-5263",
+  "filer": "New England States Committee on Electricity (NESCOE)",
+  "org_type": "state_assoc",
+  "target": "Protests of ISO-NE's large load filing (ER27-484)",
+  "overall_summary": "NESCOE, which represents the six New England states, answers protests of ISO-NE's requirement that large loads seeking firm service bring their own new capacity. It calls the requirement essential to the states' support. It also backs the Consumer Advocates of New England on cost recovery and asks FERC to require computational loads to pay both embedded and full incremental transmission costs under the new federal law.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "NESCOE strongly supports the Filing and its proposed BYONC requirement.",
+      "concern": "NESCOE supports the filing and its new capacity requirement.",
+      "bins": [
+        "rg:isone",
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "regional ICR calculation means they cannot raise capacity market costs for existing ratepayers.",
+      "concern": "Leaving non-firm loads out of the capacity requirement protects other customers.",
+      "bins": [
+        "pr:cost",
+        "th:adequacy"
+      ],
+      "page": 9
+    },
+    {
+      "id": 3,
+      "text": "Allowing large, inflexible loads to take firm network service without corresponding new supply would erode reserve margins and create acute resource adequacy risks.",
+      "concern": "Firm service without new supply would weaken reserves.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 9
+    },
+    {
+      "id": 4,
+      "text": "Large loads that do not want to procure new capacity can choose non-firm or interim service instead.",
+      "concern": "Loads can avoid the requirement by taking non-firm service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 10
+    },
+    {
+      "id": 5,
+      "text": "The proposed BYONC requirement is not only consistent with the NESCOE foundational principles on large load development, it is essential to New England state support of the Filing.",
+      "concern": "The states' support depends on the new capacity requirement.",
+      "bins": [
+        "th:adequacy",
+        "rg:isone"
+      ],
+      "page": 10
+    },
+    {
+      "id": 6,
+      "text": "the broad nature of the BYONC framework preserves each state’s flexibility to layer its own, more specific requirements onto that baseline as each state sees fit",
+      "concern": "States can add their own requirements.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 10
+    },
+    {
+      "id": 7,
+      "text": "the Commission require the PTO AC to revise its cost allocation framework to ensure that computational load customers pay both their applicable share of embedded transmission costs and the full incremental transmission costs attributable to their interconnection and service",
+      "concern": "Computational loads should pay embedded and full incremental costs.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 12
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:isone",
+      "name": "Accept ISO-NE's large load filing",
+      "stance": "support",
+      "description": "NESCOE supports the filing and says the new capacity requirement is essential to that support.",
+      "quote_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Require new capacity for firm service",
+      "stance": "support",
+      "description": "NESCOE says firm service for large, inflexible loads without new supply would erode reserve margins.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Charge embedded and incremental transmission costs",
+      "stance": "mixed",
+      "description": "NESCOE says leaving non-firm large loads out of the capacity requirement protects ratepayers. It asks FERC to have the transmission owners revise cost recovery so computational loads pay both kinds of transmission cost.",
+      "quote_ids": [
+        2,
+        7
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Non-firm service is the voluntary alternative",
+      "stance": "support",
+      "description": "NESCOE says loads that do not want to bring new capacity can take non-firm or interim service.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Leave room for state requirements",
+      "stance": "support",
+      "description": "NESCOE says the framework lets each state add its own, more specific requirements.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261218-5263",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-18",
+  "source_text": "sources/filings/text/20261218-5263_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "adequacy",
+      "retail"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}
