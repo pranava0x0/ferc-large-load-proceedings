@@ -57,12 +57,13 @@ Driven by real dates, not a calendar interval:
 | ~~2026-12-14~~ | ~~Comments due on NYISO's ER27-517 and the New York TOs' ER27-529~~. Closed; protests from DCC, Vistra, EPSA et al., Bayonne and a NYS PSC limited protest (from sheet descriptions, unread at the Dec 17 sweep). |
 | ~~2026-12-16~~ | ~~Comments due on MISO's ER27-526, CAISO's ER27-532 and the California TOs~~. Closed; FERC never ruled on the ER27-526 ask. The EL26 answer date passed with only cross-listed filings on the show cause sheets. |
 | 2026-12-17 | Answers and comments on the auction complaint (EL27-21); comments on NERC's computational load standards (RD27-3). Dec 17 sweep (mid-day): no FERC order in EL27-21, auction results not posted, FERC voted open-meeting item E-1 (EL25-49-003): per the Dec 17 summaries page it rules on rehearing and clarification of the April and June 2026 orders and accepts PJM's third compliance filing; the order text was not posted by about 1 p.m. ET. Evening pass (about 7:40 p.m. ET): the E-1 order is read (197 FERC ¶ 61,193, 20261217-3080); PJM, P3/EPSA and Duquesne answered in EL27-21; five comment sets in RD27-3. Dec 18 afternoon pass (about 12:20 p.m. ET): all 70 sheets read on Dec 18 (seven returned no records or a partial count on the first pass and read on retry: EL25-49-000, ER26-3515-000, ER27-521-000, ER27-533, -534, -535, ER27-577), plus EL27-21, EL27-27, EL26-68 and EL27-11 by hand for Dec 15 to 18. One new document: the Market Monitor's EL27-21 comments (20261217-5498, read), filed after 5 p.m. Dec 17; it backs postponement and asks FERC to stop PJM posting results on Dec 22. Every Dec 18 row was an EL27-27 intervention (PA PUC, PA OCA, P3, Talen and others). No FERC order or notice on Dec 18; no answer date in EL27-27. 20261217-5462 timed out again in this pass; PR #58 captured it separately (the Colusa tribes' ER27-532 comments). **Next run: the 2029/30 auction result (press reports say Dec 22 after 4 p.m. ET; PJM has not confirmed), any FERC ruling in EL27-21 before then.** |
-| 2026-12-21 | Answers in SPP's show cause docket (EL26-68), per the Aug 14 abeyance order. SPP's Nov 20 response was still not on the public sheet on Dec 18. |
-| 2026-12-21 | EL27-11 (Exelon complaint): PJM's answer, comments and interventions (notice 20261113-3006, read). |
+| ~~2026-12-21~~ | ~~Answers in SPP's show cause docket (EL26-68)~~. Closed; eight filings read. SPP's Nov 20 response is on the public sheet as 20261120-5436 and was read in part (pages 13 to 37). |
+| ~~2026-12-21~~ | ~~EL27-11 (Exelon complaint): PJM's answer, comments and interventions~~. Closed; about 25 filings came in on the day. Exelon wants an order by Jan 31, 2027. |
+| 2026-12-22 | PJM's 2029/30 auction results, normally posted after 4 p.m. Eastern. Not posted when the Dec 22 sweep ended at mid-day. |
 | ~~2026-11-30~~ | ~~ER26-3515-002, ER27-454-000 and ER27-330 comments~~ (merged into the Nov 30 rows above). FERC's rehearing notice in ER26-3380-001 came the same day. |
 | 2026-12-19 | Dockets and backlog pass. Seven dockets joined the sheet baseline (EL27-21-000, EL27-27-000, ER27-520-001, ER27-529-001, ER26-3531-001, ER26-3650-001, ER27-815-000), each read in full; 23 documents captured. ER27-815 (SPP ULD charges for CHILLs, 20261215-5232) is in scope because it adapts the ULD charge in SPP's PALS filing (ER27-578). AD26-8: three post-conference comments ingested (PJM 20261203-5134, Digital Power Network 20261204-5020, Joint Storage Parties 20261203-5175); the docket stays out of the baseline because the conference covered mixed topics and is over. |
 | 2027-01-04 | Comments on ATC's amendment (ER26-3531-001, threshold moved to 50 MW). |
-| 2027-01-05 | Comments on SPP's ER27-815 (ULD charges for CHILLs), plus the three SPP filings. |
+| 2027-01-05 | Comments on SPP's ER27-815 (ULD charges for CHILLs), plus the three SPP filings; and on the PJM states' governance complaint (EL27-27; notice 20261221-3102, read). |
 | 2027-01-08 | Comments on MISO's IRR deficiency response (ER26-3650-001). |
 | 2027-01-11 | Comments on the New York TOs' amendment (ER27-529-001, effective date April 1, 2027; errata 20261218-3029). |
 | 2027-01-15 | Comments on the PJM TOs' amendment (ER27-520-001; errata 20261215-3013 corrected the date). |
@@ -642,3 +643,18 @@ figure in a bullet or value must appear in the quote under it. An empty paramete
 - **`sweep-show-cause.mjs` now takes RM dockets.** `node tools/sweep-show-cause.mjs DIR 2025-10-01 2026-12-19 RM26-4-000` read all 453 rows; use it to re-date the `rm264` track instead of the landing page.
 - **A capture staged outside the repo ingests with a one-docket sheet.** Sweep just that docket into scratch, then `ingest-record-tier.py SCRATCH_SHEETS CAPTURE_DIR` (20261214-5160, Svolgere in ER27-531). Then `refresh.sh` (builds the reader and catalog), `filing-comments.mjs corpus`, `fix`, `build`, `build-record-data`, and `refresh.sh` again.
 - **Timeline bodies ship in `docs/js/timeline-data.js`.** `build-delivery-data.mjs` writes it; the Timeline tab loads it on open. Anything else that reads `e.body` must wait for that script.
+
+### 2026-12-22 (sweep of Dec 18 to 22, after the Dec 21 comment dates)
+
+- eLibrary timed out for long stretches, then recovered. Three readers at once plus retry rounds got all 77 sheets.
+  Keep the round log, and count sheets on disk before calling a sweep complete.
+- Write `reconcile-show-cause.py` outputs outside the folder of sheets. Inside it, the next run reads its own output
+  as a sheet and stops with `KeyError: 'docket'`.
+- A filing can reach a sheet weeks after its date: SPP's response carries a Nov 20 accession (20261120-5436). When a
+  served filing is missing, sweep that docket again from the filing's date and not from the last capture.
+- A description can hide substance: 20261221-5455 is described as "related to abeyance" and is a set of comments on
+  the reforms. `SUBSTANTIVE` in `tools/filing-comments.mjs` holds such exceptions.
+- Order that works after a capture: ingest the record tier, index the text, build the readers, build record data, then
+  `filing-comments.mjs corpus`, `fix` and `build`.
+- PyMuPDF 1.26.4 in a scratch virtual environment, first on PATH, reproduces the committed page text.
+- Not read: 20261221-5337 (Pennsylvania Office of Consumer Advocate, EL27-11), which did not download as a PDF.

@@ -911,3 +911,8 @@ EL27-27, EL26-68 and EL27-11 by hand, the Market Monitor's EL27-21 comments read
 data.js entries restated with it, bump-asof for sc6 and context, gates, code review. What was worth it: the
 hand sweep of the four non-baseline or due-soon sheets found the only new document; the 63 clean baseline
 sheets had no Dec 18 rows at mid-day.
+
+**2026-12-22 (sweep of Dec 18 to 22).** Main loop only, no subagents: the 77-sheet sweep with retries, 62 new rows,
+14 comment summaries, the EL27-11 and EL26-68 positions, SPP's Nov 20 response, data.js edits, merge of the
+repository reorganization, all gates. What was worth it: re-sweeping EL26-68 from Nov 20 found SPP's response, which a
+sweep from the last capture date would have missed.
