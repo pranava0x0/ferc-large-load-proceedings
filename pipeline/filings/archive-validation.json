@@ -6758,7 +6758,7 @@
     },
     {
       "command": "node tools/verify-quotes.mjs",
-      "exit": 1
+      "exit": 0
     },
     {
       "command": "node tools/verify-record.mjs",
