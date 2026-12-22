@@ -911,3 +911,8 @@ EL27-27, EL26-68 and EL27-11 by hand, the Market Monitor's EL27-21 comments read
 data.js entries restated with it, bump-asof for sc6 and context, gates, code review. What was worth it: the
 hand sweep of the four non-baseline or due-soon sheets found the only new document; the 63 clean baseline
 sheets had no Dec 18 rows at mid-day.
+
+**2026-12-22 (repo layout, then contact masking).** Main loop only, no subagents: `sources/` split from `pipeline/`
+and `notes/` (PR 65), then `tools/mask_contacts.py` and a rebuild of the pages it changed. What was worth it:
+searching the whole repo for every value just masked. It found the same people's details in 16 other filings'
+service lists, which the first version of the rules had missed.
