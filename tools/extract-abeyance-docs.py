@@ -30,6 +30,9 @@ import subprocess
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # the tests load this file with runpy
+from mask_contacts import mask_filing  # noqa: E402
+
 log = logging.getLogger("extract-abeyance-docs")
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -247,7 +250,12 @@ def find_source(in_dir: Path, accession: str) -> Path | None:
 
 
 def docx_words(path: Path) -> list[str]:
-    """Portable DOCX reader (zipfile + the document XML, no macOS textutil), reduced to a word sequence.
+    return words_of(docx_text(path))
+
+
+def docx_text(path: Path) -> str:
+    """Portable DOCX reader (zipfile + the document XML, no macOS textutil), one line per paragraph: contact
+    masking reads nearby lines as one signature block.
     textutil's exact line layout cannot be reproduced off macOS, so on Linux `--check` compares DOCX
     sources word for word with this instead of byte for byte, and says so in its report."""
     import zipfile
@@ -259,9 +267,11 @@ def docx_words(path: Path) -> list[str]:
     for el in root.iter():
         if el.tag == w + "t" and el.text:
             parts.append(el.text)
-        elif el.tag in (w + "tab", w + "br", w + "p"):
+        elif el.tag == w + "tab":
             parts.append(" ")
-    return words_of("".join(parts))
+        elif el.tag in (w + "br", w + "p"):
+            parts.append("\n")
+    return "".join(parts)
 
 
 def words_of(text: str) -> list[str]:
@@ -343,6 +353,9 @@ def build(rec: dict, src: Path) -> tuple[str, dict]:
         body = extract_docx(src)
         tool = "textutil"
     body = normalize(body)
+    masked = mask_filing(body, rec["accession"])
+    verbatim = "Verbatim" if masked == body else "Verbatim, with private contact details removed"
+    body = masked
 
     cite = f" — {rec['cite']}" if rec.get("cite") else ""
     pg = f" — {pages} pp" if pages else ""
@@ -351,7 +364,7 @@ def build(rec: dict, src: Path) -> tuple[str, dict]:
         f"{cite} — {rec['title']} — Issued {rec['issued']}{pg}\n"
         + (f"Extracted locally with {tool} from the document downloaded from {rec.get('source_url', 'its eLibrary accession')}. "
            if not tool.startswith("no local extraction") else f"Text {tool}. ")
-        + "Verbatim; source text layer preserved.\n\n\n"
+        + f"{verbatim}; source text layer preserved.\n\n\n"
     )
     meta = dict(rec, source_file=src.name, pages=pages, chars=len(body), tool=tool,
                 text=str((OUT_DIR / f"{rec['slug']}.txt").relative_to(ROOT)))
@@ -398,7 +411,7 @@ def main() -> int:
                 continue
             committed = dest.read_text(encoding="utf-8").split("\n\n\n", 1)[-1]
             compared.append(rec["accession"])
-            if words_of(committed) == docx_words(src):
+            if words_of(committed) == words_of(mask_filing(docx_text(src), rec["accession"])):
                 wordlevel.append(rec["accession"])
                 same.append(rec["accession"])
             else:

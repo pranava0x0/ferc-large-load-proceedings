@@ -912,6 +912,11 @@ data.js entries restated with it, bump-asof for sc6 and context, gates, code rev
 hand sweep of the four non-baseline or due-soon sheets found the only new document; the 63 clean baseline
 sheets had no Dec 18 rows at mid-day.
 
+**2026-12-22 (repo layout, then contact masking).** Main loop only, no subagents: `sources/` split from `pipeline/`
+and `notes/` (PR 65), then `tools/mask_contacts.py` and a rebuild of the pages it changed. What was worth it:
+searching the whole repo for every value just masked. It found the same people's details in 16 other filings'
+service lists, which the first version of the rules had missed.
+
 **2026-12-22 (sweep of Dec 18 to 22).** Main loop only, no subagents: the 77-sheet sweep with retries, 62 new rows,
 14 comment summaries, the EL27-11 and EL26-68 positions, SPP's Nov 20 response, data.js edits, merge of the
 repository reorganization, all gates. What was worth it: re-sweeping EL26-68 from Nov 20 found SPP's response, which a

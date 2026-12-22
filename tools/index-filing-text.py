@@ -11,6 +11,8 @@ from zipfile import ZipFile
 
 import fitz
 
+from mask_contacts import mask_filing
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs/reading"
 SRC = ROOT / "sources/filings"
@@ -213,6 +215,8 @@ def text_themes(text:str)->list[str]:
 def generate(rec: dict) -> tuple[dict,dict]:
     path=ROOT/rec["file"]
     pages,marks=source_pages(rec)
+    # Originals keep private contact details; the published text does not (tools/mask_contacts.py).
+    pages=[mask_filing(p,rec.get("accession")) for p in pages]
     if not pages: raise ValueError(f"{path}: no pages")
     ns=[len(TOKEN.findall(p)) for p in pages]
     starts=[]; total=0

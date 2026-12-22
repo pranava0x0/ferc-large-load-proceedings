@@ -969,7 +969,7 @@
       "source_url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_Number=20260629-5029",
       "source_file": "20260629-5029_01.pdf",
       "pages": 2,
-      "chars": 3369,
+      "chars": 3368,
       "tool": "PyMuPDF (fitz)",
       "text": "sources/text/abeyance/filing-20260629-5029.txt"
     },
@@ -990,7 +990,7 @@
       "source_url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_Number=20260708-5011",
       "source_file": "20260708-5011_01.pdf",
       "pages": 16,
-      "chars": 34435,
+      "chars": 34421,
       "tool": "PyMuPDF (fitz)",
       "text": "sources/text/abeyance/filing-20260708-5011.txt"
     },
@@ -1011,7 +1011,7 @@
       "source_url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_Number=20260708-5012",
       "source_file": "20260708-5012_01.pdf",
       "pages": 16,
-      "chars": 34435,
+      "chars": 34421,
       "tool": "PyMuPDF (fitz)",
       "text": "sources/text/abeyance/filing-20260708-5012.txt"
     },
@@ -1032,7 +1032,7 @@
       "source_url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_Number=20260708-5018",
       "source_file": "20260708-5018_01.pdf",
       "pages": 9,
-      "chars": 26503,
+      "chars": 26502,
       "tool": "PyMuPDF (fitz)",
       "text": "sources/text/abeyance/filing-20260708-5018.txt"
     },
@@ -1074,7 +1074,7 @@
       "source_url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_Number=20260708-5207",
       "source_file": "20260708-5207_01.pdf",
       "pages": 3,
-      "chars": 7506,
+      "chars": 7505,
       "tool": "PyMuPDF (fitz)",
       "text": "sources/text/abeyance/filing-20260708-5207.txt"
     },
@@ -1116,7 +1116,7 @@
       "source_url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_Number=20260709-5023",
       "source_file": "20260709-5023_01.pdf",
       "pages": 4,
-      "chars": 11578,
+      "chars": 11577,
       "tool": "PyMuPDF (fitz)",
       "text": "sources/text/abeyance/filing-20260709-5023.txt"
     },
@@ -2901,7 +2901,7 @@
       "source_url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_Number=20261002-5120",
       "source_file": "20261002-5120_01.pdf",
       "pages": 11,
-      "chars": 19443,
+      "chars": 19434,
       "tool": "PyMuPDF (fitz)",
       "text": "sources/text/abeyance/filing-20261002-5120.txt"
     },
@@ -3174,7 +3174,7 @@
       "source_url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_Number=20261113-5103",
       "source_file": "20261113-5103_01.pdf",
       "pages": 43,
-      "chars": 58164,
+      "chars": 58160,
       "tool": "PyMuPDF (fitz)",
       "text": "sources/text/abeyance/motion-el26-71-valley-electric-rescind.txt"
     },
