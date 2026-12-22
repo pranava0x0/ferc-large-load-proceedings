@@ -47,7 +47,7 @@
   expanded (~260px, ~0.3 viewport) above the stance groups, so a reader who just wants the letters scrolls
   past it every time. It is intentionally the expert's first read, but a remembered collapse toggle (or
   auto-collapse on repeat visits within a session) would cut scroll for browse-heavy use. Low priority.
-- **planned 2026-07-14 (medium; was HIGH, partly built) — policy-options layer + record-to-rule crosswalk: see [policy-analysis-spec.md](policy-analysis-spec.md).**
+- **planned 2026-07-14 (medium; was HIGH, partly built) — policy-options layer + record-to-rule crosswalk: see [policy-analysis-spec.md](notes/policy-analysis-spec.md).**
   Status 2026-12-19: phase C shipped (`policyMap` in `data.js`, the "from record to rule" strip in `app.js`), and
   the camp heatmap covers part of H. Phase B (option cards from the clustered quotes) and the camp profiles are
   not built. Demoted because the site's center moved to the November filings; RM26-4 is now one track of several.

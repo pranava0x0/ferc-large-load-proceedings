@@ -11,7 +11,7 @@ if (!out || ![start,end].every(s=>/^\d{4}-\d\d-\d\d$/.test(s) && new Date(s+"T12
 }
 const dockets=named.length?named:[...Array(6)].flatMap((_,i)=>["000","001"].map(s=>"EL26-"+(67+i)+"-"+s));
 const snippet=(await readFile(new URL("./elibrary-sweep.js",import.meta.url),"utf8")).split("/* Reading a filing")[0].replace(/const CUTOFF = "\d{4}-\d\d-\d\d"/,"const CUTOFF = "+JSON.stringify(start));
-const prior=JSON.parse(await readFile(new URL("../sources/filings/refresh-coverage.json",import.meta.url),"utf8"));
+const prior=JSON.parse(await readFile(new URL("../pipeline/filings/refresh-coverage.json",import.meta.url),"utf8"));
 const floors=new Map(prior.dockets.map(d=>[d.docket,d.totalRows]));
 await mkdir(out,{recursive:true});
 const browser=await chromium.launch({channel:"chrome",chromiumSandbox:true});

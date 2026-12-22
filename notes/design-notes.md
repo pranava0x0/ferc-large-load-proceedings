@@ -1,6 +1,6 @@
 # design-notes.md — FERC Large Load Show Cause Orders microsite
 
-Project-specific identity. Extends the base [DESIGN.md](DESIGN.md); project wins on conflict.
+Project-specific identity. Extends the base [DESIGN.md](../DESIGN.md); project wins on conflict.
 (Named `design-notes.md` rather than `design.md` because macOS's case-insensitive filesystem would
 collide the latter with `DESIGN.md`.)
 

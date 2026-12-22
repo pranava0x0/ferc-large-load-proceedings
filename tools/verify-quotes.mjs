@@ -133,7 +133,7 @@ const wholeCorpus = `${allOrders} ¶ ${allAbeyance} ¶ ${fercDoe}`;
 
 const evidence = JSON.parse(read("sources", "voices-evidence.json"));
 const evidenceText = loose(Object.values(evidence.voices).map((v) => v.evidence).join(" ¶ "));
-// News-refresh captures (news-tracks-plan.md). Timeline event bodies quote named speakers at the AD26-7
+// News-refresh captures (notes/news-tracks-plan.md). Timeline event bodies quote named speakers at the AD26-7
 // conference and on RTO channels; those quotes live off the order corpus, so they need their own capture
 // file or they would ship unswept. Union with the corpus: a timeline body may equally quote an order.
 const newsEvidence = JSON.parse(read("sources", "news-evidence.json"));

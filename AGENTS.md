@@ -197,8 +197,10 @@ on `main` is what is live, so **merging to `main` is the release** and needs the
 | [LEARNINGS.md](LEARNINGS.md) | Dated lessons from this repo (retrieval, extraction, silent success, blast radius). |
 | [DESIGN.md](DESIGN.md) | This site's visual and copy system, including the `[hidden]` and `<details>` traps. |
 | `issues.md`, `backlog.md` | Bugs (with root cause and fix commit) and ideas (with priority). |
-| `agent-runs.md` | One row per session: agents, models, token use, what was worth it. Append when you wrap up. |
-| `sources/` | Everything the site is baked from. `docs/` is build output. |
+| `notes/agent-runs.md` | One row per session: agents, models, token use, what was worth it. Append when you wrap up. |
+| `sources/` | The data people take, guide in its README. Paths are linked from the live site; do not move them. |
+| `pipeline/` | What the build tracks for itself: sweep baselines, coverage, worklists. New bookkeeping goes here. `docs/` is build output. |
+| `notes/` | Plans, retrospectives, design notes. New plans go here. |
 
 ## Commands
 

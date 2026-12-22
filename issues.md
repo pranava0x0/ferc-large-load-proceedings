@@ -1,6 +1,6 @@
 # issues.md — audit trail
 
-- **November 10 · FERC eLibrary availability.** All 12 show-cause and rehearing sheets were reconciled. ER26-3515-000 returned 100 of 162 rows before the portal degraded. Of 100 selected companion records attempted in the final pass, nine originals were recovered from their publishers; 91 remained inaccessible. A separate exhibit is marked CEII. The [coverage ledger](sources/filings/refresh-coverage.json) records each disposition. Retry the public rows and missing sheet page when service recovers. Never represent a filing description as a verified reading.
+- **November 10 · FERC eLibrary availability.** All 12 show-cause and rehearing sheets were reconciled. ER26-3515-000 returned 100 of 162 rows before the portal degraded. Of 100 selected companion records attempted in the final pass, nine originals were recovered from their publishers; 91 remained inaccessible. A separate exhibit is marked CEII. The [coverage ledger](pipeline/filings/refresh-coverage.json) records each disposition. Retry the public rows and missing sheet page when service recovers. Never represent a filing description as a verified reading.
 
 
 Format: date · area · description · root cause (code/test/data/source) · status.
@@ -17,7 +17,7 @@ Format: date · area · description · root cause (code/test/data/source) · sta
   and 20261210-5087 (IMEA service-list update) listed two files each and captured none on two tries. Root cause:
   **source** (not confirmed; check the file list in a browser). Status: Fixed on Dec 13. 20261210-5087 downloaded
   on the Dec 13 sweep; 20261207-5180 is restricted (refiled publicly as 20261207-5286) and is listed in
-  `sources/filings/not-public.json`.
+  `pipeline/filings/not-public.json`.
 - **2026-12-11 · test · verify-quotes could not check a timeline quote from a filing or a meeting.** The timeline
   corpus held orders, FERC/DOE texts and news snippets only, so a quote from a protest or a caption failed even
   when committed. Fixed: the corpus now includes `sources/filings/text` and `sources/videos/text`, and the new
@@ -853,7 +853,7 @@ Format: date · area · description · root cause (code/test/data/source) · sta
 - Proceeding links: SPP CHILLS mislabeled as answering E-9; MISO LARS tied to the 30-day report; backstop described as a
   response to E-7 (content bugs, regulatory review), Fixed 29ea820.
 - `--sweep` listed dockets without a reconciliation baseline (code bug, Codex), Fixed.
-- Fixed 2026-11-15: `refresh-reading-room.sh --check` failed in `index-filing-text.py` on PJM's Nov 6 ITI letter originals. Root cause: data (two originals on disk with no catalog row). Both are cataloged in `sources/filings/other-originals.json` with readings; the check exits 0.
+- Fixed 2026-11-15: `refresh-reading-room.sh --check` failed in `index-filing-text.py` on PJM's Nov 6 ITI letter originals. Root cause: data (two originals on disk with no catalog row). Both are cataloged in `pipeline/filings/other-originals.json` with readings; the check exits 0.
 - Fixed 2026-11-15: `refresh.sh --sweep` covered only the 17 dockets with a reconciliation baseline. Fourteen related dockets (EL25-49-000/-002, EL27-11, ER27-25, ER27-454, ER27-330-000/-001, ER27-484, ER26-3515-000/-001/-002, AD26-7, EL26-108, ER26-3380-001) were listed in full and added; the reconciler matches 31.
 
 ## 2026-11-15 (refresh + interaction-depth pass)

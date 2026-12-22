@@ -165,7 +165,7 @@ export function compare(rec, x, tracked) {
 function main() {
   const args = process.argv.slice(2);
   const records = JSON.parse(read("sources/filings/record-tier.json"));
-  const tracked = new Set(Object.keys(JSON.parse(read("sources/filings/sheet-baseline.json"))).map(base));
+  const tracked = new Set(Object.keys(JSON.parse(read("pipeline/filings/sheet-baseline.json"))).map(base));
   const out = [];
   let noText = 0;
   for (const rec of records) {

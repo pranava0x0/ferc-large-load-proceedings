@@ -238,7 +238,7 @@ DOCS = [
          source_url="https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
          title="Order on Rehearing, Clarification, and Compliance Filing (PJM co-location)"),
 ]
-DOCS.extend(json.loads((ROOT / "sources/filings/refresh-documents.json").read_text(encoding="utf-8")))
+DOCS.extend(json.loads((ROOT / "pipeline/filings/refresh-documents.json").read_text(encoding="utf-8")))
 
 
 def find_source(in_dir: Path, accession: str) -> Path | None:

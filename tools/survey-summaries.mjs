@@ -112,7 +112,7 @@ if (!BRIEF) {
   console.log(`\n  emergent topic: bins: ${soft.topicBins.size} distinct across ${files.length} files`);
   const topics = [...soft.topicBins].sort((a, b) => b[1] - a[1]);
   for (const [n, c] of topics.slice(0, 10)) console.log(`     ${String(c).padStart(3)}x  ${n}`);
-  console.log(`     (near-synonyms here are the sprawl signal: add them to sources/comments/topic-merges.json`);
+  console.log(`     (near-synonyms here are the sprawl signal: add them to pipeline/comments/topic-merges.json`);
   console.log(`      and run node tools/merge-topics.mjs)`);
 }
 

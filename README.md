@@ -29,6 +29,23 @@ motions, tariffs, testimony and responses to their original text by physical pag
 [which records have no readable copy](docs/reading/coverage.html). The [source index](docs/reading/catalog.json)
 contains stable document IDs, dates, page and token counts, and SHA-256 hashes.
 
+## Where things are
+
+| You want | Go to |
+|---|---|
+| The site | [pranava0x0.github.io/ferc-large-load-proceedings](https://pranava0x0.github.io/ferc-large-load-proceedings/) |
+| The data: filings, orders, comments, positions, transcripts | [`sources/`](sources/README.md), which has a guide to every file |
+
+The rest builds and maintains the site:
+
+| Path | What it is |
+|---|---|
+| `docs/` | The published site. Mostly generated. |
+| `tools/`, `tests/` | Scripts that collect, build and check. |
+| [`pipeline/`](pipeline/README.md) | What the scripts track for themselves: sweep baselines, coverage, worklists. |
+| `notes/` | Plans, retrospectives, design notes and run logs. |
+| `REFRESH.md`, `issues.md`, `backlog.md`, `LEARNINGS.md`, `DESIGN.md`, `uat.md`, `AGENTS.md` | Working files for whoever maintains the site. |
+
 ## Run locally
 
 No build step, no dependencies.
@@ -148,6 +165,6 @@ quoted directive appears verbatim there).
 For LLM and agent consumers, [`docs/llms.txt`](docs/llms.txt) (llmstxt.org) is generated from `data.js`
 via `node tools/build-llms.mjs` and served at the site root; a test keeps it in sync with the data.
 
-See also: [`design-notes.md`](design-notes.md) (visual identity) · [`LEARNINGS.md`](LEARNINGS.md)
-(what this build taught) · [`agent-runs.md`](agent-runs.md) (subagent run stats + evaluation) ·
+See also: [`notes/design-notes.md`](notes/design-notes.md) (visual identity) · [`LEARNINGS.md`](LEARNINGS.md)
+(what this build taught) · [`notes/agent-runs.md`](notes/agent-runs.md) (subagent run stats + evaluation) ·
 [`issues.md`](issues.md) (audit trail).
