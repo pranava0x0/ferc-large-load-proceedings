@@ -31,7 +31,7 @@ sh tools/refresh.sh --check                                # generated files cur
 node tools/check-staleness.mjs                             # nothing overdue
 node tools/uat-playwright.mjs                              # every panel, section address and docket page
 node tools/uat-filing-readers.mjs http://127.0.0.1:8131/   # the reading room at 375, 768 and 1280 wide
-node tools/nav-budget.mjs                                  # tap depth to each reader goal
+node tools/nav-budget.mjs http://127.0.0.1:8131/ "${TMPDIR:-/tmp}/ferc-nav" --check   # tap depth against tools/nav-baseline.json
 ```
 
 Each script's header comment says what fails it. Run each on its own line and read its last line; a pipe
