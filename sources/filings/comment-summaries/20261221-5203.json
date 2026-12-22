@@ -1,0 +1,156 @@
+{
+  "accession": "20261221-5203",
+  "filer": "Information Technology Industry Council",
+  "org_type": "trade_assoc",
+  "target": "SPP's three large load filings (ER27-559, ER27-577, ER27-578) and its show cause docket (EL26-68)",
+  "overall_summary": "ITI welcomes SPP's work on non-firm service and its plan to study grid-enhancing technologies, but says the Price Adaptive Load Service (PALS) is not commercially workable for most flexible large loads. It asks FERC to condition acceptance and direct further reforms: a service option curtailed only for reliability, cost-based charges below firm rates, clear curtailment procedures and stated renewal criteria.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ITI asks that the Commission condition acceptance of SPP’s filings, and direct further reforms as necessary in the EL26-68-000 show cause docket, to ensure that the Commission’s Show Cause Order produces real and significant savings for existing and large load customers alike.",
+      "concern": "Accept SPP's filings only with conditions, and order further reforms in the show cause docket.",
+      "bins": [
+        "rg:spp"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "In effect, the cap would require participating loads to stop withdrawing power during normal operations, not only during emergency conditions when actual constraints occur.",
+      "concern": "The $25/MWh bid cap curtails loads in normal operations.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "SPP must provide a service option in which curtailment is solely tied to reliability, not to energy pricing.",
+      "concern": "SPP should offer a service curtailed only for reliability.",
+      "bins": [
+        "pr:flex",
+        "rg:spp"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "As a result, PALS charges could reach the level of firm service charges despite the fact that PALS is an inferior service, particularly given the frequent curtailments that would occur due to the bid cap.",
+      "concern": "PALS could cost as much as firm service while delivering less.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "SPP should instead develop cost-based PALS charges that recognize the lesser cost to serve PALS customers, supported by a cost of service study.",
+      "concern": "PALS charges should rest on a cost of service study.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 6
+    },
+    {
+      "id": 6,
+      "text": "SPP’s proposed curtailment terms risk depriving customers of the clarity and certainty needed to make those long-term investments in flexible operations, thereby dampening participation.",
+      "concern": "Vague curtailment terms discourage investment in flexibility.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 6
+    },
+    {
+      "id": 7,
+      "text": "SPP does not, however, identify the criteria it will use to decide whether to grant a renewed term.",
+      "concern": "SPP gives no criteria for renewing PALS after its term.",
+      "bins": [
+        "topic:service-renewal"
+      ],
+      "page": 7
+    },
+    {
+      "id": 8,
+      "text": "SPP’s filings leave in place significant accreditation risk for customers.",
+      "concern": "Customers bringing new capacity face changing accreditation.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:spp",
+      "name": "Condition acceptance of SPP's filings",
+      "stance": "mixed",
+      "description": "ITI asks FERC to condition acceptance and order further reforms in EL26-68. It wants a service option in which only reliability triggers curtailment.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Tie curtailment to reliability events",
+      "stance": "oppose",
+      "description": "ITI says the bid cap would stop loads from withdrawing power in normal operations and that the curtailment terms are too vague to invest around. It asks for an option curtailed only for reliability.",
+      "quote_ids": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Discount non-firm service below firm rates",
+      "stance": "oppose",
+      "description": "ITI says PALS charges could reach firm service levels for a lesser service. It asks for cost-based charges backed by a cost of service study.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:service-renewal",
+      "name": "State the criteria for renewing service",
+      "stance": "oppose",
+      "description": "ITI says SPP does not say how it will decide whether to renew a PALS term.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Protect the accredited value of new capacity",
+      "stance": "oppose",
+      "description": "ITI says SPP's filings leave accreditation risk with customers who bring their own capacity.",
+      "quote_ids": [
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261221-5203",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-12-21",
+  "source_text": "sources/filings/text/20261221-5203_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

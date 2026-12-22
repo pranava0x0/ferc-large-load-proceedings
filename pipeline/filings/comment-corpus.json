@@ -584,6 +584,39 @@
   "tokens": 1793
  },
  {
+  "accession": "20261218-5263",
+  "slug": "rec-20261218-5263",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "New England States Committee on Electricity",
+  "filed": "2026-12-18",
+  "title": "Motion for Leave to Answer and Limited Answer of the New England States Committee on Electricity to various protests filed",
+  "source_text": "sources/filings/text/20261218-5263_001.txt",
+  "tokens": 3537
+ },
+ {
+  "accession": "20261218-5407",
+  "slug": "rec-20261218-5407",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "Eversource Energy on behalf of the Participating TransmissioISO New England Inc.",
+  "filed": "2026-12-18",
+  "title": "Motion for Leave to Answer and Answer of ISO New England Inc. et al. in response to the Comments and Protests re the Markets and Services Tariff Revisions",
+  "source_text": "sources/filings/text/20261218-5407_001.txt",
+  "tokens": 28877
+ },
+ {
+  "accession": "20261221-5340",
+  "slug": "rec-20261221-5340",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "Connecticut Municipal Electric Energy Cooperative and 3 others",
+  "filed": "2026-12-21",
+  "title": "Motion for Leave to Answer and Answer of Connecticut Municipal Electric Energy Cooperative, et al. in support of the 12/04/2026 Joint Partial Protest of the…",
+  "source_text": "sources/filings/text/20261221-5340_001.txt",
+  "tokens": 1683
+ },
+ {
   "accession": "20261203-5050",
   "slug": "rec-20261203-5050",
   "proceeding": "miso-large-load",
@@ -1332,6 +1365,17 @@
   "tokens": 1097
  },
  {
+  "accession": "20261217-5511",
+  "slug": "rec-20261217-5511",
+  "proceeding": "nerc-computational-load",
+  "docket": "RD27-3-000",
+  "filer": "Data Center Coalition",
+  "filed": "2026-12-17",
+  "title": "Motion to Intervene and Comments of the Data Center Coalition on the Petition filed by North American Electric Reliability Corporation re the Proposed…",
+  "source_text": "sources/filings/text/20261217-5511_001.txt",
+  "tokens": 13501
+ },
+ {
   "accession": "20261203-5115",
   "slug": "rec-20261203-5115",
   "proceeding": "nyiso-large-load",
@@ -1881,6 +1925,17 @@
   "title": "Comments of Vanderpool Energy Design LLC re PJM Interconnection, L.L.C.’s proposed tariff revisions addressing large loads",
   "source_text": "sources/filings/text/20261217-5081_001.txt",
   "tokens": 490
+ },
+ {
+  "accession": "20261222-5022",
+  "slug": "rec-20261222-5022",
+  "proceeding": "pjm-large-load",
+  "docket": "ER27-531-000",
+  "filer": "Waydell D. Carvalho",
+  "filed": "2026-12-22",
+  "title": "Comments of Waydell D. Carvalho re PJM Interconnection, L.L.C.’s proposed rules for large electricity users",
+  "source_text": "sources/filings/text/20261222-5022_001.txt",
+  "tokens": 183
  },
  {
   "accession": "20261202-5030",
@@ -2534,6 +2589,17 @@
   "tokens": 1744
  },
  {
+  "accession": "20261120-5436",
+  "slug": "rec-20261120-5436",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filer": "Southwest Power Pool, Inc.",
+  "filed": "2026-11-20",
+  "title": "Response of Southwest Power Pool, Inc. to 06/18/2026 Order Instituting Proceeding Under Section 206 of The Federal Power Act and Responses to Briefing Questions",
+  "source_text": "sources/filings/text/20261120-5436_001.txt",
+  "tokens": 11136
+ },
+ {
   "accession": "20261207-5195",
   "slug": "rec-20261207-5195",
   "proceeding": "sc-spp",
@@ -2554,6 +2620,94 @@
   "title": "Comments of Plus Power Services on Southwest Power Pool Inc.'s large load tariff revisions and Show Case response",
   "source_text": "sources/filings/text/20261209-5222_001.txt",
   "tokens": 1973
+ },
+ {
+  "accession": "20261221-5203",
+  "slug": "rec-20261221-5203",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filer": "Information Technology Industry Council",
+  "filed": "2026-12-21",
+  "title": "Motion to Intervene and Comments of the Information Technology Industry Council on Southwest Power Pool, Inc.’s filings",
+  "source_text": "sources/filings/text/20261221-5203_001.txt",
+  "tokens": 2322
+ },
+ {
+  "accession": "20261221-5285",
+  "slug": "rec-20261221-5285",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filer": "Voltus, Inc.",
+  "filed": "2026-12-21",
+  "title": "Answer of Voltus, Inc. to the 11/20/2026 Show Cause Response filed by Southwest Power Pool, Inc",
+  "source_text": "sources/filings/text/20261221-5285_001.txt",
+  "tokens": 3379
+ },
+ {
+  "accession": "20261221-5329",
+  "slug": "rec-20261221-5329",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filer": "Southwest Power Pool Transmission Owner Group",
+  "filed": "2026-12-21",
+  "title": "Comments of the Southwest Power Pool Transmission Owner Group in support of Southwest Power Pool, Inc.'s 11/20/2026 Response",
+  "source_text": "sources/filings/text/20261221-5329_001.txt",
+  "tokens": 1432
+ },
+ {
+  "accession": "20261221-5349",
+  "slug": "rec-20261221-5349",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filer": "Luminary Strategies, LLC",
+  "filed": "2026-12-21",
+  "title": "Comments of Luminary Strategies, LLC in response to the Commission’s Show Cause Order and the 11/20/2026 Response of Southwest Power Pool, Inc. in support…",
+  "source_text": "sources/filings/text/20261221-5349_001.txt",
+  "tokens": 3086
+ },
+ {
+  "accession": "20261221-5369",
+  "slug": "rec-20261221-5369",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filer": "Crusoe Technologies LLC",
+  "filed": "2026-12-21",
+  "title": "Comments of Crusoe Technologies LLC in response to Southwest Power Pool, Inc.’s response to Order Instituting Proceeding under Section 206 of the Federal…",
+  "source_text": "sources/filings/text/20261221-5369_001.txt",
+  "tokens": 1986
+ },
+ {
+  "accession": "20261221-5383",
+  "slug": "rec-20261221-5383",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filer": "Silverton Power, Inc.",
+  "filed": "2026-12-21",
+  "title": "Comments of Silverton Power, Inc. in response to the FERC’s Show Cause Order and the 11/20/2026 response filed by Southwest Power Pool, Inc",
+  "source_text": "sources/filings/text/20261221-5383_001.txt",
+  "tokens": 6472
+ },
+ {
+  "accession": "20261221-5454",
+  "slug": "rec-20261221-5454",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filer": "Invenergy Wind Development North America LLCInvenergy Solar Development North America LLCInvenergy Thermal Development Holdings LLC",
+  "filed": "2026-12-21",
+  "title": "Request for Clarification and Comments of Invenergy Wind Development North America LLC, et al. on the response of Southwest Power Pool, Inc. filed on 11/20/2026",
+  "source_text": "sources/filings/text/20261221-5454_001.txt",
+  "tokens": 1930
+ },
+ {
+  "accession": "20261221-5455",
+  "slug": "rec-20261221-5455",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filer": "Advanced Power Alliance and 5 others",
+  "filed": "2026-12-21",
+  "title": "Response Comments and Request for Clarification of Advanced Power Alliance, et al. related to abeyance in response to FERC’s 06/18/2026 order to show cause etc",
+  "source_text": "sources/filings/text/20261221-5455_001.txt",
+  "tokens": 1905
  },
  {
   "accession": "20261202-5032",

@@ -6475,5 +6475,562 @@
     "quote": "Oracle requests that the Commission direct MISO to further revise the Large Load Tariff with respect to creditworthiness, credit support, and cost allocation for transmission upgrades associated with new large loads.",
     "quote_page": 1,
     "target": "MISO's large load filing"
+  },
+  {
+    "slugs": [
+      "e-9-spp-el26-68-000",
+      "rec-20261221-5203"
+    ],
+    "theme": "Flexible service",
+    "title": "ITI asks FERC to condition SPP's filings on a service curtailed only for reliability",
+    "speaker": "Information Technology Industry Council",
+    "kind": "party",
+    "relation": "direct",
+    "text": "ITI commends SPP's non-firm options and its plan to study grid-enhancing technologies. It says the $25/MWh bid cap, charges that can reach firm levels, and unclear curtailment and renewal terms make PALS unworkable for most flexible loads. It asks FERC to condition acceptance and direct further reforms in EL26-68.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5203",
+    "locator": "PDF pp. 2, 4 to 8",
+    "stance": "supports with changes",
+    "quote": "SPP must provide a service option in which curtailment is solely tied to reliability, not to energy pricing.",
+    "quote_page": 4,
+    "target": "SPP's large load filings"
+  },
+  {
+    "slugs": [
+      "e-9-spp-el26-68-000",
+      "rec-20261221-5349"
+    ],
+    "theme": "Flexible service",
+    "title": "Luminary Strategies asks FERC to direct SPP to develop a permanent conditional firm service",
+    "speaker": "Luminary Strategies, LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Luminary backs Silverton Power's Conditional Firm Service concept. It asks FERC to have SPP develop a permanent service that credits enforceable flexibility in planning and protects it from later firm load. It opposes SPP's request to end the show cause case after its section 205 filings are decided.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5349",
+    "locator": "PDF pp. 1, 7 to 8",
+    "stance": "supports with changes",
+    "quote": "SPP does not offer a permanent transmission service that credits enforceable load dispatchability in transmission planning studies while protecting the contracted transmission service level against cannibalization by subsequent firm load additions.",
+    "quote_page": 1,
+    "target": "SPP's response to the show cause order"
+  },
+  {
+    "slugs": [
+      "e-9-spp-el26-68-000",
+      "rec-20261221-5383"
+    ],
+    "theme": "Flexible service",
+    "title": "Silverton Power says SPP's tariff falls short without a permanent conditional firm service",
+    "speaker": "Silverton Power, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Silverton says SPP's tariff stays unjust and unreasonable even if its section 205 filings are accepted, because neither CHILLS nor PALS gives a flexible load a dependable long-term reservation. It asks FERC to direct SPP to file a Conditional Firm Service or a progress report within 180 days and to keep the show cause case open.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5383",
+    "locator": "PDF pp. 2, 5, 20",
+    "stance": "opposes in part",
+    "quote": "SPP does not yet offer a permanent transmission service that enables customers to make enduring flexibility commitments in exchange for a dependable transmission reservation.",
+    "quote_page": 2,
+    "target": "SPP's response to the show cause order"
+  },
+  {
+    "slugs": [
+      "e-9-spp-el26-68-000",
+      "rec-20261221-5455"
+    ],
+    "theme": "Procedure",
+    "title": "Clean energy groups ask FERC not to end SPP's show cause case after it rules on the tariff filings",
+    "speaker": "Clean Energy Advocates",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The groups agree the docket should stay in abeyance for now but oppose SPP's request to end it later. They expect FERC will need it to set replacement tariff terms, and ask FERC to clarify what must be filed there. They will answer SPP's section 205 filings by Jan 5, 2027.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5455",
+    "locator": "PDF pp. 2, 5 to 6",
+    "stance": "opposes in part",
+    "quote": "Acceptance of proposed Tariff revisions under Section 205 should not, by itself, constitute a determination that the Commission's requirements in the Show Cause Order have been resolved.",
+    "quote_page": 5,
+    "target": "SPP's response to the show cause order"
+  },
+  {
+    "slugs": [
+      "e-9-spp-el26-68-000",
+      "rec-20261221-5285"
+    ],
+    "theme": "Flexible service",
+    "title": "Voltus asks FERC to order SPP to offer firm and non-firm contract demand service",
+    "speaker": "Voltus, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Voltus says a load that can cap its withdrawals, or cut them when the grid is stressed, still has no permanent option in SPP other than network service on its gross load. It asks FERC to direct two contract demand options and to keep the show cause findings on transmission services open.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5285",
+    "locator": "PDF p. 9",
+    "stance": "opposes in part",
+    "quote": "Regional variation goes to how a firm contract demand option is designed. It is not a reason to offer none.",
+    "quote_page": 9,
+    "target": "SPP's response to the show cause order"
+  },
+  {
+    "slugs": [
+      "e-9-spp-el26-68-000",
+      "rec-20261221-5369"
+    ],
+    "theme": "Cost and billing",
+    "title": "Crusoe asks FERC to make SPP explain how withdrawal limits change charges before ending the case",
+    "speaker": "Crusoe Technologies LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Crusoe supports SPP's progress and paying for reserved capability. It asks FERC to have SPP explain how enforceable withdrawal limits affect transmission and ancillary charges, and when on-site generation may keep serving a load during curtailment, before finding SPP's response sufficient.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5369",
+    "locator": "PDF p. 7",
+    "stance": "supports with changes",
+    "quote": "Those questions may be resolved through orders in the related dockets or further proceedings here; they should not be treated as resolved solely by acceptance of proposals that do not answer them.",
+    "quote_page": 7,
+    "target": "SPP's response to the show cause order"
+  },
+  {
+    "slugs": [
+      "e-9-spp-el26-68-000",
+      "rec-20261221-5454"
+    ],
+    "theme": "Co-location",
+    "title": "Invenergy asks SPP to clarify whether co-located loads can reserve less than their gross demand",
+    "speaker": "Invenergy",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Invenergy says neither PALS nor SPP's existing firm point-to-point service clearly lets a customer reserve transmission below a co-located load's gross demand when controls enforce the limit. It asks FERC to require SPP to clarify, and otherwise to encourage contract demand service.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5454",
+    "locator": "PDF p. 5",
+    "stance": "supports with changes",
+    "quote": "SPP has not explained whether that quantity may be in an amount below the co-located load’s gross demand without requiring additional transmission reservations for the portion supplied by co-located generation.",
+    "quote_page": 5,
+    "target": "SPP's response to the show cause order"
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261218-5263"
+    ],
+    "theme": "Resource adequacy",
+    "title": "New England states back ISO-NE's new capacity requirement and ask that data centers pay both kinds of transmission cost",
+    "speaker": "New England States Committee on Electricity (NESCOE)",
+    "kind": "party",
+    "relation": "direct",
+    "text": "NESCOE answers protests of the requirement that large loads bring new capacity to get firm service, and calls it essential to the states' support. It sides with the consumer advocates on cost recovery and asks FERC to make computational loads pay embedded and full incremental transmission costs, citing the federal law signed Dec 3.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-5263",
+    "locator": "PDF p. 10",
+    "stance": "supports with changes",
+    "quote": "The proposed BYONC requirement is not only consistent with the NESCOE foundational principles on large load development, it is essential to New England state support of the Filing.",
+    "quote_page": 10,
+    "target": "ISO-NE's large load filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261218-5407"
+    ],
+    "theme": "Resource adequacy",
+    "title": "ISO-NE and transmission owners ask FERC to accept their large load filing unchanged",
+    "speaker": "ISO New England and the Participating Transmission Owners",
+    "kind": "party",
+    "relation": "direct",
+    "text": "They answer the protests of the Data Center Coalition, Vistra and the generator groups. ISO-NE defends requiring new capacity for firm service and will file the details in 2027, ahead of service in June 2028. The transmission owners say their cost recovery charge fits FERC's current pricing policy and that they can file again if the policy changes.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-5407",
+    "locator": "PDF p. 85",
+    "stance": "supports",
+    "quote": "issue an order accepting the Tariff Revisions without modifications or conditions to become effective on November 14, 2026, and terminate the show cause proceeding in full",
+    "quote_page": 85,
+    "target": "ISO-NE's large load filing"
+  },
+  {
+    "slugs": [
+      "rec-20261217-5511"
+    ],
+    "theme": "Reliability standards",
+    "title": "The Data Center Coalition asks FERC to direct changes to NERC's data center standards, or remand them",
+    "speaker": "Data Center Coalition",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The coalition says it supports standards with clear notice of obligations. It asks FERC to direct longer implementation schedules, rules for multi-tenant sites, operating instruction duties tied to an operator's actual authority, clearer monitoring duties and a minimum modeling data set. Where a targeted change cannot be developed, it asks for a remand.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5511",
+    "locator": "PDF p. 10",
+    "stance": "supports with changes",
+    "quote": "Where a targeted modification cannot be developed, the Commission should remand the relevant standard to NERC with guidance.",
+    "quote_page": 10,
+    "target": "NERC's proposed computational load reliability standards"
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261221-5340"
+    ],
+    "theme": "Cost recovery",
+    "title": "New England public power systems ask FERC to have large loads pay both embedded and incremental costs",
+    "speaker": "Connecticut Municipal Electric Energy Cooperative, Massachusetts Municipal Wholesale Electric Company, New Hampshire Electric Cooperative and Vermont Public Power Supply Authority",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The four systems support ISO-NE's filing but back the consumer advocates' protest of its cost recovery agreement, under which a large load pays the higher of its transmission charges or its upgrade costs. Citing BAAJA section 2107, they ask FERC to direct changes to the agreement and conform signed agreements to the new policy.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5340",
+    "locator": "PDF p. 5",
+    "stance": "supports with changes",
+    "quote": "Large Loads are to be charged both the incremental and embedded costs associated with the provision of service to them",
+    "quote_page": 5,
+    "target": "ISO-NE's cost recovery agreement"
+  },
+  {
+    "slugs": [
+      "e-9-spp-el26-68-000",
+      "rec-20261221-5329"
+    ],
+    "theme": "Procedure",
+    "title": "SPP's transmission owners ask FERC to end the show cause case now",
+    "speaker": "Southwest Power Pool Transmission Owner Group",
+    "kind": "party",
+    "relation": "direct",
+    "text": "AEP, Evergy, Oklahoma Gas and Electric and Xcel Energy's Southwestern Public Service say SPP's response, its three filings and its existing tariff satisfy the order in full. SPP asked FERC to hold the case until it rules on the filings. The owners ask FERC to terminate it.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5329",
+    "locator": "PDF p. 5",
+    "stance": "supports",
+    "quote": "the SPP TO Group respectfully requests that the Commission terminate this proceeding, rather than hold it in abeyance",
+    "quote_page": 5,
+    "target": "SPP's response to the show cause order"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5435"
+    ],
+    "theme": "Auction timing",
+    "title": "PJM asks FERC to dismiss Exelon's complaint and says it will file its own prompt auction plan in 2027",
+    "speaker": "PJM Interconnection",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJM says some form of prompt auction could be just and reasonable but that Exelon has not met its burden. Its road map leads to several section 205 filings in 2027, including a move to a prompt auction run shortly before each delivery year. If FERC grants the complaint, PJM asks for the chance to propose its own changes first.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5435",
+    "locator": "PDF pp. 1 to 12",
+    "stance": "asks FERC to reject",
+    "quote": "PJM recognizes that there may be benefits to a prompt auction.",
+    "quote_page": 11,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5458"
+    ],
+    "theme": "Auction timing",
+    "title": "PJM's market monitor opposes a prompt auction and backs a short delay of the 2030/2031 auction",
+    "speaker": "Monitoring Analytics, LLC, Independent Market Monitor for PJM",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The monitor agrees the capacity market as PJM runs it is not just and reasonable, but says a prompt auction would postpone the problem of data center costs for more than three years. It asks FERC to deny the complaint and supports a short, defined delay of the auction due in May 2027 so a targeted fix can be made.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5458",
+    "locator": "PDF pp. 2 to 4",
+    "stance": "asks FERC to reject",
+    "quote": "The Market Monitor supports a short, defined delay of the 2030/2031 BRA but not the more than three year delay proposed by Exelon.",
+    "quote_page": 2,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5255"
+    ],
+    "theme": "Auction timing",
+    "title": "PJM generators ask FERC to reject Exelon's complaint and leave capacity reform to stakeholders",
+    "speaker": "PJM Power Providers Group and Electric Power Supply Association",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The two groups say large load growth and long construction times are real problems, but that they come from outside the tariff. They say ending the three-year forward period on its own would destabilize the rest of the market.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5255",
+    "locator": "PDF pp. 2 to 3",
+    "stance": "asks FERC to reject",
+    "quote": "Fundamental reforms to PJM’s capacity construct must be developed holistically through PJM’s ongoing stakeholder process—not imposed by the Commission in reaction to discrete complaints.",
+    "quote_page": 2,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5396"
+    ],
+    "theme": "Auction timing",
+    "title": "Talen says a prompt auction would cost PJM customers billions more",
+    "speaker": "Talen Energy Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Talen agrees PJM's capacity market needs examination but asks FERC to deny the complaint and not delay the 2030/2031 auction. It says a prompt schedule over the last four delivery years would have raised costs.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5396",
+    "locator": "PDF pp. 1 to 4",
+    "stance": "asks FERC to reject",
+    "quote": "Exelon’s proposal exacerbates the problems facing PJM today and would result in billions of dollars more to PJM customers",
+    "quote_page": 1,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5477"
+    ],
+    "theme": "Auction timing",
+    "title": "Constellation asks FERC to reject the complaint and keep the three-year auction",
+    "speaker": "Constellation Energy Generation, LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Constellation says load forecasting and accreditation can be fixed with targeted reforms already under way, and that permitting, siting and supply chain limits would persist under any schedule. It says Exelon has not shown a prompt auction would work in PJM.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5477",
+    "locator": "PDF pp. 1 to 2",
+    "stance": "asks FERC to reject",
+    "quote": "Exelon has not demonstrated that the forward period itself has become unjust and unreasonable, and its Complaint should be rejected on that basis alone.",
+    "quote_page": 2,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5334"
+    ],
+    "theme": "Auction timing",
+    "title": "Vistra says Exelon blames the auction schedule for load forecasting problems",
+    "speaker": "Vistra Corp.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Vistra supports better load forecasting but says the three-year period is not the cause of Exelon's concerns and that it gives price signals for entry, exit and investment. It asks FERC to deny the complaint swiftly and let reforms go through PJM's stakeholders.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5334",
+    "locator": "PDF pp. 1 to 2",
+    "stance": "asks FERC to reject",
+    "quote": "Vistra respectfully requests that the Commission swiftly deny Exelon’s complaint and allow any reforms to PJM’s RPM to proceed through the stakeholder process.",
+    "quote_page": 1,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5309"
+    ],
+    "theme": "Auction timing",
+    "title": "Advanced Energy United asks FERC to let PJM finish its own market redesign",
+    "speaker": "Advanced Energy United",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The group takes no position on whether a prompt auction suits PJM. It asks FERC to deny the complaint because PJM's road map already includes the same change, with a filing planned for February 2027, alongside other reforms.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5309",
+    "locator": "PDF pp. 1 to 2",
+    "stance": "asks FERC to reject",
+    "quote": "The decision to move to a prompt auction is just one of a series of interrelated choices that the region must make in an integrated manner.",
+    "quote_page": 2,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5356"
+    ],
+    "theme": "Auction timing",
+    "title": "American Clean Power supports considering a prompt auction but opposes ordering one through this complaint",
+    "speaker": "American Clean Power Association",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The association agrees the three-year forward period warrants reconsideration. It asks FERC to let PJM's stakeholder process run so a prompt market can be weighed with reforms that make revenue more predictable for new projects.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5356",
+    "locator": "PDF pp. 1 to 2",
+    "stance": "opposes",
+    "quote": "ACP opposes the immediate implementation of a prompt auction through the complaint filed by Exelon Corporation",
+    "quote_page": 1,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5447"
+    ],
+    "theme": "Auction timing",
+    "title": "American Municipal Power agrees with Exelon's diagnosis but asks FERC not to order a two-month auction",
+    "speaker": "American Municipal Power, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "AMP says the three-year auction rests on increasingly unreliable forecasts. It asks FERC to wait for PJM's own filings. If FERC acts, AMP asks for a broader replacement, or a forward period longer than two months phased in by steps.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5447",
+    "locator": "PDF pp. 1 to 14",
+    "stance": "opposes in part",
+    "quote": "The Complaint correctly identifies significant shortcomings with the existing RPM structure.",
+    "quote_page": 1,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5353"
+    ],
+    "theme": "Auction timing",
+    "title": "FirstEnergy agrees the capacity market is unjust but says a prompt auction would not fix it",
+    "speaker": "FirstEnergy Service Company, on behalf of its utility affiliates",
+    "kind": "party",
+    "relation": "direct",
+    "text": "FirstEnergy asks FERC to find the current design unjust and unreasonable, combine the case with the consumer advocates' complaint (EL27-21), and set criteria and firm deadlines for a replacement in time for 2030/2031.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5353",
+    "locator": "PDF pp. 2 to 9",
+    "stance": "supports with changes",
+    "quote": "RPM’s flaws are numerous and the Complaint’s proposed “prompt auction” remedy is not likely to serve as a comprehensive solution to all of RPM’s flaws",
+    "quote_page": 2,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5377"
+    ],
+    "theme": "Auction timing",
+    "title": "Large industrial customers do not oppose Exelon's claim but set conditions on any replacement",
+    "speaker": "PJM Industrial Customer Coalition",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The coalition asks that a replacement auction be timed so customers can budget and manage load, be paired with a way to bring new generation, address price volatility and market power, and not arrive together with a seasonal design.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5377",
+    "locator": "PDF pp. 2 to 3",
+    "stance": "supports with changes",
+    "quote": "PJMICC does not oppose Exelon’s assertion that the three-year forward BRA is no longer just and reasonable.",
+    "quote_page": 2,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5417"
+    ],
+    "theme": "Auction timing",
+    "title": "Consumer advocates back Exelon's claim and ask FERC to postpone the May 2027 auction",
+    "speaker": "Joint Consumer Advocates (Delaware, Illinois, Maryland and New Jersey)",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The advocates agree PJM's capacity market rules are unjust and unreasonable, citing speculative data center demand. They ask FERC to grant the complaint in part, postpone the 2030/2031 auction and order PJM to propose changes, or else extend the price cap.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5417",
+    "locator": "PDF pp. 1 to 17",
+    "stance": "supports with changes",
+    "quote": "At root, the issue is massive amounts of speculative demand from large data centers and the inability of new entry to meet that demand.",
+    "quote_page": 2,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5374"
+    ],
+    "theme": "Auction timing",
+    "title": "Ohio's consumer advocate asks that data centers alone pay for the generation they need",
+    "speaker": "Office of the Ohio Consumers' Counsel",
+    "kind": "state",
+    "relation": "direct",
+    "text": "The office asks FERC to grant the complaint in part, find the capacity market rules unjust and unreasonable, and set the replacement for hearing or settlement. It wants the cost of new generation for large data centers charged only to them.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5374",
+    "locator": "PDF pp. 1 to 7",
+    "stance": "supports with changes",
+    "quote": "Current load forecasting tools are manifestly inadequate for predicting these large loads with any degree of accuracy.",
+    "quote_page": 1,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5394"
+    ],
+    "theme": "Auction timing",
+    "title": "Maryland's commission asks FERC to put Exelon's complaint on hold until PJM files its reforms",
+    "speaker": "Maryland Public Service Commission",
+    "kind": "state",
+    "relation": "direct",
+    "text": "The commission takes no position on the merits of a prompt auction. It says the complaint does not show that the three-year auction is unjust and unreasonable, and that such a large change needs full review and testing.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5394",
+    "locator": "PDF pp. 1 to 6",
+    "stance": "opposes",
+    "quote": "The Maryland PSC requests that the Commission hold Exelon’s complaint in abeyance in light of upcoming market reforms that PJM is developing.",
+    "quote_page": 1,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5323"
+    ],
+    "theme": "Auction timing",
+    "title": "Ohio's utility commission says Exelon's complaint bypasses PJM's stakeholders",
+    "speaker": "Public Utilities Commission of Ohio, Office of the Federal Energy Advocate",
+    "kind": "state",
+    "relation": "direct",
+    "text": "Ohio's federal energy advocate says Exelon has not met its burden and that its replacement lacks features needed for resource adequacy. It points to PJM's plan to file a prompt seasonal design in February 2027 and a long-term commitment framework in November 2027.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5323",
+    "locator": "PDF p. 9",
+    "stance": "opposes",
+    "quote": "Exelon’s complaint is an inappropriate attempt to bypass the entire existing PJM stakeholder process described above.",
+    "quote_page": 9,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261217-5355"
+    ],
+    "theme": "Auction timing",
+    "title": "Public interest groups support Exelon's complaint and the consumer advocates' complaint together",
+    "speaker": "Sierra Club, Center for Progressive Reform and Natural Resources Defense Council",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The groups say three years is no longer long enough to build new capacity and that expected hedging has not appeared. They ask FERC to set a refund date before the December 2026 auction and open a paper hearing on a replacement.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5355",
+    "locator": "PDF pp. 1 to 27",
+    "stance": "supports",
+    "quote": "the three-year-forward structure of PJM’s capacity market has become unjust and unreasonable",
+    "quote_page": 2,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "e-9-spp-el26-68-000",
+      "rec-20261120-5436"
+    ],
+    "theme": "Co-location",
+    "title": "SPP says its tariff already charges co-located load for the grid services it uses",
+    "speaker": "Southwest Power Pool, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "SPP's response to the show cause order points to its three tariff filings for most directives and defends its existing rates for co-located load. It says load must register, is billed on its own metered withdrawals and pays for regulation and reserves. It is not proposing a firm contract demand service, saying that depends on a capacity market it does not have. It asks FERC to hold the case until it rules on the filings, then end it.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5436",
+    "locator": "PDF pp. 19 to 36",
+    "stance": "supports",
+    "quote": "Because no customer pays a black start charge in SPP, there is no black start cost that Eligible Load could shift to other customers.",
+    "quote_page": 23,
+    "target": "its existing tariff and three section 205 filings"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5371"
+    ],
+    "theme": "Auction timing",
+    "title": "New Jersey's utility board backs a prompt auction and asks that data centers bear their capacity costs",
+    "speaker": "New Jersey Board of Public Utilities",
+    "kind": "state",
+    "relation": "direct",
+    "text": "The board supports the complaint's findings and a move to a prompt auction. It asks FERC to set a timeline for PJM to add reforms before the first one: durable price signals for new generation, and capacity costs caused by data centers kept off other ratepayers, citing BAAJA section 2107(b).",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5371",
+    "locator": "PDF pp. 1 to 3",
+    "stance": "supports with changes",
+    "quote": "The Board submits these comments in support of the Complaint’s findings and its recommendation to transition to a prompt auction schedule.",
+    "quote_page": 1,
+    "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-11-exelon",
+      "rec-20261221-5391"
+    ],
+    "theme": "Auction timing",
+    "title": "NRG asks FERC to reject the complaint, saying the forward period guides investment and retirement decisions",
+    "speaker": "NRG Companies",
+    "kind": "party",
+    "relation": "direct",
+    "text": "NRG says PJM's stakeholder process may yet lead to a package that changes or ends the forward period, and that such a package could be just and reasonable. It says removing the three-year period alone would not be.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5391",
+    "locator": "PDF p. 2",
+    "stance": "asks FERC to reject",
+    "quote": "the three-year forward period works within the existing RPM construct and guides investment and retirement decisions",
+    "quote_page": 2,
+    "target": "Exelon's prompt auction complaint"
   }
 ]

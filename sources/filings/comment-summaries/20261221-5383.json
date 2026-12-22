@@ -1,0 +1,177 @@
+{
+  "accession": "20261221-5383",
+  "filer": "Silverton Power, Inc.",
+  "org_type": "data_center",
+  "target": "SPP's Nov 20 response to the show cause order (EL26-68)",
+  "overall_summary": "Silverton, which develops data center campuses with on-site generation and storage in SPP, says SPP's tariff would remain unjust and unreasonable even if its pending filings are accepted. It proposes a permanent Conditional Firm Service: firm outside defined curtailment conditions, studied on the load's actual use, and renewable without conversion to firm service. It asks FERC to direct SPP to file that service or a progress report within 180 days and to keep the show cause case open.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "SPP does not yet offer a permanent transmission service that enables customers to make enduring flexibility commitments in exchange for a dependable transmission reservation.",
+      "concern": "SPP has no permanent service that trades flexibility for a dependable reservation.",
+      "bins": [
+        "pr:flex",
+        "rg:spp"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Under PALS as proposed, price-driven curtailment has no bounds, and the frequency and length of a load's curtailment can change drastically with the energy market.",
+      "concern": "PALS puts no limit on price-driven curtailment.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 9
+    },
+    {
+      "id": 3,
+      "text": "PALS is excluded from firm-load forecasts, and renewal is subject to restudy.",
+      "concern": "SPP does not plan for PALS load and must restudy it at renewal.",
+      "bins": [
+        "topic:service-renewal"
+      ],
+      "page": 10
+    },
+    {
+      "id": 4,
+      "text": "CHILLS is an effective transitional service but not a permanent solution for flexible large loads.",
+      "concern": "CHILLS works as a bridge to firm service only.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 11
+    },
+    {
+      "id": 5,
+      "text": "CFS would be a conditionally firm service in which a load would be treated as a firm load in all hours except during defined curtailment conditions.",
+      "concern": "The proposed service is firm outside defined curtailment conditions.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 14
+    },
+    {
+      "id": 6,
+      "text": "SPP studies every firm request as a full draw in every hour.",
+      "concern": "SPP studies ignore a load's commitment to curtail.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 16
+    },
+    {
+      "id": 7,
+      "text": "A CFL would pay applicable embedded transmission rates comparable to firm service and bear responsibility for necessary Network Upgrades under applicable cost allocation provisions.",
+      "concern": "Loads on the new service would pay firm-level rates and their own upgrades.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 16
+    },
+    {
+      "id": 8,
+      "text": "A CFL should not be required to convert to firm service at the end of a fixed period, as a load taking CHILLS is.",
+      "concern": "The service should be renewable without conversion to firm.",
+      "bins": [
+        "topic:service-renewal"
+      ],
+      "page": 17
+    },
+    {
+      "id": 9,
+      "text": "retain this Section 206 proceeding until the remaining tariff deficiency identified herein has been addressed.",
+      "concern": "FERC should keep the show cause case open until the gap is fixed.",
+      "bins": [
+        "th:procedure",
+        "rg:spp"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:spp",
+      "name": "SPP's tariff still lacks a permanent flexible service",
+      "stance": "oppose",
+      "description": "Silverton says SPP does not offer a permanent service that trades flexibility for a dependable reservation. It asks FERC to keep the section 206 case open until that is fixed.",
+      "quote_ids": [
+        1,
+        9
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Create a conditional firm service",
+      "stance": "mixed",
+      "description": "Silverton calls CHILLS a good transitional service and says PALS has no limit on price-driven curtailment. It proposes a service treated as firm in all hours except defined curtailment conditions.",
+      "quote_ids": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study flexible loads on their actual use",
+      "stance": "oppose",
+      "description": "Silverton says SPP studies every firm request as a full draw in every hour.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Flexible loads pay rates comparable to firm service",
+      "stance": "support",
+      "description": "Silverton says loads on the new service would pay embedded rates comparable to firm service and bear their necessary upgrades.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:service-renewal",
+      "name": "Renew service without conversion to firm",
+      "stance": "mixed",
+      "description": "Silverton says PALS renewal depends on a restudy and CHILLS loads must convert to firm service. It wants the new service to be renewable without conversion.",
+      "quote_ids": [
+        3,
+        8
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Keep the show cause case open",
+      "stance": "oppose",
+      "description": "Silverton asks FERC to retain the section 206 proceeding until the remaining gap is addressed.",
+      "quote_ids": [
+        9
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261221-5383",
+  "proceeding": "sc-spp",
+  "docket": "EL26-68-000",
+  "filed": "2026-12-21",
+  "source_text": "sources/filings/text/20261221-5383_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "spp"
+    ]
+  }
+}

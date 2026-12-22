@@ -1,0 +1,111 @@
+{
+  "accession": "20261221-5340",
+  "filer": "Connecticut Municipal Electric Energy Cooperative, Massachusetts Municipal Wholesale Electric Company, New Hampshire Electric Cooperative and Vermont Public Power Supply Authority",
+  "org_type": "other",
+  "target": "Joint protest of ISO-NE's cost recovery agreement (ER27-484)",
+  "overall_summary": "Four New England public power systems still support ISO-NE's large load filing but back the consumer advocates' protest of its cost recovery agreement. They say a new federal law points to charging data centers both embedded and incremental transmission costs, and that the agreement charges only the higher of the two. They say FERC can accept the filing and direct changes to the agreement.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "we continue to support the proposals presented in the Tariff Filing",
+      "concern": "The public power systems still support the filing.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "Either way, under the CRA, the Large Load pays the higher of the two amounts and never their sum.",
+      "concern": "The agreement charges the higher of two costs, never both.",
+      "bins": [
+        "pr:cost",
+        "rg:isone"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "Large Loads are to be charged both the incremental and embedded costs associated with the provision of service to them",
+      "concern": "Large loads should pay incremental and embedded costs.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "it would make no sense for FERC to approve now, for agreements with 40-year terms, cost responsibility arrangements for Large Loads that conflict with federal statutory directives",
+      "concern": "FERC should not lock in 40-year terms that conflict with the new law.",
+      "bins": [
+        "pr:cost",
+        "th:procedure"
+      ],
+      "page": 5
+    },
+    {
+      "id": 5,
+      "text": "it may be possible to grant the relief sought without the outright rejection of the filing",
+      "concern": "FERC can direct changes without rejecting the filing.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "rg:isone",
+      "name": "ISO-NE's large load filing overall",
+      "stance": "support",
+      "description": "The public power systems voted for the proposal in November and say they continue to support it.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Charge embedded and incremental costs",
+      "stance": "support",
+      "description": "They back the consumer advocates' protest and ask FERC to direct revisions to the cost recovery agreement.",
+      "quote_ids": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Accept the filing and direct changes",
+      "stance": "support",
+      "description": "They say the filing parties consented to changes, so FERC can accept it and have later agreements conformed to the new pricing policy.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2026-12-22",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261221-5340",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-21",
+  "source_text": "sources/filings/text/20261221-5340_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}
