@@ -18,7 +18,7 @@ test("every required (structured) quote is verbatim in its committed source", ()
   assert.ok(required.length >= 240, `quote coverage floor: ${required.length} >= 240`);
 });
 
-// news-tracks-plan.md Part 5 #5. Timeline event bodies were swept by nothing before the 2026-07-28
+// notes/news-tracks-plan.md Part 5 #5. Timeline event bodies were swept by nothing before the 2026-07-28
 // refresh, so a named speaker's quote could reach the rail backed by no captured source. The floor
 // above would still pass if the timeline sweep were dropped and other quotes were added, so name the
 // surface and the specific spans: these are the ones a reader would most reasonably take as verbatim.

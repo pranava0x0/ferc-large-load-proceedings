@@ -74,6 +74,7 @@ test("build-comment-worklist: a bare --next and a missing body dir exit non-zero
   const base = {
     "sources/comments/rm26-4-comments.json": JSON.stringify({ comments: [{ acc, org: "Example Co", bucket: "other", filed: "01/01/2099" }] }),
     "docs/js/comments-data.js": `window.FERC_COMMENTS = { list: [{ acc: "${acc}", aq: [], pr: ["cost"], rg: [] }] };`,
+    "pipeline/comments/topic-merges.json": "{}", // the worklist is written beside it
   };
   const tools = ["build-comment-worklist.mjs", "validate-summaries.mjs"];
   withTree(tools, { ...base, [`sources/comments/files/${acc}__Example-Co/body.txt`]: "x".repeat(500) }, (root) => {

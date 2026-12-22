@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Index public post-order originals by physical page and lexical token. See sources/filings/reader-spec.md."""
+"""Index public post-order originals by physical page and lexical token. See pipeline/filings/reader-spec.md."""
 import argparse
 from hashlib import sha256
 import json
@@ -14,6 +14,7 @@ import fitz
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs/reading"
 SRC = ROOT / "sources/filings"
+PIPE = ROOT / "pipeline/filings"
 TOKEN = re.compile(r"[^\W_]+(?:[’'-][^\W_]+)*", re.UNICODE)
 HEADING = re.compile(r"^(?:[IVX]{1,6}\.|[A-H]\.)\s+[A-Z][\w‘“].{2,125}$")
 LABEL = re.compile(r"^(?:INTRODUCTION|BACKGROUND|DISCUSSION|CONCLUSION|TABLE OF CONTENTS|REQUEST FOR RELIEF|CERTIFICATE OF SERVICE|SUMMARY|EXECUTIVE SUMMARY|Attachment [A-Z](?:\s*[-–:].*)?)$", re.I)
@@ -39,7 +40,7 @@ def inventory() -> list[dict]:
         rows.append(dict(slug=path.stem,title=d["rto"]+(" co-location rehearing order" if d["item"]=="E-2" else " show cause order"),
                          issued="2026-06-18", docket=d["docket"],filer="FERC",group="June 18 orders",kind="order",
                          file=str(path.relative_to(ROOT)), url="https://www.ferc.gov/media/"+(d["item"].replace("-","") if d["item"] in ("E-11","E-12") else d["item"]).lower()+"-"+d["docket"].lower()))
-    for d in read(SRC/"other-originals.json"):
+    for d in read(PIPE/"other-originals.json"):
         rows.append(dict(**d, file="sources/originals/"+d["filename"],kind="stakeholder document"))
     # Record tier: page text of a filing whose original stays on eLibrary (tools/ingest-record-tier.py).
     if (SRC/"record-tier.json").exists():
@@ -56,7 +57,7 @@ def inventory() -> list[dict]:
                                  kind=e["kind"] if i==0 else "attachment",file=f["text"],url=e["url"],tier="record",originalSha256=f["sha256"],
                                  **({"ocr":True} if f.get("ocr") else {}),**({"partial":f["partial"]} if f.get("partial") else {}),**({} if i==0 else {"parent":"rec-"+e["accession"]})))
     parents = {d["slug"]:d for d in rows}
-    for f in [SRC/"attachments.json", SRC/"regional-attachments.json"]:
+    for f in [PIPE/"attachments.json", PIPE/"regional-attachments.json"]:
         if not f.exists():
             continue
         for a in read(f):
@@ -72,7 +73,7 @@ def inventory() -> list[dict]:
     for r in rows:
         if r.get("accession") and not r["url"].startswith("https://elibrary.ferc.gov/"):
             r["mirror"]=r["url"]; r["url"]=ELI+r["accession"]
-    mixed=read(SRC/"image-inserts.json")
+    mixed=read(PIPE/"image-inserts.json")
     for r in rows:
         if r["slug"] in mixed: r["text_file"]=mixed[r["slug"]]
     if not set(mixed)<=set(r["slug"] for r in rows): raise ValueError("Orphan OCR insert sidecar")
