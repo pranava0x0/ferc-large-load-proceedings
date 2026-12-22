@@ -683,6 +683,14 @@
       "occasion": "FERC news release naming Michael Haddad BAAJA implementation advisor, December 17, 2026",
       "evidence": "His leadership will help FERC fulfill BAAJA’s promise and make the most of this historic opportunity for America to build better and faster.",
       "captured_at": "2026-12-17"
+    },
+    "pjmbra2930-shortfall": {
+      "src": "pjmbra2930",
+      "speaker": "PJM Interconnection, 2029/2030 Base Residual Auction Report",
+      "occasion": "Published December 22, 2026, PDF p. 6 (printed p. 3)",
+      "evidence": "This is a significant increase in the projected shortage from the prior BRA (6,831.3 MW UCAP) to this BRA (16,313.3 MW UCAP). The increased shortfall is driven by a combination of increased demand and reduced supply.",
+      "note": "Verbatim from the PDF on pjm.com, extracted with PyMuPDF (line breaks joined). The PDF is not committed.",
+      "captured_at": "2026-12-22"
     }
   }
 }
