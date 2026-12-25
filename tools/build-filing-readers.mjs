@@ -206,7 +206,7 @@ function ownReading(r,paginated){
  const d=read(f),tl=d.throughLine;
  const chips=tl.anchors.map(id=>{const a=anchorsById.get(id);if(!a)throw Error(r.slug+': unknown anchor '+id);return '<a class="oa" href="../../'+a.pdf+'#page='+a.pg+'">'+esc(a.item+' '+a.rto+': '+a.label)+' ('+(a.para?esc(a.para)+', ':'')+'p. '+a.pg+')</a>';}).join(' ');
  const pts=d.points.map(p=>'<li><strong>'+esc(p.point)+'</strong><blockquote>'+esc(p.quote)+' <cite>'+ref(p.pg||1,paginated)+'</cite></blockquote></li>').join('');
- return '<section class="reading"><p class="intro">'+esc(d.summary)+'</p>'+(d.ask?'<p><strong>Asks FERC to:</strong> '+esc(d.ask)+'</p>':'')+
+ return '<section class="reading">'+(d.plain?'<p class="intro">'+esc(d.plain)+'</p><p>'+esc(d.summary)+'</p>':'<p class="intro">'+esc(d.summary)+'</p>')+(d.ask?'<p><strong>Asks FERC to:</strong> '+esc(d.ask)+'</p>':'')+
   '<p>'+esc(tl.text)+'</p>'+(chips?'<p class="anchors">'+chips+'</p>':'')+'<h2>Key points</h2><ol class="points">'+pts+'</ol></section>';
 }
 const guide=[],voiceLinks=new Map();

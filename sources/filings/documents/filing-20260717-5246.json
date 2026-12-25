@@ -1,5 +1,6 @@
 {
  "slug": "filing-20260717-5246",
+ "plain": "Pennsylvania’s consumer advocate says FERC’s June 18 order to PJM fixes only part of the problem. Payment agreements with data centers bring in money, but the existing formula still spreads some upgrade costs to customers in other places. The advocate asks FERC to let the case examine that formula too.",
  "summary": "The Pennsylvania Office of Consumer Advocate asks FERC to clarify, or on rehearing to require, that parties in EL26-67 can build a record on regional cost allocation for Network Upgrades caused by large loads, beyond the order's pro forma cost recovery agreements.",
  "ask": "Clarify that the cost recovery agreements are a partial fix and that parties may develop an actionable record on regional wholesale cost allocation for large-load Network Upgrades, or else grant rehearing.",
  "points": [
@@ -10,7 +11,7 @@
   },
   {
    "point": "OCA reads paragraph 81 as ambiguous on whether parties may build a record on existing regional cost allocation methods.",
-   "quote": "Order creates ambiguity whether parties can develop an actionable record on PJM\u2019s wholesale cost allocation methods for Network Upgrades caused by large loads.",
+   "quote": "Order creates ambiguity whether parties can develop an actionable record on PJM’s wholesale cost allocation methods for Network Upgrades caused by large loads.",
    "pg": 6
   },
   {
@@ -20,12 +21,12 @@
   },
   {
    "point": "Seven multi-state PJM zones carry 52 percent of peak load, so state retail sub-allocation cannot undo cost shifts across them.",
-   "quote": "These seven multi-state Zones comprise 52 percent of PJM\u2019s peak load.",
+   "quote": "These seven multi-state Zones comprise 52 percent of PJM’s peak load.",
    "pg": 12
   },
   {
    "point": "For regional facilities, PJM splits zonal cost responsibility 50/50 between load factor and distribution factor.",
-   "quote": "using a hybrid methodology involving a 50/50 split of each zone\u2019s load factor and distribution factor (DFAX).",
+   "quote": "using a hybrid methodology involving a 50/50 split of each zone’s load factor and distribution factor (DFAX).",
    "pg": 13
   }
  ],
@@ -47,7 +48,7 @@
    "label": "Share of PJM peak load in seven multi-state zones",
    "value": 52,
    "unit": "percent",
-   "quote": "These seven multi-state Zones comprise 52 percent of PJM\u2019s peak load.",
+   "quote": "These seven multi-state Zones comprise 52 percent of PJM’s peak load.",
    "pg": 12
   }
  ]
