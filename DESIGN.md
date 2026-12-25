@@ -23,6 +23,9 @@ section. Everything else is reached through four sections (§ 9).
 
 - **Quote the source.** A pull quote from the filing, order or transcript beats a paraphrase. Every quote carries
   its citation (source, page or timestamp) and passes `tools/verify-quotes.mjs` or `tools/verify-record.mjs`.
+- **Plain version first.** A summary opens with a short version for someone who does not know FERC, and the technical
+  summary follows it. The rules are in REFRESH.md § 4c. On a phone the Now opener has to leave all six operators on
+  the first screen; `tools/nav-budget.mjs` checks it.
 - **No eyebrows.** No small uppercase label above a heading. If a heading needs a label to make sense, rewrite the
   heading.
 - **No ledes that explain the interface.** No subtitle that says what a section contains, how to use a control, or

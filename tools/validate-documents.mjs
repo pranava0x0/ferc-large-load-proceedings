@@ -27,7 +27,7 @@ export const RELATIONS = {
   procedural: "Changes the schedule or posture of a show cause proceeding",
   context: "Background with no direct tie to a directive",
 };
-const KEYS = new Set(["slug", "kind", "filer", "summary", "ask", "points", "throughLine", "themes", "figures", "reviewed"]);
+const KEYS = new Set(["slug", "kind", "filer", "plain", "summary", "ask", "points", "throughLine", "themes", "figures", "reviewed"]);
 // Prose rules for our own words (quotes are exempt): house style and the WRITING.md tells.
 const PROSE = [
   [/—/, "em dash"],
@@ -40,6 +40,25 @@ const PROSE = [
 export function proseErrors(text, where) {
   const out = [];
   for (const [re, why] of PROSE) if (re.test(text)) out.push(`${where}: ${why} in "${text.slice(0, 80)}"`);
+  return out;
+}
+
+// `plain` opens a summary for a reader who does not know FERC. The terms below belong in the technical
+// summary under it; a plain version says what they mean instead.
+const PLAIN_JARGON = [
+  [/\b(?:ER|EL|RM|AD|RD|RR|CP|EC|PL)\d{2}-\d+/, "docket number"],
+  [/§|\bsections? \d/i, "section number"],
+  [/\bE-\d+\b/, "order item number"],
+  [/\b(?:abeyance|show[- ]cause|tariffs?|pro forma|just and reasonable|unjust|rehearing|intervenors?|interconnection|behind-the-meter|netting|cost causation|errata|non-jurisdictional|load-serving|section 20[56]|rate base|stakeholders?|large loads?|resource adequacy|curtail\w*)\b/i, "term of art"],
+  [/\b(?!(?:FERC|PJM|MISO|SPP|CAISO|NYISO|ISO|NE|US|U\.S|DC|AI|AEP|DTE|EPSA|LS|SDG|DCR)\b)[A-Z]{2,}s?\b/, "unexplained abbreviation"],
+];
+export function plainErrors(text, where, source) {
+  const out = proseErrors(text, where);
+  const n = words(text);
+  if (n < 15 || n > 90) out.push(`${where}: should run 15-90 words (has ${n})`);
+  for (const [re, why] of PLAIN_JARGON) { const m = re.exec(text); if (m) out.push(`${where}: ${why} "${m[0]}"`); }
+  // Every figure in a plain version has to be in the reading or the document itself.
+  if (source != null) for (const f of new Set(text.match(/\d[\d,]*(?:\.\d+)?/g) || [])) if (!new RegExp("(?<![\\d.])" + f.replace(/,$/, "").replace(/,/g, ",?").replace(".", "\\.") + "(?!\\d)").test(source)) out.push(`${where}: figure ${f} is not in the document or its reading`);
   return out;
 }
 
@@ -94,6 +113,8 @@ export function validateReading(doc, ctx, file = doc.slug + ".json") {
   const n = words(doc.summary);
   if (n < 8 || n > 70) errs.push(`${at}: summary should run 8-70 words (has ${n})`);
   errs.push(...proseErrors(doc.summary || "", `${at} summary`));
+  if (typeof doc.plain !== "string") errs.push(`${at}: needs a plain version (REFRESH.md, "Plain versions")`);
+  else errs.push(...plainErrors(doc.plain, `${at} plain`, JSON.stringify([doc.summary, doc.ask, doc.points, doc.throughLine, entry.issued, entry.title]) + (pagesFor(doc.slug) || []).map((p) => p.text).join(" ")));
   if (doc.ask != null) {
     if (typeof doc.ask !== "string" || words(doc.ask) > 40) errs.push(`${at}: ask must be one line of 40 words or fewer`);
     errs.push(...proseErrors(doc.ask, `${at} ask`));
