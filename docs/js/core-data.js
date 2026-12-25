@@ -1874,6 +1874,8 @@ window.FERC_DATA = (function () {
   };
 
   const meta = {
+    // The first words on Now, for a reader who has never heard of FERC. The status sentence after it is derived in app.js.
+    plainIntro: "On June 18, 2026, FERC, the federal power grid regulator, told the six regional grid operators to explain or fix their rules for connecting data centers and other very large electricity users. A main question is who pays for grid upgrades.",
     title: "FERC Large Load Proceedings",
     subtitle: "From DOE’s §403 ANOPR (RM26-4) to FERC’s June 18, 2026 show cause orders and the filings since",
     items: "Items E-7 to E-12 · Dockets EL26-67-000 to EL26-72-000",
@@ -2699,31 +2701,37 @@ window.FERC_DATA = (function () {
         // --- show-cause column: what respondents have put in writing about Nov 16 (2026-10-19) ---------
         {
           docket: "EL26-67-000", step: "showcause", status: "filed-verified", date: "2026-11-16",
+          plain: "PJM proposes to study new power plants and very large new electricity users, such as data centers, together in one 12-month process, which PJM says is half the time it takes now. These users would have to sign an agreement covering grid upgrade costs and commit to minimum payments. Some could start sooner by accepting power that can be interrupted. Large computing sites would also have to stay connected through brief grid disturbances.",
           gist: "PJM filed under §205 in two new dockets: ER27-531-000, a 12-month Fast Energization Process studying generators and large loads together, three new transmission services, a 50 MW cap on netting behind-the-meter generation and refiled co-location compliance changes; and ER27-522-000, ride-through and operating requirements for large computational loads. PJM asks FERC to close the section 206 side of the order. The PJM Transmission Owners filed separately in ER27-520-000: rates for the new services, a cost recovery agreement with a minimum commitment of 80% to 100% of a firm-service benchmark, and a 15-year zonal allocation of Fast Energization upgrade costs.",
           src: ["esearch1117", "pjmtos1116", "elibrary1117"], accession: "20261116-5340", reader: "filing-er27-531-pjm-large-loads", verified_at: "2026-11-17",
         },
         {
           docket: "EL26-72-000", step: "showcause", status: "filed-verified", date: "2026-11-13",
+          plain: "New England’s grid operator proposes rules for new electricity users of 50 megawatts or more, such as data centers. They could get temporary service while grid upgrades are built, but their power could be cut back when local prices go above $250 per megawatt-hour. The region’s power line owners say the proposed payment agreement is not enough on its own to protect other customers.",
           gist: "ISO-NE, the NEPOOL Participants Committee and the transmission owners filed large-load tariff revisions under §205 in a new docket, ER27-484-000, and asked FERC to end the show cause case. Comments are due Dec 4; a Nov 24 motion asks for Jan 14, 2027. The EL26-72 sheet itself shows nothing from a party since.",
           src: ["isone1113", "cnf1113", "elibrary1115", "pioext1124", "elibrary1128"], accession: "20261113-5007", reader: "filing-er27-484-isone-large-loads", verified_at: "2026-11-15",
         },
         {
           docket: "EL26-70-000", step: "showcause", status: "filed-verified", date: "2026-11-16",
+          plain: "MISO wants to study the effect on the grid before a very large new electricity user, such as a data center, connects. This would apply to new users of 50 megawatts or more. The utility or other company applying on the user’s behalf would pay a $250,000 fee that is not refunded and sign an agreement to pay for the grid upgrades the project needs. MISO says this keeps those costs off other customers.",
           gist: "MISO and its transmission owners filed under §205 in a new docket, ER27-526-000: a Large Load Project Review study process, two cost recovery agreements, a large-load dashboard and two new services, asking for a Feb 14, 2027 effective date and a 30-day comment period. A separate MISO filing, ER27-527-000, creates GRITS, a permanent firm and non-firm contract demand service that MISO says cannot start before Jan 1, 2029. MISO says these and its earlier LARS, zero-injection and reliability-requirements filings answer the show cause order.",
           src: ["esearch1117"], accession: "20261116-5323", reader: "filing-er27-526-miso-large-loads", verified_at: "2026-11-17",
         },
         {
           docket: "EL26-71-000", step: "showcause", status: "filed-verified", date: "2026-11-16",
+          plain: "California’s grid operator proposes rules for electricity users of 50 megawatts or more at one site, such as data centers. Users that can cut back when asked could connect before grid upgrades are finished. Deposits and the question of who pays for upgrades are left to the companies that own the power lines, which filed their own rules.",
           gist: "CAISO filed under §205 in a new docket, ER27-506-000 (refiled the same day under a different filing code as ER27-532-000): a 50 MW large-load definition, disclosure of co-located load by generators and a Flexible Interim Load Interconnection service, effective Feb 16, 2027; comments on ER27-532 are due Dec 16. Fifteen California transmission owners, among them SCE, PG&E and SDG&E, filed their own tariff revisions in separate dockets, where deposits, security and cost recovery sit; only CAISO’s letter was read. FERC moved comments on the SCE, PG&E and SDG&E filings to Dec 16 on Nov 25. Three owners also filed letters in EL26-71 itself on Nov 16: SCE and DCR Transmission point to their own dockets (ER27-508 and ER27-512), and Startrans says its tariff needs no change because it administers no transmission service. Earlier, on Aug 12, Morongo Transmission answered that its own tariff needs no change because it has no end-use customers (20260812-5158).",
           src: ["esearch1117", "cnf1116", "cnf1118", "ext1125", "caisoltrs1116"], accession: "20261116-5179", reader: "filing-er27-506-caiso-large-loads", verified_at: "2026-11-17",
         },
         {
           docket: "EL26-68-000", step: "showcause", status: "filed-verified", date: "2026-11-18",
+          plain: "A new or growing electricity user can force upgrades to the grid. SPP wants to limit how much of that cost is shared among its customers: up to $500,000 for each megawatt requested, and never more than $25 million. The company that asked for the connection would pay the rest, over as long as 40 years, and put up a financial guarantee in case it defaults. SPP also proposes operating rules for very large users and a service for those that can cut back.",
           gist: "SPP filed under §205 in three new dockets, two days before its Nov 20 deadline: High Impact Large Load transmission service and operating rules (ER27-559-000, Nov 18, effective Feb 16, 2027), a Load Safe Harbor Limit of $500,000 per MW with a $25 million cap on upgrade costs spread to all customers (ER27-577-000, Nov 19), and Price Adaptive Load Service, a non-firm dispatchable-demand service (ER27-578-000, Nov 19). It asks FERC to consider the three, together with a response in EL26-68 itself on co-location rates, as its response; a Nov 24 motion says SPP served that piece on the parties on Nov 20, with answers due Dec 21, and it was not on the public EL26-68 sheet on Dec 11. On Dec 1 FERC moved comments on all three to Jan 5, 2027.",
           src: ["spp1118", "spp1119lshl", "spp1119pals", "cnf1119", "cnf1120", "ceaext1124", "elibrary1128"], accession: "20261118-5252", reader: "rec-20261118-5252", verified_at: "2026-11-21",
         },
         {
           docket: "EL26-69-000", step: "showcause", status: "filed-verified", date: "2026-11-16",
+          plain: "New York’s grid operator proposes a new way to study and connect very large electricity users such as data centers, which would take about 18 to 24 months. Users could take guaranteed service, or a kind that is cut off when local prices reach $200 per megawatt-hour. The state’s utilities filed separate rules on who pays for grid upgrades.",
           gist: "NYISO filed under §205 in a new docket, ER27-517-000: Large Load Integration Procedures, Firm and Non-Firm Withdrawal Service instead of the three PJM-style services, and curtailment of non-firm service at a $200/MWh local price. It asks FERC to keep the show cause case in abeyance and end it for NYISO on acceptance. Comments are due Dec 14: FERC’s Nov 16 notice said Dec 7 and a Nov 18 errata notice corrected it. NYISO had asked for 28 days. The New York Transmission Owners (ER27-529-000) and LS Power Grid New York (ER27-518-000) filed cost recovery terms separately; those two were not read.",
           src: ["esearch1117", "cnf1116", "errata1118"], accession: "20261116-5282", reader: "filing-er27-517-nyiso-large-loads", verified_at: "2026-11-17",
         },

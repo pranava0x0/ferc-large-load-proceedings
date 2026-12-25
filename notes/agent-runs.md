@@ -921,3 +921,11 @@ service lists, which the first version of the rules had missed.
 14 comment summaries, the EL27-11 and EL26-68 positions, SPP's Nov 20 response, data.js edits, merge of the
 repository reorganization, all gates. What was worth it: re-sweeping EL26-68 from Nov 20 found SPP's response, which a
 sweep from the last capture date would have missed.
+
+**2026-12-25, plain-language versions (main loop, Opus, no subagents).** Wrote a plain opener for all 209 document
+readings, the six operator pages and Now from the readings and, where they were thin, the filings. What was worth it:
+a validator that rejects terms of art and checks every figure against the document. What it cannot catch is a wrong
+sentence; the re-read removed three claims the filings did not support (a "cheaper" service among them).
+Review before merge: one Sonnet agent (268K tokens, 30 tool uses) compared all 209 with their readings. After checking
+its findings against the filings, 23 versions were corrected: dropped exemptions, an increase stated as a total, a
+per-step time that was the whole process, and payers narrower than the filing says.

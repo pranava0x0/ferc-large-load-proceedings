@@ -157,7 +157,7 @@ export function build() {
       ...(positions.has(c.accession) ? {} : cur.side ? { side: cur.side } : titleSide(c.title) ? { side: titleSide(c.title), sideFrom: "title" } : titleStance(c.title) ? { stance: titleStance(c.title) } : {}),
       ...(cur.pdfUrl || dm.source_url ? { pdfUrl: cur.pdfUrl || dm.source_url } : {}),
       url: c.url || null,
-      ...(r ? { summary: r.summary, ask: r.ask ?? null, npoints: r.points.length, link: r.throughLine, themes: r.themes, ...(r.figures?.length ? { figures: r.figures } : {}) } : {}),
+      ...(r ? { ...(r.plain ? { plain: r.plain } : {}), summary: r.summary, ask: r.ask ?? null, npoints: r.points.length, link: r.throughLine, themes: r.themes, ...(r.figures?.length ? { figures: r.figures } : {}) } : {}),
       // Unread filings carry keyword matches from tools/index-filing-text.py, labeled as such.
       ...(!r && c.textThemes?.length ? { themes: c.textThemes, themesFrom: "text" } : {}),
     };

@@ -555,12 +555,12 @@
   function marketHead(slug) {
     var d = (D.dockets || []).filter(function (x) { return mkSlug(x.rto) === slug; })[0];
     if (!d) return "";
-    var s = marketState(d, procStatus()), gist = s.cell.obs ? s.cell.obs.gist : "";
+    var s = marketState(d, procStatus()), gist = s.cell.obs ? s.cell.obs.gist : "", plain = s.cell.obs ? s.cell.obs.plain : "";
     var dates = s.open.slice(0, 4).map(function (x) {
       return '<li><span class="mono">' + esc(noYear(x.due)) + "</span> " + esc(dueLabel(x.r)) + (/^Answers/.test(x.r.what) ? "" : ": " + esc(x.r.what)) + "</li>";
     }).join("");
     return '<section class="mk-head" aria-labelledby="mk-h-' + slug + '"><h2 class="mk-h" id="mk-h-' + slug + '">' + esc(d.rtoFull || d.rto) + " " + stageTrack(s.stage) +
-      ' <span class="lg-stage">' + STAGE_NOW[s.stage] + "</span></h2>" +
+      ' <span class="lg-stage">' + STAGE_NOW[s.stage] + "</span></h2>" + (plain ? '<p class="mk-plain">' + esc(plain) + "</p>" : "") +
       '<dl class="mk-dl"><div><dt>Ordered</dt><dd>June 18 order ' + esc(d.item) + ", " + esc(d.docket.replace(/-000$/, "")) + '. <a href="#dockets/' + esc(docketKey(d.docket)) + '">What it required</a></dd></div>' +
       (gist ? "<div><dt>Proposed</dt><dd>" + esc(firstSentence(gist)) + ' <a href="#compare">Compare by reform</a></dd></div>' : "") +
       "<div><dt>Next</dt><dd>" + (dates ? '<ul class="mk-dates">' + dates + "</ul>" : "No open comment date. The filings wait on FERC. ") + '<a href="#timeline/dates">Every comment date</a></dd></div>' +
@@ -741,11 +741,9 @@
     var ps = procStatus(), B = D.procedural && D.procedural.commentDates;
     var states = (D.dockets || []).map(function (d) { return marketState(d, ps); });
     var filedN = states.filter(function (s) { return s.stage > 1; }).length, total = states.length;
-    var last = states.reduce(function (mx, s) { var l = s.open.length ? s.open[s.open.length - 1].due : ""; return l > mx ? l : mx; }, "");
-    var lede = (filedN === total ? "All " + (total === 6 ? "six" : total) : filedN + " of " + total) + " grid operators have answered FERC’s June 18 orders with tariff filings. " +
-      (last ? "Comment windows stay open to " + fmtISO(last) + ". After that, each filing waits on FERC." : "Every comment window has closed. Each filing waits on FERC.");
+    var lede = (filedN === total ? "All " + (total === 6 ? "six" : total) : filedN + " of " + total) + " have proposed new rules, and FERC decides whether to accept them.";
     var asOf = B && /^\d{4}-\d{2}-\d{2}/.test(B.asOf || "") ? "Dates are from FERC’s notices, read " + fmtISO(B.asOf) + ". " : "";
-    return '<section class="lg-sec" aria-labelledby="ops-h"><h2 class="sr-only" id="ops-h">Status by operator</h2><p class="lg-lede">' + esc(lede) + "</p>" + ledger() +
+    return '<section class="lg-sec" aria-labelledby="ops-h"><h2 class="sr-only" id="ops-h">Status by operator</h2><p class="lg-lede">' + esc((m.plainIntro ? m.plainIntro + " " : "") + lede) + "</p>" + ledger() +
       '<p class="lg-key">Stage marks: June order, filed, comments, FERC ruling. ' + esc(asOf) + '<a href="#timeline/dates">Every comment date</a></p></section>' +
       '<section class="now-card now-next-card" aria-labelledby="now-next-h"><h2 id="now-next-h">Deadlines</h2>' + nextList + "</section>" +
       newsFold() +
@@ -2094,7 +2092,7 @@
   }
   function docCard(R, g, d) {
     var body = d.summary
-      ? '<p class="fd-sum">' + esc(d.summary) + "</p>" +
+      ? (d.plain ? '<p class="fd-plain">' + esc(d.plain) + "</p>" : "") + '<p class="fd-sum">' + esc(d.summary) + "</p>" +
         (d.ask ? '<p class="fd-ask"><span>Asks FERC to</span> ' + esc(d.ask.replace(/^\w/, function (c) { return c.toLowerCase(); })) + "</p>" : "") +
         linkLine(R, d.link, "fd-link") +
         '<ol class="pts" data-slug="' + esc(d.slug) + '"><li class="pts-wait">' + d.npoints + " key points, loading…</li></ol>"
@@ -2111,11 +2109,11 @@
     var tags = (d.themes || []).length ? '<span class="fd-topics">' + (kw ? "Topics (keyword match): " : "Topics: ") + d.themes.map(function (t) {
       return '<a href="#filings/theme/' + esc(t) + (kw ? "/all" : "") + '">' + esc(themeLabel(R, t)) + "</a>";
     }).join(", ") + "</span>" : "";
-    var hay = [d.filer, (d.filers || []).join(" "), d.kind, d.title, d.docket, d.accession, g.title, g.short, d.summary, d.position && d.position.title, d.position && d.position.text, d.stance].join(" ").toLowerCase();
+    var hay = [d.filer, (d.filers || []).join(" "), d.kind, d.title, d.docket, d.accession, g.title, g.short, d.plain, d.summary, d.position && d.position.title, d.position && d.position.text, d.stance].join(" ").toLowerCase();
     return '<details class="fdoc" id="fd-' + esc(d.slug) + '" data-themes="' + esc((d.themes || []).join(" ")) + '"' + (kw ? " data-kw" : "") + ' data-q="' + esc(hay) + '"><summary>' +
       '<span class="fd-date mono">' + esc(fmtISO(d.date)) + '</span><span class="fd-who">' + esc(d.filer) + '</span><span class="fd-kind">' + esc(role) +
       (side ? ' · <span class="fd-side side-' + esc(d.side || "stance") + '">' + esc(side) + "</span>" : "") + "</span>" +
-      (d.summary || d.position ? '<span class="fd-tease">' + esc(d.summary || d.position.title) + "</span>" : '<span class="fd-unread">' + (d.themesFrom === "text" ? "not yet read · themes matched by keyword" : "not yet read") + "</span>") + "</summary>" +
+      (d.summary || d.position ? '<span class="fd-tease">' + esc(d.plain || d.summary || d.position.title) + "</span>" : '<span class="fd-unread">' + (d.themesFrom === "text" ? "not yet read · themes matched by keyword" : "not yet read") + "</span>") + "</summary>" +
       '<div class="fd-body">' + body + '<p class="fd-tools">' + tags +
       '<a href="reading/' + esc(d.slug) + '/">Read the document</a>' +
       (d.accession ? '<a href="' + esc(eli(d.accession)) + '" target="_blank" rel="noopener noreferrer">eLibrary ' + esc(d.accession) + "</a>" : d.url ? '<a href="' + esc(d.url) + '" target="_blank" rel="noopener noreferrer">Source</a>' : "") +
