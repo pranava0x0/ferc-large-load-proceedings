@@ -43,6 +43,7 @@ export function buildSeoBlock(D) {
   out.push(START);
   out.push('<div class="seo-static" id="seo-static">');
   out.push(`<h2>${esc(m.title)}: what this is</h2>`);
+  out.push(`<p>${esc(m.plainIntro)}</p>`);
   const f = m.spotlight;
   out.push(`<h3>${esc(f.title)}</h3><p>${esc(f.answer)}</p>`);
   out.push(f.links.map(l => `<a href="${esc(D.SOURCES[l.source].url)}${l.page ? "#page=" + l.page : ""}">${esc(l.label)}</a>`).join(" · "));

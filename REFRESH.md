@@ -317,6 +317,25 @@ briefs used on 2026-11-09 are in `notes/agent-runs.md`. YouTube rate-limits capt
 eight in a row) and some videos need a PO token the android/ios clients do not have; for those, read the
 transcript panel in Chrome or try the same event's other upload.
 
+### 4c. Plain versions
+
+Every reading in `sources/filings/documents/<slug>.json` needs a `plain` field, shown first on its row and its
+reading page with the technical `summary` under it. It is for a reader who has never heard of FERC. The six
+operator pages take theirs from `plain` on the show-cause rows of `procedural.filings` in `data.js`, and Now opens
+with `meta.plainIntro`; update those when an operator changes its proposal or FERC rules on one.
+
+1. Say who wants what, then who would pay or what would change for people.
+2. Leave out docket and section numbers, program names (LARS, CHILLS) and terms of art. "Large load" becomes "very
+   large electricity users such as data centers"; "abeyance" becomes "more time"; a tariff filing is "proposed rules".
+3. Write it from the document. Attribute claims ("MISO says"), and take every figure from the text.
+4. 15 to 90 words, sentences a person would say aloud.
+5. Have a second reader compare each new version with the reading's quotes. Look for a dropped condition or
+   exemption, an increase written as a total, and the wrong payer.
+
+`node tools/validate-documents.mjs` fails on a missing version, a term on its list, an unexplained abbreviation or a
+figure that is not in the document. It cannot tell whether the sentence is right, so read it against the filing.
+`tests/plain-versions.test.mjs` applies the same rules to the text in `data.js`.
+
 ### 5. Log
 
 Append to `issues.md` anything found broken, and to `notes/agent-runs.md` a row for any sweep agent, with its
