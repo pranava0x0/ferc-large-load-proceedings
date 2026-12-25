@@ -926,3 +926,6 @@ sweep from the last capture date would have missed.
 readings, the six operator pages and Now from the readings and, where they were thin, the filings. What was worth it:
 a validator that rejects terms of art and checks every figure against the document. What it cannot catch is a wrong
 sentence; the re-read removed three claims the filings did not support (a "cheaper" service among them).
+Review before merge: one Sonnet agent (268K tokens, 30 tool uses) compared all 209 with their readings. After checking
+its findings against the filings, 23 versions were corrected: dropped exemptions, an increase stated as a total, a
+per-step time that was the whole process, and payers narrower than the filing says.

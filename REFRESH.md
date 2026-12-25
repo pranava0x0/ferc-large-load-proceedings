@@ -329,6 +329,8 @@ with `meta.plainIntro`; update those when an operator changes its proposal or FE
    large electricity users such as data centers"; "abeyance" becomes "more time"; a tariff filing is "proposed rules".
 3. Write it from the document. Attribute claims ("MISO says"), and take every figure from the text.
 4. 15 to 90 words, sentences a person would say aloud.
+5. Have a second reader compare each new version with the reading's quotes. Look for a dropped condition or
+   exemption, an increase written as a total, and the wrong payer.
 
 `node tools/validate-documents.mjs` fails on a missing version, a term on its list, an unexplained abbreviation or a
 figure that is not in the document. It cannot tell whether the sentence is right, so read it against the filing.
