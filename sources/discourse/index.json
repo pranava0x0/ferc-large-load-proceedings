@@ -31,6 +31,9 @@
   "spp-large-load": "SPP large loads",
   "nerc-computational-load": "NERC computational load",
   "cheyenne-load-agreements": "Cheyenne Light agreements",
+  "pjm-aes-ohio-piqua": "AES Ohio data center",
+  "spp-swepco-demand-charge": "SWEPCO demand charge",
+  "miso-long-range-complaint": "MISO portfolio complaint",
   "senate-oversight": "Senate oversight hearing",
   "baaja": "BAAJA"
  },
@@ -13164,6 +13167,364 @@
    "groups": [
     "exelon-prompt-auction",
     "sc-pjm"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-f648c5ac84",
+   "kind": "filed",
+   "who": "PJM Interconnection, L.L.C.",
+   "title": "PJM asks FERC to deny the consumer advocates' complaint and keep data centers in the auction",
+   "text": "PJM says data center demand in 2025 came in above its forecast and that removing all data centers, including those already in service, goes too far. It says granting the complaint would unsettle an auction that has already run.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5306",
+   "locator": "PDF pp. 10, 18 to 20",
+   "docs": [
+    {
+     "slug": "rec-20261127-5060",
+     "group": "jca-auction-complaint"
+    },
+    {
+     "slug": "rec-20261217-5306",
+     "group": "jca-auction-complaint"
+    }
+   ],
+   "groups": [
+    "jca-auction-complaint",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "registry",
+    "adequacy"
+   ]
+  },
+  {
+   "id": "filed-2b58490ba0",
+   "kind": "filed",
+   "who": "PJM Power Providers Group and Electric Power Supply Association",
+   "title": "Power plant owners ask FERC not to re-run PJM's 2029/30 auction",
+   "text": "The two groups say the request to postpone the auction is moot because offers closed Dec 15. They say every forecast is uncertain and that leaving data centers out would not remove the duty to serve them.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5302",
+   "locator": "PDF pp. 2 to 8",
+   "docs": [
+    {
+     "slug": "rec-20261127-5060",
+     "group": "jca-auction-complaint"
+    },
+    {
+     "slug": "rec-20261217-5302",
+     "group": "jca-auction-complaint"
+    }
+   ],
+   "groups": [
+    "jca-auction-complaint",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "registry",
+    "adequacy"
+   ]
+  },
+  {
+   "id": "filed-7e98132498",
+   "kind": "filed",
+   "who": "Independent Market Monitor for PJM",
+   "title": "PJM's market monitor asks FERC to take forecast data centers out of the capacity auction",
+   "text": "The Market Monitor says other customers are paying for data center growth and that better forecasts will not fix it. It wants the auction re-run without forecast data center load and a separate backstop auction to supply those customers.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5498",
+   "locator": "PDF pp. 2 to 8",
+   "docs": [
+    {
+     "slug": "rec-20261127-5060",
+     "group": "jca-auction-complaint"
+    },
+    {
+     "slug": "rec-20261217-5498",
+     "group": "jca-auction-complaint"
+    }
+   ],
+   "groups": [
+    "jca-auction-complaint",
+    "pjm-backstop",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "registry",
+    "adequacy"
+   ]
+  },
+  {
+   "id": "filed-72ddb7dbeb",
+   "kind": "filed",
+   "who": "Duquesne Light Company",
+   "title": "Duquesne Light backs taking data centers out of PJM's forecast on three conditions",
+   "text": "Duquesne Light wants a plan to serve the removed load, a definition of large data center load, and protection for customers already in service. It also offers an alternative that uses interruptible service when supply runs short.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5360",
+   "locator": "PDF pp. 3 to 8",
+   "docs": [
+    {
+     "slug": "rec-20261127-5060",
+     "group": "jca-auction-complaint"
+    },
+    {
+     "slug": "rec-20261217-5360",
+     "group": "jca-auction-complaint"
+    }
+   ],
+   "groups": [
+    "jca-auction-complaint",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "flex",
+    "registry"
+   ]
+  },
+  {
+   "id": "filed-5121fff3ef",
+   "kind": "filed",
+   "who": "QTS Data Centers",
+   "title": "QTS supports NERC's data center standards and asks FERC to write NERC's readings into its order",
+   "text": "QTS supports approval. It says NERC's explanations to commenters do not bind the regional enforcers unless FERC adopts them, and asks for limited changes to several requirements.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5407",
+   "locator": "PDF pp. 4 to 15",
+   "docs": [
+    {
+     "slug": "rec-20261117-5143",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261217-5407",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-e38a60c683",
+   "kind": "filed",
+   "who": "EdgeConneX, Inc.",
+   "title": "EdgeConneX asks FERC to send NERC's data center standards back",
+   "text": "EdgeConneX says its tenants control the servers in its buildings, so it could be held to standards it has no ability or authority to meet.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5256",
+   "locator": "PDF pp. 3 to 4",
+   "docs": [
+    {
+     "slug": "rec-20261117-5143",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261217-5256",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-09fbf0748c",
+   "kind": "filed",
+   "who": "Public Citizen, Inc.",
+   "title": "Public Citizen says NERC's data center standards fall short and asks for power to halt new connections",
+   "text": "Public Citizen asks FERC to let NERC pause new data center connections and order cutbacks to prevent blackouts, and to make data centers cover the cost of complying. It also wants violations made public.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5386",
+   "locator": "PDF pp. 1 to 5",
+   "docs": [
+    {
+     "slug": "rec-20261117-5143",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261217-5386",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": [
+    "cost"
+   ]
+  },
+  {
+   "id": "filed-7d94a3b6a4",
+   "kind": "filed",
+   "who": "Digital Power Network",
+   "title": "Digital Power Network asks for one accountable operator at shared sites and more time to comply",
+   "text": "The bitcoin mining and data center group supports timely action. It asks how a site with several tenants can name one operator of record, and seeks 18 months for first-time registrants to meet the operating requirements.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5402",
+   "locator": "PDF pp. 1 to 5",
+   "docs": [
+    {
+     "slug": "rec-20261117-5143",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261217-5402",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-2646802576",
+   "kind": "filed",
+   "who": "Advocates for Consumer Regulated Electricity",
+   "title": "A consumer group asks FERC to say the standards do not reach data centers cut off from the grid",
+   "text": "The group says a fully islanded data center cannot disturb the grid, and asks FERC to state in its order that the standards do not apply to one.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5210",
+   "locator": "PDF p. 1",
+   "docs": [
+    {
+     "slug": "rec-20261117-5143",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261217-5210",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": [
+    "retail"
+   ]
+  },
+  {
+   "id": "filed-0d7aed399c",
+   "kind": "filed",
+   "who": "BlackFlare, Inc.",
+   "title": "BlackFlare supports prompt approval of all five NERC standards",
+   "text": "BlackFlare supports the standards and their phased start. It asks FERC to encourage NERC to publish examples, and says none of its suggestions requires delay.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5459",
+   "locator": "PDF p. 1",
+   "docs": [
+    {
+     "slug": "rec-20261117-5143",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261217-5459",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-b1bec4ac48",
+   "kind": "filed",
+   "who": "EQ Systems Inc.",
+   "title": "EQ Systems supports the monitoring standard and asks for one more recording requirement",
+   "text": "The maker of grid recording instruments supports CLO-003-1 on NERC's schedule. It asks FERC to direct NERC to add a requirement so that records show a load's oscillations at their true frequency.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5366",
+   "locator": "PDF p. 1",
+   "docs": [
+    {
+     "slug": "rec-20261117-5143",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261217-5366",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-232096295b",
+   "kind": "filed",
+   "who": "ON Energy Storage, Inc.",
+   "title": "ON.energy asks FERC to approve NERC's data center standards as filed",
+   "text": "ON.energy, which builds power systems for data centers, supports approval without conditions. It asks FERC to confirm that regions may still set stricter performance rules.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5390",
+   "locator": "PDF p. 2",
+   "docs": [
+    {
+     "slug": "rec-20261117-5143",
+     "group": "nerc-computational-load"
+    },
+    {
+     "slug": "rec-20261217-5390",
+     "group": "nerc-computational-load"
+    }
+   ],
+   "groups": [
+    "nerc-computational-load"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-c034a6b7e3",
+   "kind": "filed",
+   "who": "East Texas Electric Cooperative, Inc.",
+   "title": "An East Texas cooperative says new data centers should pay for the capacity SWEPCO needs",
+   "text": "The cooperative says SWEPCO's new demand charge would raise its rate 207.9 percent, while three Louisiana data center campuses drive much of the new capacity need.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5406",
+   "locator": "PDF pp. 1, 7, 10",
+   "docs": [
+    {
+     "slug": "rec-20261207-5260",
+     "group": "spp-swepco-demand-charge"
+    },
+    {
+     "slug": "rec-20261217-5406",
+     "group": "spp-swepco-demand-charge"
+    }
+   ],
+   "groups": [
+    "spp-swepco-demand-charge"
+   ],
+   "date": null,
+   "themes": []
+  },
+  {
+   "id": "filed-ae0dccdd94",
+   "kind": "filed",
+   "who": "Southwestern Electric Power Company",
+   "title": "SWEPCO says winter supply rules, and no new data center, drive its demand charge change",
+   "text": "SWEPCO says SPP now requires more supply in winter than in summer, that the gap came before any new large load, and that the cooperative has been paying less than its share.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5260",
+   "locator": "PDF pp. 3, 10 to 11",
+   "docs": [
+    {
+     "slug": "rec-20261120-5344",
+     "group": "spp-swepco-demand-charge"
+    },
+    {
+     "slug": "rec-20261207-5260",
+     "group": "spp-swepco-demand-charge"
+    }
+   ],
+   "groups": [
+    "spp-swepco-demand-charge",
+    "sc-spp"
    ],
    "date": null,
    "themes": []

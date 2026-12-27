@@ -1,0 +1,78 @@
+{
+ "slug": "order-el25-109-miso-long-range",
+ "plain": "FERC turns down five state commissions that wanted to undo how the Midwest shares the cost of a $21.8 billion set of new power lines. It says the states did not prove that the grid operator, MISO, broke its own rules when it counted the benefits. FERC also notes that requests from large new electricity users have pushed MISO's demand forecasts higher since the plan was made.",
+ "summary": "FERC's Dec 17, 2026 order denies the July 2025 complaint by the North Dakota, Montana, Arkansas, Mississippi and Louisiana commissions against MISO's Tranche 2.1 transmission portfolio. The 24 projects keep their regional cost sharing. FERC finds MISO's benefit methods reasonable and points to higher load forecasts driven by large load interconnection requests.",
+ "ask": null,
+ "points": [
+  {
+   "point": "FERC denies the complaint because the five state commissions did not carry their burden of proof.",
+   "quote": "We find that Complainants have not met their burden under FPA section 206 to show that MISO violated the Tariff or that the Tariff is unjust, unreasonable, or unduly discriminatory or preferential.",
+   "pg": 42
+  },
+  {
+   "point": "The portfolio is a 345 kV and 765 kV backbone across MISO's Midwest subregion.",
+   "quote": "The Tranche 2.1 Portfolio is comprised of a 3,631-mile, 345 kV and 765 kV backbone.",
+   "pg": 4
+  },
+  {
+   "point": "Its approved cost was $21.8 billion; a footnote puts the current estimate at about $27 billion.",
+   "quote": "The Tranche 2.1 Portfolio includes $21.8 billion in 2024 dollars in investment.",
+   "pg": 4,
+   "reform": "cost"
+  },
+  {
+   "point": "Preferring other assumptions does not prove a tariff violation.",
+   "quote": "The fact that Complainants would have used different assumptions or models does not demonstrate that MISO violated the Tariff",
+   "pg": 43
+  },
+  {
+   "point": "FERC accepts planning assumptions that include projected load growth.",
+   "quote": "the record shows that MISO’s methods for evaluating the benefits of the Tranche 2.1 Portfolio were reasonable.",
+   "pg": 46
+  },
+  {
+   "point": "FERC notes that large load requests have raised MISO's load forecasts since the 2022 and 2023 planning work.",
+   "quote": "since MISO developed the Future 2A load forecasts in 2022 and 2023, with the recent increase in large load interconnection requests, MISO has experienced such an increase in its load forecasts.",
+   "pg": 53
+  },
+  {
+   "point": "MISO warned that cancelling the portfolio would disrupt its studies, including those for large loads.",
+   "quote": "cancelling the Tranche 2.1 Portfolio would disrupt ongoing generator interconnection studies, the Expedited Resource Addition Study (ERAS) process, annual MTEP planning, large load interconnection studies",
+   "pg": 19,
+   "reform": "study"
+  }
+ ],
+ "throughLine": {
+  "relation": "context",
+  "anchors": [],
+  "text": "Settles who pays for regional lines planned before the recent rise in large load requests; the MISO show cause proceeding covers the upgrades built for individual large loads."
+ },
+ "themes": [
+  "cost",
+  "adequacy",
+  "procedure"
+ ],
+ "figures": [
+  {
+   "label": "Tranche 2.1 investment, 2024 dollars",
+   "value": 21.8,
+   "unit": "billion USD",
+   "quote": "$21.8 billion in 2024 dollars in investment",
+   "pg": 4
+  },
+  {
+   "label": "Length of the Tranche 2.1 backbone",
+   "value": 3631,
+   "unit": "miles",
+   "quote": "a 3,631-mile, 345 kV and 765 kV backbone",
+   "pg": 4
+  },
+  {
+   "label": "Firm generation MISO says the portfolio makes unnecessary",
+   "value": 13.6,
+   "unit": "GW",
+   "quote": "reduced the amount of firm generation capacity needed by 13.6 GW",
+   "pg": 52
+  }
+ ]
+}

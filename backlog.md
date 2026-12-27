@@ -31,7 +31,7 @@
   ER27-484's date is tested.
 - **NERC lane (2026-11-29, medium).** The registry (RR27-1) and standards (RD27-3) are on the Timeline and in
   Filings as context. Worth a card on the Now tab if FERC acts: it is the first time end-use customers would be
-  registered, and data center groups contest the authority. Read the Dec 17 comments on the standards.
+  registered, and data center groups contest the authority. The Dec 17 comments on the standards were read 2026-12-27; nine have positions.
 - **Unread from the Nov 16 week (2026-11-29, low; was medium).** LS Power Grid New York, the smaller California owners,
   SPP's deficiency response (20261119-5176), PJM's EL25-49 withdrawal motion, Rep. Spartz's Nov 10 comment
   (20261110-4002), three short RR27-1 comments. As of 2026-12-19 LS Power (20261116-5286), SPP's deficiency response and
@@ -352,3 +352,6 @@ Nov 2 to 9 news validation (high to low), the Nov 16 week reading (medium to low
   checkpoints and that new record-tier entries carry `elibrary`. Then consider `elibrary.filers` as the filer list.
 - **Cross-listing** (low). Reader pages say "Also captioned in …" on 40 filings, which still join one proceeding group
   by their first sheet docket. Decide whether a filing should join every captioned proceeding.
+
+- **SPP competitive bidding complaint (EL27-7), considered 2026-12-27, small.** Read for the Dec 17 deep dive and left out: the case is about who may build urgent
+  transmission projects. It has useful load figures if it is ever added: SPS reports nearly 21 GW of large load requests (accession 20261217-5373, PDF p. 10).

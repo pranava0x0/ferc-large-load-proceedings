@@ -1,0 +1,2413 @@
+FERC order — MISO — Docket EL25-109-000 — accession 20261217-3052 — 197 FERC ¶ 61,194 — Order Denying Complaint (MISO Long Range Transmission Planning Tranche 2.1) — Issued 2026-12-17 — 59 pp
+Extracted locally with PyMuPDF (fitz) from the document downloaded from https://www.ferc.gov/sites/default/files/2026-12/EL25-109-000.pdf. Verbatim; source text layer preserved.
+
+
+--- PAGE 1 ---
+
+197 FERC ¶ 61,194
+UNITED STATES OF AMERICA
+FEDERAL ENERGY REGULATORY COMMISSION
+
+Before Commissioners:  Laura V. Swett, Chairman;
+                                        David Rosner, Lindsay S. See,
+                                        Judy W. Chang, and David LaCerte.
+
+North Dakota Public Service Commission
+Montana Public Service Commission
+Arkansas Public Service Commission
+Mississippi Public Service Commission
+Louisiana Public Service Commission
+                         v.
+Midcontinent Independent System Operator, Inc.
+Docket No. EL25-109-000
+
+ORDER DENYING COMPLAINT
+
+(Issued December 17, 2026)
+
+On July 30, 2025, pursuant to sections 206, 306, and 309 of the Federal Power Act
+(FPA)1 and Rules 206 and 207(a)(5) of the Commission’s Rules of Practice and
+Procedure,2 the North Dakota Public Service Commission, the Montana Public Service
+Commission, the Arkansas Public Service Commission, the Mississippi Public Service
+Commission, and the Louisiana Public Service Commission (collectively, Complainants)
+filed a complaint (Complaint) against Midcontinent Independent System Operator, Inc.
+(MISO) and its Board of Directors (Board) alleging that MISO and the Board violated the
+MISO Open Access Transmission, Energy and Operating Reserve Markets Tariff (Tariff)
+in classifying the Long Range Transmission Planning (LRTP) Tranche 2.1 portfolio of
+projects (Tranche 2.1 Portfolio) as Multi-Value Projects (MVP) in the 2024 MISO
+Transmission Expansion Plan (MTEP).  Complainants request that the Commission direct
+the Board to reclassify the Tranche 2.1 Portfolio and MISO to file future business cases
+supporting MVP classifications with the Commission.  For the reasons discussed below,
+we deny the Complaint.
+
+1 16 U.S.C. §§ 824e, 825e, & 825h.
+2 18 C.F.R. §§ 385.206, 385.207(a)(5) (2025).
+
+--- PAGE 2 ---
+Docket No. EL25-109-000
+- 2 -
+I.
+Background
+A.
+MTEP and LRTP Tariff Provisions and Processes
+
+MISO’s MTEP planning process, set forth in Attachment FF of the Tariff, requires
+MISO to identify transmission facilities that address regional transmission needs and
+to select transmission facilities in the regional transmission plan for purposes of cost
+allocation that MISO determines are the more efficient or cost-effective solutions to
+those needs.3  The MTEP provisions require MISO to model generation, taking into
+consideration applicable reserve requirements, that is:
+(i) existing and expected to be in existence in the planning
+horizon; (ii) not existing but with executed interconnection
+agreements; (iii) associated with MHVDC Transmission
+Lines with executed Transmission Connection Agreements,
+and (iv) additional generation as determined with stakeholder
+input, as necessary to adequately and efficiently meet demand
+forecasted through the planning horizon and to facilitate
+compliance with statutory or regulatory mandates.4
+The MTEP provisions also require MISO to apply a scenario analysis to
+determine alternative future generation portfolio possibilities.5
+
+MISO’s transmission planning includes engaging in the LRTP, a MISO initiative
+established in 2020 to address the reliability impacts of MISO’s long-term transmission
+needs, which stem from significant anticipated resource changes, in part the result of state
+policies and MISO’s members’ resource plans, as well as from other anticipated system
+conditions.  MISO is conducting the LRTP initiative to develop four “tranches” that each
+include or will include a portfolio of potential transmission projects.  MISO initially
+developed two tranches (Tranches 1 and 2) for the MISO Midwest subregion, but later
+split Tranche 2 into Tranche 2.1 and the future Tranche 2.2.6
+
+3 MISO, FERC Electric Tariff, attach. FF (97.0.0), §§ I.C.1 (Planning Cycle and
+Milestones, I.C.8.c (Generation).  Capitalized terms used but not otherwise defined in this
+order have the meanings ascribed to them in the Tariff.
+4 Id. § I.C.8.c (Generation).
+5 Id.
+6 See MTEP24 Transmission Portfolio Full Report at 22 (MTEP24 Report).
+Tranche 3 will feature transmission projects in the MISO South subregion;
+
+--- PAGE 3 ---
+Docket No. EL25-109-000
+- 3 -
+B.
+MVPs
+
+As described in the Tariff, MVPs are transmission projects in MISO that provide
+multiple, broadly spread benefits.7  To qualify as an MVP, a project must meet one of
+three criteria:  (1) provide reliability and economic benefits that support documented
+public policy requirements (Criterion 1); (2) provide multiple types of economic value
+across multiple pricing zones with a combined benefit-to-cost ratio of at least 1:1
+(Criterion 2); or (3) address at least one projected violation of a North American Electric
+Reliability Corporation Reliability Standard and provide economic value across multiple
+pricing zones, with a benefit-to-cost ratio of at least 1:1 (Criterion 3).8  MVPs must also
+be evaluated in the MTEP process as part of a portfolio of transmission projects whose
+benefits are spread broadly across MISO’s system-wide footprint or subregionally across
+either the MISO Midwest or MISO South subregion.9  The MVP provisions require
+MISO to consider the types of economic value (i.e., the benefits) provided by a given
+project under consideration for MVP classification, including production cost savings,
+capacity losses, capacity savings, long-term cost savings, and “[a]ny other financially
+quantifiable benefit to Transmission Customers resulting from an enhancement to the
+Transmission System and related to the provisions of Transmission Service.”10  MVP
+costs are allocated on a pro-rata basis to the transmission customers in the region or
+subregion, as applicable.11
+
+Tranche 4 will consist of projects involving the MISO Midwest-MISO South connection.
+Id.
+7 MISO, FERC Electric Tariff, attach. FF (97.0.0), § II.C.1.  See also Midwest
+Indep. Transmission Sys. Operator, Inc., 133 FERC ¶ 61,221 (2010) (MVP Order), order
+on reh’g, 137 FERC ¶ 61,074 (2011) (MVP Rehearing Order) (together, MVP Orders),
+aff’d sub nom. Ill. Commerce Comm’n v. FERC, 721 F.3d 764 (7th Cir. 2013) (Illinois
+Commerce Commission).
+8 MISO, FERC Electric Tariff, attach. FF (97.0.0), §§ I.C.2a-c.
+9 See Midcontinent Indep. Sys. Operator, Inc., 179 FERC ¶ 61,124 (2022 MVP
+Subregion Order), order on reh’g, 181 FERC ¶ 61,219 (2022) (2022 MVP Subregion
+Rehearing Order) (together, 2022 MVP Subregion Orders).
+10 MISO, FERC Electric Tariff, attach. FF (97.0.0), §§ II.C.5.a.-e.
+11 Id. § III.A.2.g (Multi-Value Projects).
+
+--- PAGE 4 ---
+Docket No. EL25-109-000
+- 4 -
+1.
+LRTP Tranche 1 Portfolio
+
+For the Tranche 1 Portfolio, included as part of MTEP 2021, MISO developed a
+series of generation future scenarios, with Futures 1 and 2 “bookending” the future
+horizon.12  MISO used these Futures’ generation plans to identify the Tranche 1 Portfolio,
+consisting of 18 MVPs located in the MISO Midwest subregion.  The Tranche 1 Portfolio
+totals approximately $10.3 billion in 2022 dollars in investment and includes more than
+2,000 miles of new transmission lines, with expected in-service dates between 2028 and
+2030.13  MISO states that the Tranche 1 Portfolio has a benefit-to-cost ratio of between
+2.6:1 and 3.8:1 over the MISO Midwest subregion, and a benefit-to-cost ratio of at least
+2.2:1 for every zone.14  The Board approved the Tranche 1 Portfolio in July 2022.
+2.
+LRTP Tranche 2.1 Portfolio
+
+For the Tranche 2.1 Portfolio, included as part of MTEP 2024, MISO developed a
+new series of Futures, with Futures 1A and 2A as bookends.15  MISO used the Futures
+1A and 2A generation plan to identify the Tranche 2.1 Portfolio, consisting of 24 MVPs
+located across the MISO Midwest subregion, with expected in-service dates between
+2032 and 2034.16  The Tranche 2.1 Portfolio is comprised of a 3,631-mile, 345 kV and
+765 kV backbone.  The Tranche 2.1 Portfolio includes $21.8 billion in 2024 dollars in
+investment.17  MISO found the benefit-to-cost ratio for the Tranche 2.1 Portfolio to be
+
+12 MISO, MTEP 2021 Report, Addendum:  Long Range Transmission Planning
+Tranche 1 Portfolio Report at 1 (MTEP 2021 Tranche 1 Report) at 5.
+13 Id. at 1.
+14 Id. at 5.  For the Tranche 1 Portfolio, the quantified benefits were:
+(1) Congestion and Fuel Savings; (2) Avoided Capital Cost of Local Resources;
+(3) Avoided Transmission Investment; (4) Resource Adequacy Savings;
+(5) Avoided Risk of Load Shedding; and (6) Decarbonization.  Id. at 16.
+15 MISO, MTEP 2024 Transmission Portfolio (MTEP 2024 Report) at 28.
+16 Id. at 80; see also MISO, MTEP Executive Summary, app. A & app. F, at 16
+(Dec. 12, 2024),
+https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%2
+0MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pd
+f.
+17 The current cost estimate is approximately $27 billion:
+https://cdn.misoenergy.org/Tranche%202.1%20Dashboard732078.pdf?v=202512151440
+25.
+
+--- PAGE 5 ---
+Docket No. EL25-109-000
+- 5 -
+between 1.8:1 and 3.5:1.18  The Board approved the Tranche 2.1 Portfolio on December
+12, 2024.
+II.
+Complaint
+A.
+MISO Used Faulty Methods, Metrics, and Assumptions
+
+Complainants allege that the methods, assumptions, and metrics used by MISO to
+evaluate the benefits and costs of the Tranche 2.1 Portfolio were flawed, leading MISO to
+wrongly conclude that the benefits of the Tranche 2.1 Portfolio met or exceeded the costs
+and thereby wrongly classify the Tranche 2.1 Portfolio as MVPs.19  Complainants allege
+that, had MISO used correct methods and metrics, such as the methods and metrics
+recommended by the MISO Independent Market Monitor (IMM)20 during the stakeholder
+process for the Tranche 2.1 Portfolio and as described and affirmed by Complainants’
+witness William Hogan in the Complaint, MISO would have concluded that the Tranche
+2.1 Portfolio’s benefits were not greater than or equal to the costs.  Therefore,
+Complainants allege, MISO was incorrect in finding that the Tranche 2.1 Portfolio met
+MVP classification Criterion 2, which requires that a project provide multiple types of
+economic value across multiple pricing zones with a benefit-to-cost ratio of at least 1:1.
+1.
+Avoided Capacity Cost Metric
+
+Complainants challenge the Avoided Capacity Costs metric, which reflects that
+modeling the system with and without the Projects, holding the Future 2A generation
+constant, results in a finding that 22.8 GW of additional generation is avoided by
+constructing the Projects.  However, Complainants allege that, under fundamental
+economic theory, if the Projects were not built, then Future 2A generation would not
+remain constant, and new generation (specifically, 22.8 GW of solar, nuclear, and
+gas-fired resources) will instead be built closer to load; in addition, large numbers of
+resources in MISO’s chosen future scenario (Future 2A) in remote locations would
+
+18 MTEP 2024 Report at 1.  For the Tranche 2.1 Portfolio, the quantified benefits
+were:  (1) Avoided Capacity Costs; (2) Avoided Transmission Investments; (3) Capacity
+Savings from Reduced Losses; (4) Congestion and Fuel Savings; (5) Decarbonization; (6)
+Energy Savings from Reduced Losses; (7) Mitigation of Reliability Issues; (8) Reduced
+Risks from Extreme Weather Events; and (9) Reduced Transmission Outage Costs.  Id.
+at 143.
+19 Complaint at 2.
+20 Potomac Economics, Ltd. serves as the IMM in MISO.
+
+--- PAGE 6 ---
+Docket No. EL25-109-000
+- 6 -
+
+not be built at all.21  Complainants’ witness Dr. Hogan claims that MISO’s base case does
+not include the likelihood of resources being built closer to load22 and that MISO’s failure
+to relocate generation and choose different types of generation between the base case and
+the change case is one of the main flaws in MISO’s benefit-to-cost analysis.23  Dr. Hogan
+asserts that the Future 2A generation is assumed by MISO to be a sunk cost—around
+$234 billion—but that, if the Projects were not built, then much of the generation would
+not be built, and different types and locations of generation would be built.  Dr. Hogan
+contends that such a change in resources should be reflected in the generation costs
+included in the base case.24
+
+Complainants assert that MISO’s method is further flawed because, after using the
+Electric Generation Expansion Analysis System (EGEAS) model software to identify
+Future 2A resources,25 MISO determined that 29.8 GW of additional, flexible attribute
+resources (Flex Units) needed to be added to the model to maintain system reliability.26
+
+21 Complaint, Ex. 1 (Testimony of William Hogan) at 13 (Hogan Initial Test.)
+(“These alternative projections . . . would be based on the analysis by the planner, and not
+simply by the elicitation of plans from the market participants. . . . MISO as the central
+planner must provide an analysis that does not depend on the conflicted interests of the
+market participants.”).  See also id. at 16, 39.
+22 Complaint at 33-34.
+23 See, e.g., Hogan Initial Test. at 12 (“there must be some adjustment to make the
+generation investment profile consistent with the relevant transmission cases”), 13 (“If
+there is a treatment of uncertainty, with multiple scenarios about economic conditions
+across the footprint, there would need to be a similar adjustment in the Base Case and
+Expansion Case proxies for generation and load.”), 14 (“it is incumbent on the planner to
+develop consistent profiles for efficient load and generation investments in the Base and
+Expansion Cases”).
+24 Id. at 14-15.
+25 The EGEAS model is used by MISO to conduct an incremental resource
+expansion analysis to determine the amount and type of resources that are built to meet
+the added Futures requirements.  See MTEP 2024 Report at 148-149.
+26 Flex Units are proxy resources that refer to a non-exhaustive range of existing
+and nascent technologies, representing potential generation that is highly available,
+highly accredited, low- or non-carbon emitting, and long in duration.  Complaint at 24
+(citing MISO, MISO Futures Report 20 (Nov. 1, 2023),
+https://cdn.misoenergy.org/Series1A_Futures_Report630735.pdf).
+
+--- PAGE 7 ---
+Docket No. EL25-109-000
+- 7 -
+Complainants allege that MISO failed to include the Flex Units in the base case and
+failed to rerun the EGEAS modeling with the Flex Units.  Had MISO done so,
+Complainants assert, MISO would likely not have needed the 22.8 GW of new
+generation.27
+
+Complainants also allege that the Avoided Capacity Cost metric does not consider
+how much of this generating capacity could be provided by generation that MISO
+removed from the resource mix based on accelerated retirement timelines for certain
+dispatchable resources.28
+
+Complainants similarly criticize the resource additions assumed in the MISO
+Futures, claiming that the resource additions prioritize members’ resource plans, which,
+according to Complainants, overvalue and overselect renewable generation resources,
+particularly wind, which, in turn, necessitates the inclusion of Flex Units to ensure energy
+adequacy.29  Complainants also allege that the Avoided Capacity Cost metric overstates
+the Tranche 2.1 Portfolio’s benefits because MISO’s EGEAS modeling overvalues
+intermittent renewables due to overvaluing their capacity accreditation.  According to
+Complainants, these renewables’ capacity accreditation value will go down given their
+increased market penetration in the next 20 years; therefore, had MISO used lower
+intermittent resource capacity accreditation factors in its EGEAS modeling, materially
+different resource mixes might have been assumed.30
+2.
+Mitigation of Reliability Issues Metric
+
+Complainants argue that MISO based the Mitigation of Reliability Issues metric
+on the faulty premise that Tranche 2.1 Portfolio avoids the risk of unserved load that
+exceeds planning requirements, which MISO prices at the value of lost load (VOLL).31
+
+27 Id. at 34; Hogan Initial Test. at 17-19.
+28 Complaint at 23, 36-37.
+29 Id. at 36, 40-41.
+30 Id. at 34-35; Hogan Initial Test. at 19-27.
+31 The Tariff defines Value of Lost Load – Pricing as “[t]he value that represents
+the price consumers are willing to pay to avoid an interruption of electrical service during
+a EEA-Level 3, which is based on consumers with the lowest willingness to pay.”  MISO,
+FERC Electric Tariff, Module A, § 1.V (Definitions) (30.0.0).  When the Tranche 2.1
+Portfolio was approved, VOLL was $3,500/MWh.  In April 2025, VOLL was increased
+to $10,000/MWh.  Midcontinent Indep. Sys. Operator, Inc., 191 FERC ¶ 61,019, at PP
+40-45 (2025) (accepting MISO’s proposal to increase VOLL to $10,000/MWh).
+
+--- PAGE 8 ---
+Docket No. EL25-109-000
+- 8 -
+Complainants assert that nominally cheaper alternatives to new 765 kV transmission
+exist to mitigate the risk of unserved load.  According to Complainants, the modeling in
+MISO’s reliability analysis:  (1) failed to include the new generation underlying the
+Avoided Capacity Cost metric;32 (2) reflected accelerated retirement timelines for gas-
+fired generation units in Future 2A; (3) artificially restricted Flex Unit dispatch during
+reliability events to enforce the renewable energy production levels that are established
+by the Future 2A expansion; and (4) failed to consider what other actions utilities and
+state commissions would take over 20 years to prevent future load shed in the absence
+of the Tranche 2.1 Portfolio.33  Complainants argue that the Tranche 2.1 Portfolio
+would likely provide no reliability benefits if this metric were properly quantified by
+considering whether reliability issues could be avoided at lower cost if:  (1) the new
+generation underlying the Avoided Capacity Cost metric were sited or simply moved to
+deliverable locations; (2) retirements were decelerated; (3) dispatch of Flex Units was
+increased for short periods of time during reliability events; and/or (4) regulated utilities
+took other actions to ensure reliable service.34
+3.
+Decarbonization Metric
+
+Complainants argue that the Decarbonization metric’s range for the cost of carbon,
+with a low end of $85 per metric ton (based on the value of the federal 45Q tax credit for
+carbon sequestration) and a high end of $249 per metric ton (based on the cost set by the
+Minnesota Public Utilities Commission (Minnesota Commission) and codified by the
+Minnesota legislature and based on a 2023 U.S. Environmental Protection Agency report
+on the social cost of carbon), was too high.35  Dr. Hogan also alleges that MISO should
+not consider the benefit of decarbonization in its benefit-to-cost analysis because the cost
+of carbon is a social factor, not an economic or reliability factor, and the benefits of
+decarbonization are broad and thus do not exclusively accrue to MISO customers.36
+Dr. Hogan points to North Dakota using a $0 value for carbon.37  Complainants assert
+that the cost of carbon should be either the fixed $85 per metric ton value for the 45Q tax
+credit for carbon sequestration or a $50 per metric ton value for the Federal Production
+Tax Credit (PTC) because these values represent federal consensus on the social cost of
+
+32 Complaint at 35-36; Hogan Initial Test. at 21-24.
+33 Complaint at 36-38; Hogan Initial Test. at 27-35.
+34 Complaint at 38; Hogan Initial Test. at 35-37.
+35 Complaint at 38-39; Hogan Initial Test. at 37-39.
+36 Id. at 37.
+37 Id. at 38.
+
+--- PAGE 9 ---
+Docket No. EL25-109-000
+- 9 -
+carbon, rather than the high-end value established by an individual state.  Dr. Hogan
+asserts that the $85 value should be offset by the $50 Federal PTC, such that $35 per
+metric ton should be the value MISO used.38
+4.
+Other Concerns
+
+Complainants allege that MISO failed to include the costs of certain facilities,
+including network upgrades, on the neighboring PJM Interconnection, L.L.C. (PJM)
+transmission system (PJM Upgrades) needed to address reliability issues caused by the
+Tranche 2.1 Portfolio.39  Complainants claim that MISO revealed the need for such
+facilities to stakeholders only in June 2025, after the December 2024 Board approval of
+the Tranche 2.1 Portfolio.  Complainants allege that, at that June 2025 meeting, MISO
+committed to pay the full cost of these upgrades, which will be passed on to the MISO
+Midwest subregion ratepayers, despite MISO and PJM not having identified the
+magnitude or cost of these upgrades.  Complainants maintain that the upgrades should
+have been identified before the Board approved the Tranche 2.1 Portfolio, and the cost
+of the upgrades should have been included in MISO’s benefit-to-cost analysis.40
+
+Complainants also allege that the Tariff requires only that MISO obtain input from
+and consult with members and states; MISO is not required to use this input and guidance
+and hold it constant between base and change cases and, in fact, should not prioritize the
+resource plans of member utilities.  Complainants argue that members’ resource plans are
+potentially distorted, given the cost of large-scale transmission, and MISO’s proper role
+is to adjust for such distortions.41  Complainants claim that using inaccurate models or
+assumptions to justify the allocation of transmission infrastructure costs is unjust,
+unreasonable, and unduly discriminatory and preferential.42
+
+38 Complaint at 38-39; Hogan Initial Test. at 39.
+39 See Complaint, Ex. 5 (PJM Update on Analysis of MISO Tranche 2.1 (June 25,
+2025)) (June 2025 Update on Tranche 2.1 PJM Upgrades).
+40 Id. at 42.
+41 Id. at 29, 33-34; Hogan Initial Test. at 31-32.
+42 Complaint at 32 (citing Midwest Indep. Transmission Sys. Operator, Inc.,
+141 FERC ¶ 61,068, at P 50 (2012) (MISO 1), order on reh’g, 146 FERC ¶ 61,013, at
+P 22 (2014) (MISO 2); Midwest Indep. Transmission Sys. Operator, Inc., 135 FERC
+¶ 61,222, at P 24 (2011) (MISO 3)).
+
+--- PAGE 10 ---
+Docket No. EL25-109-000
+- 10 -
+
+Complainants state that, during the stakeholder process, the IMM’s concerns and
+recommendations about MISO’s metrics “fell on deaf ears.”43  Complainants allege that,
+once MISO decided on Future 2A and ran reliability and economic models to develop a
+list of potential projects for the Tranche 2.1 Portfolio, it applied the metrics used in
+Tranche 1, and when those metrics did not show adequate benefits, instead of concluding
+that the projects did not merit classification as MVPs, MISO added the two new metrics
+(Avoided Capacity Cost and Mitigation of Reliability Issues) and redesigned the
+Decarbonization metric to make the Tranche 2.1 Portfolio’s benefits greater than its costs,
+thus reflecting a results-oriented approach and pro-transmission agenda.44
+B.
+Undue Discrimination
+
+Complainants argue that MISO’s analysis that resulted in the classification of the
+Tranche 2.1 Portfolio as MVPs, particularly the reliance on members’ resource plans and
+certain states’ public policy goals and the inclusion of benefits from the Decarbonization
+metric, unduly discriminated against other states that are not renewable-oriented,
+including North Dakota, which is prohibited from considering clean energy-related
+“externalities” to justify transmission investment.45  Complainants also argue that
+MISO’s methods and inputs show that MISO is acting as a resource planner to
+incentivize remotely located renewable generation, particularly wind, over generation
+resources located closer to load, particularly gas-fired, nuclear, and solar generation.46
+Complainants claim that, through the classification of the projects in the Tranche 2.1
+Portfolio as MVPs, the costs of which will be collected from customers throughout the
+MISO Midwest subregion, MISO is shifting transmission costs from states with
+ambitious clean energy goals to other states and is allowing utilities that are unable to
+meet their states’ renewable energy goals to lean on neighboring states, in violation of the
+principle of cost causation.47
+
+43 Id. at 48.
+44 Id. at 26-27.
+45 Id. at 43-44 (citing N.D. Cent. Code § 49-02-23).
+46 Id. at 41.
+47 Id. at 46.
+
+--- PAGE 11 ---
+Docket No. EL25-109-000
+- 11 -
+C.
+Lack of Regulatory Oversight and Cost Control
+
+Complainants acknowledge that the Tariff gives MISO flexibility in long-term
+transmission planning but state that this flexibility creates a “regulatory gap.”48
+Complainants claim that the stakeholder process is ineffective in that MISO and the
+Board can ignore stakeholders’ concerns, as shown by their rejection of the IMM’s
+concerns.49  Complainants also point to MISO’s filing of a Petition for Declaratory Order
+in May 2025 asking the Commission to find that the IMM does not have authority to
+participate in MISO’s transmission expansion stakeholder process.50  Complainants refer
+to the petition as an attempt to stifle the IMM.  Complainants note that, in response to the
+petition, the Commission found that the IMM was within its authority to participate in
+transmission matters, as part of the IMM’s authority over MISO’s markets.51
+
+Complainants argue that states’ potential to be a “check” on MISO’s transmission
+planning is not adequate because states only have authority over siting of transmission
+projects, and states have no authority over the cost recovery for projects.52  Thus,
+Complainants conclude, there is no public forum or regulatory body overseeing MISO’s
+and the Board’s decisions as to MVP classifications, except for the filing of an FPA
+complaint.53
+
+In response to Rule 206(b)(9)’s requirement to state whether they pursued dispute
+resolution and, if not, why not, Complainants state that their concerns raised in
+stakeholder meetings, and with MISO directly, were disregarded and that they do not
+believe that dispute resolution will be either timely or effective.54
+
+48 Id. at 51.
+49 Id. at 48-49.
+50 Id.
+51 Id. at 49 (citing Midcontinent Indep. Sys. Operator, Inc., 192 FERC ¶ 61,055, at
+PP 105, 106 (2025) (MISO Declaratory Order)).
+52 Id. at 48.
+53 Id.
+54 Id. at 54-55.  See 18 C.F.R. § 385.206(b)(9).
+
+--- PAGE 12 ---
+Docket No. EL25-109-000
+- 12 -
+D.
+Requested Relief
+
+Complainants ask that the Commission:  (1) find that MISO violated the Tariff by
+classifying the Tranche 2.1 Portfolio as MVPs “based on inaccurate modeling and
+assumptions;”55 (2) direct MISO either to classify the Tranche 2.1 Portfolio as non-MVPs
+or to re-analyze them using the correct analysis and metrics; and (3) direct MISO to
+revise the Tariff to require MISO to file the “business case” for future MVP portfolios
+with the Commission for prior approval.
+III.
+Notice and Responsive Pleadings
+
+Notice of the Complaint was published in the Federal Register, 90 Fed. Reg.
+37481 (Aug. 5, 2025), with interventions and protests due on or before August 19, 2025.
+On August 13, 2025, an extension of time for responses to the Complaint was granted, to
+September 9, 2025.  On September 30, 2025, the Commission granted an extension of
+time for responses to motions to dismiss to October 3, 2025.
+
+Notices of intervention were filed by:  the Council of the City of New Orleans; the
+Illinois Commerce Commission (Illinois Commission); the Indiana Utility Regulatory
+Commission (Indiana Commission); the Iowa Utilities Commission (Iowa Commission);
+the Kentucky Public Service Commission (Kentucky Commission); the Michigan Public
+Service Commission (Michigan Commission); the Minnesota Commission; the Missouri
+Public Service Commission; the Public Service Commission of Wisconsin (Wisconsin
+Commission); and the South Dakota Public Utilities Commission.
+
+Timely motions to intervene were filed by:  Advanced Energy United; Alliance for
+Affordable Energy; Alliant Energy Corporate Services, Inc. (Alliant); Ameren Services
+Company, on behalf of its affiliates Ameren Illinois Company, Ameren Transmission
+Company of Illinois, and Union Electric Company (collectively, Ameren); American
+Clean Power Association and Clean Grid Alliance; American Council on Renewable
+Energy; American Electric Power Service Corporation (AEPSC), on behalf of its
+affiliates AEP Indiana Michigan Transmission Company (AEP Indiana Michigan),
+Pioneer Transmission, LLC, Midcontinent Grid Solutions Iowa, LLC, Midcontinent Grid
+Solutions Illinois, LLC, and Midcontinent Grid Solutions Wisconsin, LLC; American
+Municipal Power, Inc.; Americans for a Clean Energy Grid (ACEG); America’s Power;
+American Transmission Company LLC (ATC); Association of Businesses Advocating
+Tariff Equity (ABATE); Basin Electric Power Cooperative; Calpine Corporation; Cleco
+Power LLC; Citizens Utility Board of Michigan (CUB Michigan); Citizens Utility Board
+of Minnesota (CUB Minnesota); Citizens Utility Board of Wisconsin; Clean Energy
+Buyers Association (CEBA); Clean Wisconsin; Coalition of MISO Transmission
+Customers; Conservative Energy Network; Consumers Energy Company (Consumers
+
+55 Complaint at 32.
+
+--- PAGE 13 ---
+Docket No. EL25-109-000
+- 13 -
+Energy); Cooperative Energy; Data Center Coalition; DTE Electric Company (DTE);
+EDF power solutions, Inc.; Edison Electric Institute (EEI); Electricity Consumers
+Resource Council (ELCON); Electricity Customer Alliance; Entergy Services, LLC, on
+behalf of Entergy Arkansas, LLC, Entergy Louisiana, LLC, Entergy Mississippi, LLC,
+Entergy New Orleans, LLC, and Entergy Texas, Inc.; Environmental Defense Fund;
+Exelon Corporation; FirstEnergy Service Company, as agent for its affiliate American
+Transmission Systems, Inc.; Fresh Energy; Geronimo Power, LLC; GridLiance Heartland
+LLC (Gridliance Heartland) and NextEra Energy Resources, LLC (collectively,
+NextEra); Illinois Attorney General’s Office; Illinois Citizens Utility Board (Illinois
+CUB); Illinois Industrial Energy Consumers; Independent Market Monitor for PJM;
+Indiana Office of Utility Consumer Counselor; International Transmission Company
+(ITCTransmission), Michigan Electric Transmission Company, LLC (METC), ITC
+Midwest LLC (ITC Midwest), and ITC Great Plains, LLC (collectively, ITC); Kentucky
+Attorney General; Louisiana Energy Users Group; Michigan Attorney General; Midwest
+Large Energy Consumers; Minnesota Department of Commerce; Minnkota Power
+Cooperative, Inc.; MISO Transmission Owners;56 Natural Resources Defense Council
+and Sustainable FERC Project; NIPSCO Large Customer Group; the IMM; No CapX
+2020 & Legalectric; Otter Tail; Pine Gate Renewables, LLC; Prairie Power, Inc.; Public
+Citizen, Inc.; Public Service Electric and Gas Company, PSEG Power LLC, and PSEG
+Energy Resources & Trade LLC; Republic; Resale Power Group of Iowa; R Street
+Institute; SAFE, LLC (SAFE); Sierra Club; Solar Energy Industries Association;
+Southern Renewable Energy Association; Texas Industrial Energy Consumers; Union of
+Concerned Scientists; Wabash Valley; Wisconsin Electric Power Company, Upper
+Michigan Energy Resources Corporation, and Wisconsin Public Service Corporation;
+WIRES; Wisconsin Industrial Energy Group; and Xcel Energy Services Inc., on behalf of
+its affiliates NSPM and NSPW (collectively, Xcel).
+
+56 MISO Transmission Owners for this filing include:  AEP Indiana Michigan;
+Ameren; ATC; Big Rivers Electric Corporation; Central Minnesota Municipal Power
+Agency; City Water, Light & Power (Springfield, IL); Dairyland Power Cooperative;
+Duke Energy Business Services, LLC for Duke Energy Indiana, LLC; Great River
+Energy; GridLiance Heartland; Hoosier Energy Rural Electric Cooperative, Inc.;
+Indianapolis Power & Light Company; ITC Midwest; ITCTransmission; METC;
+MidAmerican Energy Company; Minnesota Power (and its subsidiary Superior Water,
+L&P); Northern Indiana Public Service Company LLC; Northern States Power Company,
+a Minnesota corporation (NSPM), and Northern States Power Company, a Wisconsin
+corporation (NSPW), subsidiaries of Xcel Energy Inc.; Otter Tail Power Company (Otter
+Tail); Republic Transmission, LLC (Republic); Southern Illinois Power Cooperative;
+Southern Indiana Gas & Electric Company; Southern Minnesota Municipal Power
+Agency; Wabash Valley Power Association, Inc. (Wabash Valley); and Wolverine Power
+Supply Cooperative, Inc.
+
+--- PAGE 14 ---
+Docket No. EL25-109-000
+- 14 -
+
+Motions to intervene out of time were filed by:  AEPSC, on behalf of its affiliates
+Transource Energy, LLC and Midcontinent Grid Solutions, LLC (collectively, AEP);
+Community Collaboration on Climate Change; Michigan Environmental Justice
+Coalition; Prairie Rivers Network; and Urban Core Collective.
+
+On September 9, 2025, MISO filed an answer (MISO First Answer).
+
+Timely comments in support of the Complaint were filed by ELCON, Industrial
+Consumers,57 and the IMM.
+
+Timely comments or protests opposing the Complaint were filed by:  ACEG;
+CEBA; Clean Wisconsin, Environmental Defense Fund, Fresh Energy, Natural Resources
+Defense Council, Sierra Club, Solar Energy Industries Association, Sustainable FERC
+Project, and Union of Concerned Scientists (collectively, Environmental Organizations);
+Corn Refiners Association and emPower Rural America; CUB Minnesota, CUB
+Michigan, Illinois CUB, and Alliance for Affordable Energy (collectively, Joint
+Consumer Advocates); Data Center Coalition; DTE; Electricity Customer Alliance; the
+Illinois Commission, the Michigan Commission, the Minnesota Commission, and the
+Wisconsin Commission (collectively, Joint States); the Indiana Commission; Institute
+for Policy Integrity at the New York University School of Law (Institute for Policy
+Integrity); the Iowa Commission; the Kentucky Commission; the Minnesota Commission
+and the Minnesota Department of Commerce (collectively, Minnesota Utility Regulatory
+Agencies); MISO TOs; R Street Institute and Niskanen Center (collectively, R
+Street/Niskanen); WIRES; and Xcel and ITC (collectively, Xcel/ITC).
+
+On September 11, 2025, SAFE and the Center for Grid Security (CGS)
+(collectively, SAFE/CGS) filed comments.  On September 24, 2025, EEI filed comments.
+On September 29, 2025, Consumers Energy filed comments.  On September 30, 2025,
+NextEra filed comments.
+
+On October 3, 2025, Complainants filed an answer to motions to dismiss and to
+comments and protests (Complainants First Answer).  On October 8, 2025, Alliant filed
+comments.  On October 20, 2025, Xcel/ITC submitted an answer.  On October 20, 2025,
+MISO TOs filed an answer to Complainants First Answer and to comments.  On October
+24, 2025, Environmental Organizations filed an answer to Complainants First Answer.
+On October 27, 2025, Urban Core Collective, Michigan Environmental Justice Coalition,
+Community Collaboration on Climate Change, and Prairie Rivers Network (collectively,
+MISO Community Organizations) filed an answer to Complainants First Answer.  On
+
+57 Industrial Consumers include:  ABATE, Coalition of MISO Transmission
+Customers, Illinois Industrial Energy Consumers, Louisiana Energy Users Group,
+Midwest Large Energy Consumers, NIPSCO Large Customer Group, Texas Industrial
+Energy Consumers, and Wisconsin Industrial Energy Group.
+
+--- PAGE 15 ---
+Docket No. EL25-109-000
+- 15 -
+October 28, 2025, NextEra filed an answer to Complainants First Answer.  On October
+29, 2025, MISO filed an answer (MISO Second Answer) to Complainants First Answer.
+On November 14, 2025, AEP filed comments.  On September 25, 2026, Complainants
+submitted a request for expedited action.
+A.
+Responsive Pleadings
+1.
+MISO First Answer
+
+As a threshold matter, MISO argues that the Commission should dismiss the
+Complaint on procedural grounds because Complainants failed to use dispute resolution.
+MISO states that section I.C.14 of Attachment FF contains a dispute resolution
+mechanism strictly for MTEP-related issues, but Complainants failed to use it or any
+other dispute resolution mechanism, either during or after the Tranche 2.1 stakeholder
+process.58  MISO states that Complainants’ explanation that they did not pursue dispute
+resolution because concerns expressed during the stakeholder process “fell on deaf ears”
+is inadequate and warrants dismissal of the Complaint.59
+
+MISO also argues that the Commission should dismiss the Complaint because
+Complainants fail to identify a specific Tariff provision that MISO violated or failed to
+follow.60  MISO states that the Complainants’ allegations that MISO wrongly classified
+the projects in the Tranche 2.1 Portfolio as MVPs fails the requirements in Rule 203(a) of
+the Commission’s Rules of Practice and Procedure that a complaint identify the facts and
+legal basis for the complaint and in Rule 206(b)(1) of the Commission’s Rules of Practice
+and Procedure that a complaint specify a Tariff violation.61  MISO states that
+Complainants’ allegations involve MISO’s Tranche 2.1 modeling, analysis, and metrics,
+which are not part of the Tariff, so the Commission should dismiss the Complaint.62
+
+In addition, MISO argues that the Commission should dismiss the Complaint
+because Complainants waited nearly eight months after the Board’s approval of the
+Tranche 2.1 Portfolio to file the Complaint.  MISO also argues that Complainants cannot
+allege significant harm to warrant a complaint given that three of the Complainants’
+
+58 MISO First Answer at 17-20 (citing MISO, FERC Electric Tariff, attach. FF
+(97.0.0), § I.C.14 (Dispute resolution)).
+59 Id. (quoting Complaint at 55).
+60 Id. at 4, 20.
+61 Id. at 20-21 (citing Complaint at 32).
+62 Id. at 21 (citing 18 C.F.R. §§ 385.203(a), 385.206(b)(1) (2025)).
+
+--- PAGE 16 ---
+Docket No. EL25-109-000
+- 16 -
+customer bases are in the MISO South subregion and thus will not bear any of the
+costs of the Tranche 2.1 Portfolio and, given that the customer bases of the other two
+Complainants are in North Dakota and Montana, those customers will only bear 2% of
+the costs of the Tranche 2.1 Portfolio.63
+
+On the merits, MISO states that, consistent with Order Nos. 890 and 1000, the
+Tariff grants MISO broad authority with respect to the specifics of transmission planning,
+including model development.64  MISO explains that Order No. 890 established a
+principles-based approach affording transmission providers considerable flexibility, and
+that in Order No. 1000, the Commission declined to specify a particular set of analyses
+and emphasized that its reforms were focused on process rather than dictating substantive
+outcomes such as which transmission facilities are built and where.65  According to
+MISO, these reforms simply require that the regional transmission planning process be
+open and transparent, and the U.S. Court of Appeals for the D.C. Circuit has similarly
+emphasized that the substance of a regional transmission plan remains within the
+discretion of decision-makers in each transmission planning region.66  MISO states that,
+in line with these approaches, Attachment FF of the Tariff establishes a collaborative
+transmission planning process and general requirements for MVP portfolios but does not
+prescribe particular modeling assumptions, benefit metrics, or calculation methods.67
+According to MISO, the Tariff affords MISO discretion, working with stakeholders, to
+
+63 Id. at 17-19.
+64 Id. at 22 (citing Preventing Undue Discrimination & Preference in
+Transmission Serv., Order No. 890, 118 FERC ¶ 61,119, at PP 426, 546, 557, order on
+reh’g, Order No. 890-A, 121 FERC ¶ 61,297 (2007), order on reh’g, Order No. 890-B,
+123 FERC ¶ 61,299 (2008), order on reh’g, Order No. 890-C, 126 FERC ¶ 61,228, order
+on clarification, Order No. 890-D, 129 FERC ¶ 61,126 (2009); Transmission Planning &
+Cost Allocation by Transmission Owning & Operating Pub. Utils., Order No. 1000,
+136 FERC ¶ 61,051, at P 149 (2011), order on reh’g, Order No. 1000-A, 139 FERC
+¶ 61,132, at P 188, order on reh’g & clarification, Order No. 1000-B, 141 FERC
+¶ 61,044 (2012), aff’d sub nom. S.C. Pub. Serv. Auth. v. FERC, 762 F.3d 41 (D.C. Cir.
+2014) (SCPSA)).
+65 Id. at 22-23.
+66 Id. at 23 (citing SCPSA, 762 F.3d at 57-58).
+67 Id. at 24 (citing MISO, FERC Electric Tariff, attach. FF (97.0.0), §§ I.C
+(Development of the MTEP), II.C (Multi-Value Projects)).
+
+--- PAGE 17 ---
+Docket No. EL25-109-000
+- 17 -
+develop and revise the models, assumptions, and benefit metrics used in the transmission
+planning process.68
+
+MISO argues that the Complaint fails to establish that MISO’s transmission
+planning process leading to the Tranche 2.1 Portfolio’s approval was deficient in
+any way.  MISO asserts that the benefit metrics were revised through an 18-month
+stakeholder process to reflect updated Futures, prevent overlapping benefits, and capture
+benefits associated with losses, transmission outages, and mitigation of reliability issues
+that had not been fully quantified for the Tranche 1 Portfolio.69  MISO also asserts that
+it followed each step of its established LRTP process, responded to formal stakeholder
+comments, evaluated stakeholder alternatives, and demonstrated that the resulting
+portfolio provided broadly distributed benefits and satisfied the applicable MVP
+requirements.70
+
+MISO argues that Complainants have not shown that the benefit metrics and
+assumptions that were used for the Tranche 2.1 Portfolio violate the Tariff.  MISO
+disputes Complainants’ proposed elimination of the Avoided Capacity Cost benefit and
+argues that increased transfer capability provides geographic diversity that reduces the
+amount of capacity and planning reserves needed to maintain resource adequacy across
+the region.71  MISO explains that the accredited capacity value of renewable generation
+is not an input to the probabilistic loss of load expectation (LOLE) simulations that
+calculate the Avoided Capacity Cost benefit; instead, MISO uses the hourly wind and
+solar profiles of 14 historical weather years.72  MISO states that the Future 2A generation
+assumptions reflect member resource plans, projected load growth, resource adequacy
+requirements, and state and utility clean energy goals, and that the assumed resource
+locations were developed using interconnection queue information, recognized third-
+party studies, brownfield interconnection capability, and stakeholder feedback.73  MISO
+
+68 Id. at 21-27.
+69 Id. at 26-27.
+70 Id. at 24-27.
+71 Id. at 28-35.
+72 Id., Tab B (Testimony of Johannes P. Pfeifenberger and John Michael Hagerty)
+at 45 (Brattle Initial Test.).
+73 Id. at 31-34.
+
+--- PAGE 18 ---
+Docket No. EL25-109-000
+- 18 -
+also states that Flex Units were included in the LOLE simulations for cases both with and
+without the Tranche 2.1 Portfolio.74
+
+MISO disputes Complainants’ proposed elimination of the Mitigation of
+Reliability Issues benefit and states that the metric does not assume that load would
+actually be shed in the absence of the Tranche 2.1 Portfolio.75  Instead, MISO states that
+it identified projected reliability risks without the Tranche 2.1 Portfolio, calculated the
+amount of load reduction necessary to avoid those risks, and applied the VOLL as a
+monetary proxy for the reliability risks that otherwise would need to be addressed
+through future transmission or other corrective measures.76  MISO further states that its
+retirement assumptions reflected member input and that its treatment of Flex Unit
+dispatch was intended to avoid overlap with other benefit metrics.77
+
+MISO asserts that it applied the same general method for calculating the
+Decarbonization benefit that it used for the Tranche 1 Portfolio and employed a range of
+carbon values because stakeholders did not reach consensus on a single value.78
+According to MISO, even if it used Complainants’ proposed value of $50 per metric ton
+as the low-end value, the Tranche 2.1 Portfolio would retain a benefit-to-cost ratio greater
+than 1.0:1 under Futures 1A and 2A.79
+
+MISO states that it added Flex Units to the Future 2A model after an energy-
+validation analysis identified generation shortfalls during twilight hours and that the
+proxy resources were intended to ensure sufficient dispatchable capacity during those
+periods.80
+
+MISO also states that the principal PJM facilities in the Tranche 2.1 Portfolio were
+included in the Tranche 2.1 Portfolio and in MISO’s benefit-to-cost calculation, and that
+PJM was in the process of studying what additional upgrades may be needed to the PJM
+
+74 Id. at 35.
+75 Id. at 35-39.
+76 Id. at 38-39.
+77 Id. at 39.
+78 Id. at 39-41.
+79 Id. at 41 (citing id., Tab A (Testimony of Jeremiah Doner) at 53 (Doner Initial
+Test.)).
+80 Id. at 41-42.
+
+--- PAGE 19 ---
+Docket No. EL25-109-000
+- 19 -
+transmission system to ensure that the MTEP-listed PJM facilities did not cause
+reliability harm to the PJM transmission system (i.e., “do no harm” upgrades).81  MISO
+states that the “do no harm” upgrades” are expected to represent a comparatively small
+cost that would not materially affect the Tranche 2.1 Portfolio’s benefit-to-cost ratio.82
+
+MISO argues that the Tranche 2.1 Portfolio’s benefit-to-cost ratio was properly
+calculated and that Complainants’ proposed lower benefit-to-cost ratio depends
+principally on setting the Avoided Capacity Cost and Mitigation of Reliability Issues
+benefits to zero.83  According to MISO, setting those benefits to zero is unreasonable, and
+alternative methods of calculating the disputed benefits continue to produce positive
+values sufficient for the Tranche 2.1 Portfolio’s total benefits to exceed its costs.84
+
+MISO argues that the filed rate doctrine and rule against retroactive ratemaking
+prohibit the requested declassification or cancellation of the Tranche 2.1 Portfolio
+because the Board approved the Tranche 2.1 Portfolio before the Complaint was filed,
+and MISO has subsequently assigned construction responsibility, initiated competitive
+developer selection procedures, issued requests for proposals, and selected or designated
+entities to construct individual facilities.85  MISO asserts that reversing those actions
+would alter legal consequences and construction obligations that attached under the Tariff
+following the Board’s approval.86
+
+MISO further contends that cancelling the Tranche 2.1 Portfolio would disrupt
+ongoing generator interconnection studies, the Expedited Resource Addition Study
+(ERAS) process, annual MTEP planning, large load interconnection studies, and work
+undertaken by the entities designated to construct the Tranche 2.1 Portfolio.87  MISO
+states that it would be “highly problematic” if state commissions whose states will be
+allocated either zero costs (Arkansas, Louisiana, Mississippi) or minimal costs of
+Tranche 2.1 (North Dakota and Montana, whom together will be allocated approximately
+
+81 Id. at 43.
+82 Id. at 43-44 (citing MISO, FERC Electric Tariff, attach. FF (97.0.0), § II.E;
+Order No. 1000-A, 139 FERC ¶ 61,132 at P 696).
+83 Id. at 44-46.
+84 Id.
+85 Id. at 46-50.
+86 Id. at 49-50.
+87 Id. at 50-56.
+
+--- PAGE 20 ---
+Docket No. EL25-109-000
+- 20 -
+2% of the portfolio’s costs while, according to MISO’s studies, receiving benefits
+roughly commensurate with those costs) were allowed to cancel or delay the Tranche 2.1
+Portfolio.88
+
+Finally, MISO urges the Commission to deny Complainants’ request to require
+Commission review of future MVP business cases.  MISO asserts that the existing MTEP
+process already provides extensive opportunities for participation by states, utilities, and
+other stakeholders and that states retain authority over other matters, including
+certificates of need and transmission siting.89  MISO therefore requests that the
+Commission deny the Complaint and deny all requested relief.90
+2.
+Comments in Support of the Complaint
+a.
+General Support
+
+Supporting commenters agree with Complainants’ assertions that there were flaws
+in MISO’s identification and classification of the Tranche 2.1 Portfolio as MVPs, that
+MISO failed to follow the Tariff, and that MISO conducted an ineffective stakeholder
+process.91  Supporting commenters assert that Complainants met their burden under the
+FPA.92  Supporting commenters underscore that long-term transmission planning is
+important, even if they disagree with MISO’s Tranche 2.1 Portfolio determination
+specifically.93
+b.
+Issues with Tranche 2.1 Portfolio Method
+
+Supporting commenters believe that MISO used flawed or unrealistic assumptions,
+which led to flawed benefits calculations.  ELCON and Industrial Consumers echo
+Complainants’ assertion that MISO’s process used poor assumptions and appears to be
+outcome driven.  Industrial Consumers claim that the Complaint demonstrates that MISO
+and the Board overlooked major flaws in MISO’s analysis to hastily approve a $21.8
+
+88 Id. at 57-58.
+89 Id. at 62-68.
+90 Id. at 70.
+91 ELCON Comments at 2-3; IMM Comments at 4; Industrial Consumers
+Comments at 2-3.
+92 Id. at 11-16.
+93 ELCON Comments at 4; Industrial Consumers Comments at 2.
+
+--- PAGE 21 ---
+Docket No. EL25-109-000
+- 21 -
+billion LRTP portfolio.94  Similarly, ELCON asserts that a sound planning process must
+ensure inputs drive outcomes rather than tailoring assumptions to justify predetermined
+results.  ELCON argues that MISO applied unreasonable assumptions about load
+shedding, generation siting, and the cost of carbon, which inflated benefits.95  ELCON
+argues that MISO adjusted data inputs and assumptions to justify classification as MVPs
+for purposes of subregional cost allocation.  ELCON’s estimate of the benefits is $15.7
+billion for the Tranche 2.1 Portfolio, well below the approximately $22 billion portfolio
+cost.96  ELCON further argues that these costs will be allocated on a postage stamp
+energy basis and will disproportionately impact large consumers with high load factors
+despite them receiving comparatively minimal benefits, violating cost causation and
+beneficiary pays doctrines.97
+
+Industrial Consumers assert that MISO’s approach to the Avoided Capacity Costs
+and Mitigation of Reliability Issues metrics used unrealistic assumptions, thereby
+severely overestimating the total benefits.98  The IMM believes that MISO’s Mitigation
+of Reliability Issues benefit is overstated because it uses the cost to shed load, whereas, in
+a base case future scenario without the Tranche 2.1 Portfolio, MISO’s system operators
+would take lower cost actions to address reliability issues instead of shedding load.99
+
+Additionally, the IMM believes that MISO departed from fundamental principles
+of cost-benefit analysis because MISO did not develop a base case future scenario
+showing resource types and locations without the Tranche 2.1 Portfolio.100  The IMM
+explains that a base case future scenario without the Tranche 2.1 Portfolio is likely to
+show more generation closer to load, and this change to the resource location and mix
+would reduce the need for and benefits of the Tranche 2.1 Portfolio.101
+
+94 Id. at 17.
+95 ELCON Comments at 8.
+96 Id. at 2-3.
+97 Id. at 3.
+98 Industrial Consumers Comments at 3, 11-12.
+99 IMM Comments at 16-18.
+100 Id. at 12-13.
+101 Id. at 13-14.
+
+--- PAGE 22 ---
+Docket No. EL25-109-000
+- 22 -
+
+Further, the IMM asserts that MISO’s Future 2A is not realistic because Future 2A
+favors intermittent renewable resources, and it failed to satisfy MISO’s energy adequacy
+needs without the addition of Flex Units after the capacity expansion model was run.102
+The IMM asserts that MISO’s analysis was flawed because:  (1) the analysis related to
+the capacity expansion model’s objective function minimized the cost of meeting carbon
+and reliability objectives rather than building the most economic and profitable resources;
+(2) MISO inflated capacity accreditation values for intermittent renewables; and (3)
+MISO’s system-wide carbon constraint was inconsistent with MISO states’/members’
+resource plans.
+
+Additionally, the IMM claims that an alternative future scenario that the IMM
+developed (IMM Alternative Future), which would displace intermittent renewable
+resources in Future 2A with dispatchable resources of equal accredited capacity, would
+be more realistic than Future 2A because the resulting resource mix would be consistent
+with the plans of MISO member utilities and states and would require less costly
+generation capacity additions.103  The IMM explains that recent events, like the addition
+of MISO’s ERAS process to the Tariff and updates to MISO utilities’ Integrated
+Resource Plans, increase the likelihood that more dispatchable resources will be
+developed in the future, consistent with the IMM Alternative Future.104  The IMM
+underscores that the shortcomings of Future 2A identified by the IMM mean that Future
+2A likely overstates the transmission needs that the Tranche 2.1 Portfolio addresses.105
+
+Specifically, the IMM believes that the Avoided Capacity Costs benefits MISO
+calculated are overstated because, in a base case future scenario without the Tranche 2.1
+Portfolio, generation would be pushed by market incentives to a site where it can satisfy
+energy adequacy needs, thereby keeping the planning reserve margin low, and this
+savings is not reflected in MISO’s calculation of benefits.106  Industrial Consumers assert
+that, during the stakeholder process for the Tranche 2.1 Portfolio, MISO ignored the
+concerns they raised regarding the Avoided Capacity Costs and Mitigation of Reliability
+
+102 Id. at 5-8.
+103 Id. at 8-9.
+104 Id. at 9-11.
+105 Id. at 11-12.
+106 Id. at 14-16.
+
+--- PAGE 23 ---
+Docket No. EL25-109-000
+- 23 -
+Issues metrics similar to those identified in the Complaint.107  Additionally, Industrial
+Consumers explain that they also expressed concern during the stakeholder processes that
+the Congestion and Fuel Cost Savings benefits, which they believe is the primary metric
+for evaluating the cost-effectiveness of transmission investment, are small compared to
+the costs of the Tranche 2.1 Portfolio (0.29 ratio), but were large for the Tranche 1
+Portfolio (0.93 ratio), and MISO also ignored this concern.108
+
+Regarding Decarbonization, the IMM asserts that the most reasonable approach
+for estimating the benefits of the Tranche 2.1 Portfolio is not to include any
+Decarbonization benefits.109
+
+Based on the IMM’s calculations using assumptions that it believes would address
+the alleged issues with MISO’s analysis, the IMM concludes that the benefit-to-cost ratio
+of the Tranche 2.1 Portfolio would be 0.5:1.110  Similarly, ELCON argues that the
+evidence suggests that the Tranche 2.1 Portfolio imposes costs in excess of the benefits,
+asserting that independent market experts have highlighted flaws and inconsistencies in
+MISO’s Tranche 2.1 Portfolio benefit-to-cost analysis.111  ELCON states that it agreed
+with the IMM’s concerns raised in stakeholder meetings that certain avoided costs were
+calculated in ways that artificially inflated benefits, and ELCON asserts that MISO did
+not correct or take any action to address these concerns.112
+c.
+Relief is Necessary
+
+ELCON and the IMM assert that relief is necessary, and they support the
+requested relief in the Complaint but seek further relief.  The IMM contends that its
+findings support the relief sought in the Complaint to no longer classify the Tranche 2.1
+
+107 Industrial Consumers Comments at 13-14, n.31 (noting that Industrial
+Consumers submitted verbal comments at LRTP workshops, public comments at Board
+meetings, and written comments on May 10 and October 14, 2024).
+108 Id. at 15-16.
+109 IMM Comments at 19-20.
+110 Id. at 20-22
+111 ELCON Comments at 6-7 (citing Complaint, Ex. 3 (Memorandum from the
+IMM to MISO, Concerns and Recommendations for the Tranche 2 Benefit
+Methodologies (July 15, 2024))).
+112 Id. at 7.
+
+--- PAGE 24 ---
+Docket No. EL25-109-000
+- 24 -
+Portfolio as MVPs.113  Industrial Consumers disagree, stating that the Complaint’s open-
+ended request for the Commission to direct MISO to “declassify” the Tranche 2.1
+Portfolio could create uncertainty and hinder efforts to conduct timely, necessary, and
+cost-effective regional planning to address future transmission needs.114  Instead,
+Industrial Consumers recommend that the Commission require MISO to address the
+perceived flaws in MISO’s Tranche 2.1 Portfolio business case regarding the Avoided
+Capacity Costs and Mitigation of Reliability Issues metrics and redevelop a modified
+Tranche 2.1 portfolio with a demonstrably robust business case.115  Additionally,
+Industrial Consumers claim that, in response to the Complaint, the Commission now has
+an obligation to affix the just and reasonable replacement rate or practice affecting that
+rate.116
+
+Supporting commenters recommend that the Commission direct MISO to revisit
+and revise the Tranche 2.1 Portfolio based on an updated scenario and improved benefits-
+to-costs assessment.117  ELCON asserts that any revised portfolio must provide net
+benefits to customers; ELCON and the IMM assert that the Commission should order
+MISO to revise its Tariff so that future business cases are filed with the Commission for
+approval.118  ELCON further urges the Commission to require MISO to consider whether
+certain projects in the Tranche 2.1 Portfolio could be approved under other Tariff
+categories with narrower cost allocation (e.g., Market Efficiency Projects) to comply with
+the beneficiary pays principle, where appropriate.119  Industrial Consumers assert that the
+Avoided Capacity Cost and Mitigation of Reliability Issues metrics specifically need to
+be updated.120  Industrial Consumers further recommend that the Commission require
+MISO to:  (1) submit the revised business case and revised portfolio (or set of
+replacement projects) to the Commission for approval, on an expedited basis, to avoid
+unnecessary delays and cost incurrence associated with the existing Tranche 2.1
+
+113 IMM Comments at 22.
+114 Industrial Consumers Comments at 3, 19.
+115 Id. at 4, 19.
+116 Id. at 18.
+117 ELCON Comments at 3; IMM Comments at 4; Industrial Consumers
+Comments at 16-20.
+118 ELCON Comments at 3-4, 6; IMM Comments at 4, 22.
+119 ELCON Comments at 8.
+120 Industrial Consumers Comments at 16-17.
+
+--- PAGE 25 ---
+Docket No. EL25-109-000
+- 25 -
+Portfolio; and (2) incorporate feedback from the IMM and stakeholders in MISO’s
+reconfigured portfolio or develop a detailed written rebuttal to file with the Commission
+as part of revising the Tranche 2.1 Portfolio.121
+
+ELCON and Industrial Consumers argue that the Commission should establish an
+independent transmission monitor to oversee transmission planning, similar to the
+independent market monitor position.122  Industrial Consumers argue that the independent
+transmission monitor must be selected through a MISO stakeholder process, not by
+MISO.123  ELCON argues that an independent transmission monitor would validate data,
+ensure proper assumptions, and serve as a conduit for consumers and states to understand
+system conditions and planning criteria, thus ensuring transparency, accountability, and
+cost management for the tens of billions of dollars of transmission projects under
+consideration, which would increase trust in planning outcomes and reduce post hoc
+litigation.124  Similarly, Industrial Consumers maintain that this independent entity would
+monitor MISO’s transmission planning process and associated benefit-cost analysis,
+monitor compliance with the rules for competitive transmission processes, make
+suggestions for process improvements, and report any rules violations directly to the
+Commission’s Office of Enforcement and Regulatory Accounting.125  Industrial
+Consumers assert that establishing this independent transmission monitor would result in
+transmission projects facing more scrutiny in the planning and implementation stages,
+mitigate the rate impacts on consumers of transmission projects, and instill more
+confidence in state regulators that are charged with granting certificates of public
+convenience and necessity and oversee siting approvals for large-scale transmission
+projects.126
+
+Industrial Consumers believe that the existing LRTP review and approval process
+creates a regulatory gap that renders it unjust and unreasonable because it fails to protect
+consumers from paying excessive rates for transmission projects.127  Industrial
+Consumers suggest that the Commission fill this regulatory gap by directing MISO in the
+
+121 Id. at 4, 19-20.
+122 ELCON Comments at 12-14; Industrial Consumers Comments at 5, 20-22.
+123 Id. at 23-24.
+124 ELCON Comments at 6, 12-13.
+125 Industrial Consumers Comments at 22-23.
+126 Id. at 24.
+127 Id. at 4-5, 20-21.
+
+--- PAGE 26 ---
+Docket No. EL25-109-000
+- 26 -
+near-term to submit proposed Tariff revisions that require MISO to file its long-range,
+regional transmission plans, MVPs, and supporting business cases with the Commission
+for approval.128
+
+Supporting commenters assert that failing to grant the Complaint will cause harm.
+The IMM claims that implementing the Tranche 2.1 Portfolio will undermine market
+incentives for participants to invest in lower-cost resources and more efficient
+transmission upgrades.129  Industrial Consumers request that the Commission grant the
+Complaint expeditiously to avoid unintended consequences, uncertainty, and potential
+issues with MISO’s transmission planning and with the state regulatory review and
+siting processes concerning the Tranche 2.1 Portfolio.130  According to ELCON, a major
+driver of the Tranche 2.1 Portfolio is enabling certain states to achieve policy goals, but
+imposing those costs regionally creates financial detriment to customers.131
+d.
+The Complaint Meets the FPA Burden and Demonstrates
+that MISO Did Not Follow the Tariff
+
+Industrial Consumers argue that the Complaint meets its burden under step 1 of
+section 206 of the FPA to demonstrate that MISO incorrectly determined that the Tranche
+2.1 Portfolio qualified as MVPs under Criterion 2 of the MVP provisions.132  Industrial
+Consumers further assert that the Complaint raises concerns that were previously raised
+by stakeholders about the validity of the business case for the Tranche 2.1 Portfolio,
+specifically highlighting concerns with the Avoided Capacity Cost and Mitigation of
+Reliability Issues metrics.133  Industrial Consumers state that they requested that MISO
+and the Board revisit the Tranche 2.1 Portfolio method.134  As such, Industrial Consumers
+aver that Complainants have met their burden under the FPA.
+
+128 Id. at 21.
+129 IMM Comments at 4.
+130 Industrial Consumers Comments at 2.
+131 ELCON Comments at 7.
+132 Industrial Consumers Comments at 11-12.
+133 Id. at 13-16.
+134 Id. at 16-18.
+
+--- PAGE 27 ---
+Docket No. EL25-109-000
+- 27 -
+e.
+Stakeholder Process Was Not Effective
+
+Industrial Consumers and ELCON assert that the stakeholder process was not
+effective; although they and other stakeholders raised many of the concerns outlined in
+the Complaint during the stakeholder process, MISO took no action to address these
+concerns.135  Industrial Consumers specifically assert that they expressed concern during
+MISO stakeholder processes that the congestion and fuel cost savings, what they believe
+is the primary metric for evaluating the cost-effectiveness of transmission investment, are
+small compared to the costs of the Tranche 2.1 Portfolio (0.29 ratio), but large for the
+Tranche 1 Portfolio (0.93 ratio).136
+
+ELCON asserts that a robust stakeholder process – which must include consumer
+voices and independent expert input – is critical to ensuring that projects are cost-
+effective and provide net benefits to customers, which can prevent the need for a costly
+and time-intensive formal complaint process.137  However, ELCON asserts that
+comments and feedback from the states and from consumers are not adequately
+considered due to limited resources and that there are not adequate avenues for
+stakeholders to challenge regional transmission organization (RTO) study assumptions,
+as demonstrated by MISO’s insufficient and retaliatory response to the IMM’s
+concerns.138
+f.
+Transmission Planning is Necessary
+
+ELCON states that large industrial consumers recognize the critical importance
+of regional transmission expansion for reliability and new generation.139  ELCON
+specifically avers that relying on incremental upgrades is inefficient, and long-term
+planning allows stakeholders to identify needs, prepare for challenges, and ensure reliable
+and affordable delivery and that long-term transmission planning remains essential in
+serving growing load reliably and affordably.140  To achieve a robust grid at the lowest
+cost, ELCON argues that the long-term regional transmission planning process must rest
+on robust analysis and realistic input assumptions to make the business case for backbone
+
+135 ELCON Comments at 3; Industrial Consumers Comments at 13-14, 21.
+136 Id. at 15-16.
+137 ELCON Comments at 10-12.
+138 Id. at 6.
+139 Id. at 9.
+140 Id. at 4-5, 9.
+
+--- PAGE 28 ---
+Docket No. EL25-109-000
+- 28 -
+transmission and regional socialization of costs.141  ELCON states that, while after-the-
+fact complaints are not ideal, they are indicative of potential problems within
+transmission planning processes that warrant examination.  ELCON believes that many
+of these questions will be addressed in MISO’s and other RTOs’ Order No. 1920142
+compliance filings but states that uncertainty remains that consumer interests are
+adequately protected, and ELCON notes concerns that MISO seeks to exclude the IMM
+from transmission planning.143
+3.
+Protests and Comments Opposing the Complaint
+
+Protestors generally argue that the Complaint fails to meet the burden of proof
+under FPA section 206.  Protestors emphasize that MISO adhered to its Tariff, exercised
+discretion appropriately within an established long‑term regional transmission planning
+framework, and conducted a robust, multi‑year stakeholder process.  Protestors generally
+also warn that granting the requested relief would undermine regulatory certainty, disrupt
+the regional resource adequacy trajectory, and contravene Commission precedent.
+a.
+Failure to Demonstrate Tariff Violation
+
+Several protestors assert that the Complaint identifies no Tariff provision allegedly
+violated, nor demonstrates that any modeling assumption or benefit metric contradicts
+Attachment FF.144  Protestors emphasize that disagreements over modeling choices—
+such as resource siting, assumed dispatch, or benefit quantification—are insufficient to
+establish a Tariff violation.145
+
+141 Id. at 4.
+142 Bldg. for the Future Through Elec. Reg’l Transmission Plan. & Cost
+Allocation, Order No. 1920, 187 FERC ¶ 61,068, order on reh’g & clarification,
+Order No. 1920-A, 189 FERC ¶ 61,126 (2024), order on reh’g & clarification,
+Order No. 1920-B, 191 FERC ¶ 61,026 (2025).
+143 ELCON Comments at 4-5.
+144 ACEG Protest at 25-29; EEI Comments at 5-6; Environmental Organizations
+Protest at 6, 16-17, 26-27; Institute for Policy Integrity Comments at 1-11; Joint
+Consumer Advocates Protest at 3, 11; Joint States Protest at 3-5; WIRES Comments at
+15-16; Xcel/ITC Protest at 11-14, 17-20, 51-59.
+145 See, e.g., ACEG Protest at 11-15; Environmental Organizations Protest at 5,
+23-25; Institute for Policy Integrity Comments at 1-3; Joint Consumer Advocates Protest
+at 3, 11; MISO TOs Protest at 3-4.
+
+--- PAGE 29 ---
+Docket No. EL25-109-000
+- 29 -
+
+Specifically, several protestors aver that the Commission has repeatedly affirmed,
+in the MVP Orders and Orders Nos. 890, 1000, and 1920, that transmission providers
+retain substantial planning discretion and are not required to adopt any particular
+modeling method so long as Tariff protocols are followed.146  Environmental
+Organizations and Joint States assert that MISO followed the Tariff’s required planning
+protocols, including the development of planning models “based on stakeholder input”
+and transmission solutions reflecting resource plans provided by load-serving entities and
+state authorities.147  Additionally, MISO TOs emphasize that the Tariff provides
+“significant flexibility” in the development of benefit metrics and modeling assumptions
+for classifying MVPs and contains no prescribed method that MISO could have
+violated.148
+b.
+Robust Stakeholder Process and Complainants’ Failure to
+Use It
+
+Several protestors assert that the Tranche 2.1 Portfolio was produced through an
+extensive, iterative, and transparent stakeholder process conducted over two years, which
+included repeated rounds of feedback and detailed documentation of assumptions, model
+revisions, and scenario design.149  Environmental Organizations observe that, during the
+stakeholder process, certain Complainants provided feedback that was incorporated by
+
+146 EEI Comments at 2-3; Environmental Organizations Protest at 16, 26-27;
+WIRES Comments at 15-16.
+147 Environmental Organizations Protest at 6, 14-17, 26-27; Joint Consumer
+Advocates Protest at 4; Joint States Protest at 5-8.
+148 MISO TOs Protest at 3-4, 31-40 & n.126 (citing, as evidence of the “open-
+ended” nature of the Tariff’s requirements for MISO’s benefits evaluation, MISO, FERC
+Electric Tariff, attach. FF (97.0.0), § II.C.5.e (the types of economic value (i.e., the
+benefits) provided by a given project under consideration for MVP classification include
+production cost savings, capacity losses, capacity savings, long-term cost savings, and
+“[a]ny other financially quantifiable benefit to Transmission Customers resulting from an
+enhancement to the Transmission System and related to the provisions of Transmission
+Service”)).
+149 ACEG Protest at 19-23; CEBA Comments at 7; Consumers Energy Comments
+at 3; EEI Comments at 5; Environmental Organizations Protest at 14-21, 23; Indiana
+Commission Protest at 2; Iowa Commission Protest at 2-3; Joint Consumer Advocates
+Protest at 4, 11-12; Joint States Protest at 4-10; Kentucky Commission Comments at 1-2;
+Minnesota Utility Regulatory Agencies Comments at 2; MISO TOs Protest at 42;
+SAFE/CGS Protest at 3, 7; Xcel/ITC Protest at 16-18, 21-24, 29-31, 27.
+
+--- PAGE 30 ---
+Docket No. EL25-109-000
+- 30 -
+MISO,150 whereas SAFE/CGS, ACEG, and Xcel/ITC argue that Complainants failed
+to meaningfully participate and raise their concerns during the stakeholder process,
+thereby bypassing the Tariff and the Commission’s dispute resolution mechanisms and
+services.151  Multiple protestors assert that Complainants did not pursue Tariff‑prescribed
+dispute resolution procedures.152  Numerous protestors highlight substantial state-level
+participation in Tranche 2.1 development, documented Organization of MISO States, Inc.
+(OMS) engagement, and letters of support from multiple governors, emphasizing that
+states were integral in providing feedback on planning assumptions, resource projections,
+and siting inputs.153  Xcel/ITC further contend that, in response to feedback from the
+states, Complainants, and others, MISO updated and revised its reliability models to
+better account for future operating condition uncertainties, which, along with other
+models, was informed by stakeholder input.154
+c.
+Benefit‑to‑Cost Analysis Supports MVP Classification
+
+Several protestors argue that the benefit‑to‑cost ratio for the Tranche 2.1 Portfolio
+exceeds 1.0 under multiple reasonable scenarios, satisfying the MVP classification
+criterion as required by the Tariff.155  Several protestors assert that MISO’s mid‑growth
+and low‑growth analyses both show substantial positive ratios and emphasize that
+conservative assumptions still produce values above the Tariff threshold.156
+
+150 Environmental Organizations Protest at 19-21; SAFE/CGS Protest at 7;
+Xcel/ITC Protest at 17-18, 27, 29-31.
+151 ACEG Protest at 19-23; SAFE/CGS Protest at 7; Xcel/ITC Protest at 24.
+152 ACEG Protest at 19-23; SAFE/CGS Protest at 7; Xcel/ITC Protest at 17-18, 27,
+29-31.
+153 Environmental Organizations Protest at 18-19; Joint States Protest at 4, 10.
+154 Xcel/ITC Protest at 22.
+155 ACEG Protest at 28-32; AEP Comments at 2-3; Environmental Organizations
+Protest at 33-35; Joint Consumer Advocates Protest at 4, 11-12; MISO TOs Protest at 3-
+4, 31-40; WIRES Comments at 13, 16-19; Xcel/ITC Protest at 58-59.
+156 ACEG Protest at 28-29; Environmental Organizations Protest at 33-35; Joint
+Consumer Advocates Protest at 4; SAFE/CGS Protest at 8.
+
+--- PAGE 31 ---
+Docket No. EL25-109-000
+- 31 -
+
+Several protestors argue that reliability benefits, including avoided load shed, were
+appropriately quantified using VOLL analysis, consistent with Tariff expectations.157
+Several protestors assert that Avoided Capacity Costs are significant in the Tranche 2.1
+Portfolio analyses and materially increase benefits.158
+
+While protestors offer various values for Decarbonization benefits, they agree that
+MISO’s valuation approach is conservative and legally permissible under the Tariff.159
+Institute for Policy Integrity asserts that higher social‑cost‑of‑carbon values would more
+accurately capture environmental and public health benefits, underscoring that the
+Complaint’s claim of inflated benefits is unsupported.160
+
+ACEG questions the computational feasibility of the alternative benefit-to-cost
+analysis for the Tranche 2.1 Portfolio proposed by Complainants’ witness Dr. Hogan.161
+Joint Consumer Advocates assert that the alternative benefit-to-cost analysis relies on
+unreasonable assumptions, such as that generation can be relocated closer to load without
+cost and that load shedding can always be avoided by other actions at zero cost.162
+d.
+Filed Rate Doctrine, Retroactive Ratemaking, and
+Collateral Attack
+
+Numerous protestors assert that the Complaint constitutes an impermissible
+collateral attack on the MVP Orders and the 2022 MVP Subregion Orders.163  They
+maintain that the Commission already resolved similar arguments – particularly those
+regarding planning discretion, benefit transparency, and cost allocation – during the MVP
+
+157 ACEG Protest at 30; CEBA Comments at 16; Environmental Organizations
+Protest at 33-35, 39-42; Xcel/ITC Protest at 58-59.
+158 ACEG Protest at 29-32; Environmental Organizations Protest at 33-35, 39-42;
+Xcel/ITC Protest at 58.
+159 CEBA Comments at 15; Environmental Organizations Protest at 33; Institute
+for Policy Integrity Comments at 1-7; Xcel/ITC Protest at 59.
+160 Institute for Policy Integrity Comments at 2-11.
+161 ACEG Protest at 27 and attach. A (Testimony of Michael Goggin) at 8.
+162 Joint Consumer Advocates Protest at 4.
+163 ACEG Protest at 15-16; CEBA Comments at 27-28; Consumers Energy
+Comments at 4; MISO TOs Protest at 54; SAFE/CGS Protest at 3, 6-7; Xcel/ITC Protest
+at 41, 43-45.
+
+--- PAGE 32 ---
+Docket No. EL25-109-000
+- 32 -
+Order proceeding and the Subregional MVP Order proceeding,164 and thus that granting
+Complainants’ requested relief would contradict settled decisions.165
+
+Several protestors further contend that reclassifying the Tranche 2.1 Portfolio as
+non-MVPs would violate the filed rate doctrine by retroactively altering the legal
+consequences of a previously approved portfolio and cost allocation, which would
+undermine regulatory certainty and destabilize ongoing planning processes.166
+e.
+Reliability, Resource Adequacy, and Interconnection
+Impacts
+
+Several protestors assert that the Tranche 2.1 Portfolio is necessary to
+accommodate accelerating load growth driven by data centers, Artificial Intelligence
+(AI), industrial electrification, and manufacturing expansions, and that existing
+transmission constraints threaten regional reliability if long‑term, backbone transmission
+facilities are delayed.167  Several protestors contend that declassifying the Tranche 2.1
+Portfolio would force MISO to restudy ERAS and Definitive Planning Phase
+interconnection cycles, causing significant delays and jeopardizing near‑term resource
+adequacy efforts.168
+f.
+Regulatory Certainty and National Policy Considerations
+
+Several protestors argue that granting the Complaint would undermine regulatory
+certainty essential for long‑lead transmission investment and that retroactive changes to
+
+164 See MVP Order, 133 FERC ¶ 61,221; MVP Rehearing Order, 137 FERC
+¶ 61,074; 2022 MVP Subregion Order, 179 FERC ¶ 61,124; 2022 MVP Rehearing Order,
+181 FERC ¶ 61,219.
+165 ACEG Protest at 15-19; CEBA Comments at 27-28; MISO TOs Protest at 51-
+54; SAFE/CGS Protest at 6; WIRES Comments at 13-15.
+166 See, e.g., ACEG Protest at 24-25; CEBA Comments at 21; Kentucky
+Commission Comments at 3; MISO TOs Protest at 48; SAFE/CGS Protest at 6.
+167 AEP Comments at 2; CEBA Comments at 1-3; Consumers Energy Comments
+at 3; Data Center Coalition Comments at 3, 6; DTE Comments at 4; Indiana Commission
+Protest at 1; SAFE/CGS Protest at 8-12; WIRES Comments at 2, 7, 9-11; Xcel/ITC
+Protest at 1, 8-11.
+168 CEBA Comments at 26-27; Data Center Coalition Comments at 3-4; EEI
+Comments at 3-4; Environmental Organizations Protest at 4-5, 49-50; Iowa Commission
+Comments at 3-4; MISO TOs Protest at 57-58; Xcel/ITC Protest at 39-40.
+
+--- PAGE 33 ---
+Docket No. EL25-109-000
+- 33 -
+regional transmission planning determinations would chill investment, impede necessary
+grid expansion, and conflict with national priorities in reliability, economic development,
+and emerging technology such as AI.169  Several protestors stress that predictable
+transmission planning is foundational to sustained regional and national energy
+development.170
+4.
+Answers
+a.
+Complainants First Answer
+i.
+Procedural Arguments
+
+In response to the motions to dismiss on procedural grounds because the
+Complaint failed to specify a Tariff provision that was violated, Complainants state
+that they allege that MISO violated sections I.C and I.C.7 of the MTEP provisions in
+Attachment FF of the Tariff, which require MISO to “reflect expected system conditions
+for the planning horizon” and to use Good Utility Practice.171  In response to allegations
+that the Complaint should be dismissed because the states over which the Arkansas,
+Louisiana, and Mississippi Commissions have jurisdiction are not bearing any costs of
+
+169 ACEG Protest at 37-38; CEBA Comments at 2, 7; Consumers Energy
+Comments at 4; Data Center Coalition Comments at 5; EEI Comments at 3, 5; Joint
+Consumer Advocates Protest at 13-14; SAFE/CGS Protest at 6; WIRES Comments at 2,
+21; Xcel/ITC Protest at 38.
+170 See, e.g., CEBA Comments at 2-7; EEI Comments at 3-5; R Street/Niskanen
+Comments at 3-12; SAFE/CGS Protest at 6-14; WIRES Comments at 7-11.
+171 Complainants First Answer at 12.  The Tariff defines Good Utility Practice as:
+Any of the practices, methods and acts engaged in or approved by a
+significant portion of the electric utility industry during the relevant time
+period, or any of the practices, methods and acts which, in the exercise of
+reasonable judgment in light of the facts known at the time the decision is
+made, could have been expected to accomplish the desired result at a
+reasonable cost consistent with good business practices, reliability, safety
+and expedition.  Good Utility Practice is not intended to be limited to the
+optimum practice, method, or act to the exclusion of all others, but rather,
+intended to include acceptable practices, methods, or acts generally
+accepted in the region, including those practices required by Federal Power
+Act Section 215(a)(4).
+MISO, FERC Electric Tariff, Module A, § 1.G (Definitions - G) (30.0.0).
+
+--- PAGE 34 ---
+Docket No. EL25-109-000
+- 34 -
+the Tranche 2.1 Portfolio, Complainants respond that a future LRTP tranche is planned
+for MISO South; therefore, the Arkansas, Louisiana, and Mississippi Commissions have
+a duty to ensure that the methods and metrics MISO uses are accurate.  In response to
+allegations that the Complaint is unjustified because the states over which the North
+Dakota and Montana Commissions have jurisdiction are only bearing 2% of the costs of
+the Tranche 2.1 Portfolio, Complainants state that the percentage may be small but the
+overall amount of the costs to North Dakota and Montana are large—$740 million.172  As
+for dispute resolution, Complainants state that they did not use the MISO transmission
+dispute resolution mechanism because MISO and the Board made clear during the
+stakeholder process that they would not engage with the IMM.  Complainants also state
+that, under the Tariff, dispute resolution is not a prerequisite to filing an FPA
+complaint.173
+ii.
+Merits Arguments
+
+On the merits, Complainants allege that MISO failed to meet Good Utility Practice
+and collaborate with stakeholders to develop appropriate planning models that reflect
+expected system conditions in the planning horizon, as required by MISO’s Tariff, by:
+(1) wrongly assuming that members would not change their plans for resource siting with
+or without the Tranche 2.1 Portfolio; (2) wrongly assuming that, under Future 2A, the
+capacity value of intermittent renewable resources would not change over that 20-year
+period despite increased resource penetration over time; (3) failing to conduct a cost-
+benefit analysis with respect to avoided capacity cost that restudies the need for the
+Future 2A generation, including the model-built generation, after the addition of both
+29.8 GW of Flex Units and the 22.8 GW of generation in locations that did not require
+development of the Tranche 2.1 Portfolio upgrades; (4) calculating reliability benefits on
+the assumption that redispatch of Flex Units and thermal generation could not relieve
+overloads, effectively applying a $3,500/MWh (to $10,000) carbon cost to the dispatch of
+those units; (5) failing to acknowledge that Future 2A is invalid due to resources being
+unable to meet load without adding the Flex Units; (6) overstating the reliability benefits
+of the Tranche 2.1 Portfolio by failing to recognize that if there were remaining issues
+that could not be resolved via re-dispatch of available generation, MISO utilities have a
+myriad of options available to avoid the outages forecast in MISO’s analysis at costs
+substantially below VOLL; and (7) incorrectly assessing Decarbonization benefits due to
+“double-counting” (as, according to Complainants, the decarbonization value is not
+netted from the PTC benefits), and because the majority of decarbonization benefits will
+accrue to those outside of MISO, whereas the benefits relevant to the benefits-to-cost
+
+172 Id. at 7.
+173 Id. at 9.
+
+--- PAGE 35 ---
+Docket No. EL25-109-000
+- 35 -
+analysis of the Tranche 2.1 Portfolio are those that accrue to the MISO Midwest
+subregion.174
+
+Complainants contend that it is paradoxical for MISO to assert broad discretion in
+performing transmission expansion analyses while simultaneously claiming it has no
+discretion to reject member-submitted projections of future generation additions,
+regardless of how implausible those projections may be.175  Complainants argue that, just
+as the market power mitigation process allows MISO to modify bids to mitigate the
+exercise of market power, so too can MISO modify members’ and states’ plans if MISO
+believes they deviate from efficient market behavior.176
+
+Complainants assert that MISO made no effort to determine whether the future
+generation additions identified by MISO’s model – but not provided by MISO’s members
+– representing 46% of total additions in Future 2A, would have been sited differently
+after the addition of Flex Units or in the absence of the Projects.177  According to
+Complainants, MISO cannot credibly claim that its Tariff prevents it from exercising
+judgment in modeling these generation additions.178
+
+Complainants also allege that MISO had an obligation and ability to correct for
+modeling errors stemming from MISO’s assumption that the capacity value of
+intermittent renewable resources would remain constant over the 20-year study period.179
+In response to MISO’s explanation that the accredited capacity values are not an input to
+the probabilistic LOLE simulations that calculate the Avoided Capacity Cost benefit,
+Complainants clarify that their concern is how this assumption affects the development of
+the Future 2A generation portfolio and requires MISO to add Flex Units for reliability.180
+
+Complainants dispute MISO’s claim that Future 1A justifies the Projects
+independent of Future 2A, asserting that Future 1A suffers from the same fundamental
+
+174 Id. at 3.
+175 Id. at 14.
+176 Id., Ex. 1 (Supplemental Testimony of William Hogan) at 5-6 (Hogan
+Supplemental Test.).
+177 Id. at 17.
+178 Id.
+179 Id. at 17-18.
+180 Hogan Supplemental Test. at 16-19.
+
+--- PAGE 36 ---
+Docket No. EL25-109-000
+- 36 -
+flaws as Future 2A.181  Complainants insist that Future 1A is flawed because it includes
+identical forecasts of generation build-out with or without the Tranche 2.1 Portfolio
+projects, as well as flawed benefit metrics.182
+
+Complainants also dispute MISO’s claim that cancelling the Tranche 2.1 Portfolio
+as MVPs will disrupt other MISO planning processes, including ERAS generation
+investment, because ERAS generation planning is short term and not dependent on the
+Tranche 2.1 Portfolio.183  Complainants also insist that granting the Complaint would not
+cancel the Tranche 2.1 Portfolio but would allow the projects to be reclassified as non-
+MVPs.184
+b.
+Answers Responding to Complainants First Answer
+
+MISO, MISO TOs, and Xcel/ITC argue that Complainants cannot cure their
+failure to specify a Tariff provision that MISO allegedly violated in the Complaint by
+specifying one in their Answer.185  Xcel/ITC argue that Complainants’ claim that dispute
+resolution is not a prerequisite to filing a complaint misses the point, which is that
+Complainants were required by the Tariff and Commission precedent to seek relief long
+before they did, even if from the Commission in the form of a complaint.186  Xcel/ITC
+
+181 Complainants First Answer at 22.
+182 Id.
+183 Id. at 24.
+184 Id.
+185 MISO Second Answer at 3-5 (citing Sunflower Elec. Power Corp. v. Kan. Mun.
+Energy Agency, 148 FERC ¶ 61,022, at P 39 & n.75 (2014) (Sunflower); 330 Fund I, L.P.
+v. N.Y. Indep. Sys. Operator, Inc., 126 FERC ¶ 61,151, at P 12 (2009) (330 Fund));
+MISO TOs Answer at 8-9 (also citing Sunflower, 148 FERC ¶ 61,022 at P 39 & n.75; 330
+Fund, 126 FERC ¶ 61,151 at P 12); Xcel/ITC Answer at 10 (citing LS Power Dev., LLC
+v. PJM Interconnection, L.L.C., 192 FERC ¶ 61,149 (2025) (citing N. Ind. Pub. Serv. Co.
+v. Midwest Indep. Transmission Sys. Operator, Inc., 158 FERC ¶ 61,049, at P 23 (2017)
+(citing Elec. Power Supply Ass’n v. First Energy Solutions Corp., 155 FERC ¶ 61,101, at
+P 67 (2016); Caithness Long Island II, LLC v. N.Y. Indep. Sys. Operator, Inc., 154 FERC
+¶ 61,218, at P 13 (2016); Old Dominion Elec. Coop., 99 FERC ¶ 61,189, at 61,772 n.3
+(2002))).  See also, e.g., Environmental Organizations Answer at 6-7 (pointing out
+Complainants’ failure to rebut procedural arguments for dismissal).
+186 Xcel/ITC Answer at 4-5 (citing MISO, FERC Electric Tariff, attach. FF
+(97.0.0), § VI.A; Am. Transmission Co. v. Midwest Indep. Transmission Sys. Operator,
+
+--- PAGE 37 ---
+Docket No. EL25-109-000
+- 37 -
+also argue that the Complaint is too late because the Board’s approval of the Tranche 2.1
+Portfolio renders the plan final “for … all stakeholders.”187
+
+On the merits, MISO and NextEra state that, contrary to Complainants’ and the
+IMM’s assertions, developing an alternative resource plan without the Tranche 2.1
+Portfolio would be unduly complex, would be inconsistent with members’ plans, and
+would likely show higher rather than lower benefits from the Tranche 2.1 Portfolio
+because, among other reasons, moving resources closer to load would mean increased
+generation investment costs due to land, permitting, and construction costs for new
+generation being more expensive near load centers, for fossil-fuel-fired resources as well
+as renewables.188  MISO also argues that, because its approach is consistent with the
+approaches of other planning regions, including the Electric Reliability Council of Texas
+(ERCOT), Southwest Power Pool, Inc. (SPP), and California Independent System
+Operator Corporation (CAISO), it has not violated Good Utility Practice.189  MISO TOs
+and Xcel/ITC point out that the definition of Good Utility Practice states that it is not
+limited to the optimum practice, but includes any approach that is generally accepted at
+the time in the industry or region, which MISO’s approach was.190  Xcel/ITC cite
+instances in which the Commission has rejected claims of violations of Good Utility
+Practice in similar situations.191
+
+Inc., 142 FERC ¶ 61,090, at P 55 (2013) (“[MISO and] [t]ransmission owners must be
+allowed to rely on the planning provisions in previous MTEPs.”).
+187 Id.at 5 (quoting MISO, FERC Electric Tariff, attach. FF (97.0.0), § VI.C).
+188 MISO Second Answer at 8-9, 12-13; NextEra Answer at 3, Ex. NE-02
+(Supplemental Testimony of Aaron Bloom) at 7 (stating that, even with an alternative
+resource plan, analysis showed that the Tranche 2.1 Portfolio improved the region’s
+affordability and reliability).
+189 MISO Second Answer at 9, 13 (quoting MISO, FERC Electric Tariff, Module
+A, § 1.G (Definitions - G) (30.0.0)); id., Tab B (Supplemental Testimony of Johannes P.
+Pfeifenberger and John Michael Hagerty) at 14 (Brattle Supplemental Test.).
+190 Id. at 10-11; Xcel/ITC Answer at 2, 10.
+191 Id. at 11 (citing Midwest Indep. Transmission Sys. Operator, Inc., 143 FERC
+¶ 61,050, at P 45 (2013); PJM Interconnection, L.L.C., 134 FERC ¶ 61,272, at P 17
+(2011); Montana-Dakota Utils. Co. v. Midcontinent Indep. Sys. Operator, Inc.,
+190 FERC ¶ 61,168, at P 65 (2025) (Montana-Dakota Utilities); City of Freeport, NY,
+89 FERC ¶ 63,006, at 65,024 (1999)).
+
+--- PAGE 38 ---
+Docket No. EL25-109-000
+- 38 -
+
+MISO also describes how stakeholders explicitly considered sensitivities that
+addressed concerns regarding capacity accreditation of intermittent renewables and
+displacement of Future 2A resources by the Flex Units, only to conclude that Future 2A
+represented a reasonable and conservative upper bound, and Future 1A was an
+appropriate lower bound.192  MISO explains that it conducted sensitivity analyses for
+Futures 1A and 2A assuming a lower wind and solar capacity accreditation that showed
+that the required generation increased under these conditions, which MISO asserts could
+potentially drive additional needs and more transmission and certainly would not
+decrease transmission requirements.193  MISO also states that it evaluated the impact of
+including the 29.8 GW of Flex Units in the resource set for Future 2A to determine the
+impact to the resource expansion and to ensure that MISO had an appropriate bookend of
+Future scenarios to use in the evaluation of the Tranche 2.1 Portfolio projects, and the
+analysis showed a resource expansion with a magnitude between Futures 1A and 2A,
+which confirmed Future 1A (also providing benefits to costs greater than one) and Future
+2A as appropriate bookends to evaluate the Tranche 2.1 Portfolio.194
+
+In response to Complainants’ and the IMM’s arguments that their alternative base
+case resource assumptions would eliminate Avoided Capacity Cost benefits, MISO
+provides further explanation of why the benefit of resource and load diversification
+provided by the Tranche 2.1 Portfolio is not sensitive to the specific generation
+assumptions that MISO made in its Future 2A case.195  MISO explains that this
+diversification benefit is a function of total load and total installed capacity, not just a
+function of load growth or generating additions.196  MISO asserts that, therefore, even
+without any further load growth and generation added, adding transfer capability across
+the large Midwestern region would allow MISO to take greater advantage of its
+geographic diversity and reduce the Planning Reserve Margin Requirement for the entire
+region.197  MISO notes that, in its Future 1A sensitivity analysis, the lower projected load
+could be met with generation, of which 93% was already planned by MISO members
+(i.e., little additional generation needed to be added based on MISO assumptions), but
+these lower levels of loads and generation only reduced the diversification-related
+
+192 MISO Second Answer at 9; id., Tab A (Supplemental Testimony of Jeremiah
+Doner) at 10 (Doner Supplemental Test.).
+193 Id. at 9-10 (citing Doner Supplemental Test. at 12).
+194 Id. at 10 (citing Doner Supplemental Test. at 12).
+195 Id. at 13-15; Brattle Supplemental Test. at 6.
+196 Id. at 6.
+197 MISO Second Answer at 14-15; Brattle Supplemental Test. at 6-7.
+
+--- PAGE 39 ---
+Docket No. EL25-109-000
+- 39 -
+capacity cost savings captured by the Avoided Capacity Cost benefit from an estimated
+range of $16.3-19.2 billion to a range of $15.3-18.7 billion.198
+
+MISO states that, during the stakeholder process, at the request of the North
+Dakota Commission, MISO adjusted Future 2A by:  (1) adding natural gas peaking units;
+(2) increasing North Dakota wind generation development; (3) adding dispatchable
+resources in North Dakota; (4) reducing demand response; (5) adding replacement
+generation resources as combustion turbine gas and Flex Units; and (6) enhancing North
+Dakota transmission development intended to deliver wind resources.199
+
+MISO TOs argue that MISO cannot simply re-classify the Tranche 2.1 Portfolio as
+non-MVPs; MISO would have to re-study each project and redevelop models and
+assumptions.  MISO TOs and Xcel/ITC allege that MISO’s other transmission planning
+efforts and the ERAS process include the Tranche 2.1 Portfolio, and thus re-classifying
+the Tranche 2.1 Portfolio would disrupt and delay those urgent processes.200  MISO TOs
+add that delay or cancellation as a result of the Complaint would be inequitable to
+MISO’s other stakeholders, who support the Tranche 2.1 Portfolio, and whose customers
+will be paying 98% of the costs.201
+
+MISO TOs add that the IMM’s concerns and recommendations amount to
+transmission planning, in conflict with the Commission’s statement in the MISO
+Declaratory Order that the Tariff does not permit the IMM to conduct transmission
+planning, and that the IMM is to review MISO’s transmission planning activities only for
+their impact on markets, not as a transmission monitor.202  Regarding the Complaint’s
+characterization of MISO’s transmission planning as having no oversight, MISO TOs
+state that MISO’s transmission planning process reflects a careful balance of the need for
+meaningful stakeholder participation against the risk of an overly burdensome process,
+and that MISO’s transmission planning process has been found to be just and reasonable
+by the Commission and a reviewing court.203  MISO TOs also point to the 2022 MVP
+
+198 MISO Second Answer at 15; Brattle Supplemental Test. at 6-7.
+199 Doner Supplemental Test. at 18-19.
+200 MISO TOs Answer at 20-21; Xcel/ITC Answer at 5-6.
+201 MISO TOs Answer at 20 (citing MISO First Answer at 58).
+202 Id. at 27-28 (citing MISO Declaratory Order, 192 FERC ¶ 61,055 at PP 105,
+106).
+203 Id. at 25 & n.83 (citing, e.g., Midwest Indep. Transmission Sys. Operator, Inc.,
+142 FERC ¶ 61,215 (2013) (conditionally accepting MISO’s initial Order No. 1000
+compliance filing), order on reh’g & compliance, 147 FERC ¶ 61,127 (2014), order on
+
+--- PAGE 40 ---
+Docket No. EL25-109-000
+- 40 -
+Subregion Rehearing Order approving MISO’s proposal to establish subregions for
+transmission expansion purposes, in which the Commission rejected Industrial
+Customers’ request for an FPA section 206 investigation into MISO’s classification of
+MVPs.204
+
+Xcel/ITC contend that Complainants’ preference that MISO re-evaluate or modify
+members’ plans and states’ mandates would result in second-guessing and the process
+looping back on itself.205  Xcel/ITC claim that Complainants First Answer exhibits anti-
+renewable sentiment, and that not building the Tranche 2.1 Portfolio would hinder
+development of all infrastructure and all resource types.206  Xcel/ITC observe that
+Complainants’ statement that parties should have been aware of their claims from the
+stakeholder process overlooks that five of the seven points in Complainants First Answer
+were not raised in the IMM’s submissions in the stakeholder process.  In addition,
+Xcel/ITC state that, during the stakeholder process, the North Dakota Commission took
+positions opposed to its positions in the Complaint, such as advocating for the use of Flex
+Units and for increasing remote wind resources in North Dakota in the Futures.207
+
+MISO Community Organizations state that MISO’s higher range of values for the
+Decarbonization metric is reasonable given that over 70% of load in MISO is in states
+with decarbonization goals.208  MISO Community Organizations also dispute
+Complainants’ allegation that decarbonization is counted three times, pointing out that
+the VOLL is not measuring decarbonization.209
+c.
+Complainants Second Answer
+
+Complainants state that they are not challenging the need for transmission
+expansion generally or for any individual transmission upgrade proposed by MISO and
+
+reh’g & compliance, 150 FERC ¶ 61,037 (2015), aff’d sub nom. MISO Transmission
+Owners v. FERC, 819 F.3d 329 (7th Cir. 2016)).
+204 Id. at 30 (citing 2022 MVP Subregion Rehearing Order, 181 FERC ¶ 61,219 at
+P 22).
+205 Xcel/ITC Answer at 2-3.
+206 Id. at 3-4.
+207 Id. at 8.
+208 MISO Community Organizations Answer at 26.
+209 Id.
+
+--- PAGE 41 ---
+Docket No. EL25-109-000
+- 41 -
+that they support transmission upgrades when they are either cost-justified or required for
+reliability.210  Additionally, Complainants urge the Commission to reject any attempt by
+MISO and other parties to use the need for new transmission as an excuse to avoid
+Commission review of MISO’s erroneous determination that the Tranche 2.1 Portfolio
+provides sufficient ratepayer benefits to justify the projects’ classification as MVPs under
+the Tariff.  Complainants emphasize that careful review of the costs and benefits of the
+Tranche 2.1 Portfolio is essential to ensure that only the beneficiaries of those new
+facilities will bear the costs of those facilities, as required by the Commission in Order
+No. 1920.211
+IV.
+Discussion
+A.
+Procedural Matters
+
+Pursuant to Rule 214 of the Commission’s Rules of Practice and Procedure,
+18 C.F.R. § 385.214 (2025), the notices of intervention and timely, unopposed motions
+to intervene serve to make the entities that filed them parties to this proceeding.212
+
+Pursuant to Rule 214(d) of the Commission’s Rules of Practice and Procedure,
+18 C.F.R. § 385.214(d), we grant the late-filed motions to intervene of AEP; Community
+Collaboration on Climate Change; Michigan Environmental Justice Coalition; Prairie
+Rivers Network; and Urban Core Collective, given their interest in the proceeding, the
+early stage of the proceeding, and the absence of undue prejudice or delay.
+
+Rule 213(a)(2) of the Commission’s Rules of Practice and Procedure, 18 C.F.R.
+§ 385.213(a)(2) (2025), prohibits an answer to a protest or answer unless otherwise
+ordered by the decisional authority.  We accept the answers filed in this proceeding
+because they have provided information that assisted us in our decision-making process.
+
+210 Complainants Second Answer at 1.
+211 Id. at 2.
+212 Entities that filed comments or protests but did not file a notice of intervention
+or motion to intervene are not parties to this proceeding.  See 18 C.F.R. § 385.211(a)(2)
+(2025) (“The filing of a protest does not make the protestant a party to the proceeding.”).
+
+--- PAGE 42 ---
+Docket No. EL25-109-000
+- 42 -
+B.
+Substantive Matters
+
+We find that Complainants have not met their burden under FPA section 206 to
+show that MISO violated the Tariff or that the Tariff is unjust, unreasonable, or unduly
+discriminatory or preferential.  Therefore, we deny the Complaint.213
+
+Under section 206(b) of the FPA, “the burden of proof to show that any rate,
+charge, classification, rule, regulation, practice, or contract is unjust, unreasonable,
+unduly discriminatory, or preferential shall be upon . . . the complainant.”214
+Additionally, Rule 206 of the Commission’s Rules of Practice and Procedure provides
+that a complaint must “[c]learly identify the action or inaction which is alleged to violate
+applicable statutory standards or regulatory requirements”215 and “[e]xplain how the
+action or inaction violates applicable statutory standards or regulatory requirements.”216
+Accordingly, Complainants have the burden to identify and explain how MISO’s action
+or inaction violated the Tariff or otherwise explain how the Tariff is unjust, unreasonable,
+or unduly discriminatory or preferential.
+
+Here, Complainants allege that MISO violated Attachment FF of the Tariff when
+MISO classified the Tranche 2.1 Portfolio as MVPs because MISO relied on inaccurate
+analysis and assumptions that inflated the benefits and understated the costs associated
+with the Tranche 2.1 Portfolio.  Complainants allege that, had MISO not relied on
+inaccurate analysis and assumptions, then the Tranche 2.1 Portfolio would not have
+satisfied Criterion 2 for purpose of classifying the Tranche 2.1 Portfolio as MVPs.217  In
+their answer, Complainants further allege that, in developing its assumptions and models
+to evaluate the Tranche 2.1 Portfolio, MISO violated two specific Tariff requirements:
+first, the requirement for MISO to develop transmission expansion plans consistent with
+Good Utility Practice; and second, the requirement for MISO to collaborate with
+transmission owners, other transmission providers, transmission customers, and other
+
+213 Because Complainants have failed to meet their burden under FPA section 206,
+for the reasons discussed herein, we do not address the other issues raised in the
+Complaint, protests, comments, and answers.
+214 16 U.S.C. § 824e(b); see, e.g., FirstEnergy Serv. Co. v. FERC, 758 F.3d 346,
+353 (D.C. Cir. 2014); Md. Pub. Serv. Comm’n v. FERC, 632 F.3d 1283, 1285 n.1 (D.C.
+Cir. 2011).
+215 18 C.F.R. § 385.206(b)(1).
+216 Id. § 385.206(b)(2).
+217 Complaint at 42-43.
+
+--- PAGE 43 ---
+Docket No. EL25-109-000
+- 43 -
+stakeholders to develop appropriate planning models that reflect expected system
+conditions for the planning horizon.218
+
+We find that Complainants have not demonstrated that MISO violated its Tariff.
+The Tariff requires MISO to show that the Tranche 2.1 Portfolio satisfies one of the three
+criteria to be classified as MVPs.  In this case, MISO classified the Tranche 2.1 Portfolio
+as MVPs based on its analysis showing that the Tranche 2.1 Portfolio provides multiple
+types of economic value across multiple pricing zones with a combined benefit-to-cost
+ratio exceeding 1.0.219  Complainants do not dispute that MISO conducted, and publicly
+provided, this analysis but instead take issue with how MISO conducted this analysis.
+Complainants allege that MISO’s analysis includes several flaws that make it invalid, in
+violation of the Tariff.220  We disagree, as discussed below.
+
+As an initial matter, Complainants claim that the Tariff (specifically, the
+requirements that MISO’s transmission planning reflect Good Utility Practice and
+expected system conditions for the planning horizon) required MISO to use their
+preferred assumptions or models in evaluating the benefits of the Tranche 2.1 Portfolio.
+However, we find that no such obligation exists under the Tariff.221  The fact that
+Complainants would have used different assumptions or models does not demonstrate
+that MISO violated the Tariff or that MISO’s approach was unjust and unreasonable or
+
+218 Complainants First Answer at 12 (citing MISO, FERC Electric Tariff,
+attach. FF (97.0.0), § I.C (Development of the MTEP), § I.C.7 (Planning Models)
+(97.0.0)).
+219 Complaint at 27 (citing MISO, LRTP Tranche 2.1: Benefits Analysis Results
+Review (Sep. 25, 2024),
+https://cdn.misoenergy.org/20240925%20LRTP%20Workshop%20Item%2001%20Tranc
+he%202.1%20Business%20Case%20Overview649810.pdf; MISO Board Approves
+Historic Transmission Plan to Strengthen Grid Reliability (Dec. 12, 2024),
+https://www.misoenergy.org/meet-miso/media-center/2024/miso-board-approves-
+historic-transmissionplan-to-strengthen-grid-reliability).
+220 Id. at 32-43; Complainants First Answer at 12-22.
+221 Buffalo Dunes Wind Project, LLC v. Sw. Power Pool, Inc., 161 FERC ¶ 61,074,
+at P 34 (2017) (“[T]he Complaint is premised on the notion that SPP was obligated to
+refrain from [a particular practice].  However, the Complaint does not identify anything
+that would establish such an obligation on SPP.”); Nevada Hydro Co., Inc. v. Cal. Indep.
+Sys. Operator Corp., 169 FERC ¶ 61,044, at PP 13, 81 (2019) (Nevada Hydro) (denying
+a complaint because nothing in the CAISO tariff or relevant guidelines specified that
+CAISO needed to use a specific value for a calculation).
+
+--- PAGE 44 ---
+Docket No. EL25-109-000
+- 44 -
+unduly discriminatory or preferential.222  To the contrary, we find that the record provides
+sufficient evidence to affirm that MISO’s approach to evaluating the benefits of the
+Tranche 2.1 Portfolio, as well as its subsequent classification of the transmission projects
+in the Tranche 2.1 Portfolio as MVPs, was reasonable and consistent with the Tariff.  We
+find that the record shows that MISO’s process for planning the Tranche 2.1 Portfolio
+was open and transparent and involved significant coordination with stakeholders.
+Specifically, MISO developed multiple Futures for purposes of evaluating the benefits of
+the Tranche 2.1 Portfolio based on the input of MISO’s members and states.223  Although
+not required, MISO revised its Futures to address concerns raised in stakeholder
+comments, including in comments from one of the Complainants.224  MISO used these
+Futures and further stakeholder feedback to develop appropriate planning models to
+identify potential transmission needs and solutions thereto.225  MISO also developed
+benefit metrics to evaluate the Tranche 2.1 Portfolio.  As discussed below, these metrics
+were reasonable, consistent with the requirements of the Tariff, and the product of the
+same robust stakeholder process just described.  MISO then used those metrics to
+evaluate the Tranche 2.1 Portfolio’s benefits in Futures 1A and 2A, as well as
+sensitivities to those Futures, to ensure a least-regrets transmission portfolio that meets
+its members’ plans, provides reliable power delivery, and appropriately balances local
+versus regional solutions to ensure a cost-effective outcome for customers.226  MISO
+publicly presented its analysis to show that the Tranche 2.1 Portfolio met the MVP
+benefit-to-cost ratio under multiple Futures.  MISO used this analysis in its
+recommendation to the Board to classify the Tranche 2.1 Portfolio as MVPs.  Throughout
+this process, MISO went beyond the minimum requirements of the Tariff to consider
+several alternative models and assumptions as sensitivities to provide both stakeholders
+
+222 MVP Order, 133 FERC ¶ 61,221 at P 237 (“The fact that protestors would have
+chosen to use different study methods and assumptions than [MISO] does not necessarily
+render [MISO’s] analysis unreasonable”); Nevada Hydro, 169 FERC ¶ 61,044 at P 74
+(explaining that it was not a violation of CAISO’s tariff for the complainant’s expert and
+CAISO to reach different conclusions).
+223 MISO First Answer at 11; MISO TOs Protest at 42.
+224 Doner Initial Test. at 58-61 (describing adoption of revisions proposed by the
+North Dakota Commission that benefit North Dakota as an exporter of energy to the rest
+of MISO); Doner Supplemental Test. at 11, 18-19.
+225 MISO First Answer at 12.
+226 Doner Supplemental Test. at 7-8, 11-12; Brattle Supplemental Test. at 19;
+MTEP 2024 Report at 7.
+
+--- PAGE 45 ---
+Docket No. EL25-109-000
+- 45 -
+and the Board with confidence in the transmission investments that MISO
+recommended.227
+ Turning to Complainants’ allegation that MISO violated Good Utility Practice and
+therefore the Tariff, the record shows that MISO’s processes for developing its
+transmission planning models and for evaluating the benefits of the Tranche 2.1 Portfolio
+reflect standard industry practice and are in many respects similar to the processes used
+by several transmission providers.  For example, MISO’s approach to developing
+assumptions concerning the location of new generation resources aligns with the
+approaches of CAISO, ERCOT, New York Independent System Operator, Inc., and SPP.
+Each has planned transmission facilities using one or more scenarios that included a
+single generation portfolio and did not modify locational generation investment
+assumptions with the addition of the new transmission projects.228  As another example,
+MISO’s approach of adding new capacity identified by its modeling software to its
+planning models is consistent with SPP’s approach in developing its 2024 Integrated
+Transmission Plan, in which SPP assumed certain resource additions to ensure resource
+adequacy.229
+ Moreover, Good Utility Practice covers a range of acceptable practices, not only
+the one that may be considered optimal.230  Consistent with the Tariff’s definition of
+Good Utility Practice, when evaluating Good Utility Practice, the Commission considers
+
+227 Doner Initial Test. at 38; Doner Supplemental Test. at 7-8.
+228 Brattle Initial Test. at 29-30; Brattle Supplemental Test. at 12, 14-16; Doner
+Supplemental Test. at 14-15 (citing Potomac Economics, Ltd., NYISO MMU Evaluation
+of the Proposed AC Public Policy Transmission Projects at 19 (Feb. 2019)); NextEra
+Comments at 9, n.27 (citing SPP, 2024 Integrated Transmission Planning Assessment
+Report (Jan. 24, 2025) (SPP 2024 Integrated Transmission Plan); California Public
+Utilities Commission, Fact Sheet: Decision Transmitting Electric Resource Portfolios to
+the California Independent System Operator for the 2025-2026 Transmission Planning
+Process (R.20-05-003) (Feb. 26, 2025); ERCOT, 2024 Long-Term System Assessment
+for the ERCOT Region, December 20, 2024); Xcel/ITC Protest at 57, n.264 (citing SPP
+2024 Integrated Transmission Plan).
+229 Xcel/ITC Protest, attach. 1 (Aff. of Christopher J. Russo) at 19 (citing SPP
+2024 Integrated Transmission Plan).
+230 See Tariff definition of Good Utility Practice, supra note 171 (“Good Utility
+Practice is not intended to be limited to the optimum practice, method, or act to the
+exclusion of all others, but rather, intended to include acceptable practices, methods, or
+acts generally accepted in the region, including those practices required by Federal Power
+Act Section 215(a)(4).”  (Emphasis added.)).
+
+--- PAGE 46 ---
+Docket No. EL25-109-000
+- 46 -
+whether the practice is industry-accepted.231  Here, the record shows that MISO’s
+methods for evaluating the benefits of the Tranche 2.1 Portfolio were reasonable.  MISO
+developed generation siting assumptions that reflect member resource plans, projected
+load growth, resource adequacy requirements, and state and utility clean energy goals,
+using interconnection queue information, recognized third-party studies, brownfield
+interconnection capability, and stakeholder feedback.232  We find MISO’s practices
+particularly reasonable when considered in the context of MISO’s sensitivity analyses.
+Some of these sensitivities sought to address Complainants’ concerns, and helped MISO
+to conclude that Future 2A represented a reasonable upper bound and Future 1A
+represented a reasonable lower bound for purpose of its analysis.233  Indeed, MISO states
+that it performed additional sensitivity analysis on the Future 1A and Future 2A resource
+expansions to ensure they appropriately bookend future uncertainty and capture potential
+resource mixes.234  For these reasons, we find that Complainants have failed to
+demonstrate that MISO’s approach to planning the Tranche 2.1 Portfolio was inconsistent
+with Good Utility Practice, as defined in the Tariff.235
+ In addition, we disagree with Complainants’ allegation that MISO violated the
+specific Tariff requirement to collaborate with transmission owners, other transmission
+providers, transmission customers, and other stakeholders to develop appropriate
+planning models that reflect expected system conditions for the planning horizon.236
+Complainants disregard that, foremost, this Tariff requirement requires MISO to
+
+231 Montana-Dakota Utilities, 190 FERC ¶ 61,168 at P 65.
+232 MISO First Answer at 31-34.
+233 Doner Supplemental Test. at 7-8, 11-12; see also, e.g., Order No. 1920, 187
+FERC ¶ 61,068 at P 597 (recognizing that transmission providers may consider several
+sensitivities as important and helpful in evaluating the benefits of and need for Long-
+Term Regional Transmission Facilities and encouraging transmission providers to assess
+the need to develop sensitivities as part of Long-Term Regional Transmission Planning).
+234 MISO Second Answer at 9; Doner Supplemental Test. at 12.
+235 See Tariff definition of Good Utility Practice, supra note 171 (Good Utility
+Practice is “any of the practices, methods and acts which, in the exercise of reasonable
+judgment in light of the facts known at the time the decision is made, could have been
+expected to accomplish the desired result at a reasonable cost consistent with good
+business practices, reliability, safety and expedition. . . .”).
+236 MISO, FERC Electric Tariff, attach. FF (97.0.0), § I.C.7 (Planning Models).
+
+--- PAGE 47 ---
+Docket No. EL25-109-000
+- 47 -
+collaborate with stakeholders – which MISO did.237  MISO’s collaboration with
+stakeholders included consideration of the resource plans developed by MISO’s load-
+serving entities and retail regulators (including state commissions).  As MISO attests, and
+Complainants acknowledge,238 MISO is not the designated resource planner for the
+region.  Given MISO’s role under the Tariff, we find that it was reasonable for MISO to
+use states’ and member utilities’ input to develop generation siting assumptions for its
+Futures, and that doing so contributed to MISO’s development of planning models that
+reflect expected system conditions for the planning horizon, as required by the Tariff.
+Complainants appear to agree on this point – that MISO is and should be required to
+include member-planned generation projects – before clarifying that their allegations
+center on MISO’s benefit-cost calculations and the validity of the planning models that
+MISO used to evaluate the Tranche 2.1 Portfolio’s benefits.239
+ We are unpersuaded by Complainants’ emphasis on the “expected system
+conditions” language in the Tariff.240  Complainants argue that MISO’s planning models
+must reflect “actual” expected system conditions and cannot be based on “erroneous
+forecasts.”241  We disagree that MISO’s planning models were based on “erroneous
+forecasts,” and we therefore disagree that the expectations used in MISO’s planning
+models are demonstrably less “actual” than other expectations might be.  Not only do
+Complainants’ arguments depart from what the Tariff requires, they also indicate a lack
+of recognition of the uncertainty inherent in long-term transmission planning over a 20-
+
+237 Doner Supplemental Test. at 5-6 (explaining the multi-year stakeholder process
+to develop the Futures, identify potential transmission needs, and evaluate potential
+transmission solutions, which involved more than 300 meetings, more than 500
+stakeholder revisions, and consideration of 100 alternative solutions).
+238 Complaint at 43.
+239 Complainants First Answer at 15 (“The Concerned Commissions also agree
+that MISO is and should be required to include member-planned projects in modeling
+expected future system conditions for the purpose of developing transmission plans to
+deliver their resources to their load.  But this Complaint concerns the benefit cost
+calculation for MISO’s MVP projects.  For this purpose, the issue is whether MISO
+carried out a valid cost benefit analysis.”).
+240 Id. at 12.
+241 Id. at 13 (stating MISO’s assumptions “must reflect actual expected system
+conditions” (emphasis added)); id. at 14 (“[A]nalyses performed based on clearly
+erroneous forecasts of system conditions cannot be expected either to satisfy the
+requirement of MISO’s Tariff that its studies ‘reflect expected system conditions for the
+planning horizon’ or to provide reliable guidance for transmission expansions.”).
+
+--- PAGE 48 ---
+Docket No. EL25-109-000
+- 48 -
+year transmission planning horizon.  To address this uncertainty, MISO and its
+stakeholders undertook a multi-year planning process to consider potential economic,
+policy, and technological changes over time.  MISO used these considerations to create a
+range of Future scenarios designed to understand what generation and load landscapes
+could look like 20 years in the future.  Such Futures, along with additional sensitivities,
+allowed MISO and its stakeholders to analyze varying levels of load growth, resource
+expansion, generator retirements, fuel prices, decarbonization, and renewable energy
+penetration, among other factors.242  Thus, Complainants have not shown that MISO’s
+forecasts are erroneous, nor that the Futures they produced fail to capture the “actual”
+expected system conditions 20 years down the line to a degree that indicates MISO has
+violated the requirements of the Tariff.
+ Moreover, given that MISO’s transmission planning process involves a 20-year
+transmission planning horizon, we find that Complainants’ cited precedent regarding
+inaccurate modeling and assumptions is inapplicable here.243  Those cases involved
+inaccurate near-term generator interconnection studies, in which MISO needed to
+conduct restudies because of factual errors that caused MISO to misrepresent higher-
+queued interconnection requests, making it reasonable for MISO to update outdated
+information.244
+ Contrary to Complainants’ assertion, in running its EGEAS model and performing
+sensitivity analyses, MISO explicitly considered the impact of the Flex Units on the
+
+242 See MISO First Answer at 10-11; MISO Second Answer at 9-10; see also
+Order No. 1920, 187 FERC ¶ 61,068 at P 303.
+243 Complaint at 32 (citing MISO 1, 141 FERC ¶ 61,068 at P 50; MISO 2,
+146 FERC ¶ 61,013 at P 22; MISO 3, 135 FERC ¶ 61,222 at P 24).
+244 See MISO 1, 141 FERC ¶ 61,068 at P 50 (addressing proposed revisions to
+generator interconnection agreements to reflect the outcome of a restudy due to
+withdrawal of higher-queued interconnection requests, in which MISO updated system
+conditions and assumptions used in the base case models, finding that “MISO’s decision
+to use updated system conditions and assumptions was reasonable”); MISO 2, 146 FERC
+¶ 61,013 at P 17 (denying rehearing of MISO 1, finding that “MISO reasonably updated
+the system conditions used in performing that restudy to reflect conditions as of the time
+of the restudy”); MISO 3, 135 FERC ¶ 61,222 at PP 5, 23 (addressing proposed revisions
+to generator interconnection agreements to assign additional network upgrades resulting
+from correction of a model error in the original system impact study that misrepresented
+the capacity of two higher-queued interconnection requests, explaining that updated
+information identified the need for facilities and that “no party argues that the [facilities]
+are not required”).
+
+--- PAGE 49 ---
+Docket No. EL25-109-000
+- 49 -
+amount of necessary resource expansion and, in doing so, determined that the necessary
+29.8 GW of Flex Units would decrease the amount of new generation resulting from the
+EGEAS model in Future 2A.  We also disagree with arguments that MISO erred in its
+assumptions regarding the capacity value of intermittent resources.  The Tranche 2.1
+Portfolio will significantly increase transfer capability in MISO,245 and we disagree with
+arguments that a method that assumes constant accreditation for intermittent resources,
+despite increasing intermittent resource capacity, is inherently unreasonable, as discussed
+further below.  Moreover, as MISO explains, it considered sensitivities that addressed
+concerns regarding capacity accreditation for intermittent resources and displacement of
+Future 2A resources by the Flex Units, only to conclude that Future 2A represented a
+reasonable and conservative upper bound in resource expansion and that Future 1A was
+an appropriate lower bound.246
+ Turning to the Tranche 2.1 Portfolio’s benefits, we find that Complainants have
+not supported their assertion that for purposes of evaluating the benefits of the Tranche
+2.1 Portfolio, MISO revised the metrics used to evaluate the benefits of the Tranche 1
+Portfolio with the intent of ensuring that the Tranche 2.1 Portfolio resulted in at least a
+1:1 benefit-to-cost ratio.  As MISO explains, it released the potential metric changes early
+in the stakeholder process, in January 2023, well before MISO arrived at a list of
+potential transmission projects for inclusion in the Tranche 2.1 Portfolio in March
+2024.247  This fact undercuts Complainants’ argument that MISO changed the metrics
+after using the same metrics that were used to evaluate the benefits of the Tranche 1
+Portfolio produced results that did not justify the Tranche 2.1 Portfolio.  As to whether
+MISO’s choice to use the benefit metrics on which it ultimately relied to evaluate the
+benefits of the Tranche 2.1 Portfolio violated the Tariff, as noted above, we find that the
+Tariff affords MISO discretion in designing benefit metrics to evaluate the benefits of
+MVPs.  Rather than prescribing the consideration of only specific benefits, the Tariff lists
+certain categories of benefits, the last of which is “[a]ny other financially quantifiable
+benefit to Transmission Customers,” affording MISO the discretion to use different
+benefit metrics that measure financially quantifiable benefits.248  MISO took that
+discretion and developed metrics through an open, transparent, and robust stakeholder
+
+245 Brattle Initial Test. at 42-43 (explaining that, by enabling load and resource
+diversification, transmission expansion allows intermittent resources to reach a larger,
+more diverse load profile across a larger geographic area, thereby reducing expected
+renewable energy curtailments).
+246 MISO Second Answer at 9-10 (citing Doner Supplemental Test. at 12).
+247 MISO First Answer at 26-27; Doner Initial Test. at 27, 36-37.
+248 MISO, FERC Electric Tariff, attach. FF (97.0.0), §§ II.C.5.a.-e.
+
+--- PAGE 50 ---
+Docket No. EL25-109-000
+- 50 -
+process.  Nothing in the Tariff requires MISO to use the same benefit metrics it used
+previously, and, indeed, MISO used different benefit metrics to evaluate the benefits of
+the Tranche 1 Portfolio than it used in evaluating a portfolio of MVPs in 2011.249  We
+find it reasonable and consistent with the discretion afforded to MISO under the Tariff
+that, for purposes of evaluating the Tranche 2.1 Portfolio, MISO added two benefit
+metrics and revised a metric to reflect lessons learned and changing circumstances.250
+ Turning to specific benefit metrics, we find that MISO’s calculation of the
+Avoided Capacity Costs metric was reasonable.  As MISO explains, it compared a base
+case, which did not include the Tranche 2.1 Portfolio, to a change case, which included
+the Tranche 2.1 Portfolio.251  As MISO describes, it developed its Futures, identified
+potential transmission issues, proposed solutions to address the identified issues, and
+evaluated the solutions to the identified issues.  As part of its efforts to evaluate solutions,
+MISO explicitly compared the proposed transmission solutions to a Future that only
+differed in that the proposed transmission solutions did not exist.252  We recognize that
+Complainants would prefer that MISO also adjust the base case generation in Future 2A
+
+249 MISO First Answer at 26, n.112.
+250 MISO states that it revised the metrics based on “lessons learned” and that such
+revisions are allowed and expected under the Tariff, as well as that all proposed revisions
+were shared with stakeholders and adjusted based on their feedback.  MISO First Answer
+at 26.  See also MVP Rehearing Order, 137 FERC ¶ 61,074 at P 133 n.290 (discussing
+flexibility with regard to metrics for Criterion 2).
+The Tariff specifically identifies production cost savings,
+which may be realized in several ways, such as through
+reductions in transmission congestion and transmission
+energy losses; capacity losses savings, where capacity losses
+represent the amount of capacity required to serve
+transmission losses during the system peak hour; capacity
+savings; long-term cost savings achieved by transmission
+customers; and any other financially quantifiable benefits. . . .
+This addresses IMEA’s concern that [MISO] has not defined
+what will constitute costs and benefits for purposes of
+developing the ratio.  We will not circumscribe or limit what
+[MISO] and its stakeholders may consider in performing
+their analyses.  (Emphasis added.)
+251 Doner Initial Test. at 28.
+252 Id. at 16-34.
+
+--- PAGE 51 ---
+Docket No. EL25-109-000
+- 51 -
+when modeling the base case without the Tranche 2.1 Portfolio; however, that approach
+is not required by the Tariff.
+ We further disagree with Complainants’ contention that more realistic generator
+siting assumptions would obviate the need for more transmission infrastructure and cause
+the Avoided Capacity Cost benefit metric to be zero.  As MISO explains, even generation
+sited closer to load would require extensive network upgrades and local reliability
+upgrades to serve local loads and to deliver that generation to other loads whenever local
+demand and generation output are not aligned.  Moreover, those additional upgrades
+would likely result in extensive, but piecemeal, transmission build.253  Those additional,
+piecemeal network upgrades and local reliability upgrades, which would be needed in
+Complainants’ preferred Future but are not needed in Future 2A because of the Tranche
+2.1 Portfolio, therefore represent an important opportunity cost that Complainants fail to
+consider.  Thus, Complainants have not shown that MISO’s benefit metric is wrong, and,
+even if Complainants had considered the opportunity cost that MISO describes,
+Complainants’ assertions about any difference between Future 2A and Complainants’
+preferred Future does not mean that MISO’s Avoided Capacity Cost benefit metric
+violated the Tariff.
+ We further disagree with Complainants’ assertions that, because of the allegedly
+unrealistic generator siting assumptions in the base case, the transmission projects in the
+Tranche 2.1 Portfolio provide no Avoided Capacity Cost benefit.  On the contrary,
+Complainants do not engage with the reason that MISO, in collaboration with its
+stakeholders, developed the Avoided Capacity Cost metric.  The Avoided Capacity Cost
+metric measures the cost savings that transmission investment can generate by allowing
+access to a more geographically diverse pool of resources, thereby reducing both the total
+planning reserve margin and local reserve margins needed to maintain reliability.  As
+MISO explains, it determined the additional transfer capability that the Tranche 2.1
+Portfolio enables and conducted extensive industry standard simulations to determine
+reserve requirements using longstanding LOLE methods, based on a 1-day-in-10-year
+criterion, for both the base case and change case.254  Per its Tariff requirements,255 MISO
+then determined the amount of additional generation capacity needed to meet the
+
+253 MISO First Answer at 37.
+254 Doner Initial Test. at 46.
+255 See MISO, FERC Electric Tariff, attach. FF (97.0.0), § I.C.i.8.c (Planning
+Assumptions) (requiring MISO to model additional generation as needed to meet
+forecasted demand and obligating MISO to “facilitate compliance with statutory or
+regulatory mandates”).
+
+--- PAGE 52 ---
+Docket No. EL25-109-000
+- 52 -
+differing reserve requirements in both the base case and the change case.256  In doing so,
+MISO found that the increased transfer capability that the Tranche 2.1 Portfolio provides
+reduced the amount of firm generation capacity needed by 13.6 GW, which reduced
+MISO’s planning reserve margin by 8.76% (expressed in installed capacity terms).257
+ Regarding the representation of intermittent resources in the Avoided Capacity
+Cost calculation, MISO uses LOLE modeling to determine planning reserve margin
+requirements and, consequently, to inform its generator resource expansion modeling and
+the Avoided Capacity Cost benefit calculation.  This analysis is not based on the
+accredited capacity of intermittent resources.  Instead, MISO used a probabilistic method
+to estimate intermittent resource production that is based on 14 weather years of load and
+renewable generation profiles.  MISO then added Flex Units to the base case as needed to
+fill any resulting reliability gaps.  Consequently, MISO explains, its LOLE simulations,
+and therefore its reserve margins and the resulting Avoided Capacity Cost benefits
+metric, are not affected by capacity accreditation.  Instead, they reflect the actual
+production capabilities of intermittent resources across a range of realistic assumptions,
+without assuming a fixed effective load carrying capability value.258  While Complainants
+allege that the problem is baked into the Futures development, and therefore the LOLE
+modeling itself is flawed, we disagree.  As discussed above, we find MISO’s Futures
+development reasonable.  Moreover, while in isolation, more intermittent resources in a
+specific location may result in lower intermittent resource accreditation values,
+transmission infrastructure development can also affect such accreditation values.
+Specifically, MISO is developing intermittent accreditation assumptions in the context of
+approximately 3,631 miles of new 345 kV and 765 kV transmission facilities across the
+Midwest subregion.  Given the additional transmission expansion, and potential reduction
+in curtailment that expansion could provide, we find MISO’s calculation of the Avoided
+Capacity Cost benefit using the actual production capabilities of intermittent resources to
+be reasonable.259
+
+256 Doner Initial Test. at 45-47.
+257 Brattle Initial Test. at 37 (citing MISO, LRTP Tranche 2.1 Benefits Analysis
+Results Review 10 (Sep. 25, 2024),
+https://cdn.misoenergy.org/20240925%20LRTP%20Workshop%20Item%2001%20Tranc
+he%202.1%20Business%20Case%20Overview649810.pdf).
+258 Doner Initial Test. at 45-46.
+259 Brattle Initial Test. at 42-43; see also Doner Initial Test. at 31-32 (explaining
+that, in evaluating the economic benefits of the Tranche 2.1 Portfolio using Future 2A,
+the Tranche 2.1 Portfolio reduced curtailment in the MISO Midwest Subregion by
+11.2%).
+
+--- PAGE 53 ---
+Docket No. EL25-109-000
+- 53 -
+ Similarly, we find that MISO reasonably assessed the reliability benefits of the
+Tranche 2.1 Portfolio in assessing the Mitigation of Reliability Issues metric and that, in
+doing so, MISO did not violate the Tariff.  In developing the Futures, MISO found the
+potential for considerable reliability risks – even with Futures assuming sufficient
+resource expansion to meet projected load growth260 – which the Tranche 2.1 Portfolio
+addresses.  Complainants assert that nominally cheaper alternatives to new 765 kV
+transmission lines may mitigate reliability risks.  Complainants’ assertion, while maybe
+true, does not convince us that MISO has violated the Tariff.  For example, and in
+contrast to Complainants’ claims, after identifying reliability violations, MISO first
+redispatches the system to resolve violations.261  We agree with Complainants that, in
+situations following redispatch, transmission providers can take additional actions to
+ensure reliability, such as out-of-market commitments, modeling thermal proxy
+transmission constraints, or transmission reconfigurations.  However, such options, which
+may be nominally cheaper, typically represent options of last resort.262  Over the longer
+term, we find that it is reasonable for MISO to consider the benefits of expanding the
+transmission system to address reliability risks, maintaining the alternative options that
+Complainants would have MISO rely on now to be available as a continued last resort in
+the event of an emergency.263  Were MISO to pursue such nominally cheaper options in
+lieu of the Tranche 2.1 Portfolio as Complainants insist, and should load growth exceed
+the Future 2A projection or should some other needed infrastructure be delayed, MISO
+would be faced with fewer options to manage and accommodate that higher-than-
+anticipated load, because MISO would no longer have those other options as options of
+last resort.  In that context, we also note that, since MISO developed the Future 2A load
+forecasts in 2022 and 2023, with the recent increase in large load interconnection
+requests, MISO has experienced such an increase in its load forecasts.264  Moreover, as
+MISO explains, while there is the potential for other operator actions that could mitigate
+some of those hours of future load shedding, those load shedding hours nonetheless
+represent periods of increased reliability risk.  With the addition of the Tranche 2.1
+Portfolio, that risk is either greatly reduced or eliminated and, to the extent future
+
+260 Doner Initial Test. at 16-19, 24-25.
+261 Id. at 49-51.
+262 Brattle Initial Test. at 47.
+263 MISO First Answer at 35-38; Brattle Initial Test. at 47; MISO Second Answer
+at 17-18.
+264 See, e.g., Doner Supplemental Test. at 13 (citing Sep. 24, 2025 MISO Futures
+Redesign Workshop Preliminary Expansion Results).
+
+--- PAGE 54 ---
+Docket No. EL25-109-000
+- 54 -
+reliability risks do materialize, MISO operators retain the ability to conduct further
+operating actions.265
+ Given the reliability risks identified in the Futures, it is also reasonable to expect
+that, without the Tranche 2.1 Portfolio’s 3,631 miles of backbone 345 kV and 765 kV
+transmission facilities across the MISO Midwest subregion, many incremental reliability
+projects would be identified as needed in future near-term transmission planning studies.
+Substantively, even supporters of the Complaint, such as the IMM, acknowledge the
+Tranche 2.1 Portfolio’s ability to mitigate local reliability issues.266  Accordingly, while
+we agree with Complainants that it is always possible to refine a benefit calculation (as
+MISO acknowledges),267 we find that MISO’s quantification of these reliability benefits
+was reasonable and within the discretion provided under the Tariff.
+ Further, we disagree that VOLL specifically is an inappropriate proxy for the
+monetary value of the reliability risks that MISO has identified.  The Tranche 2.1
+Portfolio resolves thousands of future reliability issues that put the system at risk of load
+shed and would need to be addressed.  The Mitigation of Reliability Issues metric
+monetizes this avoided risk as the value the Tranche 2.1 Portfolio provides by proactively
+resolving reliability issues.268  However, we recognize that VOLL is a difficult value to
+estimate and can reasonably differ by customer, location, and time of use.  Accordingly,
+we note that MISO calculates its reliability metric using several VOLL values, ranging
+from $3,500/MWh to $10,000/MWh, with the upper end of the range considerably lower
+than the $23,000/MWh value for VOLL that MISO used in Tranche 1.269  Moreover, we
+note that the VOLL metrics were vetted during the stakeholder process.270
+ We also disagree with Complainants’ assertion that Future 2A assumes premature
+retirements of certain gas-fired generation units and that, in calculating the reliability
+metric, MISO artificially restricted Flex Unit dispatch.  As MISO explains, the retirement
+
+265 See Doner Initial Test. at 50-51.
+266 IMM Comments at 16-17.
+267 Brattle Initial Test. at 10.
+268 MISO First Answer at 38; see also Doner Initial Test. at 52; Brattle Initial Test.
+at 47-48.
+269 See, e.g., MISO, LRTP 2 Business Case Metrics Methodology Whitepaper
+at 30 (Oct. 1, 2024).  See also MISO, LRTP Tranche 1 Portfolio Detailed Business Case
+at 33 (June 25, 2022).
+270 Doner Initial Test. at 6.
+
+--- PAGE 55 ---
+Docket No. EL25-109-000
+- 55 -
+assumptions used in the development of the Futures were based on member input and
+age-based retirements by resource type.271  All retirement assumptions, whether unit
+specific or resource-type based, were reviewed with stakeholders, including one or more
+of the Complainants, and modified as appropriate based on stakeholder feedback.  In that
+context, because MISO is not a resource planner, we find it reasonable for MISO to
+coordinate with its stakeholders in developing retirement schedules for purposes of its
+transmission planning models.  Moreover, contrary to Complainants’ allegations, MISO
+clarifies that dispatchable resources, including Flex Units, were allowed to adjust to
+maintain power balance and mitigate constraints in single element contingency scenarios
+because doing so avoided capturing overlapping benefits with the Congestion and Fuel
+Savings benefit metric.  For higher order contingency scenarios, dispatchable resources,
+including Flex Units, were only adjusted to maintain power balance.272
+ We also find that MISO’s assessment of the decarbonization benefits of the
+Tranche 2.1 Portfolio was consistent with its obligations under the Tariff.  We agree with
+MISO that the Tariff requires MISO to develop the MTEP in response to transmission
+needs, including those that are driven by public policy requirements, and in accordance
+with applicable laws and regulations.273  In the MVP Rehearing Order, the Commission
+noted that “certain additional benefits, such as those derived from meeting public policy
+mandates, are not readily susceptible to specification and/or quantification, but can be
+significant nonetheless.”274  Thus, the Commission has recognized that considering the
+benefits from meeting public policy mandates is permissible under the MVP Tariff
+provisions.
+ Here, MISO reasonably took the decarbonization mandates of several of its
+member states into account.  But further, MISO then appropriately engaged in
+collaborative consultation with stakeholders to refine the underlying assumptions and
+values in the Decarbonization metric.  We disagree with Complainants that MISO’s range
+for the cost of carbon was unjust and unreasonable.  Rather, we find that the method
+MISO used to calculate the Decarbonization metric was reasonable and permissible under
+the Tariff.  MISO used a range of values representing stakeholder input and separated the
+Decarbonization benefits from the other benefits calculated.  In doing so, MISO
+accommodated a diverse range of viewpoints and helped stakeholders understand the
+distribution of this benefit across the MISO Midwest subregion.  Complainants’ concerns
+
+271 Id. at 51.
+272 MISO First Answer at 39 (citing Doner Initial Test. at 51-52).
+273 See, e.g., MISO, FERC Electric Tariff, attach. FF (97.0.0), § I.C.x
+(Development of the MTEP).
+274 MVP Rehearing Order, 137 FERC ¶ 61,074 at P 140.
+
+--- PAGE 56 ---
+Docket No. EL25-109-000
+- 56 -
+that MISO inflated the metric’s benefits are unpersuasive because MISO used a lower
+bound consistent with Complainants’ preferred approach, and MISO used an upper bound
+consistent with legislation of one of MISO’s member states.  Although Complainants
+may prefer that MISO use a smaller lower bound (or even zero), the Tariff does not
+obligate MISO to adopt that approach.  Moreover, even if MISO did use zero as a lower
+bound, we note that MISO asserts that the Tranche 2.1 Portfolio would still qualify as
+MVPs because the Tranche 2.1 Portfolio’s remaining benefits would exceed their cost,
+and therefore their benefit-to-cost ratio would still be at least 1.0,275  and no party in this
+proceeding has argued the contrary – that setting the Decarbonization benefits at zero
+(but keeping the other benefits) would result in a benefit-to-cost ratio for the Tranche 2.1
+Portfolio that is below 1.0.
+ We are unpersuaded by Complainants’ arguments that MISO’s classification of
+the Tranche 2.1 Portfolio as MVPs unduly discriminates against states that do not have
+clean energy goals.  MISO is not a resource planner.  Its role in transmission planning
+requires it to consider transmission needs driven by state and local public policy
+requirements.276  Based on the record, we find that, in its role as transmission planner,
+MISO did not favor any specific resource plan and does not have its own policy goals;
+rather, MISO worked with its stakeholders to identify a portfolio of transmission projects
+that will more efficiently or cost-effectively meet transmission needs driven by high load
+growth while enabling all resource plans.277
+
+275 See, e.g., Doner Initial Test., Tbl. 1, at 39-41.
+276 See, e.g., Order No. 1000, 136 FERC ¶ 61,051 at P 6 (requiring that each
+regional transmission planning process “provide an opportunity to consider transmission
+needs driven by Public Policy Requirements.”).  See also Midwest Indep. Transmission
+Sys. Operator, Inc., 142 FERC ¶ 61,215 at P 109 (finding that MISO’s Order No. 1000
+compliance filing proposal complied with the requirement to have procedures in its Tariff
+to evaluate at the regional level potential transmission solutions to identified transmission
+needs driven by public policy requirements).
+277 Doner Initial Test. at 47, 56-57; Brattle Initial Test. at 62-63.
+
+--- PAGE 57 ---
+Docket No. EL25-109-000
+- 57 -
+ Further, we note that the Commission previously addressed similar concerns that
+states without renewable portfolio standards would not benefit from public policy-driven
+MVP projects.278  Additionally, the Commission responded to similar concerns in Order
+No. 1920.279  Here, those same principles apply, and we find that Complainants have not
+provided evidence to demonstrate otherwise.
+ We disagree with Complainants’ allegations that MISO’s treatment of Tranche 2.1
+upgrades on the PJM system was incorrect.  Specifically, we disagree with Complainants’
+argument that MISO’s benefit-to-cost calculation was flawed because MISO did not
+disclose, let alone include, costs of the Tranche 2.1 Portfolio and network upgrades on
+the PJM system, until June 2025.  As MISO explained,280 two categories of PJM network
+upgrades are associated with the Tranche 2.1 Portfolio: those that are included in the
+Tranche 2.1 Portfolio and whose costs MISO estimated and included in the benefit-to
+cost analysis of the Tranche 2.1 Portfolio,281 and additional network upgrades identified
+by PJM in its “do no harm” study review process designed to evaluate whether a
+transmission project will adversely impact the reliability of the PJM transmission
+system.282
+
+278 MVP Rehearing Order, 137 FERC ¶ 61,074 at P 144 (“load throughout the
+[MISO] region would benefit from transmission expansion, regardless of the generator
+fuel type, because increased transmission capacity tends to reduce congestion and line
+losses that contribute to the total amount of generation that must be held in reserve”).
+279 For example, the Utah Division of Public Utilities asked that Long-Term
+Regional Transmission Cost Allocation Methods be required to use cost causation
+principles to determine what portion of Long-Term Regional Transmission Facilities are
+due to state policies when states or other stakeholders disagree on the cost allocation
+method due to differing renewable goals.  In response, the Commission observed that
+state laws do not comprise all the drivers of Long-Term Transmission Needs and that
+costs must be allocated at least roughly commensurate with benefits, in accordance with
+the cost causation principle.  Order No. 1920, 187 FERC ¶ 61,068 at P 1478.
+280 MISO First Answer at 42-44.  See also Midcontinent Indep. Sys. Operator, Inc.,
+196 FERC ¶ 61,134 (2026) (accepting Tariff revisions and conditionally accepting
+agreements related to the Tranche 2.1 Portfolio and “do no harm” upgrades on the PJM
+system).
+281 MISO MTEP 2024 Report, app. A (Tranche 2.1); see also Doner Initial Test.
+at 54-55.
+282 PJM Manual 14B:  PJM Region Transmission Planning Process at 15.
+
+--- PAGE 58 ---
+Docket No. EL25-109-000
+- 58 -
+ Regarding the “do no harm” upgrades, Complainants allege that MISO’s
+admission in June 2025 that it did not know the full cost of the PJM “do no harm”
+upgrades, which will be passed on to MISO Midwest subregion ratepayers, demonstrates
+that MISO’s overall benefit-to-cost calculation was incorrect.  We disagree.  MISO could
+not have included the full cost information on the PJM “do no harm” upgrades earlier
+because PJM’s use of its study processes to determine incremental upgrades to the PJM
+transmission system that may be needed to ensure that the Tranche 2.1 Portfolio
+(including the MTEP-listed PJM Upgrades) does not cause reliability harm to PJM’s
+transmission system came after the Board’s approval of the Tranche 2.1 Portfolio.283  We
+find that MISO estimated the total project costs of the projects included in the Tranche
+2.1 Portfolio, including certain projects in PJM, in the MTEP24 Report with all available
+information for inclusion in its benefit-to-cost calculation, consistent with its obligation
+in section II.C.7 of Attachment FF of the Tariff.  As to the PJM “do no harm” upgrades,
+the Tariff only requires MISO to determine whether the Tranche 2.1 Portfolio will cause
+violations of North American Electric Reliability Corporation reliability standards on a
+neighboring system and contact and coordinate with such neighboring system for further
+evaluation.284  In any case, MISO has explained that it anticipates that the overall cost of
+these “do no harm” upgrades will be a relatively small share of the overall costs of the
+PJM facilities and, therefore, it does not anticipate that the “do no harm” upgrades will
+materially affect the Tranche 2.1 Portfolio’s benefit-to-cost ratio.285
+ Because we deny the Complaint, we also deny the requested relief.  Regarding
+Complainants’ request to require MISO to file the MVPs’ “business case” for
+Commission approval, the Commission has found similar requests unnecessary in other
+proceedings,286 and we decline to adopt such a requirement here.
+
+283 See, e.g., June 2025 Update on Tranche 2.1 PJM Upgrades (stating that PJM
+was in the process of using its reliability processes to determine Tranche 2.1-related
+incremental upgrades).
+284 MISO, FERC Electric Tariff, attach. FF (97.0.0), § II.E.
+285 MISO First Answer at 43.
+286 See MVP Order, 133 FERC ¶ 61,221 at P 244 (“With regard to Illinois
+Commission’s suggestion that [MISO] file the MTEP report annually, pursuant to
+section 205(c) of the FPA, we find this requirement unnecessary since [MISO] is
+already required to provide the annual MTEP report to all applicable federal and state
+regulatory authorities on an annual basis pursuant to its Tariff.  We find that this
+requirement, in addition to the informational filings with the Commission we require
+above, will provide stakeholders, including state regulators, adequate knowledge of and
+opportunity to challenge the selection of projects and the associated cost allocation.”).
+
+--- PAGE 59 ---
+Docket No. EL25-109-000
+- 59 -
+The Commission orders:
+The Complaint is hereby denied, as discussed in the body of this order.
+By the Commission.
+
+( S E A L )
+
+Carlos D. Clay,
+Deputy Secretary.
