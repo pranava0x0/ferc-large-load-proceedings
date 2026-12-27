@@ -1,0 +1,87 @@
+{
+ "slug": "rec-20261217-5498",
+ "plain": "The independent monitor of PJM's markets sides with consumer advocates who want data centers kept out of PJM's latest power supply auction. It says other customers are paying for the growth in data centers, and that better forecasts will not fix that. It wants the auction run again without the forecast data centers, and a separate auction to buy power for them.",
+ "summary": "PJM's Independent Market Monitor files comments on Dec 17, 2026 supporting the consumer advocates' complaint. It asks FERC to hold back the 2029/2030 auction results, re-run the auction without forecast data center load, and use a separate reliability backstop auction with 15-year contracts to supply data centers that have no bilateral generation.",
+ "ask": "Remove forecast data center load, re-run the 2029/2030 auction, and buy capacity for data centers in a separate backstop auction.",
+ "points": [
+  {
+   "point": "The Monitor says the problem is cost shifting, and better forecasts will not solve it.",
+   "quote": "the costs and risks of data center load have been and will continue to be shifted to other customers.",
+   "pg": 3,
+   "reform": "cost"
+  },
+  {
+   "point": "It asked FERC to stop PJM from posting the auction results on Dec 22.",
+   "quote": "The results of the auction process that concluded yesterday should not be posted as scheduled on December 22.",
+   "pg": 6
+  },
+  {
+   "point": "It wants data centers without their own supply served through a separate auction.",
+   "quote": "establishing a separate Reliability Backstop Auction",
+   "pg": 3
+  },
+  {
+   "point": "The auction's forecast counted 27,604.0 MW of data center load, existing and new.",
+   "quote": "PJM included 27,604.0 MW of data center load in the peak load forecast, both existing and new.",
+   "pg": 7
+  },
+  {
+   "point": "Above a set load level, the auction price goes to its cap.",
+   "quote": "Any level of load greater than 149,491.7 MW will result in clearing the BRA at the maximum price.",
+   "pg": 7
+  },
+  {
+   "point": "It expects a capped price even with a corrected forecast, if forecast data centers stay in.",
+   "quote": "it is very likely that the BRA would clear at the maximum price even with a corrected forecast, if forecast data center load is included in the BRA.",
+   "pg": 4
+  },
+  {
+   "point": "It calls the January 2026 forecast unjust because PJM has since built stricter checks.",
+   "quote": "PJM will use a capacity market demand curve based on projected data center load that has not been subjected to the more rigorous review, verification, and evidentiary requirements",
+   "pg": 7
+  }
+ ],
+ "throughLine": {
+  "relation": "parallel",
+  "anchors": [
+   "e-7-adequacy-report",
+   "e-7-cost-recovery-agreement"
+  ],
+  "text": "Presses in a complaint case the same question the PJM show cause order raises: how to keep the cost of serving large loads off other customers."
+ },
+ "themes": [
+  "adequacy",
+  "cost",
+  "procedure"
+ ],
+ "figures": [
+  {
+   "label": "PJM forecast peak load used for the 2029/2030 auction",
+   "value": 171915.5,
+   "unit": "MW",
+   "quote": "PJM forecasted a peak load of 171,915.5 MW",
+   "pg": 7
+  },
+  {
+   "label": "Data center load in that forecast",
+   "value": 27604.0,
+   "unit": "MW",
+   "quote": "27,604.0 MW of data center load",
+   "pg": 7
+  },
+  {
+   "label": "Existing data center load, July 2026",
+   "value": 10782.4,
+   "unit": "MW",
+   "quote": "Existing data center load for July 2026, was 10,782.4 MW",
+   "pg": 7
+  },
+  {
+   "label": "Maximum price in the 2029/2030 auction",
+   "value": 337.83,
+   "unit": "$/MW-day",
+   "quote": "the maximum level of $337.83 per MW-day",
+   "pg": 8
+  }
+ ]
+}

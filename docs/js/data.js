@@ -1670,6 +1670,27 @@ window.FERC_DATA = (function () {
       tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5498",
       published: "2026-12-17", captured: "2026-12-18", note: "Filed after 5 p.m. Eastern on Dec 17 and posted Dec 18. Twelve pages. Text committed as sources/filings/text/20261217-5498_001.txt.",
     },
+    misoltrp1217: {
+      label: "Order Denying Complaint, EL25-109-000 (197 FERC ¶ 61,194)", short: "FERC MISO order", org: "FERC", tier: "ferc",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-3052",
+      published: "2026-12-17", captured: "2026-12-27", note: "Fifty-nine pages, read from ferc.gov's PDF. Text committed as sources/text/abeyance/order-el25-109-miso-long-range.txt.",
+      text: "sources/text/abeyance/order-el25-109-miso-long-range.txt",
+    },
+    aespiqua1217: {
+      label: "AES Ohio construction service agreement with J5, LLC, ER27-852-000", short: "AES Ohio filing", org: "The Dayton Power and Light Company (filed at FERC, accession 20261217-5158)",
+      tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5158",
+      published: "2026-12-17", captured: "2026-12-27", note: "Fifteen-page letter plus the redacted agreement. Text committed as sources/filings/text/20261217-5158_001.txt.",
+    },
+    etec1217: {
+      label: "Answer of East Texas Electric Cooperative, ER27-369-000", short: "East Texas cooperative answer", org: "East Texas Electric Cooperative (filed at FERC, accession 20261217-5406)",
+      tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5406",
+      published: "2026-12-17", captured: "2026-12-27", note: "Eighteen pages. Text committed as sources/filings/text/20261217-5406_001.txt.",
+    },
+    swepco1207: {
+      label: "Answer of Southwestern Electric Power Company, ER27-369-000", short: "SWEPCO answer", org: "Southwestern Electric Power Company (filed at FERC, accession 20261207-5260)",
+      tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5260",
+      published: "2026-12-07", captured: "2026-12-27", note: "Text committed as sources/filings/text/20261207-5260_001.txt.",
+    },
     elibrary1218pm: {
       label: "FERC eLibrary docket sheets, read the afternoon of Dec 18", short: "FERC docket sheets", org: "FERC eLibrary",
       tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=EL27-21&sub_docket=000",
@@ -2828,7 +2849,7 @@ window.FERC_DATA = (function () {
     {
       date: "Dec 17, 2026", iso: "2026-12-17b", kind: "milestone", track: "e2",
       title: "FERC votes item E-1 and accepts PJM’s third co-location compliance filing",
-      body: "At its Dec 17 open meeting FERC votes item E-1 in EL25-49-003, listed in the Dec 10 Sunshine Act notice with EL25-49-000, AD24-11-002, EL25-20-002, ER26-1479-001 and ER26-1088-001 and -002. FERC’s meeting summary describes an order on rehearing, clarification and compliance filing that addresses “requests for rehearing and/or clarification of the Commission’s April 2026 order on PJM’s first compliance filing and of the Commission’s June 2026 order on rehearing, clarification, compliance filing, and paper hearing.” It adds: “The order also accepts PJM’s third compliance filing.” The order issued the same day as 197 FERC ¶ 61,193. It sustains both earlier orders on rehearing, grants in part the requests to clarify the June order, and accepts the third compliance filing effective April 16, 2026. None of the six show cause dockets and none of the new section 205 dockets was on the agenda; on those filings FERC can still accept a filing, direct changes, set a hearing or impose its own §206 remedy.",
+      body: "At its Dec 17 open meeting FERC votes item E-1 in EL25-49-003, listed in the Dec 10 Sunshine Act notice with EL25-49-000, AD24-11-002, EL25-20-002, ER26-1479-001 and ER26-1088-001 and -002. FERC’s meeting summary describes an order on rehearing, clarification and compliance filing that addresses “requests for rehearing and/or clarification of the Commission’s April 2026 order on PJM’s first compliance filing and of the Commission’s June 2026 order on rehearing, clarification, compliance filing, and paper hearing.” It adds: “The order also accepts PJM’s third compliance filing.” The order issued the same day as 197 FERC ¶ 61,193. It sustains both earlier orders on rehearing, grants in part the requests to clarify the June order, and accepts the third compliance filing effective April 16, 2026. It keeps the 50 MW cap on netting on-site generation, turns down an extra grid charge for now, and, quoting the new BAAJA statute, says data center owners and operators will bear “the full cost of any infrastructure built to serve them”. None of the six show cause dockets and none of the new section 205 dockets was on the agenda; on those filings FERC can still accept a filing, direct changes, set a hearing or impose its own §206 remedy.",
       doc: "pjm-colocation/ferc-20261210-sunshine-notice-dec17-meeting",
       src: ["fercsum1217", "sunshine1210", "fercmtg1217", "e1order1217"],
     },
@@ -2843,6 +2864,27 @@ window.FERC_DATA = (function () {
       title: "PJM presents a road map to redesign its capacity market",
       body: "Two days after the 2029/30 auction window closed, and before PJM posted its results, Adam Keech, PJM’s senior vice president for market services, writes on PJM Inside Lines: “Today, PJM has presented a comprehensive road map to redesign its capacity market.” The changes it lists for 2027 include procuring capacity closer to need, seasonal auctions and longer-term commitments.",
       src: ["pjmil1217"],
+    },
+    {
+      date: "Dec 17, 2026", iso: "2026-12-17e", kind: "milestone", track: "context",
+      title: "FERC keeps the cost sharing for MISO’s $21.8 billion regional lines",
+      body: "FERC denies a July 2025 complaint by the North Dakota, Montana, Arkansas, Mississippi and Louisiana commissions over MISO’s Tranche 2.1 portfolio, 24 projects on a 3,631-mile backbone (EL25-109, 197 FERC ¶ 61,194). The states “have not met their burden under FPA section 206”, so the lines keep their regional cost sharing. FERC also writes that “with the recent increase in large load interconnection requests, MISO has experienced such an increase in its load forecasts.” A footnote puts the current cost estimate at about $27 billion.",
+      doc: "miso-long-range-complaint/order-el25-109-miso-long-range",
+      src: ["misoltrp1217"],
+    },
+    {
+      date: "Dec 17, 2026", iso: "2026-12-17f", kind: "milestone", track: "context",
+      title: "AES Ohio refiles its agreement for a Piqua data center",
+      body: "AES Ohio asks FERC to approve its construction agreement with J5, LLC (ER27-852), after FERC rejected the first version without prejudice. The customer pays up front for its direct connection. AES Ohio plans to roll the wider network upgrades into general rates, backed by a termination fee and minimum payments. Buckeye Power had warned that “the Customer’s payments may not cover the Network Upgrade costs” even at full load; AES Ohio says they will equal or exceed them. It asks for an order by Jan 29, 2027.",
+      doc: "pjm-aes-ohio-piqua/rec-20261217-5158",
+      src: ["aespiqua1217"],
+    },
+    {
+      date: "Dec 17, 2026", iso: "2026-12-17g", kind: "milestone", track: "context",
+      title: "An East Texas cooperative blames data centers for a 207.9 percent rate increase",
+      body: "East Texas Electric Cooperative answers SWEPCO in ER27-369, a dispute over billing wholesale customers on annual instead of summer peaks. It writes that “the incremental costs are caused by the new loads, not by ETEC” and ties roughly 900 to 1,200 MW of new capacity need to large data center loads. SWEPCO’s Dec 7 answer says “The issue is not driven by new load growth but by the substantially higher winter capacity obligations.” FERC has not ruled.",
+      doc: "spp-swepco-demand-charge/rec-20261217-5406",
+      src: ["etec1217", "swepco1207"],
     },
     {
       date: "Dec 18, 2026", iso: "2026-12-18", kind: "milestone", track: "sc6",

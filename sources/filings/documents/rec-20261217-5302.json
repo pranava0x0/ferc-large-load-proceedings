@@ -1,0 +1,51 @@
+{
+ "slug": "rec-20261217-5302",
+ "plain": "Two groups of power plant owners ask FERC to drop a complaint by consumer advocates over PJM's latest power supply auction. They say the auction is over, so the request to delay it no longer makes sense. They argue that leaving data centers out of the count would hide demand that still has to be served, and would scare off investment in new plants.",
+ "summary": "The PJM Power Providers Group and the Electric Power Supply Association protest the consumer advocates' complaint on Dec 17, 2026. They say the request to postpone the 2029/2030 auction is moot because offers closed Dec 15, that forecast uncertainty is no reason to exclude data center load, and that a re-run would damage investor confidence.",
+ "ask": "Dismiss the complaint as moot or deny it, and do not re-run the 2029/2030 auction.",
+ "points": [
+  {
+   "point": "The generators oppose any re-run of the auction that closed Dec 15.",
+   "quote": "Under no circumstance should the Commission re-run the 2029/2030 BRA that concluded on December 15, 2026.",
+   "pg": 2
+  },
+  {
+   "point": "They say the postponement the complaint asked for is no longer possible.",
+   "quote": "The Commission cannot postpone an auction offer window that has already closed.",
+   "pg": 2
+  },
+  {
+   "point": "They argue every load forecast is uncertain, so uncertainty alone proves nothing.",
+   "quote": "uncertainty is inherent in any forecast of future electricity demand.",
+   "pg": 5
+  },
+  {
+   "point": "Leaving data centers out of the auction would not remove the duty to serve them.",
+   "quote": "Excluding such demand from the capacity procurement process would not eliminate the physical obligation to serve that load.",
+   "pg": 6
+  },
+  {
+   "point": "They point to PJM's new Large Load Registry as a better way to limit speculative load.",
+   "quote": "the Joint Consumer Advocates ignored the Commission’s acceptance in the IRAS Order of PJM’s proposal to implement a Large Load Registry.",
+   "pg": 6
+  },
+  {
+   "point": "Changing results afterward could slow the investment PJM needs.",
+   "quote": "Artificially suppressing the capacity market’s recognition of growing demand could delay, discourage, or increase the costs of the very investments necessary to address the underlying resource adequacy challenges confronting PJM.",
+   "pg": 8
+  }
+ ],
+ "throughLine": {
+  "relation": "parallel",
+  "anchors": [
+   "e-7-adequacy-report"
+  ],
+  "text": "Opposes taking data center load out of PJM's capacity auction, and points to the PJM show cause order's cost recovery work as the place to deal with speculative load."
+ },
+ "themes": [
+  "adequacy",
+  "registry",
+  "procedure"
+ ],
+ "figures": []
+}

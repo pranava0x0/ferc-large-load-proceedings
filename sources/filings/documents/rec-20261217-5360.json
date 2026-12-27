@@ -1,0 +1,49 @@
+{
+ "slug": "rec-20261217-5360",
+ "plain": "Duquesne Light, the utility serving Pittsburgh, supports taking large data centers out of PJM's power supply forecast, with conditions. It wants a plan for serving them first, a clear definition of which ones count, and protection for those already connected. As another route, new data centers could get only service that can be cut off until supply catches up or they bring their own power.",
+ "summary": "Duquesne Light Company supports the consumer advocates' complaint on Dec 17, 2026, subject to three conditions: a plan to serve the excluded load, a definition of large data center load, and grandfathering of existing customers. It offers an alternative that limits new large loads to Interim NITS and non-firm service when a resource adequacy trigger is met.",
+ "ask": "Grant the relief only with a service plan, a definition and grandfathering, or direct PJM to develop a resource adequacy trigger for non-firm service.",
+ "points": [
+  {
+   "point": "Duquesne Light wants a plan for serving the removed load in place before FERC grants relief.",
+   "quote": "The Commission should not approve the exclusion of a broad class of load from the capacity market until a framework is in place to ensure that the affected load is adequately served and that resource adequacy is maintained.",
+   "pg": 5
+  },
+  {
+   "point": "It says the complaint never defines the load it wants removed.",
+   "quote": "fails to define that term or establish clear criteria for identifying the load subject to the proposed exclusion.",
+   "pg": 5,
+   "reform": "study"
+  },
+  {
+   "point": "Data centers already in service would keep their capacity.",
+   "quote": "Large data center loads already receiving service should be grandfathered and not subject to removal from the large load forecast if the Complaint is granted.",
+   "pg": 6
+  },
+  {
+   "point": "Its alternative limits new data centers to interruptible services until a supply shortage ends.",
+   "quote": "FERC could direct PJM to develop resource adequacy criteria that when triggered would require new large data center or computational load customers to only have Interim NITS and NFCD services available to",
+   "pg": 7,
+   "reform": "flex"
+  },
+  {
+   "point": "It says recent auctions have kept old plants running and brought in little new supply.",
+   "quote": "the capacity markets have largely functioned to maintain the existing generation fleet rather than incent substantial new entry.",
+   "pg": 4
+  }
+ ],
+ "throughLine": {
+  "relation": "parallel",
+  "anchors": [
+   "e-2-interim-nits",
+   "e-7-adequacy-report"
+  ],
+  "text": "Proposes using the Interim NITS and non-firm services from the PJM co-location order as a resource-adequacy tool for new data centers."
+ },
+ "themes": [
+  "adequacy",
+  "flex",
+  "registry"
+ ],
+ "figures": []
+}

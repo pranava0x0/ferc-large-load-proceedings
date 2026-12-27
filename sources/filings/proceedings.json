@@ -149,7 +149,7 @@
    "short": "PJM co-location",
    "docket": "EL25-49",
    "about": "Co-location means a large load, usually a data center, built at a power plant and served partly by it. FERC set rules for it in PJM; these filings carry them out.",
-   "status": "PJM filed partial compliance Aug 17, 2026 and answered three limited protests Oct 14. On Nov 16 PJM moved to withdraw that filing and refiled revised changes in ER27-531; the PJM Transmission Owners say their Nov 16 filing in ER27-520 also meets their compliance obligation here.",
+   "status": "PJM filed partial compliance Aug 17, 2026 and answered three limited protests Oct 14. On Nov 16 PJM moved to withdraw that filing and refiled revised changes in ER27-531; the PJM Transmission Owners say their Nov 16 filing in ER27-520 also meets their compliance obligation here. On Dec 17 FERC upheld its April and June 2026 orders on rehearing and accepted PJM's third compliance filing (197 FERC ¶ 61,193).",
    "kind": "related",
    "match": [
     "EL25-49",
@@ -250,7 +250,7 @@
    "short": "Auction forecast complaint",
    "docket": "EL27-21-000",
    "about": "Five consumer advocates from Ohio, Maryland, Pennsylvania, Delaware and Illinois ask FERC to take forecast data center load out of the load forecast for PJM's 2029/30 capacity auction and to postpone the auction.",
-   "status": "Filed Nov 27, 2026; answers were due Dec 17. PJM asks FERC to deny the complaint. The PJM Power Providers Group and EPSA ask FERC to dismiss the postponement request as moot, since the auction closed Dec 15. West Virginia's commission and Duquesne Light support the complaint, Duquesne on conditions. No FERC ruling as of Dec 17.",
+   "status": "Filed Nov 27, 2026; answers were due Dec 17. PJM asks FERC to deny the complaint. The PJM Power Providers Group and EPSA ask FERC to dismiss the postponement request as moot, since the auction closed Dec 15. West Virginia's commission and Duquesne Light support the complaint, Duquesne on conditions. PJM's Independent Market Monitor also supports it and wants the auction re-run without forecast data center load. No FERC ruling as of Dec 22.",
    "kind": "related",
    "match": [
     "EL27-21"
@@ -613,7 +613,7 @@
     "RD27-3"
    ],
    "about": "The North American Electric Reliability Corporation asked FERC to approve two new registered functions, Computational Load Owner and Computational Load Operator, for sites of 50 MW or more connected at 100 kV or above (RR27-1, filed Oct 21, 2026), and five reliability standards those entities would follow (RD27-3, filed Nov 17, 2026). Both answer FERC’s July 16, 2026 order directing standards for computational load.",
-   "status": "Comments on the registration criteria were filed by Nov 20, 2026. FERC has not ruled on either petition.",
+   "status": "Comments on the registration criteria were filed by Nov 20, 2026, and on the reliability standards by Dec 17. Most of the Dec 17 comments support the standards or ask for changes; EdgeConneX asks FERC to send them back. FERC has not ruled on either petition.",
    "link": {
     "relation": "context",
     "anchors": [],
@@ -635,6 +635,62 @@
     "relation": "context",
     "anchors": [],
     "text": "A utility outside the six regions reading the show cause orders as a reason to put large-load agreements before FERC."
+   }
+  },
+  {
+   "id": "pjm-aes-ohio-piqua",
+   "title": "AES Ohio's construction agreement for a Piqua, Ohio data center",
+   "short": "AES Ohio data center",
+   "docket": "ER27-852-000",
+   "about": "AES Ohio asks FERC to approve its agreement with J5, LLC to build the substations and power lines a planned data center in Piqua, Ohio needs. The agreement sets what the customer pays and what it owes if the data center is delayed, smaller or never opens.",
+   "status": "Refiled Dec 17, 2026 after FERC rejected the first version without prejudice (ER26-3752). AES Ohio asks for an order by Jan 29, 2027. Buckeye Power, which raised concerns about the first version, moved to intervene on Dec 21.",
+   "kind": "related",
+   "match": [
+    "ER27-852"
+   ],
+   "link": {
+    "relation": "parallel",
+    "anchors": [
+     "e-7-cost-recovery-agreement"
+    ],
+    "text": "A single-customer version of the cost recovery terms the PJM show cause order asks for in the tariff."
+   }
+  },
+  {
+   "id": "spp-swepco-demand-charge",
+   "title": "SWEPCO's change to how it bills wholesale customers for peak demand",
+   "short": "SWEPCO demand charge",
+   "docket": "ER27-369-000",
+   "about": "Southwestern Electric Power Company wants to bill five wholesale contracts on the four highest monthly peaks of the year instead of the four summer peaks. East Texas Electric Cooperative says that would raise its rate 207.9 percent and that new data centers are driving the need for power plants.",
+   "status": "Filed Oct 30, 2026. The cooperative protested Nov 20 and answered again Dec 17; SWEPCO replied Dec 7 and Dec 22. FERC has not ruled.",
+   "kind": "related",
+   "match": [
+    "ER27-369"
+   ],
+   "link": {
+    "relation": "parallel",
+    "anchors": [
+     "e-9-adequacy-report"
+    ],
+    "text": "A wholesale rate dispute over who causes new capacity costs in SPP when large data centers arrive; it bears on the resource-adequacy topic of E-9's report."
+   }
+  },
+  {
+   "id": "miso-long-range-complaint",
+   "title": "Five state commissions' complaint over MISO's $21.8 billion transmission portfolio",
+   "short": "MISO portfolio complaint",
+   "docket": "EL25-109-000",
+   "about": "The North Dakota, Montana, Arkansas, Mississippi and Louisiana commissions asked FERC to undo the regional cost sharing for 24 MISO power line projects approved in December 2024, saying MISO overstated their benefits.",
+   "status": "FERC denied the complaint on Dec 17, 2026 (197 FERC ¶ 61,194).",
+   "decided": true,
+   "kind": "related",
+   "match": [
+    "EL25-109"
+   ],
+   "link": {
+    "relation": "context",
+    "anchors": [],
+    "text": "Decides who pays for the regional lines MISO planned before the recent growth in large load requests, which MISO says has since raised its load forecasts."
    }
   },
   {

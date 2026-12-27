@@ -7050,5 +7050,257 @@
     "quote": "the three-year forward period works within the existing RPM construct and guides investment and retirement decisions",
     "quote_page": 2,
     "target": "Exelon's prompt auction complaint"
+  },
+  {
+    "slugs": [
+      "rec-20261127-5060",
+      "rec-20261217-5306"
+    ],
+    "theme": "Forecast risk",
+    "title": "PJM asks FERC to deny the consumer advocates' complaint and keep data centers in the auction",
+    "speaker": "PJM Interconnection, L.L.C.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJM says data center demand in 2025 came in above its forecast and that removing all data centers, including those already in service, goes too far. It says granting the complaint would unsettle an auction that has already run.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5306",
+    "locator": "PDF pp. 10, 18 to 20",
+    "stance": "asks FERC to reject",
+    "quote": "the requested remedy is vastly overbroad",
+    "quote_page": 18,
+    "target": "the consumer advocates' complaint over PJM's 2029/30 auction"
+  },
+  {
+    "slugs": [
+      "rec-20261127-5060",
+      "rec-20261217-5302"
+    ],
+    "theme": "Auction timing",
+    "title": "Power plant owners ask FERC not to re-run PJM's 2029/30 auction",
+    "speaker": "PJM Power Providers Group and Electric Power Supply Association",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The two groups say the request to postpone the auction is moot because offers closed Dec 15. They say every forecast is uncertain and that leaving data centers out would not remove the duty to serve them.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5302",
+    "locator": "PDF pp. 2 to 8",
+    "stance": "asks FERC to reject",
+    "quote": "Under no circumstance should the Commission re-run the 2029/2030 BRA that concluded on December 15, 2026.",
+    "quote_page": 2,
+    "target": "the consumer advocates' complaint over PJM's 2029/30 auction"
+  },
+  {
+    "slugs": [
+      "rec-20261127-5060",
+      "rec-20261217-5498"
+    ],
+    "theme": "Who pays",
+    "title": "PJM's market monitor asks FERC to take forecast data centers out of the capacity auction",
+    "speaker": "Independent Market Monitor for PJM",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The Market Monitor says other customers are paying for data center growth and that better forecasts will not fix it. It wants the auction re-run without forecast data center load and a separate backstop auction to supply those customers.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5498",
+    "locator": "PDF pp. 2 to 8",
+    "stance": "supports",
+    "quote": "the costs and risks of data center load have been and will continue to be shifted to other customers",
+    "quote_page": 3,
+    "target": "the consumer advocates' complaint over PJM's 2029/30 auction"
+  },
+  {
+    "slugs": [
+      "rec-20261127-5060",
+      "rec-20261217-5360"
+    ],
+    "theme": "Forecast risk",
+    "title": "Duquesne Light backs taking data centers out of PJM's forecast on three conditions",
+    "speaker": "Duquesne Light Company",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Duquesne Light wants a plan to serve the removed load, a definition of large data center load, and protection for customers already in service. It also offers an alternative that uses interruptible service when supply runs short.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5360",
+    "locator": "PDF pp. 3 to 8",
+    "stance": "supports with changes",
+    "quote": "The Commission should not approve the exclusion of a broad class of load from the capacity market until a framework is in place to ensure that the affected load is adequately served and that resource adequacy is maintained.",
+    "quote_page": 5,
+    "target": "the consumer advocates' complaint over PJM's 2029/30 auction"
+  },
+  {
+    "slugs": [
+      "rec-20261117-5143",
+      "rec-20261217-5407"
+    ],
+    "theme": "Reliability standards",
+    "title": "QTS supports NERC's data center standards and asks FERC to write NERC's readings into its order",
+    "speaker": "QTS Data Centers",
+    "kind": "party",
+    "relation": "direct",
+    "text": "QTS supports approval. It says NERC's explanations to commenters do not bind the regional enforcers unless FERC adopts them, and asks for limited changes to several requirements.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5407",
+    "locator": "PDF pp. 4 to 15",
+    "stance": "supports with changes",
+    "quote": "An interpretation stated only in a response to comments binds no Regional Entity unless the Commission’s order adopts it.",
+    "quote_page": 4,
+    "target": "NERC's proposed computational load reliability standards"
+  },
+  {
+    "slugs": [
+      "rec-20261117-5143",
+      "rec-20261217-5256"
+    ],
+    "theme": "Reliability standards",
+    "title": "EdgeConneX asks FERC to send NERC's data center standards back",
+    "speaker": "EdgeConneX, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "EdgeConneX says its tenants control the servers in its buildings, so it could be held to standards it has no ability or authority to meet.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5256",
+    "locator": "PDF pp. 3 to 4",
+    "stance": "asks FERC to reject",
+    "quote": "they place requirements on entities that lack the requisite capabilities or authority to fulfill them",
+    "quote_page": 4,
+    "target": "NERC's proposed computational load reliability standards"
+  },
+  {
+    "slugs": [
+      "rec-20261117-5143",
+      "rec-20261217-5386"
+    ],
+    "theme": "Reliability standards",
+    "title": "Public Citizen says NERC's data center standards fall short and asks for power to halt new connections",
+    "speaker": "Public Citizen, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Public Citizen asks FERC to let NERC pause new data center connections and order cutbacks to prevent blackouts, and to make data centers cover the cost of complying. It also wants violations made public.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5386",
+    "locator": "PDF pp. 1 to 5",
+    "stance": "supports with changes",
+    "quote": "they fall short of ensuring large loads cannot threaten reliability of the bulk power market",
+    "quote_page": 1,
+    "target": "NERC's proposed computational load reliability standards"
+  },
+  {
+    "slugs": [
+      "rec-20261117-5143",
+      "rec-20261217-5402"
+    ],
+    "theme": "Reliability standards",
+    "title": "Digital Power Network asks for one accountable operator at shared sites and more time to comply",
+    "speaker": "Digital Power Network",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The bitcoin mining and data center group supports timely action. It asks how a site with several tenants can name one operator of record, and seeks 18 months for first-time registrants to meet the operating requirements.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5402",
+    "locator": "PDF pp. 1 to 5",
+    "stance": "supports with changes",
+    "quote": "DPN respectfully requests an 18-month period for R8–R15 for first-time registrants",
+    "quote_page": 5,
+    "target": "NERC's proposed computational load reliability standards"
+  },
+  {
+    "slugs": [
+      "rec-20261117-5143",
+      "rec-20261217-5210"
+    ],
+    "theme": "Registry scope",
+    "title": "A consumer group asks FERC to say the standards do not reach data centers cut off from the grid",
+    "speaker": "Advocates for Consumer Regulated Electricity",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The group says a fully islanded data center cannot disturb the grid, and asks FERC to state in its order that the standards do not apply to one.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5210",
+    "locator": "PDF p. 1",
+    "stance": "supports with changes",
+    "quote": "We encourage the Commission to expressly exclude from the proposed standards data centers that are fully electrically isolated from the Bulk Power System",
+    "quote_page": 1,
+    "target": "NERC's proposed computational load reliability standards"
+  },
+  {
+    "slugs": [
+      "rec-20261117-5143",
+      "rec-20261217-5459"
+    ],
+    "theme": "Reliability standards",
+    "title": "BlackFlare supports prompt approval of all five NERC standards",
+    "speaker": "BlackFlare, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "BlackFlare supports the standards and their phased start. It asks FERC to encourage NERC to publish examples, and says none of its suggestions requires delay.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5459",
+    "locator": "PDF p. 1",
+    "stance": "supports",
+    "quote": "supports prompt approval of the five proposed standards and their phased implementation",
+    "quote_page": 1,
+    "target": "NERC's proposed computational load reliability standards"
+  },
+  {
+    "slugs": [
+      "rec-20261117-5143",
+      "rec-20261217-5366"
+    ],
+    "theme": "Reliability standards",
+    "title": "EQ Systems supports the monitoring standard and asks for one more recording requirement",
+    "speaker": "EQ Systems Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The maker of grid recording instruments supports CLO-003-1 on NERC's schedule. It asks FERC to direct NERC to add a requirement so that records show a load's oscillations at their true frequency.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5366",
+    "locator": "PDF p. 1",
+    "stance": "supports with changes",
+    "quote": "EQ asks the Commission to direct NERC to add one requirement to the continuous recording",
+    "quote_page": 1,
+    "target": "NERC's proposed computational load reliability standards"
+  },
+  {
+    "slugs": [
+      "rec-20261117-5143",
+      "rec-20261217-5390"
+    ],
+    "theme": "Reliability standards",
+    "title": "ON.energy asks FERC to approve NERC's data center standards as filed",
+    "speaker": "ON Energy Storage, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "ON.energy, which builds power systems for data centers, supports approval without conditions. It asks FERC to confirm that regions may still set stricter performance rules.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5390",
+    "locator": "PDF p. 2",
+    "stance": "supports",
+    "quote": "ON.energy supports the proposal and urges the Commission to approve it as filed on an expedited basis.",
+    "quote_page": 2,
+    "target": "NERC's proposed computational load reliability standards"
+  },
+  {
+    "slugs": [
+      "rec-20261207-5260",
+      "rec-20261217-5406"
+    ],
+    "theme": "Who pays",
+    "title": "An East Texas cooperative says new data centers should pay for the capacity SWEPCO needs",
+    "speaker": "East Texas Electric Cooperative, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The cooperative says SWEPCO's new demand charge would raise its rate 207.9 percent, while three Louisiana data center campuses drive much of the new capacity need.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5406",
+    "locator": "PDF pp. 1, 7, 10",
+    "stance": "asks FERC to reject",
+    "quote": "the incremental costs are caused by the new loads, not by ETEC",
+    "quote_page": 7,
+    "target": "SWEPCO's demand charge filing"
+  },
+  {
+    "slugs": [
+      "rec-20261120-5344",
+      "rec-20261207-5260"
+    ],
+    "theme": "Who pays",
+    "title": "SWEPCO says winter supply rules, and no new data center, drive its demand charge change",
+    "speaker": "Southwestern Electric Power Company",
+    "kind": "party",
+    "relation": "direct",
+    "text": "SWEPCO says SPP now requires more supply in winter than in summer, that the gap came before any new large load, and that the cooperative has been paying less than its share.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5260",
+    "locator": "PDF pp. 3, 10 to 11",
+    "stance": "asks FERC to reject",
+    "quote": "The issue is not driven by new load growth but by the substantially higher winter capacity obligations.",
+    "quote_page": 11,
+    "target": "East Texas Electric Cooperative's protest"
   }
 ]

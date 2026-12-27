@@ -240,6 +240,10 @@ DOCS = [
          cite="197 FERC ¶ 61,193", issued="2026-12-17", kind="order", captured_at="2026-12-17",
          source_url="https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
          title="Order on Rehearing, Clarification, and Compliance Filing (PJM co-location)"),
+    dict(slug="order-el25-109-miso-long-range", accession="20261217-3052", docket="EL25-109-000", rto="MISO",
+         cite="197 FERC ¶ 61,194", issued="2026-12-17", kind="order", captured_at="2026-12-27",
+         source_url="https://www.ferc.gov/sites/default/files/2026-12/EL25-109-000.pdf",
+         title="Order Denying Complaint (MISO Long Range Transmission Planning Tranche 2.1)"),
 ]
 DOCS.extend(json.loads((ROOT / "pipeline/filings/refresh-documents.json").read_text(encoding="utf-8")))
 

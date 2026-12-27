@@ -1,0 +1,68 @@
+{
+ "slug": "rec-20261217-5158",
+ "plain": "An Ohio utility asks FERC to approve its contract with a company called J5 to build the lines and substations for a data center planned in Piqua, Ohio. J5 pays up front for its own connection. The wider grid work would go into the rates everyone pays, with fees owed if the data center is cancelled or uses too little power. Another power supplier doubts the payments will cover the cost.",
+ "summary": "AES Ohio refiles its construction agreement with J5, LLC for a Piqua, Ohio data center on Dec 17, 2026, after FERC rejected the first version without prejudice for an unanswered deficiency letter. The customer pays for direct connection facilities up front; network upgrades are backed by termination fees, minimum payments and a guaranty while AES Ohio seeks to roll them into rates.",
+ "ask": "Accept the agreement effective Dec 18, 2026, waive the 60-day notice, and rule by Jan 29, 2027.",
+ "points": [
+  {
+   "point": "The agreement returns after FERC rejected the first filing without prejudice.",
+   "quote": "the Commission rejected the filing without prejudice because AES Ohio had not responded to the deficiency letter issued by the Commission.",
+   "pg": 1
+  },
+  {
+   "point": "The customer alone pays for the facilities that connect its site.",
+   "quote": "Customer is individually responsible for the costs of the Direct Connection Facilities, including a tax gross-up on those costs.",
+   "pg": 5,
+   "reform": "cost"
+  },
+  {
+   "point": "AES Ohio plans to put the wider network upgrades into general transmission rates.",
+   "quote": "the CSA does not require Customer to pay those costs upfront but states that AES Ohio intends to seek rolled-in rate treatment for those costs.",
+   "pg": 5,
+   "reform": "cost"
+  },
+  {
+   "point": "Walking away triggers a fee equal to what AES Ohio has spent, less salvage.",
+   "quote": "The Termination Fee equals the actual costs of the Network Upgrades and Direct Connection Facilities, including a tax gross up and AFUDC but subtracting the Salvage Estimate",
+   "pg": 6,
+   "reform": "cost"
+  },
+  {
+   "point": "Using too little power triggers minimum payments.",
+   "quote": "requires Customer to make minimum payments if the Data Center fails to operate at Minimum Load during the term-of-service",
+   "pg": 6,
+   "reform": "cost"
+  },
+  {
+   "point": "Buckeye Power warned that payments may fall short even at full load, raising rates for others.",
+   "quote": "the Customer’s payments may not cover the Network Upgrade costs even if the data center Customer’s load shows up at the full 100% expected amount, resulting in the transmission rate increasing for all other customers.",
+   "pg": 11,
+   "reform": "cost"
+  },
+  {
+   "point": "AES Ohio answers that the data center's payments will match or exceed the upgrade costs.",
+   "quote": "AES Ohio will receive from Customer incremental TCRR revenues that equal or exceed the costs of the Network Upgrades during the term.",
+   "pg": 11,
+   "reform": "cost"
+  },
+  {
+   "point": "It promises to show how large-load costs and revenues flow through its rates.",
+   "quote": "AES Ohio hereby explicitly commits to provide interested parties information regarding how facilities, load, and revenues received that are related to this CSA (and previously filed CSAs associated with large loads) are reflected in its formula rates.",
+   "pg": 12,
+   "reform": "cost"
+  }
+ ],
+ "throughLine": {
+  "relation": "parallel",
+  "anchors": [
+   "e-7-cost-recovery-agreement"
+  ],
+  "text": "A single-customer version of the protections the PJM show cause order wants in the tariff: who pays for upgrades, and what is owed if the load does not arrive."
+ },
+ "themes": [
+  "cost",
+  "credit",
+  "retail"
+ ],
+ "figures": []
+}

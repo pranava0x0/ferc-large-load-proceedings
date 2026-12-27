@@ -929,3 +929,8 @@ sentence; the re-read removed three claims the filings did not support (a "cheap
 Review before merge: one Sonnet agent (268K tokens, 30 tool uses) compared all 209 with their readings. After checking
 its findings against the filings, 23 versions were corrected: dropped exemptions, an increase stated as a total, a
 per-step time that was the whole process, and payers narrower than the filing says.
+
+**2026-12-27 (Dec 17 deep dive).** Main loop only, no subagents: eight new readings and a rebuilt E-1 reading, 14 positions, three
+Timeline entries, and three new proceedings (EL25-109, ER27-369, ER27-852) with originals and full docket sheets. What was worth it:
+searching every Dec 17 filing for large loads found the MISO, AES Ohio and SWEPCO cases, which the watched dockets miss. Reading
+SWEPCO's Dec 7 answer beside the cooperative's kept a one-sided claim about data centers from standing alone.
