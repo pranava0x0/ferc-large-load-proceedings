@@ -1,0 +1,103 @@
+{
+ "slug": "rec-20261119-5243",
+ "plain": "SPP proposes a voluntary service for large electricity users that can stop and start with prices. When the local price passes $25 per megawatt-hour, the user must draw nothing from the grid. In SPP’s test runs, users at low-price spots could take about 60 percent of their full amount. SPP would not build power lines for them, and expects to start in 2028.",
+ "summary": "SPP files Price Adaptive Load Service (PALS) under section 205 on November 19, 2026, in ER27-578-000. It is an as-available, non-firm service for terms of one to ten years. Bids are capped at $25/MWh, so the load is dispatched to zero above that price. SPP targets the second quarter of 2028.",
+ "ask": "Issue an order by February 17, 2027 and accept the revisions with a placeholder effective date, which SPP will replace before the service starts.",
+ "points": [
+  {
+   "point": "Withdrawals follow price bids that no customer may set above $25/MWh.",
+   "quote": "subject to a uniform $25/MWh cap that protects other customers from substantially high energy prices",
+   "pg": 3,
+   "reform": "flex"
+  },
+  {
+   "point": "Above $25/MWh the load is told to withdraw nothing.",
+   "quote": "If the LMP at the PAL Settlement Location is above $25, then the PAL will receive Dispatch Instructions for a 0 MW withdrawal.",
+   "pg": 31,
+   "reform": "flex"
+  },
+  {
+   "point": "In SPP's simulation, raising the cap from $20 to $25 lifted the load factor from 45 to 60 percent.",
+   "quote": "Raising the cap from $20 to $25 increased the PAL load factor in the RTBM from 45 percent to 60 percent",
+   "pg": 31,
+   "reform": "flex"
+  },
+  {
+   "point": "Prices for other customers rose faster above $25, by $0.80/MWh between the $25 and $30 cases.",
+   "quote": "the average RTBM LMP increased by $0.20/MWh between the $20 and $25 scenarios, but by $0.80/MWh between the $25 and $30 scenarios",
+   "pg": 31,
+   "reform": "cost"
+  },
+  {
+   "point": "SPP will review the cap at least once a year.",
+   "quote": "To ensure the bid cap remains appropriate over time, SPP will review the bid cap, at minimum, annually.",
+   "pg": 30,
+   "reform": "flex"
+  },
+  {
+   "point": "Firm service and CHILLS rank ahead of PALS when the grid is constrained.",
+   "quote": "all firm transmission service and CHILLS will have higher priority than any PALS",
+   "pg": 11,
+   "reform": "flex"
+  },
+  {
+   "point": "SPP says these loads are different from demand response and should not be paid for cutting back.",
+   "quote": "compensating PALs for reducing withdrawals that they have no firm right to take would pay them for forgoing service they never purchased",
+   "pg": 28,
+   "reform": "flex"
+  },
+  {
+   "point": "Customers pay only when they withdraw power, instead of paying for a reservation.",
+   "quote": "only pay when it withdraws, instead of paying for the reservation",
+   "pg": 26,
+   "reform": "cost"
+  },
+  {
+   "point": "Drawing more than instructed costs $100/MWh to $10,000/MWh, depending on price and size of the deviation.",
+   "quote": "The result is a range of penalty values from $100/MWh to $10,000 MWh.",
+   "pg": 33,
+   "reform": "flex"
+  },
+  {
+   "point": "The service is voluntary, and no current customer has to switch.",
+   "quote": "No existing customer is required to convert to PALS",
+   "pg": 27
+  }
+ ],
+ "throughLine": {
+  "relation": "responds",
+  "anchors": [
+   "e-9-show-cause",
+   "e-9-new-services-for-flexible-loads"
+  ],
+  "text": "Filed under section 205 as SPP's version of the permanent non-firm contract demand service that the E-9 order asked about for flexible large loads."
+ },
+ "themes": [
+  "flex",
+  "adequacy",
+  "cost"
+ ],
+ "figures": [
+  {
+   "label": "Cap on energy bids",
+   "value": 25,
+   "unit": "$/MWh",
+   "quote": "uniform $25/MWh cap",
+   "pg": 3
+  },
+  {
+   "label": "Simulated real-time load factor at a $25 cap",
+   "value": 60,
+   "unit": "%",
+   "quote": "from 45 percent to 60 percent",
+   "pg": 31
+  },
+  {
+   "label": "Highest over-withdrawal charge",
+   "value": 10000,
+   "unit": "$/MWh",
+   "quote": "from $100/MWh to $10,000 MWh",
+   "pg": 33
+  }
+ ]
+}

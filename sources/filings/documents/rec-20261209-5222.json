@@ -1,0 +1,73 @@
+{
+ "slug": "rec-20261209-5222",
+ "plain": "Plus Power, which builds large batteries, supports SPP’s plans in part but asks for changes that would let batteries help big electricity users connect. It wants a service with a set limit on how long each cutoff can last, such as two hours. It also wants battery charging studied within the same 90 days as the rest of a project.",
+ "summary": "Plus Power Services comments on December 9, 2026 on SPP's three filings and its show cause response. It supports the study framework, cost rules and voluntary flexible service, and asks FERC for changes on storage studies, accreditation, defined curtailment duration and study deadlines.",
+ "ask": "Decline to treat the show cause order as fully resolved, and require targeted changes to SPP's rules on storage, flexible service and study deadlines.",
+ "points": [
+  {
+   "point": "Plus Power says more loads would commit to flexibility if curtailment had clear limits.",
+   "quote": "far more large loads can commit to flexibility if economic curtailment has clear rules on advance notice, maximum curtailment duration per event, and recovery intervals between events",
+   "pg": 4,
+   "reform": "flex"
+  },
+  {
+   "point": "It suggests a two-hour service that a battery could cover.",
+   "quote": "would allow a customer backed by finite-duration storage to commit to a measurable two-hour grid reduction without promising indefinite curtailment",
+   "pg": 4,
+   "reform": "flex"
+  },
+  {
+   "point": "It says SPP's withdrawal cap stops a battery from charging while the load runs at full size.",
+   "quote": "prevents a battery co-located with its large load from charging while the load operates at nameplate",
+   "pg": 4,
+   "reform": "colo"
+  },
+  {
+   "point": "It wants storage charging studied inside the same 90-day window as generation.",
+   "quote": "concurrently within the same 90-day HILLGA study window",
+   "pg": 3,
+   "reform": "proximate"
+  },
+  {
+   "point": "It asks SPP to weigh batteries beside grid-enhancing technologies when a study finds upgrades are needed.",
+   "quote": "evaluate proposed or applicable battery storage mitigations alongside GETs",
+   "pg": 4,
+   "reform": "study"
+  },
+  {
+   "point": "It says utilities face no enforceable deadline to pass study requests to SPP.",
+   "quote": "The Tariff sets no enforceable deadline for utility receipt notice, LSE or Transmission Owner study handoffs, or customer escalation when a utility misses a handoff.",
+   "pg": 5,
+   "reform": "study"
+  },
+  {
+   "point": "It wants SPP to publish the assumptions behind storage capacity credit.",
+   "quote": "in a manner third parties can replicate",
+   "pg": 3,
+   "reform": "proximate"
+  }
+ ],
+ "throughLine": {
+  "relation": "responds",
+  "anchors": [
+   "e-9-show-cause",
+   "e-9-new-services-for-flexible-loads",
+   "e-9-evaluate-alt-tech-by-default"
+  ],
+  "text": "Comments across SPP's response to the E-9 order and its three section 205 filings, asking FERC to keep the order unresolved until storage can support flexible loads."
+ },
+ "themes": [
+  "flex",
+  "study",
+  "adequacy"
+ ],
+ "figures": [
+  {
+   "label": "Study window Plus Power wants storage charging to share",
+   "value": 90,
+   "unit": "days",
+   "quote": "the same 90-day HILLGA study window",
+   "pg": 3
+  }
+ ]
+}

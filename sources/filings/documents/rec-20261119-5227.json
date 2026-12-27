@@ -1,0 +1,101 @@
+{
+ "slug": "rec-20261119-5227",
+ "plain": "SPP proposes a limit on how much of a new user’s grid upgrade bill can be spread across all customers. The shared part would be the smaller of $25 million or $500,000 for each megawatt requested. The transmission customer asking for service pays the rest over up to 40 years, whether or not the project is ever built. SPP says no limit exists today.",
+ "summary": "SPP files the Load Safe Harbor Limit (LSHL) under section 205 on November 19, 2026, in ER27-577-000. Delivery point upgrade costs above the lesser of $25 million or $500,000 per MW are charged directly to the requesting transmission customer and backed by security. SPP's Markets and Operations Policy Committee passed no motion on it.",
+ "ask": "Accept the revisions effective February 17, 2027 and find that they resolve the cost-shifting concerns in the show cause order.",
+ "points": [
+  {
+   "point": "SPP has no limit today on the upgrade costs that can be spread to other customers.",
+   "quote": "Currently, there is no limit to the amount of Network Upgrade costs, quantified as either dollars per megawatt (“MW”) or total cost, that can be Base Plan Funded for a delivery point request",
+   "pg": 7,
+   "reform": "cost"
+  },
+  {
+   "point": "The customer pays upgrade costs above the lesser of $25 million or $500,000 per MW.",
+   "quote": "exceed the lesser of $25 million or $500,000 per MW of transmission service requested",
+   "pg": 10,
+   "reform": "cost"
+  },
+  {
+   "point": "The charge applies whether or not the load shows up.",
+   "quote": "does not depend on whether, when, or at what level the load materializes",
+   "pg": 2,
+   "reform": "cost"
+  },
+  {
+   "point": "Direct charges last no more than 40 years, and any remaining cost is then shared.",
+   "quote": "for no more than forty (40) years",
+   "pg": 10,
+   "reform": "cost"
+  },
+  {
+   "point": "Customers must post security that shrinks as the upgrades depreciate.",
+   "quote": "The level of required security will be tied to the amount of direct assignment and will be reduced as the associated Network Upgrade assets depreciate.",
+   "pg": 10,
+   "reform": "cost"
+  },
+  {
+   "point": "Without a total cap, a 1,000 MW request could put $500 million on shared rates.",
+   "quote": "with a $500,000 per MW limit, a 1,000 MW request could qualify for $500 million of Base Plan funding if there were no aggregate cap",
+   "pg": 12,
+   "reform": "cost"
+  },
+  {
+   "point": "Past delivery point upgrades cost $177,000 per MW at the median and $1.018 million at the 95th percentile.",
+   "quote": "approximate costs of $177,000 per MW at the median, $378,000 per MW at the 75th percentile, and $1.018 million per MW at the 95th percentile",
+   "pg": 11,
+   "reform": "cost"
+  },
+  {
+   "point": "One SPP committee wanted direct charges to stop at 20 years.",
+   "quote": "limit direct assignment resulting from the Load Safe Harbor Limit to no more than 20 years",
+   "pg": 5,
+   "reform": "cost"
+  },
+  {
+   "point": "SPP's Markets and Operations Policy Committee passed no motion on the limit.",
+   "quote": "The MOPC failed to pass any motion related to the LSHL.",
+   "pg": 5
+  },
+  {
+   "point": "The limit would cover only requests submitted for study on or after the accepted effective date.",
+   "quote": "designed to apply only to delivery point requests submitted for study on or after the effective date accepted by the Commission",
+   "pg": 15
+  }
+ ],
+ "throughLine": {
+  "relation": "responds",
+  "anchors": [
+   "e-9-show-cause",
+   "e-9-cost-recovery-crediting"
+  ],
+  "text": "Filed under section 205 to answer the E-9 order's finding that SPP lacks a way to keep large load upgrade costs from shifting to other transmission customers."
+ },
+ "themes": [
+  "cost",
+  "credit"
+ ],
+ "figures": [
+  {
+   "label": "Shared upgrade cost, total cap",
+   "value": 25,
+   "unit": "$ million",
+   "quote": "the lesser of $25 million",
+   "pg": 10
+  },
+  {
+   "label": "Shared upgrade cost, per-MW cap",
+   "value": 500000,
+   "unit": "$/MW",
+   "quote": "$500,000 per MW of transmission service requested",
+   "pg": 10
+  },
+  {
+   "label": "Longest direct charge",
+   "value": 40,
+   "unit": "years",
+   "quote": "no more than forty (40) years",
+   "pg": 10
+  }
+ ]
+}

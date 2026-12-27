@@ -1,0 +1,94 @@
+{
+ "slug": "rec-20261120-5436",
+ "plain": "SPP, the grid operator for much of the central US, tells FERC that three rule changes it filed in November answer the agency’s June concerns about data centers and other very large users. One makes whoever requests service pay for costly grid upgrades. One adds a service that shuts off when local power prices pass $25 per megawatt-hour. SPP will not offer guaranteed service at a set level, as PJM does.",
+ "summary": "SPP answers the June 18 show cause order on November 20, 2026. It maps the order's directives to three section 205 filings, ER27-559, ER27-577 and ER27-578, and defends its existing tariff on the rest. It declines to add a firm contract demand service because it has no centralized capacity market.",
+ "ask": "Accept the response, find the tariff just and reasonable with the three filings, hold the case in abeyance until FERC acts on them, and then terminate it.",
+ "points": [
+  {
+   "point": "A price adaptive load is dispatched to zero whenever its local price passes $25/MWh.",
+   "quote": "PALs are dispatched to 0 MW when the Locational Marginal Price (“LMP”) at the PAL Settlement Location exceeds $25/MWh",
+   "pg": 15,
+   "reform": "flex"
+  },
+  {
+   "point": "SPP says the price cap limits these loads to times of ample supply, which protects existing customers.",
+   "quote": "The pairing of non-firm service with economic dispatch and a $25/MWh bid cap confines PAL withdrawals to periods when supply is ample, which protects existing customers from the price and reliability effects of adding load without supply.",
+   "pg": 27,
+   "reform": "flex"
+  },
+  {
+   "point": "SPP and its transmission owners have no duty to plan the grid for this service.",
+   "quote": "SPP and the Transmission Owners have no obligation to plan the Transmission System to have capacity for PALS",
+   "pg": 31,
+   "reform": "flex"
+  },
+  {
+   "point": "Load on either non-firm service is left out of the firm load forecasts used in planning.",
+   "quote": "Load taking CHILLS or PALS is excluded from the firm load forecasts used in the Integrated Transmission Planning and Consolidated Planning Process assessments",
+   "pg": 31,
+   "reform": "study"
+  },
+  {
+   "point": "SPP declines to offer firm contract demand service, saying the design depends on a capacity market it lacks.",
+   "quote": "SPP is not proposing a firm contract demand service because the design of that service depends on a feature SPP’s market does not have.",
+   "pg": 28,
+   "reform": "flex"
+  },
+  {
+   "point": "SPP says its long-term firm point-to-point service already does the same job.",
+   "quote": "already provides firm service up to a reserved MW amount, which serves the same function as a firm contract level",
+   "pg": 28,
+   "reform": "flex"
+  },
+  {
+   "point": "SPP does not oppose letting a transmission owner's agreement with the large load meet the security requirement if protection is comparable or greater.",
+   "quote": "SPP does not oppose allowing a filed agreement between a Transmission Owner and a large load customer to satisfy the LSHL security requirement if it provides comparable or greater protection against cost shifting.",
+   "pg": 33,
+   "reform": "cost"
+  },
+  {
+   "point": "The transmission customer would stay liable for any shortfall under such an agreement.",
+   "quote": "The Transmission Customer should remain liable for any shortfall so that other customers stay protected.",
+   "pg": 33,
+   "reform": "cost"
+  },
+  {
+   "point": "SPP asks FERC to end the case once it has acted on the three filings.",
+   "quote": "continue to hold this proceeding in abeyance pending Commission action on the Section 205 Filings and thereafter terminate this proceeding without establishing replacement Tariff provisions",
+   "pg": 36
+  }
+ ],
+ "throughLine": {
+  "relation": "responds",
+  "anchors": [
+   "e-9-show-cause",
+   "e-9-cost-recovery-crediting",
+   "e-9-co-location-service",
+   "e-9-new-services-for-flexible-loads",
+   "e-9-evaluate-alt-tech-by-default"
+  ],
+  "text": "SPP's formal answer to the E-9 show cause order. It says which directive each section 205 filing covers and defends the existing tariff where it proposes no change."
+ },
+ "themes": [
+  "flex",
+  "cost",
+  "colo",
+  "study"
+ ],
+ "figures": [
+  {
+   "label": "Price above which PALS load is dispatched to zero",
+   "value": 25,
+   "unit": "$/MWh",
+   "quote": "exceeds $25/MWh",
+   "pg": 15
+  },
+  {
+   "label": "Median historical delivery point upgrade cost",
+   "value": 177000,
+   "unit": "$/MW",
+   "quote": "have a median of $177,000/MW",
+   "pg": 33
+  }
+ ]
+}

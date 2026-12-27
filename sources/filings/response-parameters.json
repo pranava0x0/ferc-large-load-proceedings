@@ -1,6 +1,6 @@
 {
  "note": "Parameters the six operators (and, where `by` names one, a transmission owner) put in the filings answering the June 18, 2026 orders. Each value cites a reading and page with a verbatim quote. An empty cell means no value has been read from the filing; it does not mean the filing is silent.",
- "asOf": "2026-11-29",
+ "asOf": "2026-12-27",
  "rows": [
   {
    "key": "threshold",
@@ -323,7 +323,7 @@
   },
   {
    "key": "flex",
-   "label": "Flexible service and when it is cut",
+   "label": "Flexible service",
    "cells": {
     "PJM": [
      {
@@ -359,12 +359,6 @@
       "slug": "rec-20261119-5243",
       "pg": 3,
       "quote": "PALS is available for renewable terms of one to ten years and is not tied to the construction of Network Upgrades."
-     },
-     {
-      "v": "Dispatched to 0 MW above $25/MWh",
-      "slug": "rec-20261119-5243",
-      "pg": 31,
-      "quote": "If the LMP at the PAL Settlement Location is above $25, then the PAL will receive Dispatch Instructions for a 0 MW withdrawal."
      }
     ],
     "CAISO": [
@@ -373,6 +367,72 @@
       "slug": "filing-er27-506-caiso-large-loads",
       "pg": 3,
       "quote": "The CAISO’s Flexible Interim Load Interconnection (FILI) can permit earlier energization while network upgrades are pending"
+     }
+    ],
+    "ISO-NE": [
+     {
+      "v": "Interim Contract Demand Service for up to 7 years, or longer if the upgrades take longer",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 27,
+      "quote": "Interim Contract Demand Service shall be available for a term of no more than seven years, or the length of time required to place the required Large Load Network Upgrades in-service, whichever is longer"
+     }
+    ],
+    "NYISO": [
+     {
+      "v": "Firm and Non-Firm Withdrawal Service",
+      "slug": "filing-er27-517-nyiso-large-loads",
+      "pg": 2,
+      "quote": "“Firm Withdrawal Service” and “Non-Firm Withdrawal Service”"
+     }
+    ]
+   }
+  },
+  {
+   "key": "trigger",
+   "label": "What cuts non-firm service",
+   "cells": {
+    "PJM": [
+     {
+      "v": "System limits, and capacity or reserve shortages",
+      "slug": "filing-er27-531-pjm-large-loads",
+      "pg": 48,
+      "quote": "its Curtailment authority includes the authority to curtail Interim NITS and NFCD Transmission Service for capacity or reserve shortages"
+     }
+    ],
+    "MISO": [
+     {
+      "v": "Local price above $100/MWh",
+      "slug": "filing-er27-527-miso-grits",
+      "pg": 6,
+      "quote": "Non-Firm GRITS will be interrupted when the Locational Marginal Price at its CPNode exceeds the GRITS Offer Cap, which is $100/MWh."
+     },
+     {
+      "v": "A Capacity Advisory in the load's balancing area",
+      "slug": "filing-er27-527-miso-grits",
+      "pg": 7,
+      "quote": "Non-Firm GRITS Load is also subject to reliability-based Curtailment directives, including Curtailment upon the declaration of a Capacity Advisory in the same Local Balancing Authority"
+     }
+    ],
+    "SPP": [
+     {
+      "v": "PALS: local price above $25/MWh",
+      "slug": "rec-20261119-5243",
+      "pg": 31,
+      "quote": "If the LMP at the PAL Settlement Location is above $25, then the PAL will receive Dispatch Instructions for a 0 MW withdrawal."
+     },
+     {
+      "v": "Any condition that threatens reliability",
+      "slug": "rec-20261120-5436",
+      "pg": 15,
+      "quote": "is subject to Curtailment and Load Shedding when the Transmission System is constrained or under any other condition that threatens reliability"
+     }
+    ],
+    "CAISO": [
+     {
+      "v": "Conditions named in each load's agreement",
+      "slug": "filing-er27-506-caiso-large-loads",
+      "pg": 37,
+      "quote": "The circumstances, contingencies, or operating conditions in which the large load would be curtailed"
      },
      {
       "v": "Curtailable at all times",
@@ -384,13 +444,7 @@
     ],
     "ISO-NE": [
      {
-      "v": "Interim Contract Demand Service for up to 7 years, or longer if the upgrades take longer",
-      "slug": "filing-er27-484-isone-large-loads",
-      "pg": 27,
-      "quote": "Interim Contract Demand Service shall be available for a term of no more than seven years, or the length of time required to place the required Large Load Network Upgrades in-service, whichever is longer"
-     },
-     {
-      "v": "Re-dispatched above $250/MWh",
+      "v": "Local price above $250/MWh",
       "slug": "filing-er27-484-isone-large-loads",
       "pg": 31,
       "quote": "all or a portion of a Large Load’s Interim Contract Demand Service and Non-Firm Contract Demand Service will be re-dispatched when the Large Load’s applicable LMP exceeds a Large Load Re-Dispatch Price of $250/MWh."
@@ -398,18 +452,45 @@
     ],
     "NYISO": [
      {
-      "v": "Firm and Non-Firm Withdrawal Service",
-      "slug": "filing-er27-517-nyiso-large-loads",
-      "pg": 2,
-      "quote": "“Firm Withdrawal Service” and “Non-Firm Withdrawal Service”"
-     },
-     {
-      "v": "Non-firm cut at a local price of $200/MWh",
+      "v": "Local price of $200/MWh",
       "slug": "filing-er27-517-nyiso-large-loads",
       "pg": 3,
       "quote": "Non-Firm Withdrawal Service would be curtailed when the applicable nodal Locational- Based Marginal Price (“LBMP”) for a Large Load reaches $200 MW/h"
      }
     ]
+   }
+  },
+  {
+   "key": "often",
+   "label": "How often, by the operator's own estimate",
+   "cells": {
+    "PJM": [],
+    "MISO": [
+     {
+      "v": "Service in more than 95% of hours at past prices",
+      "slug": "filing-er27-527-miso-grits",
+      "pg": 6,
+      "quote": "historical data indicates this price permits service more than 95% of all Hours"
+     }
+    ],
+    "SPP": [
+     {
+      "v": "60% load factor in simulation, at historically low-price locations",
+      "slug": "rec-20261119-5243",
+      "pg": 31,
+      "quote": "Raising the cap from $20 to $25 increased the PAL load factor in the RTBM from 45 percent to 60 percent"
+     }
+    ],
+    "CAISO": [],
+    "ISO-NE": [
+     {
+      "v": "Price reached in about 1% of hours, 2021 to 2025",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 31,
+      "quote": "the proposed re-dispatch price has occurred in approximately only 1% of hours in New England (based on hourly Load Zone prices) from 2021-2025"
+     }
+    ],
+    "NYISO": []
    }
   },
   {
