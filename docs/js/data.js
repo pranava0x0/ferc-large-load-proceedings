@@ -1841,6 +1841,11 @@ window.FERC_DATA = (function () {
       url: "https://www.ferc.gov/news-events/news/ferc-chairman-names-baaja-implementation-advisor", published: "2026-12-17", captured: "2026-12-17",
       note: "Captured in an authenticated browser; the page is Cloudflare-gated for scripts. Span in sources/news-evidence.json.",
     },
+    baajaideas1221: {
+      label: "FERC’s BAAJA page, “BAAJA Ideas?”", short: "FERC BAAJA page", org: "FERC", tier: "ferc",
+      url: "https://www.ferc.gov/baaja", published: "2026-12-21", captured: "2026-12-27",
+      note: "Published date is the page’s own “last updated” line. Span in sources/news-evidence.json.",
+    },
     sunshine1210: {
       label: "FERC Sunshine Act meeting notice for the Dec 17, 2026 open meeting", short: "FERC Sunshine notice", org: "FERC", tier: "ferc",
       url: "https://www.ferc.gov/sites/default/files/2026-12/CA12-17-026.pdf", published: "2026-12-10", captured: "2026-12-17",
@@ -2937,6 +2942,13 @@ window.FERC_DATA = (function () {
       title: "Comments due on PJM’s Fast Energization filing and the PJM Transmission Owners’ cost terms",
       body: "FERC’s Nov 18 combined notice sets 5 p.m. Eastern on Jan 15, 2027 for comments on ER27-531, the 60 days PJM asked for. A Nov 18 errata notice moved the PJM Transmission Owners’ ER27-520 from Dec 7 to the same day. Comments on MISO’s ER27-526 closed Dec 16 with no ruling on the groups’ Nov 18 request to move them here. FERC moved MISO’s GRITS filing (ER27-527) to Jan 15 on Dec 1 and set Jan 5 for SPP’s three filings.",
       src: ["cnf1118", "errata1118", "misoext1124", "ceaext1124", "misoext1201"],
+    },
+    {
+      date: "Jan 15, 2027", iso: "2027-01-15b", kind: "deadline", track: "context",
+      title: "Ideas due to FERC on what to do first under BAAJA",
+      body: "FERC’s BAAJA page asks for ideas on how to prioritize its work under the new law, by email to BAAJA@FERC.gov by Jan 15, 2027. Submissions are limited to five pages, should cite the BAAJA section, and should not be legal-style pleadings. Section 2107, on data center transmission pricing, has its own deadline of March 3.",
+      doc: "baaja/hr2347-baaja-enrolled",
+      src: ["baajaideas1221", "baaja1203"],
     },
     {
       date: "Mar 3, 2027", iso: "2027-03-03", kind: "deadline", track: "context",

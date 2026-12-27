@@ -324,6 +324,12 @@
      "quote": "a Large Load Transmission Customer representing a Large Load of 500 MW may desire to only take 200 MW of firm transmission service"
     },
     {
+     "t": "Non-firm GRITS cut when the local price exceeds $100/MWh",
+     "slug": "filing-er27-527-miso-grits",
+     "pg": 6,
+     "quote": "Non-Firm GRITS will be interrupted when the Locational Marginal Price at its CPNode exceeds the GRITS Offer Cap, which is $100/MWh."
+    },
+    {
      "t": "Firm Service Step Up and Interim Non-Firm NITS for staged build-out",
      "slug": "filing-er27-526-miso-large-loads",
      "pg": 5,
