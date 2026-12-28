@@ -1,0 +1,57 @@
+{
+ "slug": "rec-20261207-5260",
+ "plain": "Southwestern Electric Power, a utility in Texas, Louisiana and Arkansas, defends a change in how it splits the cost of power plants among wholesale customers. It says the regional grid operator, SPP, now makes it hold more supply in winter than in summer, so winter use should count. It says the East Texas cooperative uses the most in winter and has been paying too little, and that new data centers are not the cause.",
+ "summary": "SWEPCO's Dec 7, 2026 answer defends moving five wholesale agreements from a summer to an annual four-peak demand charge. It says SPP's winter reserve requirement drives the change, that the total it collects stays the same, and that the gap between winter and summer obligations exists before any new large loads come online.",
+ "ask": "Accept the Oct 30 filing and deny the cooperative's requests to reject or suspend it.",
+ "points": [
+  {
+   "point": "SWEPCO says the cooperative's rate rises because it now pays less than its share.",
+   "quote": "ETEC’s rates will increase under the proposed Annual 4-CP because ETEC is not currently paying its fair share of costs",
+   "pg": 3,
+   "reform": "cost"
+  },
+  {
+   "point": "It says the gap between winter and summer needs came before any new large load.",
+   "quote": "the difference between SWEPCO’s winter and summer capacity obligation exists today, prior to the addition of any new large loads",
+   "pg": 10
+  },
+  {
+   "point": "It points to winter supply requirements as the cause.",
+   "quote": "The issue is not driven by new load growth but by the substantially higher winter capacity obligations.",
+   "pg": 11
+  },
+  {
+   "point": "The change moves costs among customers without raising the total.",
+   "quote": "it changes only how SWEPCO measures each customer’s allocated share of those costs.",
+   "pg": 3,
+   "reform": "cost"
+  }
+ ],
+ "throughLine": {
+  "relation": "parallel",
+  "anchors": [
+   "e-9-adequacy-report"
+  ],
+  "text": "SWEPCO's side of a wholesale rate case about who causes new capacity costs in SPP; it bears on the resource-adequacy topic of E-9's report."
+ },
+ "themes": [
+  "cost",
+  "adequacy"
+ ],
+ "figures": [
+  {
+   "label": "SWEPCO winter capacity obligation, 2026",
+   "value": 5067,
+   "unit": "MW",
+   "quote": "Winter Capacity Obligation 5,067 5,951 6,306 6,432 6,445",
+   "pg": 8
+  },
+  {
+   "label": "SWEPCO winter capacity obligation, 2030",
+   "value": 6445,
+   "unit": "MW",
+   "quote": "Winter Capacity Obligation 5,067 5,951 6,306 6,432 6,445",
+   "pg": 8
+  }
+ ]
+}

@@ -11997,6 +11997,33 @@
   ]
  },
  {
+  "accession": "20261120-5344",
+  "dockets": [
+   "ER27-369-000"
+  ],
+  "filed": "2026-11-20",
+  "filer": "East Texas Electric Cooperative, Inc.",
+  "description": "Protest, Motion to Deny Waivers, Motion to Reject Filing, or in the Alternative, Request for Maximum Suspension, Hearing, and Appointment of Settlement Judge of East Texas Electric Cooperative, Inc. under ER27-369.",
+  "title": "Protest, Motion to Deny Waivers, Motion to Reject Filing, or in the Alternative, Request for Maximum Suspension, Hearing, and Appointment of Settlement…",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5344",
+  "files": [
+   {
+    "label": "ETEC Protest 11.20.26 Final.pdf",
+    "bytes": 443083,
+    "sha256": "faaa27fe3ff9298f50d2179867654387bb0a2c7191a69091e39021a815100132",
+    "text": "sources/filings/text/20261120-5344_001.txt",
+    "pages": 54
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "East Texas Electric Cooperative, Inc."
+   ]
+  }
+ },
+ {
   "accession": "20261120-5356",
   "dockets": [
    "RR27-1-000"
@@ -15364,6 +15391,33 @@
     "pages": 48
    }
   ]
+ },
+ {
+  "accession": "20261207-5260",
+  "dockets": [
+   "ER27-369-000"
+  ],
+  "filed": "2026-12-07",
+  "filer": "Southwestern Electric Power Company",
+  "description": "Motion for Leave to Answer and Answer of Southwestern Electric Power Company in response to East Texas Electric Cooperative, Inc.'s 11/20/2026 Protest under ER27-369.",
+  "title": "Motion for Leave to Answer and Answer of Southwestern Electric Power Company in response to East Texas Electric Cooperative, Inc.'s 11/20/2026 Protest",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5260",
+  "files": [
+   {
+    "label": "ER27-369 - SWEPCO Answer to ETEC Protest.pdf",
+    "bytes": 147933,
+    "sha256": "85508740d2282ecf83548925505fc64437374867223729050cdc86c3349449ee",
+    "text": "sources/filings/text/20261207-5260_001.txt",
+    "pages": 33
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Southwestern Electric Power Company"
+   ]
+  }
  },
  {
   "accession": "20261207-5262",
@@ -19330,6 +19384,53 @@
   ]
  },
  {
+  "accession": "20261217-5158",
+  "dockets": [
+   "ER27-852-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "The Dayton Power and Light Company",
+  "description": "The Dayton Power and Light Company submits tariff filing per 35.13(a)(2)(iii: Construction Service Agreement - Piqua to be effective 12/18/2026 under ER27-852 Filing Type : 10",
+  "title": "Construction Service Agreement - Piqua",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5158",
+  "files": [
+   {
+    "label": "Transmittal Letter.pdf",
+    "bytes": 562324,
+    "sha256": "bf37af982acd09b9c2755a0bc2752e9f1708616c017c4b74e0fec3c61c3f4179",
+    "text": "sources/filings/text/20261217-5158_001.txt",
+    "pages": 15
+   },
+   {
+    "label": "Public--Att B-AES Ohio-J5-Piqua CSA_Redacted.pdf",
+    "bytes": 5848167,
+    "sha256": "1e8589ffa3577a37eb7261b4715180c52bb70f63004b97e5a826162d6d0277ae",
+    "text": "sources/filings/text/20261217-5158_002.txt",
+    "pages": 50
+   },
+   {
+    "label": "Attachment C -- Protective Agreement.pdf",
+    "bytes": 297303,
+    "sha256": "f6061af8decde88430e566f7c37f09d984a960a885b89aae18bef832b637406a",
+    "text": "sources/filings/text/20261217-5158_003.txt",
+    "pages": 10
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 5890851,
+    "sha256": "d68083118ed38c4826d388f98e4177b89f580e0eb40579555ca946bd201ecba8",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "The Dayton Power and Light Company"
+   ]
+  }
+ },
+ {
   "accession": "20261217-5199",
   "dockets": [
    "EL26-70-000",
@@ -19618,6 +19719,33 @@
     "pages": 7
    }
   ]
+ },
+ {
+  "accession": "20261217-5406",
+  "dockets": [
+   "ER27-369-000"
+  ],
+  "filed": "2026-12-17",
+  "filer": "East Texas Electric Cooperative, Inc.",
+  "description": "Motion for Leave to File Answer and Answer of East Texas Electric Cooperative, Inc. to the 12/07/2026 Answer et al. filed by Southwestern Electric Power Company under ER27-369.",
+  "title": "Motion for Leave to File Answer and Answer of East Texas Electric Cooperative, Inc. to the 12/07/2026 Answer et al. filed by Southwestern Electric Power Company",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5406",
+  "files": [
+   {
+    "label": "ETEC Answer Final 12.17.26.pdf",
+    "bytes": 203874,
+    "sha256": "8fd756ce406ffb07bf031bbd3fb44f5c05fb0e5c86cfd5339c5a3137eda5d1c2",
+    "text": "sources/filings/text/20261217-5406_001.txt",
+    "pages": 18
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "East Texas Electric Cooperative, Inc."
+   ]
+  }
  },
  {
   "accession": "20261217-5407",
@@ -20893,6 +21021,33 @@
    "category": "Submittal",
    "filers": [
     "Individual No Affiliation"
+   ]
+  }
+ },
+ {
+  "accession": "20261222-5419",
+  "dockets": [
+   "ER27-369-000"
+  ],
+  "filed": "2026-12-22",
+  "filer": "Southwestern Electric Power Company",
+  "description": "Answer of Southwestern Electric Power Company in response to East Texas Electric Cooperative, Inc.'s 12/17/2026 Answer under ER27-369.",
+  "title": "Answer of Southwestern Electric Power Company in response to East Texas Electric Cooperative, Inc.'s 12/17/2026 Answer",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261222-5419",
+  "files": [
+   {
+    "label": "ER27-369 - SWEPCO Answer to ETEC Answer.pdf",
+    "bytes": 30489,
+    "sha256": "011f5beb0c865a89703b8e2df7e28b0474d91af159b8eb875efdd7d20782ab5e",
+    "text": "sources/filings/text/20261222-5419_001.txt",
+    "pages": 10
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Southwestern Electric Power Company"
    ]
   }
  }

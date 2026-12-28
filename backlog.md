@@ -31,7 +31,7 @@
   ER27-484's date is tested.
 - **NERC lane (2026-11-29, medium).** The registry (RR27-1) and standards (RD27-3) are on the Timeline and in
   Filings as context. Worth a card on the Now tab if FERC acts: it is the first time end-use customers would be
-  registered, and data center groups contest the authority. Read the Dec 17 comments on the standards.
+  registered, and data center groups contest the authority. The Dec 17 comments on the standards were read 2026-12-27; nine have positions.
 - **Unread from the Nov 16 week (2026-11-29, low; was medium).** LS Power Grid New York, the smaller California owners,
   SPP's deficiency response (20261119-5176), PJM's EL25-49 withdrawal motion, Rep. Spartz's Nov 10 comment
   (20261110-4002), three short RR27-1 comments. As of 2026-12-19 LS Power (20261116-5286), SPP's deficiency response and
@@ -352,3 +352,32 @@ Nov 2 to 9 news validation (high to low), the Nov 16 week reading (medium to low
   checkpoints and that new record-tier entries carry `elibrary`. Then consider `elibrary.filers` as the filer list.
 - **Cross-listing** (low). Reader pages say "Also captioned in …" on 40 filings, which still join one proceeding group
   by their first sheet docket. Decide whether a filing should join every captioned proceeding.
+
+- **SPP competitive bidding complaint (EL27-7), considered 2026-12-27, small.** Read for the Dec 17 deep dive and left out: the case is about who may build urgent
+  transmission projects. It has useful load figures if it is ever added: SPS reports nearly 21 GW of large load requests (accession 20261217-5373, PDF p. 10).
+
+## 2026-12-27: focus list from a check of public commentary on the large load cases
+
+Each item was checked against the filings first. Done in the same pass: readings of SPP's response and its three tariff filings, four
+readings of comments on them, two comparison rows (what cuts non-firm service, and how often), and FERC's Jan 15 BAAJA date.
+
+- **Is curtailment bounded? (high).** The trigger rows show the price or event that cuts service. A text search of the six operators' transmittal
+  letters found no yearly limit on hours. Search the tariff sheets and affidavits for one, then add a row for limits on hours, notice and
+  duration. Silverton (20261221-5383, p. 14) and Plus Power (20261209-5222, p. 4) both ask for limits.
+- **Who pays if the data center leaves (high).** Compare security across the filings: amount, term, who posts it, parent
+  guarantees, and what happens on early exit. The `commit` row has amounts and terms only.
+- **Read the Jan 5 comments on ER27-559, ER27-577 and ER27-578 (high).** They are the first round on SPP's $25/MWh cap and its upgrade
+  cost limit.
+- **Other December comments on SPP with no reading (medium).** NAM (20261207-5195, 44 pages), Crusoe (20261221-5369) and Invenergy (20261221-5454).
+- **Netting for generation in front of the meter (medium).** The site covers behind-the-meter netting. Check which filings treat a
+  nearby generator on the grid side the same way.
+- **SPP's upgrade cost workbook (medium).** Attachment A to the Dec 1 supplement in ER27-577 (20261201-5176) is a spreadsheet the fetch tool did
+  not capture. It should show how many past requests would have passed the proposed limit, and by how much.
+- **CHILLS order in ER26-3685 (medium).** Commentary cites 197 FERC ¶ 61,155. Confirm it on eLibrary and decide whether to track it.
+- **How the filings fit BAAJA section 2107 (high).** The `addon` row shows who charges only the gap between upgrade cost and regular
+  charges. Update it when FERC revises its pricing policy, due about Mar 3, 2027.
+- **Three leads from the Dec 27 commentary pass (low).** The split over CAISO's large load definition, the motion to consolidate MISO's
+  cases (20261208-5081), and PJM's Dec 22 answer in ER27-454.
+- **Load forecast scrutiny and falling demand response (medium).** PJM's 2029/30 auction report is on the Timeline. Trace what its
+  demand response offers did and why before writing about it, and collect what each June 18 informational report says on forecasts.
+- **What the June 18 rehearing order's baseline means outside PJM (low).** Commenters cite it in the SPP docket (Voltus, 20261221-5285, p. 5).

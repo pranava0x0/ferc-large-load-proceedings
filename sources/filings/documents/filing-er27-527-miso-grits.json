@@ -1,6 +1,6 @@
 {
  "slug": "filing-er27-527-miso-grits",
- "plain": "MISO proposes a new service for very large electricity users that can cut back. A user would choose how much power must be guaranteed and how much can be interrupted. For example, a site needing 500 megawatts could take 200 guaranteed and 300 interruptible. MISO says it needs new software, so the service could not start before January 1, 2029.",
+ "plain": "MISO proposes a new service for very large electricity users that can cut back. A user would choose how much power must be guaranteed and how much can be interrupted. For example, a site needing 500 megawatts could take 200 guaranteed and 300 interruptible. The interruptible part would be cut when the local price passes $100 per megawatt-hour. MISO says it needs new software, so the service could not start before January 1, 2029.",
  "summary": "MISO files tariff revisions under section 205 on November 16, 2026, in a new docket, ER27-527-000, creating the Grid Responsive Integration Transmission Service (GRITS). It is a permanent mix of firm and non-firm contract demand service for large loads willing to limit their withdrawals. MISO says it cannot run before January 1, 2029.",
  "ask": "Accept the revisions effective March 16, 2027, 120 days after filing, with implementation in early 2029.",
  "points": [
@@ -24,6 +24,18 @@
    "point": "Example: a 500 MW load could take 200 MW firm and 300 MW non-firm.",
    "quote": "a Large Load Transmission Customer representing a Large Load of 500 MW may desire to only take 200 MW of firm transmission service",
    "pg": 4,
+   "reform": "flex"
+  },
+  {
+   "point": "Non-firm GRITS would be interrupted when the local price exceeds $100/MWh.",
+   "quote": "Non-Firm GRITS will be interrupted when the Locational Marginal Price at its CPNode exceeds the GRITS Offer Cap, which is $100/MWh.",
+   "pg": 6,
+   "reform": "flex"
+  },
+  {
+   "point": "MISO says past prices would have allowed service in more than 95% of hours.",
+   "quote": "historical data indicates this price permits service more than 95% of all Hours",
+   "pg": 6,
    "reform": "flex"
   },
   {
@@ -69,6 +81,13 @@
    "unit": "year",
    "quote": "January 1, 2029",
    "pg": 2
+  },
+  {
+   "label": "Price at which non-firm GRITS is interrupted",
+   "value": 100,
+   "unit": "$/MWh",
+   "quote": "the GRITS Offer Cap, which is $100/MWh",
+   "pg": 6
   }
  ]
 }

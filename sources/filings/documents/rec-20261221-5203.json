@@ -1,0 +1,72 @@
+{
+ "slug": "rec-20261221-5203",
+ "plain": "A trade group for technology companies says SPP’s new service would cut its members off too often. The $25 per megawatt-hour price limit sits below SPP’s average prices in 2025. The group wants a service that is cut only when the grid is in trouble, a lower charge for the price-based one, and clear rules on notice and on when power comes back.",
+ "summary": "The Information Technology Industry Council (ITI) comments on SPP's filings on December 21, 2026. It supports non-firm service but says PALS is not commercially workable: the $25/MWh cap curtails too often, charges can reach firm-service levels, and curtailment and renewal terms are unclear.",
+ "ask": "Condition acceptance of SPP's filings, and direct further reforms in the show cause docket as needed.",
+ "points": [
+  {
+   "point": "ITI says SPP must offer a service cut only for reliability reasons.",
+   "quote": "SPP must provide a service option in which curtailment is solely tied to reliability, not to energy pricing.",
+   "pg": 4,
+   "reform": "flex"
+  },
+  {
+   "point": "It says the cap would stop loads in normal operations as well as in emergencies.",
+   "quote": "the cap would require participating loads to stop withdrawing power during normal operations, not only during emergency conditions when actual constraints occur",
+   "pg": 4,
+   "reform": "flex"
+  },
+  {
+   "point": "The $25 cap is below SPP's 2025 average prices, $34.40/MWh day-ahead and $32.78/MWh real-time.",
+   "quote": "the average day-ahead price was $34.40/MWh and the average real-time price was $32.78/MWh for 2025",
+   "pg": 5,
+   "reform": "flex"
+  },
+  {
+   "point": "ITI says PALS charges could reach firm-service levels for a lesser service.",
+   "quote": "PALS charges could reach the level of firm service charges despite the fact that PALS is an inferior service",
+   "pg": 5,
+   "reform": "cost"
+  },
+  {
+   "point": "Yearly review of the cap leaves customers unsure the trigger will last as long as their investment.",
+   "quote": "customers cannot know whether that trigger will remain in place over the life of their investments",
+   "pg": 6,
+   "reform": "flex"
+  },
+  {
+   "point": "ITI asks for clear terms on notice, triggers, priority and restoration.",
+   "quote": "including notice, defined firm and non-firm quantities, and service terms covering curtailment triggers, priority, and restoration",
+   "pg": 6,
+   "reform": "flex"
+  },
+  {
+   "point": "SPP does not say how it will decide whether to renew the service.",
+   "quote": "SPP does not, however, identify the criteria it will use to decide whether to grant a renewed term.",
+   "pg": 7,
+   "reform": "flex"
+  }
+ ],
+ "throughLine": {
+  "relation": "responds",
+  "anchors": [
+   "e-9-show-cause",
+   "e-9-new-services-for-flexible-loads"
+  ],
+  "text": "Comments on whether SPP's PALS filing meets the E-9 order's call for a permanent non-firm service that flexible large loads can use."
+ },
+ "themes": [
+  "flex",
+  "cost",
+  "adequacy"
+ ],
+ "figures": [
+  {
+   "label": "SPP average real-time price, 2025",
+   "value": 32.78,
+   "unit": "$/MWh",
+   "quote": "the average real-time price was $32.78/MWh for 2025",
+   "pg": 5
+  }
+ ]
+}

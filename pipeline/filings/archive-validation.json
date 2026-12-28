@@ -2,7 +2,7 @@
   "counts": {
     "juneOrders": 7,
     "junePdfPages": 951,
-    "postOrderFilings": 177,
+    "postOrderFilings": 178,
     "archivedHTML": 4,
     "commentAccessions": 273,
     "commentAttachmentsListed": 281,
@@ -654,6 +654,16 @@
       "textSha256": "f4583601303942c6d9c7196d71eb18090c05643529d8a694efbe254552fe9df1",
       "status": "matches",
       "pages": 127
+    },
+    {
+      "accession": "20261217-3052",
+      "slug": "order-el25-109-miso-long-range",
+      "file": "sources/originals/20261217-3052_EL25-109-000.pdf",
+      "text": "sources/text/abeyance/order-el25-109-miso-long-range.txt",
+      "sha256": "1187fc811341e2a2baa77aa1e7018ae177b1e413cdf843db4da7653fb440f253",
+      "textSha256": "e77c875095969a62753c1970061fc72b0df7d938bd8e3f2025aec0767a9b57e2",
+      "status": "matches",
+      "pages": 59
     },
     {
       "accession": "20260622-5134",

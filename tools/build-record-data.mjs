@@ -176,7 +176,8 @@ export function build() {
     for (const d of docs) for (const t of d.themes || []) themeCount[t] = (themeCount[t] || 0) + 1;
     const { match, ...rest } = g;
     return { ...rest, docs, newest: docs[0].date, themes: Object.keys(themeCount).sort((a, b) => themeCount[b] - themeCount[a]), ...(caCounts[g.id] ? { ca: caCounts[g.id] } : {}) };
-  }).sort((a, b) => (a.kind !== b.kind ? (a.kind === "show-cause" ? -1 : 1) : a.kind === "show-cause" ? order.indexOf(a.id) - order.indexOf(b.id) : a.newest < b.newest ? 1 : -1));
+  // A proceeding FERC has decided (`"decided": true` in proceedings.json) lists after the open ones.
+  }).sort((a, b) => (a.kind !== b.kind ? (a.kind === "show-cause" ? -1 : 1) : a.kind === "show-cause" ? order.indexOf(a.id) - order.indexOf(b.id) : !a.decided !== !b.decided ? (a.decided ? 1 : -1) : a.newest < b.newest ? 1 : -1));
   const anchors = Object.fromEntries([...usedAnchors].sort().map((id) => [id, anchorIndex.get(id)]));
   const videos = chapters.videos.map((v) => {
     const m = meta.get(v.id) || {};

@@ -1,0 +1,78 @@
+{
+ "slug": "rec-20261221-5383",
+ "plain": "Silverton Power, which develops data center sites with their own power plants and batteries, says SPP offers no lasting service for users who can cut back at set times. It wants one that is guaranteed except under conditions agreed in advance, such as a fixed number of hours a year. It says lenders need that limit before they will finance projects.",
+ "summary": "Silverton Power comments on SPP's show cause response on December 21, 2026. It says neither PALS nor CHILLS gives flexible loads both predictable curtailment and a place in transmission planning, and proposes Conditional Firm Service (CFS), which is firm outside defined curtailment conditions.",
+ "ask": "Find SPP's tariff deficient without a permanent flexible service, direct a filing or progress report within 180 days, and keep the show cause case open.",
+ "points": [
+  {
+   "point": "Silverton says price-driven curtailment under PALS has no limit.",
+   "quote": "price-driven curtailment has no bounds, and the frequency and length of a load's curtailment can change drastically with the energy market",
+   "pg": 9,
+   "reform": "flex"
+  },
+  {
+   "point": "It says SPP's own simulation gave loads at the lowest-price spots under 50% service in the June and August weeks.",
+   "quote": "loads at the lowest-priced locations received less than 50% service in the simulated weeks of June and August",
+   "pg": 9,
+   "reform": "flex"
+  },
+  {
+   "point": "Its proposed service would be firm in every hour except during defined conditions.",
+   "quote": "a load would be treated as a firm load in all hours except during defined curtailment conditions",
+   "pg": 14,
+   "reform": "flex"
+  },
+  {
+   "point": "One option is a fixed yearly budget of hours and days when the operator could cut the load.",
+   "quote": "a set number of hours on a set number of days each year",
+   "pg": 14,
+   "reform": "flex"
+  },
+  {
+   "point": "Silverton says a ceiling on curtailment is what lets lenders and insurers underwrite projects.",
+   "quote": "an upper parameter would be placed on the load's curtailment exposure so that lenders and insurers could underwrite projects without the risk of indefinite curtailment",
+   "pg": 14,
+   "reform": "flex"
+  },
+  {
+   "point": "It says SPP studies ignore a load's promise to cut back.",
+   "quote": "SPP studies every firm request as a full draw in every hour.",
+   "pg": 16,
+   "reform": "study"
+  },
+  {
+   "point": "Loads on the service would pay rates comparable to firm service and pay for the upgrades they need.",
+   "quote": "would pay applicable embedded transmission rates comparable to firm service and bear responsibility for necessary Network Upgrades",
+   "pg": 16,
+   "reform": "cost"
+  },
+  {
+   "point": "The service could be renewed without converting to firm service.",
+   "quote": "A CFL should not be required to convert to firm service at the end of a fixed period, as a load taking CHILLS is.",
+   "pg": 17,
+   "reform": "flex"
+  }
+ ],
+ "throughLine": {
+  "relation": "responds",
+  "anchors": [
+   "e-9-show-cause",
+   "e-9-new-services-for-flexible-loads"
+  ],
+  "text": "Answers the E-9 order's invitation to comment on whether SPP's tariff stays just and reasonable without permanent services for flexible loads, and proposes a replacement service."
+ },
+ "themes": [
+  "flex",
+  "study",
+  "cost"
+ ],
+ "figures": [
+  {
+   "label": "Time for SPP to file the service or report progress",
+   "value": 180,
+   "unit": "days",
+   "quote": "submit within 180 days of the Commission’s order",
+   "pg": 5
+  }
+ ]
+}

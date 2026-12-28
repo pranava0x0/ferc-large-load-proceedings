@@ -1,0 +1,63 @@
+{
+ "slug": "rec-20261217-5406",
+ "plain": "An East Texas electric cooperative fights a change in how Southwestern Electric Power splits up the cost of its power plants. The cooperative says its rate would rise 207.9 percent, or $26.6 million a year. It blames three new data center campuses in Louisiana for the extra need and says those customers should pay. The utility says the change follows new winter rules and has nothing to do with data centers.",
+ "summary": "East Texas Electric Cooperative answers SWEPCO on Dec 17, 2026 in the dispute over moving wholesale demand charges from a summer to an annual four-peak method. It says large data center loads explain roughly 900 to 1,200 MW of SWEPCO's new capacity need, and that wholesale and retail shares would add up to about 103.7 percent of cost.",
+ "ask": "Reject SWEPCO's filing, or suspend it for five months, subject to refund, with a hearing held for settlement talks.",
+ "points": [
+  {
+   "point": "The cooperative says it alone faces the increase.",
+   "quote": "the sole customer facing a 207.9 percent, $26.6 million per year projected rate increase",
+   "pg": 1,
+   "reform": "cost"
+  },
+  {
+   "point": "It ties most of SWEPCO's new capacity need to contracted data centers.",
+   "quote": "roughly 900 to 1,200 MW of the growth in Table 1 is not explained by ordinary load growth and coincides with the large data center loads SWEPCO has contracted to serve.",
+   "pg": 7
+  },
+  {
+   "point": "SWEPCO's planner testified in Arkansas to signed service agreements with three campuses.",
+   "quote": "SWEPCO has signed electric service agreements across three data center campuses in north Louisiana.",
+   "pg": 7
+  },
+  {
+   "point": "The cooperative says new loads should pay the costs they cause.",
+   "quote": "the incremental costs are caused by the new loads, not by ETEC, and principles of cost causation require that these costs be borne by the customers who cause them and not a single wholesale customer.",
+   "pg": 7,
+   "reform": "cost"
+  },
+  {
+   "point": "It calculates that SWEPCO could collect more than its full cost while retail rates stay on the summer method.",
+   "quote": "the jurisdictional shares would total approximately 103.7 percent of SWEPCO’s production demand costs.",
+   "pg": 10,
+   "reform": "cost"
+  }
+ ],
+ "throughLine": {
+  "relation": "parallel",
+  "anchors": [
+   "e-9-adequacy-report"
+  ],
+  "text": "A wholesale rate case about who causes new capacity costs in SPP; it bears on the resource-adequacy topic of E-9's report."
+ },
+ "themes": [
+  "cost",
+  "adequacy"
+ ],
+ "figures": [
+  {
+   "label": "Projected increase in the cooperative's rate",
+   "value": 207.9,
+   "unit": "percent",
+   "quote": "a 207.9 percent, $26.6 million per year projected rate increase",
+   "pg": 1
+  },
+  {
+   "label": "Projected increase per year",
+   "value": 26.6,
+   "unit": "million USD",
+   "quote": "$26.6 million per year projected rate increase",
+   "pg": 1
+  }
+ ]
+}

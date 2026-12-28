@@ -1670,6 +1670,27 @@ window.FERC_DATA = (function () {
       tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5498",
       published: "2026-12-17", captured: "2026-12-18", note: "Filed after 5 p.m. Eastern on Dec 17 and posted Dec 18. Twelve pages. Text committed as sources/filings/text/20261217-5498_001.txt.",
     },
+    misoltrp1217: {
+      label: "Order Denying Complaint, EL25-109-000 (197 FERC ¶ 61,194)", short: "FERC MISO order", org: "FERC", tier: "ferc",
+      url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-3052",
+      published: "2026-12-17", captured: "2026-12-27", note: "Fifty-nine pages, read from ferc.gov's PDF. Text committed as sources/text/abeyance/order-el25-109-miso-long-range.txt.",
+      text: "sources/text/abeyance/order-el25-109-miso-long-range.txt",
+    },
+    aespiqua1217: {
+      label: "AES Ohio construction service agreement with J5, LLC, ER27-852-000", short: "AES Ohio filing", org: "The Dayton Power and Light Company (filed at FERC, accession 20261217-5158)",
+      tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5158",
+      published: "2026-12-17", captured: "2026-12-27", note: "Fifteen-page letter plus the redacted agreement. Text committed as sources/filings/text/20261217-5158_001.txt.",
+    },
+    etec1217: {
+      label: "Answer of East Texas Electric Cooperative, ER27-369-000", short: "East Texas cooperative answer", org: "East Texas Electric Cooperative (filed at FERC, accession 20261217-5406)",
+      tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5406",
+      published: "2026-12-17", captured: "2026-12-27", note: "Eighteen pages. Text committed as sources/filings/text/20261217-5406_001.txt.",
+    },
+    swepco1207: {
+      label: "Answer of Southwestern Electric Power Company, ER27-369-000", short: "SWEPCO answer", org: "Southwestern Electric Power Company (filed at FERC, accession 20261207-5260)",
+      tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5260",
+      published: "2026-12-07", captured: "2026-12-27", note: "Text committed as sources/filings/text/20261207-5260_001.txt.",
+    },
     elibrary1218pm: {
       label: "FERC eLibrary docket sheets, read the afternoon of Dec 18", short: "FERC docket sheets", org: "FERC eLibrary",
       tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=EL27-21&sub_docket=000",
@@ -1820,6 +1841,11 @@ window.FERC_DATA = (function () {
       url: "https://www.ferc.gov/news-events/news/ferc-chairman-names-baaja-implementation-advisor", published: "2026-12-17", captured: "2026-12-17",
       note: "Captured in an authenticated browser; the page is Cloudflare-gated for scripts. Span in sources/news-evidence.json.",
     },
+    baajaideas1221: {
+      label: "FERC’s BAAJA page, “BAAJA Ideas?”", short: "FERC BAAJA page", org: "FERC", tier: "ferc",
+      url: "https://www.ferc.gov/baaja", published: "2026-12-21", captured: "2026-12-27",
+      note: "Published date is the page’s own “last updated” line. Span in sources/news-evidence.json.",
+    },
     sunshine1210: {
       label: "FERC Sunshine Act meeting notice for the Dec 17, 2026 open meeting", short: "FERC Sunshine notice", org: "FERC", tier: "ferc",
       url: "https://www.ferc.gov/sites/default/files/2026-12/CA12-17-026.pdf", published: "2026-12-10", captured: "2026-12-17",
@@ -1865,6 +1891,16 @@ window.FERC_DATA = (function () {
       label: "“PJM’s Adam Keech Outlines Market Reform Road Map”", short: "PJM Inside Lines", org: "PJM Inside Lines", tier: "secondary",
       url: "https://insidelines.pjm.com/pjms-adam-keech-outlines-market-reform-roadmap/", published: "2026-12-17", captured: "2026-12-17",
       note: "Read on the page. Statement by Adam Keech, PJM Senior Vice President, Market Services. The road map itself was not read.",
+    },
+    pjmil1216: {
+      label: "“We Are at a Reliability Crossroads”", short: "PJM Inside Lines", org: "PJM Inside Lines (Mike Bryson)", tier: "secondary",
+      url: "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/", published: "2026-12-16", captured: "2026-12-27",
+      note: "Read on the page. By Mike Bryson, PJM Senior Vice President, Operations. Span in sources/news-evidence.json.",
+    },
+    apcbaaja1208: {
+      label: "“Changing goal posts: What BAAJA means for pending RTO/ISO large load filings”", short: "Ashurst Perkins Coie", org: "Ashurst Perkins Coie (Jane Rueger, Jessica Lynch and Jacob Neeley)", tier: "secondary",
+      url: "https://www.ashurstperkinscoie.com/en/insights/what-baaja-means-for-pending-rto-iso-large-load-filings/", published: "2026-12-08", captured: "2026-12-27",
+      note: "Law firm analysis, read on the page. It compares each region’s cost recovery design with section 2107.",
     },
     cgep1211: {
       label: "“Grid operators prioritize affordability in addressing large load growth”", short: "Columbia CGEP", org: "Columbia University Center on Global Energy Policy (Neil Chatterjee with Douglas Arent)", tier: "secondary",
@@ -2730,9 +2766,9 @@ window.FERC_DATA = (function () {
     {
       date: "Dec 3, 2026", iso: "2026-12-03", kind: "milestone", track: "context",
       title: "BAAJA becomes law, with a 90-day order to FERC on data center transmission pricing",
-      body: "The Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347) becomes Public Law 119-155. Two sections reach the proceedings tracked here. Section 2107 gives FERC 90 days to revise its 1994 transmission pricing policy statement so that utilities charge eligible computational load customers “the embedded cost and a reasonable assessment, as determined by the Commission, of the incremental cost of transmission service”, and to issue a proposed rule; the final rule is due within a year of the proposal. It also adds Federal Power Act section 229, which bars charging other customers a data center’s retail incremental cost. Section 2116 amends Federal Power Act sections 205 and 206 to say that “the Commission has jurisdiction over the corporate governance of a Transmission Organization.” The 90 days run to about March 3, 2027. On Dec 17 Chairman Laura V. Swett named Michael Haddad Special Advisor to lead FERC’s BAAJA implementation: “His leadership will help FERC fulfill BAAJA’s promise and make the most of this historic opportunity for America to build better and faster.”",
+      body: "The Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347) becomes Public Law 119-155. Two sections reach the proceedings tracked here. Section 2107 gives FERC 90 days to revise its 1994 transmission pricing policy statement so that utilities charge eligible computational load customers “the embedded cost and a reasonable assessment, as determined by the Commission, of the incremental cost of transmission service”, and to issue a proposed rule; the final rule is due within a year of the proposal. Customers that choose non-firm service must get a lower cost. It also adds Federal Power Act section 229, which bars charging other customers a data center’s retail incremental cost. Section 2116 amends Federal Power Act sections 205 and 206 to say that “the Commission has jurisdiction over the corporate governance of a Transmission Organization.” The 90 days run to about March 3, 2027. On Dec 17 Chairman Laura V. Swett named Michael Haddad Special Advisor to lead FERC’s BAAJA implementation: “His leadership will help FERC fulfill BAAJA’s promise and make the most of this historic opportunity for America to build better and faster.”",
       doc: "baaja/hr2347-baaja-enrolled",
-      src: ["baaja1203", "fercpr1217"],
+      src: ["baaja1203", "fercpr1217", "apcbaaja1208"],
     },
     {
       date: "Dec 4, 2026", iso: "2026-12-04", kind: "milestone", track: "sc6",
@@ -2819,6 +2855,12 @@ window.FERC_DATA = (function () {
       src: ["pjmstates1216", "va1216", "dennisx1216", "rtoi1216gov", "baaja1203"],
     },
     {
+      date: "Dec 16, 2026", iso: "2026-12-16c", kind: "milestone", track: "context",
+      title: "PJM warns that controlled outages could come as early as summer 2027",
+      body: "Mike Bryson, PJM’s senior vice president for operations, writes on PJM Inside Lines that data centers and other large users are adding demand faster than the region is adding power plants and lines. He says temporary, controlled customer outages are possible in the most constrained areas, with the near-term concern greatest in parts of Maryland, Washington, D.C., and Northern Virginia: “that risk could emerge as early as the summer of 2027”. He calls them a last resort and asks for a dependable way to cut new large users, or move them to backup power, before residential customers lose service.",
+      src: ["pjmil1216"],
+    },
+    {
       date: "Dec 17, 2026", iso: "2026-12-17", kind: "milestone", track: "context",
       title: "Comments close on NERC’s computational load standards",
       body: "FERC’s Nov 17 combined notice set 5 p.m. Eastern on Dec 17 for comments on RD27-3, the five reliability standards NERC wants applied to data center sites of 50 MW or more. Eleven sets of comments posted that day. EdgeConneX urged FERC to “reject and remand to NERC for further work” the standards, saying they place requirements on entities that lack the capability or authority to meet them. Advocates for Consumer Regulated Electricity asked FERC to state that the standards do not reach data centers with no connection to the Bulk Power System. QTS Data Centers supports approval but warns that “an interpretation stated only in a response to comments binds no Regional Entity unless the Commission’s order adopts it.” Public Citizen asks FERC to cover data centers of 20 MW or more and says NERC “needs the clear authority to issue regional moratoriums on new data center interconnections.” BlackFlare, EQ Systems, ON Energy Storage and Yung-Fu Chiang support approval; Digital Power Network, Norman Barfoot and Persistence Analytics Group also commented. The registry petition the standards depend on (RR27-1) closed for comment on Nov 20.",
@@ -2828,7 +2870,7 @@ window.FERC_DATA = (function () {
     {
       date: "Dec 17, 2026", iso: "2026-12-17b", kind: "milestone", track: "e2",
       title: "FERC votes item E-1 and accepts PJM’s third co-location compliance filing",
-      body: "At its Dec 17 open meeting FERC votes item E-1 in EL25-49-003, listed in the Dec 10 Sunshine Act notice with EL25-49-000, AD24-11-002, EL25-20-002, ER26-1479-001 and ER26-1088-001 and -002. FERC’s meeting summary describes an order on rehearing, clarification and compliance filing that addresses “requests for rehearing and/or clarification of the Commission’s April 2026 order on PJM’s first compliance filing and of the Commission’s June 2026 order on rehearing, clarification, compliance filing, and paper hearing.” It adds: “The order also accepts PJM’s third compliance filing.” The order issued the same day as 197 FERC ¶ 61,193. It sustains both earlier orders on rehearing, grants in part the requests to clarify the June order, and accepts the third compliance filing effective April 16, 2026. None of the six show cause dockets and none of the new section 205 dockets was on the agenda; on those filings FERC can still accept a filing, direct changes, set a hearing or impose its own §206 remedy.",
+      body: "At its Dec 17 open meeting FERC votes item E-1 in EL25-49-003, listed in the Dec 10 Sunshine Act notice with EL25-49-000, AD24-11-002, EL25-20-002, ER26-1479-001 and ER26-1088-001 and -002. FERC’s meeting summary describes an order on rehearing, clarification and compliance filing that addresses “requests for rehearing and/or clarification of the Commission’s April 2026 order on PJM’s first compliance filing and of the Commission’s June 2026 order on rehearing, clarification, compliance filing, and paper hearing.” It adds: “The order also accepts PJM’s third compliance filing.” The order issued the same day as 197 FERC ¶ 61,193. It sustains both earlier orders on rehearing, grants in part the requests to clarify the June order, and accepts the third compliance filing effective April 16, 2026. It keeps the 50 MW cap on netting on-site generation, turns down an extra grid charge for now, and, quoting the new BAAJA statute, says data center owners and operators will bear “the full cost of any infrastructure built to serve them”. None of the six show cause dockets and none of the new section 205 dockets was on the agenda; on those filings FERC can still accept a filing, direct changes, set a hearing or impose its own §206 remedy.",
       doc: "pjm-colocation/ferc-20261210-sunshine-notice-dec17-meeting",
       src: ["fercsum1217", "sunshine1210", "fercmtg1217", "e1order1217"],
     },
@@ -2843,6 +2885,27 @@ window.FERC_DATA = (function () {
       title: "PJM presents a road map to redesign its capacity market",
       body: "Two days after the 2029/30 auction window closed, and before PJM posted its results, Adam Keech, PJM’s senior vice president for market services, writes on PJM Inside Lines: “Today, PJM has presented a comprehensive road map to redesign its capacity market.” The changes it lists for 2027 include procuring capacity closer to need, seasonal auctions and longer-term commitments.",
       src: ["pjmil1217"],
+    },
+    {
+      date: "Dec 17, 2026", iso: "2026-12-17e", kind: "milestone", track: "context",
+      title: "FERC keeps the cost sharing for MISO’s $21.8 billion regional lines",
+      body: "FERC denies a July 2025 complaint by the North Dakota, Montana, Arkansas, Mississippi and Louisiana commissions over MISO’s Tranche 2.1 portfolio, 24 projects on a 3,631-mile backbone (EL25-109, 197 FERC ¶ 61,194). The states “have not met their burden under FPA section 206”, so the lines keep their regional cost sharing. FERC also writes that “with the recent increase in large load interconnection requests, MISO has experienced such an increase in its load forecasts.” A footnote puts the current cost estimate at about $27 billion.",
+      doc: "miso-long-range-complaint/order-el25-109-miso-long-range",
+      src: ["misoltrp1217"],
+    },
+    {
+      date: "Dec 17, 2026", iso: "2026-12-17f", kind: "milestone", track: "context",
+      title: "AES Ohio refiles its agreement for a Piqua data center",
+      body: "AES Ohio asks FERC to approve its construction agreement with J5, LLC (ER27-852), after FERC rejected the first version without prejudice. The customer pays up front for its direct connection. AES Ohio plans to roll the wider network upgrades into general rates, backed by a termination fee and minimum payments. Buckeye Power had warned that “the Customer’s payments may not cover the Network Upgrade costs” even at full load; AES Ohio says they will equal or exceed them. It asks for an order by Jan 29, 2027.",
+      doc: "pjm-aes-ohio-piqua/rec-20261217-5158",
+      src: ["aespiqua1217"],
+    },
+    {
+      date: "Dec 17, 2026", iso: "2026-12-17g", kind: "milestone", track: "context",
+      title: "An East Texas cooperative blames data centers for a 207.9 percent rate increase",
+      body: "East Texas Electric Cooperative answers SWEPCO in ER27-369, a dispute over billing wholesale customers on annual instead of summer peaks. It writes that “the incremental costs are caused by the new loads, not by ETEC” and ties roughly 900 to 1,200 MW of new capacity need to large data center loads. SWEPCO’s Dec 7 answer says “The issue is not driven by new load growth but by the substantially higher winter capacity obligations.” FERC has not ruled.",
+      doc: "spp-swepco-demand-charge/rec-20261217-5406",
+      src: ["etec1217", "swepco1207"],
     },
     {
       date: "Dec 18, 2026", iso: "2026-12-18", kind: "milestone", track: "sc6",
@@ -2895,6 +2958,13 @@ window.FERC_DATA = (function () {
       title: "Comments due on PJM’s Fast Energization filing and the PJM Transmission Owners’ cost terms",
       body: "FERC’s Nov 18 combined notice sets 5 p.m. Eastern on Jan 15, 2027 for comments on ER27-531, the 60 days PJM asked for. A Nov 18 errata notice moved the PJM Transmission Owners’ ER27-520 from Dec 7 to the same day. Comments on MISO’s ER27-526 closed Dec 16 with no ruling on the groups’ Nov 18 request to move them here. FERC moved MISO’s GRITS filing (ER27-527) to Jan 15 on Dec 1 and set Jan 5 for SPP’s three filings.",
       src: ["cnf1118", "errata1118", "misoext1124", "ceaext1124", "misoext1201"],
+    },
+    {
+      date: "Jan 15, 2027", iso: "2027-01-15b", kind: "deadline", track: "context",
+      title: "Ideas due to FERC on what to do first under BAAJA",
+      body: "FERC’s BAAJA page asks for ideas on how to prioritize its work under the new law, by email to BAAJA@FERC.gov by Jan 15, 2027. Submissions are limited to five pages, should cite the BAAJA section, and should not be legal-style pleadings. Section 2107, on data center transmission pricing, has its own deadline of March 3.",
+      doc: "baaja/hr2347-baaja-enrolled",
+      src: ["baajaideas1221", "baaja1203"],
     },
     {
       date: "Mar 3, 2027", iso: "2027-03-03", kind: "deadline", track: "context",

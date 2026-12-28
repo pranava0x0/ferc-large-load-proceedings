@@ -1,6 +1,6 @@
 {
  "note": "Parameters the six operators (and, where `by` names one, a transmission owner) put in the filings answering the June 18, 2026 orders. Each value cites a reading and page with a verbatim quote. An empty cell means no value has been read from the filing; it does not mean the filing is silent.",
- "asOf": "2026-11-29",
+ "asOf": "2026-12-27",
  "rows": [
   {
    "key": "threshold",
@@ -275,6 +275,63 @@
    }
   },
   {
+   "key": "addon",
+   "label": "Does the upgrade charge come on top of regular transmission charges?",
+   "cells": {
+    "PJM": [
+     {
+      "v": "Customer pays only the gap below its revenue commitment",
+      "by": "PJM TOs",
+      "slug": "filing-er27-520-pjm-tos-large-loads",
+      "pg": 10,
+      "quote": "the Large Load Customer pays only the difference, referred to as the Shortfall Amount"
+     }
+    ],
+    "MISO": [
+     {
+      "v": "Customer pays the gap when service revenue falls below the yearly commitment",
+      "slug": "filing-er27-526-miso-large-loads",
+      "pg": 32,
+      "quote": "If the attributable revenue equals or exceeds the yearly commitment, no Supplemental Payment is required."
+     }
+    ],
+    "SPP": [
+     {
+      "v": "Upgrade cost above the shared limit is charged directly",
+      "slug": "rec-20261119-5227",
+      "pg": 10,
+      "quote": "Any cost above the LSHL will be directly assigned to the Transmission Customer"
+     }
+    ],
+    "CAISO": [
+     {
+      "v": "Customer pays the gap below its minimum annual obligation",
+      "by": "PG&E",
+      "slug": "rec-20261116-5257",
+      "pg": 33,
+      "quote": "If the Annual LL Gross Load Revenue is less than the Minimum Annual Revenue Obligation, PG&E will invoice the TCLL or Large Load End User for the difference"
+     }
+    ],
+    "ISO-NE": [
+     {
+      "v": "Customer pays the gap: upgrade revenue requirement less its regular payments",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 63,
+      "quote": "the Cost Recovery Charge equals the Large Load Revenue Requirement less the Applicable Transmission Service Payments in each period"
+     }
+    ],
+    "NYISO": [
+     {
+      "v": "Full upgrade cost, through a separate rate for large loads",
+      "by": "NY TOs",
+      "slug": "rec-20261116-5335",
+      "pg": 3,
+      "quote": "recover 100% of the costs of Network Upgrades and Attachment Facilities allocated to a Large Load Customer through a formula rate applicable exclusively to Large Load Customers"
+     }
+    ]
+   }
+  },
+  {
    "key": "btm",
    "label": "Behind-the-meter generation",
    "cells": {
@@ -323,7 +380,7 @@
   },
   {
    "key": "flex",
-   "label": "Flexible service and when it is cut",
+   "label": "Flexible service",
    "cells": {
     "PJM": [
      {
@@ -359,12 +416,6 @@
       "slug": "rec-20261119-5243",
       "pg": 3,
       "quote": "PALS is available for renewable terms of one to ten years and is not tied to the construction of Network Upgrades."
-     },
-     {
-      "v": "Dispatched to 0 MW above $25/MWh",
-      "slug": "rec-20261119-5243",
-      "pg": 31,
-      "quote": "If the LMP at the PAL Settlement Location is above $25, then the PAL will receive Dispatch Instructions for a 0 MW withdrawal."
      }
     ],
     "CAISO": [
@@ -373,6 +424,126 @@
       "slug": "filing-er27-506-caiso-large-loads",
       "pg": 3,
       "quote": "The CAISO’s Flexible Interim Load Interconnection (FILI) can permit earlier energization while network upgrades are pending"
+     }
+    ],
+    "ISO-NE": [
+     {
+      "v": "Interim Contract Demand Service for up to 7 years, or longer if the upgrades take longer",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 27,
+      "quote": "Interim Contract Demand Service shall be available for a term of no more than seven years, or the length of time required to place the required Large Load Network Upgrades in-service, whichever is longer"
+     }
+    ],
+    "NYISO": [
+     {
+      "v": "Firm and Non-Firm Withdrawal Service",
+      "slug": "filing-er27-517-nyiso-large-loads",
+      "pg": 2,
+      "quote": "“Firm Withdrawal Service” and “Non-Firm Withdrawal Service”"
+     }
+    ]
+   }
+  },
+  {
+   "key": "starts",
+   "label": "When flexible service would start",
+   "cells": {
+    "PJM": [
+     {
+      "v": "Requested effective date of March 16, 2027",
+      "slug": "filing-er27-531-pjm-large-loads",
+      "pg": 9,
+      "quote": "PJM therefore seeks an effective date of March 16, 2027, for certain Tariff revisions in Part VIII relating to Eligible Loads and for the revisions in Part III and the new Part XI, to establish available services as soon as practicable."
+     }
+    ],
+    "MISO": [
+     {
+      "v": "January 1, 2029 at the earliest",
+      "slug": "filing-er27-527-miso-grits",
+      "pg": 2,
+      "quote": "the earliest MISO will be able to implement GRITS is January 1, 2029"
+     }
+    ],
+    "SPP": [
+     {
+      "v": "Second quarter of 2028 is the target",
+      "slug": "rec-20261119-5243",
+      "pg": 2,
+      "quote": "implementation is targeted for the second quarter of 2028"
+     }
+    ],
+    "CAISO": [
+     {
+      "v": "Interim service only; a permanent version to be developed in 2027",
+      "slug": "filing-er27-506-caiso-large-loads",
+      "pg": 38,
+      "quote": "the CAISO plans to develop a permanent version of FILI in 2027"
+     }
+    ],
+    "ISO-NE": [
+     {
+      "v": "June 1, 2028",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 23,
+      "quote": "will be provided by the ISO pursuant to the applicable terms and conditions of the OATT starting on June 1, 2028"
+     }
+    ],
+    "NYISO": [
+     {
+      "v": "June 1, 2028",
+      "slug": "filing-er27-517-nyiso-large-loads",
+      "pg": 4,
+      "quote": "June 1, 2028 for the Large Load market participation provisions set forth in Part IV"
+     }
+    ]
+   }
+  },
+  {
+   "key": "trigger",
+   "label": "What cuts non-firm service",
+   "cells": {
+    "PJM": [
+     {
+      "v": "System limits, and capacity or reserve shortages",
+      "slug": "filing-er27-531-pjm-large-loads",
+      "pg": 48,
+      "quote": "its Curtailment authority includes the authority to curtail Interim NITS and NFCD Transmission Service for capacity or reserve shortages"
+     }
+    ],
+    "MISO": [
+     {
+      "v": "Local price above $100/MWh",
+      "slug": "filing-er27-527-miso-grits",
+      "pg": 6,
+      "quote": "Non-Firm GRITS will be interrupted when the Locational Marginal Price at its CPNode exceeds the GRITS Offer Cap, which is $100/MWh."
+     },
+     {
+      "v": "A Capacity Advisory in the load's balancing area",
+      "slug": "filing-er27-527-miso-grits",
+      "pg": 7,
+      "quote": "Non-Firm GRITS Load is also subject to reliability-based Curtailment directives, including Curtailment upon the declaration of a Capacity Advisory in the same Local Balancing Authority"
+     }
+    ],
+    "SPP": [
+     {
+      "v": "PALS: local price above $25/MWh",
+      "slug": "rec-20261119-5243",
+      "pg": 31,
+      "quote": "If the LMP at the PAL Settlement Location is above $25, then the PAL will receive Dispatch Instructions for a 0 MW withdrawal."
+     },
+     {
+      "v": "Any condition that threatens reliability",
+      "slug": "rec-20261120-5436",
+      "pg": 15,
+      "quote": "is subject to Curtailment and Load Shedding when the Transmission System is constrained or under any other condition that threatens reliability"
+     }
+    ],
+    "CAISO": [
+     {
+      "v": "Conditions named in each load's agreement",
+      "slug": "filing-er27-506-caiso-large-loads",
+      "pg": 37,
+      "quote": "The circumstances, contingencies, or operating conditions in which the large load would be curtailed"
      },
      {
       "v": "Curtailable at all times",
@@ -384,13 +555,7 @@
     ],
     "ISO-NE": [
      {
-      "v": "Interim Contract Demand Service for up to 7 years, or longer if the upgrades take longer",
-      "slug": "filing-er27-484-isone-large-loads",
-      "pg": 27,
-      "quote": "Interim Contract Demand Service shall be available for a term of no more than seven years, or the length of time required to place the required Large Load Network Upgrades in-service, whichever is longer"
-     },
-     {
-      "v": "Re-dispatched above $250/MWh",
+      "v": "Local price above $250/MWh",
       "slug": "filing-er27-484-isone-large-loads",
       "pg": 31,
       "quote": "all or a portion of a Large Load’s Interim Contract Demand Service and Non-Firm Contract Demand Service will be re-dispatched when the Large Load’s applicable LMP exceeds a Large Load Re-Dispatch Price of $250/MWh."
@@ -398,18 +563,45 @@
     ],
     "NYISO": [
      {
-      "v": "Firm and Non-Firm Withdrawal Service",
-      "slug": "filing-er27-517-nyiso-large-loads",
-      "pg": 2,
-      "quote": "“Firm Withdrawal Service” and “Non-Firm Withdrawal Service”"
-     },
-     {
-      "v": "Non-firm cut at a local price of $200/MWh",
+      "v": "Local price of $200/MWh",
       "slug": "filing-er27-517-nyiso-large-loads",
       "pg": 3,
       "quote": "Non-Firm Withdrawal Service would be curtailed when the applicable nodal Locational- Based Marginal Price (“LBMP”) for a Large Load reaches $200 MW/h"
      }
     ]
+   }
+  },
+  {
+   "key": "often",
+   "label": "How often, by the operator's own estimate",
+   "cells": {
+    "PJM": [],
+    "MISO": [
+     {
+      "v": "Service in more than 95% of hours at past prices",
+      "slug": "filing-er27-527-miso-grits",
+      "pg": 6,
+      "quote": "historical data indicates this price permits service more than 95% of all Hours"
+     }
+    ],
+    "SPP": [
+     {
+      "v": "60% load factor in simulation, at historically low-price locations",
+      "slug": "rec-20261119-5243",
+      "pg": 31,
+      "quote": "Raising the cap from $20 to $25 increased the PAL load factor in the RTBM from 45 percent to 60 percent"
+     }
+    ],
+    "CAISO": [],
+    "ISO-NE": [
+     {
+      "v": "Price reached in about 1% of hours, 2021 to 2025",
+      "slug": "filing-er27-484-isone-large-loads",
+      "pg": 31,
+      "quote": "the proposed re-dispatch price has occurred in approximately only 1% of hours in New England (based on hourly Load Zone prices) from 2021-2025"
+     }
+    ],
+    "NYISO": []
    }
   },
   {

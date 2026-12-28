@@ -1,0 +1,80 @@
+{
+ "slug": "rec-20261118-5252",
+ "plain": "SPP proposes that every study of a very large new electricity user also check whether newer grid equipment could do the job more cheaply or sooner than building lines. SPP must explain the results but does not have to use the equipment. It would also post the upgrades and costs tied to these users in a searchable public plan.",
+ "summary": "SPP files its combined revisions for High Impact Large Loads (HILLs) and non-transmission facilities under section 205 on November 18, 2026, in ER27-559-000. They require an evaluation of grid-enhancing technologies in every HILL study, put operating duties into service agreements, publish upgrade costs, and clarify how behind-the-meter generation is studied and registered.",
+ "ask": "Accept the revisions effective February 16, 2027, 90 days after filing.",
+ "points": [
+  {
+   "point": "Every study of a high impact large load must evaluate grid-enhancing technologies.",
+   "quote": "requiring every HILL Delivery Point Study (“HDPS”) to evaluate grid-enhancing technologies (“GETs”)",
+   "pg": 3,
+   "reform": "study"
+  },
+  {
+   "point": "The rule requires SPP to evaluate the technologies but does not require it to use them.",
+   "quote": "As the Commission directed, the revisions require evaluation, not deployment.",
+   "pg": 14,
+   "reform": "study"
+  },
+  {
+   "point": "Study reports must explain the result for each technology.",
+   "quote": "requires each HDPS report to explain the results for each identified technology",
+   "pg": 14,
+   "reform": "study"
+  },
+  {
+   "point": "The evaluation covers the nine technologies FERC listed in its order.",
+   "quote": "evaluates each of these nine technologies and explains how SPP applies them to the types of constraints that large loads typically create",
+   "pg": 13,
+   "reform": "study"
+  },
+  {
+   "point": "Operating duties become part of each service agreement, so SPP can enforce them by contract.",
+   "quote": "SPP can therefore enforce those requirements both under the Tariff and under the executed agreement.",
+   "pg": 16,
+   "reform": "study"
+  },
+  {
+   "point": "State regulators and customers could see which upgrades large loads cause and what they cost.",
+   "quote": "identify which Network Upgrades are driven by large loads and what they cost",
+   "pg": 17,
+   "reform": "cost"
+  },
+  {
+   "point": "Behind-the-meter and co-located generation could no longer fall outside SPP's study rules because of where it connects.",
+   "quote": "cannot fall outside the Tariff’s study framework merely because the facility it connects to is not part of the Transmission System",
+   "pg": 21,
+   "reform": "colo"
+  },
+  {
+   "point": "If behind-the-meter generation is not registered, the market participant for the load it serves is responsible.",
+   "quote": "in the case of Behind-The-Meter Generation, under the name of the Market Participant representing the load where the Resource is connected",
+   "pg": 21,
+   "reform": "colo"
+  }
+ ],
+ "throughLine": {
+  "relation": "responds",
+  "anchors": [
+   "e-9-show-cause",
+   "e-9-evaluate-alt-tech-by-default",
+   "e-9-alternative-tech-operational-terms",
+   "e-9-co-location-service"
+  ],
+  "text": "Filed under section 205 to answer the E-9 order on alternative transmission technologies, operating terms in service agreements, public upgrade data and co-located generation."
+ },
+ "themes": [
+  "study",
+  "colo",
+  "cost"
+ ],
+ "figures": [
+  {
+   "label": "HILL threshold above 69 kV",
+   "value": 50,
+   "unit": "MW",
+   "quote": "50 MW or more if connected to the Transmission System at a voltage level greater than 69 kV",
+   "pg": 1
+  }
+ ]
+}

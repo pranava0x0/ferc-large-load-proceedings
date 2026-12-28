@@ -1,0 +1,73 @@
+{
+ "slug": "rec-20261217-5306",
+ "plain": "The grid operator PJM asks FERC to throw out a complaint by five consumer advocates who want data centers left out of its latest power supply auction. PJM says data center demand is real: in 2025 it came in above the forecast. It says taking out every data center, including those already running, would upset an auction that has already been held.",
+ "summary": "PJM's Dec 17, 2026 answer asks FERC to deny the consumer advocates' complaint over data center load in the 2029/2030 capacity auction. It defends its January 2026 load forecast, says removing all data center load is overbroad and discriminatory, and says reopening the auction held Dec 9 to 15 would unsettle the market.",
+ "ask": "Promptly deny the complaint in its entirety and leave the 2029/2030 auction results in place.",
+ "points": [
+  {
+   "point": "PJM says data center load in 2025 exceeded what its forecast had assumed.",
+   "quote": "The most recent historical data point from 2025 showed 8,167 MW of data center load across the RTO, exceeding the 7,767 MW assumed in the 2025 Load Forecast",
+   "pg": 10
+  },
+  {
+   "point": "PJM treats data centers like any other expected load growth.",
+   "quote": "data center facilities are simply one category of anticipated load that is currently included in the load forecast using the same forecasting principles applied to other expected demand growth.",
+   "pg": 13
+  },
+  {
+   "point": "The requested remedy would remove existing data centers along with speculative ones.",
+   "quote": "The Complaint seeks removal of all data center load from the forecast without meaningfully distinguishing among existing facilities, facilities under development, and future anticipated projects.",
+   "pg": 18
+  },
+  {
+   "point": "PJM's own forecaster agrees that developers are probably filing duplicate requests.",
+   "quote": "data centers are very likely submitting multiple requests across the PJM footprint, and in many cases, these could be considered duplicative.",
+   "pg": 24
+  },
+  {
+   "point": "PJM says its forecast weighs the odds that projects will be cancelled.",
+   "quote": "Probabilistic methods account for the fact that some data centers projects will inevitably cancel or will otherwise not materialize",
+   "pg": 24
+  },
+  {
+   "point": "Granting the complaint would unsettle an auction that has already run.",
+   "quote": "granting this Complaint would inject immediate market uncertainty of the Commission approved 2029/2030 Base Residual Auction.",
+   "pg": 19
+  }
+ ],
+ "throughLine": {
+  "relation": "parallel",
+  "anchors": [
+   "e-7-adequacy-report"
+  ],
+  "text": "Answers a complaint over who bears the capacity cost of data center growth in PJM, a question the show cause order's resource-adequacy report also covers."
+ },
+ "themes": [
+  "adequacy",
+  "registry",
+  "procedure"
+ ],
+ "figures": [
+  {
+   "label": "Data center load across PJM in 2025",
+   "value": 8167,
+   "unit": "MW",
+   "quote": "8,167 MW of data center load across the RTO",
+   "pg": 10
+  },
+  {
+   "label": "Data center load the 2025 forecast assumed",
+   "value": 7767,
+   "unit": "MW",
+   "quote": "the 7,767 MW assumed in the 2025 Load Forecast",
+   "pg": 10
+  },
+  {
+   "label": "Data center load assumed in the 2026 forecast",
+   "value": 11479,
+   "unit": "MW",
+   "quote": "the 2026 Load Forecast assumed value of 11,479 MW",
+   "pg": 10
+  }
+ ]
+}
