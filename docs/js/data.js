@@ -1524,7 +1524,7 @@ window.FERC_DATA = (function () {
     cnf1218: {
       label: "FERC Combined Notice of Filings #1, December 18, 2026", short: "FERC combined notice", org: "FERC", tier: "ferc",
       url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-3086", published: "2026-12-18", captured: "2026-12-19",
-      note: "Read against the original. Comments on ER26-3650-001 due 5 p.m. Eastern, Jan 8, 2027.",
+      note: "Read against the original. Comments on ER26-3650-001 and ER27-868-000 due 5 p.m. Eastern, Jan 8, 2027.",
     },
     ext529: {
       label: "FERC notice of extension of time, ER27-529-000", short: "FERC extension notice", org: "FERC", tier: "ferc",
@@ -1680,6 +1680,11 @@ window.FERC_DATA = (function () {
       label: "AES Ohio construction service agreement with J5, LLC, ER27-852-000", short: "AES Ohio filing", org: "The Dayton Power and Light Company (filed at FERC, accession 20261217-5158)",
       tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261217-5158",
       published: "2026-12-17", captured: "2026-12-27", note: "Fifteen-page letter plus the redacted agreement. Text committed as sources/filings/text/20261217-5158_001.txt.",
+    },
+    pseg1218: {
+      label: "PSE&G Transmission Extension Agreement, ER27-868-000", short: "PSE&G filing", org: "Public Service Electric and Gas Company (filed at FERC, accession 20261218-5278)",
+      tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-5278",
+      published: "2026-12-18", captured: "2026-12-27", note: "Twenty-two-page letter, public version; customer name, project size and dollar amounts are redacted. Text committed as sources/filings/text/20261218-5278_001.txt.",
     },
     etec1217: {
       label: "Answer of East Texas Electric Cooperative, ER27-369-000", short: "East Texas cooperative answer", org: "East Texas Electric Cooperative (filed at FERC, accession 20261217-5406)",
@@ -1896,6 +1901,11 @@ window.FERC_DATA = (function () {
       label: "“We Are at a Reliability Crossroads”", short: "PJM Inside Lines", org: "PJM Inside Lines (Mike Bryson)", tier: "secondary",
       url: "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/", published: "2026-12-16", captured: "2026-12-27",
       note: "Read on the page. By Mike Bryson, PJM Senior Vice President, Operations. Span in sources/news-evidence.json.",
+    },
+    modo1119: {
+      label: "“How five grid operators answered FERC’s large load show cause orders”", short: "Modo Energy", org: "Modo Energy (William Rawlings)", tier: "secondary",
+      url: "https://modoenergy.com/research/en/ferc-large-load-show-cause-orders-grid-operator-responses", published: "2026-11-19", captured: "2026-12-27",
+      note: "Market data firm’s analysis, read on the page. The hours are its own count from past real-time prices, not figures from the filings. SPP is not covered. Span in sources/voices-evidence.json.",
     },
     apcbaaja1208: {
       label: "“Changing goal posts: What BAAJA means for pending RTO/ISO large load filings”", short: "Ashurst Perkins Coie", org: "Ashurst Perkins Coie (Jane Rueger, Jessica Lynch and Jacob Neeley)", tier: "secondary",
@@ -2915,6 +2925,13 @@ window.FERC_DATA = (function () {
       src: ["miso1218", "irrdef1201", "cnf1218"],
     },
     {
+      date: "Dec 18, 2026", iso: "2026-12-18b", kind: "milestone", track: "context",
+      title: "PSE&G files a data center agreement that ties refunds to grid use",
+      body: "PSE&G asks FERC to approve a Transmission Extension Agreement with an unnamed New Jersey data center developer (ER27-868). The developer posts cash or a letter of credit “equal to 120% of the estimated cost” of the transmission work and gets it back over ten years as its load produces transmission revenue. PSE&G keeps whatever is left at the end. If the deal ends before refunds start, the developer owes the cost plus 20%. PSE&G says the agreement is separate from the June show cause order. The customer’s name, the project’s size and the dollar amounts are redacted. Comments are due Jan 8, 2027.",
+      doc: "pjm-pseg-tea/rec-20261218-5278",
+      src: ["pseg1218", "cnf1218"],
+    },
+    {
       date: "Dec 21, 2026", iso: "2026-12-21", kind: "milestone", track: "context",
       title: "PJM asks FERC to dismiss Exelon’s capacity-auction complaint",
       body: "PJM says Exelon has not met its burden of proof, and that it will submit several section 205 filings in 2027 under its own road map. It adds: “PJM recognizes that there may be benefits to a prompt auction.” PJM’s Market Monitor also opposes a prompt auction and supports “a short, defined delay of the 2030/2031 BRA”. The PJM Power Providers Group and EPSA, Talen, Constellation, Vistra, NRG and Advanced Energy United ask FERC to reject the complaint. The New Jersey Board of Public Utilities supports it and asks that data centers bear the capacity costs they cause. Consumer advocates from Delaware, Illinois, Maryland and New Jersey back Exelon’s claim and ask FERC to postpone the May 2027 auction. Pennsylvania’s consumer advocate agrees with Exelon on the problems, calls a prompt auction insufficient on its own and asks FERC to extend the price cap. Exelon wants an order by Jan 31, 2027.",
@@ -2946,6 +2963,12 @@ window.FERC_DATA = (function () {
       body: "FERC’s Dec 21 combined notice sets 5 p.m. Eastern on Jan 5, 2027 for comments in EL27-27, where the PJM states ask FERC to find PJM’s Operating Agreement unjust and unreasonable and make the stakeholder process advisory.",
       doc: "pjm-governance/complaint-el27-27-pjm-states",
       src: ["cnf1221", "pjmstates1216"],
+    },
+    {
+      date: "Jan 8, 2027", iso: "2027-01-08", kind: "deadline", track: "context",
+      title: "Comments due on MISO’s reliability answer and PSE&G’s data center agreement",
+      body: "FERC’s Dec 18 combined notice sets 5 p.m. Eastern on Jan 8, 2027 for comments on MISO’s answer to the staff letter in ER26-3650-001 and on PSE&G’s Transmission Extension Agreement in ER27-868.",
+      src: ["cnf1218", "miso1218", "pseg1218"],
     },
     {
       date: "Jan 11, 2027", iso: "2027-01-11", kind: "deadline", track: "context",
@@ -3461,6 +3484,11 @@ window.FERC_DATA = (function () {
       name: "Juan Arteaga", affil: "Enverus Intelligence Research", lean: "center",
       take: "Graded regional readiness two days before FERC granted the abeyances and put SPP alone at the front: \u201cthe only region with FERC-approved large-load tariffs.\u201d The uncomfortable part is the mismatch he names, that \u201clarge-load development is concentrating in markets where key interconnection and cost-allocation rules are still evolving.\u201d",
       src: ["enverus"],
+    },
+    {
+      name: "Modo Energy", affil: "William Rawlings",
+      take: "Counted how often past prices would have crossed the levels at which three operators propose to cut non-firm large loads. On real-time prices since July 2023, that is 246 hours a year at the average MISO hub ($100/MWh), 164 at the average NYISO zone ($200/MWh) and 94 at ISO-NE’s Internal Hub ($250/MWh). These are Modo’s estimates, not the operators’, and a single site’s hours would differ.",
+      src: ["modo1119"],
     },
     {
       name: "Travis Kavulla", affil: "American Affairs · NRG", lean: "right",

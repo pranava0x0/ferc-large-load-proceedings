@@ -1,0 +1,82 @@
+{
+ "slug": "rec-20261218-5278",
+ "plain": "A New Jersey utility asks FERC to approve its contract with a data center developer whose name is blacked out. The developer must put up cash or a bank guarantee worth 120 percent of the estimated cost of the new power lines. It earns that back over ten years as the data center pays to use the grid. If the project is dropped or uses too little power, the utility keeps what has not been earned back.",
+ "summary": "PSE&G files its Transmission Extension Agreement with an unnamed New Jersey data center developer on Dec 18, 2026 as Rate Schedule No. TEA-1. The customer posts cash or a letter of credit equal to 120% of the estimated transmission cost, recovered over ten years from actual transmission revenue. The customer's name, the project's size and the dollar amounts are redacted.",
+ "ask": "Accept the agreement as filed, without suspension or hearing, effective Feb 17, 2027.",
+ "points": [
+  {
+   "point": "PSE&G says current rules leave its other customers exposed if a large project fails.",
+   "quote": "The existing regulatory framework does not provide comparable financial protections for PSE&G’s existing customers against these risks.",
+   "pg": 2,
+   "reform": "cost"
+  },
+  {
+   "point": "The customer secures 120% of the estimated cost of the transmission work.",
+   "quote": "secured by cash or a letter of credit equal to 120% of the estimated cost of the Transmission Extension Work",
+   "pg": 2,
+   "reform": "cost"
+  },
+  {
+   "point": "The security comes back over ten years, as the customer's load produces transmission revenue.",
+   "quote": "The Deposit Security is reduced or refunded through Annual Adjustments based on actual transmission revenue collected from the Customer over the ten-year Deposit Reimbursement Period.",
+   "pg": 17,
+   "reform": "cost"
+  },
+  {
+   "point": "PSE&G keeps whatever has not been refunded when the ten years end.",
+   "quote": "retention of any security not refunded by the end of the ten-year period",
+   "pg": 3,
+   "reform": "cost"
+  },
+  {
+   "point": "If the agreement ends before the refund period starts, the customer owes the cost plus 20%.",
+   "quote": "the Termination Payment is the Deposit committed and/or incurred for the Transmission Extension Work plus a mark-up of 20% of this amount.",
+   "pg": 9,
+   "reform": "cost"
+  },
+  {
+   "point": "Money kept beyond actual cost goes back to customers through lower transmission rates.",
+   "quote": "will be credited to FERC Account 566 (Miscellaneous Transmission Expenses), which will reduce PSE&G’s Annual Transmission Revenue Requirement",
+   "pg": 10,
+   "reform": "cost"
+  },
+  {
+   "point": "PSE&G says the agreement stands apart from the show cause order.",
+   "quote": "Accepting this executed TEA will not affect or prejudge outcome of the Commission’s June 2026 Show Cause Order proceeding",
+   "pg": 17
+  },
+  {
+   "point": "It offers to negotiate similar terms with similar customers.",
+   "quote": "PSE&G is prepared to negotiate comparable terms with similarly situated customers seeking comparable service, subject to the facts and costs of each project.",
+   "pg": 19
+  }
+ ],
+ "throughLine": {
+  "relation": "parallel",
+  "anchors": [
+   "e-7-cost-recovery-agreement"
+  ],
+  "text": "A single-customer version of the protections the PJM show cause order wants in the tariff: security for upgrade costs, and what is owed if the load does not arrive."
+ },
+ "themes": [
+  "cost",
+  "credit",
+  "retail"
+ ],
+ "figures": [
+  {
+   "label": "Security, as a share of estimated transmission cost",
+   "value": 120,
+   "unit": "percent",
+   "quote": "equal to 120% of the estimated cost of the Transmission Extension Work",
+   "pg": 2
+  },
+  {
+   "label": "Mark-up on cost if the agreement ends early",
+   "value": 20,
+   "unit": "percent",
+   "quote": "plus a mark-up of 20% of this amount.",
+   "pg": 9
+  }
+ ]
+}

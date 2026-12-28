@@ -32,6 +32,7 @@
   "nerc-computational-load": "NERC computational load",
   "cheyenne-load-agreements": "Cheyenne Light agreements",
   "pjm-aes-ohio-piqua": "AES Ohio data center",
+  "pjm-pseg-tea": "PSE&G data center",
   "spp-swepco-demand-charge": "SWEPCO demand charge",
   "miso-long-range-complaint": "MISO portfolio complaint",
   "senate-oversight": "Senate oversight hearing",
@@ -1426,6 +1427,25 @@
    ],
    "groups": [
     "sc-spp"
+   ]
+  },
+  {
+   "id": "voice-29e1f2eac1",
+   "kind": "voice",
+   "who": "Modo Energy",
+   "affil": "William Rawlings",
+   "text": "Counted how often past prices would have crossed the levels at which three operators propose to cut non-firm large loads. On real-time prices since July 2023, that is 246 hours a year at the average MISO hub ($100/MWh), 164 at the average NYISO zone ($200/MWh) and 94 at ISO-NE’s Internal Hub ($250/MWh). These are Modo’s estimates, not the operators’, and a single site’s hours would differ.",
+   "src": [
+    "modo1119"
+   ],
+   "date": "2026-11-19",
+   "themes": [
+    "flex"
+   ],
+   "groups": [
+    "sc-miso",
+    "sc-isone",
+    "sc-nyiso"
    ]
   },
   {

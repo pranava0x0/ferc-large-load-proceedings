@@ -943,3 +943,7 @@ of price triggers showed the MISO reading had left out its $100/MWh trigger.
 leads, each checked against the filings. Two comparison rows, seven positions on BAAJA and one Timeline entry came of it. What was worth it:
 searching the filing text for BAAJA found 64 filings that cite it, and both sides of the dispute over charging embedded plus incremental cost.
 A filing takes one position with a stance; a second position from it goes in without one.
+
+**2026-12-27 (two leads from public commentary).** Main loop only, no subagents: PSE&G's New Jersey data center agreement (ER27-868) read and added, and a
+count of curtailment hours traced to Modo Energy. What was worth it: tracing the number to its source. It is an outside estimate from past prices and
+passes 200 hours in MISO only, so it went in as a voice and not as an operator's figure.

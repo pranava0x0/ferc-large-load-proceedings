@@ -20010,6 +20010,53 @@
   }
  },
  {
+  "accession": "20261218-5278",
+  "dockets": [
+   "ER27-868-000"
+  ],
+  "filed": "2026-12-18",
+  "filer": "Public Service Electric and Gas Company",
+  "description": "Public Service Electric and Gas Company submits tariff filing per 35.12: Initial Filing of Rate Schedule No. TEA-1 to be effective 2/17/2027 under ER27-868 Filing Type : 395",
+  "title": "Initial Filing of Rate Schedule No. TEA-1",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-5278",
+  "files": [
+   {
+    "label": "Public-Transmittal Letter PSEG RS TEA-1 Final_Redacted.pdf",
+    "bytes": 505969,
+    "sha256": "740c977b58ce9f02e7ee3dd61fb0b956f887f82bc01b9ecaec371225f08bb50f",
+    "text": "sources/filings/text/20261218-5278_001.txt",
+    "pages": 22
+   },
+   {
+    "label": "Attachment A - PSEG SmartConnect Process.pdf",
+    "bytes": 129144,
+    "sha256": "36d15c007fad646c9d18885e0d0aaf02a295642a10f701ec2efcec8875c37c4d",
+    "text": "sources/filings/text/20261218-5278_002.txt",
+    "pages": 2
+   },
+   {
+    "label": "Attachment B - Form of Protective Agreement.pdf",
+    "bytes": 171766,
+    "sha256": "777dad2af28cc50a20d8f8b57fbd4b07b003e90bd0eccf04b7e8bbb66af4632b",
+    "text": "sources/filings/text/20261218-5278_003.txt",
+    "pages": 8
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 850424,
+    "sha256": "81a2ce85d63f9e8afcb5b7d0ee3d0aa2f7adb962bc0965f1ebec85cabc00ee35",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Public Service Electric and Gas Company"
+   ]
+  }
+ },
+ {
   "accession": "20261218-5407",
   "dockets": [
    "ER27-484-000"

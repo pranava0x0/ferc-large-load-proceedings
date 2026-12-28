@@ -1514,6 +1514,19 @@
         "procedural notice": 1
       },
       "recordAccessions": []
+    },
+    {
+      "docket": "ER27-868-000",
+      "sourceUrl": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER27-868&sub_docket=000",
+      "scope": "related",
+      "status": "sheet read in full on Dec 27; rows not individually reviewed",
+      "totalRows": 3,
+      "rowsRead": 3,
+      "classificationCounts": {
+        "for review": 2,
+        "procedural notice": 1
+      },
+      "recordAccessions": []
     }
   ],
   "records": {
@@ -5362,6 +5375,7 @@
     "Dec 18 sweep (Dec 17 to 18): 29 new rows, 9 with documents, all late Dec 17 filings in RD27-3, ER27-526/EL26-70 and ER27-532/EL26-71; 20261217-5462 file list showed no download link after five tries.",
     "Dec 19: first full reads of EL27-21-000, EL27-27-000, ER27-520-001, ER27-529-001, ER26-3531-001, ER26-3650-001 and ER27-815-000, added to the sweep baseline; AD26-8-000 read for its post-conference comments (not added).",
     "Dec 22 sweep of all 77 sheets; every row since Dec 18 read or recorded",
-    "Dec 27: first full reads of EL25-109-000, ER27-369-000 and ER27-852-000, added to the sweep baseline after a search of every Dec 17, 2026 filing that mentions large loads. EL27-7-000 read for its Dec 17 answers (not added)."
+    "Dec 27: first full reads of EL25-109-000, ER27-369-000 and ER27-852-000, added to the sweep baseline after a search of every Dec 17, 2026 filing that mentions large loads. EL27-7-000 read for its Dec 17 answers (not added).",
+    "Dec 27: first full read of ER27-868-000 (PSE&G), added to the sweep baseline."
   ]
 }

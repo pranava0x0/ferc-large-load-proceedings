@@ -657,6 +657,25 @@
    }
   },
   {
+   "id": "pjm-pseg-tea",
+   "title": "PSE&G's transmission extension agreement for a New Jersey data center",
+   "short": "PSE&G data center",
+   "docket": "ER27-868-000",
+   "about": "PSE&G asks FERC to approve its agreement with an unnamed data center developer in New Jersey. The developer secures 120% of the estimated cost of the transmission work and earns that security back over ten years through the transmission charges its load generates.",
+   "status": "Filed Dec 18, 2026. Comments are due Jan 8, 2027 at 5 p.m. Eastern. PSE&G asks for a Feb 17, 2027 effective date.",
+   "kind": "related",
+   "match": [
+    "ER27-868"
+   ],
+   "link": {
+    "relation": "parallel",
+    "anchors": [
+     "e-7-cost-recovery-agreement"
+    ],
+    "text": "A single-customer version of the cost recovery terms the PJM show cause order asks for in the tariff. PSE&G says it filed the agreement independently of that order."
+   }
+  },
+  {
    "id": "spp-swepco-demand-charge",
    "title": "SWEPCO's change to how it bills wholesale customers for peak demand",
    "short": "SWEPCO demand charge",
