@@ -13528,6 +13528,198 @@
    ],
    "date": null,
    "themes": []
+  },
+  {
+   "id": "filed-a0d5eb31f2",
+   "kind": "filed",
+   "who": "Organization of MISO States, Inc.",
+   "title": "Organization of MISO States says MISO's pricing falls short of the new federal law",
+   "text": "OMS reads BAAJA as barring rates that charge computational loads less than embedded plus incremental expansion costs. It says MISO's proposal lets large loads pay less than both, so FERC cannot let it take effect until the cost allocation is fixed.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5202",
+   "locator": "PDF p. 18",
+   "docs": [
+    {
+     "slug": "filing-er27-526-miso-large-loads",
+     "group": "miso-large-load"
+    },
+    {
+     "slug": "rec-20261216-5202",
+     "group": "sc-miso"
+    }
+   ],
+   "groups": [
+    "miso-large-load",
+    "sc-miso"
+   ],
+   "date": null,
+   "themes": [
+    "cost",
+    "retail"
+   ]
+  },
+  {
+   "id": "filed-6576956fd8",
+   "kind": "filed",
+   "who": "Community Organizations and Clean Energy Advocates",
+   "title": "Community and clean energy groups say MISO's upgrade charge breaks the new federal law",
+   "text": "The groups say BAAJA requires large loads to pay both the regular transmission rate and the cost of their upgrades. MISO and its transmission owners would charge only the upgrade cost above what the regular rate brings in, and the groups ask FERC to reject the filing on that basis alone.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5393",
+   "locator": "PDF p. 11",
+   "docs": [
+    {
+     "slug": "filing-er27-526-miso-large-loads",
+     "group": "miso-large-load"
+    },
+    {
+     "slug": "rec-20261216-5393",
+     "group": "miso-large-load"
+    }
+   ],
+   "groups": [
+    "miso-large-load",
+    "sc-miso"
+   ],
+   "date": null,
+   "themes": [
+    "cost"
+   ]
+  },
+  {
+   "id": "filed-5acbb3d55c",
+   "kind": "filed",
+   "who": "Coalition of MISO Transmission Customers, Industrial Energy Consumers of America, Louisiana Energy Users Group, Illinois Industrial Energy Consumers, Texas Industrial Energy Consumers, Association of Businesses Advocating Tariff Equity and NIPSCO Large Customer Group",
+   "title": "Industrial customers say charging factories for both kinds of cost breaks FERC policy",
+   "text": "The groups say BAAJA changes transmission pricing only for computational loads. For everyone else, they say FERC's 1994 policy still allows the higher of embedded or incremental cost and not the sum, so MISO's direct assignment option is improper for traditional industrial loads.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5301",
+   "locator": "PDF pp. 2 and 8",
+   "docs": [
+    {
+     "slug": "filing-er27-526-miso-large-loads",
+     "group": "miso-large-load"
+    },
+    {
+     "slug": "rec-20261216-5301",
+     "group": "miso-large-load"
+    }
+   ],
+   "groups": [
+    "miso-large-load",
+    "sc-miso"
+   ],
+   "date": null,
+   "themes": [
+    "cost"
+   ]
+  },
+  {
+   "id": "filed-824837ba46",
+   "kind": "filed",
+   "who": "ISO New England and the Participating Transmission Owners",
+   "title": "New England transmission owners say FERC policy still bars charging both costs",
+   "text": "The transmission owners say FERC's current policy does not let them charge a customer the full upgrade cost and the full regular rate together. They say BAAJA directs a change only for computational loads, and that they can file again once FERC updates its policy.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-5407",
+   "locator": "PDF pp. 73 and 74",
+   "docs": [
+    {
+     "slug": "filing-er27-484-isone-large-loads",
+     "group": "isone-large-load"
+    },
+    {
+     "slug": "rec-20261218-5407",
+     "group": "isone-large-load"
+    }
+   ],
+   "groups": [
+    "isone-large-load",
+    "sc-isone"
+   ],
+   "date": null,
+   "themes": [
+    "cost"
+   ]
+  },
+  {
+   "id": "filed-65de461d6f",
+   "kind": "filed",
+   "who": "Data Center Coalition",
+   "title": "Data Center Coalition says the new law leaves power supply conditions to the states",
+   "text": "The coalition says BAAJA lets a state condition retail service to a data center on procuring new generation. It argues that this confirms ISO-NE cannot impose a similar condition through its FERC tariff.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5255",
+   "locator": "PDF p. 27",
+   "docs": [
+    {
+     "slug": "filing-er27-484-isone-large-loads",
+     "group": "isone-large-load"
+    },
+    {
+     "slug": "rec-20261204-5255",
+     "group": "isone-large-load"
+    }
+   ],
+   "groups": [
+    "isone-large-load",
+    "sc-isone"
+   ],
+   "date": null,
+   "themes": [
+    "retail"
+   ]
+  },
+  {
+   "id": "filed-3a7d11550d",
+   "kind": "filed",
+   "who": "Potomac Economics, Ltd.",
+   "title": "New York's market monitor says bring-your-own-generation rules belong to the states",
+   "text": "The market monitor says BAAJA recognizes state authority to require large loads to bring new generation. It says that suggests NYISO should not impose a requirement of that kind across its market.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5475",
+   "locator": "PDF p. 6",
+   "docs": [
+    {
+     "slug": "filing-er27-517-nyiso-large-loads",
+     "group": "nyiso-large-load"
+    },
+    {
+     "slug": "rec-20261214-5475",
+     "group": "nyiso-large-load"
+    }
+   ],
+   "groups": [
+    "nyiso-large-load",
+    "sc-nyiso"
+   ],
+   "date": null,
+   "themes": [
+    "proximate",
+    "retail"
+   ]
+  },
+  {
+   "id": "filed-fd7c83dc61",
+   "kind": "filed",
+   "who": "Antora Energy, Inc.",
+   "title": "Antora says the new law requires a cheaper non-firm service in California",
+   "text": "Antora says BAAJA requires a lower cost of transmission service for computational load customers that choose non-firm service. It says CAISO's tariff has no such service on a permanent basis and that FERC must act on the gap.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5383",
+   "locator": "PDF p. 11",
+   "docs": [
+    {
+     "slug": "rec-20261116-5343",
+     "group": "caiso-large-load"
+    },
+    {
+     "slug": "rec-20261216-5383",
+     "group": "caiso-large-load"
+    }
+   ],
+   "groups": [
+    "caiso-large-load",
+    "sc-caiso"
+   ],
+   "date": null,
+   "themes": [
+    "cost",
+    "flex"
+   ]
   }
  ]
 }

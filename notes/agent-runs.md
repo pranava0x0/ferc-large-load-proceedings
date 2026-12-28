@@ -938,3 +938,8 @@ SWEPCO's Dec 7 answer beside the cooperative's kept a one-sided claim about data
 **2026-12-27 (focus check on PR 70).** Main loop only, no subagents: public commentary on the cases compared with the site, each point
 checked against the filings. Eight SPP readings, two comparison rows and one deadline came of it. What was worth it: the comparison
 of price triggers showed the MISO reading had left out its $100/MWh trigger.
+
+**2026-12-27 (wider commentary pass on PR 70).** Main loop only, no subagents: law firm, think tank, trade press and social commentary used as
+leads, each checked against the filings. Two comparison rows, seven positions on BAAJA and one Timeline entry came of it. What was worth it:
+searching the filing text for BAAJA found 64 filings that cite it, and both sides of the dispute over charging embedded plus incremental cost.
+A filing takes one position with a stance; a second position from it goes in without one.
