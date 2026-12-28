@@ -1892,6 +1892,16 @@ window.FERC_DATA = (function () {
       url: "https://insidelines.pjm.com/pjms-adam-keech-outlines-market-reform-roadmap/", published: "2026-12-17", captured: "2026-12-17",
       note: "Read on the page. Statement by Adam Keech, PJM Senior Vice President, Market Services. The road map itself was not read.",
     },
+    pjmil1216: {
+      label: "“We Are at a Reliability Crossroads”", short: "PJM Inside Lines", org: "PJM Inside Lines (Mike Bryson)", tier: "secondary",
+      url: "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/", published: "2026-12-16", captured: "2026-12-27",
+      note: "Read on the page. By Mike Bryson, PJM Senior Vice President, Operations. Span in sources/news-evidence.json.",
+    },
+    apcbaaja1208: {
+      label: "“Changing goal posts: What BAAJA means for pending RTO/ISO large load filings”", short: "Ashurst Perkins Coie", org: "Ashurst Perkins Coie (Jane Rueger, Jessica Lynch and Jacob Neeley)", tier: "secondary",
+      url: "https://www.ashurstperkinscoie.com/en/insights/what-baaja-means-for-pending-rto-iso-large-load-filings/", published: "2026-12-08", captured: "2026-12-27",
+      note: "Law firm analysis, read on the page. It compares each region’s cost recovery design with section 2107.",
+    },
     cgep1211: {
       label: "“Grid operators prioritize affordability in addressing large load growth”", short: "Columbia CGEP", org: "Columbia University Center on Global Energy Policy (Neil Chatterjee with Douglas Arent)", tier: "secondary",
       url: "https://www.energypolicy.columbia.edu/grid-operators-prioritize-affordability-in-addressing-large-load-growth/", published: "2026-12-11", captured: "2026-12-17",
@@ -2756,9 +2766,9 @@ window.FERC_DATA = (function () {
     {
       date: "Dec 3, 2026", iso: "2026-12-03", kind: "milestone", track: "context",
       title: "BAAJA becomes law, with a 90-day order to FERC on data center transmission pricing",
-      body: "The Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347) becomes Public Law 119-155. Two sections reach the proceedings tracked here. Section 2107 gives FERC 90 days to revise its 1994 transmission pricing policy statement so that utilities charge eligible computational load customers “the embedded cost and a reasonable assessment, as determined by the Commission, of the incremental cost of transmission service”, and to issue a proposed rule; the final rule is due within a year of the proposal. It also adds Federal Power Act section 229, which bars charging other customers a data center’s retail incremental cost. Section 2116 amends Federal Power Act sections 205 and 206 to say that “the Commission has jurisdiction over the corporate governance of a Transmission Organization.” The 90 days run to about March 3, 2027. On Dec 17 Chairman Laura V. Swett named Michael Haddad Special Advisor to lead FERC’s BAAJA implementation: “His leadership will help FERC fulfill BAAJA’s promise and make the most of this historic opportunity for America to build better and faster.”",
+      body: "The Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347) becomes Public Law 119-155. Two sections reach the proceedings tracked here. Section 2107 gives FERC 90 days to revise its 1994 transmission pricing policy statement so that utilities charge eligible computational load customers “the embedded cost and a reasonable assessment, as determined by the Commission, of the incremental cost of transmission service”, and to issue a proposed rule; the final rule is due within a year of the proposal. Customers that choose non-firm service must get a lower cost. It also adds Federal Power Act section 229, which bars charging other customers a data center’s retail incremental cost. Section 2116 amends Federal Power Act sections 205 and 206 to say that “the Commission has jurisdiction over the corporate governance of a Transmission Organization.” The 90 days run to about March 3, 2027. On Dec 17 Chairman Laura V. Swett named Michael Haddad Special Advisor to lead FERC’s BAAJA implementation: “His leadership will help FERC fulfill BAAJA’s promise and make the most of this historic opportunity for America to build better and faster.”",
       doc: "baaja/hr2347-baaja-enrolled",
-      src: ["baaja1203", "fercpr1217"],
+      src: ["baaja1203", "fercpr1217", "apcbaaja1208"],
     },
     {
       date: "Dec 4, 2026", iso: "2026-12-04", kind: "milestone", track: "sc6",
@@ -2843,6 +2853,12 @@ window.FERC_DATA = (function () {
       body: "The governors or states of all 13 PJM states, the District of Columbia and the Organization of PJM States file the Complaint of the PJM States against PJM in a new docket, EL27-27-000. It asks FERC to find under section 206 that PJM’s Operating Agreement is unjust and unreasonable and no longer meets Order No. 2000’s independence principle, and to set a replacement. The complaint says “PJM’s governing structure prevents it from making the reforms necessary to resolve the region’s affordability and reliability challenges.” Its preferred remedy: “The PJM States strongly recommend that the Commission make the PJM stakeholder process advisory”, leaving PJM alone to file under section 205 on the Operating Agreement. It is filed ahead of the Members’ package, “which we expect to be filed in the coming weeks”, and asks FERC to consolidate the two if it has not acted on the complaint first. It cites section 2116 of BAAJA for FERC’s authority over governance. Virginia Gov. Abigail Spanberger: “The organization that controls our grid should be focused on the public interest, not profits for private corporations.” Jeff Dennis read the timing this way: “The states explain that filing this complaint now gives FERC legal options to not just reject what it gets from PJM (expected in the ‘coming weeks’), but to also order reforms it believes are necessary.”",
       doc: "pjm-governance/complaint-el27-27-pjm-states",
       src: ["pjmstates1216", "va1216", "dennisx1216", "rtoi1216gov", "baaja1203"],
+    },
+    {
+      date: "Dec 16, 2026", iso: "2026-12-16c", kind: "milestone", track: "context",
+      title: "PJM warns that controlled outages could come as early as summer 2027",
+      body: "Mike Bryson, PJM’s senior vice president for operations, writes on PJM Inside Lines that data centers and other large users are adding demand faster than the region is adding power plants and lines. He says temporary, controlled customer outages are possible in the most constrained areas, with the near-term concern greatest in parts of Maryland, Washington, D.C., and Northern Virginia: “that risk could emerge as early as the summer of 2027”. He calls them a last resort and asks for a dependable way to cut new large users, or move them to backup power, before residential customers lose service.",
+      src: ["pjmil1216"],
     },
     {
       date: "Dec 17, 2026", iso: "2026-12-17", kind: "milestone", track: "context",

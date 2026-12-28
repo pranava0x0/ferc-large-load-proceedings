@@ -371,6 +371,13 @@ readings of comments on them, two comparison rows (what cuts non-firm service, a
 - **Other December comments on SPP with no reading (medium).** NAM (20261207-5195, 44 pages), Crusoe (20261221-5369) and Invenergy (20261221-5454).
 - **Netting for generation in front of the meter (medium).** The site covers behind-the-meter netting. Check which filings treat a
   nearby generator on the grid side the same way.
+- **SPP's upgrade cost workbook (medium).** Attachment A to the Dec 1 supplement in ER27-577 (20261201-5176) is a spreadsheet the fetch tool did
+  not capture. It should show how many past requests would have passed the proposed limit, and by how much.
+- **CHILLS order in ER26-3685 (medium).** Commentary cites 197 FERC ¶ 61,155. Confirm it on eLibrary and decide whether to track it.
+- **How the filings fit BAAJA section 2107 (high).** The `addon` row shows who charges only the gap between upgrade cost and regular
+  charges. Update it when FERC revises its pricing policy, due about Mar 3, 2027.
+- **Three leads from the Dec 27 commentary pass (low).** The split over CAISO's large load definition, the motion to consolidate MISO's
+  cases (20261208-5081), and PJM's Dec 22 answer in ER27-454.
 - **Load forecast scrutiny and falling demand response (medium).** PJM's 2029/30 auction report is on the Timeline. Trace what its
   demand response offers did and why before writing about it, and collect what each June 18 informational report says on forecasts.
 - **What the June 18 rehearing order's baseline means outside PJM (low).** Commenters cite it in the SPP docket (Voltus, 20261221-5285, p. 5).
