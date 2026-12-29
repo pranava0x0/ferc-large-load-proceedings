@@ -1,6 +1,6 @@
 {
  "slug": "rec-20261218-5278",
- "plain": "A New Jersey utility asks FERC to approve its contract with a data center developer whose name is blacked out. The developer must put up cash or a bank guarantee worth 120 percent of the estimated cost of the new power lines. It earns that back over ten years as the data center pays to use the grid. If the project is dropped or uses too little power, the utility keeps what has not been earned back.",
+ "plain": "A New Jersey utility asks FERC to approve its contract with a data center developer whose name is blacked out. The developer must put up cash or a bank guarantee worth 120 percent of the estimated cost of the new power lines. It earns that back over ten years as the data center pays to use the grid. If the project is dropped before the refunds start, the developer owes the cost plus 20 percent. After that, the utility keeps whatever has not been earned back.",
  "summary": "PSE&G files its Transmission Extension Agreement with an unnamed New Jersey data center developer on Dec 18, 2026 as Rate Schedule No. TEA-1. The customer posts cash or a letter of credit equal to 120% of the estimated transmission cost, recovered over ten years from actual transmission revenue. The customer's name, the project's size and the dollar amounts are redacted.",
  "ask": "Accept the agreement as filed, without suspension or hearing, effective Feb 17, 2027.",
  "points": [
@@ -72,7 +72,7 @@
    "pg": 2
   },
   {
-   "label": "Mark-up on cost if the agreement ends early",
+   "label": "Mark-up on cost if the agreement ends before the refund period starts",
    "value": 20,
    "unit": "percent",
    "quote": "plus a mark-up of 20% of this amount.",

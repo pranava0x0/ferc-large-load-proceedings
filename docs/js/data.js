@@ -1684,7 +1684,7 @@ window.FERC_DATA = (function () {
     pseg1218: {
       label: "PSE&G Transmission Extension Agreement, ER27-868-000", short: "PSE&G filing", org: "Public Service Electric and Gas Company (filed at FERC, accession 20261218-5278)",
       tier: "secondary", url: "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261218-5278",
-      published: "2026-12-18", captured: "2026-12-27", note: "Twenty-two-page letter, public version; customer name, project size and dollar amounts are redacted. Text committed as sources/filings/text/20261218-5278_001.txt.",
+      published: "2026-12-18", captured: "2026-12-27", note: "Twenty-two-page letter, public version; customer name, project size and dollar amounts are redacted. Text committed as sources/filings/text/20261218-5278_001.txt; pages 1 and 8 have no extractable text, so read those on eLibrary.",
     },
     etec1217: {
       label: "Answer of East Texas Electric Cooperative, ER27-369-000", short: "East Texas cooperative answer", org: "East Texas Electric Cooperative (filed at FERC, accession 20261217-5406)",
@@ -1905,7 +1905,7 @@ window.FERC_DATA = (function () {
     modo1119: {
       label: "“How five grid operators answered FERC’s large load show cause orders”", short: "Modo Energy", org: "Modo Energy (William Rawlings)", tier: "secondary",
       url: "https://modoenergy.com/research/en/ferc-large-load-show-cause-orders-grid-operator-responses", published: "2026-11-19", captured: "2026-12-27",
-      note: "Market data firm’s analysis, read on the page. The hours are its own count from past real-time prices, not figures from the filings. SPP is not covered. Span in sources/voices-evidence.json.",
+      note: "Market data firm’s analysis, read on the page. The hours are its own count from past real-time prices. SPP is not covered. Span in sources/voices-evidence.json.",
     },
     apcbaaja1208: {
       label: "“Changing goal posts: What BAAJA means for pending RTO/ISO large load filings”", short: "Ashurst Perkins Coie", org: "Ashurst Perkins Coie (Jane Rueger, Jessica Lynch and Jacob Neeley)", tier: "secondary",
@@ -3487,7 +3487,7 @@ window.FERC_DATA = (function () {
     },
     {
       name: "Modo Energy", affil: "William Rawlings",
-      take: "Counted how often past prices would have crossed the levels at which three operators propose to cut non-firm large loads. On real-time prices since July 2023, that is 246 hours a year at the average MISO hub ($100/MWh), 164 at the average NYISO zone ($200/MWh) and 94 at ISO-NE’s Internal Hub ($250/MWh). These are Modo’s estimates, not the operators’, and a single site’s hours would differ.",
+      take: "Counted how often past prices would have crossed the levels at which three operators propose to cut non-firm large loads. On real-time prices since July 2023, that is 246 hours a year at the average MISO hub ($100/MWh), 164 at the average NYISO zone ($200/MWh) and 94 at ISO-NE’s Internal Hub ($250/MWh). These are Modo’s own estimates, and a single site’s hours would differ.",
       src: ["modo1119"],
     },
     {

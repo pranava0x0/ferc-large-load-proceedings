@@ -1430,11 +1430,11 @@
    ]
   },
   {
-   "id": "voice-29e1f2eac1",
+   "id": "voice-e63bfd1dd7",
    "kind": "voice",
    "who": "Modo Energy",
    "affil": "William Rawlings",
-   "text": "Counted how often past prices would have crossed the levels at which three operators propose to cut non-firm large loads. On real-time prices since July 2023, that is 246 hours a year at the average MISO hub ($100/MWh), 164 at the average NYISO zone ($200/MWh) and 94 at ISO-NE’s Internal Hub ($250/MWh). These are Modo’s estimates, not the operators’, and a single site’s hours would differ.",
+   "text": "Counted how often past prices would have crossed the levels at which three operators propose to cut non-firm large loads. On real-time prices since July 2023, that is 246 hours a year at the average MISO hub ($100/MWh), 164 at the average NYISO zone ($200/MWh) and 94 at ISO-NE’s Internal Hub ($250/MWh). These are Modo’s own estimates, and a single site’s hours would differ.",
    "src": [
     "modo1119"
    ],
