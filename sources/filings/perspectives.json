@@ -7421,5 +7421,690 @@
     "quote": "BAAJA also requires the Commission to act to address this deficiency in CAISO’s tariff",
     "quote_page": 11,
     "target": "CAISO's large load filing"
+  },
+  {
+    "slugs": [
+      "order-er26-3380-pjm-backstop",
+      "rec-20261029-5295"
+    ],
+    "theme": "Who pays",
+    "title": "East Kentucky asks FERC to credit utilities that already own enough power",
+    "speaker": "East Kentucky Power Cooperative, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The cooperative asks FERC to rehear its approval of PJM's backstop purchase. It says the order never explained why a utility's own existing power supply can be ignored when its share of the cost is set, or whether costs fall on every utility in a zone by default.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261029-5295",
+    "locator": "PDF p. 1",
+    "stance": "opposes in part",
+    "quote": "The Commission erred in accepting aspects of the RBP Proposal without adequately addressing EKPC’s cost-causation objections.",
+    "quote_page": 1,
+    "target": "FERC's order accepting PJM's backstop procurement"
+  },
+  {
+    "slugs": [
+      "rec-20261127-5060",
+      "rec-20261216-5374"
+    ],
+    "theme": "Who pays",
+    "title": "West Virginia regulators want new data center capacity costs kept apart",
+    "speaker": "Public Service Commission of West Virginia",
+    "kind": "state",
+    "relation": "direct",
+    "text": "The commission supports the complaint's aim of shielding existing customers. It asks FERC to weigh the capacity auction and the backstop purchase together, and to trace the cost of large loads without their own supply to both the utility and the state where they sit.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5374",
+    "locator": "PDF p. 4",
+    "stance": "supports with changes",
+    "quote": "Customers in one state should not bear net incremental capacity costs attributable to uncovered NLL in another state",
+    "quote_page": 4,
+    "target": "the consumer advocates' complaint over PJM's 2029/30 auction"
+  },
+  {
+    "slugs": [
+      "rec-20261127-5060",
+      "rec-20261209-5018"
+    ],
+    "theme": "Forecast risk",
+    "title": "Loudoun group asks which data center demand residents are paying for",
+    "speaker": "Loudoun Data Center Watch",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The Virginia group says announcements, permits and construction do not show when a data center will draw full power, yet the forecast drives what customers pay. If the auction closes first, it asks FERC to rule on forecasting and cost sharing and set a public timetable before the next one.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261209-5018",
+    "locator": "PDF p. 1",
+    "quote": "Loudoun residents should be able to see which demand they’re being asked to pay for and what backs it up.",
+    "quote_page": 1,
+    "target": "the consumer advocates' complaint over PJM's 2029/30 auction"
+  },
+  {
+    "slugs": [
+      "rec-20261127-5060",
+      "rec-20261208-5014"
+    ],
+    "theme": "Auction timing",
+    "title": "Maryland climate groups ask FERC to delay the auction until safeguards exist",
+    "speaker": "Third Act Maryland and the Center for Progressive Reform",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The groups back the complaint and ask FERC to hold the 2029/30 capacity auction until a large load registry, the backstop purchase and interim service rules are in place. They say running it sooner would charge Maryland customers for demand that may never appear.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261208-5014",
+    "locator": "PDF p. 2",
+    "stance": "supports",
+    "quote": "The commenters request that the Commission immediately order the delay of the capacity auction for the 2029/2030 delivery year",
+    "quote_page": 2,
+    "target": "the consumer advocates' complaint over PJM's 2029/30 auction"
+  },
+  {
+    "slugs": [
+      "rec-20261127-5060",
+      "rec-20261207-5129"
+    ],
+    "theme": "Auction timing",
+    "title": "Union of Concerned Scientists backs delaying PJM’s 2029/30 auction",
+    "speaker": "Union of Concerned Scientists",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The group supports postponing the auction. It cites a PJM consultant's finding that supply could fall about 11,000 MW short in 2030, and says a delay would leave time to build ways for computing loads to get supply outside the auction that sets regional prices.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5129",
+    "locator": "PDF p. 4",
+    "stance": "supports",
+    "quote": "To avoid irreparable harm of this auction creating these costs without adequate supply to ensure resource adequacy, the Commission should approve the requested postponement.",
+    "quote_page": 4,
+    "target": "the consumer advocates' complaint over PJM's 2029/30 auction"
+  },
+  {
+    "slugs": [
+      "rec-20261127-5060",
+      "rec-20261203-5058"
+    ],
+    "theme": "Auction timing",
+    "title": "Consumer advocates say waiting until January would make their case moot",
+    "speaker": "Ohio, Maryland, Pennsylvania, Delaware and Illinois consumer advocates",
+    "kind": "state",
+    "relation": "direct",
+    "text": "The advocates answer PJM's request for a January deadline. They say the auction would be over by then, and offer a trade: postpone the auction now and they would not object to later comments on the merits. They put the added cost at $5 billion to $10 billion.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5058",
+    "locator": "PDF p. 18",
+    "quote": "The most important and expedient concern right now is to postpone that auction before it is run.",
+    "quote_page": 18,
+    "target": "PJM's request for more time to answer"
+  },
+  {
+    "slugs": [
+      "rec-20261127-5060",
+      "rec-20261130-5432"
+    ],
+    "theme": "Auction timing",
+    "title": "PJM asks FERC to deny the complaint and keep the auction on schedule",
+    "speaker": "PJM Interconnection, L.L.C.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJM says the advocates have not shown its auction rules are unfair or that the load forecast is too uncertain to use. It says the complaint would drop all data center demand from the forecast, including sites already being served. If FERC does not deny it, PJM wants three more weeks to answer.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261130-5432",
+    "locator": "PDF p. 4",
+    "stance": "asks FERC to reject",
+    "quote": "the Complaint effectively asks the Commission to fundamentally alter the longstanding principles governing PJM’s load forecasting process",
+    "quote_page": 4,
+    "target": "the consumer advocates' complaint over PJM's 2029/30 auction"
+  },
+  {
+    "slugs": [
+      "filing-er26-3552-miso-zgia",
+      "rec-20261214-5464"
+    ],
+    "theme": "Procedure",
+    "title": "MISO opposes combining its three large load cases",
+    "speaker": "Midcontinent Independent System Operator, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "MISO asks FERC not to merge its zero-injection, resource study and reliability and service filings. It says each stands alone, that combining them would slow its plan for connecting large loads, and that critics would only repeat objections already on file.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5464",
+    "locator": "PDF p. 5",
+    "stance": "opposes",
+    "quote": "Consolidation should not be a tool for allowing specific protestors another opportunity to reprise objections",
+    "quote_page": 5,
+    "target": "the motion to combine MISO's large load cases"
+  },
+  {
+    "slugs": [
+      "filing-er26-3552-miso-zgia",
+      "rec-20261214-5465"
+    ],
+    "theme": "Interconnection timing",
+    "title": "Arkansas paper mill says its on-site generator is waiting on MISO’s new path",
+    "speaker": "Green Bay Packaging",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Green Bay Packaging is adding a turbine at its Morrilton, Arkansas mill to supply part of its own power. It says MISO paused its study to write these rules, and that further delay could cost it a federal tax credit award and put the expansion at risk.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5465",
+    "locator": "PDF p. 3",
+    "stance": "supports",
+    "quote": "it could lose the 48C award and jeopardize its expansion and the corresponding economic development in Arkansas",
+    "quote_page": 3,
+    "target": "MISO's zero-injection generator filing"
+  },
+  {
+    "slugs": [
+      "filing-er26-3552-miso-zgia",
+      "rec-20261214-5502"
+    ],
+    "theme": "Study design",
+    "title": "Community and clean energy groups say MISO’s answers leave gaps",
+    "speaker": "Michigan Environmental Justice Coalition, Sierra Club, NRDC and other groups",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The groups say MISO still offers no way to publish grid upgrade costs, no graduated penalties for sending unauthorized power to the grid, and no minimum standard for protective equipment. They add that the tariff studies losing the load but not losing the generator.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5502",
+    "locator": "PDF p. 3",
+    "stance": "opposes in part",
+    "quote": "MISO also did not articulate the immediate operating response, reporting regime, corrective action, and retesting before normal operation resumes after an unauthorized injection.",
+    "quote_page": 3,
+    "target": "MISO's answers to FERC's questions on its zero-injection filing"
+  },
+  {
+    "slugs": [
+      "filing-er26-3552-miso-zgia",
+      "rec-20260923-5148"
+    ],
+    "theme": "Generator access",
+    "title": "MISO says critics misread a deliberately narrow service",
+    "speaker": "Midcontinent Independent System Operator, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "MISO answers comments on its plan for generators that serve a load at the same substation. It says the service gives no general right to send power to the grid, that only one protest was filed, and that wider large load questions belong in later filings. It asks for approval without changes.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260923-5148",
+    "locator": "PDF p. 2",
+    "quote": "The remaining concerns do not demonstrate that MISO’s proposal is unjust or unreasonable.",
+    "quote_page": 2,
+    "target": "MISO's zero-injection generator filing"
+  },
+  {
+    "slugs": [
+      "filing-er26-3552-miso-zgia",
+      "rec-20260908-5257"
+    ],
+    "theme": "Generator access",
+    "title": "Solar industry group backs a 90-day path for on-site generation",
+    "speaker": "Solar Energy Industries Association",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The association asks FERC to accept the plan. It says a 90-day study for generators serving a load at the same substation would add supply faster without using capacity set aside for projects already in MISO's main queue or raising their costs.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260908-5257",
+    "locator": "PDF p. 1",
+    "stance": "supports",
+    "quote": "SEIA supports MISO’s ZGIA Proposal and urges the Commission to accept it.",
+    "quote_page": 1,
+    "target": "MISO's zero-injection generator filing"
+  },
+  {
+    "slugs": [
+      "filing-er26-3552-miso-zgia",
+      "rec-20260908-5266"
+    ],
+    "theme": "Queue access",
+    "title": "Google calls MISO’s on-site path a step and asks for wider queue reform",
+    "speaker": "Google LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Google supports the plan because generators near the load they serve put less strain on the grid. It says MISO should apply the same idea to its main queue, studying generators as they will really operate, so projects are not charged for upgrades they do not need.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260908-5266",
+    "locator": "PDF p. 6",
+    "stance": "supports with changes",
+    "quote": "By expediting the interconnection of electrically proximate load and generation, ZGIA is a step forward in that regard.",
+    "quote_page": 6,
+    "target": "MISO's zero-injection generator filing"
+  },
+  {
+    "slugs": [
+      "filing-er26-3552-miso-zgia",
+      "rec-20260908-5321"
+    ],
+    "theme": "Generator access",
+    "title": "MISO’s transmission owners support the on-site generator path",
+    "speaker": "MISO Transmission Owners",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The owners say the plan gives the region a limited, faster way to connect generators planned at the same substation as a load. They say it writes an existing practice into the tariff and keeps safeguards for the grid and for other projects in the queue.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260908-5321",
+    "locator": "PDF p. 3",
+    "stance": "supports",
+    "quote": "The MISO Transmission Owners support MISO’s proposed ZG Interconnection Service construct as a just and reasonable framework",
+    "quote_page": 3,
+    "target": "MISO's zero-injection generator filing"
+  },
+  {
+    "slugs": [
+      "filing-er26-3552-miso-zgia",
+      "rec-20260908-5332"
+    ],
+    "theme": "Generator access",
+    "title": "Advanced Energy United wants the on-site path timed with MISO’s paired study",
+    "speaker": "Advanced Energy United",
+    "kind": "party",
+    "relation": "direct",
+    "text": "United supports approval but asks that the rules take effect alongside MISO's separate study for new loads paired with new supply. It says it is unclear how the two would work together, including whether both could rely on the same models or the same grid capacity.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260908-5332",
+    "locator": "Word original (no page numbers)",
+    "stance": "supports with changes",
+    "quote": "United supports acceptance of the tariff revisions subject to a deferred implementation date",
+    "target": "MISO's zero-injection generator filing"
+  },
+  {
+    "slugs": [
+      "filing-er26-3650-miso-irr",
+      "rec-20260924-5153"
+    ],
+    "theme": "Reliability standards",
+    "title": "ON.energy asks for an end date on exemptions from ride-through rules",
+    "speaker": "ON Energy Storage, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The storage company asks FERC to set a date by which exempt large loads must be switched on, or lose the exemption. It also wants MISO to confirm that it will study exempt loads together for reliability problems before one occurs.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260924-5153",
+    "locator": "PDF p. 2",
+    "stance": "supports with changes",
+    "quote": "ON.energy asks the Commission to condition acceptance of MISO’s transition provisions on an outside energization date for Large Loads",
+    "quote_page": 2,
+    "target": "MISO's large load reliability requirements"
+  },
+  {
+    "slugs": [
+      "filing-er26-3650-miso-irr",
+      "rec-20260921-5084"
+    ],
+    "theme": "Reliability standards",
+    "title": "Rowan says compliance should fall on whoever controls the equipment",
+    "speaker": "Rowan Digital Infrastructure, LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The data center developer supports the aim but says the transmission customer should not answer for equipment it does not run. It asks for clear forecast standards with safe harbors while a site ramps up, and for exemptions based on signed contracts and equipment already bought.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260921-5084",
+    "locator": "PDF p. 1",
+    "stance": "supports with changes",
+    "quote": "Compliance responsibility should be assigned to the entity that owns, operates, or controls the equipment, information, or operating function at issue.",
+    "quote_page": 1,
+    "target": "MISO's large load reliability requirements"
+  },
+  {
+    "slugs": [
+      "filing-er26-3650-miso-irr",
+      "rec-20260918-5119"
+    ],
+    "theme": "Reliability standards",
+    "title": "NERC tells FERC how MISO’s rules line up with its national ones",
+    "speaker": "North American Electric Reliability Corporation and three regional entities",
+    "kind": "party",
+    "relation": "direct",
+    "text": "NERC and the three regional reliability bodies in MISO's area comment to inform the record. They describe their own work on registering computing loads and writing standards, due by the end of 2026, with rules on riding through disturbances planned for 2027.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260918-5119",
+    "locator": "PDF p. 3",
+    "quote": "The ERO Enterprise has been working urgently with stakeholders on clear and consistent measures to support the reliable interconnection of computational loads.",
+    "quote_page": 3,
+    "target": "MISO's large load reliability requirements"
+  },
+  {
+    "slugs": [
+      "filing-er26-3650-miso-irr",
+      "rec-20260918-5224"
+    ],
+    "theme": "Reliability standards",
+    "title": "MISO’s transmission owners support tiered rules for large and computing loads",
+    "speaker": "MISO Transmission Owners",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The owners say the requirements scale with risk, asking more of computing loads than of other large loads, and give projects already under way a fair transition. They say the plan fits the national guidance NERC is writing.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260918-5224",
+    "locator": "PDF p. 2",
+    "stance": "supports",
+    "quote": "MISO proposes a scalable, risk-informed approach that protects grid operations",
+    "quote_page": 2,
+    "target": "MISO's large load reliability requirements"
+  },
+  {
+    "slugs": [
+      "filing-er26-3650-miso-irr",
+      "rec-20260918-5286"
+    ],
+    "theme": "Reliability standards",
+    "title": "Entergy says key technical limits belong in the tariff, not a manual",
+    "speaker": "Entergy Services, LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Entergy supports reliability rules for large loads but protests leaving the actual numbers in a manual FERC does not review. It names forecasting, grid monitoring devices, ride-through and ramp limits, and asks FERC to require them in the tariff before the rules take effect.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260918-5286",
+    "locator": "PDF p. 2",
+    "stance": "opposes in part",
+    "quote": "The Commission thus should condition any acceptance of MISO’s filing on a compliance filing",
+    "quote_page": 2,
+    "target": "MISO's large load reliability requirements"
+  },
+  {
+    "slugs": [
+      "filing-er26-3650-miso-irr",
+      "rec-20260918-5346"
+    ],
+    "theme": "Reliability standards",
+    "title": "Large industrial users say five-minute forecasts should spare ordinary factories",
+    "speaker": "Coalition of MISO Transmission Customers and other large energy users",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The industrial customers ask FERC to have MISO clarify which existing and expanding loads are exempt. They protest real-time forecasting duties for plants that are not computing loads and ask that those duties be limited.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260918-5346",
+    "locator": "PDF p. 5",
+    "stance": "opposes in part",
+    "quote": "If the above Tariff language is clarified, we respectfully submit that those proposed Tariff provisions would then be just and reasonable.",
+    "quote_page": 5,
+    "target": "MISO's large load reliability requirements"
+  },
+  {
+    "slugs": [
+      "filing-er26-3650-miso-irr",
+      "rec-20260918-5386"
+    ],
+    "theme": "Reliability standards",
+    "title": "Google backs MISO’s reliability rules and asks that they follow behavior",
+    "speaker": "Google LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Google supports the filing and its exemption for existing customers. It asks that duties be tied to how a load behaves electrically, such as how fast it ramps, rather than to the type of customer, and notes that important details are left to manuals or to MISO's discretion.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260918-5386",
+    "locator": "PDF p. 1",
+    "stance": "supports with changes",
+    "quote": "Google supports the proposal as a reasonable and responsible step to bolster the near-term reliability of the nation’s electric grid.",
+    "quote_page": 1,
+    "target": "MISO's large load reliability requirements"
+  },
+  {
+    "slugs": [
+      "filing-er26-3650-miso-irr",
+      "rec-20260918-5391"
+    ],
+    "theme": "Flexible service",
+    "title": "Verrus says flexible data centers can meet the rules and help the grid",
+    "speaker": "Verrus LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The flexible data center developer supports aiming the strictest rules at computing loads and leaving technical detail to MISO's manuals. It asks that the rules stay in step with NERC's standards and that the transition cover sites still growing to full size.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260918-5391",
+    "locator": "PDF p. 2",
+    "stance": "supports",
+    "quote": "Verrus supports MISO’s determination to apply the full suite of PMU, ramp, and ride-through requirements only to the Computational Load subset",
+    "quote_page": 2,
+    "target": "MISO's large load reliability requirements"
+  },
+  {
+    "slugs": [
+      "rec-20260817-5124",
+      "rec-20261013-5331"
+    ],
+    "theme": "Study design",
+    "title": "ATC says Wisconsin projects should not wait for MISO’s unfinished rules",
+    "speaker": "American Transmission Company LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "ATC answers MISO again. It says its rules can start now, protect wholesale customers from cost shifts and match Wisconsin's retail rules, while MISO has no matching requirements in effect. It says it will adjust if MISO's rules later require it.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261013-5331",
+    "locator": "PDF p. 3",
+    "quote": "MISO has no corresponding requirements that are effective to date",
+    "quote_page": 3,
+    "target": "ATC's large load planning rules"
+  },
+  {
+    "slugs": [
+      "rec-20260817-5124",
+      "rec-20261009-5158"
+    ],
+    "theme": "Study design",
+    "title": "MISO offers a bridge: ATC’s rules apply only where MISO has none",
+    "speaker": "Midcontinent Independent System Operator, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "MISO says its concerns about ATC's large load rules remain. It wants them aligned with its own region-wide requirements, or allowed only as a stopgap until those take effect, so that large loads face one baseline across the region.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261009-5158",
+    "locator": "PDF p. 1",
+    "stance": "opposes in part",
+    "quote": "the core issues identified in MISO’s limited protest and the identified directives are not resolved",
+    "quote_page": 1,
+    "target": "ATC's large load planning rules"
+  },
+  {
+    "slugs": [
+      "rec-20260817-5124",
+      "rec-20260923-5140"
+    ],
+    "theme": "Threshold",
+    "title": "ATC defends its 100 MW cutoff for assigning upgrade costs",
+    "speaker": "American Transmission Company LLC",
+    "kind": "party",
+    "relation": "direct",
+    "text": "ATC offers changes to meet MISO's operating concerns but keeps 100 MW as the cutoff for charging upgrades to a specific large load, matching Wisconsin's retail rule. It says a 50 MW cutoff would spread costs for loads between 50 and 100 MW to other customers.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260923-5140",
+    "locator": "PDF p. 4",
+    "quote": "any upgrade costs for large loads between 50 and 100 MW would be spread to the LDC’s other customers",
+    "quote_page": 4,
+    "target": "ATC's large load planning rules"
+  },
+  {
+    "slugs": [
+      "rec-20260817-5124",
+      "rec-20260908-5320"
+    ],
+    "theme": "Transmission ownership",
+    "title": "Microsoft says ATC’s planning rules leave out the customers they govern",
+    "speaker": "Microsoft Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Microsoft protests that ATC's local planning changes are aimed at loads of 100 MW or more, yet give large retail customers no part in the process. If FERC does not reject the filing, it asks for a hearing and settlement talks on this case and a related ATC case.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260908-5320",
+    "locator": "PDF p. 3",
+    "stance": "asks FERC to reject",
+    "quote": "ATC’s local planning reforms to address large load interconnection and service exclude participation by large retail customers like Microsoft.",
+    "quote_page": 3,
+    "target": "ATC's large load planning rules"
+  },
+  {
+    "slugs": [
+      "rec-20260817-5124",
+      "rec-20260908-5340"
+    ],
+    "theme": "Study design",
+    "title": "MISO protests ATC rules that differ from its regional plan",
+    "speaker": "Midcontinent Independent System Operator, Inc.",
+    "kind": "party",
+    "relation": "direct",
+    "text": "MISO says ATC's definitions and rules for large loads conflict with the reliability requirements it has proposed for the whole region. It asks FERC to make ATC adopt the regional rules, with the stricter rule winning any conflict, or to reject the filing.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260908-5340",
+    "locator": "PDF p. 2",
+    "stance": "opposes in part",
+    "quote": "MISO submits these comments and protest to resolve the mismatch in large load definitions and rules",
+    "quote_page": 2,
+    "target": "ATC's large load planning rules"
+  },
+  {
+    "slugs": [
+      "rec-20261204-5020"
+    ],
+    "theme": "Flexible service",
+    "title": "Digital Power Network asks FERC to define flexibility grid operators can check",
+    "speaker": "Digital Power Network",
+    "kind": "party",
+    "relation": "related",
+    "text": "The bitcoin mining and computing group says a promise to cut power use should be registered in advance, with its trigger, size, speed and length, and measured in real time. It asks FERC to have grid operators define flexibility that way and keep prices that reward cutting use at peak.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5020",
+    "locator": "PDF p. 2",
+    "quote": "The Commission should direct RTOs and ISOs to define verifiable flexibility on those terms",
+    "quote_page": 2,
+    "target": "FERC's October 2026 reliability conference"
+  },
+  {
+    "slugs": [
+      "rec-20261203-5134"
+    ],
+    "theme": "Resource adequacy",
+    "title": "PJM says round-the-clock data center demand is a year-round problem",
+    "speaker": "PJM Interconnection, L.L.C.",
+    "kind": "party",
+    "relation": "related",
+    "text": "PJM tells FERC that data centers run nearly nonstop, which leaves fewer mild weeks for power plant and line maintenance. It says its 2027/28 auction bought 6,517 MW less than it needed, and asks FERC to consider that existing rules may not suit loads of this size.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5134",
+    "locator": "PDF p. 5",
+    "quote": "Large loads, particularly data centers, operate at a very high load factor and use a substantial portion of their capacity nearly continuously.",
+    "quote_page": 5,
+    "target": "FERC's October 2026 reliability conference"
+  },
+  {
+    "slugs": [
+      "rec-20261203-5175"
+    ],
+    "theme": "Flexible service",
+    "title": "Storage developers say batteries can speed large load connections",
+    "speaker": "Plus Power, Spearmint Energy and Eolian",
+    "kind": "party",
+    "relation": "related",
+    "text": "Three battery developers say storage can be built in 12 to 18 months and paired with a new large load to connect it sooner and at lower cost. They say batteries also respond in a fraction of a second, which helps the grid absorb sudden swings in demand.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261203-5175",
+    "locator": "PDF p. 3",
+    "quote": "Pairing storage with a new large load can help manage its grid impacts and support faster, more affordable interconnection.",
+    "quote_page": 3,
+    "target": "FERC's October 2026 reliability conference"
+  },
+  {
+    "slugs": [
+      "rec-20261117-5143",
+      "rec-20261216-5080"
+    ],
+    "theme": "Data quality",
+    "title": "LIS Analytics backs the standards and raises four recordkeeping questions",
+    "speaker": "MCT Global Enterprises LLC (LIS Analytics)",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The analytics firm supports approval of the three new standards and two revised ones. It asks NERC to take up four questions about recording and keeping event records in the next phase of its work.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5080",
+    "locator": "PDF p. 1",
+    "stance": "supports with changes",
+    "quote": "The comments support approval and ask that NERC address four recording and records questions in its Phase II work.",
+    "quote_page": 1,
+    "target": "NERC's proposed computational load reliability standards"
+  },
+  {
+    "slugs": [
+      "rec-20261117-5143",
+      "rec-20261216-5303"
+    ],
+    "theme": "Reliability standards",
+    "title": "Portland General supports the standards and asks who does what",
+    "speaker": "Portland General Electric Company",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The Oregon utility supports approval. It asks NERC for examples showing who is responsible when a site's equipment, operation and technical data are split among companies, and how the rules apply as a campus is built in phases.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261216-5303",
+    "locator": "PDF p. 1",
+    "stance": "supports with changes",
+    "quote": "Portland General supports approval of NERC’s proposed foundational Reliability Standards",
+    "quote_page": 1,
+    "target": "NERC's proposed computational load reliability standards"
+  },
+  {
+    "slugs": [
+      "rec-20261117-5143",
+      "rec-20261214-5164"
+    ],
+    "theme": "Reliability standards",
+    "title": "AI Infrastructure Association wants one national rulebook",
+    "speaker": "AI Infrastructure Association",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The trade group supports prompt approval so builders have certainty. It warns that each utility and grid operator setting its own terms would give data centers a different process at every site, and asks NERC to set common formats and minimum content next.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5164",
+    "locator": "PDF p. 2",
+    "stance": "supports with changes",
+    "quote": "Every regional difference becomes a separate process at the site.",
+    "quote_page": 2,
+    "target": "NERC's proposed computational load reliability standards"
+  },
+  {
+    "slugs": [
+      "rec-20261117-5143",
+      "rec-20261214-5231"
+    ],
+    "theme": "Public reporting",
+    "title": "Loudoun group asks for public summaries after data centers switch to backup",
+    "speaker": "Loudoun Data Center Watch",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The group points to July 22, 2026, when nearly 4 GW of Northern Virginia data center demand moved to backup power. It asks for a public account of such events, with unknowns marked, and a way for state agencies to get generator run records.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261214-5231",
+    "locator": "PDF p. 1",
+    "quote": "The public summary should be easy to find and download.",
+    "quote_page": 1,
+    "target": "NERC's proposed computational load reliability standards"
+  },
+  {
+    "slugs": [
+      "rec-20261021-5204",
+      "rec-20261207-5262"
+    ],
+    "theme": "Registry scope",
+    "title": "Public power groups say registering data centers directly is needed",
+    "speaker": "American Public Power Association, Large Public Power Council and Transmission Access Policy Study Group",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The groups answer commenters who want utilities to impose the rules through tariffs instead. They say NERC studied that option and found limits, and that FERC need not bring back a dropped registration category for utilities that serve retail load.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5262",
+    "locator": "PDF p. 2",
+    "stance": "supports",
+    "quote": "THE COMMISSION SHOULD APPROVE THE PETITION WITHOUT REMAND OR FURTHER PROCEEDINGS.",
+    "quote_page": 2,
+    "target": "NERC’s registration criteria"
+  },
+  {
+    "slugs": [
+      "rec-20261021-5204",
+      "rec-20261204-5033"
+    ],
+    "theme": "Registry scope",
+    "title": "NERC says data centers are users of the grid under federal law",
+    "speaker": "North American Electric Reliability Corporation",
+    "kind": "party",
+    "relation": "direct",
+    "text": "NERC answers EdgeConneX, QTS and two customer groups. It says the law covers all users of the bulk power system and does not require a direct connection, so the owners and operators of large computing sites can be registered. It asks FERC to order no further changes.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261204-5033",
+    "locator": "PDF p. 2",
+    "quote": "The proposed registry criteria are within the jurisdictional boundaries of the Federal Power Act.",
+    "quote_page": 2,
+    "target": "NERC’s registration criteria"
+  },
+  {
+    "slugs": [
+      "rec-20261120-5344",
+      "rec-20261222-5419"
+    ],
+    "theme": "Peak shaving",
+    "title": "SWEPCO defends adding winter months to its wholesale demand charge",
+    "speaker": "Southwestern Electric Power Company",
+    "kind": "party",
+    "relation": "related",
+    "text": "SWEPCO says its charge should count peaks across the year because its grid operator sets a higher reserve requirement in winter. It says its winter peaks appeared before any new large load connected, and that large loads run around the clock with little seasonal change.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261222-5419",
+    "locator": "PDF p. 4",
+    "quote": "the specific large loads SWEPCO is projecting typically operate around the clock and year-round with little to no seasonal variation",
+    "quote_page": 4,
+    "target": "East Texas Electric Cooperative's objections"
+  },
+  {
+    "slugs": [
+      "rec-20261120-5344"
+    ],
+    "theme": "Who pays",
+    "title": "East Texas cooperative says it is paying for peaks caused by new large loads",
+    "speaker": "East Texas Electric Cooperative, Inc.",
+    "kind": "party",
+    "relation": "related",
+    "text": "The cooperative asks FERC to reject SWEPCO's move from summer-only peaks to peaks across the year. It says only it would pay more under the change, while SWEPCO told a state regulator that its own retail customers are driving the shift in peaks.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261120-5344",
+    "locator": "PDF p. 7",
+    "stance": "asks FERC to reject",
+    "quote": "SWEPCO has filed with the Commission a rate case that will cause only ETEC to incur increased costs",
+    "quote_page": 7,
+    "target": "SWEPCO's demand charge filing"
   }
 ]
