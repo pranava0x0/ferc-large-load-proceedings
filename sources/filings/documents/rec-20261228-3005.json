@@ -1,0 +1,35 @@
+{
+ "slug": "rec-20261228-3005",
+ "plain": "FERC staff told two neighboring grid operators that their updated agreement is incomplete. It adds rules on very large electricity users, such as sharing plans for them each year and warning each other about new ones near the border. The cover letter never mentioned those additions. They have 30 days to explain why they are needed.",
+ "summary": "FERC staff finds PJM’s and Duke Energy Carolinas’ joint operating agreement filings deficient. The agreement adds a 50 MW “Large Load” definition, an annual planning review and a duty to notify, and PJM’s transmittal does not mention them. A response is due within 30 days.",
+ "points": [
+  {
+   "point": "Staff noticed that PJM’s cover letter left out the large-load changes.",
+   "quote": "PJM does not mention those changes in its transmittal",
+   "pg": 1
+  },
+  {
+   "point": "The agreement would define a large load as 50 MW or more at one facility.",
+   "quote": "that equal or exceed 50 MW",
+   "pg": 1
+  },
+  {
+   "point": "Staff wants support for each large-load change.",
+   "quote": "Please provide support for these proposed changes to the DEC-PJM JOA related to large loads.",
+   "pg": 1
+  },
+  {
+   "point": "The response is due within 30 days.",
+   "quote": "must be filed with the Secretary of the Commission within 30 days of the date of this letter",
+   "pg": 1
+  }
+ ],
+ "throughLine": {
+  "relation": "context",
+  "anchors": [],
+  "text": "Large-load coordination between PJM and a neighbor outside any regional market. It answers no show cause directive."
+ },
+ "themes": [
+  "procedure"
+ ]
+}

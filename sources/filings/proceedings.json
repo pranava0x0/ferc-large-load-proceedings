@@ -190,7 +190,7 @@
    "short": "PJM backstop auction",
    "docket": "ER26-3380-000",
    "about": "PJM, the grid operator for 13 states and D.C., proposed a backstop purchase of new power plants to cover a projected supply shortfall as large loads grow. On Sep 29 FERC accepted it for filing, suspended it to Feb 28, 2027 subject to refund, and set three cost issues for a paper hearing.",
-   "status": "FERC suspended the procurement on Sep 29. PJM filed amendments Oct 29, refiled them Nov 9 under the §205 code in ER27-454-000, and moved on Nov 12 to withdraw the Oct 29 filing. Comments are due Nov 30 at 5 p.m. Eastern.",
+   "status": "FERC suspended the procurement on Sep 29. PJM refiled its cost rules on Nov 9 (ER27-454) and answered protests on Dec 22. It asks for an order by Jan 29, 2027 so buying can start Mar 1. On Dec 31 FERC suspended the January briefing deadlines in EL26-108 until it acts further.",
    "kind": "related",
    "match": [
     "ER26-3380-000",
@@ -231,7 +231,7 @@
    "short": "Exelon complaint",
    "docket": "EL27-11-000",
    "about": "Exelon, whose utilities serve more than 10.7 million customers in PJM, asks FERC to run PJM's capacity auction two months before each delivery year instead of three years ahead.",
-   "status": "Filed Nov 3, 2026. On Nov 13 FERC gave PJM until Dec 21 to answer; comments and interventions are due the same day. Exelon asks for an order by Jan 31, 2027.",
+   "status": "Filed Nov 3, 2026. On Dec 21 PJM asked FERC to dismiss the complaint and said it will file its own changes in 2027. Generators asked FERC to reject it; New Jersey’s utility board and several consumer advocates backed all or part of it. Exelon asks for an order by Jan 31, 2027.",
    "kind": "related",
    "match": [
     "EL27-11"
@@ -401,15 +401,17 @@
   },
   {
    "id": "pjm-governance",
-   "title": "PJM governance and stakeholder reform vote",
-   "short": "PJM governance vote",
-   "docket": "AD26-7-000; EL27-27-000",
-   "about": "After FERC's July conference on how PJM makes decisions, PJM's members voted on a reform package. PJM told FERC the states do not find the result satisfactory.",
-   "status": "The Members voted for the governance package on Nov 18; PJM had not filed it by Dec 16. That day the governors or states of all 13 PJM states, the District of Columbia and the Organization of PJM States filed a complaint against PJM’s governance in EL27-27-000.",
+   "title": "PJM governance: the states' complaint and PJM's reform filing",
+   "short": "PJM governance",
+   "docket": "AD26-7-000; EL27-27-000; ER27-978-000; ER27-965-000",
+   "about": "Who decides what PJM files at FERC. After FERC's July conference, PJM's members voted for a reform package. The states PJM serves called it no solution and filed a complaint asking for deeper changes.",
+   "status": "PJM filed its members' package on Dec 30, 2026 (ER27-978), and the PJM Transmission Owners filed matching changes to their agreement with PJM the same day (ER27-965). Each depends on the other. Both ask for a Mar 31, 2027 start. Comments on both are due Jan 20, 2027. On Dec 29 FERC moved comments on the states' complaint (EL27-27) from Jan 5 to Jan 29, 2027.",
    "kind": "related",
    "match": [
     "AD26-7",
-    "EL27-27"
+    "EL27-27",
+    "ER27-978",
+    "ER27-965"
    ],
    "link": {
     "relation": "context",
@@ -658,14 +660,15 @@
   },
   {
    "id": "pjm-pseg-tea",
-   "title": "PSE&G's transmission extension agreement for a New Jersey data center",
-   "short": "PSE&G data center",
-   "docket": "ER27-868-000",
-   "about": "PSE&G asks FERC to approve its agreement with an unnamed data center developer in New Jersey. The developer secures 120% of the estimated cost of the transmission work and earns that security back over ten years through the transmission charges its load generates.",
-   "status": "Filed Dec 18, 2026. Comments are due Jan 8, 2027 at 5 p.m. Eastern. PSE&G asks for a Feb 17, 2027 effective date.",
+   "title": "PSE&G's transmission extension agreements for two New Jersey data centers",
+   "short": "PSE&G data centers",
+   "docket": "ER27-868-000; ER27-977-000",
+   "about": "PSE&G asks FERC to approve agreements with unnamed data center developers in New Jersey. Each developer secures 120% of the estimated cost of the transmission work and earns that security back over ten years through the transmission charges its load generates.",
+   "status": "The first was filed Dec 18, 2026, with comments due Jan 8, 2027 and a Feb 17 start requested. The second was filed Dec 30 with the same terms and a Mar 1 start requested; comments are due Jan 20.",
    "kind": "related",
    "match": [
-    "ER27-868"
+    "ER27-868",
+    "ER27-977"
    ],
    "link": {
     "relation": "parallel",
@@ -676,12 +679,30 @@
    }
   },
   {
+   "id": "pjm-duke-joa",
+   "title": "Large-load wording in PJM's operating agreement with Duke Energy Carolinas",
+   "short": "PJM and Duke agreement",
+   "docket": "ER27-317-000; ER27-558-000",
+   "about": "PJM and Duke Energy Carolinas are updating the agreement that coordinates their neighboring grids because two Duke utilities are merging. The update also defines a large load as 50 MW or more and has each side tell the other about large loads near the border.",
+   "status": "On Dec 28, 2026 FERC staff called the filings deficient because PJM's cover letter never mentions the large-load changes. PJM has 30 days to support them.",
+   "kind": "related",
+   "match": [
+    "ER27-317",
+    "ER27-558"
+   ],
+   "link": {
+    "relation": "context",
+    "anchors": [],
+    "text": "Neighboring grid operators sharing information on large loads. It is a coordination agreement, not an answer to a show cause order."
+   }
+  },
+  {
    "id": "spp-swepco-demand-charge",
    "title": "SWEPCO's change to how it bills wholesale customers for peak demand",
    "short": "SWEPCO demand charge",
    "docket": "ER27-369-000",
    "about": "Southwestern Electric Power Company wants to bill five wholesale contracts on the four highest monthly peaks of the year instead of the four summer peaks. East Texas Electric Cooperative says that would raise its rate 207.9 percent and that new data centers are driving the need for power plants.",
-   "status": "Filed Oct 30, 2026. The cooperative protested Nov 20 and answered again Dec 17; SWEPCO replied Dec 7 and Dec 22. FERC has not ruled.",
+   "status": "On Dec 29, 2026 FERC accepted the change, suspended it until June 1, 2027 subject to refund, and sent the dispute to a settlement judge, with a hearing if talks fail.",
    "kind": "related",
    "match": [
     "ER27-369"

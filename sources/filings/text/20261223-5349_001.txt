@@ -1,0 +1,437 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+) 
+North American Electric Reliability 
+Corporation 
+ ) 
+ ) 
+ Docket No. RR27-1-000
+) 
+ 
+MOTION FOR LEAVE TO ANSWER 
+AND ANSWER OF THE DATA CENTER COALITION 
+Pursuant to Rules 212 and 213 of the Rules of Practice and Procedure of the Federal Energy 
+Regulatory Commission (“FERC” or the “Commission”),1 the Data Center Coalition (“DCC”)2 
+hereby moves for leave to answer3 and answers the answers of the North American Electric 
+Reliability Corporation (“NERC”)4  and certain other parties5 concerning NERC’s proposal to 
+revise its Rules of Procedure to establish registry criteria applicable to computational loads.6 
+ 
+1 18 C.F.R. §§ 385.212 and 385.213. 
+2 DCC is a membership organization of leading data center owners and operators. Public testimony and 
+written comments submitted by DCC do not necessarily reflect the views of each individual DCC member.  A list of 
+current DCC members is accessible at https://www.datacentercoalition.org/members. 
+3 DCC acknowledges that the Commission’s Rules of Practice and Procedure do not typically allow answers 
+to answers.  However, the Commission has accepted answers in the past when they have (i) assisted the Commission 
+in understanding the issues presented, (ii) provided additional information for the Commission’s decision-making 
+process, and (iii) helped ensure an accurate record. See, e.g., PJM Interconnection, L.L.C., 181 FERC ¶ 61,162, at P 
+29 (2022); Canal Generating LLC, 181 FERC ¶ 61,157, at P 14 (2022); Equitrans, L.P., 134 FERC ¶ 61,250, at P 6 
+(2011); Cal. Indep. Sys. Operator Corp., 132 FERC ¶ 61,023, at P 16 (2010).  DCC’s answer will help the Commission 
+understand the issues presented by the answers submitted in this proceeding and provide further information related 
+to the issues in this proceeding to inform the Commission’s decision-making process.  DCC therefore respectfully 
+requests leave to file this answer and asks the Commission to consider this answer in its deliberations in this 
+proceeding. 
+4 N. Am. Elec. Reliability Corp., Docket No. RR27-1-000, Motion for Leave to Answer and Answer of the 
+North American Electric Reliability Corporation (Dec. 4, 2026) (“NERC Answer”). 
+5 N. Am. Elec. Reliability Corp., Docket No. RR27-1-000, Answer of the American Public Power Association, 
+et al., at 3-4 (Dec. 7, 2026) (“APPA Answer”). 
+6 N. Am. Elec. Reliability Corp., Docket No. RR27-1-000, Petition of the North American Electric Reliability 
+Corporation for Approval of Revisions to the NERC Rules of Procedure Regarding Computational Load and Request 
+for Expedited Action (Oct. 21, 2026) (“Computational Load Petition”).
+--- PAGE 2 ---
+- 2 - 
+I. 
+ANSWER 
+A. 
+NERC’s Registry Criteria Intrude On State Authority And Exceed The 
+Commission’s Authority Under The FPA 
+1. 
+NERC’s Claimed Authority Over Retail Customers Conflicts With The 
+FPA 
+NERC argues that Section 215 of the Federal Power Act (“FPA”) grants it authority to 
+register any retail customer that it believes has a material impact on the reliability of the grid.7  
+NERC states that “an ‘end user’ is simply one category of ‘user’ subject to FERC’s and the ERO’s 
+jurisdiction” under Section 215 of the FPA.8  According to NERC, the only obstacle to NERC 
+requiring the registration of every retail customer is its own restraint, reflected in its decision to 
+focus registration on a subset of users “with a material impact to the Bulk Power System[.]”9   
+NERC’s claim that Section 215 grants it and the Commission authority to register retail 
+customers is inconsistent with the FPA, which reserves regulation of retail customers to the states.  
+The Commission has recognized that the FPA “places beyond the Commission’s jurisdiction, and 
+leaves to the states alone, the regulation of any other sale—most notably, any retail sale—of 
+electricity,” and that Section 201 limits the Commission's jurisdiction to “those matters which are 
+not subject to regulation by the states.”10  The Commission has found that proposals that place 
+obligations directly on retail customers exceed its jurisdiction.11  The prohibition on FERC 
+regulation of retail matters applies “no matter how direct, or dramatic” their impact on wholesale 
+ 
+7 NERC Answer at 5-6.  
+8 Id. at 6. 
+9 Id. at 9. 
+10 PJM Interconnection, L.L.C., 197 FERC ¶ 61,019, at P 78 (2026) (internal citations and quotations omitted) 
+(“IRAS Order”); Tri-State Generation & Transmission Ass’n, Inc., 193 FERC ¶ 61,070, at P 46 (2025) (“Tri-State”). 
+11 IRAS Order at PP 77-81 (finding that proposed tariff provisions exceeded jurisdiction of the Commission 
+because they “appear[] to place obligations directly on Eligible New Large Loads”).
+--- PAGE 3 ---
+- 3 - 
+rates.12 
+Section 215 of the FPA did not nullify these limits on the Commission’s authority.  Indeed, 
+where Congress intended Section 215 to override a limitation set out in Section 201, it said so 
+expressly.  Notably, Section 215(b)(1) states that the Commission’s authority to regulate users, 
+owners, and operators of the Bulk Power System shall extend to the governmental entities 
+described in Section 201(f) for purposes of approving, and enforcing compliance with, reliability 
+standards.13  Congress included no comparable language displacing Section 201(b)’s reservation 
+of retail matters to the states.  If anything, the language of Section 215 evinces an intent by 
+Congress to prevent the Commission and NERC from using their authority under Section 215 to 
+infringe on the jurisdiction of the states.14   
+NERC’s arguments cannot be reconciled with this framework.  If NERC’s arguments were 
+accepted, the Commission and NERC could use Section 215 of the FPA to dictate to retail 
+customers how they design, equip, operate, and manage their facilities and the circumstances in 
+which they must modify or curtail their consumption of power.  These types of requirements 
+historically have been addressed by the states through state-jurisdictional retail tariffs and 
+regulations, and enforced through the relationship between the retail customer and its local 
+utility.15  NERC’s proposal would usurp this authority by subjecting retail customers who take no 
+ 
+12 Tri-State at P 50 (quoting FERC v. Elec. Power Supply Ass’n, 577 U.S. 260, 279-80 (2016) (“EPSA”)). 
+13 16 U.S.C. § 824o(b)(1). 
+14 Id. § 824o(a)(1), (i) (stating that the ERO “shall have authority to develop and enforce compliance with 
+reliability standards for only the bulk-power system”); id. §§ 824o(i)(2)-(5) (stating that Section 215 does not authorize 
+FERC or NERC to order the construction of additional generation or transmission capacity, set and enforce compliance 
+with standards for adequacy or safety of electric facilities or services, or preempt any authority of any state to take 
+action to ensure the safety, adequacy, and reliability of electric service).  See also id. § 824o(a)(1) (excluding from the 
+definition of Bulk Power System “facilities used in the local distribution of electric energy”).  
+15 See, e.g., N. States Power Co. v. FERC, 176 F.3d 1090 (8th Cir. 1999) (curtailment of retail customers is a 
+matter for the states); IRAS Order at PP 80-81 (finding that tariff provision directing specific retail customers to curtail 
+exceeded FERC jurisdiction); Elec. Storage Participation in Mkts. Operated by Reg’l Transmission Orgs. & Indep. 
+Sys. Operators, Order No. 841, 162 FERC ¶ 61,127, at P 36 (2018) (recognizing state authority over “retail services
+--- PAGE 4 ---
+- 4 - 
+transmission service, do not engage in transactions on the transmission network, and do not have 
+any other relationship with the Bulk Power System to regulation by NERC and the Commission. 
+2. 
+NERC’s Interpretation Of “User” Finds No Support In The Statute Or 
+Commission Precedent 
+NERC argues that computational loads are “users” within the scope of Section 215 of the 
+FPA because they can directly impact the reliability of the Bulk Power System.16  But NERC does 
+not identify any language in Section 215 that supports its interpretation, and the broad 
+interpretation that NERC advocates in this proceeding is inconsistent with any commonsense 
+reading of the term “use”17 and cannot be overcome by statements of individual legislators.18  
+While NERC argues that the term “use” must be read in context,19 any context here is supplied by 
+Congress’s “meticulous regard for the continued exercise of state power” when drafting the FPA.20 
+NERC rejects the notion that jurisdiction under Section 215 is limited to entities that are 
+directly connected to the Bulk Power System.  In support, NERC claims that Order No. 672 
+preserved FERC’s ability to “regulate users with an ‘indirect’ connection to the Bulk Power 
+ 
+and matters related to the distribution system, including design, operations, power quality, reliability, and system 
+costs”), order on reh’g, Order No. 841-A, 167 FERC ¶ 61,154 (2019), aff’d, Nat’l Ass’n of Regulatory Util. Comm’rs 
+v. FERC, 964 F.3d 1177 (D.C. Cir. 2020).  
+16 NERC Answer at 8-9. 
+17 N. Am. Elec. Reliability Corp., Docket No. RR27-1-000, Motion to Intervene and Comments of the Data 
+Center Coalition at 8-9 (Nov. 20, 2026) (“DCC Comments”).     
+18 W. Va. Univ. Hosps., Inc. v. Casey, 499 U.S. 83, 99 (1991) (explaining that the best evidence of 
+“congressional purpose” is the statutory text, which cannot be “expanded or contracted by the statements of individual 
+legislators or committees during the course of the enactment process”).  Although NERC continues to rely on 
+statements in the Congressional record that it claims show Congress intended to include “all users of the transmission 
+grid” within the jurisdiction of NERC and FERC, these statements merely beg the question of the activities that will 
+subject an entity to regulation as a “user” and do not support the reading that NERC advocates in this proceeding.  
+NERC Answer at 6.  
+19 NERC Answer at 6 n.27. 
+20 Coal. for Competitive Elec. v. Zibelman, 906 F.3d 41, 50 (2d Cir. 2018) (quoting Rochester Gas & Elec. 
+Corp. v. Pub. Serv. Comm’n of N.Y., 754 F.2d 99 (2d Cir. 1985)).
+--- PAGE 5 ---
+- 5 - 
+System” by rejecting NERC’s proposal to adopt a definition of the term “user.”21  But the 
+Commission’s decision not to adopt a single definition of user does not amount to a determination 
+that Section 215 empowers NERC to register retail customers that do not have any direct 
+connection with the Bulk Power System.  In fact, when rejecting NERC’s definition, the 
+Commission repeatedly emphasized that an entity generally would be found to be a user if it was 
+directly connected to, and transacting over, the Bulk Power System.22   
+NERC’s reliance on the Commission’s statement in Order No. 672 that the owner or 
+operator of a local distribution facility can be a user of the Bulk Power System is likewise 
+misplaced.23  The Commission did not hold that any entity that owns local distribution facilities is 
+a “user”; the Commission merely agreed with the observations of a commenter that the owner of 
+local distribution facilities may engage in other activities that result in it being deemed to be a user 
+of the Bulk Power System.24  Notably, the commenter at issue specifically argued that an entity 
+should not be deemed to be a user when it has “no active role in or control over the Bulk Power 
+System.”25   
+Nor does the Commission’s statement in Order No. 706 that NERC may register “demand 
+side aggregators if the loss of their load shedding capability . . . would affect the reliability or 
+ 
+21 NERC Answer at 7 (citing Rules Concerning Certification of the Elec. Reliability Org.; & Procs. for the 
+Establishment, Approval, & Enforcement of Elec. Reliability Standards, Order No. 672, 114 FERC ¶ 61,104, at P 79 
+(2006) (“Order No. 672”), order on reh’g, Order No. 672-A, 114 FERC ¶ 61,328 (2006)).  
+22 Order No. 672 at P 98 (“[W]e agree that a customer that receives electric service at retail and does not 
+otherwise directly receive, sell, purchase, or transmit power over the Bulk-Power System or own, operate or maintain, 
+control or operate facilities or systems that are part of the Bulk-Power System would not in general be considered to 
+be a user of the Bulk-Power System.”); id. at P 99 (“Generally, a person directly connected to the Bulk-Power System 
+selling, purchasing, or transmitting electric energy over the Bulk-Power System is a User of the Bulk-Power System.”); 
+id. at P 99 (“[W]e are concerned that a large industrial customer that receives electric energy directly from the Bulk-
+Power System may not be defined as a user of the Bulk-Power System[.]”). 
+23 NERC Answer at 8. 
+24 Order No. 672 at PP 82, 100. 
+25 Id. at P 83.
+--- PAGE 6 ---
+- 6 - 
+operability of the Bulk-Power System” support NERC’s impact-based test.26  The Commission’s 
+passing acknowledgment of the possibility of registering demand side aggregators does not 
+demonstrate that registering retail customers is supported by Section 215.  The Commission’s 
+statement concerned the registration of demand side aggregators—not individual retail 
+customers.27  Additionally, notwithstanding the Commission’s statement, NERC has never taken 
+any steps to register demand side aggregators.28   
+3. 
+NERC’s Interpretation Lacks Any Limiting Principle 
+NERC’s argument that the term “user” should extend to any entity that has the potential to 
+impact the Bulk Power System lacks any meaningful limit.  As the Supreme Court has explained 
+when describing the bounds of FERC’s authority, “it is a fact of economic life that the wholesale 
+and retail markets in electricity, as in every other known product, are not hermetically sealed from 
+each other.”29 Extending FERC’s jurisdiction to any matter that affects wholesale markets for 
+electricity  
+could extend FERC’s power to some surprising places. As the court below noted, 
+markets in all electricity’s inputs — steel, fuel, and labor most prominent among 
+them — might affect generators’ supply of power. And for that matter, markets in 
+just about everything — the whole economy, as it were — might influence LSEs’ 
+demand. So if indirect or tangential impacts on wholesale electricity rates sufficed, 
+FERC could regulate now in one industry, now in another, changing a vast array of 
+rules and practices to implement its vision of reasonableness and justice.30 
+ 
+26 NERC Answer at 8 (citing Mandatory Reliability Standards for Critical Infrastructure Protection, Order 
+No. 706, 122 FERC ¶ 61,040, at P 51 (2008) (“Order No. 706”)). 
+27 Order No. 706 at P 51.  
+28 N. Am. Elec. Reliability Corp., Docket No. RR09-6-003, Standards Report, Status and Timetable for 
+Addressing Regulatory Directives, at 3 (Mar. 18, 2026).  
+29 EPSA, 577 U.S. at 281. 
+30 Id., at 277-78.
+--- PAGE 7 ---
+- 7 - 
+The same logic applies in this case.  If Section 215 extends to any entity that can impact 
+the reliability of the Bulk Power System, then NERC and FERC could justify asserting jurisdiction 
+over a range of entities that do not directly own, operate, or actually use the Bulk Power System.  
+This case itself illustrates the types of “surprising places” to which such an interpretation can lead, 
+with NERC claiming jurisdiction over entities that own real estate, lease space within a building, 
+and/or operate computing equipment merely because they are “supplied through electrical 
+equipment that is connected to the BPS.”31  If owning or occupying a building that draws power 
+from the grid directly or indirectly is enough to make an entity a “user” of the Bulk Power System, 
+then nothing in principle would keep NERC and the Commission from reaching the owners of 
+office towers, hospitals, manufacturing plants, or, eventually, any retail customer whose 
+consumption, alone or together with others, could affect grid conditions.  NERC’s assertion of 
+jurisdiction intrudes on matters reserved to the states and exceeds the Commission’s jurisdiction.  
+4. 
+The Commission Must Resolve The Jurisdictional Question Now, And 
+Doing So Need Not Leave Reliability Risks Unaddressed 
+NERC suggests that, if the Commission must define the “precise scope” of the term “user 
+of the Bulk Power System” to approve the proposed registry criteria, it may do so in conjunction 
+with the Computational Load Reliability Standards pending in Docket No. RD27-3-000.32  The 
+Commission should decline that invitation.  Registration is the gateway that determines which 
+entities are subject to NERC’s reliability regime in the first place.  Approving criteria that reach 
+retail customers while deferring whether those customers are “users” gets it backwards, as it would 
+ 
+31 Computational Load Petition at 5. 
+32 NERC Answer at 7-8. See also N. Am. Elec. Reliability Corp., Docket No. RD27-3-000, Petition For 
+Approval Of Reliability Standards To Support The Integration Of Computational Load And Request For Expedited 
+Action (Nov. 16, 2026).
+--- PAGE 8 ---
+- 8 - 
+subject retail customers to registration prior to the Commission determining that it has jurisdiction 
+over them. 
+Nor is NERC correct to imply that its proposed registry criteria are the only way to mitigate 
+the reliability risks of computational loads.  As DCC explained in its comments, Transmission 
+Owners, Transmission Operators, Balancing Authorities, and Distribution Providers that serve 
+computational loads already are registered entities subject to FERC’s jurisdiction.33  The 
+Commission could direct NERC to require these entities to adopt measures to mitigate identified 
+reliability risks.  Alternatively, it could limit the registry criteria to computational loads that are 
+connected to the Bulk Power System, either directly or through a system primarily designed to 
+serve the customer, and that are directly selling, purchasing, or transmitting energy over it, 
+consistent with the Commission’s guidance in Order No. 672.34   
+B. 
+NERC Has Not Offered A Meaningful Response To Concerns That Its Registry 
+Criteria Are Unclear And Ambiguous 
+DCC and others have raised serious concerns that NERC’s proposed definitions do not 
+identify which entity at a data center must register, particularly at sites with multiple tenants or co-
+tenants.35  NERC defines a Computational Load Operator circularly, as “the entity that operates a 
+Computational Load Site,”36 even though the landlord, tenant, facilities manager, critical facilities 
+ 
+33 DCC Comments at 14.  Certain parties argue that mitigating reliability risks by imposing requirements on 
+existing registered entities can leave these entities “answerable for load performance they do not control” and that 
+binding obligations must be imposed directly on retail loads.  APPA Answer at 3-4.  However, the reliability standards 
+already subject Transmission Owners, Transmission Operators, Balancing Authorities, and Distribution Providers to 
+obligations that require them to coordinate their operations with load-serving entities and other entities that are not 
+currently subject to registration under NERC’s standards.  See, e.g., N. Am. Elec. Reliability Corp., 153 FERC ¶ 61,024 
+at P 21 (2015) (noting that registered entities are required to rely on tariff and contract language to obtain information 
+and compliance necessary to meet applicable reliability obligations).    
+34 Order No. 672 at P 99. 
+35 NERC asserts that DCC and other parties argued in favor of the owner and operator structure.  NERC 
+Answer at 16 n.67.  But expressing a preference for an owner and operator structure over a previous NERC proposal 
+is not a concession that the criteria that NERC has proposed are clear.   
+36 Computational Load Petition at 27.
+--- PAGE 9 ---
+- 9 - 
+operator, and others all play a role in operating a data center.  The problem is likely to be more 
+acute at colocation sites, where multiple tenants lease space, each with its own service providers, 
+contractors, and equipment.37  
+NERC’s primary response to these concerns is to recite the processes that it uses to register 
+entities.  NERC points to monthly coordination between NERC and the Regional Entities, 
+forthcoming reference documents, and the right to appeal a registration determination.38  NERC 
+says that candidates “will not be expected to apply the criteria without guidance from NERC and 
+the Regional Entities” and will obtain “regulatory certainty based on the registration 
+determination.”39  NERC’s arguments are flawed in multiple respects.  
+As an initial matter, a registration process is no substitute for clear and unambiguous 
+criteria.  NERC’s argument amounts to saying that entities will learn what the criteria mean when 
+a Regional Entity tells them, case by case.  But FERC precedent requires that NERC requirements 
+“be clear and unambiguous regarding what is required and who is required to comply,” so that 
+users, owners, and operators “know what they are required to do to maintain reliability.”40  And 
+the Commission has recognized that “[l]anguage in a requirement that could be subject to multiple 
+interpretations raises the specter of inconsistent application and enforcement, which could result 
+in risks to Bulk-Power System reliability.”41  
+NERC asserts that “the landlord-tenant relationship is not unique to computational loads” 
+ 
+37 DCC Comments at 16. 
+38 NERC Answer at 13-14. 
+39 Id. at 12. 
+40 Order No. 672 at P 325. 
+41 Version 5 Critical Infrastructure Protection Reliability Standards, Order No. 791, 145 FERC ¶ 61,160, at 
+P 68 (2013).
+--- PAGE 10 ---
+- 10 - 
+and that it “encounters such arrangements when applying the Transmission Owner, Transmission 
+Operator, Generator Owner, and Generator Operator registry criteria.”42  But NERC does not 
+explain how the fact that certain generation and transmission facilities may have different owners 
+and operators resolves the specific concerns that have been expressed in this proceeding and in the 
+development process.43  NERC itself acknowledges that “new entrants to NERC processes may 
+need further assistance” in situations “where tenants are involved”44 and that “the business 
+structures and relationships within computational loads are varied or multi-layered.”45  Those 
+concessions confirm the problem rather than resolving it. 
+NERC further notes that the registration framework “provides options for entities with 
+varying organizational arrangements to bilaterally agree to assign responsibility for compliance 
+with Reliability Standards.”46  That misses the point.  Parties can only assign responsibilities if 
+they know who holds those responsibilities in the first place.  A landlord and its tenants cannot 
+negotiate a transfer of Computational Load Owner or Operator obligations when none of them can 
+tell which of them meets the definition.  NERC argues that “multiple tenants operating a 
+Computational Load Site could meet the definition of Computational Load Operator” and could 
+agree that one entity registers on the others’ behalf.47  But that example assumes the very clarity 
+about operator status that the definitions lack.  NERC also acknowledges that it “lacks authority 
+ 
+42 NERC Answer at 17. 
+43 See, e.g., N. Am. Elec. Reliability Corp., Docket No. RR27-1-000, Motion to Intervene and Comments of 
+QTS Data Centers at 11 (Nov. 20, 2026). 
+44 NERC Answer at 19. 
+45 Computational Load Petition, Att. 4-A, Consideration of Comments at 6 (Sept. 2026). 
+46 NERC Answer at 18; Computational Load Petition, Att. 4-A, Consideration of Comments at 4-5 (Sept. 
+2026). 
+47 NERC Answer at 18.
+--- PAGE 11 ---
+- 11 - 
+to require entities to modify existing agreements or to enter into a new agreement,”48 so these 
+mechanisms depend entirely on voluntary agreement among parties that may have conflicting 
+views of what the criteria require, and a tenant may simply decline to take on compliance 
+responsibility.49  Unclear criteria will hamper these efforts, not facilitate them, because every 
+negotiation will begin with a dispute about who must register. 
+NERC points to U.S. Department of Energy, Portsmouth/Paducah Project Office,50 as 
+evidence that the Commission has clarified how the “owns and maintains” language applies in a 
+landlord-tenant arrangement.  According to NERC, the case shows that “absent an explicit transfer 
+of responsibility for compliance with applicable Reliability Standards requirements, the owner of 
+facilities is the appropriate entity to be registered.”51  But that case is fundamentally different from 
+the arrangements at issue here.  DOE Portsmouth owned two 345 kV switchyards at a uranium 
+enrichment plant, along with transmission lines connecting them to the grid, and it leased the 
+facility to the United States Enrichment Corporation (“USEC”).52  There was no dispute that DOE 
+Portsmouth owned the transmission facilities that triggered registration; the only question was 
+whether a lease excerpt requiring USEC to keep the premises in “good and serviceable condition” 
+had transferred compliance responsibility.53  DOE Portsmouth—which involved a single owner of 
+a discrete set of transmission facilities and one lessee—does not provide any meaningful guidance 
+ 
+48 Id. 
+49 See, e.g., N. Am. Elec. Reliability Corp., Docket No. RR27-1-000, Motion to Intervene of EdgeConneX, 
+Inc.; Comments of EdgeConneX, Inc. at 5-9 (Nov. 20, 2026). 
+50 NERC Answer at 19 (citing U.S. Dep’t of Energy, Portsmouth/Paducah Project Office, 124 FERC ¶ 61,072 
+(2008) (“DOE Portsmouth”), order on compliance filing, 139 FERC ¶ 61,054 (2012), order denying reh’g and 
+clarification, 141 FERC ¶ 61,108 (2012)). 
+51 NERC Answer at 19. 
+52 DOE Portsmouth at PP 6-8. 
+53 Id. at PP 11, 43.
+--- PAGE 12 ---
+- 12 - 
+on how the criteria proposed in this proceeding should be interpreted or applied in the context of 
+multi-tenant data centers, where multiple entities may own, lease, operate, and maintain buildings 
+and equipment at the site.  
+NERC’s suggestion that the owner should be registered also minimizes the significant 
+difficulties that approach would create.  Many of the obligations NERC proposes to impose on 
+Computational Load Owners and Operators assume that “the registered entity controls the facility 
+it operates, owns the equipment it must monitor, and holds the information it must report,” 
+assumptions that “do not hold at Computational Load Sites.”54  At a multi-tenant or colocation 
+facility, the site operator typically controls the electrical infrastructure, while tenants control the 
+computing equipment that determines how much power the site draws.55  Leases at these facilities 
+“often provide [owners] with no right to exercise control over tenants’ computing activities,”56 and 
+they typically guarantee tenants power at agreed levels without giving the site operator a right to 
+curtail or reconfigure tenants’ equipment.57  Registering the owner by default would therefore 
+place compliance obligations on an entity that may be unable to meet them, in a “compliance trap” 
+of NERC’s own making.58  
+There also is a fundamental tension between NERC’s position that its registry criteria will 
+be clarified case by case through the registration process and the timelines it has proposed for 
+compliance with the Computational Load Reliability Standards.  In this proceeding, NERC has 
+ 
+54 N. Am. Elec. Reliability Corp., Docket No. RD27-3-000, Motion to Intervene and Comments of the Data 
+Center Coalition at 9 (Dec. 17, 2026) (“DCC CLO Comments”). 
+55 Id. 
+56 Id. at 7. 
+57 Id. at 31. 
+58 Id. at 31-32.
+--- PAGE 13 ---
+- 13 - 
+proposed registry criteria that do not provide entities with clear notice of whether they will be 
+required to register, electing to leave NERC, Regional Entities, and affected parties to figure out 
+who should be registered on a case-by-case basis.59  At the same time, NERC has proposed 
+implementation plans for its first set of Computational Load Reliability Standards that do not leave 
+enough time to comply even if every entity already knew that it must register.60  Because the 
+compliance deadlines for these standards run from the effective date of the standards rather than 
+the date of registration, every month an entity spends waiting for a registration determination is a 
+month taken out of an already inadequate compliance window.  If NERC intends to rely on a case-
+by-case assessment and registration process to identify who must comply, the implementation 
+plans must give that process time to play out plus a reasonable opportunity to come into 
+compliance.  NERC’s proposals do neither. 
+ 
+59 NERC Answer at 12-13. 
+60 DCC CLO Comments at 10-30.
+--- PAGE 14 ---
+- 14 - 
+II. 
+CONCLUSION 
+For the foregoing reasons, DCC respectfully requests that the Commission issue an order 
+consistent with its pleadings in this proceeding.  
+ 
+Respectfully submitted, 
+ 
+ 
+ 
+/s/ Stephen J. Hug 
+Morgan A. Sipple 
+Director, Energy Policy – FERC and RTOs 
+DATA CENTER COALITION 
+1250 H Street, N.W. 
+Washington, D.C.  20005 
+morgan@datacentercoalition.org  
+ 
+Data Center Coalition 
+Stephen J. Hug 
+Ben N. Reiter 
+AKIN GUMP STRAUSS HAUER & FELD LLP 
+2001 K Street, N.W. 
+Washington, D.C.  20006 
+Tel: (202) 887-4000 
+shug@akingump.com 
+breiter@akingump.com 
+ 
+ 
+ 
+Dated: December 23, 2026 
+ 
+ 
+Counsel for the Data Center Coalition
+--- PAGE 15 ---
+CERTIFICATE OF SERVICE 
+I hereby certify that I have this day served a copy of the foregoing document on the persons 
+designated on the official service list compiled by the Secretary in this proceeding. 
+ 
+Dated at Washington, D.C., this 23rd day of December, 2026. 
+/s/ Stephen J. Hug 
+ 
+ 
+ 
+Stephen J. Hug

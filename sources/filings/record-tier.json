@@ -10251,6 +10251,58 @@
   ]
  },
  {
+  "accession": "20261029-5105",
+  "dockets": [
+   "ER27-317-000"
+  ],
+  "filed": "2026-10-29",
+  "filer": "PJM Interconnection, L.L.C.",
+  "description": "PJM Interconnection, L.L.C. submits tariff filing per 35.13(a)(2)(iii: DEC-PJM JOA Amendment to be effective 1/1/2027 under ER27-317 Filing Type : 10",
+  "title": "DEC-PJM JOA Amendment",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261029-5105",
+  "files": [
+   {
+    "label": "Transmittal Letter.pdf",
+    "bytes": 195086,
+    "sha256": "0b7023312c370011638ef67bf6923f038e801777decdc6332d868bc79b017c0b",
+    "text": "sources/filings/text/20261029-5105_001.txt",
+    "pages": 8
+   },
+   {
+    "label": "Attachment A - Redlines.pdf",
+    "bytes": 290735,
+    "sha256": "0ff032ccb0492f21bbfb7856be5d550d31e1cc0950a6cbff5a0d306b1874b718",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Attachment B - Clean.pdf",
+    "bytes": 278064,
+    "sha256": "5684a69234925f224964bae31d8ae7cd9d1547d6db6b6ae1a63ada2647b36973",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Attachment C - Signature Page.pdf",
+    "bytes": 114463,
+    "sha256": "8837ec5faee2d22148db9793b0bf021582a049c7cef712fd7dc9e5fb87c11371",
+    "text": "sources/filings/text/20261029-5105_004.txt",
+    "pages": 2
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 11571573,
+    "sha256": "181847c970f739f4da1e62c7f44b0bc0dd8951e612b4baafebd8c938014b22a8",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "PJM Interconnection, L.L.C."
+   ]
+  }
+ },
+ {
   "accession": "20261029-5295",
   "dockets": [
    "ER26-3380-001"
@@ -21072,6 +21124,60 @@
   }
  },
  {
+  "accession": "20261222-5135",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-12-22",
+  "filer": "PJM Interconnection, L.L.C.",
+  "description": "Motion for Leave to Answer and Answer of PJM Interconnection, L.L.C. to Comments and Protests filed in response to the 11/09/2026 proposal under ER27-454.",
+  "title": "Motion for Leave to Answer and Answer of PJM Interconnection, L.L.C. to Comments and Protests filed in response to the 11/09/2026 proposal",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261222-5135",
+  "files": [
+   {
+    "label": "ER27-454 - PJM Answer.pdf",
+    "bytes": 775524,
+    "sha256": "4896dee899d008df0eba4ebf5ae5ba1347a16337f97207cce92cece7553c93f9",
+    "text": "sources/filings/text/20261222-5135_001.txt",
+    "pages": 80
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "PJM Interconnection, L.L.C."
+   ]
+  }
+ },
+ {
+  "accession": "20261222-5369",
+  "dockets": [
+   "EL27-27-000"
+  ],
+  "filed": "2026-12-22",
+  "filer": "PJM Interconnection, L.L.C.",
+  "description": "Motion of PJM Interconnection, L.L.C. for Extension of Time until 01/29/2027 to Answer Complaint of Governor Josh Shapiro of the Commonwealth of Pennsylvania, et al. and Request for Expeditious Action under EL27-27.",
+  "title": "Motion of PJM Interconnection, L.L.C. for Extension of Time until 01/29/2027 to Answer Complaint of Governor Josh Shapiro of the Commonwealth of…",
+  "kind": "motion",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261222-5369",
+  "files": [
+   {
+    "label": "Motion for Extension of Time to Answer Complaint (EL27-27) .pdf",
+    "bytes": 181989,
+    "sha256": "3a039dbc475bb8283c84416a89ca86868a8ba716cceaeb3f3ddd2dee0c009913",
+    "text": "sources/filings/text/20261222-5369_001.txt",
+    "pages": 8
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "PJM Interconnection, L.L.C."
+   ]
+  }
+ },
+ {
   "accession": "20261222-5419",
   "dockets": [
    "ER27-369-000"
@@ -21095,6 +21201,836 @@
    "category": "Submittal",
    "filers": [
     "Southwestern Electric Power Company"
+   ]
+  }
+ },
+ {
+  "accession": "20261222-5478",
+  "dockets": [
+   "ER27-526-000"
+  ],
+  "filed": "2026-12-22",
+  "filer": "Potomac Economics, Ltd.",
+  "description": "Motion for Leave to File Comments Out of Time and Comments of Independent Market Monitor for MISO on Midcontinent Independent System Operator, Inc. et al.'s 11/16/2026 filing under ER27-526.",
+  "title": "Motion for Leave to File Comments Out of Time and Comments of Independent Market Monitor for MISO on Midcontinent Independent System Operator, Inc. et al.'s…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261222-5478",
+  "files": [
+   {
+    "label": "Potomac_Economics_MISO_ER27-526_Comments.pdf",
+    "bytes": 171704,
+    "sha256": "588bc93efe5cc1acf14ad402dbcaa62866e49ba05c62033925622b4331655676",
+    "text": "sources/filings/text/20261222-5478_001.txt",
+    "pages": 8
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Potomac Economics, Ltd."
+   ]
+  }
+ },
+ {
+  "accession": "20261223-5222",
+  "dockets": [
+   "ER27-528-000",
+   "ER27-534-000"
+  ],
+  "filed": "2026-12-23",
+  "filer": "DesertLink, LLCLS Power Grid California, LLC",
+  "description": "Motion for Leave to Answer and Answer of DesertLink, LLC and LS Power Grid California, LLC to Pacific Gas and Electric Company's et al. comments re the large load proposals under ER27-528, et al.",
+  "title": "Motion for Leave to Answer and Answer of DesertLink, LLC and LS Power Grid California, LLC to Pacific Gas and Electric Company's et al. comments re the…",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261223-5222",
+  "files": [
+   {
+    "label": "DesertLink and LSPGCA - Answer.pdf",
+    "bytes": 263578,
+    "sha256": "cd5104c02d4712f7e9213371b76dc67cba9344cd7d0c27a91c2b00959aab04ac",
+    "text": "sources/filings/text/20261223-5222_001.txt",
+    "pages": 18
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "DesertLink, LLC",
+    "LS Power Grid California, LLC"
+   ]
+  }
+ },
+ {
+  "accession": "20261223-5242",
+  "dockets": [
+   "EL27-27-000"
+  ],
+  "filed": "2026-12-23",
+  "filer": "Electric Power Supply AssociationThe PJM Power Providers Group",
+  "description": "Answer of Electric Power Supply Association, et. al. in Support of the 12/22/2026 Motion for Extension of the Comment Data filed by PJM Interconnection, L.L.C. under EL27-27.",
+  "title": "Answer of Electric Power Supply Association, et. al. in Support of the 12/22/2026 Motion for Extension of the Comment Data filed by PJM Interconnection, L.L.C",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261223-5242",
+  "files": [
+   {
+    "label": "FINAL EPSA-P3 EL27-27 extension answer.pdf",
+    "bytes": 96333,
+    "sha256": "32413afdd57cefeb6ce3ae664046d756d0413c2637f0c36b3caeda9d8b9ba80c",
+    "text": "sources/filings/text/20261223-5242_001.txt",
+    "pages": 6
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Electric Power Supply Association",
+    "The PJM Power Providers Group"
+   ]
+  }
+ },
+ {
+  "accession": "20261223-5283",
+  "dockets": [
+   "ER27-518-000"
+  ],
+  "filed": "2026-12-23",
+  "filer": "LS Power Grid New York Corporation I",
+  "description": "Motion for Leave to Answer and Answer of LS Power Grid New York Corporation I to the protests filed 12/07/2026 by the New York Independent System Operator, Inc. et al. under ER27-518.",
+  "title": "Motion for Leave to Answer and Answer of LS Power Grid New York Corporation I to the protests filed 12/07/2026 by the New York Independent System Operator,…",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261223-5283",
+  "files": [
+   {
+    "label": "LSPGNY - Answer ER27-518-000_FINAL.pdf",
+    "bytes": 433173,
+    "sha256": "abf1a144d6b40ef00bf4438a85d3116d9c6ad9205c71e1d4728b15edcb187af7",
+    "text": "sources/filings/text/20261223-5283_001.txt",
+    "pages": 33
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "LS Power Grid New York Corporation I"
+   ]
+  }
+ },
+ {
+  "accession": "20261223-5349",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-12-23",
+  "filer": "Data Center Coalition",
+  "description": "Motion for Leave to Answer and Answer of the Data Center Coalition to Answers of the North American Electric Reliability Corporation et al. under RR27-1.",
+  "title": "Motion for Leave to Answer and Answer of the Data Center Coalition to Answers of the North American Electric Reliability Corporation et al",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261223-5349",
+  "files": [
+   {
+    "label": "Final DCC Answer - RR27-1.pdf",
+    "bytes": 275288,
+    "sha256": "359009b9f8e1297c95e30c7157098b8822ac4f166a5fc9da6005df2ec81d35f9",
+    "text": "sources/filings/text/20261223-5349_001.txt",
+    "pages": 15
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Data Center Coalition"
+   ]
+  }
+ },
+ {
+  "accession": "20261228-3005",
+  "dockets": [
+   "ER27-317-000",
+   "ER27-558-000"
+  ],
+  "filed": "2026-12-28",
+  "filer": "OFFICE OF ENERGY MARKET REGULATION",
+  "description": "Letter informing PJM Interconnection, L.L.C et al. that the 10/29/2026 filing is deficient and requesting additional information to be filed within 30 days to assist in processing proposed revisions etc. under ER27-317 et al.",
+  "title": "Letter informing PJM Interconnection, L.L.C et al. that the 10/29/2026 filing is deficient and requesting additional information to be filed within 30 days…",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261228-3005",
+  "files": [
+   {
+    "label": "ER27-317-000 and ER27-558-000 Deficiency Letter.docx",
+    "bytes": 57248,
+    "sha256": "4751e517ab05a018193bd2772ac5cf6bf88a716e7bbe4937dc6cade4437879f1",
+    "text": "sources/filings/text/20261228-3005_001.txt",
+    "pages": null
+   }
+  ],
+  "elibrary": {
+   "category": "Issuance",
+   "filers": [
+    "OFFICE OF ENERGY MARKET REGULATION"
+   ]
+  }
+ },
+ {
+  "accession": "20261228-5056",
+  "dockets": [
+   "EL27-27-000",
+   "ER27-454-000"
+  ],
+  "filed": "2026-12-28",
+  "filer": "Individual No Affiliation",
+  "description": "Comments of Aaron Hankins re the PJM Interconnection, L.L.C.’s proposed Reliability Backstop Procurement 11/09/2026 filing et al. under ER27-454 et al.",
+  "title": "Comments of Aaron Hankins re the PJM Interconnection, L.L.C.’s proposed Reliability Backstop Procurement 11/09/2026 filing et al",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261228-5056",
+  "files": [
+   {
+    "label": "ER27-454_Hankins_comment_letter.pdf",
+    "bytes": 98294,
+    "sha256": "88fd890c75dcfb81bb0c5cc3fdc4df8a7749ad4ddd6c76b6cd7355ac691d8af3",
+    "text": "sources/filings/text/20261228-5056_001.txt",
+    "pages": 2
+   },
+   {
+    "label": "EL27-27_Hankins_comment_letter.pdf",
+    "bytes": 111075,
+    "sha256": "8db602b6c4c727243da08320b058ad3ae78a738e40702b3f8a0f9f846049c1a4",
+    "text": "sources/filings/text/20261228-5056_002.txt",
+    "pages": 1
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Individual No Affiliation"
+   ]
+  }
+ },
+ {
+  "accession": "20261228-5241",
+  "dockets": [
+   "EL27-27-000"
+  ],
+  "filed": "2026-12-28",
+  "filer": "American Electric Power Service CorporationEast Kentucky Power Cooperative, Inc.Exelon Corporation ,Rockland Electric Company ,FirstEnergy Service Company ,Duquesne Light Company ,The Dayton Power and Light Company ,Duke Energy Business Services, LLC ,PPL Electric Utilities Corporation ,Public Service Electric and Gas Company ,Dominion Energy Services, Inc. ,",
+  "description": "Comments of the Indicated PJM Transmission Owners in support of the Motion of PJM Interconnection, L.L.C. for Extension of Time and Request for Expeditious Action under EL27-27.",
+  "title": "Comments of the Indicated PJM Transmission Owners in support of the Motion of PJM Interconnection, L.L.C. for Extension of Time and Request for Expeditious…",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261228-5241",
+  "files": [
+   {
+    "label": "Indicated PJM TO Comments in Support (EL27-27).pdf",
+    "bytes": 212510,
+    "sha256": "847994d866bd8fdfd6434101cb889694d37d53e6fa37de2484afe87820597a20",
+    "text": "sources/filings/text/20261228-5241_001.txt",
+    "pages": 5
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "American Electric Power Service Corporation",
+    "East Kentucky Power Cooperative, Inc.",
+    "Exelon Corporation",
+    "Rockland Electric Company",
+    "FirstEnergy Service Company",
+    "Duquesne Light Company",
+    "The Dayton Power and Light Company",
+    "Duke Energy Business Services, LLC",
+    "PPL Electric Utilities Corporation",
+    "Public Service Electric and Gas Company",
+    "Dominion Energy Services, Inc."
+   ]
+  }
+ },
+ {
+  "accession": "20261228-5332",
+  "dockets": [
+   "RR27-1-000"
+  ],
+  "filed": "2026-12-28",
+  "filer": "EdgeConneX, Inc.",
+  "description": "Motion for Leave to Answer and Answer of EdgeConneX, Inc. to the North American Reliability Corporation’s 12/04/2026 Answer under RR27-1.",
+  "title": "Motion for Leave to Answer and Answer of EdgeConneX, Inc. to the North American Reliability Corporation’s 12/04/2026 Answer",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261228-5332",
+  "files": [
+   {
+    "label": "ECX FERC RR27-1-000 Answer 12.28.26.pdf",
+    "bytes": 181027,
+    "sha256": "a817751e5ab9f3aebb30b7f80bb6879a2d44081c6ab3539a4e6d696a23696961",
+    "text": "sources/filings/text/20261228-5332_001.txt",
+    "pages": 8
+   },
+   {
+    "label": "ECX FERC RR27-1-000 Answer Cover Letter 12.28.26.pdf",
+    "bytes": 146449,
+    "sha256": "e30c5f2d3edb8a95338731da1a4533dc6d10a5ba147c7a17e5ef39997cf775f1",
+    "text": "sources/filings/text/20261228-5332_002.txt",
+    "pages": 1
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "EdgeConneX, Inc."
+   ]
+  }
+ },
+ {
+  "accession": "20261228-5354",
+  "dockets": [
+   "ER27-526-000"
+  ],
+  "filed": "2026-12-28",
+  "filer": "Individual No Affiliation",
+  "description": "Motion to Intervene Out-of-Time and Protest of Anna Farrar of specified provisions of the Large Load Addition Resource Study tariff revisions filed by Midcontinent Independent System Operator, Inc. under ER27-526.",
+  "title": "Motion to Intervene Out-of-Time and Protest of Anna Farrar of specified provisions of the Large Load Addition Resource Study tariff revisions filed by…",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261228-5354",
+  "files": [
+   {
+    "label": "ER27-526-000 — Anna Farrar — Motion to Intervene Out of Time.pdf",
+    "bytes": 118387,
+    "sha256": "a40a743f9a39e6c83983bcf760bf3650622baf5f6d5737a905342ea0090539ee",
+    "text": "sources/filings/text/20261228-5354_001.txt",
+    "pages": 8
+   },
+   {
+    "label": "ER27-526-000_Supporting_Record_Appendix_A.pdf",
+    "bytes": 388667,
+    "sha256": "a1de6a8c58eeaf4f44b53dbdc9388fc421d1740078c5942280c8f552418c4026",
+    "text": "sources/filings/text/20261228-5354_002.txt",
+    "pages": 15
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Individual No Affiliation"
+   ]
+  }
+ },
+ {
+  "accession": "20261228-5362",
+  "dockets": [
+   "ER27-526-000"
+  ],
+  "filed": "2026-12-28",
+  "filer": "Individual No Affiliation",
+  "description": "Motion for Leave to File Protest Out of Time and Protest of Anna Farrar re Midcontinent Independent System Operator, Inc.'s Large Load Review, Cost Recovery and Transmission Services Filing under ER27-526.",
+  "title": "Motion for Leave to File Protest Out of Time and Protest of Anna Farrar re Midcontinent Independent System Operator, Inc.'s Large Load Review, Cost Recovery…",
+  "kind": "protest",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261228-5362",
+  "files": [
+   {
+    "label": "ER27-526-000 — Anna Farrar — Motion for Leave to File Protest Out of Time and Protest.pdf",
+    "bytes": 226935,
+    "sha256": "c283fd09d784e94a96d3190faf232b51e0db7761742d1b73cf097ba6a9fe063b",
+    "text": "sources/filings/text/20261228-5362_001.txt",
+    "pages": 28
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Individual No Affiliation"
+   ]
+  }
+ },
+ {
+  "accession": "20261229-3042",
+  "dockets": [
+   "ER27-369-000"
+  ],
+  "filed": "2026-12-29",
+  "filer": "COMMISSIONERS AND IMMEDIATE STAFF (THE COMMISSION)SECRETARY OF THE COMMISSION - FERC",
+  "description": "Order Accepting and Suspending Tariff Revisions, Subject to Refund, and Establishing Hearing and Settlement Judge Procedures re Southwestern Electric Power Company under ER27-369.",
+  "title": "Order Accepting and Suspending Tariff Revisions, Subject to Refund, and Establishing Hearing and Settlement Judge Procedures re Southwestern Electric Power…",
+  "kind": "order",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261229-3042",
+  "files": [
+   {
+    "label": "ER27-369-000.docx",
+    "bytes": 113095,
+    "sha256": "99fa831f4bd6ee914dc88045d0e0c77c3bb20fccc1c108861687101fe3ae2d7d",
+    "text": "sources/filings/text/20261229-3042_001.txt",
+    "pages": null
+   }
+  ],
+  "elibrary": {
+   "category": "Issuance",
+   "filers": [
+    "COMMISSIONERS AND IMMEDIATE STAFF (THE COMMISSION)",
+    "SECRETARY OF THE COMMISSION - FERC"
+   ]
+  }
+ },
+ {
+  "accession": "20261229-3044",
+  "dockets": [
+   "EL27-27-000"
+  ],
+  "filed": "2026-12-29",
+  "filer": "SECRETARY OF THE COMMISSION - FERC",
+  "description": "Notice Granting Extension of Time re Governor Josh Shapiro, Commonwealth of Pennsylvania et al. v. PJM Interconnection, L.L.C. under EL27-27.",
+  "title": "Notice Granting Extension of Time re Governor Josh Shapiro, Commonwealth of Pennsylvania et al. v. PJM Interconnection, L.L.C",
+  "kind": "order",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261229-3044",
+  "files": [
+   {
+    "label": "EL27-27-000 EOT.docx",
+    "bytes": 46117,
+    "sha256": "ef710791711c7d366d905b0ef2fdf8ef6b015e6e7b9d0d1f823aef7e511a5f70",
+    "text": "sources/filings/text/20261229-3044_001.txt",
+    "pages": null
+   }
+  ],
+  "elibrary": {
+   "category": "Issuance",
+   "filers": [
+    "SECRETARY OF THE COMMISSION - FERC"
+   ]
+  }
+ },
+ {
+  "accession": "20261229-5103",
+  "dockets": [
+   "EL27-27-000"
+  ],
+  "filed": "2026-12-29",
+  "filer": "Individual No Affiliation",
+  "description": "Public Comments of Dwayne and Bonnie Holleron in response to the 12/16/2026 complaint regarding PJM Interconnection’s governance and independence under EL27-27.",
+  "title": "Public Comments of Dwayne and Bonnie Holleron in response to the 12/16/2026 complaint regarding PJM Interconnection’s governance and independence",
+  "kind": "comments",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261229-5103",
+  "files": [
+   {
+    "label": "Holleron_FERC_Cover_Letter_EL27-27-000.pdf",
+    "bytes": 27334,
+    "sha256": "3e01afd8377806f1ec53ebbc6cd70647c43e1594b3bb22825dc8ba9762b1d4c7",
+    "text": "sources/filings/text/20261229-5103_001.txt",
+    "pages": 1
+   },
+   {
+    "label": "Holleron_FERC_Public_Comment_EL27-27-000.pdf",
+    "bytes": 29714,
+    "sha256": "a59a063923eea2666b25f9b0e5b36f3e1dfc01c7d86ddc8cfe0d3e4751f0ac42",
+    "text": "sources/filings/text/20261229-5103_002.txt",
+    "pages": 2
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Individual No Affiliation"
+   ]
+  }
+ },
+ {
+  "accession": "20261229-5214",
+  "dockets": [
+   "ER26-3515-002"
+  ],
+  "filed": "2026-12-29",
+  "filer": "PJM Interconnection, L.L.C.",
+  "description": "Motion for Leave to Answer and Answer of PJM Interconnection, L.L.C. in response to the Limited Protest of PPL Electric Utilities Corporation, et al. under ER26-3515.",
+  "title": "Motion for Leave to Answer and Answer of PJM Interconnection, L.L.C. in response to the Limited Protest of PPL Electric Utilities Corporation, et al",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261229-5214",
+  "files": [
+   {
+    "label": "PJM Motion for Leave to Answer - ER26-3515.pdf",
+    "bytes": 158520,
+    "sha256": "ecacb737510e66b136502e56900e03f14b97abcb9d5a274715d43ea96984aac1",
+    "text": "sources/filings/text/20261229-5214_001.txt",
+    "pages": 9
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "PJM Interconnection, L.L.C."
+   ]
+  }
+ },
+ {
+  "accession": "20261229-5386",
+  "dockets": [
+   "EL26-108-000",
+   "ER26-3380-000"
+  ],
+  "filed": "2026-12-29",
+  "filer": "PJM Interconnection, L.L.C.",
+  "description": "Motion of PJM Interconnection, L.L.C. for Extension of Abeyance and Request for Shortened Answer Period and Expedited Treatment under EL26-108 et al.",
+  "title": "Motion of PJM Interconnection, L.L.C. for Extension of Abeyance and Request for Shortened Answer Period and Expedited Treatment",
+  "kind": "motion",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261229-5386",
+  "files": [
+   {
+    "label": "PJM Motion for Extension of Abeyance EL26-108.pdf",
+    "bytes": 142563,
+    "sha256": "dcd8579631dd34c142684d196583af53e843883a4ff6fe8cdcfe44020f45b384",
+    "text": "sources/filings/text/20261229-5386_001.txt",
+    "pages": 5
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "PJM Interconnection, L.L.C."
+   ]
+  }
+ },
+ {
+  "accession": "20261229-5390",
+  "dockets": [
+   "ER27-517-000"
+  ],
+  "filed": "2026-12-29",
+  "filer": "GridCARE, Inc.",
+  "description": "Motion to Intervene Out-of-Time, Motion for Leave to Answer, and Answer and Limited Comments of GridCARE, Inc. on the 12/14/2026 Protests and Comments re New York Independent System Operator, Inc.'s 11/16/2026 filing under ER27-517.",
+  "title": "Motion to Intervene Out-of-Time, Motion for Leave to Answer, and Answer and Limited Comments of GridCARE, Inc. on the 12/14/2026 Protests and Comments re…",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261229-5390",
+  "files": [
+   {
+    "label": "12-29 GridCARE NYISO Answer ER27-517.pdf",
+    "bytes": 233299,
+    "sha256": "284baba1b674b58c18e9f4677323aa2f6a4aa89a8e78ddf52adce51f7ba2b4ce",
+    "text": "sources/filings/text/20261229-5390_001.txt",
+    "pages": 13
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "GridCARE, Inc."
+   ]
+  }
+ },
+ {
+  "accession": "20261230-3040",
+  "dockets": [
+   "ER27-965-000",
+   "ER27-977-000",
+   "ER27-978-000"
+  ],
+  "filed": "2026-12-30",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Combined Notice of Filings #1, December 30, 2026: This notice contains information concerning multiple filings received by FERC.",
+  "title": "Combined Notice of Filings #1, December 30, 2026: This notice contains information concerning multiple filings received by FERC",
+  "kind": "filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261230-3040",
+  "files": [
+   {
+    "label": "CNF123026.docx",
+    "bytes": 32827,
+    "sha256": "72c94a772f3ea8d1201e77ed5b352f50409f587b1f8708755e14042a2c86add5",
+    "text": "sources/filings/text/20261230-3040_001.txt",
+    "pages": null
+   }
+  ],
+  "elibrary": {
+   "category": "Issuance",
+   "filers": [
+    "SECRETARY OF THE COMMISSION, FERC"
+   ]
+  }
+ },
+ {
+  "accession": "20261230-5019",
+  "dockets": [
+   "ER27-965-000"
+  ],
+  "filed": "2026-12-30",
+  "filer": "PECO Energy CompanyPJM Interconnection, L.L.C.",
+  "description": "PECO Energy Company submits tariff filing per 35.13(a)(2)(iii: PJM TOs Amendments to the Consolidated Transmission Owners Agreement to be effective 3/31/2027 under ER27-965 Filing Type : 10",
+  "title": "PJM TOs Amendments to the Consolidated Transmission Owners Agreement",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261230-5019",
+  "files": [
+   {
+    "label": "Transmittal Letter.pdf",
+    "bytes": 413224,
+    "sha256": "0f86ca5398ed1238103af176ae1e394272d693d6d93e65d46154daac764def6b",
+    "text": "sources/filings/text/20261230-5019_001.txt",
+    "pages": 42
+   },
+   {
+    "label": "Attachment A - Marked CTOA.pdf",
+    "bytes": 1212322,
+    "sha256": "444c2338ffde7ce50d43a38dd460e8b7e822f0863c3a9da9e97a303d6cab8cc7",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Attachment B - Clean CTOA.pdf",
+    "bytes": 1174151,
+    "sha256": "c43a81ecb76e303f3e5fc65c005b7426d0488d78da93fb95868f846a628ea629",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 14372825,
+    "sha256": "458858797389d40b10a965b3fd00466dd115cf9ab4905a5efc2b49cf883b220c",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "PECO Energy Company",
+    "PJM Interconnection, L.L.C."
+   ]
+  }
+ },
+ {
+  "accession": "20261230-5191",
+  "dockets": [
+   "ER27-977-000"
+  ],
+  "filed": "2026-12-30",
+  "filer": "Public Service Electric and Gas Company",
+  "description": "Public Service Electric and Gas Company submits tariff filing per 35.12: Initial Filing of Rate Schedule No. TEA-2, Transmission Extension Agreement to be effective 3/1/2027 under ER27-977 Filing Type : 20",
+  "title": "Initial Filing of Rate Schedule No. TEA-2, Transmission Extension Agreement",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261230-5191",
+  "files": [
+   {
+    "label": "PUBLIC - Transmittal PSEG RS TEA-2 Final_Redacted.pdf",
+    "bytes": 506690,
+    "sha256": "d5744fc0947a9800f9e3863cee58bbf9fbdf9cf6fcca81b69ef7feb280696268",
+    "text": "sources/filings/text/20261230-5191_001.txt",
+    "pages": 21
+   },
+   {
+    "label": "Public PSE&G RS No.  TEA-2 eTariff Record.pdf",
+    "bytes": 964103,
+    "sha256": "b9685ef114a444a9f7f66bf7a01a97f76ec1d54db558752b1b7e6f2b7d0f5f8e",
+    "text": "sources/filings/text/20261230-5191_002.txt",
+    "pages": 15
+   },
+   {
+    "label": "Attachment A PSEG SmartConnect Process.pdf",
+    "bytes": 83438,
+    "sha256": "a67999920225a20cda5dc3eb0400b47849f54f57370369adbc0bedd3efc1966b",
+    "text": "sources/filings/text/20261230-5191_003.txt",
+    "pages": 2
+   },
+   {
+    "label": "Attachment B Form of Protective Agreement.pdf",
+    "bytes": 118809,
+    "sha256": "e3dff030b7f74d274ac0e6bd9d6016294076e03a0c73123a92ea62b9830231cd",
+    "text": "sources/filings/text/20261230-5191_004.txt",
+    "pages": 8
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 949504,
+    "sha256": "ff0a9dbac1a038fce32e067394e95bf89af3915f1d0f8c4f60c7aee897545d7c",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Public Service Electric and Gas Company"
+   ]
+  }
+ },
+ {
+  "accession": "20261230-5197",
+  "dockets": [
+   "ER27-978-000"
+  ],
+  "filed": "2026-12-30",
+  "filer": "PJM Interconnection, L.L.C.",
+  "description": "PJM Interconnection, L.L.C. submits tariff filing per 35.13(a)(2)(iii: Governance and Stakeholder Process Reforms to be effective 3/31/2027 under ER27-978 Filing Type : 10",
+  "title": "Governance and Stakeholder Process Reforms",
+  "kind": "tariff filing",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261230-5197",
+  "files": [
+   {
+    "label": "Governance Revisions Transmittal.pdf",
+    "bytes": 902274,
+    "sha256": "d8ed65fce2e31930c37331539d58a389a8ffffd24d8af34b2ba3d33b601a6776",
+    "text": "sources/filings/text/20261230-5197_001.txt",
+    "pages": 116
+   },
+   {
+    "label": "Att A- OA Revisions (Marked).pdf",
+    "bytes": 470037,
+    "sha256": "ff712ebe3ec7dcd27a6ca29954d1ceaa5d95e823576ff1c20fb1bfe41b89583b",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Att A-1- OA Revisions (Clean).pdf",
+    "bytes": 413822,
+    "sha256": "05b6c8e894de87a6a31c3701c0b9ebf5e7b235e6427d78298ddf0d039174489c",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Att B- OATT Revisions (Marked).pdf",
+    "bytes": 1510813,
+    "sha256": "4bb2f17aa754e411a104bd32d49ce7884f2b9fd9e41d817fe63c9da9a7d3d654",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Att B-1- OATT Revisions (Clean).pdf",
+    "bytes": 1726537,
+    "sha256": "d4f7c53c2a13463bba24751b91680ebd90f084813257ef14ca00a72c13c53f39",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Att C-1- RAA Revisions (Clean).pdf",
+    "bytes": 261350,
+    "sha256": "97bfe96d78eb311aa40ce0f1131625c14a62aa19d71b69ce6cadaf11eda296a9",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Att D- Revisions Tables.pdf",
+    "bytes": 3858480,
+    "sha256": "0c34978d677f740f2e147a7981821cd2e372154aec347e85e747d5ec927576c1",
+    "text": "sources/filings/text/20261230-5197_008.txt",
+    "pages": 18
+   },
+   {
+    "label": "Att E- Members Package Term Sheet.pdf",
+    "bytes": 122050,
+    "sha256": "95670e106d51d05be6adf8f5a1fb0a1bc2ddd2fd2bf58320cc24e40abf0711b0",
+    "text": "sources/filings/text/20261230-5197_009.txt",
+    "pages": 8
+   },
+   {
+    "label": "Att F- Consent Agreement.pdf",
+    "bytes": 156870,
+    "sha256": "36e8cdaf24d2e492983b9b22d35e4291cc58abeb4997fb0c936594467ed29fcb",
+    "text": "sources/filings/text/20261230-5197_010.txt",
+    "pages": 4
+   },
+   {
+    "label": "FERC GENERATED TARIFF FILING.PDF",
+    "bytes": 18450141,
+    "sha256": "fd04cac0ac171eadb3f8d54993cbb832e91c4229f8ceb533bb0e6f8d5cd332f4",
+    "skipped": "tariff sheet or service list; read it on eLibrary"
+   },
+   {
+    "label": "Att C- RAA Revisions (Marked).pdf",
+    "skipped": "failed"
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "PJM Interconnection, L.L.C."
+   ]
+  }
+ },
+ {
+  "accession": "20261230-5288",
+  "dockets": [
+   "ER27-454-000"
+  ],
+  "filed": "2026-12-30",
+  "filer": "Calibrant Energy",
+  "description": "Motion for Leave to Answer and Answer of Calibrant Energy in response to PJM Interconnection, L.L.C.’s 12/22/2026 Answer under ER27-454.",
+  "title": "Motion for Leave to Answer and Answer of Calibrant Energy in response to PJM Interconnection, L.L.C.’s 12/22/2026 Answer",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261230-5288",
+  "files": [
+   {
+    "label": "Calibrant Answer; ER27-454.pdf",
+    "bytes": 235059,
+    "sha256": "049512c72835ecadd9c4418ffb583df177c18e25e4f0f5d12dab726b2d6dec2e",
+    "text": "sources/filings/text/20261230-5288_001.txt",
+    "pages": 15
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Calibrant Energy"
+   ]
+  }
+ },
+ {
+  "accession": "20261230-5366",
+  "dockets": [
+   "ER27-484-000"
+  ],
+  "filed": "2026-12-30",
+  "filer": "Electric Power Supply Association",
+  "description": "Motion for Leave to Answer and Answer of the Electric Power Supply Association et al. to ISO New England Inc.'s et al. Answer in response to the Comments and Protests re the Markets and Services Tariff Revisions under ER27-484.",
+  "title": "Motion for Leave to Answer and Answer of the Electric Power Supply Association et al. to ISO New England Inc.'s et al. Answer in response to the Comments…",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261230-5366",
+  "files": [
+   {
+    "label": "FINAL EPSA_NEPGA Answer ER27-484.pdf",
+    "bytes": 404026,
+    "sha256": "ca87caa6cbc9bab19958903c8d42cdc5ac84600c395487bb49d7c80751b9f2cb",
+    "text": "sources/filings/text/20261230-5366_001.txt",
+    "pages": 38
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "Electric Power Supply Association"
+   ]
+  }
+ },
+ {
+  "accession": "20261231-3026",
+  "dockets": [
+   "EL26-108-000",
+   "ER26-3380-000"
+  ],
+  "filed": "2026-12-31",
+  "filer": "SECRETARY OF THE COMMISSION, FERC",
+  "description": "Second Notice Addressing Motion to Hold Proceeding in Abeyance re PJM Interconnection, L.L.C. under ER26-3380 et al.",
+  "title": "Second Notice Addressing Motion to Hold Proceeding in Abeyance re PJM Interconnection, L.L.C",
+  "kind": "motion",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261231-3026",
+  "files": [
+   {
+    "label": "ER26-3380-000 Abeyance.docx",
+    "bytes": 49179,
+    "sha256": "651004bd58ddf5f63392306779824b65ebfe34ae26012e6abaebb9fe08f0dae3",
+    "text": "sources/filings/text/20261231-3026_001.txt",
+    "pages": null
+   }
+  ],
+  "elibrary": {
+   "category": "Issuance",
+   "filers": [
+    "SECRETARY OF THE COMMISSION, FERC"
+   ]
+  }
+ },
+ {
+  "accession": "20261231-5313",
+  "dockets": [
+   "ER27-512-000"
+  ],
+  "filed": "2026-12-31",
+  "filer": "DCR Transmission, L.L.C.",
+  "description": "Motion for Leave to Answer and Answer of DCR Transmission, L.L.C. to the protests and comments filed by the California Department of Water Resources State Project, et al. under ER27-512.",
+  "title": "Motion for Leave to Answer and Answer of DCR Transmission, L.L.C. to the protests and comments filed by the California Department of Water Resources State…",
+  "kind": "answer",
+  "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261231-5313",
+  "files": [
+   {
+    "label": "DCRT - ER27-512 Large Load Answer to Protests and Comments (final 2026 12-31).pdf",
+    "bytes": 286975,
+    "sha256": "49e1a3e99e2986ea9bafcb0229113c773f0497df0ecaf3a207f9c0b55ce62fe5",
+    "text": "sources/filings/text/20261231-5313_001.txt",
+    "pages": 14
+   }
+  ],
+  "elibrary": {
+   "category": "Submittal",
+   "filers": [
+    "DCR Transmission, L.L.C."
    ]
   }
  }

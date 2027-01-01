@@ -1,0 +1,41 @@
+{
+ "slug": "rec-20261230-5019",
+ "plain": "The companies that own PJM’s high-voltage power lines ask federal regulators to approve changes to their contract with the grid operator. The changes move grid planning rules into a document the grid operator controls, and let competing plans for securing enough power reach regulators. This is the matching half of the grid operator’s own reform filing, and neither works without the other.",
+ "summary": "The PJM Transmission Owners file amendments to the Consolidated Transmission Owners Agreement that carry out the parts of the Members Package needing their consent. The amendments support moving the planning protocol into PJM’s Tariff and the resource adequacy “jump ball”, and update an agreement they say has been functionally unchanged since 2006.",
+ "ask": "Accept the amendments effective Mar 31, 2027, alongside PJM’s filing.",
+ "points": [
+  {
+   "point": "The owners say the agreement has barely changed in two decades.",
+   "quote": "the CTOA has remained functionally unchanged since 2006",
+   "pg": 2
+  },
+  {
+   "point": "They say members representing nearly 85% of the vote endorsed the package.",
+   "quote": "which was endorsed by nearly 85% of the vote by Members",
+   "pg": 2
+  },
+  {
+   "point": "The owners keep ownership of almost $100 billion in lines that PJM operates and plans.",
+   "quote": "almost $100 billion of transmission assets",
+   "pg": 4
+  },
+  {
+   "point": "The owners’ committee could not control functions transferred to PJM.",
+   "quote": "prevent the Transmission Owners Agreement Administrative Committee (“TOA-AC”) from exercising any control over functions and responsibilities exclusively transferred to PJM",
+   "pg": 5
+  },
+  {
+   "point": "A new mediation step could not be used to hold up filings.",
+   "quote": "this non-binding mediation process under the CTOA cannot be used to delay filings by PJM or the PJM Transmission Owners",
+   "pg": 6
+  }
+ ],
+ "throughLine": {
+  "relation": "context",
+  "anchors": [],
+  "text": "The transmission owners’ half of the PJM governance package filed the same day in ER27-978. It answers no show cause directive."
+ },
+ "themes": [
+  "procedure"
+ ]
+}

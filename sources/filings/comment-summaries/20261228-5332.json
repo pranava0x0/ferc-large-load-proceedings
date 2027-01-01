@@ -1,0 +1,87 @@
+{
+  "accession": "20261228-5332",
+  "filer": "EdgeConneX",
+  "org_type": "data_center",
+  "target": "NERC's petition to register computational load entities (RR27-1)",
+  "overall_summary": "EdgeConneX asks FERC to reject NERC's registration rules for data centers. It says the definitions never say who must register at a site with several tenants, and that NERC's review process cannot fill that gap.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The definitions thus do not constrain discretion or ensure that decision-making concerning registration and compliance will be anything other than ad hoc.",
+      "concern": "Decisions on who registers would be made case by case.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "They cannot substitute for such a meaningful definition, however, and they cannot ensure consistent application of a proposal that provides no guidance on the key issues that stakeholders have raised.",
+      "concern": "NERC's review process is no substitute for a clear definition.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "If tenants may have the necessary information, but the owner may ultimately be responsible for compliance, how can there be any assurance that there will not be such a gap?",
+      "concern": "An owner could be held responsible for information only its tenants have.",
+      "bins": [
+        "topic:colocated-tenants"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "The Commission should reject NERC’s proposed ROP revisions because they do not offer sufficient clarity on how the proposed registration criteria will apply to colocated tenants",
+      "concern": "FERC should reject the rules over the tenant question.",
+      "bins": [
+        "topic:colocated-tenants",
+        "th:registry"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:registry",
+      "name": "Definitions do not say who registers",
+      "stance": "oppose",
+      "description": "The definitions are circular, the process NERC cites does not add substance, and nobody can tell how tenants will be treated.",
+      "quote_ids": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "key": "topic:colocated-tenants",
+      "name": "Tenant sites are left unaddressed",
+      "stance": "oppose",
+      "description": "Tenants may hold the information and control the equipment while the owner carries the legal duty, which leaves a reliability gap.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261228-5332",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-12-28",
+  "source_text": "sources/filings/text/20261228-5332_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "registry"
+    ],
+    "rg": []
+  }
+}

@@ -408,6 +408,28 @@
   "tokens": 1180
  },
  {
+  "accession": "20261223-5222",
+  "slug": "rec-20261223-5222",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-528-000",
+  "filer": "DesertLink and LS Power Grid California",
+  "filed": "2026-12-23",
+  "title": "Motion for Leave to Answer and Answer of DesertLink, LLC and LS Power Grid California, LLC to Pacific Gas and Electric Company's et al. comments re the…",
+  "source_text": "sources/filings/text/20261223-5222_001.txt",
+  "tokens": 5420
+ },
+ {
+  "accession": "20261231-5313",
+  "slug": "rec-20261231-5313",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-512-000",
+  "filer": "DCR Transmission",
+  "filed": "2026-12-31",
+  "title": "Motion for Leave to Answer and Answer of DCR Transmission, L.L.C. to the protests and comments filed by the California Department of Water Resources State…",
+  "source_text": "sources/filings/text/20261231-5313_001.txt",
+  "tokens": 4145
+ },
+ {
   "accession": "20261125-5185",
   "slug": "rec-20261125-5185",
   "proceeding": "isone-large-load",
@@ -615,6 +637,17 @@
   "title": "Motion for Leave to Answer and Answer of Connecticut Municipal Electric Energy Cooperative, et al. in support of the 12/04/2026 Joint Partial Protest of the…",
   "source_text": "sources/filings/text/20261221-5340_001.txt",
   "tokens": 1683
+ },
+ {
+  "accession": "20261230-5366",
+  "slug": "rec-20261230-5366",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filer": "Electric Power Supply Association and New England Power Generators Association",
+  "filed": "2026-12-30",
+  "title": "Motion for Leave to Answer and Answer of the Electric Power Supply Association et al. to ISO New England Inc.'s et al. Answer in response to the Comments…",
+  "source_text": "sources/filings/text/20261230-5366_001.txt",
+  "tokens": 11088
  },
  {
   "accession": "20261203-5050",
@@ -1024,6 +1057,39 @@
   "tokens": 3676
  },
  {
+  "accession": "20261222-5478",
+  "slug": "rec-20261222-5478",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filer": "Potomac Economics, MISO’s independent market monitor",
+  "filed": "2026-12-22",
+  "title": "Motion for Leave to File Comments Out of Time and Comments of Independent Market Monitor for MISO on Midcontinent Independent System Operator, Inc. et al.'s…",
+  "source_text": "sources/filings/text/20261222-5478_001.txt",
+  "tokens": 1916
+ },
+ {
+  "accession": "20261228-5354",
+  "slug": "rec-20261228-5354",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filer": "Individual No Affiliation",
+  "filed": "2026-12-28",
+  "title": "Motion to Intervene Out-of-Time and Protest of Anna Farrar of specified provisions of the Large Load Addition Resource Study tariff revisions filed by…",
+  "source_text": "sources/filings/text/20261228-5354_001.txt",
+  "tokens": 1698
+ },
+ {
+  "accession": "20261228-5362",
+  "slug": "rec-20261228-5362",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filer": "A Missouri residential customer",
+  "filed": "2026-12-28",
+  "title": "Motion for Leave to File Protest Out of Time and Protest of Anna Farrar re Midcontinent Independent System Operator, Inc.'s Large Load Review, Cost Recovery…",
+  "source_text": "sources/filings/text/20261228-5362_001.txt",
+  "tokens": 6429
+ },
+ {
   "accession": "20261102-5143",
   "slug": "rec-20261102-5143",
   "proceeding": "nerc-computational-load",
@@ -1149,7 +1215,7 @@
   "slug": "rec-20261207-5262",
   "proceeding": "nerc-computational-load",
   "docket": "RR27-1-000",
-  "filer": "American Public Power Association and 2 others",
+  "filer": "American Public Power Association, Large Public Power Council and Transmission Access Policy Study Group",
   "filed": "2026-12-07",
   "title": "Limited Answer of American Public Power Association, Large Public Power Council, and Transmission Access Policy Study Group in support of the North American…",
   "source_text": "sources/filings/text/20261207-5262_001.txt",
@@ -1193,7 +1259,7 @@
   "slug": "rec-20261216-5080",
   "proceeding": "nerc-computational-load",
   "docket": "RD27-3-000",
-  "filer": "MCT Global Enterprises LLC d/b/a LIS Analytics",
+  "filer": "MCT Global Enterprises LLC (LIS Analytics)",
   "filed": "2026-12-16",
   "title": "Comments of MCT Global Enterprises LLC d/b/a LIS Analytics on the Petition of North American Electric Reliability Corporation for Approval of Reliability…",
   "source_text": "sources/filings/text/20261216-5080_001.txt",
@@ -1374,6 +1440,28 @@
   "title": "Motion to Intervene and Comments of the Data Center Coalition on the Petition filed by North American Electric Reliability Corporation re the Proposed…",
   "source_text": "sources/filings/text/20261217-5511_001.txt",
   "tokens": 13501
+ },
+ {
+  "accession": "20261223-5349",
+  "slug": "rec-20261223-5349",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filer": "Data Center Coalition",
+  "filed": "2026-12-23",
+  "title": "Motion for Leave to Answer and Answer of the Data Center Coalition to Answers of the North American Electric Reliability Corporation et al",
+  "source_text": "sources/filings/text/20261223-5349_001.txt",
+  "tokens": 4585
+ },
+ {
+  "accession": "20261228-5332",
+  "slug": "rec-20261228-5332",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filer": "EdgeConneX",
+  "filed": "2026-12-28",
+  "title": "Motion for Leave to Answer and Answer of EdgeConneX, Inc. to the North American Reliability Corporation’s 12/04/2026 Answer",
+  "source_text": "sources/filings/text/20261228-5332_001.txt",
+  "tokens": 1580
  },
  {
   "accession": "20261203-5115",
@@ -1749,6 +1837,28 @@
   "title": "Motion to Intervene and Limited Protest of Voltus, Inc. to New York Independent System Operator, Inc.'s 11/16/2026 filing",
   "source_text": "sources/filings/text/20261214-5514_001.txt",
   "tokens": 8284
+ },
+ {
+  "accession": "20261223-5283",
+  "slug": "rec-20261223-5283",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-518-000",
+  "filer": "LS Power Grid New York",
+  "filed": "2026-12-23",
+  "title": "Motion for Leave to Answer and Answer of LS Power Grid New York Corporation I to the protests filed 12/07/2026 by the New York Independent System Operator,…",
+  "source_text": "sources/filings/text/20261223-5283_001.txt",
+  "tokens": 9187
+ },
+ {
+  "accession": "20261229-5390",
+  "slug": "rec-20261229-5390",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filer": "GridCARE",
+  "filed": "2026-12-29",
+  "title": "Motion to Intervene Out-of-Time, Motion for Leave to Answer, and Answer and Limited Comments of GridCARE, Inc. on the 12/14/2026 Protests and Comments re…",
+  "source_text": "sources/filings/text/20261229-5390_001.txt",
+  "tokens": 4079
  },
  {
   "accession": "20261130-5070",

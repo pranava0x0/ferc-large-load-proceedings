@@ -1,0 +1,152 @@
+{
+  "accession": "20261228-5362",
+  "filer": "A Missouri residential customer",
+  "org_type": "individual",
+  "target": "MISO's large load filing (ER27-526)",
+  "overall_summary": "A Missouri residential customer protests the option that lets transmission owners fold large load upgrade costs into regional rates. The filing says a revenue minimum does not prove that existing customers are protected, and asks FERC to require direct assignment of those costs unless MISO proves the alternative works.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO has not adequately demonstrated that the proposed in-zone rolled-in cost recovery option in Attachment LLL, and its interaction with expedited planning and interconnection, will prevent unjust cost shifting",
+      "concern": "MISO has not proved that the option protects other customers.",
+      "bins": [
+        "pr:cost",
+        "rg:miso"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "Financial security is necessary but cannot substitute for a sound underlying allocation methodology.",
+      "concern": "Collateral does not fix a weak cost rule.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "The absence of a shortfall payment is not proof that there is no cost shift.",
+      "concern": "Meeting the minimum does not mean costs stayed put.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 8
+    },
+    {
+      "id": 4,
+      "text": "MISO must demonstrate that a dollar counted toward incremental cost recovery is not also treated as a dollar contributing to embedded costs without a justified accounting mechanism.",
+      "concern": "The same dollar should not count twice.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 9
+    },
+    {
+      "id": 5,
+      "text": "A promise to collect after energization does not protect households against earlier recovery or uncompensated financing exposure.",
+      "concern": "Households could pay before the load starts paying.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 11
+    },
+    {
+      "id": 6,
+      "text": "The Commission should require a consistent baseline across LLPR, LARS, ZGIA and any relevant ordinary transmission planning process.",
+      "concern": "All of MISO's studies should share a baseline.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 12
+    },
+    {
+      "id": 7,
+      "text": "A cost recovery agreement limited to facilities identified in an initial study may not by itself resolve a new transmission need identified afterward.",
+      "concern": "Upgrades found later could fall outside the agreement.",
+      "bins": [
+        "pr:study",
+        "pr:cost"
+      ],
+      "page": 12
+    },
+    {
+      "id": 8,
+      "text": "Require an enforceable mechanism that binds the entity controlling the load to the underlying wholesale cost obligation",
+      "concern": "The company behind the load must be on the hook.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 16
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Assign upgrade costs directly",
+      "stance": "oppose",
+      "description": "A revenue floor can count the same dollar toward new and existing facilities, so MISO should show how other customers' rates change.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Track costs across every study",
+      "stance": "oppose",
+      "description": "The tariff should set one baseline, say when a restudy is needed and cover upgrades found later.",
+      "quote_ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Bind whoever controls the load",
+      "stance": "oppose",
+      "description": "Security must match the real exposure and reach the company that decides whether the load shows up.",
+      "quote_ids": [
+        2,
+        8
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "Reject the rolled-in option as filed",
+      "stance": "oppose",
+      "description": "MISO has not shown that the option prevents cost shifting.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261228-5362",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-28",
+  "source_text": "sources/filings/text/20261228-5362_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

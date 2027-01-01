@@ -1,0 +1,2316 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+PJM Interconnection, L.L.C. 
+) 
+Docket No. ER27-454-000 
+ 
+MOTION FOR LEAVE TO ANSWER AND ANSWER OF  
+PJM INTERCONNECTION, L.L.C. 
+PJM Interconnection, L.L.C. (“PJM”), pursuant to Federal Energy Regulatory 
+Commission (“Commission” or “FERC”) Rules of Practice and Procedure 212 and 213,1 
+submits this Motion for Leave to Answer and Answer (“Answer”) to comments and 
+protests filed in response to PJM’s November 9, 2026 proposal (“November 9 Filing”),2 
+revising its Open Access Transmission Tariff (“Tariff”) to update the Reliability Backstop 
+Procurement (“RBP”) rules to (i) allocate responsibility for RBP Charges to certain Load 
+Serving Entities (“LSE”); (ii) require LSEs responsible for RBP Charges to post an 
+appropriate level of credit; and (iii) provide notice to LSEs exiting PJM of their continuing 
+responsibility for RBP Charges allocated to them through the remainder of the RBP 
+commitment term.3  The November 9 Filing, submitted pursuant to Federal Power Act 
+(“FPA”) section 205,4 addresses the issues set for paper hearing in the Commission’s 
+September 29 Order.5   
+ 
+1 18 C.F.R. §§ 385.212, 385.213. 
+2 PJM Interconnection, L.L.C., Proposed Amendments to the Reliability Backstop Procurement Request for 
+Waiver of Tariff Attachment DD, Sections 16.2 and 16.3 of PJM Interconnection, L.L.C., Docket No. ER27-
+454-000 (Nov. 9, 2026). 
+3 For the purpose of this filing, capitalized terms not defined herein shall have the meaning as contained in 
+the PJM Tariff, the Reliability Assurance Agreement Among Load Serving Entities in the PJM Region 
+(“RAA”), the PJM RBP filing under Docket No. ER26-3380-000, and November 9 Filing.  See PJM 
+Interconnection, L.L.C., Reliability Backstop Procurement to Address Resource Adequacy Concerns 
+Stemming from Large Loads of PJM Interconnection, L.L.C., Docket No. ER26-3380-000 (July 31, 2026) 
+(“July 31 Filing”). 
+4 16 U.S.C. § 824d. 
+5 PJM Interconnection, L.L.C., 196 FERC ¶ 61,245 (2026) (“September 29 Order”).
+--- PAGE 2 ---
+2 
+The RBP framework is one part of a multi-pronged, ongoing effort by PJM to 
+respond to the challenges stemming from the influx of large loads into the PJM Region,6 
+and also just one part of a multi-pronged implementation of the Statement of Principles 
+Regarding PJM issued on January 16, 2026, by the National Energy Dominance Council 
+(“NEDC”) and the 13 governors of the PJM states.7  Through the RBP, PJM will procure 
+additional, new capacity to address a capacity shortfall stemming from the 2028/2029 Base 
+Residual Auction and attributable to the growth of Large Loads.   
+While the September 29 Order largely accepted the framework for conducting the 
+RBP, it set for paper hearing (and provided guidance on) several key elements, namely cost 
+allocation, LSE collateral requirements, and LSE exit fee rules, and suspended the 
+submitted Tariff records for five months to be effective February 28, 2027.  The 
+November 9 Filing addresses the three issues set for paper hearing, removes items rejected 
+by the September 29 Order, and proposes changes to the RBP timing and determination of 
+the Initial RBP Target consistent with the five-month suspension.8   
+PJM urges the Commission to act on the November 9 Filing no later than 
+January 29, 2027, and accept the proposed revisions effective January 29, 2027, and 
+ 
+6 David E. Mills, PJM Board Chair, Board Decisional Letter on Critical Issue Fast Path - Large Load 
+Additions, PJM Board (Jan. 16, 2026), https://www.pjm.com/-/media/DotCom/about-pjm/who-we-
+are/public-disclosures/2026/20260116-pjm-board-letter-re-results-of-the-cifp-process-large-load-
+additions.pdf [https://perma.cc/P57T-ZXYJ]. 
+7 Statement of Principles Regarding PJM, National Energy Dominance Council, 1 (Jan. 16, 2026), 
+https://www.energy.gov/documents/statement-principles-regarding-pjm 
+[https://perma.cc/35HJ-W56E] 
+(“NEDC/PJM Governors’ Principles”).  The PJM states include the 13 states of Delaware, Illinois, Indiana, 
+Kentucky, Maryland, Michigan, New Jersey, North Carolina, Ohio, Pennsylvania, Tennessee, Virginia, West 
+Virginia, and the District of Columbia. 
+8 For purposes of this Answer, any reference to the Tariff records proposed in the November 9 Filing will be 
+referred to as “Proposed Tariff” and the Proposed Tariff may be found in redline as Attachment A to the 
+November 9 Filing.
+--- PAGE 3 ---
+3 
+February 28, 2027, as requested,9 to allow for an orderly conduct of the RBP.  Commission 
+acceptance of the proposed revisions in this docket as requested would provide a complete 
+set of rules effective February 28, 2027, allowing PJM to conduct the Reliability Backstop 
+Procurement starting on March 1, 2027.   
+PJM respectfully submits that each aspect of the filing is just and reasonable.  
+Nevertheless, to facilitate prompt Commission action and avoid further delay in the 
+implementation of the RBP, PJM reiterates its consent to the Commission’s exercise of its 
+authority, to the extent permitted under the FPA and NRG Power Marketing, LLC v. 
+FERC,10 to modify, reject, or sever discrete elements of the Proposed Tariff revisions while 
+accepting the remainder of the filing.  In addition, PJM respectfully requests that the 
+Commission not delay the commencement of the RBP on March 1, 2027, solely because 
+certain discrete issues may warrant further examination, so long as the Commission finds 
+the fundamental rules governing the procurement, including the procurement target and 
+resource eligibility requirements, to be just and reasonable.  Any remaining issues could 
+be addressed through a parallel paper hearing or other appropriate proceedings without 
+delaying the commencement of the RBP. 
+I. 
+MOTION FOR LEAVE TO ANSWER  
+Although Commission Rule 213(a)(2) does not generally permit answers to 
+protests, the Commission permits answers for good cause shown, such as when an answer 
+contributes to a more accurate and complete record or provides useful information that 
+assists the Commission’s deliberative process.  This answer will aid the Commission’s 
+ 
+9 Because PJM is proposing certain pre-conduct of RBP activities from Electric Distributors, including the 
+reporting of expected growth in incremental Large Loads in their zone/areas, PJM is proposing a January 29, 
+2027 effective date for Proposed Tariff, Attachment DD, section 18.3A. 
+10 NRG Power Mktg., LLC v. FERC, 862 F.3d 108, 114-15 (D.C. Cir. 2017).
+--- PAGE 4 ---
+4 
+decision-making process by providing responses to the various comments and protests filed 
+in response to PJM’s filings in this docket.  PJM therefore asks that the Commission accept 
+this Answer.11   
+II. 
+ANSWER 
+A. 
+PJM’s Allocation of RBP Charges and Determination of the Initial RBP 
+Target. 
+In response to Commission guidance, PJM refined its approach for determining the 
+Initial RBP Target and allocating costs among Electric Distributor zone/areas:  PJM would 
+rely on the Electric Distributors to report to PJM the incremental megawatt (“MW”) 
+difference in Large Loads in their zone/area(s) as measured between “the 2026 actual 
+summer peak and the expected summer peak of Large Load for the 2028/2029 Delivery 
+Year.”12  PJM proposes to use such reported expected growth in Large Load MW in 
+determining the Initial RBP Target by setting the target at the “lesser of” that Large Load 
+growth value or the shortage from the 2028/2029 Base Residual Auction.13  PJM proposes 
+to use such reported expected growth in Large Load MW in allocating cost responsibility 
+to each Electric Distributor zone/area—each Electric Distributor zone/area will be 
+allocated responsibility for its proportional share of the region’s aggregate expected Large 
+Load growth.14  As such, an Electric Distributor zone/area with no reported expected 
+ 
+11 See, e.g., PJM Interconnection, L.L.C., 182 FERC ¶ 61,073, at P 13 (2023) (“We accept the 
+answers  . . . because they have provided information that assisted us in our decision-making process.”); N.Y. 
+State Pub. Serv. Comm’n v. N.Y. Indep. Sys. Operator, Inc., 158 FERC ¶ 61,137, at P 29 (2017) (“We will 
+accept the Companies’ and the Complainants’ answers because they have provided information that assisted 
+us in our decision-making process.”), order granting in part and denying in part reh’g and clarification, 170 
+FERC ¶ 61,120, order on clarification, 171 FERC ¶ 61,114 (2020); Colonial Pipeline Co., 157 FERC 
+¶ 61,173, at P 23 (2016) (“In the instant case, the Commission will accept the Protestors’ Answers and 
+Colonial [Pipeline Co.]’s Answer because they have provided information that assisted us in our decision-
+making process.”).   
+12 Proposed Tariff, Attachment DD, section 18.3A. 
+13 Proposed Tariff, Attachment DD, section 18.1(a). 
+14 Proposed Tariff, Attachment DD, section 18.3(a).
+--- PAGE 5 ---
+5 
+incremental MW difference in Large Loads will not be responsible for any RBP Charges.  
+Further, pursuant to Tariff, Attachment DD, section 18.9(a), which was accepted by the 
+September 29 Order, LSEs not allocated any RBP Charges also would not be allocated any 
+cost responsibility in the event of default by another LSE on paying RBP Charges.  The 
+RBP rules require, in the event of an LSE default, reallocation of cost responsibility among 
+other LSEs already paying RBP Charges.15  In short, to the extent no expected incremental 
+Large Load growth is reported for a zone/area, that zone/area would not be assigned any 
+cost responsibility for the RBP. 
+Within each Electric Distributor zone/area with a reported expected growth in 
+Large Load MW, PJM proposes to allocate RBP Charges to LSEs serving load in that 
+zone/area in accordance with the state and/or Relevant Electric Retail Regulatory Authority 
+(“RERRA”)-determined allocation to LSEs serving load in that zone/area as reported to 
+PJM by the Electric Distributor (i.e., the RBP Obligation).16  And, only in the event no 
+such state/RERRA approach is reported, PJM provides for a fallback approach of allocating 
+RBP Charges in the same way Reliability Pricing Model (“RPM”) capacity charges are 
+allocated, i.e., based on each LSE’s ratio share for the Daily Unforced Capacity Obligation 
+for that zone/area.17  Both approaches align with cost causation, as they allocate cost 
+ 
+15 See Tariff, Attachment DD, section 18.9(a) (“In the event a Load Serving Entity defaults and fails to pay 
+an RBP Charge, the defaulted amount will be allocated to all remaining Load Serving Entities responsible 
+for paying RBP Charges based on their pro-rata share of the total RBP Charges for all such Load Serving 
+Entities.  Such amounts may be offset by the RBP Collateral posted by the defaulting Load Serving Entity.”).   
+16 The definition of the RBP Obligation was accepted by the September 29 Order.  Tariff, Part I, section 1, 
+Definitions – R-S (RBP Obligation) (‘“RBP Obligation’ or ‘RBO’ shall mean the state and/or RERRA-
+determined allocation of RBP UCAP MW to Load Serving Entities within each Electric Distributor’s 
+zone/area.”). 
+17 Proposed Tariff, Attachment DD, section 18.3(b)(iii).
+--- PAGE 6 ---
+6 
+responsibility to where incremental growth in Large Load MW is driving the need for the 
+RBP Resource procurement. 
+Commenters lauded PJM’s proposed reliance on such data as “more accurately 
+identify[ing] the loads driving the need for [the RBP]”18 and therefore, Organization of 
+PJM States, Inc. (“OPSI”) determined that PJM’s “revised approach will more accurately 
+allocate RBP costs consistent with cost causation.”19  Further, OPSI recognized how PJM’s 
+proposal will “utilize[] a more direct and standardized measurement of the additional 
+demand expected to materialize during the period that gives rise to the capacity shortfall,” 
+and that relying on such data will properly allocate the costs for RBP Resources among 
+those “zone[/area]s experiencing large load growth.”20  As such the zone/areas “driving the 
+shortfall would have the RBP costs directly tied to them through better identification of the 
+incremental Large Load growth.”21  However, several entities take various issue with 
+PJM’s proposal, as discussed below. 
+1. 
+PJM’s proposed cost allocation approach appropriately assigns 
+RBP Charges to the zones/areas with reported MWs of expected 
+incremental growth in Large Loads that is not matched with new 
+capacity. 
+Northern Virginia Electric Cooperative, Inc. (“NOVEC”) alleges that PJM’s cost 
+allocation method “violates the cost causation principle by not recognizing other causes of 
+ 
+18 See, e.g., PJM Interconnection, L.L.C., Protest and Request for Rejecting of Filing or in the Alternative for 
+Evidentiary Hearings and/or Settlement Proceedings by Office of the Ohio Consumers’ Counsel, Docket 
+No. ER27-454-000, at 5 (Nov. 30, 2026) (“OCC Protest”); cf. PJM Interconnection, L.L.C., Comments of 
+Joint Consumer Advocates, Docket No. ER27-454-000, at 2 (Nov. 30, 2026) (“JCA Protest”) (“PJM’s 
+revisions are an improvement on the original proposal”).   
+19 PJM Interconnection, L.L.C., Comments of PJM Organization of PJM States, Inc., Docket No. ER27-454-
+000, at 5 (Nov. 30, 2026) (“OPSI Comments”). 
+20 OPSI Comments at 5. 
+21 OPSI Comments at 5.
+--- PAGE 7 ---
+7 
+the [capacity] shortfall,” including generation retirements,22 and “causing NOVEC and 
+other select LSEs to subsidize other customers by bearing RBP responsibilities.”23  
+NOVEC’s desire to expand the purpose of the RBP beyond addressing capacity 
+deficiencies caused by and directly attributable to expected growth in Large Load demand 
+is misplaced.24   
+As PJM has explained, the RBP is a “procurement mechanism designed to address 
+emerging resource adequacy challenges driven principally by the rapid growth of Large 
+Loads and the resulting acceleration of capacity needs across the PJM Region.”25  The RBP 
+is consistent with the NEDC/PJM Governors’ Principles, which urged PJM to, inter alia, 
+“procure new capacity resources” through a backstop auction, “[p]rovide 15-year price 
+certainty for new capacity resources,” and “allocate the cost of any new capacity procured 
+through the aforementioned [RBP] to [LSEs] with new data centers that have not self-
+procured new capacity or agreed to be curtailable.”26  Notably, the underlying RBP 
+proposal seeks to procure the capacity shortfall stemming from the 2028/2029 Base 
+ 
+22 PJM Interconnection, L.L.C., Protest of Northern Virginia Electric Cooperative, Inc., Docket No. ER27-
+454-000, at 7 (Nov. 30, 2026) (“NOVEC Protest”). 
+23 NOVEC Protest at 7. 
+24 The Commission also should consider NOVEC’s concerns in context.  The entire PJM Region is facing a 
+capacity shortfall because entities like NOVEC contracted to serve new large loads on an unprecedented 
+scale at an extremely rapid pace—without requiring any associated new capacity.  According to NOVEC’s 
+Load Adjustment presentation at PJM’s September 16, 2025 Load Analysis Subcommittee, NOVEC’s actual 
+load grew from about 1,204 MW in 2019 to 2,368 MW in 2025, with data centers comprising all or nearly 
+all of that growth.  PJM Load Analysis Subcommittee, NOVEC Data Center Load Forecast, Northern 
+Virginia Electric Cooperative, 4 (Sep. 16, 2025), https://www.pjm.com/-/media/DotCom/committees-
+groups/subcommittees/las/2025/20250916/20250916-item-04b---novec-large-load-request.pdf 
+[https://perma.cc/ZJD5-36Y6].  NOVEC’s own near-term forecast shows that it planned to add over 40 new 
+data centers to its load between 2026 to 2028, increasing its contracted capacity from ~3,000 MW in 2025 to 
+~6,350 MW in 2028.  Id. at 15.   
+25 November 9 Filing, Transmittal Letter at 3; see also July 31 Filing at 2 (“The RBP proposal is a just and 
+reasonable means to address the influx of large loads while maintaining resource adequacy, reliability, and 
+affordability in a manner that respects the divide between state and federal authorities and avoids disrupting 
+existing commercial arrangements.”). 
+26 NEDC/PJM Governors’ Principles at 1.
+--- PAGE 8 ---
+8 
+Residual Auction so it is appropriate to allocate costs to the cost causers of the shortfall 
+projected for the 2028/2029 Delivery Year. 
+As the Commission is well aware, the cost causation principle requires that costs 
+be allocated “at least roughly commensurate” with the benefits.27  This means that “all 
+approved rates reflect to some degree the costs actually caused by the customer who must 
+pay them.”28  To the extent an entity causes the costs to be incurred, it will have to pay its 
+share.  Importantly, consistent with the “roughly commensurate” principle, “nothing 
+requires the Commission to ensure full or perfect cost causation,”29 and the Commission 
+“is not bound to reject any rate mechanism that tracks the cost-causation principle less than 
+perfectly.”30  As applied to the present circumstances, the September 29 Order found that, 
+conceptually, an RBP cost allocation based on “the difference between the actual load for 
+2026/2027 delivery year in each Electric Distributor zone/area with the most recent 
+2028/2029 delivery year load forecast for each Electric Distributor zone/area” could 
+provide the basis “for allocating RBP costs among Electric Distributor zone/areas [that] 
+may be consistent with the cost causation principle because it would appropriately assign 
+RBP costs to the Electric Distributor zone/areas with the reported new load that is driving 
+the need for the procurement.”31   
+As PJM explained in the November 9 Filing, PJM’s proposed approach follows the 
+Commission’s guidance and easily meets the cost causation principle.32  PJM’s approach 
+ 
+27 Ill. Com. Comm’n v. FERC, 576 F.3d 470, 477 (7th Cir. 2009).   
+28 KN Energy Inc. v. FERC, 968 F.2d 1295, 1300 (D.C. Cir. 1992). 
+29 S.C. Pub. Serv. Auth. v. FERC, 762 F.3d 41, 88 (D.C. Cir. 2014).    
+30 Sithe/Indep. Power Partners, L.P. v. FERC, 285 F.3d 1, 5 (D.C. Cir. 2002).  
+31 September 29 Order at P 159. 
+32 November 9 Filing, Transmittal Letter at 5-16; Proposed Tariff, Attachment DD, section 18.3.
+--- PAGE 9 ---
+9 
+relies on the best information available and properly allocates costs to those Electric 
+Distributor zone/areas with expected incremental growth in Large Load MWs.  The result 
+is a cost allocation methodology that assigns cost responsibility to the zones/areas with 
+reported new Large Load that is not matched with new capacity—i.e., the zones/areas and 
+LSEs can be said to have caused the need for the RBP.  However, to be clear, PJM has 
+taken its approach as granular as it can go.  PJM is allocating costs to specific zones, but 
+the allocation to large loads within an Electric Distributor’s zone/area is a matter of retail 
+allocation for the states, consistent with the NEDC/PJM Governors’ Principles.33  In any 
+event, while there could be alternative cost allocation approaches that may also be just and 
+reasonable, that does not mean PJM’s proposal is not just and reasonable.34   
+In addition, the Independent Market Monitor for PJM (“IMM”), FirstEnergy 
+Service Company (“FirstEnergy”), and others want PJM to assign cost responsibility 
+directly to the underlying Large Loads (or, in the IMM’s preference, just data centers).35  
+But, PJM cannot do this as that would unlawfully intrude on states’ retail jurisdiction, as 
+the September 29 Order recognized.36  Rather, PJM appropriately proposes to assign cost 
+ 
+33 The governors of the 13 states in the PJM Region committed to “[u]se all available authorities to ensure 
+that their state public utility commissions design rate class structures to ensure that their states’ LSEs allocate 
+their share of the cost to procure new capacity through the Reliability Backstop Auctions to new data center 
+loads that have not otherwise procured capacity or agreed to be curtailable.”  NEDC/PJM Governors’ 
+Principles at 2. 
+34 See, e.g., Cities of Bethany, 727 F.2d 1131, 1136 (D.C. Cir. 1984) (“FERC has interpreted its authority to 
+review rates under [the FPA] as limited to an inquiry into whether the rates proposed by a utility are 
+reasonable—and not to extend to determining whether a proposed rate schedule is more or less reasonable 
+than alternative rate designs.” (citing Pub. Serv. Co. of Ind., 1976 FPC LEXIS 1334 (1976))); Midwest Indep. 
+Transmission Sys. Operator, Inc., 127 FERC ¶ 61,109, at P 20 (2009) (“It is well established that there can 
+be more than one just and reasonable rate . . . .” (citing Am. Elec. Power Serv. Corp. v. Midwest Indep. 
+Transmission Sys. Operator, Inc., 122 FERC ¶ 61,083, at P 88, order on reh’g, 125 FERC ¶ 61,342 (2008))).   
+35 See, e.g., PJM Interconnection, L.L.C., Protest of the Independent Market Monitor for PJM, Docket No. 
+ER27-454-000, at 8 (Nov. 30, 2026) (“IMM Protest”); PJM Interconnection, L.L.C., Comments and Protest 
+of First Energy Service Company, Docket No. ER27-454-000, at 2 (Nov. 30, 2026) (“FE Comments”); JCA 
+Protest at 4. 
+36 See September 29 Order at P 161 (“Under the FPA, the Commission oversees rates and practices affecting 
+wholesale service, including PJM’s procurement of capacity through the RBP.  However, ‘states determine
+--- PAGE 10 ---
+10 
+responsibility to the wholesale market actors that serve the large loads—the LSEs.  The 
+LSEs can in turn pass through any allocation to the relevant retail customer.37  In short, 
+PJM’s proposal appropriately assigns costs to LSEs that will serve new large loads that are 
+not associated with Qualifying RBP Offset UCAP MWs and cause the increased costs on 
+the system. 
+2. 
+The cost allocation rules are appropriately grounded in a snapshot 
+of the need for new capacity in the 2028/2029 Delivery Year. 
+Amazon Energy LLC (“Amazon”) and the Ohio Consumers’ Counsel (“OCC”) 
+contend that allocation of RBP Charges should not be fixed for the full 15-year period 
+based on the “snapshot” of expected growth and claim that allocating RBP cost 
+responsibility based on current cost causation over the 15-year term of the RBP 
+commitment is unjust and unreasonable.38  However, the September 29 Order found that 
+“a cost allocation method that results in fixed cost assignments over the 15-year RBP 
+commitment period that is based on accurate load forecast information may be just and 
+reasonable.”39  The September 29 Order continued that “[a]llocating RBP costs based on a 
+snapshot of this shortfall over the term of the RBP commitment period may provide greater 
+certainty to the LSEs in the Electric Distributor zone/areas ultimately bearing responsibility 
+for those costs.”40  The Commission then offered the guidance that “PJM could base the 
+ 
+how Commission-approved rates are collected among the relevant retail consumers along with the rates for 
+state-jurisdictional matters.’  Specifically, states have authority over how the wholesale costs of providing 
+electricity, including transmission of such electricity to the retail customers, are recovered through retail 
+rates.” (quoting PJM Interconnection, L.L.C., 195 FERC ¶ 61,211, at P 69 (2026))).  
+37 Most retail contracts should have a provision that provides for a change in law clause that would ultimately 
+allow for the pass through of such PJM charges to the relevant retail customer.  See also infra n.74. 
+38 See PJM Interconnection, L.L.C., Motion to Intervene and Comments of Amazon Energy LLC, Docket 
+No. ER27-454-000, at 3 (Nov. 30, 2026) (“Amazon Comments”); OCC Protest at 5. 
+39 September 29 Order at P 156. 
+40 September 29 Order at P 156.
+--- PAGE 11 ---
+11 
+RBP allocation on the difference between the actual load for 2026/2027 delivery year in 
+each Electric Distributor zone/area with the most recent 2028/2029 delivery year load 
+forecast for each Electric Distributor zone/area,”41 noting that “PJM could consider using 
+other measures of large load growth or potentially aggregate load growth.”42 
+PJM’s proposal meets these criteria.  It implements the Commission’s guidance for 
+a more accurate measure of the incremental growth of Large Loads expected to occur 
+between the actual summer peak of 2026 and the forecasted summer peak for the 
+2028/2029 Delivery Year.  As such, PJM’s approach for allocating RBP costs among 
+Electric Distributor zone/areas properly applies “the cost causation principle because it 
+would appropriately assign RBP costs to the Electric Distributor zone/areas with the 
+reported new load that is driving the need for the procurement.”43  Accordingly, PJM’s 
+proposal is just and reasonable.44   
+ 
+41 September 29 Order at P 159. 
+42 September 29 Order at P 159 n.262. 
+43 September 29 Order at P 159. 
+44 The Commission has long held that relying on snapshots is an acceptable and appropriate method for 
+establishing baselines or targets.  See, e.g., Joint Consumer Representatives v. PJM Interconnection, L.L.C., 
+153 FERC ¶ 61,187, at P 32 (2015) (denying complaint and reasoning that “[w]hile there will inevitably be 
+some difference between PJM’s load forecast and the amount of capacity that PJM ultimately needs in a 
+given Delivery Year, the record indicates that PJM has taken steps to ensure the reasonableness of the 2015 
+Load Forecast, including making a statistical adjustment, based on a percentage of error it had seen in the 
+load forecast over recent years, to account for the effects of energy efficiency programs.” (citation omitted)); 
+see also PJM Interconnection, L.L.C., 162 FERC ¶ 61,136, at P 24 (2018) (rejecting Dominion’s proposal to 
+revise PJM’s Tariff “to incorporate an average demand feature into how it determines a transmission 
+customer’s contribution to Network Service Peak Load.  Dominion argues that such a feature is necessary 
+because, without it a single transmission customer could shift costs to other customers since the billing 
+determinants are otherwise calculated using a single-hour snapshot of customer demand each year.”); Del. 
+Pub. Serv. Comm’n v. PJM Interconnection, L.L.C., 166 FERC ¶ 61,161, at P 46 (2019) (finding that “based 
+on the record developed here regarding the stability-related reliability issue category, we do not find the 
+limitations of a snapshot analysis to be sufficiently problematic to alter our conclusion that the Stability 
+Deviation Method is just and reasonable”); BP W. Coast Prods., LLC v. SFPP, L.P., 121 FERC ¶ 61,141, at 
+P 6 (2007) (noting that the “screening approach at the suspension phase is a snap shot approach that avoids 
+extensive arguments over issues of accounting accuracy and rate reasonableness within the time limits 
+available for Commission review, and highlights the simplicity of the filing procedure”).
+--- PAGE 12 ---
+12 
+3. 
+PJM’s default allocation method is a just and reasonable safeguard 
+necessary in the event the state and/or RERRA does not provide RBP 
+Obligation allocations. 
+Several protestors take issue with PJM’s default fall back approach for allocating 
+RBP Charges to LSEs in the event no state and/or RERRA-determined RBP Obligation is 
+reported—i.e., allocating RBP Charges in the same manner capacity costs are allocated 
+using each LSE’s proportional contribution to that zone/area’s Daily Unforced Capacity 
+Obligation.  They contend that such an approach fails to directly target the Large Load 
+growth and could result in LSEs that did not contribute to the capacity shortfall caused by 
+expected Large Load growth to be assigned cost responsibility for RBP Resources.45 
+First, to be clear, the default allocation approach only would apply in the event a 
+relevant state elects not to act for a given zone/area.  However, OPSI, speaking on behalf 
+of 13 of the 14 state regulatory commissions in the PJM Region,46 specifically 
+“acknowledge[d]” the need for the states to determine the RBP Obligations and the need 
+for the states to take on that responsibility.47  In fact, OPSI “stresse[d] that the successful 
+implementation of the RBP rests on timely retail regulatory action that ensures existing 
+ 
+45 See, e.g., FE Comments at 2; PJM Interconnection, L.L.C., Motion to Intervene, Limited Protest, and 
+Request for Clarification of PPL Electric Utilities Corporation, Docket No. ER27-454-000, at 8-10 (Nov. 30, 
+2026) (“PPL Protest”); PJM Interconnection, L.L.C., Motion to Intervene and Protest of the Retail Energy 
+Supply Association, Docket No. ER27-454-000, at 5-8 (Nov. 30, 2026) (“RESA Protest”); IMM Protest at 
+8-9; PJM Interconnection, L.L.C., Limited Protest and Comments of Southern Maryland Electric 
+Cooperative, Inc., Docket No. ER27-454-000, at 6-7 (Nov. 30, 2026) (“SMECO Protest”); JCA Protest 
+at 4-6.  
+46 OPSI’s comments were supported by:  the Delaware Public Service Commission, Public Service 
+Commission of the District of Columbia, Illinois Commerce Commission, Indiana Utility Regulatory 
+Commission, Kentucky Public Service Commission, Maryland Public Service Commission, Michigan Public 
+Service Commission, New Jersey Board of Public Utilities, North Carolina Utilities Commission, Public 
+Utilities Commission of Ohio, Pennsylvania Public Utility Commission, Tennessee Public Utility 
+Commission, and Virginia State Corporation Commission.  OPSI Comments at 1 n.3.  The Public Service 
+Commission of West Virginia abstained.  Id. 
+47 OPSI Comments at 5 (“OPSI acknowledges that PJM’s careful posturing of the RBO assignment 
+responsibilities on the state retail side respects federal and state jurisdictional lines.”).  See also September 
+29 Order at P 161 (recognizing the federal/state jurisdictional split).
+--- PAGE 13 ---
+13 
+retail loads are insulated from or share in the cost of the RBP only to the extent consistent 
+with state retail ratemaking approvals.”48  OPSI’s recognition and affirmation is consistent 
+with the NEDC/PJM Governors’ Principles’ commitment to “[u]se all available authorities 
+to ensure that their state public utility commissions design rate class structures to ensure 
+that their states’ LSEs allocate their share of the cost to procure new capacity through the 
+[RBP] to new data center loads that have not otherwise procured capacity or agreed to be 
+curtailable.”49  Thus, it is appropriate for PJM to rely on the individual states to ultimately 
+allocate the RBP Charges to the incremental Large Load growth at the retail level. 
+PJM is encouraged by these public commitments and notes that the default 
+allocation method exists only as a safeguard against the unlikely event that a state 
+regulatory body fails to act.  Such safeguard is necessary to ensure that there are no stranded 
+RBP Charges.  
+Should that default methodology be needed, LSEs in Electric Distributor zone/areas 
+in which some quantity of expected Large Load growth is reported to occur would be 
+allocated cost responsibility in the same way that cost responsibility is allocated to LSEs 
+in the RPM.50  Falling back on such an established, clear, and transparent method for 
+allocating capacity costs is just and reasonable in this context.  The RBP is designed to 
+procure Capacity Resources to meet the expected need for capacity demand in these 
+zone/areas, and thus allocating the costs for RBP Resources consistent with capacity costs 
+is a reasonable approach.   
+ 
+48 OPSI Comments at 5. 
+49 NEDC/PJM Governors’ Principles at 2. 
+50 See July 31 Filing, proposed Tariff, Attachment DD, section 18.3(b)(iii) (“If no [RBP Obligation] MW are 
+reported to the Office of the Interconnection in an Electric Distributor zone/area, PJM will allocate the RBP 
+Charges for that zone/area to all load in the zone/area using each LSE’s ratio share of the Daily Unforced 
+Capacity Obligation for the zone/area as determined in RAA, Schedule 8.”).
+--- PAGE 14 ---
+14 
+Second, contrary to Southern Maryland Electric Cooperative, Inc. and East 
+Kentucky Power Cooperative, Inc. (“EKPC”),51 in the absence of state coordination, PJM 
+will not always have the granular information needed to assign cost responsibility to the 
+LSEs serving the retail load that gave rise to the expected growth in Large Load MW.  
+While the Electric Distributor reporting of the “quantity and identity of incremental Large 
+Load that is supported by an electric service obligation, construction commitment, or 
+similar agreement”52 would allow PJM to receive some data about the expected Large Load 
+MW growth, it does not mean that PJM will have all the necessary data tying the Large 
+Load to its LSE in every instance.  Indeed, the Large Load may not have entered into a 
+contractual arrangement with its LSE yet.  Thus, under such circumstances, should they 
+arise, spreading the responsibility for RBP Charges pro rata across an Electric Distributor 
+zone/area would be a reasonable method to fall back on.   
+4. 
+EKPC’s preferred additions to the cost allocation rules are 
+meritless and not needed to make PJM’s cost allocation approach 
+just and reasonable. 
+EKPC argues that PJM’s cost allocation rules are unjust and unreasonable because 
+they do not include three additional rules EKPC wants.  These claims are meritless as 
+discussed below. 
+As an initial matter, EKPC’s preferred rules are not needed.  Indeed, because PJM’s 
+cost allocation approach is just and reasonable, the Commission does not need to examine 
+EKPC’s preferred rules.53  As the Commission is well aware, “[t]here is not a single just 
+ 
+51 See SMECO Protest at 6-7; PJM Interconnection, L.L.C., Limited Protest of East Kentucky Power 
+Cooperative, Docket No. ER27-454-000, at 16-17 (Nov. 30, 2026) (“EKPC Protest”). 
+52 Proposed Tariff, Attachment DD, section 18.3A. 
+53 PJM Interconnection, L.L.C., 190 FERC ¶ 61,084, at P 14 n.26 (“Thus, having found PJM’s proposal just 
+and reasonable, we need not consider alternative proposals.”), order on reh’g and clarification, 192 FERC ¶ 
+61,085 (2025).
+--- PAGE 15 ---
+15 
+and reasonable rate, but rather, a ‘zone of rates that are just and reasonable.’”54  Therefore, 
+“the Commission need only determine, under FPA section 205, whether the proposed filing 
+is just and reasonable; the Commission is not obligated to consider whether the proposal is 
+more or less reasonable than other alternatives.”55   
+One, EKPC faults PJM’s cost allocation rules because they fail to explicitly protect 
+LSEs with a sufficient capacity portfolio to meet their needs from RBP Charges separate 
+and apart from the Qualifying RBP Offset rules.56  But, such a provision is not needed.  
+Firstly, to the extent such LSE’s portfolio includes new capacity that is coming online to 
+serve the expected incremental Large Load growth to be served by that LSE, the LSE 
+should ensure that it is reported to PJM as Qualifying RBP Offset MW to reduce or 
+eliminate the allocation of RBP Charges to the LSE’s Electric Distributor zone/area.57  If 
+such capacity is not new and is currently committed to provide capacity to the PJM Region, 
+then it should not be used toward meeting the capacity demands of the expected 
+incremental Large Load growth.  Given the capacity shortfall, new capacity is required.  
+Secondly, the LSE could work with its state/RERRA to design the RBP Obligation to 
+consider its capacity portfolio in determining how to allocate the RBP Charges. 
+Two, furthering EKPC’s preferred rules for LSEs with capacity portfolios, EKPC 
+complains that the cost allocation rules are deficient because they do not explicitly provide 
+ 
+54 PJM Interconnection, L.L.C., 195 FERC ¶ 61,076, at P 52 (2026) (quoting Me. Pub. Util. Comm’n v. 
+FERC, 520 F.3d 464, 471 (D.C. Cir. 2008), rev’d in part on other grounds sub nom., NRG Power Mktg., LLC 
+v. Me. Pub. Utils. Comm’n, 558 U.S. 165 (2010); see also OXY USA, Inc. v. FERC, 64 F.3d 679, 692 (D.C. 
+Cir. 1995) (explaining that a rate-making methodology need only be “‘just and reasonable’; it need not be 
+the only reasonable methodology, or even the most accurate.”). 
+55 PJM Interconnection, L.L.C., 190 FERC ¶ 61,084, at P 14 (2025) (citing Cities of Bethany, 727 F.2d at 
+1136 (when determining whether a rate was just and reasonable, the Commission properly did not consider 
+“whether a proposed rate schedule is more or less reasonable than alternative rate designs”).  
+56 EKPC Protest at 12-13. 
+57 See Tariff, Attachment DD, section 18.3(a)(ii).
+--- PAGE 16 ---
+16 
+that an LSE supporting Qualifying RBP Offset UCAP MW would directly receive “credit” 
+in its allocation of RBP Charges.58  EKPC argues that “[w]ithout a rule requiring offsets to 
+follow the responsible LSE or load, the RBP unfairly socializes the benefit of prudent 
+resource planning while leaving those LSEs that adequately covered their load obligations 
+exposed to residual charges and collateral requirements.”59  However, such socialization 
+of benefits and costs is endemic to (and a feature of) participating in large organized energy 
+and capacity markets.  Without it, LSEs that develop a capacity portfolio to address their 
+capacity needs would need to procure more capacity to maintain reserve margins instead 
+of being able to rely on capacity throughout the region.  To be sure, the LSE supporting 
+Qualifying RBP Offset UCAP MW is receiving benefit, just not the one-for-one benefit 
+EKPC desires.  That does not make PJM’s proposal unjust and unreasonable.   
+Regardless, under these rules, there is the ability of an LSE that brings Qualifying 
+RBP Offset UCAP MW to obtain a direct benefit:  through coordinating with the 
+state/RERRA in designing the RBP Obligation.  There, the state/RERRA can consider an 
+LSE’s supported Qualifying RBP Offset UCAP MW in determining how to allocate the 
+RBP Charges within a zone/area.  
+Three, EKPC asserts that PJM’s RBP Obligation approach is not just and 
+reasonable because it fails to include additional provisions allowing, as PJM understands 
+it, a “voluntary assumption process” through which one LSE could transfer their obligation 
+to pay RBP Charges to another LSE, regardless of whether both LSEs are in the same 
+zone/area.60  EKPC goes on to state that such “voluntary assumption process” would be 
+ 
+58 See EKPC Protest at 13-15. 
+59 EKPC Protest at 15. 
+60 EKPC Protest at 18-19.
+--- PAGE 17 ---
+17 
+available in the event (i) an LSE is assigned cost responsibility under a state/RERRA-
+determined RBP Obligation and (ii) a Large Load (presumably contracted with such LSE) 
+fails to timely materialize or not at all.  In these conditions, another LSE may elect to 
+assume the cost responsibility for the first LSE’s assigned RBP Charges.  While EKPC 
+may want this memorialized, this is not an issue that must be addressed through PJM’s 
+Tariff.  The LSE allocated costs pursuant to a state/RERRA-determined RBP Obligation 
+could petition such state/RERRA to update its RBP Obligation61 so as to change its 
+assigned cost responsibility to another LSE.  In addition, to the extent there is an LSE that 
+is willing to assume another LSE’s responsibility to pay RBP Charges, the assumption of 
+responsibility could be addressed bilaterally.   
+5. 
+NOVEC’s complaints about the Qualifying RBP Offset UCAP MW 
+are rooted in a misunderstanding of the relationship between the 
+Initial RBP Target and the basis for each Electric Distributor 
+zone/area’s allocable share. 
+NOVEC complains that PJM’s proposal to use Qualifying RBP Offset UCAP MW 
+to reduce an Electric Distributor zone/area’s allocated share of cost responsibility violates 
+the cost causation principle “because it requires more MWs than necessary to offset the 
+RBP Target” attributable to that Electric Distributor zone/area.62  However, NOVEC’s 
+complaint appears to be driven by a misunderstanding of the relationship between the 
+reported expected incremental Large Load MW for a given Electric Distributor zone/area 
+and the Initial RBP Target, as well as the rules for Qualifying RBP Offset UCAP MW.  
+Based on this misunderstanding, NOVEC misinterpreted the example in Ms. Danielle 
+ 
+61 Tariff, Attachment DD, section 18.3(b) does not restrict when an RBP Obligation may be updated.  The 
+RBP rules only provide that the “initial allocation [must be] reported no later than one hundred and twenty 
+(120) days prior to the 2028/2029 Delivery Year.”  Proposed Tariff, Attachment DD, section 18.3(b)(iii) 
+(emphasis added). 
+62 NOVEC Protest at 13-16.
+--- PAGE 18 ---
+18 
+Croop’s affidavit.63  When properly understood, PJM’s proposal makes logical sense and 
+is just and reasonable. 
+As explained above and in the November 9 Filing,64 PJM proposes that the Initial 
+RBP Target be determined as the “lesser of” the “UCAP-equivalent” of the aggregate 
+reported Large Load MW or “most up to date” measure of the shortfall from the 2028/2029 
+Base Residual Auction.65  The “lesser of” aspect is to prevent a zone/area from being 
+allocated cost responsibility for MW greater than its expected Large Load demand.  
+However, to the extent the measured shortfall from the 2028/2029 Base Residual Auction 
+is less than the aggregate reported Large Loads, an Electric Distributor zone/area’s 
+allocated share of the Initial RBP Target will be a MW value less than the Unforced 
+Capacity (“UCAP”)-equivalent of its reported Large Load MW.   
+Ms. Croop used the latter scenario as the basis for an example explaining how 
+Qualifying RBP Offset UCAP MW may be used to decrement a zone/area’s allocated share 
+of RBP cost responsibility.  That is, Ms. Croop grounded her example in the circumstance 
+in which the Initial RBP Target of 4,000 MW is lower than the aggregate reported Large 
+Load of 4,100 MW.  As a result, each zone/area’s allocable share of the target is a MW 
+value less than its reported Large Load MW.66    
+Crucially, and as PJM initially proposed in the July 31 Filing and maintained in the 
+November 9 Filing, only by eliminating their reported Large Load MW value with 
+Qualifying RBP Offset UCAP MW can an Electric Distributor zone/area fully eliminate 
+ 
+63 November 9 Filing, Attachment D, Affidavit of Danielle Croop on Behalf of PJM Interconnection, L.L.C. 
+(“Croop Aff.”). 
+64 See November 9 Filing, Transmittal Letter at 52-56. 
+65 Proposed Tariff, Attachment DD, section 18.1(a). 
+66 See Croop Aff. ¶¶ 17-22.
+--- PAGE 19 ---
+19 
+its responsibility for RBP Charges.  Put another way, each Electric Distributor zone/area’s 
+allocation of the Initial RBP Target is the result of applying an Electric Distributor 
+zone/area’s proportional share of the total reported Large Load MW to the most recently 
+measured 2028/2029 Delivery Year shortfall.  In other words, each Electric Distributor’s 
+initial allocation of the RBP Target does not represent its proportional responsibility for 
+the RBP; rather, it is a function of its proportional responsibility (i.e., it is a mathematically 
+derived value resulting from multiplying its proportional share of the total Large Load MW 
+by the Initial RBP Target value).  Each Electric Distributor zone/area’s proportional share 
+of the total Large Load MW is a means of capturing the zone/area’s proportional share of 
+the influx of new, incremental Large Load that can be said to have caused the need for the 
+RBP.   
+With this understanding and context, it becomes clear that NOVEC’s critique that, 
+in this scenario, one zone/area’s offset of its Large Load MW can increase other zone/area’s 
+proportional share of the RBP Target reflects the arithmetic of proportional allocation 
+rather than any cost-causation flaw.  Specifically, because the allocated share of the RBP 
+Target is based on a proportional share, reducing one zone/area’s share necessarily 
+increases the other zone/area’s share because all the proportional shares must add up to 
+100%, or there will be unallocated (i.e., stranded) costs.  Even with the proportional shares 
+updated with submitted offsets from zone/areas, the aggregate of all zone/area’s final target 
+MW will not be in excess of the aggregate Large Load resource adequacy requirements. 
+Similarly, NOVEC’s claim that “[i]t is unjust and unreasonable to force LSEs to 
+secure more MW than their share of the Initial RBP Target in order to fully offset the Initial
+--- PAGE 20 ---
+20 
+RBP Target”67 appears to also be based on its misunderstanding of the relationship between 
+the Initial RBP Target and an Electric Distributor zone/area’s reported expected 
+incremental Large Load MW.  The rule is simple.  For an Electric Distributor zone/area to 
+eliminate its allocated share of the Initial RBP Target and eliminate its RBP cost 
+responsibility, an Electric Distributor, LSE, Transmission Owner, or other entity must 
+provide PJM evidence of Qualifying RBP Offset UCAP MW equal to the aggregate MW 
+quantity of Large Load reported for that Electric Distributor zone/area.  In other words, the 
+capacity needs of the reported Large Load MW must be offset.  The offset is not of the 
+amount of capacity to be procured through the RBP, but of the driver of the need for the 
+RBP. 
+6. 
+Claims that RBP cost allocation would affect existing commercial 
+arrangements are unsupported. 
+Talen Energy Corporation (“Talen”) asserts that PJM’s allocation of cost 
+responsibility would “upset stakeholder expectations and unnecessarily disrupts previously 
+negotiated contracts in the market.”68  Talen’s claim is rooted in an attempt to offset new 
+Large Load capacity demands with existing generation—an action that would only (1) 
+exacerbate the need for additional capacity and (2) shift the cost for the new capacity from 
+the new Large Load that has acquired existing capacity out from under existing load to 
+such existing load that now must acquire new capacity to replace that which is now 
+associated with the new Large Load.  Such an outcome is not just and reasonable and is 
+ 
+67 NOVEC Protest at 15. 
+68 PJM Interconnection, L.L.C., Motion to Intervene and Request for Clarification of Talen Energy 
+Corporation, Docket No. ER27-454-000, at 1 (Nov. 30, 2026) (“Talen Request for Clarification”).
+--- PAGE 21 ---
+21 
+contrary to the NEDC/PJM Governors’ Principles and the Ratepayer Protection Pledge.69  
+Rather, PJM’s proposal of designing the RBP to acquire new capacity to meet the capacity 
+demands of new Large Loads is just and reasonable.  
+a. 
+Contracting is an exercise in allocating risk, and 
+sophisticated parties should not be protected from failing to 
+recognize the potential for additional charges to address 
+capacity shortfall. 
+Each contract is an exercise in risk allocation between the parties to that contract.  
+For years, it has been well understood that the PJM Region would soon be facing a capacity 
+shortfall.70  Since at least April 2025, there has been discussion about the need for an out-
+of-RPM mechanism to address the resource adequacy shortfall caused by new large 
+loads—including through a load reduction service for non-capacity backed loads71 or 
+through an “enhanced” RPM reliability backstop mechanism “to mitigate potential for 
+acute reliability risks” as advocated by the Brattle Group in the 2025 Variable Resource 
+ 
+69 
+Ratepayer 
+Protection 
+Pledge, 
+The 
+White 
+House 
+(Mar. 
+4, 
+2026), 
+https://www.whitehouse.gov/releases/2026/03/ 
+ratepayer-protection-pledge/ 
+[https://perma.cc/N8PH-
+K82T]. 
+70 See, e.g., PJM Interconnection, L.L.C., Revisions to Reliability Pricing Model, Docket No. ER25-682-000, 
+Transmittal Letter at 5 (Dec. 9, 2024) (“PJM expects the rapid tightening of supply and demand trends to 
+continue for the foreseeable future.  Indeed, PJM expects load growth to continue to further increase even in 
+the upcoming 2026/2027 Base Residual Auction, driven in large part by electrification trends and data center 
+development in the PJM Region. Preliminary 2025 load forecast indicates a load increase of 2,700 MW for 
+the 2026 Delivery Year compared with the 2024 load forecast for the same 2026 Delivery Year.”); Tim 
+Horger & Adam Keech, 2025/2026 Base Residual Auction Results, PJM Interconnection, L.L.C., 30 (Aug. 
+21, 2024), https://pjm.com/-/media/committees-groups/committees/mrc/2024/20240821/20240821-item-08-
+--2025-2026-base-residual-auction---presentation.ashx [https://perma.cc/5WBB-WFAW] (In the 2025/2026 
+Base Residual Auction, the market’s supply and demand converged to the point where only 514 MW of 
+annual UCAP was offered above the PJM Region Reliability Requirement in the 2025/2026 Base Residual 
+Auction.); Energy Transition in PJM: Resource Retirements, Replacements & Risks, PJM Interconnection, 
+L.L.C., 
+17 
+(Feb. 
+24, 
+2023), 
+https://www.pjm.com/-/media/library/reports-notices/special-
+reports/2023/energy-transition-in-pjm-resource-retirements-replacements-and-risks.ashx. 
+[https://perma.cc/8UGM-9MNT] (In light of these uncertainties, PJM’s 2023 whitepaper emphasized the 
+importance of “[m]anaging the energy transition through collaborative efforts of PJM stakeholders, state and 
+federal agencies, and consumers” in order to “ensure PJM has the tools and resources to maintain 
+reliability.”). 
+71 Tim Horger, Large Load Additions, PJM Interconnection, L.L.C. (Sep. 15, 2025), https://www.pjm.com/-
+/media/DotCom/committees-groups/cifp-lla/2025/20250915/20250915-item-07---pjm-initial-proposal-and-
+alternatives-considered---pjm-presentation.pdf [https://perma.cc/63JH-37Q2].
+--- PAGE 22 ---
+22 
+Requirement Curve periodic review process.72  Market participants should have anticipated 
+the need for additional regulatory action to address such shortfall.  The NEDC/PJM 
+Governors’ Principles was a political response, and the RBP filing is PJM’s regulatory 
+response.  Given this, Talen’s assertion that the “earliest[] sophisticated parties were put 
+on notice” was the January 16, 2026 issuance of the NEDC/PJM Governors’ Principles fall 
+short.   
+Thus, LSEs and Large Loads have long been on notice that change was coming, 
+and as sophisticated parties, they would have priced and valued in their contractual 
+negotiations the risk of how the PJM Region and the Commission would address the 
+impacts of Large Loads causing the resource adequacy shortfall.  Indeed, parties could have 
+allowed for change in rates based on changes in capacity charges or the likelihood of 
+additional capacity charges, similar to a Memphis73 clause in regulated agreements.  For 
+example, competitive Load Serving Entities generally have agreements with end-use 
+customers that expressly allow for changes and pass through of additional costs imposed 
+on and beyond the control of the Load Serving Entity.74  In short, PJM’s proposal in no 
+ 
+72 Kathleen Spees, et al., Sixth Review of PJM’s Variable Resource Requirement Curve for Planning Years 
+2028/29 Through 2031/32, The Brattle Group, 11 (Apr. 9, 2025), https://www.brattle.com/wp-
+content/uploads/2025/04/Sixth-Review-of-PJMs-Variable-Resource-Requirement-Curve.pdf 
+[https://perma.cc/DT9F-FJ32].  See also Susan McGill, Senior Manager, Policy Initiatives, Scenario Analysis 
+Supporting Large Load CIFP Problem Statement, PJM Interconnection, L.L.C., 3 (Sep. 15, 2025), 
+https://www.pjm.com/-/media/DotCom/committees-groups/cifp-lla/2025/20250915/20250915-item-05---
+cifp-scenario-analysis---presentation.pdf [https://perma.cc/9F2J-W32F] (“Meeting projected demand in 
+2030 is likely to require new generation beyond what is in the current queue, no further deactivations, 
+additional Demand Response and even then, there may be unmet demand, requiring the need for some form 
+of non-capacity backed service.”).  
+73 See United Gas Pipe Line Co. v. Memphis Light, Gas & Water Div., 358 U.S. 103 (1958). 
+74 
+See 
+e.g., 
+Direct 
+Energy 
+Residential 
+and 
+Small 
+Commercial 
+Terms 
+and 
+Conditions, 
+https://directenergydocuments.gesc.com/TCPage.aspx?Doc=DERPADTDTCE, (Section 5 Pricing – “the 
+Contract Duration Rate … excludes other taxes and regulated charges from the utility” and “In addition, to 
+the extent you have a fixed rate contract with Direct Energy, and performance of your current Agreement 
+becomes uneconomical for Direct Energy due to events that are beyond Direct Energy's reasonable control 
+and/or Direct Energy is subject to additional or increased costs that are imposed by law, rule, regulation or 
+tariff, or Commission rule or order, Direct Energy may propose change(s) to our terms of service with you,
+--- PAGE 23 ---
+23 
+way interferes with existing arrangements as existing arrangements already explicitly 
+contemplate that such potential changes may occur and provide a path for the Load Serving 
+Entities to pass through additional charges to load.  Imposing an RBP charge on Load 
+Serving Entities in a competitive state does not unduly burden such Load Serving Entities 
+as retail contracts customarily provide for such charges to be passed through to the end use 
+customer.  In any event, to the extent the RBP was not contemplated by the parties, the 
+benefits of RBP—and the RBP UCAP MW—also were not contemplated.  Thus, allocation 
+of RBP Charges corresponding to such benefit would be just and reasonable. 
+b. 
+PJM correctly concluded that only new capacity should be 
+eligible to serve as Qualifying RBP Offset UCAP MW and 
+decremented accordingly from the RBP procurement target. 
+Talen asserts that not allowing existing capacity to be used to offset new Large Load 
+MW risks would “upset stakeholder expectations and unnecessarily disrupt[] previously 
+negotiated contracts.”75  Talen argues that not allowing existing capacity to offset new 
+demand “would diminish the economic benefit of previously negotiated contracts and leave 
+large loads paying for previously purchased capacity.”76 
+First, the entire premise that not decrementing the RBP procurement target by the 
+amount of capacity associated with an “existing generation resource” that has entered into 
+a bilateral agreement with new load would “disrupt” existing commercial arrangements is 
+ 
+including, but limited to, passing through such additional costs and, thus, increasing your price.”); 
+Constellation 
+Residential 
+Terms 
+and 
+Conditions, 
+https://www.constellation.com/bin/residential/GetPlanContractPDF?planId=679 (“You are responsible for 
+paying any new or increased taxes, fees or other charges imposed on us or you in connection with our supply 
+of electricity to you during the duration of this Contract” and “In addition to Constellation’s right to revise 
+the price, terms and conditions of this Contract as provided in the “End of Contract” section above, this 
+Contract may be revised at any time by Constellation upon the occurrence of any event beyond its reasonable 
+control that materially increases the obligations of Constellation or the cost of performing such obligations 
+under this Contract.”). 
+75 Talen Request for Clarification at 1. 
+76 Talen Request for Clarification at 3.
+--- PAGE 24 ---
+24 
+specious at best.  Whether the RBP procurement target is reduced by the capacity 
+represented in such bilateral power purchase agreements has no direct bearing on the 
+commercial arrangement itself.  The RBP does not abrogate, interfere with, or disrupt the 
+agreement.   
+Second, the purpose of the RBP is to procure new capacity provided by new 
+generation resources and other new Capacity Resources.  There has been insufficient new 
+capacity to match the demand created by new load that has been coming online at a pace 
+and quantity that has never been matched before.  As OPSI noted, this approach “helps 
+ensure that bilateral offsets and RBP procurements result in a genuine increase in regional 
+capacity rather than simply shifting existing commitments among procurement 
+mechanisms.”77  The fact that new load has contracted with an existing generation resource 
+simply means that the existing generation resource is no longer serving existing load.  The 
+shortfall thus remains—a shortfall that would not have existed without the demand created 
+by Large Loads.  Indeed, the existing resources Amazon refers to in its comments78 were 
+already accounted for in the supply curve for the 2028/2029 Base Residual Auction, which 
+factored into the 6,831.3 MW shortfall the initial RBP procurement target is looking to 
+procure.  Allowing such existing generation to offset this target would simply not 
+contribute to closing the shortfall. 
+Thus, requiring Qualifying RBP Offset UCAP MW to be new capacity matched 
+with new load ensures that an already conservative Initial RBP Target is only decremented 
+to account for new capacity and that new load does not simply protect itself from allocation 
+ 
+77 PJM Interconnection, L.L.C., Comments of the Organization of PJM States, Inc., Docket No. ER26-3380-
+000, at 3 (Aug. 21, 2026). 
+78 Amazon Comments at 3.
+--- PAGE 25 ---
+25 
+of RBP Charges by purchasing existing Capacity Resources and leaving fewer available 
+resources for residential and existing commercial customers. 
+To be deemed new capacity that may serve as Qualifying RBP Offset UCAP MW, 
+capacity must have neither previously received a commitment in the RPM nor been 
+previously committed in a Fixed Resource Requirement (“FRR”) plan, as of the beginning 
+of the RBP.79  Existing capacity that is already the subject of bilateral contracts is not new 
+capacity, even where that capacity has entered into bilateral contracts with new load.   
+Constellation Energy Generation, LLC (“Constellation”) similarly asks the 
+Commission to direct PJM to make energy-only resources that obtain new Capacity 
+Interconnection Rights (“CIR”) eligible to provide Qualifying RBP Offset UCAP MW, 
+using its Eddystone Units 3 and 4 (“Eddystone”) as its example.80  Constellation’s request 
+is not a basis to find PJM’s proposal unjust and unreasonable, and Eddystone in particular 
+does not illustrate a deficiency in PJM’s eligibility criteria.  Existing energy-only resources 
+are already providing energy to PJM and allowing them to offset the initial target would 
+not directly support the underlying goal of providing revenue certainty needed for new 
+resources to be built on the system.  Moreover, the underlying rationale for a 15-year price 
+lock as an RBP Resource is that such long term price certainty is needed for investors to 
+build a new resource.  There is no evidence that existing energy-only resources require 
+such a long-term price lock to remain on the system. 
+While Constellation asserts that the Eddystone units may deactivate if they do not 
+qualify for RBP or are not eligible to be a Qualifying RBP Offset UCAP MW, whether that 
+ 
+79 Proposed Tariff, Attachment DD, section 18.2(a). 
+80 PJM Interconnection, L.L.C., Protest of Constellation Energy Generation, LLC, Docket Nos. ER27-330-
+000, et al. (Nov. 30, 2026), at 12-15 (“Constellation Protest”).
+--- PAGE 26 ---
+26 
+outcome would actually occur is speculative.  Regardless, allowing all existing energy-
+only resources to participate in RBP either as an RBP Resource or Qualifying RBP Offset 
+UCAP MW could result in no new resources interconnecting on the system as a result of 
+the RBP.  Further, more narrowly, solely allowing energy-only resources that have a 
+possibility of deactivating to participate in the RBP or be used to offset the Initial RBP 
+Target would be a slippery slope.  Specifically, it would require PJM to employ subjective 
+criteria and make determinations on the likelihood of deactivation.  Such an outcome would 
+produce a perverse incentive by signaling to other energy-only resource owners that they 
+should announce plans to deactivate to become eligible to be committed as an RBP 
+Resource or be a Qualifying RBP Offset UCAP MW. 
+Constellation’s own description of Eddystone confirms that it does not presently 
+qualify as new capacity.  Eddystone was a Capacity Resource until it was removed from 
+Capacity Resource status and then transferred its CIRs to another resource.  The underlying 
+generating units are the same units that previously cleared in RPM and were accounted for 
+in prior RPM Auctions.  Treating those units as new for purposes of offsetting the Initial 
+RBP Target would result in the very outcome PJM’s eligibility criteria are designed to 
+prevent:  reducing the target without adding a single megawatt of energy beyond what is 
+already available to PJM today.  
+In short, the Commission should not require PJM to amend the RBP eligibility rules 
+based on such speculation, especially when such resource is currently in-service and would 
+provide incremental new supply.
+--- PAGE 27 ---
+27 
+B. 
+PJM’s Revised RBP Credit Framework Directly Responds to the 
+Commission’s Concerns and Is Just and Reasonable. 
+The protests challenging PJM’s revised LSE credit requirements should be 
+evaluated against the materially revised framework PJM submitted in its November 9 
+Filing, not against the original LSE collateral proposal addressed in the Commission’s 
+September 29 Order. 
+The September 29 Order did not find that requiring LSEs to provide collateral for 
+their long-term RBP payment obligations was inherently unjust and unreasonable, nor did 
+the Commission prescribe a particular collateral percentage, methodology, or form of credit 
+support.81  Rather, the Commission found that PJM had not adequately supported the 
+originally proposed $1.5 million/MW RBP Credit Rate with quantitative measures and had 
+not demonstrated that the proposal appropriately balanced protection against default with 
+LSE flexibility.  The Commission specifically cited the absence of quantitative measures 
+such as probability of default, loss given default, historical LSE default experience, a 
+liquidation or replacement period, or another quantitative measure, as well as the short 
+period available to arrange collateral and limited acceptable forms of collateral.82 
+PJM responded directly to those concerns.  PJM replaced the fixed $1.5 
+million/MW requirement with an RBP Credit Rate equal to 40% of the net present value 
+of the total RBP payment obligation, calculated using the actual MW-weighted average 
+RBP clearing price.  At the assumed maximum weighted-average RBP clearing price of 
+$555/MW-day, the revised methodology produces an illustrative Credit Rate of 
+approximately $686,000 per MW, which is less than half of the originally proposed 
+ 
+81 September 29 Order at PP 204-06. 
+82 September 29 Order at P 205.
+--- PAGE 28 ---
+28 
+requirement.  The actual Credit Rate will be lower if the weighted-average RBP clearing 
+price is below $555/MW-day.83 
+PJM also supplied the quantitative support that the Commission found lacking.  The 
+November 9 Filing and supporting Affidavit of Gwen Kelly evaluate, among other things, 
+the credit quality of the portfolio of LSEs active in PJM, probability of default, loss given 
+default, and the cost of posting collateral.  PJM then evaluated the combined expected costs 
+of posting collateral and socialized default amounts over a range of collateral levels.84 
+PJM also materially increased LSE flexibility.  The revised proposal affords LSEs 
+substantially more time to determine and arrange their collateral requirements, adds surety 
+bonds as an acceptable form of RBP Collateral, provides for the release of collateral that 
+exceeds the remaining payment obligation, excludes RBP-related payment obligations 
+from Peak Market Activity, and establishes a review of the Credit Rate following 
+commencement of commercial operation of all committed RBP Resources.85 
+Considered as a whole, these changes directly address the remaining collateral-
+related issues identified by the Commission in its September 29 Order.  The protests 
+identify alternative ways in which RBP credit risk could be managed, but FPA section 205 
+does not require PJM to establish that every alternative is unreasonable.  The relevant issue 
+is whether PJM’s filed proposal is just and reasonable.  It is. 
+ 
+83 November 9 Filing, Transmittal Letter at 20-24, Attachment C, Affidavit of Gwen Kelly on Behalf of PJM 
+Interconnection, LL.C. at ¶¶ 22-24, 39-40, 48 (“November 9 Kelly Aff.”). 
+84 November 9 Filing, Transmittal Letter at 20-22; November 9 Kelly Aff. ¶¶ 22-23, 25-40. 
+85 November 9 Filing, Transmittal Letter at 24-31; November 9 Kelly Aff. ¶¶ 57, 59-62.
+--- PAGE 29 ---
+29 
+1. 
+PJM’s proposed RBP Credit Rate provides a reasonable basis for 
+balancing long-term default exposure and collateral costs.  
+Several protestors challenge PJM’s use of the 40% factor in determining the RBP 
+Credit Rate.  Some contend that certain assumptions underlying PJM’s quantitative 
+analysis should be changed.  At the same time, while some protestors argue that collateral 
+should be lower for financially stronger entities, the IMM argues to the contrary that PJM 
+should provide greater protection against default exposure.86 
+Those competing criticisms illustrate the delicate balance that PJM was required to 
+strike in developing the updated LSE collateral requirement.  Increasing collateral reduces 
+the exposure that may be borne by non-defaulting market participants, but it also increases 
+the cost and liquidity burden imposed on LSEs.  PJM sought to identify a reasonable point 
+between leaving the long-term RBP obligation insufficiently protected and requiring 
+unnecessarily burdensome collateralization. 
+The Commission did not require PJM to employ any particular methodology for 
+calculating the credit support necessary to protect the long-term RBP payment obligation.  
+Rather, the September 29 Order required additional quantitative support and a better 
+demonstration that PJM had balanced protection against default with collateral flexibility.  
+PJM responded by developing a revised RBP Credit Rate based on objective quantitative 
+analysis of default risk, loss given default, collateral cost, and the potential socialization of 
+unpaid obligations.87 
+ 
+86 Compare PJM Interconnection, L.L.C., Protest of Exelon Corporation, Docket No. ER27-454-000 (Nov. 
+30, 2026), at 6-10 (“Exelon Protest”); EKPC Protest at 20-23, Attachment C, Affidavit of Carl F. Coscia, 
+Ph.D. on Behalf of East Kentucky Power Cooperative, Inc., at ¶¶ 59-65 (“EKPC Coscia Aff.”); NOVEC 
+Protest at 22-25; NOVEC Protest, Attachment A, Affidavit of Carl F. Coscia, Ph.D. on Behalf of Northern 
+Virginia Electric Cooperative, Inc. at ¶¶ 16-23 (“NOVEC Coscia Aff.”), with IMM Protest at 10-12. 
+87 September 29 Order at PP 205-06; November 9 Filing, Transmittal Letter at 17-23; Kelly Aff. ¶¶ 18-23, 
+25-40.
+--- PAGE 30 ---
+30 
+PJM’s economic analysis considered the weighted-average RBP clearing price, 
+overall credit quality of the LSE portfolio, probability of default, loss given default, and 
+cost of collateral.  PJM then evaluated the combined expected costs of posting collateral 
+and socialized default amounts at collateral levels ranging from zero to 100%.  Under the 
+assumptions used in the analysis, the combined modeled cost was minimized at 40% of the 
+net present value of the total RBP payment obligation.88 
+The existence of a different methodology that a protestor considers preferable does 
+not establish that PJM’s approach is unjust and unreasonable.89  PJM was required to 
+develop a reasonable, supportable credit framework, not to demonstrate that other 
+quantitative methodologies could not also be reasonable. 
+The use of a portfolio-based methodology is particularly appropriate in the RBP 
+context.  At the time the long-term RBP obligation is established, PJM does not necessarily 
+know which particular LSE ultimately will serve the associated Large Load.  Over a 
+commitment that can extend for up to 15 years, load-serving responsibility can change, and 
+PJM relies on the applicable reporting and allocation framework to determine which LSEs 
+bear RBP payment responsibility.90 
+Accordingly, sizing a long-term RBP credit requirement solely by reference to the 
+financial characteristics of the LSE currently serving the load would create a false degree 
+of precision. A portfolio-based approach better reflects the changing population of LSEs 
+that may bear RBP obligations, smooths idiosyncratic changes in individual credit ratings, 
+and provides greater predictability over the commitment term.  It also aligns the credit 
+ 
+88 November 9 Kelly Aff. ¶¶ 23, 25-40. 
+89 See, e.g., Cities of Bethany, 727 F.2d at 1136. 
+90 November 9 Filing, Transmittal Letter at 13-15; November 9 Kelly Aff. ¶ 28.
+--- PAGE 31 ---
+31 
+requirement with the portfolio-level risk PJM is managing, because unrecovered losses 
+resulting from an LSE default may be shared among non-defaulting LSEs.  The approach 
+therefore reduces the risk of both inadequate market protection and unnecessarily 
+restrictive requirements based on the characteristics of a particular counterparty at a single 
+point in time.91  
+The resulting requirement is materially different from the fixed $1.5 million/MW 
+amount questioned in the September 29 Order.  It is tied to the actual weighted-average 
+RBP procurement price and, at the maximum allowable price of $555/MW-day, produces 
+an illustrative RBP Credit Rate of approximately $686,000 per MW.92 
+The Commission does not need to determine that no alternative set of assumptions 
+could produce a different just and reasonable collateral percentage, nor must PJM establish 
+that 40% is the only reasonable outcome.  PJM’s analysis provides an objective quantitative 
+basis for selecting a meaningful but partial level of dedicated collateral while expressly 
+considering the cost imposed by that collateral.93 
+Exelon Corporation’s (“Exelon”) own proposal demonstrates the point.  Applying 
+different credit rating-specific probabilities of default to PJM’s methodology, Exelon 
+calculates different collateral levels for different rating categories and then proposes a 
+10%/40%/80% tariff structure.94  In other words, Exelon does not reject PJM’s quantitative 
+framework, but instead proposes to apply that framework using the credit characteristics 
+of the individual LSE rather than the portfolio-level benchmark PJM selected. 
+ 
+91 November 9 Kelly Aff. ¶¶ 28-30. 
+92 November 9 Filing, Transmittal Letter at 23; November 9 Kelly Aff. ¶ 48. 
+93 November 9 Filing, Transmittal Letter at 20-22; November 9 Kelly Aff. ¶¶ 39-42. 
+94 Exelon Protest at 8-10.
+--- PAGE 32 ---
+32 
+Likewise, while some protestors argue that PJM requires too much collateral, the 
+IMM questions whether 40% provides sufficient protection against concentrated or 
+correlated defaults over the RBP commitment term.  Those competing positions underscore 
+that determining the appropriate level of collateral requires reasonable credit risk judgment 
+informed by quantitative analysis, rather than a single mathematically compelled answer.95 
+EKPC and NOVEC do, however, raise specific criticisms of the mechanics of 
+PJM’s economic analysis.  Among other things, they contend that PJM’s model assumes, 
+without sufficient support, that collateral reduces the probability of default and then 
+separately credits collateral against losses following default.  They further contend that 
+PJM calculated collateral carrying costs using a percentage of the undiscounted 15-year 
+payment stream, even though the Tariff requires an LSE to post a percentage of the 
+discounted payment obligation.  Their witness, Dr. Carl Coscia, reconstructs PJM’s 
+calculations and asserts that these aspects of the model undermine the resulting 40% 
+figure.96  
+EKPC and NOVEC argue that PJM’s modeling assumption that collateral is 
+associated with a lower probability of default lacks empirical support.  In response, PJM 
+notes that empirical research examining corporate lending has identified a negative 
+relationship between collateralization and estimated default probability where the ratio of 
+collateral to the underlying obligation is less than one.97  That evidence provides additional 
+ 
+95 IMM Protest at 11-12. 
+96 EKPC Protest at 20-21; EKPC Coscia Aff. ¶¶ 59-61; NOVEC Protest at 24-25; NOVEC Coscia Aff. 
+¶¶ 17-21. 
+97 Attachment A, Supplemental Affidavit of Gwen Kelly on Behalf of PJM Interconnection, L.L.C. at ¶¶ 7-8 
+(“Kelly Supplemental Aff.”); Perdichizzi et al., Risky Collateral and Default Probability, European Central 
+Bank 
+Working 
+Paper 
+Series 
+No. 
+3167, 
+4-5, 
+27 
+(Jan. 
+2026), 
+https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3167~272ace64d5.en.pdf.
+--- PAGE 33 ---
+33 
+support for the relationship reflected in PJM’s model.  The model also separately 
+recognizes that collateral reduces the unsecured exposure remaining if a default were to 
+occur. These are distinct effects, and recognizing both does not render PJM’s methodology 
+unreasonable.  
+EKPC and NOVEC also criticize PJM’s use of the undiscounted 15-year payment 
+stream in illustrating the cost of posted collateral, even though the RBP Credit Rate itself 
+is applied to the discounted total RBP payment obligation.98  That distinction does not 
+affect the 40% result.  PJM used the undiscounted payment stream in the economic analysis 
+to simplify the illustration and reduce the number of assumptions necessary to explain the 
+calculation.  Applying the same 9.5% annual discount rate that has been used consistently 
+in PJM’s analysis reduces both the modeled cost of posting collateral and the modeled 
+defaulted amount by the same cumulative discount factor of 56.5%.  Specifically, using the 
+applicable 15-year discount factor reduces the modeled collateral cost from $59,962 to 
+$33,877 and the Defaulted Amount from approximately $73,839 to $41,716.  Because the 
+discounting affects those components consistently, the same analysis using the discounted 
+payment stream continues to produce a 40% collateral level at which the combined 
+modeled costs are minimized.99  The use of the undiscounted stream, therefore, affects the 
+dollar amounts reflected in the economic analysis, but not the collateral percentage at 
+which the combined modeled costs are minimized.  
+In addition, EKPC and NOVEC criticize PJM’s use of a 10-year cumulative default 
+probability derived from S&P Global data in evaluating an RBP obligation that may extend 
+ 
+98 EKPC Protest at 20-21; EKPC Coscia Aff. ¶ 61; NOVEC Protest at 24-25; NOVEC Coscia Aff. ¶ 21.  
+99 Kelly Supplemental Aff. ¶¶ 11-12.
+--- PAGE 34 ---
+34 
+for up to 15 years.100  PJM used the 10-year cumulative default probability because that 
+horizon is the industry-standard benchmark for assessing long-dated corporate credit risk.  
+Although S&P Global publishes longer-horizon default data, the 10-year measure is 
+generally regarded as more statistically reliable and representative because the population 
+available for observation declines materially at longer horizons as issuers leave the relevant 
+static pools through mergers, acquisitions, privatizations, rating withdrawals, and similar 
+events.  Use of the 10-year measure also maintains consistency with external credit market 
+benchmarks commonly used for long-dated corporate credit risk.  Accordingly, PJM 
+reasonably used the 10-year BBB cumulative default probability as a proxy in evaluating 
+the credit risk associated with an RBP obligation that may extend for up to 15 years.101   
+EKPC and NOVEC also question whether PJM’s approximately $686,000 per MW 
+illustration could be independently reproduced.102  That concern does not warrant rejection 
+of PJM’s methodology.  The calculation uses a valuation date of April 17, 2028 (45 days 
+before the June 1, 2028 start of the first Delivery Year), assumes annual payments at the 
+beginning of each Delivery Year, and uses 365 days per year for each of the 15 years.103  
+Using substantially the same assumptions, Dr. Coscia, in his affidavit supporting the 
+NOVEC Protest, calculated an RBP Credit Rate of $686,849/MW, thereby reproducing 
+PJM’s illustrative result within approximately 0.1%.104 
+The protests therefore do not establish that PJM’s selection of a 40% baseline is 
+unjust and unreasonable. PJM responded directly to the Commission’s request for 
+ 
+100 EKPC Protest at 22-23; NOVEC Protest at 24-25. 
+101 See Kelly Supplemental Aff. ¶¶ 1-16. 
+102 EKPC Protest at 22; EKPC Coscia Aff ¶¶ 64-65; NOVEC Protest at 27-28; NOVEC Coscia Aff. ¶¶ 24-27. 
+103 Kelly Supplemental Aff. ¶¶ 18-19. 
+104 NOVEC Coscia Aff. ¶ 26.
+--- PAGE 35 ---
+35 
+quantitative support and selected a collateralization framework intended to balance the cost 
+of dedicated financial security against the consequences of an LSE default. 
+2. 
+PJM reasonably bases the Credit Requirement on the total RBP 
+payment obligation rather than net contract-for-differences 
+exposure. 
+EKPC, NOVEC, FirstEnergy, and others contend that PJM should size RBP 
+Collateral principally by reference to expected contracts-for-differences (“CfD”) 
+settlements rather than the total payment obligation associated with RBP Resources.105  
+The CfD is a settlement mechanism, not a measure of the long-term exposure PJM 
+seeks to secure.  Assessing credit exposure over the term of an RBP commitment is not the 
+same as estimating an LSE’s settlement obligation for an individual Delivery Year.  
+Although future RPM clearing prices affect the amount of RBP Charges, those prices are 
+not known when the RBP commitments are established.  The amount of future CfD 
+settlements, therefore, cannot be determined with certainty at that time.106  
+PJM acknowledges that actual RBP Charges payable through the CfD may be 
+materially lower than the gross payment obligation.  Nevertheless, PJM reasonably uses 
+the known MW-weighted average RBP clearing price as the objective reference for the 
+long-term commitment and separately determines what portion of that obligation should 
+be secured.107 
+ 
+105 EKPC Protest at 23-24; NOVEC Protest at 19-20; NOVEC Coscia Aff. ¶¶ 28, 44; PJM Interconnection, 
+L.L.C., Comments and Protest of FirstEnergy Service Company, Docket No. ER27-454-000, at 16-17 (Nov. 
+30, 2026) (FirstEnergy Protest”). 
+106 November 9 Filing, Transmittal Letter at 18-19; November 9 Kelly Aff. ¶¶ 7-10. 
+107 November 9 Filing, Transmittal Letter at 19-20; November 9 Kelly Aff. ¶¶ 10, 14-15, 19, 22-27.
+--- PAGE 36 ---
+36 
+PJM also considered using forecasts of future RPM clearing prices to establish CfD 
+exposure.  It rejected that approach because it would make collateral protection dependent 
+on long-range forecasts extending potentially 15 years.108 
+Reducing the RBP Credit Requirement based on assumed future RPM clearing 
+prices creates a risk of under-collateralization.  If future RPM prices are lower than 
+assumed, the CfD component will increase.  If the responsible LSE then defaults, PJM 
+could be left with insufficient dedicated collateral to cover the guaranteed payment to the 
+RBP Resource, leaving the resulting shortfall to be borne under the applicable default 
+allocation mechanisms by non-defaulting LSEs and ultimately their customers.109 
+The protestors’ proposed RPM offset therefore does not eliminate the underlying 
+credit exposure.  It instead shifts a portion of that exposure from dedicated RBP Collateral 
+to an assumption that future RPM settlements will provide sufficient funding.  PJM 
+reasonably declined to rely upon that assumption for a guaranteed long-term payment 
+obligation.110 
+Future RPM revenues are not themselves collateral.  They are future wholesale 
+market settlements whose amounts are determined through subsequent competitive 
+auctions.  RPM clearing prices are not guaranteed to reach any particular level, and 
+anticipated RPM revenues cannot be drawn upon by PJM following an LSE default.  Nor 
+should PJM be required, for purposes of establishing the RBP Credit Requirement, to 
+ 
+108 November 9 Filing, Transmittal Letter at 19; November 9 Kelly Aff. ¶¶ 11-14. 
+109 November 9 Filing, Transmittal Letter at 19; November 9 Kelly Aff. ¶¶ 6, 11-14, 65-67. 
+110 November 9 Filing, Transmittal Letter at 19; November 9 Kelly Aff. ¶¶ 11-14.
+--- PAGE 37 ---
+37 
+forecast long-term capacity market prices and treat those forecasts as available financial 
+security.111 
+PJM also considered periodically adjusting collateral requirements as future RPM 
+clearing prices become known.  That approach, however, would make the adequacy of 
+PJM’s protection dependent upon its ability to obtain additional collateral later.  If RPM 
+clearing prices decline and CfD exposure increases at a time when an LSE’s financial 
+condition or liquidity has deteriorated, PJM could be left insufficiently collateralized 
+precisely when credit risk is increasing.  PJM cannot assume that additional collateral will 
+be available in the future merely because it could issue a collateral call.112 
+Certain protestors argue that collateral levels should be reduced when RPM clearing 
+prices for particular Delivery Years are already known.  The relevant question, however, 
+remains whether the RBP Credit Requirement should function as a stable long-term 
+baseline or as a Delivery Year-specific exposure measure that is recalculated as individual 
+RPM clearing prices become known.  PJM reasonably chose the former to avoid making 
+the adequacy of its long-term credit protection dependent on subsequent market settlements 
+and collateral adjustments.113  
+PJM also directly addressed arguments that RBP-related exposure should not be 
+collateralized twice.  Specifically, rather than redefining RBP credit exposure as the annual 
+CfD, PJM addressed potential duplication by expressly excluding both RBP Charges and 
+associated RPM capacity payments from the Peak Market Activity calculation under Tariff, 
+ 
+111 November 9 Filing, Transmittal Letter at 19; November 9 Kelly Aff. ¶¶ 11-14; Kelly Supplemental Aff. 
+¶¶ 22-23. 
+112 November 9 Filing, Transmittal Letter at 19; November 9 Kelly Aff. ¶¶ 12-14. 
+113 EKPC Protest at 24-25; November 9 Filing, Transmittal Letter at 19; November 9 Kelly Aff. ¶¶ 12-14.
+--- PAGE 38 ---
+38 
+Attachment Q.114  PJM’s approach therefore appropriately separates two distinct functions.  
+The CfD determines how the guaranteed RBP payment is settled in a particular period.  
+The RBP Credit Requirement determines the amount of dedicated financial protection PJM 
+requires against default on the long-term obligation.  Those concepts are related, but they 
+are not interchangeable. 
+Accordingly, PJM’s use of the known RBP payment obligation as the reference 
+exposure, coupled with a partial collateral factor of 40% and removal of duplicative RBP-
+related amounts from Peak Market Activity, provides a reasonable means of protecting the 
+guaranteed long-term payment without relying on forecasted future RPM prices. 
+3. 
+PJM has reasonably established a uniform baseline credit 
+requirement rather than varying the requirement according to each 
+LSE’s current credit rating. 
+Exelon, FirstEnergy, EKPC, NOVEC, and others contend that PJM should reduce 
+RBP Collateral for financially stronger LSEs, regulated entities, or entities with available 
+unsecured credit.115  
+PJM does not contend that every LSE presently carries identical credit risk.  Indeed, 
+Ms. Kelly expressly recognizes in her affidavit that individual LSEs do not all have a BBB 
+rating or the same probability of default.116  PJM used the weighted-average credit rating 
+of the LSE portfolio as an input because the LSEs responsible for RBP payment 
+obligations, as well as their credit quality, may change over a commitment extending up to 
+15 years and because unrecovered losses may be shared among non-defaulting LSEs.117 
+ 
+114 November 9 Filing, Transmittal Letter at 30-31; Proposed Tariff, Attachment DD, Section 18.8; see 
+November 9 Kelly Aff. ¶ 59. 
+115 Exelon Protest at 6-10; FirstEnergy Protest at 15-17; EKPC Protest at 22-23; NOVEC Protest at 23-24. 
+116 November 9 Kelly Aff. ¶ 30. 
+117 November 9 Kelly Aff. ¶¶ 28-30.
+--- PAGE 39 ---
+39 
+An individual LSE’s financial condition today, therefore, does not establish the 
+credit quality of the entity or entities that may bear the obligation throughout the full term.  
+If PJM waits until credit deterioration occurs before requiring additional dedicated 
+collateral, the LSE may default before that protection can be obtained, leaving non-
+defaulting LSEs responsible for the resulting unpaid amounts.118   
+Rating-based reductions would create the same wrong way liquidity concern.  
+Exelon proposes a downgrade mechanism under which an LSE would post more collateral 
+when its rating falls into a weaker category, but that approach would require additional 
+liquidity precisely when the LSE’s access to financing may have deteriorated.119  PJM 
+reasonably chose to establish meaningful baseline protection before that circumstance 
+arises. 
+PJM’s proposal nonetheless preserves individualized protection where warranted 
+by individual LSE credit risk.  Proposed Tariff, Attachment DD, section 18.8(b) permits 
+PJM to evaluate an LSE under the Unreasonable Credit Risk provisions of Tariff, 
+Attachment Q and require additional RBP Collateral where warranted.  That asymmetry is 
+reasonable.  The uniform RBP Credit Rate establishes the baseline protection PJM 
+considers appropriate for the long-term obligation itself; the Unreasonable Credit Risk 
+provisions address additional counterparty-specific risk.120 
+Protestors’ proposals to recognize unsecured credit as RBP credit support do not 
+address this concern.  Unsecured credit is fundamentally different from cash, a letter of 
+credit, or an acceptable surety bond because it does not provide financial security that PJM 
+ 
+118 November 9 Kelly Aff. ¶¶ 6, 12-14, 28-30. 
+119 Exelon Protest at 9-10; November 9 Kelly Aff. ¶¶ 12-14. 
+120 Proposed Tariff, Attachment DD, sections 18.8(b)(i)(B)(1) and (2).
+--- PAGE 40 ---
+40 
+can access upon default.  It remains dependent on the financial capacity of the same entity 
+whose failure creates the exposure. 
+In addition, available unsecured credit generally is used by Market Participants to 
+support existing PJM market activity.  To the extent an LSE shifts its available unsecured 
+credit from ordinary market activity to its RBP obligations, that shift does not create new 
+credit capacity.  It reduces the unsecured credit available to support existing market 
+exposure and may require the LSE to post additional collateral for that activity instead.  
+Accordingly, recognizing unsecured credit for RBP would not necessarily reduce the cost 
+ultimately borne by ratepayers.  It may simply move the need for collateral from the RBP 
+obligation to other PJM market activity while simultaneously leaving less dedicated 
+protection against the long-term RBP exposure. 
+Cash, letters of credit, and acceptable surety bonds provide dedicated financial 
+protection that is available without relying exclusively on the current liquidity or credit 
+rating of the LSE.  PJM reasonably requires that type of protection for an obligation that 
+can extend up to 15 years.  
+Regulated status and anticipated cost recovery likewise do not provide the same 
+protection as dedicated collateral.  PJM recognizes that a regulated utility with substantial 
+assets, continuing service obligations, and established cost recovery mechanisms may 
+present lower default risk than another Market Participant.  However, retail cost recovery 
+does not provide PJM with a drawable financial instrument when a wholesale payment is 
+due, nor does regulated status guarantee liquidity throughout a 15-year period. 
+PJM, therefore, reasonably may require a common baseline of dedicated, readily 
+accessible financial protection without treating all LSEs as identical for every credit 
+purpose.
+--- PAGE 41 ---
+41 
+4. 
+PJM’s collateral reduction, release, and review provisions are just 
+and reasonable.  
+EKPC, NOVEC, and FirstEnergy argue that PJM should recalculate the RBP Credit 
+Requirement annually as the remaining commitment term declines and automatically 
+release a proportional amount of collateral.  They emphasize that the illustrative 
+approximately $686,000 per MW requirement could remain unchanged for much of a 15-
+year commitment term.121 
+That argument rests on a different conception of the RBP Credit Rate from what 
+PJM actually proposes.  PJM did not propose that collateral at every point during the 
+commitment term equal exactly 40% of the remaining payment obligation.  The 40% factor 
+establishes the baseline amount of long-term collateral when the commitment is 
+undertaken.  PJM considered approaches involving periodic collateral adjustments and 
+reasonably declined to make long-term protection dependent upon periodic recalculation 
+and future collateral calls.122 
+PJM’s proposal nevertheless provides for reductions in collateral where warranted.  
+The cumulative RBP Credit Requirement excludes RBP UCAP MW associated with RBP 
+Resources that have not reached commercial operation by the start of the applicable 
+Delivery Year and excludes commitments that have been rescinded.123 
+Pursuant to Proposed Tariff, Attachment DD, section 18.8(b)(i)(A), when total 
+posted RBP Collateral exceeds total remaining RBP payment obligations, PJM will make 
+excess collateral available upon request.  PJM explained that this mechanism allows 
+ 
+121 EKPC Protest at 26-27; NOVEC Protest at29-30; FirstEnergy Protest at 17-18. 
+122 November 9 Filing, Transmittal Letter at 19-20; November 9 Kelly Aff. ¶¶ 12-14; Proposed Tariff, 
+Attachment DD, sections 18.8(b)(i)(A)-(B). 
+123 Proposed Tariff, Attachment DD, section 18.8(b)(i)(A).
+--- PAGE 42 ---
+42 
+collateral to be released as the remaining payment obligation declines while maintaining 
+sufficient protection against default.  The protestors’ observation that the nominal collateral 
+amount becomes a larger percentage of the remaining obligation over time does not mean 
+that PJM must transform the proposal into an annually amortizing collateral structure.124  
+Old Dominion Electric Cooperative raises the narrower concern that an LSE may 
+not know when the excess collateral becomes available for return.125  That concern does 
+not require modification of the collateral methodology.  PJM provides Market Participants 
+with visibility into excess collateral through its existing credit tools, including eCredit.  
+PJM also is developing enhancements intended to provide similar visibility into excess 
+RBP Collateral.126  Affected LSEs, therefore, will have a means to identify when excess 
+RBP Collateral is available and request its return consistent with the applicable Tariff 
+provisions. 
+The IMM separately argues that PJM should conduct mandatory periodic reviews 
+of the RBP Credit Rate and establish objective triggers for reassessing collateral 
+requirements in response to changes in credit risk.127  PJM reasonably declined to adopt 
+that approach. 
+The RBP Credit Rate is intended to establish a portfolio-level collateral requirement 
+for an obligation that may extend for up to 15 years.  Deterioration in the financial condition 
+of an individual LSE does not require PJM to revise the uniform RBP Credit Rate 
+applicable to the entire portfolio.  Where PJM develops concerns regarding a specific 
+ 
+124 November 9 Filing, Transmittal Letter at 24-25; Proposed Tariff, Attachment DD, section 18.8(b)(i)(A). 
+125 PJM Interconnection, L.L.C., Comments of Old Dominion Electric Cooperative, Docket No. ER27-454-
+000, at 6-7 (Nov. 30, 2026). 
+126 Kelly Supplemental Aff. ¶ 24. 
+127 IMM Protest at 12-13.
+--- PAGE 43 ---
+43 
+participant, it may employ the existing tools available under Tariff, Attachment Q, 
+including its Unreasonable Credit Risk authority, to require additional protection from that 
+participant as appropriate.128 
+The portfolio-level RBP Credit Rate and participant-specific credit monitoring 
+therefore serve different functions.  The former establishes the baseline protection 
+associated with the long-term RBP obligation, while the latter permits PJM to respond to 
+deterioration in an individual participant’s credit condition without requiring a portfolio-
+wide recalculation. 
+PJM nevertheless has committed to review the RBP Credit Rate following 
+commercial operation of all committed RBP Resources and to reassess that rate if material 
+changes in the underlying inputs warrant doing so.  As explained in the November 9 Filing, 
+PJM would conduct this review no later than the 2035/2036 Delivery Year.129  Given the 
+RBP commitment term of up to 15 years, that review provides an appropriate opportunity 
+to evaluate the RBP Credit Rate based on the actual RBP portfolio and experience 
+developed as committed resources achieve commercial operation. 
+Accordingly, the absence of mandatory annual reviews or prescriptive material-
+change triggers does not render PJM’s proposal unreasonable.  PJM has both established 
+tools to address participant-specific credit deterioration when it arises and a defined 
+portfolio-level review of the RBP Credit Rate. 
+ 
+128 November 9 Kelly Aff. ¶¶ 28-30, 56; Proposed Tariff, Attachment DD, sections 18.8(b)(i)(B)(1), (2). 
+129 November 9 Filing, Transmittal Letter at 29-30; November 9 Kelly Aff. ¶ 62; Proposed Tariff, 
+Attachment DD, section 18.8(b)(i)(A).
+--- PAGE 44 ---
+44 
+5. 
+Proposed multi-party and cross-default collateral arrangements do 
+not establish that PJM’s framework is unjust or unreasonable.  
+Exelon, EKPC, FirstEnergy and others contend that an LSE may require a Large 
+Load customer to provide credit support for RBP-related costs and that requiring the LSE 
+separately to post RBP Collateral to PJM can result in duplicative financial burdens.130  
+Although PJM will permit a Large Load customer to provide RBP Collateral on behalf of 
+its LSE, that collateral will secure the LSE’s obligations to PJM, not the customer’s 
+obligations to the LSE.  The protestors propose various alternative arrangements to address 
+both sets of obligations through the same collateral, including tri-party arrangements, 
+multi-beneficiary letters of credit, and additional draw events tied to customer default.131 
+These proposals identify possible private or retail credit structures.  They do not 
+establish that PJM’s filed wholesale credit framework is unjust and unreasonable.  The 
+relevant legal obligations are distinct.  Under Proposed Tariff, Attachment DD, 
+section 18.8(b), the LSE allocated RBP responsibility must maintain collateral securing its 
+payment obligations to PJM.  Any separate obligation of a Large Load customer to 
+reimburse, indemnify, or otherwise protect its LSE arises through a distinct retail or 
+bilateral relationship. 
+The Large Load customer’s obligation to its LSE and the LSE’s obligation to PJM 
+are therefore separate legal obligations owed to different parties.  A Large Load customer’s 
+failure to perform under its private arrangement does not itself constitute an LSE default 
+to PJM.132  Collateral posted to secure the customer’s obligations to the LSE may protect 
+ 
+130 Exelon Protest at 4-5; EKPC Protest at 40-41; FirstEnergy Protest at 15-16. 
+131 Exelon Protest at 4-5 & n.6; EKPC Protest at 39-41; FirstEnergy Protest at 20-22; NOVEC Coscia Aff. 
+¶¶ 52-53. 
+132 See EKPC Protest at 39; NOVEC Coscia Aff. ¶ 52.
+--- PAGE 45 ---
+45 
+the LSE against customer nonperformance, whereas RBP Collateral protects PJM and other 
+Market Participants against nonperformance by the LSE. 
+PJM is not a party to the bilateral agreements between Large Load customers and 
+their LSEs, Electric Distributors, or default service providers.  PJM does not have visibility 
+into the complete terms of those agreements, including customer credit obligations, 
+indemnities, draw conditions, notice and cure rights, dispute resolution provisions, or 
+remedies.  Those matters are negotiated between the contracting parties and, where 
+applicable, are subject to state retail regulation. 
+Market Participants in PJM already negotiate bilateral credit arrangements with 
+their counterparties without PJM’s involvement.  Nothing in PJM’s proposal prevents a 
+Large Load customer from providing collateral, indemnification, or other financial 
+protection to its LSE.  Nor does it prevent a Large Load customer from funding or 
+providing RBP Collateral on behalf of its LSE.  Those arrangements do not eliminate the 
+independent wholesale obligation of the LSE to PJM. 
+The protestors’ proposals also would require PJM to administer credit at a level at 
+which PJM does not operate.  PJM administers wholesale market credit requirements at the 
+aggregate LSE level.  It does not administer individual retail customer credit accounts.  To 
+the extent applicable state law requires a Large Load customer to provide financial 
+protection for RBP-related obligations, that requirement operates through the customer’s 
+relationship with its LSE, Electric Distributor, or default service provider.  PJM should not 
+be required to convert its wholesale collateral framework into a customer-level collateral 
+system. 
+PJM has no direct retail billing relationship with a Large Load customer for the 
+RBP obligation and does not maintain systems designed to identify and track collateral by
+--- PAGE 46 ---
+46 
+individual retail customer.  Large Load customers also may own or operate facilities in 
+multiple states or locations, further complicating customer-level collateral administration 
+within PJM’s wholesale settlement and credit structure. 
+Accordingly, even where a Large Load customer funds or provides collateral 
+supporting its LSE’s RBP obligation, PJM appropriately administers that collateral at the 
+aggregate LSE level rather than attributing particular instruments to individual retail 
+customers or facilities.  The LSE remains responsible for managing the sources of its credit 
+support and for determining how any customer collateral or indemnification should be 
+adjusted as its PJM credit requirement changes. 
+The duration of a Large Load customer’s competitive supply contract reinforces 
+that distinction.  An RBP commitment can extend for up to 15 years, while the customer’s 
+competitive supply contract may expire or the customer may change suppliers during that 
+period.  Those changes in the customer’s private contractual arrangements do not 
+themselves extinguish the associated RBP cost responsibility.  The Electric Distributor 
+provides information used to determine the applicable allocation, and the required RBP 
+Collateral continues to secure the obligation borne by the responsible LSE unless and until 
+that responsibility is transferred or reallocated under the governing provisions.  PJM’s 
+continuing credit protection, therefore, cannot depend upon whether the Large Load 
+customer maintains the same bilateral relationship with the same LSE throughout the RBP 
+commitment term.133 
+The same concern arises with letters of credit and surety bonds.  Even if a Large 
+Load customer arranges for a letter of credit or surety bond to support its current LSE’s 
+ 
+133 November 9 Filing, Transmittal Letter at 14-15, 25-26; Proposed Tariff, Attachment DD, sections 18.3(b) 
+and 18.8(b)(i)(B).
+--- PAGE 47 ---
+47 
+RBP obligation, the instrument ordinarily cannot simply follow the customer to a different 
+LSE.  Banks and surety providers underwrite those instruments based upon the 
+creditworthiness and circumstances of the relevant obligor or account party.  A successor 
+LSE’s credit support, therefore, must be separately evaluated, and replacement credit 
+support must be in place before the existing collateral can be released.134 
+Under PJM’s Proposed Tariff provisions, collateral supporting the existing LSE 
+remains in place until the successor or alternative LSE satisfies the applicable collateral 
+requirement.  Thus, customer-funded credit support does not eliminate the possibility that 
+a successor or default service LSE must arrange substantial replacement collateral when 
+load-serving responsibility changes. 
+The cross-default and tri-party mechanisms proposed by various protestors present 
+an additional concern because they would place PJM in the middle of private bilateral 
+relationships.  A structure under which PJM’s draw rights turn on whether a Large Load 
+customer has defaulted under a private retail agreement would require PJM either to make 
+or rely upon determinations concerning customer performance, the scope of the customer’s 
+contractual obligations, notice and cure rights, disputes, and other matters arising under an 
+agreement to which PJM is not a party.  Such arrangements also raise practical questions 
+concerning competing draw rights, priority, amendments, collateral replenishment, the 
+amount of collateral remaining available to PJM following a draw by another beneficiary, 
+the treatment of customer-level collateral when load-serving responsibility changes, and 
+the application of draw proceeds. 
+ 
+134 Proposed Tariff, Attachment DD, sections 18.8(b)(i)(C)(1)-(2).
+--- PAGE 48 ---
+48 
+PJM need not establish that such arrangements are technically impossible.  The 
+relevant point is that PJM reasonably may require dedicated financial security directly 
+available to PJM for the wholesale obligation rather than become an administrator or 
+enforcement mechanism for private retail credit arrangements.  The protestors have not 
+demonstrated that inserting PJM into those arrangements would necessarily reduce overall 
+credit costs.  A tri-party or cross-default structure could introduce additional legal, 
+underwriting, operational, and administrative costs while leaving unresolved the same 
+customer-level attribution, multistate, replacement collateral, and dispute issues described 
+above. 
+PJM’s role in this context is appropriately limited to determining whether the 
+responsible LSE has satisfied the applicable wholesale credit requirements.  The LSE and 
+the Large Load customer remain free, subject to applicable law, to determine through their 
+private agreement how the economic cost of those requirements will be allocated between 
+them. 
+Accordingly, the existence of customer-side collateral or indemnification does not 
+itself render PJM’s LSE-level collateral requirement duplicative.  The two forms of 
+protection secure different legal obligations, protect different counterparties, and operate 
+within different wholesale and retail relationships. 
+6. 
+Other proposed credit redesigns do not warrant modification of 
+PJM’s proposal.  
+Several protestors propose additional mechanisms beyond PJM’s filed credit 
+framework, including Financial Transmission Right (“FTR”)-style close-out procedures,135 
+ 
+135 EKPC Protest at 28-29; NOVEC Coscia Aff. ¶¶ 46-41, 65-66.
+--- PAGE 49 ---
+49 
+voluntary assumption of stranded RBP obligations,136 additional RBP Seller-side credit 
+protections,137 and mechanisms to terminate collateral requirements if the associated Large 
+Load does not materialize or later departs.138 
+Those proposals do not establish that PJM’s filed framework is unjust and 
+unreasonable.  The Commission already found PJM’s RBP Seller collateral requirement to 
+be just and reasonable.139  The continuing existence of an LSE credit requirement, 
+meanwhile, follows from the continuing wholesale payment obligation.140  The credit 
+provisions themselves are not a mechanism for extinguishing that obligation merely 
+because the retail circumstances that contributed to the original procurement later change. 
+An FTR-style close-out mechanism is also unnecessary.  FTRs are financial 
+positions administered through recurring markets with established mechanisms for 
+liquidation or settlement.  An RBP obligation, by contrast, is a long-term allocation of 
+responsibility for capacity procurement costs, and there is no comparable liquid market 
+through which PJM can dispose of that obligation following default.141 
+The Proposed Tariff provisions separately address transfers of load-serving 
+responsibility.  A successor LSE must satisfy the applicable credit requirements before the 
+transferor’s collateral is released.142  
+ 
+136 EKPC Protest at 18-19, 37-38. 
+137 RESA Protest at 10. 
+138 Id. 
+139 September 29 Order at P 203. 
+140 November 9 Filing, Transmittal Letter at 24-26; Proposed Tariff, Attachment DD, sections 18.8(b)(1)(A)-
+(B). 
+141 November 9 Kelly Aff. ¶ 6. 
+142 Proposed Tariff, Attachment DD, sections 18.8(b)(i)(C)(1)-(2).
+--- PAGE 50 ---
+50 
+The remaining proposals would require material additions to the filed design rather 
+than corrections to identified deficiencies in PJM’s credit framework.  The Commission 
+should evaluate whether PJM’s filed proposal is just and reasonable, not whether protestors 
+have identified other potentially reasonable mechanisms. 
+7. 
+The Commission should accept PJM’s revised RBP Credit 
+provisions.  
+PJM substantially revised its LSE credit proposal in direct response to the 
+Commission’s September 29 Order.  The revised framework replaces the fixed $1.5 
+million/MW requirement with a quantitatively supported methodology tied to weighted-
+average RBP clearing price, materially reduces the illustrative collateral requirement, 
+provides substantially more time to arrange collateral, expands acceptable forms of 
+collateral to include surety bonds, excludes identified RBP-related settlement obligations 
+from Peak Market Activity, provides for the release of collateral exceeding remaining RBP 
+payment obligations, preserves PJM’s ability to address heightened individual credit risk, 
+and establishes a future review of the RBP Credit Rate.143 
+The protests principally advocate for different judgments about how long-term RBP 
+credit risk should be managed.  Some would size collateral based on projected or 
+periodically determined CfD exposure; others would vary the requirement according to 
+current individual credit ratings or available unsecured credit; and others would rely on 
+customer-level collateral, cross-default provisions, or additional transfer and close-out 
+mechanisms. 
+Those alternatives do not establish that PJM’s proposal is unjust and unreasonable.  
+PJM reasonably determined that the CfD is a settlement mechanism rather than the 
+ 
+143 November 9 Filing, Transmittal Letter at 16-31; Proposed Tariff, Attachment DD, section 18.8.
+--- PAGE 51 ---
+51 
+appropriate measure of the long-term credit exposure PJM seeks to secure; that future RPM 
+revenues should not be treated as guaranteed financial security; that a portfolio-wide 
+baseline is appropriate for an obligation that may be borne by different LSEs over a term 
+of up to 15 years; and that dedicated wholesale collateral should remain distinct from 
+private retail credit arrangements. 
+PJM’s proposal reflects a reasonable balance between protecting the market and 
+limiting unnecessary collateral burdens.  The Commission should accept PJM’s revised 
+RBP LSE credit provisions. 
+C. 
+The Proposed Exit Provision Is Consistent with the Commission’s Cost 
+Causation Principles While Also Preserving the Ability of Load Serving 
+Entities to Seek Equitable Relief. 
+PJM’s proposal deliberately balances putting LSEs on notice of their responsibility 
+for RBP Charges in accordance with the Commission’s cost causation principles against 
+permitting LSEs to “to seek redress from another entity,” i.e., typically Transmission 
+Owners, where withdrawal from the PJM Region “is caused by that other entity’s physical 
+withdrawal from the PJM Region”144 in accordance with principles of equity and fairness.   
+PJM’s balanced approach has, perhaps predictably, drawn protests in equal measure 
+from LSEs and Transmission Owners.  On the one hand, LSEs argue that the exit provision 
+“would assign RBP cost obligations to exiting LSEs, rather than the Transmission Owner, 
+even when the Transmission Owner’s decision to exit the region forces the LSE to do the 
+same.”145  On the other hand, Transmission Owners protest the language in the provision 
+ 
+144 Proposed Tariff, Attachment DD, section 18.7. 
+145 PJM Interconnection, L.L.C., Limited Protest of Vistra Corp., Docket No. ER27-454-000, at 2 (Nov. 30, 
+2026) (“Vistra Protest”); see also Constellation Protest at 12 (arguing that “[a]ny ‘stranded’ RBP costs will 
+have to fall to the [Provider of Last Resort (“POLR”) LSE given that the POLR LSE is by default the ‘last 
+LSE standing’ if no other LSE agrees to serve a customer”).
+--- PAGE 52 ---
+52 
+that “leaves room for an LSE’s ability to seek ‘redress’ from a departing Transmission 
+Owner,”146 arguing that the clause violates Commission precedent that places capacity 
+obligations on LSEs, not on the Transmission Owner.  Both LSEs and Transmission 
+Owners assert that PJM’s proposed exit provision should do more to benefit their respective 
+interests.  The protests are not only without merit, but in fact help to demonstrate the 
+balance struck.   
+Indeed, PJM’s proposed exit provision is careful to put LSEs on notice of their 
+responsibility for RBP costs without overly constraining parties that may exit the PJM 
+Region in the future.  Likewise, PJM’s proposal deliberately adheres to cost causation 
+principles and recognizes the importance of avoiding cost shifts, while also expressly 
+reserving the right of LSEs to seek redress in one specific scenario.  Contrary to protestors’ 
+various claims, PJM’s proposed exit provision for RBP Charges follows the letter of the 
+law, and the Commission should therefore find PJM’s proposal just and reasonable.   
+First, Vistra argues that “placing exit fee obligations onto LSEs ‘without regard to 
+whether those LSEs have exited PJM involuntarily based on their location in an exiting 
+Transmission Owner’s zone’ would be unjust and unreasonable and run afoul of . . . cost 
+causation principles . . . .”147  But, the Commission’s September 29 Order expressly states 
+that “the Commission has previously found that it is just and reasonable to impose 
+generation capacity costs on LSEs located within an exiting Transmission Owner’s 
+zone.”148   
+ 
+146 PJM Interconnection, L.L.C., Limited Protest of American Electric Power Service Corporation, AES 
+Ohio, Duke Energy KY, Inc., and Duke Energy Ohio, Inc., Docket No. ER27-454-000, at 16 (Nov. 30, 2026) 
+(“AEP Protest”). 
+147 Vistra Protest at 7. 
+148 September 29 Order at P 178 (quoting Duquesne Light Co., 122 FERC ¶ 61,039, at PP 89-94 (2008)).
+--- PAGE 53 ---
+53 
+Second, Constellation attempts to find fault with PJM’s Proposed Tariff language 
+by relying on hypothetical scenarios to demonstrate that the proposal “lacks clarity with 
+respect to which LSEs would be on the hook for which RBP Charges upon the exit of a 
+Transmission Owner.”149  But, rather than a flaw, the openness of the Proposed Tariff 
+language is a feature.  The September 29 Order expressly “disagree[s] with protesters that 
+establishing exit provisions in the Tariff would unnecessarily constrain the parties involved 
+in effectuating a Transmission Owner’s withdrawal from PJM. . . . [T]he cost obligations 
+will be ‘appropriately decided at the time of Transmission Owner’s exit and subject to 
+Commission approval.’”150  Thus, in keeping with the Commission’s guidance, PJM’s 
+proposal is deliberately broad, with a focus on providing LSEs with requisite notice of 
+potential liability for RBP Charges, as opposed to specifically deciding the outcome of 
+future scenarios that have yet to come to pass and it leaves the specific allocation of costs 
+to future filings before the Commission.  Like exit provisions that the Commission has 
+previously found to be just and reasonable, PJM’s proposal does not establish specific cost 
+obligations arising from specific circumstances surrounding a particular LSE’s withdrawal 
+or prejudge any potential settlement agreements pertaining to cost responsibility.151   
+Third, Constellation appears to suggest that PJM’s proposal would necessarily 
+saddle LSEs with the costs for the entirety of the 15-year period.  The September 29 Order 
+states that “a just and reasonable approach could require LSEs in an exiting Transmission 
+Owner’s zone to pay RBP exit fees commensurate with their cost allocation under the RBP, 
+ 
+149 Constellation Protest at 11. 
+150 September 29 Order at P 180. 
+151 See, e.g., Midwest Indep. Transmission Sys. Operator, Inc., 133 FERC ¶ 61,221, at P 471 (2010), order 
+on reh’g, 137 FERC ¶ 61,074 (2011).
+--- PAGE 54 ---
+54 
+to prevent cost shifts to other LSEs in the PJM Region.”152  As PJM explained in its 
+underlying filing in this matter, “LSEs will only be responsible for the remainder of RBP 
+Charges allocated to it.  Depending on the specific circumstance of an LSE’s withdrawal, 
+RBP Obligation MW and associated RBP Charges may be subsequently allocated to other 
+LSEs that have not withdrawn from the PJM Region, in accordance with Tariff, 
+Attachment DD, section 18.3(b).”153     
+Fourth, the protestors’ arguments against the clause preserving LSEs’ rights to seek 
+redress are misguided.  In relevant part, Proposed Tariff, Attachment DD, section 18.7 
+states, “[n]othing in this provision shall limit such Load Serving Entity’s ability to seek 
+redress from another entity to the extent the Load Serving Entity’s withdrawal is caused by 
+that other entity’s physical withdrawal from the PJM Region.”  The clause is not, as AEP 
+asserts, a “general ‘right to redress’” but, rather, in keeping with the focus on providing 
+notice while recognizing that any future exit will require subsequent filings and the 
+approval of the Commission, the language places Transmission Owners and LSEs on notice 
+that section 18.7 is not intended to foreclose LSEs from seeking redress.  It does not, 
+however, grant the redress or provide a general right to redress.  The Commission has 
+expressly recognized that LSEs “may be required to associate with the same RTO as the 
+transmission owner” and thus could require the “involuntary withdrawal by other LSEs in 
+the [withdrawing transmission owner’s] zone.”154  As the Commission made plain in 
+FirstEnergy Service Co. v. Midwest Independent Transmission System Operator, Inc.,155 
+ 
+152 September 29 Order at P 181. 
+153 November 9 Filing, Transmittal Letter at 36. 
+154 Duquesne Light Co., 122 FERC ¶ 61,039 at P 130.   
+155 FirstEnergy Serv. Co. v. Midwest Indep. Transmission Sys. Operator, Inc., 138 FERC ¶ 61,140, at P 65 
+(2012), order on initial decision and reh’g, 153 FERC ¶ 61,101 (2015).
+--- PAGE 55 ---
+55 
+“[t]he transmission owner, not its transmission customers, makes the decision to withdraw 
+from MISO and, therefore, Attachment FF [of the MISO Tariff] neither contemplates nor 
+prescribes any financial obligations for transmission customers in the Withdrawing 
+Transmission Owner’s zone.”  The Commission “disagree[d] with parties assertions that 
+Schedule 39 improperly shifts responsibility from the transmission customers to the 
+Withdrawing Transmission Owner.”156  Furthermore, FirstEnergy’s attempts to distinguish 
+Duke Energy Ohio, Inc. and American Transmission Systems, Inc. v. PJM Interconnection, 
+L.L.C. are immaterial.  PJM has relied on those cases for the Commission’s general 
+observation that “there are a number of steps involved in proceeding with an orderly 
+withdrawal from [a Regional Transmission Organization (“RTO”)]” through “an orderly, 
+phased-in sequence.”157  None of FirstEnergy’s critiques of the ATSI Order undermine this 
+basic proposition.  Instead, FirstEnergy’s critiques of the ATSI Order appear to raise 
+strawman arguments on which PJM has not relied. 
+D. 
+PJM’s Proposal to Require Large Loads that Elect to be Demand 
+Response to Be Available Beginning with the 2028/2029 Delivery Year Is 
+Just, Reasonable, and Not Unduly Discriminatory. 
+1. 
+PJM does not treat behind-the-meter and front-of-the-meter 
+resources differently. 
+Calibrant Energy (“Calibrant”) argues that the rules pertaining to Qualifying RBP 
+Offset UCAP MW “unjustly and unreasonably prevents [behind-the-meter] resources from 
+helping to address PJM’s critical resource adequacy crisis.”158  As an initial matter, 
+ 
+156 FirstEnergy Serv. Co., 138 FERC ¶ 61,140 at P 65.   
+157 November 9 Filing, Transmittal Letter at 36 (Duke Energy Ohio, Inc., 133 FERC ¶ 61,058, at P 133 (2010) 
+(quoting Am. Transmission Sys., Inc. v. PJM Interconnection, L.L.C., 129 FERC ¶ 61,249, at P 29 (2009) 
+(“ATSI Order”)).  
+158 PJM Interconnection, L.L.C., Motion to Intervene and Protest of Calibrant Energy, Docket No. ER27-
+454-000, at 2 (Nov. 30, 2026) (“Calibrant Protest”).
+--- PAGE 56 ---
+56 
+Calibrant’s protest rests on an incorrect premise that PJM’s proposal subjects behind-the-
+meter resources to eligibility requirements that do not apply to front-of-the-meter 
+generation resources.  It does not.  The Initial RBP Target can be offset when a Large Load 
+contracts with either (1) a Demand Resource, regardless of whether the end-use customer 
+locations supporting such Demand Resource reduce load through curtailment or with 
+Behind The Meter Generation, or (2) a traditional front-of-the-meter generation resource.  
+Under Tariff, Attachment DD, section 18.2(c)(i), any capacity that is the subject of a 
+bilateral agreement must be online, or available to curtail load, by the 2032/2033 Delivery 
+Year.  Thus, a resource’s ability to qualify as Qualifying RBP Offset UCAP MW does not 
+depend on whether it is behind-the-meter or in front-of-the-meter. 
+Calibrant then describes a scenario where a Large Load would seek to offset the 
+Initial RBP Target under Tariff, Attachment DD, section 18.2(c)(iii) by signing up its 
+location as a Demand Resource.159  By making that choice, the Large Load becomes subject 
+to the market rules that apply to every Demand Resource.  How the Large Load elects to 
+provide demand response, whether by curtailing its load or by installing batteries or other 
+Behind The Meter Generation, is its own decision, and PJM’s rules treat either approach 
+identically.  Specifically, capacity accreditation for Demand Resources uses the same 
+Effective Load Carrying Capability rating regardless of the method of curtailment.  
+Therefore, there is no disparate treatment of behind-the-meter resources in this regard, and 
+no basis for a finding of undue discrimination. 
+ 
+159 Calibrant Protest at 7-9.
+--- PAGE 57 ---
+57 
+2. 
+The 2028/2029 requirement is justified, and Demand Resources 
+offsetting a new load are not similarly situated to Generation 
+Resources. 
+If a Large Load elects to sign up as a Demand Resource to offset its RBP obligation 
+under Proposed Tariff, Attachment DD, section 18.2(c)(iii), PJM reasonably requires that 
+the load be curtailable beginning with the 2028/2029 Delivery Year.  However, Calibrant 
+argues that it is unduly discriminatory to require Demand Resources supported by new 
+behind-the-meter resource such as storage to be available beginning in that Delivery Year, 
+while other Qualifying RBP Offset UCAP MW have until the 2032/2033 Delivery Year.  
+That argument fails because it compares resources that are not similarly situated and undue 
+discrimination requires different treatment of similarly situated resources without a 
+justification based on relevant differences.160  
+Here, ample justification exists and there is a relevant difference.  More 
+particularly, a Large Load that seeks to offset the Initial RBP Target by signing up its own 
+location as a Demand Resource under Proposed Tariff, Attachment DD, section 18.2(c)(iii) 
+is not a new supply resource that needs time to be developed.  Rather, it is a new load that 
+will itself contribute to the capacity need beginning in the 2028/2029 Delivery Year, when 
+the shortfall is projected to occur.  PJM therefore reasonably requires that such load be 
+curtailable beginning with the 2028/2029 Delivery Year so that the offset corresponds to 
+the period in which such load contributes to the capacity shortfall.  By contrast, the 
+2032/2033 timeline in Proposed Tariff, Attachment DD, sections 18.2(c)(i)-(ii) applies to 
+bilateral contracts for capacity from entirely separate sources that may require additional 
+ 
+160 Black Oak Energy, LLC v. FERC, 725 F.3d 230, 239 (D.C. Cir. 2013); Ala. Elec. Coop., Inc. v. FERC, 
+684 F.2d 20, 29 (D.C. Cir. 1982) (where a rate design treats differently customer classes that are similarly 
+situated, the utility has the burden of satisfying FERC that such differences exist between the classes as to 
+justify the separate rates).
+--- PAGE 58 ---
+58 
+time to develop.  The two paths address different circumstances, and a Large Load that 
+curtails its own demand does not depend on a development timeline in the same way.  The 
+different treatment is therefore based on a relevant difference, not on whether a resource is 
+behind-the-meter or in front-of-the-meter. 
+Moreover, the Tariff does not create the barrier as Calibrant describes.  Calibrant 
+contends that behind-the-meter assets cannot be built in time to provide demand response 
+by the 2028/2029 Delivery Year.  But a Large Load may satisfy its obligation by curtailing 
+its load beginning in the 2028/2029 Delivery Year and later meet its Demand Resource 
+obligations with batteries or other Behind The Meter Generation once those resources are 
+operational.161  Nothing in the Tariff requires those behind-the-meter assets to be in service 
+by 2028.  Calibrant’s protest therefore reflects a commercial preference about how and 
+when the Large Load meets its obligation, which does not establish undue discrimination. 
+Calibrant also argues that these requirements will deprive the region of needed 
+capacity and create a reliability risk.162  That argument is unsupported.  If a Large Load’s 
+offset is not accepted as a Qualifying RBP Offset UCAP MW, the capacity amount would 
+be procured through the RBP itself.  
+3. 
+Calibrant’s proposed redline is unnecessary or would create an 
+unwarranted exception. 
+Calibrant’s proposed revision to section 18.2(c)(i) would not change the outcome 
+Calibrant seeks.  As described above, PJM’s Tariff already allows behind-the-meter 
+ 
+161 Calibrant also states that Proposed Tariff, Attachment DD, section 18.2(c)(iii) requires a Large Load to 
+offset its entire load or none of it, and argues that such a requirement would be unduly discriminatory.  See 
+Calibrant Protest at 9.  That is not the intent, and PJM clarifies that a Large Load may sign up a portion of its 
+load as a Demand Resource, for example 50 MW of a 100 MW load, and be charged RBP costs for the 
+remaining 50 MW that is not curtailable. 
+162 Calibrant Protest at 9-10.
+--- PAGE 59 ---
+59 
+Demand Resources to qualify, so the proposed language merely clarifies what is already 
+permitted.  It would not allow Calibrant to offset RBP MWs with its intended project.  What 
+Calibrant actually seeks is to allow a Large Load to sign up as a Demand Resource under 
+Proposed Tariff, Attachment DD, section 18.2(c)(iii) without providing demand response 
+beginning in the 2028/2029 Delivery Year, and to begin providing it only when a behind-
+the-meter resource becomes operational.  Granting that relief would require a substantive 
+exception to section 18.2(c)(iii) for generation-backed Demand Resources, not the minor 
+clarification Calibrant describes.  In sum, Calibrant has not shown that its proposed 
+revisions are necessary to render PJM’s proposal just and reasonable. 
+E. 
+Requiring the Identification of Location Used to Support Demand 
+Resource and Distributed Energy Resources Is a Reasonable Means of 
+Verifying that Such Resources Are Incremental New Supply.  
+While Advanced Energy United, the Corporate Energy Buyers Association, and the 
+Solar Energy Industries Association (collectively, the “Coalition”) and Voltus, Inc. 
+(“Voltus”) protest the requirement that a supplier must identify the retail customer 
+locations that will comprise the Demand Resource or Distributed Energy Resource 
+(“DER”) used as a Qualifying RBP Offset UCAP MW, both acknowledge that PJM’s 
+legitimate objective and purpose behind this requirement is to allow for the verification of 
+genuinely incremental supply that should be used to offset the Initial RBP Target.163  Thus, 
+the Coalition and Voltus dispute the timing and method of how PJM intends to verify that 
+the locations used to support the Demand Resource or DER is comprised of incrementally 
+new locations. 
+ 
+163 PJM Interconnection, L.L.C., Limited Protest of Voltus, Inc., Docket No. ER27-454-000, at 21 (Nov. 30, 
+2026) (“Voltus Protest”); PJM Interconnection, L.L.C., Limited Protest of the Distributed Energy Coalition, 
+Docket No. ER27-454-000, at 3 (Nov. 30, 2026) (“Coalition Protest”).
+--- PAGE 60 ---
+60 
+PJM’s proposed timing and method are just, reasonable, and not unduly 
+discriminatory.  Demand Resources or DERs that qualify as a Qualifying RBP Offset 
+UCAP MW will have an immediate and quantifiable effect:  it reduces the Initial RBP 
+Target and, with it, need to procure a commensurate quantity of new capacity through the 
+RBP.  If a Demand Resource or DER is used to offset the Initial RBP Target but proves 
+not to be new, the resource adequacy needs that the RBP was designed to address would 
+remain unmet.  Whether a Demand Resource or DER is new depends on whether the 
+underlying end-use customer location that supports such resource was already included in 
+a registration for the 2026/2027 Delivery Year.  The same retail site cannot count as new 
+capacity if it already supports a Demand Resource that is already contributing to PJM’s 
+resource adequacy.  Identifying the individual sites used to support Demand Resources and 
+DERs that will be used to offset the Initial RBP Target is the most direct and effective way 
+for PJM to verify that the locations are new. 
+Voltus’s argument that locations known years ahead “are likely to represent 
+existing customers already under contract”164 appears to be directly contravened by another 
+Demand Resource Provider AiGent, Inc. d/b/a AGent Energy (“AGent”), which “agrees 
+with and supports PJM’s proposed approach” and raises no concern with the requirement 
+that end-use customer locations must be identified at the time of the RBP.165  Thus, an end-
+use customer that an aggregator has recruited for a future aggregation is not automatically 
+deemed an existing registered Demand Resource, and an aggregator that has identified such 
+a customer is exactly the situation in which it is appropriate to verify that an end-use 
+ 
+164 Voltus Protest at 22. 
+165 PJM Interconnection, L.L.C., Comments of AiGent, Inc. d/b/a AGent Energy, Docket No. ER27-454-000, 
+at 2-4 (Nov. 30, 2026).
+--- PAGE 61 ---
+61 
+customer location is new relative to the current 2026/2027 Delivery Year.  Conversely, a 
+customer whom the aggregator cannot identify cannot be checked and verified to be 
+incremental new supply.  PJM simply proposes to require aggregators to substantiate, with 
+identified sites, that the MW are comprised of new end-use customer locations.  PJM 
+already provides additional flexibility for Demand Resources and DERs as Qualifying RBP 
+Offset UCAP MW by not requiring the same locations to be fixed for the term of the 
+bilateral contract.  This flexibility allows PJM to validate that locations used to support 
+Demand Resource or DER are new both at the time of the RBP and new locations used to 
+replace the initial locations.  This balance allows PJM to validate that the end-use customer 
+locations are new while still facilitating various commercial arrangements. 
+In this respect, PJM confirms AGent’s comments that end-use customer locations 
+that are registered prior to the 2026/2027 Delivery Year would be eligible to support 
+Demand Resources used to offset the Initial RBP Target because such locations are not 
+currently relied on as capacity in the PJM Region.  The Proposed Tariff language in the 
+definition of Qualifying RBP Offset UCAP MW and Proposed Tariff, Attachment DD, 
+sections 18.6(a)(i) and 18.6(a)(ii) limit eligibility to Capacity Resources that have not 
+received an RPM commitment or been committed in an FRR Capacity Plan for the 
+2028/2029 or earlier Delivery Year as of the commencement of the RBP.  Since the end-
+use customer locations are not Capacity Resources, and are instead registered to support 
+Demand Resources and/or DERs, this language does not prevent end-use customer 
+locations that are registered prior to the 2026/2027 Delivery Year from being eligible to 
+support Demand Resources and/or DERs as Qualifying RBP Offset UCAP MW.  
+Nonetheless, to the extent the Commission deems appropriate, PJM is amenable to
+--- PAGE 62 ---
+62 
+clarifying this intent in the Tariff through a compliance filing if directed by the 
+Commission. 
+1. 
+It is not unduly discriminatory to require identification of end-use 
+customer sites to support Demand Resource/DER Aggregations. 
+Claims that the requirement to identify end-use customer locations to support 
+Demand Resource and DER Aggregations is unduly discriminatory because such 
+aggregations must be at a “later stage of commercial development” than generation and 
+storage when offset evidence is submitted fails for several reasons.166  
+First, the identification requirement for end-use customer locations for Demand 
+Resources and DER Aggregations is comparable and not disparate from any other 
+generation resource that may be used to offset the Initial RBP Target.  That is, generation 
+and storage resources used as Qualifying RBP Offset UCAP MW must also identify the 
+physical site of such resources.  Thus, this is no different from the requirement that Demand 
+Resource and DER Aggregations must also identify the physical sites that will be used to 
+support such resource.  Different resource types necessarily require different information 
+because they have different physical characteristics, but each type is asked for the same 
+category of information:  where the capacity will be.  Voltus’s observation that a distributed 
+resource has many locations rather than one illustrates that the resource is different, not 
+that the rule is discriminatory. 
+Second, if an aggregator is unable to identify end-use customer locations until 
+closer to the commercial operation date, such aggregator is simply unable to substantiate 
+that the Demand Resource or DER MWs will actually be comprised of new locations; and 
+such speculative supply should not be allowed to offset the Initial RBP Target.  This is the 
+ 
+166 Voltus Protest at 11-12.
+--- PAGE 63 ---
+63 
+same standard that is applied to a traditional generator in that if it has not yet identified a 
+site, it likewise cannot be eligible to participate in RBP or be used to offset the RBP 
+procurement target.  
+Third, PJM has already loosened the requirement for Demand Resources and DERs 
+to be eligible for Qualifying RBP Offset UCAP MW.  Specifically, PJM does not require 
+an executed contract with end-use customers to substantiate the end-use customer locations 
+and does not require the same locations to be fixed for the term of the bilateral contract.  
+PJM explained that this “tailored approach appropriately balances the need to ensure that 
+offset MW represent genuine new capacity against the recognition that Qualifying RBP 
+Offset UCAP MW are not themselves seeking RBP commitments or compensation.”167  
+Although Voltus contends that the distinction between locations and contracts is illusory 
+because an aggregator confident of a location will have a signed agreement,168 the removal 
+of the contract requirement relieves aggregators of the need to produce and disclose 
+customer agreements or to have them executed before the RBP offer window closes. 
+2. 
+The Commission’s determination in the September 29 Order 
+supports PJM’s proposed eligibility requirement for Demand 
+Resources and DERs to be Qualifying RBP Offset UCAP MW. 
+Protestors also argue that the Commission’s September 29 Order regarding the 
+eligibility for Demand Resources to be eligible to be offered as an RBP Resource does not 
+support the requirement for Demand Resources used as a Qualifying RBP Offset UCAP 
+MW because the Commission has reasoned that RBP Resources receive a 15-year 
+ 
+167 November 9 Filing, Transmittal Letter at 49. 
+168 Voltus Protest at 23
+--- PAGE 64 ---
+64 
+commitment and fixed revenues.169  However, the Commission’s reasoning supports PJM’s 
+position in three respects. 
+First, the Commission has already considered, and rejected, the contention that 
+identifying customer locations is commercially unworkable for demand-side resources.  
+Specifically, the Commission acknowledged the Coalition’s concern that few Demand 
+Resources and DER Aggregation Resources can lock in customers in advance, but found 
+PJM’s proposal was nonetheless reasonable.170  In other words, the Commission accepted 
+the requirement to identify end-use customer locations at the time of the RBP after being 
+presented with the same practical objection that Voltus and the Coalition again raise here. 
+Second, PJM’s justification for requiring locations supporting Demand Resources 
+or DERs used to offset resources is that locations are necessary to verify that offset MW 
+are incremental.  That concern applies with equal force to a five-year bilateral offset and 
+to a 15-year RBP commitment.  
+ 
+Lastly, the Coalition’s argument that replacement of offset MWs is permitted, so 
+that “locking in specific sites in advance serves no purpose,” is a non sequitur.171  
+Replacement is permitted when a Large Load contracts with substitute capacity from 
+eligible resources.  However, each replacement resource must itself satisfy the eligibility 
+criteria, including the requirement that it be deemed new supply.   
+ 
+169 Voltus Protest at 23-25; Coalition Protest at 10-12. 
+170 September 29 Order at P 50. 
+171 Coalition Protest at 12.
+--- PAGE 65 ---
+65 
+3. 
+The protestors’ alternatives would not allow verification of new 
+supply when the RBP Procurement Target is established. 
+Under section 205 of the FPA, PJM’s burden is to show that its proposal is just and 
+reasonable.  It is not required to show that it is the only, or the best, just and reasonable 
+design.172  Regardless, Voltus and the Coalition’s proposed alternatives do not adequately 
+allow for verification that end-use customer locations that support a Demand Resource or 
+DER registration are incremental to the existing supply. 
+The Coalition proposes to accept officer attestations and that end-use customer 
+locations be checked when the aggregator submits the registrations to PJM before the 
+relevant Delivery Year.173  However, because the registration occurs well after the RBP 
+offset submission is due, after the final RBP procurement target has been set, and after the 
+actual procurement is conducted, an after-the-fact finding that the underlying end-use 
+customer locations were not new does not restore the capacity the RBP failed to procure.  
+The only point at which verification can protect the integrity of the RBP target is when the 
+procurement target is established during the RBP offer window.  
+Separately, in lieu of identifying specific end-use customer locations at the time of 
+the RBP, Voltus proposes that aggregators instead supply pipeline data, historical 
+conversion rates, signed partner agreements, and operational plans.174  While such 
+information may indicate whether an aggregator is capable of assembling MWs on 
+schedule, it says nothing about whether the specific retail sites that will ultimately supply 
+those MW already support a Demand Resource.  Market-level statistics cannot be checked 
+ 
+172 See, e.g., Cities of Bethany, 727 F.2d at 1136. 
+173 Coalition Protest at 9, 14. 
+174 Voltus Protest at 10-11.
+--- PAGE 66 ---
+66 
+against PJM’s registration records.  In short, such a provision would require PJM to offset 
+the Initial RBP Procurement Target based on a prediction of what may be registered in the 
+future, rather than an actual verification.  It is also noted that Voltus’s proposal lacks an 
+objective acceptance standard, which would leave PJM to make subjective judgments 
+about the sufficiency of aggregators’ business plans.  
+In short, the Commission should reject the proposed alternative solutions as they 
+do not allow PJM to verify that the underlying end-use customer locations that support the 
+Demand Resource/DER are comprised of new supply at the time the Final RBP 
+Procurement Target is established.  
+Notwithstanding the foregoing, should the Commission deem appropriate, PJM 
+would not object to updating Tariff, Attachment DD, section 18.2(b) if directed to do so on 
+compliance and allow for a list of expected locations, rather than a fixed, final list of 
+participating sites matching the MW commitment as Voltus proposes for purposes of the 
+Qualifying RBP Offset UCAP MW.175  Such an approach provides more flexibility for 
+Demand Resource or DER Aggregators to enter into bilaterals in advance of the RBP and 
+list expected locations that would be used to support the Demand Resource/DER MWs.  
+This can be supported by identified locations expected to meet the UCAP commitment and 
+supported by historical conversion rates of customers.  In short, this approach is consistent 
+with the fact that end-use customers do not need to be fixed for the term of the bilateral 
+contract to be eligible as a Qualifying RBP Offset UCAP MW, just as new generation 
+resources under a Qualifying RBP Offset UCAP MW could be replaced by another 
+alternative new generation resource.  Notwithstanding, PJM objects to Voltus’s proposed 
+ 
+175 Voltus Protest at 27.
+--- PAGE 67 ---
+67 
+alternative of allowing delivery arrangements by itself to satisfy the Qualifying RBP 
+Offset.  Specifying only delivery arrangements without also providing the expected end-
+use customer locations would not provide PJM with the ability to verify the Qualifying 
+RBP Offset UCAP MW is backed by new end-use customer locations.  Thus, PJM would 
+be amenable to submitting a compliance filing with the following modified language to 
+Tariff, Attachment DD, section 18.2(b) should the Commission deem appropriate: 
+18.2(b) Resources Eligible to Supply Qualifying RBP Offset UCAP 
+MW  
+A resource eligible to supply Qualifying RBP Offset UCAP MW 
+must . . . be: [any of the categories of generation or storage resource 
+described in (i)-(v)]; or (vi) Planned Demand Resource or Planned 
+DER Capacity Aggregation Resources, as described in the RAA, 
+Schedule 6 and Schedule 6.2, and must meet the requirements of 
+being eligible to be an RBP Resource as set forth in Tariff, 
+Attachment DD, section 18.5(c)(i), with expected locations 
+identified and 18.5(d), except that the associated participation 
+contract(s) are not required to be eligible for the offset. 
+F. 
+The Commission Should Grant PJM’s Request for Waiver of 
+Requirements of Tariff, Attachment DD, Sections 16.2 and 16.3. 
+The IMM opposes PJM’s request for waiver of the requirements in Tariff 
+Attachment DD, sections 16.2 and 16.3 to investigate and report on the causes of a three-
+year capacity shortage and to conduct a RBP.  The thrust of the IMM’s objection is that 
+PJM should perform a detailed analysis of the reasons for the shortfall and identify 
+corrective actions.176  The IMM claims that PJM’s failure to perform and publish such a 
+study will have “undesirable consequences.”177  But, not fulfilling the IMM’s desire to hear 
+ 
+176 See IMM Protest at 15 (“PJM has never done a detailed analysis while generally acknowledging the 
+significant role of actual and forecast data center load.”), 16 (“PJM has not done a comprehensive analysis 
+of the reasons for the shortfall including whether the reasons lie in the capacity market design or in the 
+exogenous shock created by data center load.”), 18 (“The absence of an investigation would deprive the 
+Commission, market participants, and customers of an important assessment of the causes of a third 
+consecutive capacity shortfall and of recommendations for corrective action.”). 
+177 IMM Protest at 17-18.
+--- PAGE 68 ---
+68 
+PJM’s thoughts on this matter does not rise to the level of “undesirable consequences,” 
+such as “harm to third parties,” and the IMM provided no evidence to the contrary.178  
+Rather, the causes of the shortfall are well understood, and the expected incremental growth 
+in Large Load MWs are clearly a principal driver.  Given this, there is no need to conduct 
+such investigation or to recommend corrective measures.  PJM is already going to hold the 
+RBP to procure new capacity. 
+Further, contrary to the IMM’s claim otherwise, the RBP is a comparable substitute 
+for conducting the Reliability Backstop Auction under the Tariff.  For this reason, PJM 
+proposed, and the Commission accepted,179 Tariff revisions resetting the timeframe for 
+triggering a Reliability Backstop Auction and the investigation into the triggering shortfalls 
+to the restart “with the 2032/2033 Delivery Year and thereafter.”180  PJM only sought a 
+Tariff waiver in this proceeding because those revisions do not become effective until 
+February 28, 2027.   
+G. 
+Clarifications of Proposed Tariff Language 
+In response to PPL Electric Utilities Corporation’s request, PJM confirms that the 
+aggregate quantity of Large Load based on the 2026 actual summer peak and the expected 
+summer peak of Large Load for the 2028/2029 Delivery Year refers to the peak demand 
+rather than peak capacity.181  In addition, PJM clarifies that the phrase “expected quantity 
+of Large Loads” in Proposed Tariff, Attachment DD, section 18.3A refers to the quantity 
+ 
+178 See Argent Midstream Solutions, LLC, 197 FERC ¶ 61,096, at P 8 (2026) (granting waiver of tariff 
+provisions where “there is no evidence in the record of negative consequences such as harm to third parties 
+due to the requested waiver”). 
+179 See September 29 Order at P 1 n.3 & Appendix A; ordering para. (A). 
+180 July 31 Filing, Attachment B at proposed Tariff, Attachment DD, sections 16.2, 16.3(a)(i)-(ii). 
+181 PPL Protest at 10.
+--- PAGE 69 ---
+69 
+of all Large Loads that are expected by the Electric Distributor to be online for the 
+2028/2029 Delivery Year that may not have been reported as part of the normal PJM 
+forecast development process.182 
+In response to American Municipal Power, Inc. and Buckeye Power, Inc.’s 
+comments,183 PJM also confirms that any entity that meets the definition of “Electric 
+Distributor,” including a generation and transmission cooperative and a joint municipal 
+agency, may report Large Load growth pursuant to Tariff, Attachment DD, section 18.3A, 
+regardless of whether they currently report actual and forecasted peak loads under the PJM 
+load forecasting process. 
+Separately, PJM agrees with EKPC that the proposed language in Proposed Tariff, 
+Attachment DD, section 18.2(c) could be clarified to allow self-supply generation that is 
+in a RERRA-approved or accepted integrated resource plan and matched with a load that 
+has an executed electric service agreement or transmission service agreement that will be 
+online in the 2027/2028 or 2028/2029 Delivery Year to offset the Initial RBP Target.  As 
+proposed, the language in Tariff, Attachment DD, section 18.2(c) suggests that such self-
+supply generation should be the subject of a bilateral agreement with a Large Load.  
+However, such self-supply generation only needs to be associated with the Large Load on 
+whose behalf the Qualifying RBP Offset UCAP MW is being provided.  Therefore, the 
+Commission could direct PJM to update Tariff, Attachment DD, section 18.2(c) as EKPC 
+suggests on compliance.184 
+ 
+182 See PPL Protest at 11. 
+183 PJM Interconnection, L.L.C., Protest of American Municipal Power, Inc., Docket No. ER27-454-000 
+(Nov. 30, 2026); PJM Interconnection, L.L.C., Motion for Leave to Answer and Answer of Buckeye Power, 
+Inc., Docket No. ER27-454-000 (Dec. 15, 2026). 
+184 EKPC Protest at 34.
+--- PAGE 70 ---
+70 
+EKPC also suggests a clerical amendment is appropriate in Proposed Tariff, 
+Attachment DD, section 18.1 to explicitly include an “or” in the language describing how 
+the Initial RBP Target is established.185  While the relevant sentence already states that the 
+Initial RBP Target is “equal to the lesser of” two distinct terms that are separated by a 
+comma,186 PJM would not oppose the inclusion of an “or” if deemed appropriate to add on 
+compliance by the Commission.  
+Finally, PJM agrees with EKPC that a clerical correction can be made to Proposed 
+Tariff, Attachment DD, section 18.2(e) to replace the reference from Tariff, Attachment 
+DD, section 18.2(a)(2) to Tariff, Attachment DD, section 18.3A.187  The substantive rules 
+in Tariff, Attachment DD, section 18.2(a)(2) were moved to its own separate section in 
+Tariff, Attachment DD, section 18.3A, but this reference was not updated.  As such, the 
+Commission could direct PJM to update this reference on compliance. 
+ 
+185 EKPC Protest at 36. 
+186 See Proposed Tariff, Attachment DD, section 18.1(a) 
+187 EKPC Protest at 37.
+--- PAGE 71 ---
+71 
+III. 
+CONCLUSION 
+PJM asks that the Commission consider this Answer and accept the Proposed Tariff 
+revisions in this docket, effective January 29, 2027, and February 28, 2027, as requested. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Respectfully submitted, 
+ 
+/s/ 
+Ryan J. Collins 
+     
+Chenchao Lu 
+Associate General Counsel 
+PJM Interconnection, L.L.C. 
+2750 Monroe Boulevard 
+Audubon, PA  19403 
+(610) 666-2255 
+chenchao.lu@pjm.com 
+Ryan J. Collins 
+Vivian W. Chum 
+Wright & Talisman, P.C. 
+1200 G Street, NW, Suite 600 
+Washington, D.C.  20005 
+(202) 393-1200 
+collins@wrightlaw.com 
+chum@wrightlaw.com 
+ 
+On Behalf of 
+PJM Interconnection, L.L.C. 
+December 22, 2026
+--- PAGE 72 ---
+Attachment A 
+ 
+ 
+ 
+ 
+Supplemental Affidavit of  
+Gwen Kelly on Behalf of PJM Interconnection, L.L.C.
+--- PAGE 73 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+PJM Interconnection, L.L.C. 
+) 
+Docket No. ER27-454-000 
+ 
+SUPPLEMENTAL AFFIDAVIT OF GWEN KELLY 
+ON BEHALF OF PJM INTERCONNECTION, L.L.C. 
+ 
+1. My name is Gwen Kelly.  I am the Senior Director, Credit Risk and Collateral 
+Management at PJM Interconnection, L.L.C. (“PJM”).  My business address is 2750 
+Monroe Boulevard, Audubon, Pennsylvania 19403. 
+2. My qualifications, professional experience, and responsibilities at PJM are described 
+in the affidavit submitted as Attachment C to PJM’s November 9, 2026 filing in this 
+proceeding (“November 9 Affidavit”).1 
+3. The purpose of this supplemental affidavit is to provide additional explanation 
+regarding certain aspects of PJM’s proposed credit requirements applicable to Load 
+Serving Entities (“LSEs”) allocated responsibility for charges associated with the 
+Reliability Backstop Procurement (“RBP”), in response to issues raised in the protests 
+and comments submitted in this proceeding. 
+4. Specifically, I provide additional explanation regarding certain assumptions and 
+calculations underlying PJM’s economic analysis and the proposed RBP Credit Rate, 
+as well as certain aspects of the administration of the proposed credit requirements.  
+This supplemental affidavit does not propose changes to the methodology described in 
+my November 9 Affidavit. 
+ 
+1 PJM Interconnection, L.L.C., Proposed Amendments to the Reliability Backstop Procurement Request for 
+Waiver of Tariff Attachment DD, Sections 16.2 and 16.3 of PJM Interconnection, L.L.C., Docket No. ER27-
+454-000 (Nov. 9, 2026) (“November 9 Filing”).
+--- PAGE 74 ---
+2 
+I. RELATIONSHIP BETWEEN COLLATERALIZATION AND PROBABILITY 
+OF DEFAULT 
+5. As explained in my November 9 Affidavit, PJM’s economic analysis incorporates the 
+assumption that the probability of default decreases in proportion to the percentage of 
+the RBP payment obligation collateralized. 
+6. The effect of collateralization on the probability of default is distinct from the effect of 
+collateralization on the amount of loss incurred following a default.  The former relates 
+to the likelihood that a payment default will occur, while the latter relates to the 
+financial protection available to mitigate losses if a default occurs.  PJM’s economic 
+analysis accounts for both effects. 
+7. In developing its model, PJM reviewed economic research examining the relationship 
+between collateralization and the probability of default.  A recent European Central 
+Bank working paper identifies an empirical relationship between increased 
+collateralization and lower estimated probabilities of default where the ratio of 
+collateral to the underlying loan obligation is less than one.2 
+8. Although that research does not establish the precise relationship between 
+collateralization and probability of default for RBP payment obligations, it provides 
+additional support for considering the potential effect of collateralization on the 
+probability of default.  PJM’s assumption of a proportional relationship is a simplifying 
+assumption for purposes of its economic analysis, rather than a prediction of the precise 
+effect of collateralization on the probability of default of any individual LSE. 
+ 
+2 Perdichizzi et al., Risky Collateral and Default Probability, European Central Bank Working Paper Series 
+No. 3167, 4-5, 27 (Jan. 2026), https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3167~272ace64d5.en.pdf.
+--- PAGE 75 ---
+3 
+II. EFFECT OF DISCOUNTING ON THE ECONOMIC ANALYSIS 
+9. Certain protestors in this proceeding question the use of undiscounted amounts in 
+PJM’s economic analysis given that the proposed RBP Credit Rate is calculated using 
+the net present value of the total RBP payment obligation.  
+10. The purpose of PJM’s economic analysis is to identify the collateral percentage at 
+which the combined expected costs of posting collateral and socialized default amounts 
+are minimized.  Applying a consistent discounting convention to the amounts 
+underlying both components of the analysis does not change the collateral percentage 
+at which those combined expected costs are minimized. 
+11. Applying the 9.5% annual discount rate identified in my November 9 Affidavit results 
+in a cumulative discount factor of approximately 56.5% for the payment stream used 
+in the analysis.  Applying this factor to the illustrative amounts associated with a 40% 
+collateral level reduces the calculated cost of posting collateral from approximately 
+$59,962 to $33,877 and the calculated defaulted amount from approximately $73,839 
+to $41,716. 
+12. Although discounting reduces the dollar amounts calculated in the economic analysis, 
+applying the discount factor consistently across the collateral percentages evaluated 
+does not change the relative results of the analysis.  The combined expected costs of 
+posting collateral and socialized default amounts remain minimized at a collateral 
+percentage of 40%.
+--- PAGE 76 ---
+4 
+III. USE OF 10-YEAR PROBABILITY OF DEFAULT DATA 
+13. As explained in my November 9 Affidavit, PJM utilized the 10-year probability of 
+default for corporate entities with a BBB credit rating, as reported by S&P Global 
+Ratings, in its economic analysis. 
+14. Ten-year cumulative default data provide a commonly used benchmark for evaluating 
+long-term corporate credit risk.  Although default data for longer periods are available, 
+the population of rated entities that can be observed over periods longer than 10 years 
+is affected by factors such as mergers, acquisitions, privatizations, and rating 
+withdrawals.  These factors can affect the statistical reliability and representativeness 
+of longer-term default estimates. 
+15. PJM’s use of the 10-year probability of default is intended to provide a reasonable 
+benchmark for evaluating the long-term credit risk associated with the portfolio of 
+LSEs participating in PJM.  It is not intended to suggest that RBP payment obligations 
+terminate after 10 years or that the risk of default ceases to exist beyond that period. 
+16. In my judgment, the 10-year probability of default provides a reasonable input for 
+purposes of the comparative economic analysis PJM performed to determine the 
+appropriate collateral percentage. 
+IV. CALCULATION OF THE ILLUSTRATIVE RBP CREDIT RATE 
+17. Certain protestors in this proceeding have requested additional information regarding 
+the calculation of the illustrative RBP Credit Rate of approximately $686,000 per MW 
+identified in PJM’s November 9 Filing and my November 9 Affidavit. 
+18. The illustrative calculation assumes a weighted-average RBP clearing price of 
+$555/MW-day, a 15-year RBP commitment, and an annual discount rate of 9.5%.  For
+--- PAGE 77 ---
+5 
+purposes of the calculation, PJM assumes 365 days per year and annual payments 
+occurring at the beginning of each Delivery Year. 
+19. The annual payment amounts are discounted to April 17, 2028, which is 45 days prior 
+to the commencement of the 2028/2029 Delivery Year and corresponds to the initial 
+deadline for posting RBP Collateral under PJM’s proposed framework. 
+20. Applying the proposed collateral percentage of 40% to the net present value of the total 
+RBP payment obligation calculated using these assumptions results in an illustrative 
+RBP Credit Rate of approximately $686,000 per MW. 
+21. As explained in my November 9 Affidavit, the actual RBP Credit Rate will be 
+determined using the actual weighted-average RBP clearing price.  To the extent that 
+the weighted-average RBP clearing price is less than $555/MW-day, the resulting RBP 
+Credit Rate will be correspondingly lower. 
+V. TREATMENT 
+OF ANTICIPATED 
+RELIABILITY 
+PRICING 
+MODEL 
+SETTLEMENT AMOUNTS 
+22. From a credit risk management perspective, anticipated future settlement amounts 
+associated with the Reliability Pricing Model (“RPM”) are not equivalent to collateral 
+securing an LSE’s RBP payment obligations. 
+23. Such amounts depend on future market outcomes and do not constitute dedicated 
+financial security held by or available to PJM to mitigate losses resulting from an LSE’s 
+default.  Unlike dedicated collateral in the form of cash, letters of credit, or surety 
+bonds, anticipated future RPM settlement amounts do not constitute financial security 
+upon which PJM can draw in the event of an LSE’s default.
+--- PAGE 78 ---
+6 
+VI.  IDENTIFICATION AND RETURN OF EXCESS COLLATERAL 
+24. PJM currently provides Market Participants with visibility into excess collateral 
+through its existing credit management tools, including eCredit.  PJM is developing 
+enhancements to provide comparable visibility into excess RBP Collateral.  These 
+enhancements are intended to enable LSEs to identify when excess RBP Collateral is 
+available and request its return in accordance with the applicable Open Access 
+Transmission Tariff provisions. 
+VII. 
+CONCLUSION 
+25. The additional explanations provided in this supplemental affidavit support my 
+conclusion in my November 9 Affidavit that PJM’s proposed RBP LSE credit 
+methodology represents a reasonable approach to managing the financial risks 
+associated with long-term RBP commitments while balancing the costs of posting 
+collateral against the expected costs of socialized default amounts. 
+26. This concludes my supplemental affidavit.
+--- PAGE 79 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+ 
+PJM Interconnection, L.L.C. 
+) 
+Docket No. ER27-454-000 
+ 
+ 
+VERIFICATION 
+ 
+I, Gwen Kelly, pursuant to 28 U.S.C. § 1746, state, under penalty of perjury, that I 
+am the Gwen Kelly referred to in the foregoing document entitled “Supplemental Affidavit 
+of Gwen Kelly on behalf of PJM Interconnection, L.L.C.,” that I have read the same and 
+am familiar with the contents thereof, and that the facts set forth therein are true and correct 
+to the best of my knowledge, information, and belief. 
+ 
+/s/ Gwen Kelly  
+ 
+Gwen Kelly  
+Sr. Director,  
+Credit Risk & Collateral Management 
+Risk Management 
+PJM Interconnection, L.L.C.
+--- PAGE 80 ---
+CERTIFICATE OF SERVICE 
+ 
+I hereby certify that I have this day served the foregoing document upon each 
+person designated on the official service list compiled by the Secretary in this proceeding. 
+ 
+Dated at Washington, D.C., this 22nd day of December 2026. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ /s/ 
+Ryan J. Collins 
+ 
+Ryan J. Collins 
+Wright & Talisman, P.C. 
+1200 G Street, NW, Suite 600 
+Washington, DC  20005 
+collins@wrightlaw.com 
+(202) 393-1200 
+ 
+ 
+Attorney for 
+PJM Interconnection, L.L.C.

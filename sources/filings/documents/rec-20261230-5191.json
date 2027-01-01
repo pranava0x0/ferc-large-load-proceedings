@@ -1,0 +1,42 @@
+{
+ "slug": "rec-20261230-5191",
+ "plain": "A New Jersey utility asks FERC to approve a second contract with a data center developer whose name is blacked out. As in its first, the developer must put up cash or a bank guarantee worth 120 percent of the estimated cost of the new power lines. It earns that back over ten years as the data center pays to use the grid, and the utility keeps anything left over.",
+ "summary": "PSE&G files a second Transmission Extension Agreement with an unnamed New Jersey data center developer on Dec 30, 2026 as Rate Schedule No. TEA-2. Its customer protections match the first: security equal to 120% of the estimated cost, a ten-year refund tied to actual transmission revenue, and a termination payment.",
+ "ask": "Accept the agreement as filed, without suspension or hearing, effective Mar 1, 2027.",
+ "points": [
+  {
+   "point": "The customer secures 120% of the estimated cost of the transmission work.",
+   "quote": "secured by cash or a letter of credit equal to 120% of the estimated cost of the Transmission",
+   "pg": 2,
+   "reform": "cost"
+  },
+  {
+   "point": "PSE&G keeps whatever has not been refunded when the ten years end.",
+   "quote": "retention of any security not refunded by the end of the ten-year period",
+   "pg": 3,
+   "reform": "cost"
+  },
+  {
+   "point": "PSE&G says current rules leave its other customers exposed if a large project fails.",
+   "quote": "The existing regulatory framework does not provide comparable financial protections for PSE&G’s existing customers against these risks.",
+   "pg": 2,
+   "reform": "cost"
+  },
+  {
+   "point": "PSE&G says demand from large users, including data centers, has grown sharply.",
+   "quote": "PSE&G has experienced a significant increase in large load requests in its transmission zone in PJM",
+   "pg": 4
+  }
+ ],
+ "throughLine": {
+  "relation": "parallel",
+  "anchors": [
+   "e-7-cost-recovery-agreement"
+  ],
+  "text": "A second single-customer version of the protections the PJM show cause order wants in the tariff: security for upgrade costs, and what is owed if the load does not arrive."
+ },
+ "themes": [
+  "credit",
+  "retail"
+ ]
+}

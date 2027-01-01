@@ -1,0 +1,57 @@
+{
+ "slug": "rec-20261230-5197",
+ "plain": "The company that runs the power grid for 13 states and Washington, D.C. asks to change how its own rules get made. It could send new rules for its energy markets and grid planning to federal regulators without winning a vote of its member companies first. Members, and in some cases the states, could send a competing version. The states say this does not go far enough and have filed their own complaint.",
+ "summary": "PJM files the Members Package as one non-severable set of changes to its Operating Agreement, Tariff and Reliability Assurance Agreement, effective March 31, 2027. It gives PJM unilateral section 205 rights over energy and ancillary services markets and regional planning, adds “jump ball” alternate proposals, lengthens Board terms and raises the state organization’s funding cap.",
+ "ask": "Accept the whole package effective Mar 31, 2027, and extend comments from 21 to 30 days, to Jan 29, 2027.",
+ "points": [
+  {
+   "point": "Members approved the ten terms on Sept 30 by a sector-weighted vote of 4.231 out of 5.",
+   "quote": "by a vote of 4.231 out of 5",
+   "pg": 9
+  },
+  {
+   "point": "PJM would gain sole filing rights over its regional and long-term transmission planning rules.",
+   "quote": "grant PJM exclusive and unilateral FPA section 205 filing rights over the Regional Transmission Expansion Plan Protocol",
+   "pg": 27
+  },
+  {
+   "point": "PJM would also gain unilateral filing rights over energy and ancillary services markets.",
+   "quote": "grant PJM unilateral FPA section 205 filing rights over energy and ancillary services markets",
+   "pg": 27
+  },
+  {
+   "point": "Members or the state organization could only offer a competing resource adequacy proposal when PJM files one first.",
+   "quote": "if PJM is not seeking to make a 205 filing to change the resource adequacy provisions, Members/OPSI may not require PJM to make such a filing on their behalf.",
+   "pg": 59
+  },
+  {
+   "point": "PJM says each part should stand or fall with the rest.",
+   "quote": "should be evaluated by the Commission as a single, integrated package",
+   "pg": 13
+  },
+  {
+   "point": "PJM acknowledges the states are not satisfied, and says members did not approve further concessions.",
+   "quote": "PJM recognizes the PJM states’ lack of satisfaction with the Governance Reforms, particularly with respect to representation on the Nominating Committee and control of resource adequacy mechanism through jump ball filing rights.",
+   "pg": 25
+  },
+  {
+   "point": "The states’ organization could seek a 2027 budget of up to $15 million. Its approved budget is about $1.7 million.",
+   "quote": "the final OPSI budget for calendar year 2027 was $1,692,000",
+   "pg": 88
+  },
+  {
+   "point": "The reforms take effect only if FERC also accepts the transmission owners’ matching changes.",
+   "quote": "contingent on the Commission’s acceptance of the PJM Transmission Owners’ revisions to the CTOA",
+   "pg": 113
+  }
+ ],
+ "throughLine": {
+  "relation": "context",
+  "anchors": [],
+  "text": "A filing on who decides what PJM files at FERC, including its large-load rules. It competes with the states’ complaint in EL27-27 and answers no show cause directive."
+ },
+ "themes": [
+  "procedure",
+  "adequacy"
+ ]
+}

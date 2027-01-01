@@ -1,0 +1,98 @@
+{
+  "accession": "20261228-5354",
+  "filer": "A Missouri residential customer",
+  "org_type": "individual",
+  "target": "MISO's large load filing (ER27-526)",
+  "overall_summary": "A Missouri residential customer asks to join the case late. The filing says FERC should not approve MISO's plan until MISO shows how it will trace grid upgrades to the large loads that cause them and keep the costs off existing customers.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "whether new large loads bear their attributable costs",
+      "concern": "The question is who pays for new loads.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "consistent, coordinated study assumptions and cumulative impacts across LLPR, LARS, EPR, generator interconnection and MISO Transmission Expansion Plan (MTEP) processes",
+      "concern": "MISO's many studies should line up.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "enforceable direct-assignment or demonstrably protective cost-recovery terms, including revenue credits, security, withdrawal and reduced-load obligations and residual costs",
+      "concern": "Cost protections must be enforceable.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "My position concerns their scope, implementation and sufficiency, not their absence.",
+      "concern": "The protections exist but may fall short.",
+      "bins": [
+        "rg:miso",
+        "pr:cost"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "New loads must bear their costs",
+      "stance": "oppose",
+      "description": "Cost recovery terms need to be enforceable and cover withdrawals, reduced use and leftover costs.",
+      "quote_ids": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Studies must use consistent assumptions",
+      "stance": "oppose",
+      "description": "MISO runs several study processes, and their combined effects should be coordinated and disclosed.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "MISO has not shown enough",
+      "stance": "oppose",
+      "description": "The plan's new protections may be too narrow, and MISO should support them before approval.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261228-5354",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-28",
+  "source_text": "sources/filings/text/20261228-5354_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "miso"
+    ]
+  }
+}

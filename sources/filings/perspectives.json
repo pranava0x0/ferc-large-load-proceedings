@@ -7686,7 +7686,8 @@
     "locator": "Word original (no page numbers)",
     "stance": "supports with changes",
     "quote": "United supports acceptance of the tariff revisions subject to a deferred implementation date",
-    "target": "MISO's zero-injection generator filing"
+    "target": "MISO's zero-injection generator filing",
+    "quote_page": 1
   },
   {
     "slugs": [
@@ -8106,5 +8107,402 @@
     "quote": "SWEPCO has filed with the Commission a rate case that will cause only ETEC to incur increased costs",
     "quote_page": 7,
     "target": "SWEPCO's demand charge filing"
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261222-5135"
+    ],
+    "theme": "Who pays",
+    "title": "PJM defends billing backstop costs to areas where large loads are growing",
+    "speaker": "PJM Interconnection",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJM answers protests by saying an area that reports no large load growth would pay nothing for the backstop procurement. It asks FERC to rule by January 29, 2027 and says FERC may strike single pieces and accept the rest, so that buying can start March 1.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261222-5135",
+    "locator": "PDF p. 5",
+    "stance": "supports",
+    "quote": "to the extent no expected incremental Large Load growth is reported for a zone/area, that zone/area would not be assigned any cost responsibility for the RBP",
+    "quote_page": 5,
+    "target": "its own refiled cost rules"
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261230-5288"
+    ],
+    "theme": "Offsets",
+    "title": "Calibrant says on-site batteries get four fewer years than power plants to count as an offset",
+    "speaker": "Calibrant Energy",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Calibrant builds energy projects at customers' sites. It says a resource connected to the grid would have until 2032/33 to come online as an offset, while the same resource behind a customer's meter must be ready by 2028/29. It asks FERC to change or reject that rule.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261230-5288",
+    "locator": "PDF p. 2",
+    "stance": "supports with changes",
+    "quote": "PJM’s proposed rules would afford FTM resources four additional years to come online",
+    "quote_page": 2,
+    "target": "PJM's rules for offsetting backstop costs"
+  },
+  {
+    "slugs": [
+      "refiling-er27-454-pjm-backstop",
+      "rec-20261228-5056"
+    ],
+    "theme": "Customer costs",
+    "title": "A Maryland resident asks FERC to keep backstop costs off household bills",
+    "speaker": "A Maryland residential customer",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The resident says the December auction's shortfall was driven mainly by data centers, and asks FERC to make PJM publish how backstop charges are split in each zone and whether they fall on large loads or on everyone.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261228-5056",
+    "locator": "PDF p. 2",
+    "stance": "supports with changes",
+    "quote": "Residential ratepayers across PJM should not pay for capacity needed because of new large-load demand.",
+    "quote_page": 2,
+    "target": "PJM's refiled cost rules"
+  },
+  {
+    "slugs": [
+      "complaint-el27-27-pjm-states",
+      "rec-20261222-5369"
+    ],
+    "theme": "Procedure",
+    "title": "PJM asks for three more weeks to answer the states",
+    "speaker": "PJM Interconnection",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJM asked to answer on January 29 instead of January 5, citing the holidays and its own reform filing. The states did not oppose it. FERC agreed on December 29.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261222-5369",
+    "locator": "PDF p. 2",
+    "stance": "procedural",
+    "quote": "Complainants have authorized PJM to represent that they do not oppose the requested extension of time.",
+    "quote_page": 2,
+    "target": "the January 5 deadline on the states’ complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-27-pjm-states",
+      "rec-20261223-5242"
+    ],
+    "theme": "Procedure",
+    "title": "Power plant owners back the later deadline on the states’ complaint",
+    "speaker": "Electric Power Supply Association and PJM Power Providers Group",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The two trade groups support PJM's request for more time. They take no position here on whether PJM's governance should change.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261223-5242",
+    "locator": "PDF p. 2",
+    "stance": "procedural",
+    "quote": "the requested extension will also ensure that EPSA, P3 and other interested",
+    "quote_page": 2,
+    "target": "the January 5 deadline on the states’ complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-27-pjm-states",
+      "rec-20261228-5241"
+    ],
+    "theme": "Procedure",
+    "title": "PJM’s transmission owners say they share the states’ concerns but want one schedule",
+    "speaker": "Indicated PJM Transmission Owners",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The transmission owners agree PJM's governance needs reform. They ask FERC to take comments on the states' complaint and on the two year-end reform filings on the same date.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261228-5241",
+    "locator": "PDF p. 3",
+    "stance": "procedural",
+    "quote": "share concerns expressed by the Governors and states regarding the need for governance reforms",
+    "quote_page": 3,
+    "target": "the January 5 deadline on the states’ complaint"
+  },
+  {
+    "slugs": [
+      "complaint-el27-27-pjm-states",
+      "rec-20261229-5103"
+    ],
+    "theme": "Transmission ownership",
+    "title": "An Ohio couple backs the states and questions new power lines across farmland",
+    "speaker": "Two Ohio residents",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The residents support the states' complaint. They want independent planning of transmission and question the need for five proposed Grid Growth projects in Ohio.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261229-5103",
+    "locator": "PDF p. 1",
+    "stance": "supports",
+    "quote": "we have been questioning the need for the five proposed Grid Growth East and West transmission projects in Ohio",
+    "quote_page": 1,
+    "target": "the states’ governance complaint",
+    "quote_slug": "rec-20261229-5103-2"
+  },
+  {
+    "slugs": [
+      "filing-er27-526-miso-large-loads",
+      "rec-20261222-5478"
+    ],
+    "theme": "Flexible service",
+    "title": "MISO’s market monitor backs interim service but objects to a demand response ban",
+    "speaker": "Potomac Economics, MISO’s independent market monitor",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The monitor supports letting large loads start on interruptible service while grid upgrades are built. It objects to MISO barring that load from acting as demand response, because MISO then could not dispatch it to ease the congestion it adds to. It notes that large loads in MISO's expedited reviews grew from 0.9 GW in 2023 to 9.7 GW in 2025.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261222-5478",
+    "locator": "PDF p. 3",
+    "stance": "supports with changes",
+    "quote": "prohibit the portion of a large load taking Interim NITS from participating as a Demand Response Resource",
+    "quote_page": 3,
+    "target": "MISO's interim service for large loads"
+  },
+  {
+    "slugs": [
+      "filing-er27-526-miso-large-loads",
+      "rec-20261228-5362"
+    ],
+    "theme": "Who pays",
+    "title": "A Missouri resident says MISO has not shown its shared-cost option protects existing customers",
+    "speaker": "A Missouri residential customer",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The resident does not oppose studying or connecting large loads. The protest asks FERC to reject the option that spreads upgrade costs across a zone unless MISO shows it prevents cost shifts, and prefers charging identifiable upgrades to the load that needs them.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261228-5362",
+    "locator": "PDF p. 3",
+    "stance": "opposes in part",
+    "quote": "The Commission should reject the proposed rolled-in in-zone option as filed unless MISO and the Transmission Owners demonstrate",
+    "quote_page": 3,
+    "target": "MISO's option to recover upgrade costs across a zone"
+  },
+  {
+    "slugs": [
+      "filing-er27-526-miso-large-loads",
+      "rec-20261228-5354"
+    ],
+    "theme": "Procedure",
+    "title": "A Missouri resident asks to join MISO’s large-load case late",
+    "speaker": "A Missouri residential customer",
+    "kind": "party",
+    "relation": "direct",
+    "text": "A residential customer of Ameren Missouri asks to become a party after the deadline, saying the filing could affect the transmission costs behind retail bills.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261228-5354",
+    "locator": "PDF p. 1",
+    "stance": "procedural",
+    "quote": "whether new large loads bear their attributable",
+    "quote_page": 1,
+    "target": "MISO’s large-load filing"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5329",
+      "rec-20261223-5222"
+    ],
+    "theme": "Cost recovery",
+    "title": "LS Power says California regional lines need a separate rule, not a delay",
+    "speaker": "DesertLink and LS Power Grid California",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Pacific Gas and Electric and Southern California Edison want minimum payments that also cover broader regional projects. LS Power says its filing already ties payments to upgrades a large load causes, and that anything wider should be worked out with CAISO without holding up its tariff.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261223-5222",
+    "locator": "PDF p. 2",
+    "stance": "supports",
+    "quote": "their design should be coordinated with CAISO and affected stakeholders without delaying acceptance of the Proposal",
+    "quote_page": 2,
+    "target": "its own large-load tariff filings"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5249",
+      "rec-20261231-5313"
+    ],
+    "theme": "Cost recovery",
+    "title": "DCR Transmission offers fixes and suggests a conference on California’s differing rules",
+    "speaker": "DCR Transmission",
+    "kind": "party",
+    "relation": "direct",
+    "text": "DCR Transmission asks FERC to accept its filing over protests from California water, municipal and utility customers. It promises that costs a large load pays will stay out of its rates, and agrees that its clawback should last as long as reimbursements do. It says FERC could use a technical conference to make the state's filings consistent.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261231-5313",
+    "locator": "PDF p. 4",
+    "stance": "supports with changes",
+    "quote": "the Commission should accept the CAISO and PTO Large Load filings and convene a technical conference to resolve disputed questions and issues",
+    "quote_page": 4,
+    "target": "its own large-load tariff filing"
+  },
+  {
+    "slugs": [
+      "rec-20261116-5286",
+      "rec-20261223-5283"
+    ],
+    "theme": "Cost recovery",
+    "title": "LS Power says New York’s billing limits are no reason to reject its cost agreement",
+    "speaker": "LS Power Grid New York",
+    "kind": "party",
+    "relation": "direct",
+    "text": "LS Power answers the New York grid operator, utilities and state commission. It says the grid operator's objections are about billing systems and can be worked out. It also says it should not have to contract with the data center itself, because it has no retail customers.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261223-5283",
+    "locator": "PDF p. 6",
+    "stance": "supports",
+    "quote": "Those limitations are not a reason to reject the Filing in this proceeding.",
+    "quote_page": 6,
+    "target": "its own large-load cost recovery filing"
+  },
+  {
+    "slugs": [
+      "filing-er27-517-nyiso-large-loads",
+      "rec-20261229-5390"
+    ],
+    "theme": "Flexible service",
+    "title": "GridCARE wants contracts, not one price cap, to set when flexible loads are cut",
+    "speaker": "GridCARE",
+    "kind": "party",
+    "relation": "direct",
+    "text": "GridCARE, which pairs new loads with batteries and on-site power, supports New York's interruptible service. It asks that the $200 per megawatt-hour bid cap not apply when a contract sets other curtailment terms, and that projects waiting for firm service can start on interruptible service without losing their place.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261229-5390",
+    "locator": "PDF p. 2",
+    "stance": "supports with changes",
+    "quote": "provide that the $200/MWh bid cap does not apply where a contract specifies other curtailment terms",
+    "quote_page": 2,
+    "target": "New York's non-firm service for large loads"
+  },
+  {
+    "slugs": [
+      "filing-er27-484-isone-large-loads",
+      "rec-20261230-5366"
+    ],
+    "theme": "Threshold",
+    "title": "Power plant owners say New England’s plan has the flaw that sank PJM’s interim service",
+    "speaker": "Electric Power Supply Association and New England Power Generators Association",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The groups say ISO New England would tell one class of retail customers that they cannot have firm service unless they bring new power supply. They argue that retail service belongs to the states, as FERC found when it rejected PJM's interim service.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261230-5366",
+    "locator": "PDF p. 3",
+    "stance": "asks FERC to reject",
+    "quote": "prohibits them from receiving the firm service that all other retail customers receive",
+    "quote_page": 3,
+    "target": "ISO New England's large-load filing"
+  },
+  {
+    "slugs": [
+      "rec-20261021-5204",
+      "rec-20261223-5349"
+    ],
+    "theme": "Registry scope",
+    "title": "Data center companies say reliability rules cannot reach retail customers",
+    "speaker": "Data Center Coalition",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The coalition answers NERC by saying the law leaves retail customers to the states. It warns that NERC's reading would let federal regulators tell customers how to design, run and cut back their facilities.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261223-5349",
+    "locator": "PDF p. 2",
+    "stance": "opposes",
+    "quote": "Section 215 grants it and the Commission authority to register retail customers is inconsistent with the FPA",
+    "quote_page": 2,
+    "target": "NERC's plan to register large computing loads"
+  },
+  {
+    "slugs": [
+      "rec-20261021-5204",
+      "rec-20261228-5332"
+    ],
+    "theme": "Registry scope",
+    "title": "EdgeConneX says NERC’s definitions do not say who in a shared data center must register",
+    "speaker": "EdgeConneX",
+    "kind": "party",
+    "relation": "direct",
+    "text": "Several companies can run parts of one data center. EdgeConneX says NERC's definitions are circular and give no guidance on which of them must register, so decisions would be made case by case.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261228-5332",
+    "locator": "PDF p. 2",
+    "stance": "asks FERC to reject",
+    "quote": "do nothing to elucidate which of the many entities potentially involved in a",
+    "quote_page": 2,
+    "target": "NERC's plan to register large computing loads"
+  },
+  {
+    "slugs": [
+      "compliance-er26-3515-pjm",
+      "rec-20261229-5214"
+    ],
+    "theme": "Public reporting",
+    "title": "PJM says registry details belong in its manuals, not its tariff",
+    "speaker": "PJM Interconnection",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJM asks FERC to accept the registry text it filed on November 9. Utilities, industrial customers and the market monitor want more detail in the tariff. PJM says those points are being worked out in manuals with stakeholders.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261229-5214",
+    "locator": "PDF p. 2",
+    "stance": "supports",
+    "quote": "request that the Commission add Tariff detail beyond the scope of the compliance directive",
+    "quote_page": 2,
+    "target": "its own large load registry compliance filing"
+  },
+  {
+    "slugs": [
+      "order-er26-3380-pjm-backstop",
+      "rec-20261229-5386"
+    ],
+    "theme": "Procedure",
+    "title": "PJM asks FERC to keep the older backstop case on hold",
+    "speaker": "PJM Interconnection",
+    "kind": "party",
+    "relation": "direct",
+    "text": "PJM asked not to brief the September questions while its November refiling is pending. FERC suspended the January 11 and January 26 deadlines on December 31.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261229-5386",
+    "locator": "PDF p. 1",
+    "stance": "procedural",
+    "quote": "an extension of the notice holding the paper hearing proceedings, including any additional briefings",
+    "quote_page": 1,
+    "target": "the January 11 briefing deadline"
+  },
+  {
+    "slugs": [
+      "complaint-el27-27-pjm-states",
+      "rec-20261230-5197"
+    ],
+    "theme": "Procedure",
+    "title": "PJM files its members’ governance package and says the states’ complaint should not hold it up",
+    "speaker": "PJM Interconnection",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The package would let PJM file energy market and planning changes without a member vote. Members, and the states on resource adequacy, could send FERC a competing version. Board terms would grow to four years, and the states' organization could seek up to $15 million for 2027. PJM acknowledges that the states are not satisfied with it.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261230-5197",
+    "locator": "PDF p. 25",
+    "stance": "supports",
+    "quote": "PJM recognizes the PJM states’ lack of satisfaction with the Governance Reforms",
+    "quote_page": 25,
+    "target": "its own governance reforms"
+  },
+  {
+    "slugs": [
+      "rec-20261230-5197",
+      "rec-20261230-5019"
+    ],
+    "theme": "Transmission ownership",
+    "title": "Transmission owners file the matching half of PJM’s reforms",
+    "speaker": "PJM Transmission Owners",
+    "kind": "party",
+    "relation": "direct",
+    "text": "The owners would move the transmission planning rules into PJM's tariff, where PJM controls changes. They also agree to let competing proposals on resource adequacy reach FERC. They say members representing nearly 85% of the vote backed the package.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261230-5019",
+    "locator": "PDF p. 2",
+    "stance": "supports",
+    "quote": "which was endorsed by nearly 85% of the vote by Members",
+    "quote_page": 2,
+    "target": "changes to their agreement with PJM"
+  },
+  {
+    "slugs": [
+      "rec-20261218-5278",
+      "rec-20261230-5191"
+    ],
+    "theme": "Credit support",
+    "title": "PSE&G files a second data center agreement with the same protections",
+    "speaker": "Public Service Electric and Gas",
+    "kind": "party",
+    "relation": "direct",
+    "text": "A second unnamed developer would secure 120% of the estimated cost of its transmission work. It earns the security back over ten years as its load generates transmission revenue, and PSE&G keeps what is left. The start date requested is March 1, 2027.",
+    "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261230-5191",
+    "locator": "PDF p. 3",
+    "stance": "supports",
+    "quote": "PSE&G’s retention of any security not refunded by the end of the ten-year period",
+    "quote_page": 3,
+    "target": "its second New Jersey data center agreement"
   }
 ]
