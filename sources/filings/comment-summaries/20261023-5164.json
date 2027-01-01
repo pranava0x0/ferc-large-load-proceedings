@@ -1,0 +1,98 @@
+{
+  "accession": "20261023-5164",
+  "filer": "A Missouri residential customer",
+  "org_type": "individual",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "A Missouri resident supports careful, efficient review of large loads but objects to parts of the plan. The resident says later upgrades caused by overlapping studies should be charged to the projects that created the conflict, and that promised future filings protect nobody today.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "I support reliable and efficient review of large loads and associated generation.",
+      "concern": "The resident is open to a faster study.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "MISO should explain why the costs associated with reconciling overlapping study assumptions would appropriately fall on the affected pricing zone instead of being attributed, in whole or in part, to the projects whose concurrent studies created the conflict.",
+      "concern": "The projects that overlap should pay for the fix.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "An anticipated future filing cannot itself establish enforceable obligations in this docket.",
+      "concern": "A later filing cannot protect customers now.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "The Commission should require MISO to identify what records and comparison studies will be available to substantiate causation",
+      "concern": "Records are needed to prove who caused a cost.",
+      "bins": [
+        "pr:study",
+        "pr:cost"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Charge overlap costs to the projects",
+      "stance": "oppose",
+      "description": "Upgrades that come from studies run at the same time should not fall on the whole local zone.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Future filings are no protection now",
+      "stance": "oppose",
+      "description": "FERC should judge the rules in this docket and not promises about a later one.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Keep records that show the cause",
+      "stance": "mixed",
+      "description": "The resident backs efficient review but wants MISO to keep comparison studies that show who caused an upgrade.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261023-5164",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/filings/text/20261023-5164_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

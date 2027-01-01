@@ -1,0 +1,75 @@
+{
+  "accession": "20261023-5195",
+  "filer": "Bloom Energy",
+  "org_type": "generator_ipp",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Bloom Energy, which makes fuel cells, supports the plan except for its 200 MW minimum size. It wants the floor cut to 50 MW and says smaller loads with their own new power pose the same study question.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Nothing in the record shows that a 75 MW or 150 MW load paired with new generation presents a materially different study problem than a 200 MW load.",
+      "concern": "Smaller pairs raise the same study question.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "A 200 MW minimum load size adds no protection beyond what these safeguards already provide.",
+      "concern": "Other rules already screen out weak projects.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "Bloom does not ask the Commission to delay LARS.",
+      "concern": "The process should go ahead.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:large-load-definition",
+      "name": "Lower the minimum size to 50 MW",
+      "stance": "oppose",
+      "description": "The record gives no reason to shut out loads between 50 and 200 MW.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Accept the rest without delay",
+      "stance": "support",
+      "description": "Bloom objects to one number and does not want the process held up.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "protest-er27-25-bloom",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/text/abeyance/protest-er27-25-bloom.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

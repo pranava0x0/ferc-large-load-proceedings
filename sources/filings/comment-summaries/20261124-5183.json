@@ -1,0 +1,112 @@
+{
+  "accession": "20261124-5183",
+  "filer": "American Clean Power Association and Southern Renewable Energy Association",
+  "org_type": "clean_energy",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "The two clean power groups answer MISO. They say the plan is a generator connection process and must be open to all on equal terms, that a utility that also owns the grid would be making a deal with itself, and that every earlier fast track had limits.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "A process with that result is a generator interconnection process, and it must satisfy the same open access requirements",
+      "concern": "Equal access rules should apply.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "where the LSE and the Transmission Owner are the same entity, the arrangement LARS requires is, in substance, an arrangement with itself.",
+      "concern": "A utility could simply agree with itself.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "An LRZ is a resource adequacy accounting zone.",
+      "concern": "Zones do not measure distance.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 10
+    },
+    {
+      "id": 4,
+      "text": "The resulting constraints will not be identified in either study; they will surface later in MTEP",
+      "concern": "Problems would show up after the studies end.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 11
+    },
+    {
+      "id": 5,
+      "text": "every expedited interconnection process the Commission has accepted has been bounded.",
+      "concern": "Every past fast track had limits.",
+      "bins": [
+        "topic:permanent-or-temporary-process"
+      ],
+      "page": 8
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:independent-generator-access",
+      "name": "Equal access rules apply",
+      "stance": "oppose",
+      "description": "A process that connects generators has to treat them all alike.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Zones were drawn for something else",
+      "stance": "oppose",
+      "description": "MISO's zones exist to count power supply and say nothing about closeness.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Later upgrades escape both studies",
+      "stance": "oppose",
+      "description": "Grid limits caused by overlapping studies would appear only in later regional planning.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:permanent-or-temporary-process",
+      "name": "Earlier fast tracks had limits",
+      "stance": "oppose",
+      "description": "FERC has never approved one without limits.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261124-5183",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-11-24",
+  "source_text": "sources/filings/text/20261124-5183_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "proximate"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

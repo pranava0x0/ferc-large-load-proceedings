@@ -1,0 +1,67 @@
+{
+  "accession": "20261023-5183",
+  "filer": "Data Center Coalition",
+  "org_type": "trade_assoc",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "The data center trade group supports the plan and asks FERC to push MISO to let independent generators apply directly. It says making utilities the only applicants narrows the power supply available to new data centers.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "establishing the LSE as the sole LARS application facilitator narrows the pool of supply",
+      "concern": "One gatekeeper means fewer suppliers.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 6
+    },
+    {
+      "id": 2,
+      "text": "requests FERC encourage MISO to consider improvements for independent generator access",
+      "concern": "MISO should open the process to independent generators.",
+      "bins": [
+        "topic:independent-generator-access",
+        "pr:study"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:independent-generator-access",
+      "name": "Let independent generators apply",
+      "stance": "mixed",
+      "description": "Utilities as sole applicants limit which suppliers can use the faster study.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Supports the joint study",
+      "stance": "support",
+      "description": "The group backs a faster study for loads and generators together.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261023-5183",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/filings/text/20261023-5183_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "accession": "20261125-5212",
+  "filer": "MISO",
+  "org_type": "rto_iso",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "MISO answers a second time. It says the plan does not have to solve every large load problem, that grid owners have no veto, and that a reserved share for independent generators is not needed because entry is not capped. It agrees to fix one wording error.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "LARS does not purport to solve all Large Load integration related problems at a stroke, and that is not the standard for this filing.",
+      "concern": "The plan is one step among several.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "LARS is only for load and generation pairs that already are established.",
+      "concern": "The pairs are formed before MISO is involved.",
+      "bins": [
+        "topic:independent-generator-access",
+        "pr:study"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "LARS does not give Transmission Owners a “veto” over projects",
+      "concern": "Grid owners cannot block projects.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 8
+    },
+    {
+      "id": 4,
+      "text": "A carve out for IPPs is not a needed safeguard in LARS because LARS is not capped.",
+      "concern": "No reserved share is needed without a cap.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 9
+    },
+    {
+      "id": 5,
+      "text": "MISO never stated that these agreements needed to be in place prior to LARS",
+      "concern": "The agreements can come later.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "It need not solve every problem",
+      "stance": "support",
+      "description": "The test is whether this process is reasonable on its own.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:independent-generator-access",
+      "name": "No veto and no reserved share needed",
+      "stance": "support",
+      "description": "Entry is not capped, so independent generators are not crowded out.",
+      "quote_ids": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Cost agreements can follow later",
+      "stance": "support",
+      "description": "MISO says it never promised the agreements would be in place first.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261125-5212",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-11-25",
+  "source_text": "sources/filings/text/20261125-5212_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

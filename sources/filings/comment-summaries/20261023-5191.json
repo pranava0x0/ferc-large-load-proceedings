@@ -1,0 +1,95 @@
+{
+  "accession": "20261023-5191",
+  "filer": "Southern Minnesota Municipal Power Agency and WPPI Energy",
+  "org_type": "other",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Two groups of city-owned utilities say the same-zone rule both lets in distant pairs and shuts out close ones across a zone line. They want acceptance tied to cost rules that MISO has yet to win approval for.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO’s LARS filing would treat a generator in Montana as “electrically proximate” to a large load in Wisconsin, despite the hundreds of miles and multiple states between them.",
+      "concern": "Distant pairs would count as close.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "These pairs of generation and load are completely denied access to the expedited LARS process",
+      "concern": "Close pairs across a zone line are shut out.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "It also invites gaming by those seeking to take advantage of differences in the LARS and standard generation and load interconnection study processes.",
+      "concern": "Parties could shop for the easier study.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 8
+    },
+    {
+      "id": 4,
+      "text": "the Commission currently has an incomplete picture of how cost allocation and transparency will work in the context of the LARS process.",
+      "concern": "FERC has not seen how costs will be handled.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 10
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:proximate",
+      "name": "Zones are a poor test of nearness",
+      "stance": "oppose",
+      "description": "Zones span hundreds of miles, while a close pair on two sides of a border is shut out.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "The broad scope invites gaming",
+      "stance": "oppose",
+      "description": "Parties may pick whichever study gives the better result.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Tie approval to the cost rules",
+      "stance": "mixed",
+      "description": "The groups back making the customer responsible for costs but say FERC has not seen the full picture.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261023-5191",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/filings/text/20261023-5191_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "proximate",
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

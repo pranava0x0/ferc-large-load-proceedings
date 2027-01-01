@@ -1,0 +1,106 @@
+{
+  "accession": "20261112-5134",
+  "filer": "Citizens Utility Board of Michigan and five other consumer advocates",
+  "org_type": "consumer_advocate",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Six consumer advocates answer MISO. They ask FERC not to approve a faster way to commit to grid spending before the rules that protect customers from its cost, and they want a five-year end date, a nearness test and a record of why each upgrade was needed.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the inquiry should begin with cost causation, not the planning label subsequently assigned to the facility.",
+      "concern": "The cause of a cost matters more than its label.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "The Commission should not approve the mechanism that accelerates transmission investment decisions before it can evaluate the mechanism intended to protect customers from the resulting financial exposure.",
+      "concern": "Protections should come before faster spending.",
+      "bins": [
+        "th:procedure",
+        "pr:cost"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "Same-LRZ membership should not be considered “proximity” and should not alone establish eligibility.",
+      "concern": "A shared zone is not enough.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 8
+    },
+    {
+      "id": 4,
+      "text": "customers should not be locked into a permanent process adopted before its effects are known.",
+      "concern": "The process should be tested before it is permanent.",
+      "bins": [
+        "topic:permanent-or-temporary-process"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Start with who caused the cost",
+      "stance": "oppose",
+      "description": "The label a planner gives a project should not decide who pays.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Customer protections should come first",
+      "stance": "oppose",
+      "description": "Spending decisions would speed up before the cost rules are approved.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Same zone is not a nearness test",
+      "stance": "oppose",
+      "description": "Being in one zone should not qualify a pair by itself.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:permanent-or-temporary-process",
+      "name": "Set an end date and review it",
+      "stance": "oppose",
+      "description": "The process should prove itself before it becomes permanent.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "answer-er27-25-consumer-advocates",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-11-12",
+  "source_text": "sources/text/abeyance/answer-er27-25-consumer-advocates.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "proximate"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

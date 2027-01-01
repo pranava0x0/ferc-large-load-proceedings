@@ -1,0 +1,88 @@
+{
+  "accession": "20261023-5035",
+  "filer": "Entergy and Cleco",
+  "org_type": "transmission_owner",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Entergy and Cleco ask FERC to accept the plan. They say a 120-day joint study fixes a mismatch between large loads that arrive quickly and power plants that wait four years or more for a connection.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO’s DPP cycles have taken four years or longer to reach completion",
+      "concern": "The regular line is too slow.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "LARS offers a coordinated, 120-day parallel study of eligible large loads and their paired generation resources.",
+      "concern": "The new study takes about four months.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "As a general principle, the LARS process should reduce overall interconnection-related costs to consumers.",
+      "concern": "Consumers should pay less for connections overall.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 4,
+      "text": "to date, MISO has not always studied such generation-load pairs in a manner that recognizes these synergies.",
+      "concern": "Current studies miss the benefit of pairing.",
+      "bins": [
+        "pr:cost",
+        "pr:study"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "A 120-day joint study fixes timing",
+      "stance": "support",
+      "description": "Generators now wait years while the loads they would serve are ready much sooner.",
+      "quote_ids": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Pairing avoids duplicate upgrades",
+      "stance": "support",
+      "description": "Studying the pair together can cut the grid work that either would need alone.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "comments-er27-25-entergy-cleco",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/text/abeyance/comments-er27-25-entergy-cleco.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

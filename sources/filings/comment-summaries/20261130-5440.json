@@ -1,0 +1,67 @@
+{
+  "accession": "20261130-5440",
+  "filer": "Midwest TDUs (Southern Minnesota Municipal Power Agency and WPPI Energy)",
+  "org_type": "other",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "The two municipal power groups say MISO misstated their arguments. They repeat that nothing filed so far shows how a large load would be made to pay for its upgrades, and that tying approval to later cost rules would not delay the process.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "None of MISO’s filings identifies how the obligation that a LARS Associated Transmission Customer remain responsible for certain upgrade costs can be enforced",
+      "concern": "The payment duty has no enforcement.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "Midwest TDUs reiterate that the requested conditional acceptance would not delay implementation of LARS.",
+      "concern": "Conditions would not slow the plan.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "No way to enforce the payment duty",
+      "stance": "oppose",
+      "description": "The rule says the customer stays responsible, but nothing says how it would be made to pay.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "A condition would not cause delay",
+      "stance": "mixed",
+      "description": "FERC can accept the plan now and tie it to the cost rules.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261130-5440",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-11-30",
+  "source_text": "sources/filings/text/20261130-5440_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

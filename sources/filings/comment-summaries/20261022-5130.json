@@ -1,0 +1,78 @@
+{
+  "accession": "20261022-5130",
+  "filer": "Northern Indiana Public Service Company",
+  "org_type": "transmission_owner",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "NIPSCO backs MISO's plan to study a large load together with its power plant. It says one joint study finds better upgrades faster and leaves room for projects already waiting in the regular line.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The LARS Proposal would allow MISO to evaluate the associated load and generation using aligned assumptions and to identify the upgrades required to accommodate both, through a single process.",
+      "concern": "One process would cover both load and generator.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "The LARS Proposal provides a cost-effective tool to address the intersection of large load and generation, as well as identify more optimized Network Upgrades at an expedited rate.",
+      "concern": "The joint study costs less and moves faster.",
+      "bins": [
+        "pr:cost",
+        "pr:study"
+      ],
+      "page": 7
+    },
+    {
+      "id": 3,
+      "text": "the LARS Proposal is designed to keep the transmission capacity available for LARS applications separate from the transmission capacity headroom available throughout the DPP cycle.",
+      "concern": "Projects in the regular line keep their grid capacity.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 8
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "One study with matching assumptions",
+      "stance": "support",
+      "description": "Studying the load and its generator together gives a single, clearer answer on upgrades.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Joint study finds cheaper upgrades",
+      "stance": "support",
+      "description": "Seeing both sides at once points to a more efficient set of network upgrades.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261022-5130",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-22",
+  "source_text": "sources/filings/text/20261022-5130_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

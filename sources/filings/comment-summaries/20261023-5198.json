@@ -1,0 +1,103 @@
+{
+  "accession": "20261023-5198",
+  "filer": "Geronimo Power",
+  "org_type": "generator_ipp",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Geronimo Power, an independent developer, asks for changes before approval. It says the sponsorship rule and the grid owner's say over connection points let utilities favor their own plants, and that it is unclear whether common financial power contracts or sites shared with a load would qualify.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "LARS should remove barriers to the entry of new capacity to serve large load customers; it should not protect the market position of incumbent utilities within the region.",
+      "concern": "The rules should open the market to new suppliers.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "an incumbent utility can ensure that its own generation resources are positioned to receive priority consideration while delaying or limiting access for competing resources.",
+      "concern": "Utilities could put their own plants first.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 13
+    },
+    {
+      "id": 3,
+      "text": "there is no reason why access to LARS must be conditioned on sponsorship by an incumbent utility.",
+      "concern": "Sponsorship should not be required.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 10
+    },
+    {
+      "id": 4,
+      "text": "A transmission owner’s agreement to a point of interconnection is hardly evidence that a proposed point of interconnection is viable.",
+      "concern": "The owner's consent proves little.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 13
+    },
+    {
+      "id": 5,
+      "text": "it is not clear that a virtual PPA would qualify an IPP’s project for LARS",
+      "concern": "Financial power contracts may be shut out.",
+      "bins": [
+        "topic:associated-resource-eligibility"
+      ],
+      "page": 15
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:independent-generator-access",
+      "name": "Sponsorship protects incumbent utilities",
+      "stance": "oppose",
+      "description": "A utility could put its own plants first and delay rivals.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Owner's agreement is no test of readiness",
+      "stance": "oppose",
+      "description": "A grid owner's consent to a connection point says little about whether the project is ready.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:associated-resource-eligibility",
+      "name": "Unclear if financial contracts qualify",
+      "stance": "oppose",
+      "description": "Many data centers buy power through financial contracts, and the rules do not say if these count.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261023-5198",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/filings/text/20261023-5198_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

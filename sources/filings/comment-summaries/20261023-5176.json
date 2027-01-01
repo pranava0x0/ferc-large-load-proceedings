@@ -1,0 +1,142 @@
+{
+  "accession": "20261023-5176",
+  "filer": "American Clean Power Association and Southern Renewable Energy Association",
+  "org_type": "clean_energy",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Two clean power groups ask FERC to reject the plan. They say it is a permanent, unlimited fast lane that only utilities can open, with none of the limits FERC required of earlier fast-track processes.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "It is permanent and uncapped.",
+      "concern": "The process has no limit in time or size.",
+      "bins": [
+        "topic:permanent-or-temporary-process"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "It is untethered to any identified resource adequacy need.",
+      "concern": "No shortage has been shown to justify it.",
+      "bins": [
+        "topic:permanent-or-temporary-process"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "LARS offers unlimited opportunities with no end date.",
+      "concern": "The fast lane never closes.",
+      "bins": [
+        "topic:permanent-or-temporary-process"
+      ],
+      "page": 17
+    },
+    {
+      "id": 4,
+      "text": "there is no path for an IPP to deal directly with MISO for purposes of accessing the generator interconnection queue.",
+      "concern": "Independent generators must go through a utility.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 9
+    },
+    {
+      "id": 5,
+      "text": "LARS has no carve-out, no RERRA or other regulatory check, and no scoring criteria.",
+      "concern": "Nothing guards against favoritism.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 10
+    },
+    {
+      "id": 6,
+      "text": "LSEs are thus afforded far more flexible means of qualifying than are IPPs.",
+      "concern": "Utilities can qualify more easily than rivals.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 12
+    },
+    {
+      "id": 7,
+      "text": "Where the generator may be located anywhere in a multi-state LRZ, that justification disappears.",
+      "concern": "A distant generator does not relieve the local grid.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 20
+    },
+    {
+      "id": 8,
+      "text": "A timing mismatch is a reason to complete the DPP reforms MISO describes",
+      "concern": "MISO should finish reforming the regular line.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 17
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:permanent-or-temporary-process",
+      "name": "A fast lane with no end date",
+      "stance": "oppose",
+      "description": "Earlier fast-track processes were tied to a shortage and expired. This one never ends.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:independent-generator-access",
+      "name": "Independent generators have no direct path",
+      "stance": "oppose",
+      "description": "Only a utility can apply, and there is no reserved share or state check to prevent favoritism.",
+      "quote_ids": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Same-zone rule breaks the rationale",
+      "stance": "oppose",
+      "description": "A generator anywhere in a multi-state zone is not close to the load it is said to serve.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Fix the regular line instead",
+      "stance": "oppose",
+      "description": "Delays call for finishing the reforms MISO has already described.",
+      "quote_ids": [
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "protest-er27-25-acp-srea",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/text/abeyance/protest-er27-25-acp-srea.txt",
+  "lenses": {
+    "pr": [
+      "proximate",
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

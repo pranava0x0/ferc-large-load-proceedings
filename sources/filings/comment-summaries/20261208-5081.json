@@ -1,0 +1,90 @@
+{
+  "accession": "20261208-5081",
+  "filer": "Sierra Club, NRDC and other clean energy and community groups",
+  "org_type": "clean_energy",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Clean energy and community groups ask FERC to combine MISO's three large load dockets and review them together. They say judging each alone hides how the fast-track processes interact and who pays for the results.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "requests moving through one accelerated process are invisible to the others until they reach a later MTEP base case.",
+      "concern": "The processes do not account for each other.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "unjust and unreasonable rates created by these filings cannot be remedied by a future (at this point, speculative) FPA Section 205 filing.",
+      "concern": "A later filing cannot cure unfair rates.",
+      "bins": [
+        "pr:cost",
+        "th:procedure"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "piecemeal review threatens to exacerbate the cost-shifting problems",
+      "concern": "Separate review could make cost shifts worse.",
+      "bins": [
+        "th:procedure",
+        "pr:cost"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Review MISO's three filings together",
+      "stance": "oppose",
+      "description": "Separate review misses how the connection rules and cost rules work together.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Fast tracks cannot see each other",
+      "stance": "oppose",
+      "description": "Projects in one fast process do not show up in the studies for another.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Later filings will not repair rates",
+      "stance": "oppose",
+      "description": "A promised future filing would not undo unfair charges.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5081",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5081_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

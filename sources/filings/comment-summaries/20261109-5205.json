@@ -1,0 +1,151 @@
+{
+  "accession": "20261109-5205",
+  "filer": "MISO",
+  "org_type": "rto_iso",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "MISO defends its filing. It says a delay would not slow the arrival of large loads, that the process creates no new way to shift costs, and that state regulators can still assign costs to a specific customer. It opposes a distance limit or an end date.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Rejecting or delaying LARS implementation will not slow down the pace of Large Load integration.",
+      "concern": "Loads will come with or without the plan.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "LARS does not create any new cost shift opportunities, but LARS does mitigate risks that already exist.",
+      "concern": "The plan reduces risks that exist today.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 14
+    },
+    {
+      "id": 3,
+      "text": "there is nothing in the LARS proposal that would prevent a state regulator from allocating costs of a BRP or Other project more granularly to a specific retail customer.",
+      "concern": "States can still charge the large customer.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 18
+    },
+    {
+      "id": 4,
+      "text": "LARS projects are not displacing current projects in the Definitive Planning Phase (“DPP”) queue",
+      "concern": "Projects already waiting keep their place.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "MISO does not support an arbitrary end date for LARS",
+      "concern": "The process should not expire.",
+      "bins": [
+        "topic:permanent-or-temporary-process"
+      ],
+      "page": 22
+    },
+    {
+      "id": 6,
+      "text": "in the context of MISO’s Transmission System, such a limit would be arbitrary.",
+      "concern": "MISO rejects a distance limit within a zone.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 10
+    },
+    {
+      "id": 7,
+      "text": "LARS takes generation and Transmission Customer pairings as it finds them.",
+      "concern": "MISO does not choose the pairs.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 20
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "The plan creates no new cost shift",
+      "stance": "support",
+      "description": "Cost risks exist already, and states can assign costs to a retail customer.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Waiting projects are not displaced",
+      "stance": "support",
+      "description": "Joint studies do not take the place of projects in the regular line.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:permanent-or-temporary-process",
+      "name": "An end date would be arbitrary",
+      "stance": "support",
+      "description": "Large loads will keep coming, so the process should stay.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "A distance limit would be arbitrary",
+      "stance": "support",
+      "description": "Substations on one line can be hundreds of miles apart, so distance is a poor measure.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:independent-generator-access",
+      "name": "It studies pairs already formed",
+      "stance": "support",
+      "description": "Who contracts with whom is settled before MISO is involved.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Delay helps nobody",
+      "stance": "support",
+      "description": "Loads will connect anyway, with less coordination.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "answer-er27-25-miso",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-11-09",
+  "source_text": "sources/text/abeyance/answer-er27-25-miso.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "proximate",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}
