@@ -1,0 +1,85 @@
+{
+  "accession": "20260918-5323",
+  "filer": "Mississippi Public Service Commission and Arkansas Public Service Commission",
+  "org_type": "state_commission",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "Utility regulators in Mississippi and Arkansas back Entergy's protest. They say MISO's filing is too general to build from, and that putting the real requirements in a manual lets MISO change costly rules with little input. They ask FERC to approve the plan only if the specifics are filed in the tariff.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO’s approach is analogous to building a house based on a picture instead of",
+      "concern": "The filing lacks working detail.",
+      "bins": [
+        "topic:compliance-burden",
+        "topic:tariff-or-manual"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "It lacks the specific detail needed to actually interconnect to the grid.",
+      "concern": "Nobody can build to it yet.",
+      "bins": [
+        "topic:compliance-burden"
+      ],
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Developers and transmission owners have no recourse to challenge a BPM other than by filing a complaint at FERC.",
+      "concern": "Manual changes are hard to contest.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "changing the requirements will further increase those costs.",
+      "concern": "Later changes cost more.",
+      "bins": [
+        "topic:compliance-burden"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:tariff-or-manual",
+      "name": "Put the specifics in the tariff",
+      "stance": "oppose",
+      "description": "Changes to a manual avoid FERC review, and a complaint is the only way to challenge them.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "topic:compliance-burden",
+      "name": "Vague rules risk costly rework",
+      "stance": "oppose",
+      "description": "Developers could install equipment and then have to replace it once MISO publishes the details.",
+      "quote_ids": [
+        1,
+        2,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "filing-20260918-5323",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-09-18",
+  "source_text": "sources/text/abeyance/filing-20260918-5323.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

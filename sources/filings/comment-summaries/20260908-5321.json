@@ -1,0 +1,84 @@
+{
+  "accession": "20260908-5321",
+  "filer": "MISO Transmission Owners",
+  "org_type": "transmission_owner",
+  "target": "MISO's zero-injection interconnection service (ER26-3552)",
+  "overall_summary": "MISO's transmission owners support the zero-injection service as one more tool for serving fast-growing demand. They say its requirements protect other grid users, and they stress that loads still pay for transmission on their full use.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO adds another tool to the region’s growing toolbox for addressing the urgent and exponential load growth across the region.",
+      "concern": "The service helps meet demand growth.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "These enhanced requirements ensure that others on the Transmission System are not negatively impacted by a ZG Resource.",
+      "concern": "Other users are protected.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "MISO’s ZGIA filing does not allow netting of load and generation for transmission service or market settlement purposes.",
+      "concern": "Loads are billed on their full demand.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:proximate",
+      "name": "Another tool for fast load growth",
+      "stance": "support",
+      "description": "The service gives generators that serve a load at the same substation a quicker path.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:operating-requirements",
+      "name": "Added requirements protect other users",
+      "stance": "support",
+      "description": "Special equipment and studies keep these projects from harming others on the grid.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Loads still pay on full use",
+      "stance": "support",
+      "description": "On-site generation does not reduce the load counted for transmission and market charges.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260908-5321",
+  "proceeding": "miso-zgia",
+  "docket": "ER26-3552-000",
+  "filed": "2026-09-08",
+  "source_text": "sources/filings/text/20260908-5321_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "proximate"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

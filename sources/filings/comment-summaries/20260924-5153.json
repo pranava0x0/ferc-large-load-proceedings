@@ -1,0 +1,103 @@
+{
+  "accession": "20260924-5153",
+  "filer": "ON Energy Storage",
+  "org_type": "other",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "ON.energy, a storage company, says exemptions for projects under way should have an end date, about one year after the rules start. It wants MISO to study exempt data centers before they switch on, both one by one and as a group, because many sites dropping off at once could upset the grid.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ON.energy asks that the second category, and any broader eligibility test the Commission may adopt, be bounded by an outside energization date.",
+      "concern": "Set a last date for exempt projects.",
+      "bins": [
+        "topic:existing-load-exemptions"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "A project may have substantial sunk investment and genuine reliance interests while still presenting disturbance behavior that requires study or mitigation.",
+      "concern": "Money spent does not remove the risk.",
+      "bins": [
+        "topic:existing-load-exemptions",
+        "topic:ride-through"
+      ],
+      "page": 8
+    },
+    {
+      "id": 3,
+      "text": "A study before energization can identify a material reliability concern while the customer still has time to address it with less disruption",
+      "concern": "Early studies cost less to act on.",
+      "bins": [
+        "topic:ride-through"
+      ],
+      "page": 9
+    },
+    {
+      "id": 4,
+      "text": "Ride-through risk is not solely an individual-project question.",
+      "concern": "Groups of sites matter.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 12
+    },
+    {
+      "id": 5,
+      "text": "A facility that may not present a material concern when evaluated alone may contribute to a different system response when considered with other exempt load exposed to the same disturbance.",
+      "concern": "Many small risks can add up.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 12
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:existing-load-exemptions",
+      "name": "Exemptions need an end date",
+      "stance": "mixed",
+      "description": "Exempt projects should start service within about a year of the rules taking effect.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:ride-through",
+      "name": "Study exempt sites before they start",
+      "stance": "mixed",
+      "description": "Checking ahead gives a customer time to fix problems before operation.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:operating-requirements",
+      "name": "Look at exempt loads as a group",
+      "stance": "mixed",
+      "description": "Sites that are harmless alone could together trip and destabilize the grid.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260924-5153",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-09-24",
+  "source_text": "sources/filings/text/20260924-5153_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

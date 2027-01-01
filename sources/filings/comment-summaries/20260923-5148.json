@@ -1,0 +1,142 @@
+{
+  "accession": "20260923-5148",
+  "filer": "MISO",
+  "org_type": "rto_iso",
+  "target": "MISO's zero-injection interconnection service (ER26-3552)",
+  "overall_summary": "MISO answers the comments on its zero-injection service. It says the service gives no right to send power to the grid, that a 20-second limit is only a ceiling for brief events, and that each project pays for its own control equipment. It rejects a regional cap and offers to make some wording changes if FERC directs them.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "They are two entirely different, standalone processes with distinct use cases.",
+      "concern": "The two fast tracks are separate.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "ZGIS provides no general right to inject energy onto the Transmission System and does not convey Transmission Service.",
+      "concern": "Projects may not send power to the grid.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "The twenty-second limit therefore is not an authorization for every ZG Resource to inject for twenty seconds.",
+      "concern": "Twenty seconds is an outer limit.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 12
+    },
+    {
+      "id": 4,
+      "text": "This performance-based approach permits the technical solution to reflect the actual configuration rather than assuming that a single prescribed technology is appropriate for every ZG Resource.",
+      "concern": "Projects can choose how to comply.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 9
+    },
+    {
+      "id": 5,
+      "text": "The costs of equipment necessary to limit injections consistent with ZGIS are borne by the ZG Interconnection Customer.",
+      "concern": "The project pays for its controls.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 15
+    },
+    {
+      "id": 6,
+      "text": "An additional aggregate MW cap is unnecessary because the amount of ZGIS available to each project already is tied directly to the peak demand of its ZG Associated Load.",
+      "concern": "Size is already limited by the load.",
+      "bins": [
+        "topic:permanent-or-temporary-process"
+      ],
+      "page": 19
+    },
+    {
+      "id": 7,
+      "text": "It does not establish retail rates, authorize retail service, determine retail cost recovery, or otherwise displace applicable state authority.",
+      "concern": "States keep control of retail matters.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 25
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "A separate process with its own use",
+      "stance": "support",
+      "description": "The service and the large load study process serve different needs and stand alone.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:operating-requirements",
+      "name": "No right to inject power",
+      "stance": "support",
+      "description": "The 20-second limit is a ceiling for brief events, and each design must show it can comply.",
+      "quote_ids": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Projects pay for their own controls",
+      "stance": "support",
+      "description": "Equipment that stops injections is paid for by the generator's owner.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:permanent-or-temporary-process",
+      "name": "No regional cap needed",
+      "stance": "oppose",
+      "description": "Each project is already limited by the peak demand of the load it serves.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "State authority is untouched",
+      "stance": "support",
+      "description": "The service sets no retail rates and authorizes no retail sales.",
+      "quote_ids": [
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260923-5148",
+  "proceeding": "miso-zgia",
+  "docket": "ER26-3552-000",
+  "filed": "2026-09-23",
+  "source_text": "sources/filings/text/20260923-5148_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "retail"
+    ],
+    "rg": []
+  }
+}

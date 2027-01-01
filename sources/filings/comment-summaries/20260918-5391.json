@@ -1,0 +1,117 @@
+{
+  "accession": "20260918-5391",
+  "filer": "Verrus LLC",
+  "org_type": "data_center",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "Verrus, which builds data centers with on-site batteries, supports MISO's plan. It says flexible data centers can help the grid ride out disturbances. It asks that MISO and national rules match, and that ramp limits account for campuses built over several years.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "avoids imposing requirements on loads that do not present the reliability risk those requirements are designed to address.",
+      "concern": "Only risky loads get the tough rules.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "it gives the Commission and stakeholders a clear, enforceable Tariff framework, while preserving the flexibility MISO and stakeholders need to refine technical requirements in a rapidly evolving area",
+      "concern": "The split between tariff and manual works.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "computational loads that would be subject to MISO’s proposed requirements are not merely able to comply with them, but can affirmatively support system reliability.",
+      "concern": "Data centers can help the grid.",
+      "bins": [
+        "topic:ride-through"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "are not left navigating duplicative, inconsistent, or conflicting obligations.",
+      "concern": "Nobody should face two sets of rules.",
+      "bins": [
+        "topic:harmonization"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "rather than binding at a level calibrated to initial, partial energization.",
+      "concern": "Do not lock limits to the first phase.",
+      "bins": [
+        "topic:phased-campuses"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:operating-requirements",
+      "name": "Rules fit the loads that carry risk",
+      "stance": "support",
+      "description": "The tougher requirements apply only to data centers with fast-changing demand.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:tariff-or-manual",
+      "name": "Keep technical detail in the manual",
+      "stance": "support",
+      "description": "Core duties sit in the tariff while details can change as experience grows.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:ride-through",
+      "name": "Data centers can steady the grid",
+      "stance": "support",
+      "description": "Batteries behind the meter can smooth swings and carry the site through disturbances.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:harmonization",
+      "name": "Avoid duplicate MISO and NERC rules",
+      "stance": "support",
+      "description": "FERC should make clear that both sets of rules will be lined up.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:phased-campuses",
+      "name": "Account for multi-year buildouts",
+      "stance": "mixed",
+      "description": "Ramp limits should not be fixed at the level of a partly energized site.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260918-5391",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-09-18",
+  "source_text": "sources/filings/text/20260918-5391_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

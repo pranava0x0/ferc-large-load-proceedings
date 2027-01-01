@@ -1,0 +1,125 @@
+{
+  "accession": "20260908-5340",
+  "filer": "MISO",
+  "org_type": "rto_iso",
+  "target": "American Transmission Company's large load planning rules (ER26-3531)",
+  "overall_summary": "MISO protests American Transmission Company's plan because it would set separate large load rules inside one part of the region. MISO wants its own rules to be the floor everywhere, with the company free to add stricter ones. It says a 100 MW threshold would hide mid-sized loads from grid operators.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "accepting ATC’s proposal as filed would fragment the MISO region and create an unlevel playing field for similarly situated loads",
+      "concern": "Similar loads would face different rules.",
+      "bins": [
+        "topic:overlap-with-regional-rules"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "Large Loads could face a reliability coverage gap if ATC’s Large Load framework replaces, rather than supplements, MISO’s framework.",
+      "concern": "Replacing MISO's rules would leave gaps.",
+      "bins": [
+        "topic:overlap-with-regional-rules"
+      ],
+      "page": 7
+    },
+    {
+      "id": 3,
+      "text": "Loads ranging from 50 MW to 100 MW in ATC’s footprint would be excluded from requirements applicable to comparable loads elsewhere in MISO.",
+      "concern": "Mid-sized loads would escape the rules.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "their proposal would leave an ATC-shaped hole in MISO’s real-time view of Large Loads on the MISO Transmission System.",
+      "concern": "Grid operators would lose sight of some loads.",
+      "bins": [
+        "topic:real-time-visibility"
+      ],
+      "page": 9
+    },
+    {
+      "id": 5,
+      "text": "ATC’s transmission facilities are part of the larger MISO Transmission System, and the electrical impacts of discordant rules cannot be limited to just ATC’s facilities.",
+      "concern": "Effects would spread past the company's area.",
+      "bins": [
+        "topic:overlap-with-regional-rules",
+        "topic:real-time-visibility"
+      ],
+      "page": 10
+    },
+    {
+      "id": 6,
+      "text": "MISO does not object to ATC’s implementation of large load requirements in addition to the baseline established in MISO’s IRR Proposal",
+      "concern": "Stricter local rules are fine.",
+      "bins": [
+        "topic:overlap-with-regional-rules",
+        "th:procedure"
+      ],
+      "page": 11
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:overlap-with-regional-rules",
+      "name": "One regional floor for everyone",
+      "stance": "oppose",
+      "description": "Separate local rules would replace MISO's definitions and requirements instead of adding to them.",
+      "quote_ids": [
+        1,
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "key": "topic:large-load-definition",
+      "name": "A 100 MW threshold leaves a gap",
+      "stance": "oppose",
+      "description": "Loads of 50 to 100 MW would escape rules that apply to similar loads elsewhere in MISO.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:real-time-visibility",
+      "name": "MISO needs live data from loads",
+      "stance": "oppose",
+      "description": "Operators must see swings in demand directly to keep the whole grid balanced.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "File again after MISO's own rules",
+      "stance": "mixed",
+      "description": "A later filing would let the company see the regional rules before adding its own.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260908-5340",
+  "proceeding": "atc-large-load",
+  "docket": "ER26-3531-000",
+  "filed": "2026-09-08",
+  "source_text": "sources/filings/text/20260908-5340_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

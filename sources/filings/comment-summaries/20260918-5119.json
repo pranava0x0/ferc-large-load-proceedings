@@ -1,0 +1,83 @@
+{
+  "accession": "20260918-5119",
+  "filer": "NERC, Midwest Reliability Organization, ReliabilityFirst and SERC",
+  "org_type": "reliability",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "NERC and three regional reliability groups say MISO's rules look generally consistent with the national standards they are writing. Registration criteria and first standards were due at FERC by the end of 2026, and rules on staying connected through grid disturbances are planned for 2027. They ask FERC to act quickly on later filings that line regional rules up with national ones.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO’s IRR Proposal seems generally consistent with pending Reliability Standards efforts.",
+      "concern": "MISO's rules fit the national drafts.",
+      "bins": [
+        "topic:harmonization"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "different timelines and internal governance processes may yield slightly different outcomes.",
+      "concern": "Small differences are possible.",
+      "bins": [
+        "topic:harmonization"
+      ],
+      "page": 7
+    },
+    {
+      "id": 3,
+      "text": "criteria (such as ride-through requirements) may need to be adjusted.",
+      "concern": "The rules may change with experience.",
+      "bins": [
+        "topic:ride-through"
+      ],
+      "page": 8
+    },
+    {
+      "id": 4,
+      "text": "the ERO Enterprise requests that the Commission consider expedited evaluation of future efforts stating that they seek to harmonize with NERC Reliability Standard requirements.",
+      "concern": "FERC should fast-track alignment filings.",
+      "bins": [
+        "topic:harmonization"
+      ],
+      "page": 8
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:harmonization",
+      "name": "Regional and national rules should match",
+      "stance": "support",
+      "description": "MISO's plan seems to fit the draft standards, though parallel work may create small differences.",
+      "quote_ids": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "key": "topic:ride-through",
+      "name": "Ride-through rules may need adjusting",
+      "stance": "neutral",
+      "description": "National requirements are still being developed and could change as experience grows.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260918-5119",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-09-18",
+  "source_text": "sources/filings/text/20260918-5119_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

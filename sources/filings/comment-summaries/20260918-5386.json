@@ -1,0 +1,145 @@
+{
+  "accession": "20260918-5386",
+  "filer": "Google LLC",
+  "org_type": "data_center",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "Google supports the reliability rules and the exemptions for existing sites. It would base the tougher rules on how a load behaves on the grid instead of whether it is a data center. It also wants clearer limits on MISO's penalties and on the records it can demand.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Google supports the proposal as a reasonable and responsible step to bolster the near-term reliability of the nation’s electric grid.",
+      "concern": "Google backs the plan.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "respect existing reliance interests and signal to investors and developers that the regulatory ground beneath them is less likely to shift unexpectedly.",
+      "concern": "Exemptions protect past investment.",
+      "bins": [
+        "topic:existing-load-exemptions"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "the best way to ensure the reliability of the system is to tie any regulations or requirements to the electrical characteristics of the load rather than the specific type of end use they constitute.",
+      "concern": "Judge loads by how they act.",
+      "bins": [
+        "topic:technology-neutral-standards"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "MISO will have unbounded discretion to delay the commencement date for transmission service to the new Large Loads, impose operational limitations, or impose other remediation actions",
+      "concern": "Penalty powers are too open.",
+      "bins": [
+        "topic:utility-discretion"
+      ],
+      "page": 8
+    },
+    {
+      "id": 5,
+      "text": "a regime under which entities need to retain everything because MISO can ask for anything will become unduly burdensome",
+      "concern": "Audit rights need limits.",
+      "bins": [
+        "topic:utility-discretion"
+      ],
+      "page": 9
+    },
+    {
+      "id": 6,
+      "text": "the IRR Proposal is best described as a high-level framework rather than a comprehensive regulatory regime",
+      "concern": "Many details are missing.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 7
+    },
+    {
+      "id": 7,
+      "text": "This will help to avoid a patchwork of reliability requirements across ISOs/RTOs, improving reliability and reducing compliance costs.",
+      "concern": "One set of rules is cheaper.",
+      "bins": [
+        "topic:harmonization"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:operating-requirements",
+      "name": "Reliability rules are a reasonable step",
+      "stance": "support",
+      "description": "Google says keeping the grid reliable comes first.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:existing-load-exemptions",
+      "name": "Keep exemptions for existing sites",
+      "stance": "support",
+      "description": "Protecting past investment gives companies the certainty to keep investing.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:technology-neutral-standards",
+      "name": "Regulate behavior instead of business type",
+      "stance": "mixed",
+      "description": "Arc furnaces can swing like data centers, and some data centers do not swing at all.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:utility-discretion",
+      "name": "Penalties and audits need limits",
+      "stance": "mixed",
+      "description": "MISO could delay service or demand almost any record without clear bounds.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:tariff-or-manual",
+      "name": "Manual details will decide success",
+      "stance": "mixed",
+      "description": "Ramp, voltage and penalty details still have to be written.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:harmonization",
+      "name": "Line up with national standards",
+      "stance": "support",
+      "description": "Matching rules across regions would cut compliance costs.",
+      "quote_ids": [
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260918-5386",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-09-18",
+  "source_text": "sources/filings/text/20260918-5386_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "accession": "20261214-5465",
+  "filer": "Green Bay Packaging",
+  "org_type": "industrial",
+  "target": "MISO's zero-injection interconnection service (ER26-3552)",
+  "overall_summary": "Green Bay Packaging, which runs a paper mill in Arkansas, asks FERC to approve the service so it can connect a new generator at its mill. MISO paused the study of that generator to prepare this filing, and the company says delay could cost it a federal tax credit.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO’s proposal creates a new framework to accommodate interconnection of ZG Resources that intend to serve load interconnecting at the same substation as the Generating Facility.",
+      "concern": "The plan fits generators that serve a load next door.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "Green Bay was working with MISO to complete the study process for this generator when MISO paused work on these types of projects to submit the instant filing.",
+      "concern": "The project has been on hold.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "otherwise, it could lose the 48C award and jeopardize its expansion and the corresponding economic development in Arkansas.",
+      "concern": "Delay puts the expansion at risk.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:proximate",
+      "name": "Lets a mill power its expansion",
+      "stance": "support",
+      "description": "The on-site generator would supply part of the power the mill needs as it grows.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Approve soon to protect tax credit",
+      "stance": "support",
+      "description": "The mill's federal tax credit has a deadline the project must meet.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5465",
+  "proceeding": "miso-zgia",
+  "docket": "ER26-3552-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5465_001.txt",
+  "lenses": {
+    "pr": [
+      "proximate"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

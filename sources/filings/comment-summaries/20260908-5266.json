@@ -1,0 +1,94 @@
+{
+  "accession": "20260908-5266",
+  "filer": "Google LLC",
+  "org_type": "data_center",
+  "target": "MISO's zero-injection interconnection service (ER26-3552)",
+  "overall_summary": "Google supports the zero-injection service but calls it only a first step. It wants generators within two substations of a load to qualify, and says MISO should fix its slow main queue instead of adding more shortcuts.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The ZGIA is, however, only a step in the right direction.",
+      "concern": "More work is needed.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "generation sited near the load it serves puts less strain on the grid and requires less investment in new or upgraded transmission infrastructure.",
+      "concern": "Nearby supply means fewer grid upgrades.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "the distinction between being at the same point of interconnection and within two substations is a meaningful difference in practice.",
+      "concern": "A wider distance rule would let more projects in.",
+      "bins": [
+        "topic:associated-resource-eligibility"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "Google believes that fixing the sluggish timelines in the DPP is a more durable and lasting solution to MISO interconnection challenges than an endless series of shortcuts",
+      "concern": "The main queue needs repair.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:proximate",
+      "name": "Good start, needs to go further",
+      "stance": "support",
+      "description": "Power plants near the load they serve strain the grid less and need fewer upgrades.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:associated-resource-eligibility",
+      "name": "Allow generators within two substations",
+      "stance": "mixed",
+      "description": "Requiring the same substation leaves out nearby projects that offer much the same benefit.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Fix the slow main queue",
+      "stance": "mixed",
+      "description": "A faster standard process would last longer than a series of special tracks.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260908-5266",
+  "proceeding": "miso-zgia",
+  "docket": "ER26-3552-000",
+  "filed": "2026-09-08",
+  "source_text": "sources/filings/text/20260908-5266_001.txt",
+  "lenses": {
+    "pr": [
+      "proximate",
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

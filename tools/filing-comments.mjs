@@ -26,7 +26,7 @@ const readJSON = (...p) => JSON.parse(readFileSync(join(ROOT, ...p), "utf8"));
 // Proceedings whose comment rounds are analyzed. A round is added here, then `corpus` and `worklist`.
 export const ROUNDS = ["sc-pjm", "sc-miso", "sc-spp", "sc-caiso", "sc-isone", "sc-nyiso", "sc-multi",
   "pjm-large-load", "pjm-tos-large-load", "miso-large-load", "spp-large-load", "caiso-large-load", "isone-large-load", "nyiso-large-load",
-  "nerc-computational-load", "miso-lars"];
+  "nerc-computational-load", "miso-lars", "atc-large-load", "miso-zgia", "miso-irr"];
 const KINDS = new Set(["comments", "protest", "answer", "rehearing request", "brief", "motion", "limited protest"]);
 // Requests about the schedule carry no position on the reforms; the comment-date board holds them.
 // A bare motion to intervene ("Motion to Intervene [Out-of-Time] of X") carries none either; one that

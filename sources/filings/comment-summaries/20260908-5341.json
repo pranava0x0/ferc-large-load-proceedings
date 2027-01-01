@@ -1,0 +1,198 @@
+{
+  "accession": "20260908-5341",
+  "filer": "Community Collaboration on Climate Change, Sierra Club, NRDC and others",
+  "org_type": "clean_energy",
+  "target": "MISO's zero-injection interconnection service (ER26-3552)",
+  "overall_summary": "Community, tribal and clean energy groups accept the idea of a generator that serves a neighboring load without sending power to the grid. They say the filing does not make sure that zero means zero. They want penalties, automatic controls, public study results, a program limit, and stronger protection against shifting upgrade costs.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "There seems to be no consequence for an unauthorized injection—no charge, curtailment, suspension, mandatory retesting, or graduated penalty.",
+      "concern": "Breaking the rule costs nothing.",
+      "bins": [
+        "topic:curtailment-noncompliance-penalties"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "Absent such penalties, the Proposal cannot be found just and reasonable.",
+      "concern": "Penalties are essential.",
+      "bins": [
+        "topic:curtailment-noncompliance-penalties"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "MISO here proposes no requirement for automatic corrective action.",
+      "concern": "A person could be the only safeguard.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 11
+    },
+    {
+      "id": 4,
+      "text": "MISO should better justify the specific time interval chosen with reference to NERC standards, local planning criteria, or some other grounding in electrical engineering realities.",
+      "concern": "Why 20 seconds is not explained.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 12
+    },
+    {
+      "id": 5,
+      "text": "This weak construct has the effect of undermining the accuracy and reliability of the assumptions and outputs of the ZG load integration study.",
+      "concern": "Studies would rest on a soft promise.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 23
+    },
+    {
+      "id": 6,
+      "text": "residential ratepayers and small industrial customers may end up paying for upgrades caused by these resources and their associated loads.",
+      "concern": "Households could pay.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 26
+    },
+    {
+      "id": 7,
+      "text": "MISO’s proposal includes no safeguards applicable to the ZG Generating Facilities in the form of weighted escrow, securities, or other mechanism to protect against this opportunity for gaming and cost-shifting.",
+      "concern": "Nothing stops queue jumping.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 24
+    },
+    {
+      "id": 8,
+      "text": "Without the underlying studies and upgrade information, stakeholders and regulators may be unable to quantify incremental costs attributable to an expedited project",
+      "concern": "The public cannot check the costs.",
+      "bins": [
+        "topic:public-reporting"
+      ],
+      "page": 15
+    },
+    {
+      "id": 9,
+      "text": "a program that bypasses the traditional interconnection queue must have some limitation on how large it could get.",
+      "concern": "Set a cap or an end date.",
+      "bins": [
+        "topic:permanent-or-temporary-process"
+      ],
+      "page": 17
+    },
+    {
+      "id": 10,
+      "text": "Hybrid Resources in the ZGIA program could receive capacity accreditation of zero without clarification.",
+      "concern": "Projects with batteries could get no credit.",
+      "bins": [
+        "topic:co-located-generation"
+      ],
+      "page": 26
+    },
+    {
+      "id": 11,
+      "text": "Since MISO has the structure for a reasonable co-location program, we urge the Commission to direct MISO to cure the deficiencies with filing before accepting it.",
+      "concern": "Fix it, then approve it.",
+      "bins": [
+        "topic:curtailment-noncompliance-penalties",
+        "pr:cost"
+      ],
+      "page": 30
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:curtailment-noncompliance-penalties",
+      "name": "Penalize unauthorized power injections",
+      "stance": "oppose",
+      "description": "The plan sets no charge, suspension or retest when a generator sends power out.",
+      "quote_ids": [
+        1,
+        2,
+        11
+      ]
+    },
+    {
+      "key": "topic:operating-requirements",
+      "name": "Require automatic controls and testing",
+      "stance": "oppose",
+      "description": "No export-blocking device is required, and the 20-second limit is not explained.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Deferred upgrades could fall on others",
+      "stance": "oppose",
+      "description": "A five-year intent to use the generator is too weak a basis for skipping grid upgrades.",
+      "quote_ids": [
+        5,
+        6,
+        11
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Do not let projects jump the queue",
+      "stance": "oppose",
+      "description": "A project could connect fast, lose its load, then seek regular service ahead of others.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:public-reporting",
+      "name": "Publish studies and upgrade costs",
+      "stance": "oppose",
+      "description": "Nothing requires MISO to post study results or the upgrades they identify.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "topic:permanent-or-temporary-process",
+      "name": "Limit the size or life of the program",
+      "stance": "oppose",
+      "description": "FERC rejected an earlier MISO fast track partly because it had no cap.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "topic:co-located-generation",
+      "name": "Clarify rules for projects with batteries",
+      "stance": "mixed",
+      "description": "Unclear credit and charging rules could leave hybrid projects at a disadvantage.",
+      "quote_ids": [
+        10
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "filing-20260908-5341",
+  "proceeding": "miso-zgia",
+  "docket": "ER26-3552-000",
+  "filed": "2026-09-08",
+  "source_text": "sources/text/abeyance/filing-20260908-5341.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

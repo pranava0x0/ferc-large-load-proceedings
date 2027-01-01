@@ -1,0 +1,113 @@
+{
+  "accession": "20260908-5332",
+  "filer": "Advanced Energy United",
+  "org_type": "clean_energy",
+  "target": "MISO's zero-injection interconnection service (ER26-3552)",
+  "overall_summary": "Advanced Energy United, a clean energy business group, supports the service but wants it to start later, once MISO's related large load filings are settled. It asks how projects may move between the fast tracks, and who pays when studies later find a grid constraint.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the Commission should approve the proposal but require a later implementation date to allow these questions to be resolved",
+      "concern": "Approve now, begin later.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": null
+    },
+    {
+      "id": 2,
+      "text": "MISO offers no comparable mechanism governing movement between LARS and ZGIA",
+      "concern": "The two fast tracks lack rules between them.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": null
+    },
+    {
+      "id": 3,
+      "text": "the filing does not explain how the constraint is captured or who bears the resulting costs.",
+      "concern": "Cost responsibility is unclear.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": null
+    },
+    {
+      "id": 4,
+      "text": "ensures that the ZGIA framework does not become a vehicle for co-located loads to avoid cost responsibility that similarly situated Network Load would otherwise bear.",
+      "concern": "Full billing keeps costs fair.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": null
+    },
+    {
+      "id": 5,
+      "text": "The filing does not explain what visibility, if any, MISO will maintain into this coordination on an ongoing operational basis once a ZGIA is executed",
+      "concern": "MISO's view after signing is unclear.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": null
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:proximate",
+      "name": "Approve, but start later",
+      "stance": "support",
+      "description": "A later start date would leave time to settle open questions about how the pieces fit.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Rules needed between the fast tracks",
+      "stance": "mixed",
+      "description": "Nothing says whether one project can apply through both of MISO's new paths at once.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Say who pays for later constraints",
+      "stance": "mixed",
+      "description": "MISO does not explain who bears the cost when a later regional study finds a problem.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "topic:operating-requirements",
+      "name": "Explain ongoing operating oversight",
+      "stance": "mixed",
+      "description": "The filing does not say what MISO can see once an agreement is signed.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260908-5332",
+  "proceeding": "miso-zgia",
+  "docket": "ER26-3552-000",
+  "filed": "2026-09-08",
+  "source_text": "sources/filings/text/20260908-5332_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "proximate",
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "accession": "20260918-5286",
+  "filer": "Entergy Services",
+  "org_type": "transmission_owner",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "Entergy supports reliability rules for large loads but protests putting the actual numbers in a manual that FERC does not review. It wants forecast, monitoring, ride-through and ramp limits written into the tariff, and the rules delayed until that is done. It warns that small changes in the limits could double a project's cost.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO improperly proposes to include in a BPM the specific requirements that a Transmission Customer serving a Large Load will be required to meet.",
+      "concern": "The key limits sit in a manual.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "The proposed Tariff language contains no voltage magnitudes, no frequency band, and no ride-through duration curve.",
+      "concern": "The filed text has no numbers.",
+      "bins": [
+        "topic:tariff-or-manual",
+        "topic:ride-through"
+      ],
+      "page": 13
+    },
+    {
+      "id": 3,
+      "text": "small changes in the requirements can result in project-sized changes in costs (e.g., a $100 million project may need to spend another $100 million) to achieve compliance.",
+      "concern": "A small change could double costs.",
+      "bins": [
+        "topic:ride-through"
+      ],
+      "page": 14
+    },
+    {
+      "id": 4,
+      "text": "This section of MISO’s proposed Tariff identifies no forecast horizon, no update cadence, no accuracy standard, and no consequence for inaccurate forecasts.",
+      "concern": "Forecast rules are missing basics.",
+      "bins": [
+        "topic:load-forecasting",
+        "topic:tariff-or-manual"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "the forecast requirements directly determine the charges a Transmission Customer serving a Large Load will pay.",
+      "concern": "Forecast errors turn into charges.",
+      "bins": [
+        "topic:load-forecasting"
+      ],
+      "page": 8
+    },
+    {
+      "id": 6,
+      "text": "tariff provisions, not statements in a transmittal letter, are binding.",
+      "concern": "A cover letter does not bind MISO.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 15
+    },
+    {
+      "id": 7,
+      "text": "The Commission also should defer the effective date of the Tariff provisions until the compliance filing is accepted.",
+      "concern": "Wait for the details before starting.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 17
+    },
+    {
+      "id": 8,
+      "text": "the grandfathering criteria are not structured to fully exempt projects that are recently developed (and not yet in service) or in the late stages of negotiations.",
+      "concern": "Some late projects are not covered.",
+      "bins": [
+        "topic:existing-load-exemptions"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:tariff-or-manual",
+      "name": "Put the actual limits in the tariff",
+      "stance": "oppose",
+      "description": "The filed text tells customers to comply but leaves the numbers to an unfinished manual.",
+      "quote_ids": [
+        1,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "key": "topic:ride-through",
+      "name": "Small changes can carry big costs",
+      "stance": "oppose",
+      "description": "Recovery times and voltage limits decide what equipment a data center must buy.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:load-forecasting",
+      "name": "Forecast rules affect what customers pay",
+      "stance": "oppose",
+      "description": "MISO plans to charge for forecast errors, yet the filed rule sets no accuracy standard.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Approve only with a follow-up filing",
+      "stance": "mixed",
+      "description": "The start date should wait until FERC accepts the missing details.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:existing-load-exemptions",
+      "name": "Late-stage projects may miss out",
+      "stance": "mixed",
+      "description": "Some projects now being negotiated may not qualify for an exemption.",
+      "quote_ids": [
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260918-5286",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-09-18",
+  "source_text": "sources/filings/text/20260918-5286_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

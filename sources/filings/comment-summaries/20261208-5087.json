@@ -1,0 +1,90 @@
+{
+  "accession": "20261208-5087",
+  "filer": "Sierra Club, NRDC and other clean energy and community groups",
+  "org_type": "clean_energy",
+  "target": "MISO's zero-injection interconnection service (ER26-3552)",
+  "overall_summary": "Clean energy and community groups ask FERC to review three MISO large load filings together: the zero-injection service, the large load study process and the November package. They say the separate study tracks cannot see each other, which could overbook the grid and shift costs.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "requests moving through one accelerated process are invisible to the others until they reach a later MTEP base case.",
+      "concern": "The studies do not share information in time.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "unjust and unreasonable rates created by these filings cannot be remedied by a future (at this point, speculative) FPA Section 205 filing.",
+      "concern": "A promised later fix is not enough.",
+      "bins": [
+        "pr:cost",
+        "th:procedure"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "piecemeal review threatens to exacerbate the cost-shifting problems",
+      "concern": "Separate reviews could make cost shifts worse.",
+      "bins": [
+        "th:procedure",
+        "pr:cost"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Review MISO's three filings together",
+      "stance": "oppose",
+      "description": "Each filing would otherwise be judged against rules that do not yet include the others.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Fast tracks cannot see each other",
+      "stance": "oppose",
+      "description": "Separate studies use different models, so grid capacity could be promised twice.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Later filings will not repair rates",
+      "stance": "oppose",
+      "description": "Fixing cost problems later would leave earlier study rounds under the old rules.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261208-5087",
+  "proceeding": "miso-zgia",
+  "docket": "ER26-3552-000",
+  "filed": "2026-12-08",
+  "source_text": "sources/filings/text/20261208-5087_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "accession": "20260918-5397",
+  "filer": "Sierra Club, NRDC and other public interest groups",
+  "org_type": "clean_energy",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "Seven environmental and public interest groups support strong rules but ask FERC to reject this version. They say at least 30 gigawatts of large load would be free to swing or drop off the grid without limits, other customers would pay, and the key numbers sit in a manual. They want MISO to refile rules that match NERC's.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "PIOs support enforceable requirements that prevent large loads from imposing avoidable reliability costs on other customers, causing increased reliability risk, or triggering reliability violations.",
+      "concern": "The groups want strong rules.",
+      "bins": [
+        "topic:existing-load-exemptions",
+        "pr:cost"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "a large load steel mill could convert to an AI data center of the same maximum demand while retaining full exemption from reliability requirements.",
+      "concern": "An exempt plant could change its business and keep the exemption.",
+      "bins": [
+        "topic:existing-load-exemptions"
+      ],
+      "page": 9
+    },
+    {
+      "id": 3,
+      "text": "MISO improperly reads the Show Cause Order.",
+      "concern": "FERC asked for a phase-in.",
+      "bins": [
+        "topic:existing-load-exemptions"
+      ],
+      "page": 14
+    },
+    {
+      "id": 4,
+      "text": "the costs for these interventions would not be allocated to the cost-causing large loads that necessitated the interventions.",
+      "concern": "Others would pay for the fixes.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "large loads must pay for any reliability costs they impose on the transmission system.",
+      "concern": "Those who cause costs should pay them.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 7
+    },
+    {
+      "id": 6,
+      "text": "MISO’s proposed tariff provision makes it unclear if MISO can impose any reliability requirements until after a large load operates in a manner that “results” in a material adverse impact on reliability.",
+      "concern": "MISO's power to act early is in doubt.",
+      "bins": [
+        "topic:utility-discretion"
+      ],
+      "page": 12
+    },
+    {
+      "id": 7,
+      "text": "The default ramp limit is clearly capable of specification; it is a number.",
+      "concern": "A single number can be filed.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 23
+    },
+    {
+      "id": 8,
+      "text": "The process by which MISO considers penalties is clearly susceptible to specification.",
+      "concern": "Penalty steps can be filed too.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 19
+    },
+    {
+      "id": 9,
+      "text": "the Commission should allow MISO to propose reliability standards which can be harmonized with the standards NERC will submit to the Commission.",
+      "concern": "Match the national rules from the start.",
+      "bins": [
+        "topic:harmonization"
+      ],
+      "page": 16
+    },
+    {
+      "id": 10,
+      "text": "allowing projects to seek exemptions until October 31, 2026 is only likely to fuel speculative load requests.",
+      "concern": "The window invites paper projects.",
+      "bins": [
+        "topic:speculative-requests"
+      ],
+      "page": 11
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:existing-load-exemptions",
+      "name": "Exemptions threaten reliability",
+      "stance": "oppose",
+      "description": "FERC's order called for a phase-in period, and these exemptions have no end date.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Exemptions shift costs to others",
+      "stance": "oppose",
+      "description": "Extra reserves and voltage equipment would be paid for by all customers.",
+      "quote_ids": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:utility-discretion",
+      "name": "MISO may have to wait for harm",
+      "stance": "oppose",
+      "description": "The wording leaves unclear whether MISO can act before an exempt site causes trouble.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "topic:tariff-or-manual",
+      "name": "Core limits belong in the tariff",
+      "stance": "oppose",
+      "description": "Ramp, ride-through, telemetry and penalty terms are left to the manual.",
+      "quote_ids": [
+        7,
+        8
+      ]
+    },
+    {
+      "key": "topic:harmonization",
+      "name": "Wait for and match NERC's standards",
+      "stance": "oppose",
+      "description": "Sites built to MISO's rules might need costly changes once national rules arrive.",
+      "quote_ids": [
+        9
+      ]
+    },
+    {
+      "key": "topic:speculative-requests",
+      "name": "Late exemption window invites speculation",
+      "stance": "oppose",
+      "description": "A window open until October 31, 2026 encourages requests made only to win an exemption.",
+      "quote_ids": [
+        10
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "filing-20260918-5397",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-09-18",
+  "source_text": "sources/text/abeyance/filing-20260918-5397.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

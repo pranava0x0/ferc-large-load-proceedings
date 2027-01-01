@@ -1,0 +1,112 @@
+{
+  "accession": "20261013-5331",
+  "filer": "American Transmission Company",
+  "org_type": "transmission_owner",
+  "target": "American Transmission Company's large load planning rules (ER26-3531)",
+  "overall_summary": "American Transmission Company asks FERC to accept its rules now and without conditions. It says MISO is guessing about future conflicts with rules that do not exist yet, that MISO will still get the operating data it needs, and that Wisconsin law bars the company from handing planning to MISO.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The issue before the Commission in this proceeding is whether ATC's proposed Attachment FF- ATCLLC is just and reasonable, not whether a future MISO proposal might ultimately be preferred.",
+      "concern": "FERC should judge this plan alone.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "MISO has no corresponding requirements that are effective to date.",
+      "concern": "There is nothing in force to conflict with.",
+      "bins": [
+        "topic:overlap-with-regional-rules"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "uniformity for the sake of uniformity will add an unnecessary burden to large load customers in ATC’s footprint by requiring unnecessary and costly equipment requirements.",
+      "concern": "Sameness alone would add cost.",
+      "bins": [
+        "topic:overlap-with-regional-rules"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "ATC is not proposing to displace otherwise applicable MISO requirements governing load forecasting, telemetry, real-time information, or operational visibility.",
+      "concern": "MISO will still receive operating data.",
+      "bins": [
+        "topic:real-time-visibility"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "ATC is not permitted to delegate its planning obligations under state law to any other entity.",
+      "concern": "State law bars handing planning to MISO.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Judge the filing on its own",
+      "stance": "support",
+      "description": "The legal test is whether this plan is reasonable and not whether another might be better.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:overlap-with-regional-rules",
+      "name": "Future conflicts are speculation",
+      "stance": "support",
+      "description": "MISO has no large load rules in effect to conflict with.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:real-time-visibility",
+      "name": "MISO keeps access to operating data",
+      "stance": "support",
+      "description": "The company does not plan to replace MISO's forecasting and data requirements.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "State law keeps planning local",
+      "stance": "support",
+      "description": "Wisconsin law does not let the company delegate its planning duty.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261013-5331",
+  "proceeding": "atc-large-load",
+  "docket": "ER26-3531-000",
+  "filed": "2026-10-13",
+  "source_text": "sources/filings/text/20261013-5331_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "retail"
+    ],
+    "rg": []
+  }
+}

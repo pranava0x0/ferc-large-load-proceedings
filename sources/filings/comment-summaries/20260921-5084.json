@@ -1,0 +1,135 @@
+{
+  "accession": "20260921-5084",
+  "filer": "Rowan Digital Infrastructure",
+  "org_type": "data_center",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "Rowan, a data center developer, supports the goal but wants targeted changes. Whoever controls the equipment should be responsible for it, limits should be clear and filed, and sites should not be punished for honest forecast errors. It wants exemptions for projects with signed contracts or equipment on order.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Compliance responsibility should be assigned to the entity that owns, operates, or controls the equipment, information, or operating function at issue.",
+      "concern": "Whoever runs it is responsible.",
+      "bins": [
+        "topic:compliance-responsibility-chain"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "good-faith forecast deviations should not constitute a violation",
+      "concern": "Honest errors should be forgiven.",
+      "bins": [
+        "topic:load-forecasting"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "MISO should provide the technical and reliability basis for the proposed ramp limits",
+      "concern": "Show why the limit is needed.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "The framework should not require a Computational Load to remain connected when shedding under an applicable protection scheme is the reliability-supporting response",
+      "concern": "Sometimes dropping off helps.",
+      "bins": [
+        "topic:ride-through"
+      ],
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "The Tariff should not permit a Business Practice Manual to create or materially expand a Transmission Customer's substantive compliance obligations.",
+      "concern": "New duties need a filing.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 2
+    },
+    {
+      "id": 6,
+      "text": "Eligibility should not turn solely on milestones controlled by a utility, MISO, or transmission provider, or on the timing of a third party's processing or approval.",
+      "concern": "Customers do not control those dates.",
+      "bins": [
+        "topic:existing-load-exemptions"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:compliance-responsibility-chain",
+      "name": "Responsibility should follow control",
+      "stance": "mixed",
+      "description": "A customer should not be liable for equipment run by MISO or a transmission owner.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:load-forecasting",
+      "name": "Forgive honest forecast errors",
+      "stance": "mixed",
+      "description": "New sites lack operating history, so MISO should allow safe harbors.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:operating-requirements",
+      "name": "Explain the ramp limit",
+      "stance": "mixed",
+      "description": "MISO should show why 30 MW per minute is right and count on-site batteries.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:ride-through",
+      "name": "Do not conflict with load-shedding plans",
+      "stance": "mixed",
+      "description": "A site should be free to drop off when a protection scheme calls for it.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:tariff-or-manual",
+      "name": "The manual should not add duties",
+      "stance": "oppose",
+      "description": "Performance limits need FERC review before they can be enforced.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:existing-load-exemptions",
+      "name": "Protect projects with real commitments",
+      "stance": "mixed",
+      "description": "Signed contracts, ordered equipment and construction should count.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260921-5084",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-09-21",
+  "source_text": "sources/filings/text/20260921-5084_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}
