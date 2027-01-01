@@ -1,0 +1,93 @@
+{
+  "accession": "20261023-5181",
+  "filer": "Solar Energy Industries Association and Advanced Energy United",
+  "org_type": "clean_energy",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Two clean energy trade groups ask FERC to reject the plan. They say a utility that competes to supply a new load would also run the contest, that a generator could lose its place if the load leaves, and that overlapping studies are not explained. At a minimum they want an express rule against favoritism.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "competition to serve a new LARS Associated Load is organized and refereed by one of the competitors",
+      "concern": "The referee is also a player.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "the Commission should expressly require nondiscriminatory administration of LARS from the outset.",
+      "concern": "Equal treatment should be written in from the start.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 13
+    },
+    {
+      "id": 3,
+      "text": "a generator could lose the benefit of its expedited interconnection path through no fault of its own.",
+      "concern": "Generators bear the risk that the load leaves.",
+      "bins": [
+        "topic:associated-resource-eligibility"
+      ],
+      "page": 8
+    },
+    {
+      "id": 4,
+      "text": "the filing does not sufficiently explain how reconciliation between the LARS and DPP processes will occur relative to key interconnection milestones",
+      "concern": "It is unclear how the two lines fit together.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 11
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:independent-generator-access",
+      "name": "A competitor referees the contest",
+      "stance": "oppose",
+      "description": "The utility that decides who may apply often wants to build the plant itself.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:associated-resource-eligibility",
+      "name": "Generator loses out if load leaves",
+      "stance": "oppose",
+      "description": "The generator carries the risk of a decision it does not control.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Overlapping studies are not explained",
+      "stance": "oppose",
+      "description": "The filing does not say how results from the two study lines will be reconciled.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "protest-er27-25-seia-united",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/text/abeyance/protest-er27-25-seia-united.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

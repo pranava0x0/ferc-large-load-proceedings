@@ -1,0 +1,85 @@
+{
+  "accession": "20260918-5333",
+  "filer": "Iowa Office of Consumer Advocate, Illinois and Michigan attorneys general and other consumer groups",
+  "org_type": "consumer_advocate",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "Consumer advocates from several MISO states oppose the exemptions for existing and planned large loads. They say about 30 gigawatts would escape some or all of the rules, and other customers would pay for the grid fixes. They want the rules to cover any new large load that starts after December 4, 2026.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The proposal fully or partially exempts approximately 30 gigawatts of existing and in-flight capacity based on an arbitrary date.",
+      "concern": "The exemptions are very large.",
+      "bins": [
+        "topic:existing-load-exemptions"
+      ],
+      "page": null
+    },
+    {
+      "id": 2,
+      "text": "Large Loads have reliability impacts regardless of operational date.",
+      "concern": "Start date does not change the risk.",
+      "bins": [
+        "topic:existing-load-exemptions"
+      ],
+      "page": null
+    },
+    {
+      "id": 3,
+      "text": "This will force captive ratepayers to subsidize the integration of Large Loads, violating the core principles of cost causation.",
+      "concern": "Households would cover the cost.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": null
+    },
+    {
+      "id": 4,
+      "text": "Large Load customers, and not other customers, should bear the risk if the load does not materialize as planned.",
+      "concern": "The large load should carry the risk.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": null
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:existing-load-exemptions",
+      "name": "Reject the large load exemptions",
+      "stance": "oppose",
+      "description": "Sites affect reliability no matter when they start, and the cutoff date is arbitrary.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Other customers would pay for fixes",
+      "stance": "oppose",
+      "description": "Upgrades made to cushion the grid would be billed to everyone instead of the site that caused them.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "filing-20260918-5333",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-09-18",
+  "source_text": "sources/text/abeyance/filing-20260918-5333.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

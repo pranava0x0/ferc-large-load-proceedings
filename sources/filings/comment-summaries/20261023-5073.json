@@ -1,0 +1,86 @@
+{
+  "accession": "20261023-5073",
+  "filer": "Mississippi and Louisiana Public Service Commissions",
+  "org_type": "state_commission",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "The Mississippi and Louisiana regulators support the plan. They say a joint study of load and generation can avoid duplicate upgrades, and that making it permanent gives developers the certainty to choose sites and raise money.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Making LARS a permanent process is reasonable because it provides certainty needed to site and finance large load-and-generation pairings.",
+      "concern": "A lasting process helps projects get built.",
+      "bins": [
+        "topic:permanent-or-temporary-process"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "By studying load and its paired generation together, MISO can identify combined transmission solutions, avoid duplicative and costly upgrades, and produce an outcome in approximately 120 days.",
+      "concern": "One study avoids paying for the same fix twice.",
+      "bins": [
+        "pr:cost",
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "it allows no more than ten generation/load pairs per study period to be evaluated, and allows for only three study periods per year.",
+      "concern": "The number of studies each year is limited.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Joint study is reasonable and quick",
+      "stance": "support",
+      "description": "The process coordinates studies for loads above 200 MW and the plants built for them, with a limit on how many are studied.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Pairing can lower upgrade costs",
+      "stance": "support",
+      "description": "Studying each side alone may call for upgrades the pair does not need.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:permanent-or-temporary-process",
+      "name": "A permanent process gives certainty",
+      "stance": "support",
+      "description": "Developers need to know the process will still exist when they seek sites and financing.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "comments-er27-25-southern-regulators",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/text/abeyance/comments-er27-25-southern-regulators.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

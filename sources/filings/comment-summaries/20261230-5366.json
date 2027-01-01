@@ -1,0 +1,161 @@
+{
+  "accession": "20261230-5366",
+  "filer": "Electric Power Supply Association and New England Power Generators Association",
+  "org_type": "generator_ipp",
+  "target": "ISO-NE's large load filing (ER27-484)",
+  "overall_summary": "Two power generator groups ask FERC to reject ISO-NE's large load plan. They say it makes new loads of 50 MW or more bring new power supply or accept being cut off when prices reach $250 per MWh, which intrudes on state authority and treats equal customers and existing power plants unfairly.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Sorting retail customers by end use and assigning them different terms of service is exactly what the FPA reserves to the States.",
+      "concern": "States decide terms for retail customers.",
+      "bins": [
+        "th:retail",
+        "rg:isone"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "Consider two 50 MW loads connected to the same substation, one a new factory and the other a new hospital expansion. The transmission system cannot tell them apart.",
+      "concern": "The grid sees equal loads as equal.",
+      "bins": [
+        "th:retail",
+        "th:adequacy"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "It requires the retail customer itself to sign a federal pro forma agreement as a condition of service",
+      "concern": "Customers must sign a federal contract to get service.",
+      "bins": [
+        "pr:cost",
+        "th:retail"
+      ],
+      "page": 16
+    },
+    {
+      "id": 4,
+      "text": "A choice limited to options that are each worse than what similarly situated customers receive does not cure discrimination.",
+      "concern": "Two bad options are not a free choice.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 10
+    },
+    {
+      "id": 5,
+      "text": "ISO-NE thus proposes to curtail load when the system is in a position to reliably serve that load.",
+      "concern": "The trigger cuts loads when power is available.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 12
+    },
+    {
+      "id": 6,
+      "text": "yet only new Large Loads are carved out and told to bring their own capacity.",
+      "concern": "Only new large loads carry the duty.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 23
+    },
+    {
+      "id": 7,
+      "text": "Yet ISO-NE does not justify why “new” capacity is different from existing generation when existing and new resources provide the very same capacity product.",
+      "concern": "Existing plants should be allowed to serve new loads.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 31
+    },
+    {
+      "id": 8,
+      "text": "The Commission should reject the proposal and allow that work to proceed.",
+      "concern": "FERC should reject the plan.",
+      "bins": [
+        "rg:isone"
+      ],
+      "page": 18
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "The plan regulates retail customers",
+      "stance": "oppose",
+      "description": "It sorts retail customers by use and binds them to federal terms, which is a job for the states.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "New supply mandate singles out new loads",
+      "stance": "oppose",
+      "description": "Large and small loads need the same capacity, and existing plants provide the same product as new ones.",
+      "quote_ids": [
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "pr:flex",
+      "name": "Non-firm service is not a real choice",
+      "stance": "oppose",
+      "description": "New large loads cannot take ordinary service, and the $250 trigger cuts them when the system is not short.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Customers are forced into a 40-year contract",
+      "stance": "oppose",
+      "description": "FERC never found that agreements with the retail customer are necessary.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "rg:isone",
+      "name": "Reject the plan and start again",
+      "stance": "oppose",
+      "description": "New England has few large loads yet, so there is time to write a lawful plan.",
+      "quote_ids": [
+        1,
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261230-5366",
+  "proceeding": "isone-large-load",
+  "docket": "ER27-484-000",
+  "filed": "2026-12-30",
+  "source_text": "sources/filings/text/20261230-5366_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex"
+    ],
+    "th": [
+      "adequacy",
+      "retail"
+    ],
+    "rg": [
+      "isone"
+    ]
+  }
+}

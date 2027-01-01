@@ -1,0 +1,76 @@
+{
+  "accession": "20261023-5096",
+  "filer": "Alliant Energy and Consumers Energy",
+  "org_type": "transmission_owner",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Alliant and Consumers Energy support the plan as a practical way to meet fast load growth. They say planning the grid around a load and its generator together avoids duplicate upgrades and lowers costs for customers.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "This integrated approach will enable MISO to identify optimized transmission solutions, eliminate duplicative or unnecessarily expensive upgrades, and help deliver lower-cost outcomes for customers.",
+      "concern": "Joint studies should save customers money.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "The LARS Proposal provides a path to avoid studying qualifying large loads and associated generation through separate processes using different assumptions and on different schedules that may produce different transmission solutions.",
+      "concern": "Separate studies can give conflicting answers.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "LARS is intended for specific load-generation pairings with contractual arrangements and shovel-ready conditions, rather than as an alternative fast-track interconnection queue for generators serving general system load.",
+      "concern": "The process is only for ready, paired projects.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Plan for load and generation together",
+      "stance": "support",
+      "description": "Separate studies use different assumptions and dates and can reach different answers.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Joint planning lowers customer costs",
+      "stance": "support",
+      "description": "One integrated study avoids duplicate or needlessly expensive upgrades.",
+      "quote_ids": [
+        1
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "comments-er27-25-alliant-consumers",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/text/abeyance/comments-er27-25-alliant-consumers.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

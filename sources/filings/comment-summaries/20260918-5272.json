@@ -1,0 +1,119 @@
+{
+  "accession": "20260918-5272",
+  "filer": "Central Municipal Power Agency/Services, Indiana Municipal Power Agency, Missouri Joint Municipal Electric Utility Commission and WPPI Energy",
+  "org_type": "transmission_owner",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "Four public power agencies want two points made clear. The rules should cover only loads connected to the transmission system, and utilities should be able to hand compliance duties to the large load by contract. They say small utilities cannot absorb the cost of being the go-between.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO should confirm that its proposed requirements apply only to those Large Loads directly connected to the MISO Transmission System.",
+      "concern": "Leave out loads on distribution lines.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "imposing requirements on distribution-level interconnections would go far beyond the careful and deliberate approach taken in the Commission’s Show Cause Order",
+      "concern": "FERC's order did not go that far.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 8
+    },
+    {
+      "id": 3,
+      "text": "it is critical that Transmission Customers can enter into agreements that assign Large Loads the primary role for actually complying with the new requirements.",
+      "concern": "Contracts should settle who complies.",
+      "bins": [
+        "topic:compliance-responsibility-chain"
+      ],
+      "page": 12
+    },
+    {
+      "id": 4,
+      "text": "Smaller utilities are unable to spread the significant costs and personnel needed to perform these specialized tasks in a rapidly evolving terrain.",
+      "concern": "Small systems cannot absorb the cost.",
+      "bins": [
+        "topic:compliance-burden"
+      ],
+      "page": 10
+    },
+    {
+      "id": 5,
+      "text": "it would be inappropriate to impose additional consequences or other unduly punitive penalties (such as financial penalties) on the Transmission Customer",
+      "concern": "Do not fine the utility.",
+      "bins": [
+        "topic:curtailment-noncompliance-penalties"
+      ],
+      "page": 13
+    },
+    {
+      "id": 6,
+      "text": "MISO should play a central role in making sure that Large Loads fully comprehend these requirements",
+      "concern": "MISO should talk to large loads directly.",
+      "bins": [
+        "topic:compliance-responsibility-chain"
+      ],
+      "page": 14
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:large-load-definition",
+      "name": "Cover transmission-connected loads only",
+      "stance": "mixed",
+      "description": "The definition could be read to reach loads on local distribution lines.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:compliance-responsibility-chain",
+      "name": "Let large loads take on compliance",
+      "stance": "mixed",
+      "description": "Contracts that assign duties to the load should be enough to show compliance.",
+      "quote_ids": [
+        3,
+        6
+      ]
+    },
+    {
+      "key": "topic:compliance-burden",
+      "name": "Small utilities need protection",
+      "stance": "mixed",
+      "description": "Equipment and staff costs would fall hardest on small public systems.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "topic:curtailment-noncompliance-penalties",
+      "name": "No fines for a customer's failure",
+      "stance": "oppose",
+      "description": "Remedies should fix the reliability problem at the load instead of punishing the utility.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "filing-20260918-5272",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-09-18",
+  "source_text": "sources/text/abeyance/filing-20260918-5272.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

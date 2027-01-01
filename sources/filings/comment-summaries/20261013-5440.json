@@ -1,0 +1,177 @@
+{
+  "accession": "20261013-5440",
+  "filer": "MISO",
+  "org_type": "rto_iso",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "MISO answers the comments and asks FERC to approve the rules as filed. It says the tariff holds the core duties while the manual holds technical details that will keep changing. It defends its 50 MW threshold, its exemptions, and short-term forecasts for every large load, and says it can still step in when an exempt load harms the grid.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "continued use of BPMs for technical implementation is a feature of the framework, not a defect.",
+      "concern": "MISO stands by its manuals.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 33
+    },
+    {
+      "id": 2,
+      "text": "It does not require every engineering parameter, data format, testing protocol, or implementation procedure to be frozen in a filed tariff.",
+      "concern": "Not every detail must be filed.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 22
+    },
+    {
+      "id": 3,
+      "text": "The 50 MW threshold is technically sound, regionally appropriate, operationally necessary, and administratively clear.",
+      "concern": "MISO defends its size test.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 11
+    },
+    {
+      "id": 4,
+      "text": "These milestones are preferable to a project-by-project inquiry into private commercial commitments.",
+      "concern": "Fixed dates are easier to apply.",
+      "bins": [
+        "topic:existing-load-exemptions"
+      ],
+      "page": 16
+    },
+    {
+      "id": 5,
+      "text": "The transition provisions also do not create an absolute or perpetual reliability exemption.",
+      "concern": "Exemptions can end.",
+      "bins": [
+        "topic:existing-load-exemptions",
+        "topic:ride-through"
+      ],
+      "page": 19
+    },
+    {
+      "id": 6,
+      "text": "The transition provisions do not require MISO to await actual harm before exercising its existing reliability authority.",
+      "concern": "MISO can act early.",
+      "bins": [
+        "topic:ride-through"
+      ],
+      "page": 20
+    },
+    {
+      "id": 7,
+      "text": "The purpose of the five-minute data is not to presume that every industrial load behaves like a data center",
+      "concern": "Forecasts give operators a view ahead.",
+      "bins": [
+        "topic:load-forecasting"
+      ],
+      "page": 31
+    },
+    {
+      "id": 8,
+      "text": "MISO generally lacks contractual privity with the Large Load itself.",
+      "concern": "MISO deals with the utility.",
+      "bins": [
+        "topic:compliance-responsibility-chain"
+      ],
+      "page": 27
+    },
+    {
+      "id": 9,
+      "text": "it does not purport to resolve the distinct questions of transmission-service design, study processes, or cost allocation identified in the Show Cause Order.",
+      "concern": "Costs are for another case.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 20
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:tariff-or-manual",
+      "name": "Core duties filed, details in manuals",
+      "stance": "support",
+      "description": "Ramp, ride-through and monitoring settings must adapt as equipment and standards change.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:large-load-definition",
+      "name": "50 MW at one substation is clear",
+      "stance": "support",
+      "description": "The test uses size, location and common control, so no voltage limit is needed.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:existing-load-exemptions",
+      "name": "Dates are fairer than contract reviews",
+      "stance": "support",
+      "description": "MISO says it cannot judge private contracts across 15 states.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:ride-through",
+      "name": "MISO can still act on exempt loads",
+      "stance": "support",
+      "description": "Exemptions end where a load has a material adverse effect on the grid.",
+      "quote_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "key": "topic:load-forecasting",
+      "name": "All large loads should forecast",
+      "stance": "support",
+      "description": "Operators need to see demand ahead to keep supply and use in balance.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "topic:compliance-responsibility-chain",
+      "name": "The transmission customer is responsible",
+      "stance": "support",
+      "description": "MISO has no contract with the large load itself, but agreements can show compliance.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Cost shifting is for a later filing",
+      "stance": "support",
+      "description": "This case covers operations, and cost rules come separately.",
+      "quote_ids": [
+        9
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "filing-20261013-5440",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-10-13",
+  "source_text": "sources/text/abeyance/filing-20261013-5440.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

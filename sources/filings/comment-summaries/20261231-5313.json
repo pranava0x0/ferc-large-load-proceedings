@@ -1,0 +1,139 @@
+{
+  "accession": "20261231-5313",
+  "filer": "DCR Transmission",
+  "org_type": "transmission_owner",
+  "target": "Protests of its large load filing (ER27-512)",
+  "overall_summary": "DCR Transmission, which owns one line between Arizona and California, defends its large load rules against the big utilities and public agencies. It says customers pay for upgrades up front, and it promises to lengthen the period in which it can take refunds back. It says CAISO should run any minimum-payment agreement.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Large Load Customers fund every Network Upgrade up-front",
+      "concern": "The large load pays first.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "a Large Load that never reaches commercial operation is not reimbursed, and its upgrade costs do not enter rates.",
+      "concern": "Ratepayers do not pay for loads that never arrive.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 9
+    },
+    {
+      "id": 3,
+      "text": "Because reimbursement is paid in levelized installments over five to twenty years, termination forfeits every installment not yet paid",
+      "concern": "Ending the agreement ends the refunds.",
+      "bins": [
+        "pr:cost",
+        "th:credit"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "There will be no double-recovery of clawed back amounts.",
+      "concern": "Money taken back is credited to customers.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 8
+    },
+    {
+      "id": 5,
+      "text": "DCRT agrees that the claw-back should last as long as reimbursements are being paid and presented for recovery in DCRT’s rate cases.",
+      "concern": "The company accepts a criticism and will extend the take-back period.",
+      "bins": [
+        "th:credit"
+      ],
+      "page": 8
+    },
+    {
+      "id": 6,
+      "text": "neither PG&E nor SCE explains why the CAISO should not be developing a common cost allocation agreement to be applied by all PTOs.",
+      "concern": "One CAISO agreement should apply to every owner.",
+      "bins": [
+        "topic:caiso-role",
+        "rg:caiso"
+      ],
+      "page": 5
+    },
+    {
+      "id": 7,
+      "text": "the Commission should accept the CAISO and PTO Large Load filings and convene a technical conference to resolve disputed questions and issues.",
+      "concern": "Accept now and sort out differences in a conference.",
+      "bins": [
+        "rg:caiso"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Customers fund upgrades before construction",
+      "stance": "support",
+      "description": "The large load pays up front, upgrade costs reach rates only after it enters service, and refunds stop if the agreement ends.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Longer take-back period for refunds",
+      "stance": "support",
+      "description": "The company will hold security until a year after refunds end and credit any excess to customers.",
+      "quote_ids": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "topic:caiso-role",
+      "name": "CAISO should run common agreements",
+      "stance": "neutral",
+      "description": "One agreement administered by CAISO would be better than different terms from each transmission owner.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "rg:caiso",
+      "name": "Accept the filings, then hold a conference",
+      "stance": "support",
+      "description": "FERC should accept the California filings and settle open questions in a technical conference.",
+      "quote_ids": [
+        6,
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261231-5313",
+  "proceeding": "caiso-large-load",
+  "docket": "ER27-512-000",
+  "filed": "2026-12-31",
+  "source_text": "sources/filings/text/20261231-5313_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit"
+    ],
+    "rg": [
+      "caiso"
+    ]
+  }
+}

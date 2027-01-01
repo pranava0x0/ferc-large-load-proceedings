@@ -1,0 +1,137 @@
+{
+  "accession": "20261125-5114",
+  "filer": "Clean Energy Advocates",
+  "org_type": "clean_energy",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Clean energy groups answer MISO with an engineer's testimony. They say the way MISO sorts upgrades takes them out of the generator's bill, that one state's regulator cannot undo costs charged in another state, and that several projects could count on the same spare grid capacity.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the appearance of the violation in the load study removes that upgrade from the generator-interconnection category altogether.",
+      "concern": "The order of studies shifts the bill.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "LARS contains no comparable contribution-based allocation among its separately studied generators.",
+      "concern": "Generators do not share costs by how much they cause.",
+      "bins": [
+        "pr:cost",
+        "pr:study"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "the Minnesota regulator has no authority over the North Dakota utility’s transmission rates.",
+      "concern": "One state cannot fix another state's rates.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "Nothing requires the ten applications in a study period to occupy different LRZs or affect different constraints.",
+      "concern": "Projects in one round may overlap.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "MISO fails to provide any record evidence that overallocation of headroom would be rare.",
+      "concern": "MISO has not shown that double counting is rare.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 13
+    },
+    {
+      "id": 6,
+      "text": "Additionally, LARS has no restudy process.",
+      "concern": "Results are not checked again when conditions change.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 15
+    },
+    {
+      "id": 7,
+      "text": "there will be a two-and-a-half-month gap between that date and the proposed effective date for the related cost-recovery agreements and LLPR",
+      "concern": "The process would start before its cost rules.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 18
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Sorting order decides who pays",
+      "stance": "oppose",
+      "description": "If an upgrade shows up in the load study, the generator never pays for it.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Overlapping studies use the same room",
+      "stance": "oppose",
+      "description": "Up to ten projects may be studied at once without checking how they affect each other.",
+      "quote_ids": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "States cannot reach other states' rates",
+      "stance": "oppose",
+      "description": "Costs in a zone that crosses state lines are beyond any one regulator.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Cost rules arrive after the process starts",
+      "stance": "oppose",
+      "description": "Projects could enter before the related protections take effect.",
+      "quote_ids": [
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261125-5114",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-11-25",
+  "source_text": "sources/filings/text/20261125-5114_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "procedure",
+      "retail"
+    ],
+    "rg": []
+  }
+}

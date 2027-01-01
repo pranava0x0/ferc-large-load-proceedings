@@ -1,0 +1,41 @@
+{
+ "slug": "rec-20261229-3042",
+ "plain": "FERC is letting a Southwest utility change how it divides the cost of power plants among its wholesale customers, but not yet. The change waits until June 2027, and the utility may have to give money back. A cooperative says new data centers are driving the utility’s costs. The utility says higher winter reserve rules are. A judge will first try to broker a deal.",
+ "summary": "FERC accepts SWEPCO’s switch from a summer-only to an annual four-month peak demand charge in five wholesale power agreements. It suspends the change for the five-month maximum, to June 1, 2027, subject to refund, and sets every issue for hearing after settlement talks.",
+ "points": [
+  {
+   "point": "FERC’s first look found the change had not been shown to be just and reasonable.",
+   "quote": "SWEPCO’s proposed revisions to the Agreements have not been shown to be just and reasonable",
+   "pg": 1
+  },
+  {
+   "point": "FERC said the change may bring in substantially excessive revenue, so it used the longest suspension.",
+   "quote": "SWEPCO’s proposed revisions may yield substantially excessive revenues and thus suspend them for five months",
+   "pg": 1
+  },
+  {
+   "point": "The new charge starts June 1, 2027, subject to refund, with all issues open.",
+   "quote": "to become effective June 1, 2027, subject to refund, and set all issues for hearing and settlement judge procedures",
+   "pg": 1
+  },
+  {
+   "point": "The cooperative pointed to contracts SWEPCO has signed with three data centers.",
+   "quote": "SWEPCO has signed new large load contracts associated with three data centers",
+   "pg": 1
+  },
+  {
+   "point": "SWEPCO answered that winter capacity rules drive its costs, with or without new load.",
+   "quote": "it must acquire more capacity in the winter even if it does not add any new load",
+   "pg": 1
+  }
+ ],
+ "throughLine": {
+  "relation": "context",
+  "anchors": [],
+  "text": "A dispute over who pays for winter capacity in SPP, with new data centers as the argument. It is a wholesale rate case, not an answer to a show cause order."
+ },
+ "themes": [
+  "retail",
+  "adequacy"
+ ]
+}

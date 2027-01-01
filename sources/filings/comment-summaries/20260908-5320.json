@@ -1,0 +1,125 @@
+{
+  "accession": "20260908-5320",
+  "filer": "Microsoft Corporation",
+  "org_type": "data_center",
+  "target": "American Transmission Company's large load planning rules (ER26-3531)",
+  "overall_summary": "Microsoft, which is building a data center campus in Wisconsin, protests American Transmission Company's planning rules. It says large customers that end up paying have no seat in the planning process, that the company keeps too much discretion, and that the contracts it requires are not filed as standard forms.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "ATC’s proposed local planning reforms do not give stakeholders like Microsoft a meaningful role, or even opportunity, to provide input into the planning process",
+      "concern": "Large customers have no real say.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "At the bare minimum, the large retail customer should be provided with the “results of [ATC’s] study or assessment”",
+      "concern": "Customers should at least see the study.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "Nowhere in Attachment FF-ATCLLC are readiness requirements actually specified",
+      "concern": "Key requirements are not written in the rules.",
+      "bins": [
+        "topic:utility-discretion"
+      ],
+      "page": 8
+    },
+    {
+      "id": 4,
+      "text": "ATC introduces a level of discretion that creates a substantial risk that similarly situated customers may be offered materially different terms and conditions.",
+      "concern": "Similar customers could get different deals.",
+      "bins": [
+        "topic:standard-agreement-terms",
+        "topic:utility-discretion"
+      ],
+      "page": 11
+    },
+    {
+      "id": 5,
+      "text": "the terms governing those arrangements should be set in Commission-approved pro forma agreements rather than through individualized negotiations or website-posted contracts that may change over time.",
+      "concern": "FERC should approve standard contracts.",
+      "bins": [
+        "topic:standard-agreement-terms"
+      ],
+      "page": 12
+    },
+    {
+      "id": 6,
+      "text": "Microsoft respectfully requests that the Commission initiate hearing and settlement judge procedures in this proceeding",
+      "concern": "Microsoft wants settlement talks.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 13
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Large customers are left out of planning",
+      "stance": "oppose",
+      "description": "Customers who pay for the facilities cannot join planning meetings, see study results or use the dispute process.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:utility-discretion",
+      "name": "Too much room for judgment",
+      "stance": "oppose",
+      "description": "Readiness requirements are not written down, and criteria can change the moment they are posted.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "topic:standard-agreement-terms",
+      "name": "Required contracts should be standard forms",
+      "stance": "oppose",
+      "description": "Terms negotiated one by one could treat similar customers differently.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Send it to settlement talks",
+      "stance": "oppose",
+      "description": "A hearing and settlement judge would let customers help fix the rules.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260908-5320",
+  "proceeding": "atc-large-load",
+  "docket": "ER26-3531-000",
+  "filed": "2026-09-08",
+  "source_text": "sources/filings/text/20260908-5320_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

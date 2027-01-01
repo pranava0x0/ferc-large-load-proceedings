@@ -1,0 +1,97 @@
+{
+  "accession": "20261214-5464",
+  "filer": "MISO",
+  "org_type": "rto_iso",
+  "target": "MISO's zero-injection interconnection service (ER26-3552)",
+  "overall_summary": "MISO opposes joining its three large load filings into one case. It says the filings work together but raise different questions, that joining them would delay the zero-injection service, and that the study models will be lined up between processes.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the motion to consolidate will significantly delay the consideration of these proposals",
+      "concern": "Joining the cases costs time.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "Consolidation should not be a tool for allowing specific protestors another opportunity to reprise objections already reflected in the robust records of independent Commission proceedings.",
+      "concern": "The objections are already on record.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "consolidating these proceedings will delay the ZGIA proposal, which is the furthest along procedurally",
+      "concern": "The zero-injection case is closest to a decision.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 9
+    },
+    {
+      "id": 4,
+      "text": "LARS is incorporated into the LLPR study process, and the impact to the models and studies will be aligned between the LARS and LLPR processes.",
+      "concern": "The large load studies will share models.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 12
+    },
+    {
+      "id": 5,
+      "text": "As MISO moves the DPP study process closer to being completed on an annual basis, the risk of overallocation will be significantly reduced.",
+      "concern": "Faster queue cycles reduce double counting.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 13
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:procedure",
+      "name": "Keep the three cases separate",
+      "stance": "support",
+      "description": "Joining them would slow the proposals and reopen arguments already made in each case.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Study processes will be aligned",
+      "stance": "support",
+      "description": "Models will match between the large load studies, and yearly queue cycles cut the risk of double counting.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261214-5464",
+  "proceeding": "miso-zgia",
+  "docket": "ER26-3552-000",
+  "filed": "2026-12-14",
+  "source_text": "sources/filings/text/20261214-5464_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

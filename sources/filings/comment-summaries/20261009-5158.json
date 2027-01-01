@@ -1,0 +1,113 @@
+{
+  "accession": "20261009-5158",
+  "filer": "MISO",
+  "org_type": "rto_iso",
+  "target": "American Transmission Company's large load planning rules (ER26-3531)",
+  "overall_summary": "MISO says American Transmission Company's offer does not fix the problem, because local rules would still override regional ones. It wants its own rules to be a minimum that the company can exceed, and says it would accept a transition period until those rules are approved.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "would result in ATC’s criteria preempting – not supplementing - MISO’s IRR criteria.",
+      "concern": "Local rules would push out regional ones.",
+      "bins": [
+        "topic:overlap-with-regional-rules"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "planning criteria must be supplemental to the uniform process and cannot overrule MISO’s baseline requirements.",
+      "concern": "Regional rules should be the floor.",
+      "bins": [
+        "topic:overlap-with-regional-rules"
+      ],
+      "page": 7
+    },
+    {
+      "id": 3,
+      "text": "ATC did not address MISO’s need for direct operational visibility into ATC large loads.",
+      "concern": "MISO still cannot see these loads directly.",
+      "bins": [
+        "topic:real-time-visibility"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "how will ATC’s proposal prevent cost shifts associated with loads between 50 MW – 100 MW",
+      "concern": "Mid-sized loads have no cost protection.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 6
+    },
+    {
+      "id": 5,
+      "text": "ATC could be allowed to utilize its rules for projects submitted prior to when MISO’s requirements are effective and continue to use its local planning criteria to supplement, not supplant, MISO requirements thereafter.",
+      "concern": "Early projects could use local rules.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 7
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:overlap-with-regional-rules",
+      "name": "Local rules should add and never override",
+      "stance": "oppose",
+      "description": "Using MISO's rules only where the company has none would let local rules win every time they overlap.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:real-time-visibility",
+      "name": "Live data is still missing",
+      "stance": "oppose",
+      "description": "The company's answer did not address MISO's need for direct information from large loads.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Different thresholds could shift costs",
+      "stance": "oppose",
+      "description": "Cost rules starting at 100 MW leave loads of 50 to 100 MW uncovered.",
+      "quote_ids": [
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "A transition period is acceptable",
+      "stance": "mixed",
+      "description": "The company could use its own rules for projects filed before MISO's take effect.",
+      "quote_ids": [
+        5
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261009-5158",
+  "proceeding": "atc-large-load",
+  "docket": "ER26-3531-000",
+  "filed": "2026-10-09",
+  "source_text": "sources/filings/text/20261009-5158_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "accession": "20261002-5120",
+  "filer": "Large Energy Users, a group of six industrial customer associations",
+  "org_type": "industrial",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "The industrial customer groups defend the exemptions for existing large loads against protests from environmental and consumer groups. They say long-running factories are not causing the new reliability problems, and that cost shifting belongs in MISO's later filing.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "strike a balance between managing reliability issues caused by new Large Loads, while protecting commercial certainty for existing manufacturers and industrial customers.",
+      "concern": "The exemptions are fair.",
+      "bins": [
+        "topic:existing-load-exemptions"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "those longstanding existing loads do not present the same reliability concerns associated with the electrical characteristics",
+      "concern": "Older plants carry less risk.",
+      "bins": [
+        "topic:non-computational-load-requirements"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "the Consumer Interest Advocates generically assert a reliability threat caused by existing customers",
+      "concern": "The protest lacks proof.",
+      "bins": [
+        "topic:non-computational-load-requirements"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "these concerns are more appropriately addressed in a future filing specifically focused on cost shifting risk among transmission customers.",
+      "concern": "Take up costs later.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:existing-load-exemptions",
+      "name": "Keep the exemptions for existing loads",
+      "stance": "support",
+      "description": "Protecting current customers follows FERC's order and supports factory investment.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:non-computational-load-requirements",
+      "name": "Old factories are not the problem",
+      "stance": "support",
+      "description": "Protesters have not shown that existing plants cause the reliability risks.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Cost shifting belongs in another case",
+      "stance": "support",
+      "description": "MISO plans a separate filing on who pays for large loads.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "filing-20261002-5120",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-10-02",
+  "source_text": "sources/text/abeyance/filing-20261002-5120.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

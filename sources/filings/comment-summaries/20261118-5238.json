@@ -1,0 +1,93 @@
+{
+  "accession": "20261118-5238",
+  "filer": "Geronimo Power",
+  "org_type": "generator_ipp",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Geronimo Power answers MISO and asks FERC to reject the plan, with leave to refile. It says financial power contracts are as firm as physical ones, that sites shared with a load should qualify, and that grid owners keep a veto over where projects connect.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "A long-term virtual PPA provides the same level of commercial certainty as a long-term physical PPA",
+      "concern": "Financial contracts show real commitment.",
+      "bins": [
+        "topic:associated-resource-eligibility"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "MISO should not be permitted to design LARS around the electrical proximity of load and generation and then exclude the very pairings that have the closest electrical proximity",
+      "concern": "The closest pairs are shut out.",
+      "bins": [
+        "pr:colo"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "site control and a transmission owner veto are different things.",
+      "concern": "Land rights do not require the owner's consent.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 8
+    },
+    {
+      "id": 4,
+      "text": "MISO offers no justification for placing the consequences of that unilateral decision on the interconnection customer",
+      "concern": "Generators would pay for a choice others make.",
+      "bins": [
+        "topic:associated-resource-eligibility"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:associated-resource-eligibility",
+      "name": "Financial contracts are just as firm",
+      "stance": "oppose",
+      "description": "A long-term financial contract shows the same commitment as a physical one.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "pr:colo",
+      "name": "Shared sites should qualify",
+      "stance": "oppose",
+      "description": "The plan rests on closeness but leaves out the closest pairs of all.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:independent-generator-access",
+      "name": "Grid owners hold a veto",
+      "stance": "oppose",
+      "description": "Needing the owner's consent is different from showing control of the land.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261118-5238",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-11-18",
+  "source_text": "sources/filings/text/20261118-5238_001.txt",
+  "lenses": {
+    "pr": [
+      "colo"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

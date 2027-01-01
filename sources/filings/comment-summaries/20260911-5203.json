@@ -1,0 +1,143 @@
+{
+  "accession": "20260911-5203",
+  "filer": "Organization of MISO States",
+  "org_type": "state_assoc",
+  "target": "MISO's zero-injection interconnection service (ER26-3552)",
+  "overall_summary": "The group of state regulators in the MISO region gives conditional support. It wants the no-injection limit enforced as a reliability rule, the same-substation limit kept, and existing customers protected from added costs. It says state rules on generation and load must stay in force.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "That limitation must be treated as a reliability requirement, not merely a contractual condition.",
+      "concern": "Staying at zero injection is a safety rule.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "OMS remains concerned that financial penalties alone may not adequately protect against inadvertent injection, no matter how momentary or transitory.",
+      "concern": "Fines may not be enough.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "OMS supports this narrow approach and recommends that the Commission retain the common-substation limitation.",
+      "concern": "Keep the same-substation rule.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "the costs of that incremental need should not automatically shift to existing transmission customers.",
+      "concern": "Others should not pick up the bill.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 7
+    },
+    {
+      "id": 5,
+      "text": "associated load cannot be treated as though it has disappeared simply because it is served in part or in whole by on-site generation.",
+      "concern": "The load still relies on the grid.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 8
+    },
+    {
+      "id": 6,
+      "text": "must not allow a ZGIA resource to circumvent or obtain an advantage over interconnection customers already participating in the DPP queue.",
+      "concern": "No jumping ahead in line.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 10
+    },
+    {
+      "id": 7,
+      "text": "nothing in the ZGIA Filing shall supplant state and local rules regarding generation and load application, approval, and interconnection processes.",
+      "concern": "State and local rules still apply.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 3
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:proximate",
+      "name": "Support for a narrow service",
+      "stance": "support",
+      "description": "The states back the plan if it stays limited to loads and generators at one substation.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:operating-requirements",
+      "name": "Treat the injection limit as reliability",
+      "stance": "mixed",
+      "description": "Money penalties alone may not prevent even a brief flow of power onto the grid.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Existing customers should not pay",
+      "stance": "mixed",
+      "description": "The cost of serving the load when its generator is off should not shift to others.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "No advantage over the main queue",
+      "stance": "mixed",
+      "description": "Projects should not use the service to get ahead of those already waiting.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "State rules stay in force",
+      "stance": "support",
+      "description": "States keep their say over generation, load and interconnection approvals.",
+      "quote_ids": [
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "filing-20260911-5203",
+  "proceeding": "miso-zgia",
+  "docket": "ER26-3552-000",
+  "filed": "2026-09-11",
+  "source_text": "sources/text/abeyance/filing-20260911-5203.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "proximate",
+      "study"
+    ],
+    "th": [
+      "retail"
+    ],
+    "rg": []
+  }
+}

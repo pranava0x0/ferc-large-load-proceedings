@@ -1,0 +1,1927 @@
+--- PAGE 1 ---
+Donald A. Kaplan 
+Partner 
+don.kaplan@klgates.com 
+T +1 202 661 6266 
+F +1 202 778 9100 
+  
+ 
+K&L GATES LLP 
+ 
+1601 K STREET NW   WASHINGTON   DC 20006 
+ 
+T +1 202 778 9000  F +1 202 778 9100  klgates.com 
+  
+ 
+December 30, 2026 
+ 
+VIA ELECTRONIC FILING 
+Debbie-Anne A. Reese 
+Secretary 
+Federal Energy Regulatory Commission 
+888 First Street, N.E. 
+Washington, D.C. 20426 
+Re:  
+Amendments to the Consolidated Transmission Owners Agreement 
+Docket No. ER27-____-000 
+Dear Secretary Reese, 
+Pursuant to Section 205 of the Federal Power Act (“FPA”), Part 35 of the Federal Energy 
+Regulatory Commission’s (“Commission” or “FERC”) regulations, and Section 8.5.1 of the 
+Consolidated Transmission Owners Agreement (“CTOA”), the PJM Interconnection, L.L.C. 
+(“PJM”) Transmission Owners (“PJM Transmission Owners”) hereby submit amendments to the 
+CTOA, Rate Schedule FERC No. 42 (“CTOA Amendments”).1  The CTOA Amendments: (i) 
+implement the components of the Members Term Sheet as applicable to the CTOA and as 
+approved on September 30, 2026,2 particularly the transfer of the Regional Transmission 
+Expansion Planning Protocol (“Planning Protocol”) from the Amended and Restated Operating 
+Agreement of PJM Interconnection, L.L.C. (“Operating Agreement”) to the PJM Open Access 
+ 
+116 U.S.C. § 824d; 18 C.F.R. Part 35 (2026); CTOA § 8.5.1(a).  Capitalized terms not defined herein have 
+the meanings assigned in the CTOA, Tariff, or Operating Agreement, as applicable.  Pursuant to CTOA 
+section 8.5.1(a), the TOA-AC approved these proposed CTOA amendments on November 30, 2026.  
+Pursuant to Order No. 714, this filing is submitted by PJM on behalf of the PJM Transmission Owners as 
+part of an XML filing package that conforms with the Commission’s regulations.  PJM has agreed to make 
+all filings on behalf of the PJM Transmission Owners pursuant to its responsibility to maintain PJM 
+governing documents.  Thus, the PJM Transmission Owners have requested PJM to submit the CTOA 
+Amendments in the eTariff system. 
+2PJM Members Committee, Members Term Sheet (approved Sept. 30, 2026); see also PJM Members 
+Committee, Supplemental Voting Results, Item 01-5.1, at 3 (Sept. 30, 2026) (sector summary vote 
+breakdown), available here: mc-voting-results---agenda-item-01-51---members-amended-term-sheet.pdf
+--- PAGE 2 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 2 
+ 
+ 
+Transmission Tariff (“Tariff”) and the effectuation of “jump ball” FPA Section 205 filings to 
+change the PJM Tariff, Attachment DD, Reliability Pricing Model; (ii) enhance the independence 
+of PJM and strengthen PJM as an institution; (iii) modernize and improve the efficiency of certain 
+processes under the CTOA; and (iv) make certain technical, conforming changes, including those 
+required by the prior three categories. 
+The CTOA Amendments help fulfill the foundational objective articulated by Chairman 
+Swett at the July 23 PJM Governance Technical Conference – “actionable reforms that will allow 
+PJM to operate with speed, transparency, and accountability.”3 Despite the CTOA’s centrality to 
+the execution of PJM’s mission as a Regional Transmission Organization (“RTO”), the CTOA has 
+remained functionally unchanged since 2006, an era wholly unrecognizable from the distinct 
+operational and planning challenges of the present day.  Modernizing the CTOA is accordingly an 
+important step in enhancing PJM’s governance, independence, and its ability to swiftly respond to 
+the Commission’s policy objectives.  Perhaps more significantly, this view is overwhelmingly 
+shared by not only PJM and the PJM Transmission Owners as signatories to the CTOA, but also 
+the broader PJM membership across all five sectors.    
+This filing is submitted in conjunction with PJM’s separate FPA Section 205 filing to 
+implement other aspects of the governance reforms facilitated through the Commission’s Dispute 
+Resolution Procedures,4 and memorialized in the Members Term Sheet, which was endorsed by 
+nearly 85% of the vote by Members at the PJM Members Committee on September 30, 2026.  
+Together, these proposed CTOA Amendments and PJM’s simultaneous Section 205 filing 
+constitute reciprocally contingent packages designed to facilitate PJM’s ability to meet its 
+significant resource adequacy and transmission planning challenges, enhance PJM’s 
+independence, and preserve and improve stakeholder input, including input from the states of the 
+PJM Region. 
+The PJM Transmission Owners request the Commission accept the CTOA Amendments 
+as proposed, with an effective date of March 31, 2027, to align with the effective date of PJM’s 
+contemporaneous submission of the PJM Governance Filing.  The PJM Transmission Owners also 
+request the Commission establish the same comment date for this submission as the PJM 
+Governance Filing, which is requesting a comment date of January 29, 2027. 
+I. 
+INTRODUCTION AND EXECUTIVE SUMMARY 
+For the past three decades, PJM has been operating under the same governing rules and 
+structures.  For most of that time, the governance structure was functional, permitted PJM to 
+address the various challenges it faced, and enabled PJM to maintain reliable, efficient, and 
+ 
+3See PJM Governance and Stakeholder Reforms, Docket No. AD26-7-000, Technical Conference Tr. at 
+10:18–19 (July 23, 2026) (“PJM Governance Technical Conference”). 
+4PJM Governance and Stakeholder Reforms, Docket No. AD26-7-000, Notice Regarding Dispute 
+Resolution Procedures (Aug. 10, 2026) (“August 10 Notice”).  See also PJM Interconnection, L.L.C., 
+Docket No. ER27-___-000, Governance Reform Filing of PJM Interconnection, L.L.C. (Dec. 30, 2026) 
+(“PJM Governance Filing”).
+--- PAGE 3 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 3 
+ 
+ 
+affordable wholesale transmission and power service to its millions of customers.  However, over 
+the last several years that structure has failed to keep pace with changes to the demands faced by 
+PJM, including aging generating resources, an unprecedented increase in demand, and the need to 
+construct transmission to continue the provision of safe and reliable service in light of these 
+changes.   
+That changes to PJM’s governing processes are necessary has been recognized at both the 
+federal and state levels.  In her remarks at the May 12, 2026 PJM Annual Meeting, Chairman Swett 
+made clear that “the status quo is unacceptable and has been for some time,” and that the inability 
+of PJM to move swiftly and independently in certain areas constituted “a serious legitimacy crisis 
+and a signal that confidence in PJM’s decision making has completely eroded.”5  For their part, 
+starting in 2025 the Governors of the PJM states convened conferences to discuss how PJM can 
+more effectively meet the difficult challenges it faces.6  However, real reform began when the 
+Commission convened a PJM Governance Technical Conference and subsequently established the 
+Commission-facilitated PJM Governance Reform Process under the Dispute Resolution Service.  
+That effort resulted in a package of reforms – the Members Term Sheet supported by all five PJM 
+Sectors – aimed at removing the bottleneck to effective action the PJM governance processes had 
+become.  More recently, Congress passed the Bipartisan American Affordability and Jobs Act of 
+2026 (BAAJA or the Act), making sweeping changes to federal permitting and the development 
+of energy infrastructure, emphasizing the critical need to reform the way infrastructure is planned 
+and constructed and highlighting the importance of giving PJM independent control over that 
+process.7  
+The PJM Transmission Owners participated in discussions that led to the Members Term 
+Sheet and committed to making the changes to the CTOA and the Tariff necessary to implement 
+the Members Term Sheet reforms.  These reforms included: (i) moving the Planning Protocol to 
+the Tariff, thereby giving PJM the exclusive and unilateral right to propose changes to the way 
+ 
+5Federal Energy Regulatory Commission, Chairman Laura Swett’s Comments at PJM’s Annual Meeting in 
+Baltimore, MD at 2 (May 12, 2026), https://www.ferc.gov/news-events/news/chairman-laura-swetts-
+comments-pjms-annual-meeting-baltimore-md-0# 
+6See Office of Governor Josh Shapiro, Governor Shapiro’s Opening Remarks at Historic 13-State Summit 
+on 
+the 
+Future 
+of 
+PJM 
+Interconnection 
+as 
+Prepared 
+for 
+Delivery 
+(Sept. 
+22, 
+2025), 
+https://www.pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-s-prepared-remarks--13-state-
+summit-on-future-of-pjm (addressing PJM governance and greater state participation at the Philadelphia 
+summit); Office of Governor JB Pritzker, Gov. Pritzker & Bipartisan Governors Formalize Collective to 
+Hold PJM Accountable (Oct. 8, 2026), https://gov-pritzker-newsroom.prezly.com/gov-pritzker-bipartisan-
+governors-formalize-collective-to-hold-pjm-accountable (describing the second annual Governors’ 
+Summit on the State of PJM in Chicago). 
+7Bipartisan American Affordability and Jobs Act of 2026, Pub. L. No. 119-155 (Dec. 3, 2026), 
+https://www.congress.gov/bill/119th-congress/house-bill/2347; See, e.g. TRANSCRIPT: President Trump 
+Signs 
+the 
+Bipartisan 
+American 
+Affordability 
+and 
+Jobs 
+Act 
+- 
+12.3.2, 
+https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-signs-the-
+bipartisan-american-affordability-and-jobs-act_-12326.
+--- PAGE 4 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 4 
+ 
+ 
+PJM plans transmission enhancements and expansions;8 and (ii) agreeing with PJM to modify 
+Tariff, Section 9.2 to facilitate a “jump ball” process to revise PJM’s resource adequacy rules under 
+Section 205.9  Beyond these changes, the PJM Transmission Owners committed to update the 
+CTOA, which has not been significantly changed in over twenty years. 
+The CTOA is the bilateral contract between PJM and the PJM Transmission Owners that 
+forms the foundation of their institutional partnership.  While PJM and all the PJM Transmission 
+Owners are public utilities under the FPA, PJM does not own any transmission assets.  Thus, in 
+order for PJM to fulfill its mission as an RTO, the PJM Transmission Owners had to agree through 
+the CTOA to transfer to PJM the legal rights to direct the operation and plan the enhancement and 
+expansion of their Transmission Facilities.10  In doing so, the PJM Transmission Owners 
+voluntarily agreed to transfer the legal rights to direct the operation of and plan what today is 
+almost $100 billion of transmission assets11 – assets that are critical to meeting their own legal 
+obligations as public utilities regulated under state and federal law.  In other words, the CTOA is 
+an agreement by which the institutional missions of PJM and the PJM Transmission Owners are 
+bound together in a collaborative and enduring compact.  The amendments to the CTOA proposed 
+herein not only make possible key reforms reflected in the Members Term Sheet but also bring the 
+CTOA up to date to enhance both PJM and the PJM Transmission Owners’ respective abilities to 
+address the critical challenges faced by the PJM Region.  These amendments are long overdue, 
+and importantly reflect input from the other stakeholder participants in the Governance Reform 
+Process. 
+The proposed CTOA Amendments can be broadly divided into four categories.  First, 
+several amendments directly implement the Members Term Sheet approved on September 30, 
+2026, in particular the transfer of the Planning Protocol from the Operating Agreement to the PJM 
+Tariff and the effectuation of “jump ball” FPA Section 205 filings.  These include provisions 
+transferring to PJM the responsibility to plan the enhancement and expansion of the PJM 
+Transmission System in accordance with the Tariff, rather than the Operating Agreement,12 and a 
+ 
+8See CTOA Amendments §§ 4.1.4(a), 6.3.3, 6.3.4(a)(i), 7.5.1(i).  The exception for resource-adequacy 
+alternative proposals is incorporated by reference to Tariff, Part I, § 9.2(a)(ii), as proposed to be amended. 
+9Tariff, § 9.4 (“Sections 9.1 through 9.4 of this Tariff shall be subject to change solely by written 
+amendment executed by PJM and the Transmission Owners, with the Transmission Owners acting by vote 
+in accordance with Section 8.5.1 of the Consolidated Transmission Owners Agreement.”). 
+10See CTOA Amendments §§ 2.1, 4.1.2, 4.1.4, 6.3.3–6.3.4. 
+11This figure is based on the 2026 FERC Form No. 1 filings by the PJM Transmission Owners entitled to 
+vote on proposed Tariff changes, CTOA, § 8.5.1(e) showing their net transmission plant assets as of the 
+end of 2025. 
+12See CTOA Amendments art. 1 (definition of “Regional Transmission Expansion Planning Protocol”), §§ 
+4.1.4(a), 6.3.3, 6.3.4(a)(i), 9.23.
+--- PAGE 5 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 5 
+ 
+ 
+reference to the amendments to Tariff Section 9.2 in the parallel section of the CTOA addressing 
+PJM’s “unilateral and exclusive” rights to propose changes to Tariff terms and conditions.13 
+Second, the proposed amendments support the Members Term Sheet by enhancing the 
+independence of PJM and strengthening PJM as an institution.  These amendments include clearly 
+identifying the PJM Board and the Office of the Interconnection as the counterparty to the PJM 
+Transmission Owners, and thus transferring to them PJM’s exclusive and unilateral Tariff filing 
+rights, as well as the right to seek enforcement of PJM Transmission Owner obligations under the 
+CTOA.14  PJM’s use of its existing stakeholder processes to develop proposed Tariff changes is 
+also preserved.15  Finally, the CTOA Amendments prevent the Transmission Owners Agreement 
+Administrative Committee (“TOA-AC”) from exercising any control over functions and 
+responsibilities exclusively transferred to PJM.16 
+Third, several amendments modernize and improve the efficiency of certain processes 
+under the CTOA.  These include recognition that the scope of PJM’s planning authority is set forth 
+in Attachment M-3, which was approved by the Commission in 2018, well over a decade after 
+execution of the 2006 CTOA, and which specifically delineates the respective planning 
+responsibilities of the PJM Transmission Owners and PJM.  Attachment M-3 also transparently 
+integrates the PJM Transmission Owners’ local planning and facility replacement responsibilities 
+into the overall PJM planning process.17  The CTOA Amendments also recognize that the transfer 
+to PJM of planning responsibility is a function of the CTOA, including reserved rights of the PJM 
+Transmission Owners.  They further codify PJM’s obligations to report to the TOA-AC regarding 
+matters arising under the CTOA, consult with the TOA-AC on changes to Tariff terms and 
+conditions, and provide PJM’s technical assistance to the PJM Transmission Owners when they 
+need to develop Tariff changes within their responsibility.18  The CTOA Amendments also 
+recognize that a PJM Transmission Owner’s right to vote on matters within the responsibilities of 
+the TOA-AC is individual and non-delegable.19  Finally, the CTOA Amendments provide for a 
+dedicated non-binding mediation process directly under the CTOA (as opposed to under external 
+ 
+13See CTOA Amendments § 7.5.1(i) (incorporating the exception expressly provided in Tariff pt.  I, § 
+9.2(a)(ii), as proposed to be amended). 
+14See CTOA Amendments art. 1 (definitions of “PJM,” “PJM Board,” and “Office of the Interconnection”), 
+§§ 2.2, 6.2, 7.5.1(i).  Section 2.2 provides for the “exclusive and unilateral” exercise of PJM’s 
+responsibilities by the PJM Board or the Office of the Interconnection subject to Board supervision and 
+oversight; Section 6.2 addresses enforcement of obligations of a Party to PJM under Article 6. 
+15See CTOA Amendments § 7.5.1(v). 
+16See CTOA Amendments § 8.1. 
+17See CTOA Amendments § 6.3.4(a)(ii) (expressly identifying Tariff, Attachment M-3 as a planning 
+criterion and recognizing the Transmission Owners’ filing rights concerning that attachment). 
+18See CTOA Amendments §§ 4.1.4(b), 6.3.3(iii), 6.3.4(a)(iii), 6.3.4(b), 6.3.8, 6.3.10, 7.5.1(ii). 
+19See CTOA Amendments § 8.5 (providing that, except for affiliated Parties, a Party’s representative, 
+alternate, or duly designated substitute may not serve in any of those capacities for another Party); id. § 
+8.2.2 (permitting designation of a substitute upon written notice); id. art. 1 (definition of “Individual Vote”).
+--- PAGE 6 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 6 
+ 
+ 
+documents like the Operating Agreement), crafted by the PJM Transmission Owners and PJM to 
+be more specifically relevant to the CTOA.  This is a standard feature of any agreement and 
+necessary for one involving the breadth of the commitments made and the size of the assets (nearly 
+$100 billion) subject to those commitments in the CTOA.  Importantly, this non-binding mediation 
+process under the CTOA cannot be used to delay filings by PJM or the PJM Transmission 
+Owners.20 
+Fourth, the CTOA Amendments make certain technical, conforming changes, including 
+those required by the three prior categories.  These include updating definitions, removing obsolete 
+references and definitions, and bringing critical definitions into the CTOA rather than relying on 
+other PJM Governing Agreements.21  Additionally, the CTOA Amendments clarify that 
+withdrawal from the CTOA does not affect participation in other capacities in the PJM Governing 
+Agreements, and recognize the Order No. 100022 reforms opening transmission construction to 
+non-incumbents.23  PJM’s planning and operations commitments are also updated and certain 
+obsolete provisions are removed and others clarified to more accurately reflect the original intent 
+of the CTOA and legal developments since its drafting in 2006.24 
+In all, the CTOA Amendments are a necessary and appropriate complement to the 
+Members Term Sheet governance reforms.  They permit the reforms to be fully implemented and 
+enhance the ability of both PJM and the PJM Transmission Owners to meet their respective legal 
+obligations and the Commission’s policy objectives going forward.   
+ 
+20See CTOA Amendments § 9.19 & attach.  B, §§ A–B, D. Attachment B, Section D expressly preserves 
+the Parties’ and PJM’s rights to make filings under FPA Sections 205 and 206 before resolution of a dispute 
+under Attachment B.  The separate procedures for disputes concerning the allocation of Section 205 filing 
+rights remain in Section 7.6 and are unchanged. 
+21See CTOA Amendments art. 1 (revising or adding the definitions of “Agreement,” “NERC,” “Office of 
+the Interconnection,” “PJM Board,” “PJM Region,” “PJM Zone,” “Regional Transmission Expansion 
+Plan,” “Regional Transmission Expansion Planning Protocol,” “Transmission Facilities,” and 
+“Transmission System,” and deleting the definitions of “Electric Distributor” and “Zone”). 
+22Transmission Plan. & Cost Allocation by Transmission Owning & Operating Pub. Utils., Order No. 1000, 
+136 FERC ¶ 61,051 (2011), order on reh’g, Order No. 1000-A, 139 FERC ¶ 61,132, order on reh’g & 
+clarification, Order No. 1000-B, 141 FERC ¶ 61,044 (2012), aff’d sub nom. S.C. Pub. Serv. Auth. v. FERC, 
+762 F.3d 41 (D.C. Cir. 2014). 
+23See CTOA Amendments §§ 3.2, 4.2.1 (addressing, respectively, continued participation under other PJM 
+agreements following withdrawal and construction designations of entities that are not Parties to the 
+CTOA). 
+24See CTOA Amendments §§ 3.5, 4.1.2–4.1.3, 4.1.5, 4.5, 6.3.1, 8.5.1(a), 9.2–9.3, 9.20.  See, e.g., Am. Mun. 
+Power, Inc. v. FERC, 86 F.4th 922 (D.C. Cir. 2023) (affirming the PJM Transmission Owners’ right to plan 
+the replacement of their Transmission Facilities reaching the end of their useful lives).
+--- PAGE 7 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 7 
+ 
+ 
+II. 
+BACKGROUND 
+A. 
+The Consolidated Transmission Owners Agreement 
+The CTOA simultaneously establishes the PJM Transmission Owners’ joint obligations 
+and commitments to each other, as well as their collective transfer to PJM of specified public utility 
+functions and responsibilities and PJM’s commitments to undertake those functions and 
+responsibilities in return.  By doing so, it enables PJM to fulfill its functions as an RTO.  It also 
+places into PJM’s hands specific control over certain aspects of the assets that are critical to the 
+PJM Transmission Owners meeting their own legal obligations under state and federal law.25   
+ Through the CTOA, the PJM Transmission Owners have transferred to PJM specified 
+responsibilities related to planning and operation of the PJM Transmission System and the 
+administration of the PJM Tariff.  For example, under the CTOA, PJM directs the operation of the 
+PJM Transmission Owners’ Transmission Facilities consistent with the safe and reliable operation 
+of those facilities,26 prepares the Regional Transmission Expansion Plan (“RTEP”),27 and 
+designates entities to construct projects included in the RTEP.28  For their part, the CTOA requires 
+the PJM Transmission Owners to: (1) construct new Transmission Facilities when so designated 
+by PJM under its delegated planning authority,29 (2) interconnect new customers,30 (3) coordinate 
+outages and maintenance,31 (4) follow emergency instructions,32 (5) comply with data, 
+information, and metering requirements and update and verify transmission ratings,33 and, (6) 
+critically, operate and maintain their facilities according to reliability principles and requirements, 
+PJM practices, and Good Utility Practice.34 
+ 
+25At the federal level, these obligations include the provision of non-discriminatory open access 
+transmission service, planning to expand Transmission Facilities, the interconnection of new generation 
+resources, and compliance with North American Electric Reliability Corporation (“NERC”) mandatory 
+reliability standards, among many others.  At the state level, these obligations include the statutory duty to 
+serve and the requirement to provide safe and reliable service, among many others. 
+26CTOA §§ 4.1.2, 6.3.1. 
+27Id. §§ 4.1.4, 6.3.3–6.3.4. 
+28Id. § 4.2.1. 
+29Id. § 4.2. 
+30Id. § 4.3. 
+31Id. §§ 4.4, 4.8. 
+32Id. § 4.7. 
+33Id. §§ 4.9, 4.11. 
+34Id. § 4.5.
+--- PAGE 8 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 8 
+ 
+ 
+Responsibilities and functions not unambiguously transferred to PJM under the CTOA 
+remain with the PJM Transmission Owners.35  For example, the PJM Transmission Owners 
+continue to own and physically operate their transmission facilities,36 retain their rights to plan 
+transmission facilities where such authority has not been transferred to PJM,37 develop and file 
+rates for use of their respective transmission facilities,38 and, collectively, under the CTOA, 
+develop and file joint rates and the PJM Regional Rate Design.39  Where the PJM Transmission 
+Owners retained Section 205 rights that are exercised collectively – such as in filing joint rates, 
+rate design, and other PJM Tariff changes that affect them generally40 – the CTOA sets out the 
+process through which the PJM Transmission Owners exercise those retained rights.41 
+B. 
+The PJM Operating Agreement and the Planning Protocol 
+The PJM Operating Agreement establishes the organizational and management structure 
+of PJM as a separate legal entity.  Pursuant to the Operating Agreement, an independent board 
+selected by the Members, i.e., the PJM Board, supervises and oversees the Office of the 
+Interconnection in carrying out the functions of PJM.42  The Operating Agreement also establishes 
+the procedures to develop changes to that agreement and, pursuant to Section 205 of the FPA, file 
+those changes with the Commission.  Importantly, establishing PJM as a separate legal entity 
+created the means by which the PJM Transmission Owners and PJM could undertake the mutual 
+commitments and assurances through which they fulfill their shared obligation to provide safe and 
+reliable service to the more than 67 million PJM customers. 
+The Planning Protocol is currently Schedule 6 to the Operating Agreement and “govern[s] 
+the process by which the PJM Transmission Owners and other PJM Members rely upon the Office 
+of the Interconnection to prepare a plan for the enhancement and expansion of the Transmission 
+ 
+35Id. §§ 5.4, 5.6; see Am. Mun. Power, Inc. v. FERC, 86 F.4th 922, 927 (D.C. Cir. 2023) (“PJM’s authority 
+to oversee and operate the electrical grid is limited to that granted to it by transmission owners in the 
+[CTOA].”). 
+36CTOA § 5.2. 
+37See PJM Interconnection, L.L.C., 173 FERC ¶ 61,225, at P 18 (2020), aff’d sub nom. Am. Mun. Power, 
+Inc. v. FERC, 86 F.4th 922 (D.C. Cir. 2023); CTOA § 5.2 (retaining rights to “retire” and “build” 
+Transmission Facilities). 
+38CTOA § 7.1. 
+39Id. §§ 7.2–7.3. 
+40See, e.g., PJM Interconnection, L.L.C., 172 FERC ¶ 61,136, at PP 81–87 (2020) (finding the PJM 
+Transmission Owners’ filing to amend Attachment M-3 within their reserved filing rights), order on reh’g, 
+173 FERC ¶ 61,225 (2020), aff’d sub nom.  Am. Mun. Power, Inc. v. FERC, 86 F.4th 922 (D.C. Cir. 2023). 
+41See CTOA § 8.5.1. 
+42See Operating Agreement § 10.4(xviii) (requiring the Office of the Interconnection to “[p]erform those 
+functions and undertake those responsibilities transferred to it under the Consolidated Transmission Owners 
+Agreement”).
+--- PAGE 9 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 9 
+ 
+ 
+Facilities.”43  The Office of the Interconnection, acting under the supervision and oversight of the 
+PJM Board, administers the Planning Protocol. 
+Currently a proposed change to the Operating Agreement under Section 205, including any 
+proposed change to the Planning Protocol, requires approval by the Members Committee.44  
+Members vote in one of five sectors: Generation Owners, Other Suppliers, Transmission Owners, 
+Electric Distributors, and End-Use Customers.  Each Sector is assigned a numerical vote totaling 
+1.0, divided by the proportion of the Members in that Sector voting for or against a proposal.45  
+Two-thirds of the total Sector vote, or 3.335 out of 5.0, in the Members Committee is required to 
+approve a change in the Operating Agreement or any of its schedules – including the Planning 
+Protocol – before the change may be filed with the Commission under Section 205 of the FPA.46   
+C. 
+The PJM Open Access Transmission Tariff 
+The PJM Tariff governs transmission service within the PJM Region.  The allocation of 
+PJM Tariff Section 205 filing rights between PJM and the PJM Transmission Owners is set out in 
+the CTOA, Article 7 and PJM Tariff, Part I, section 9.  The PJM Transmission Owners have 
+Section 205 filing rights with respect to transmission rate design, cost recovery, and other matters 
+affecting their assets and responsibilities.  PJM has filing rights over Tariff terms and conditions, 
+including such items as the terms of transmission service, interconnection, and other functions not 
+involving the Section 205 filing rights retained by the PJM Transmission Owners.  As described 
+in section II.D infra, the allocation of filing rights over the PJM Tariff was decided two decades 
+ago in the Atlantic City Settlement.47   
+Notably, the Tariff contains many other provisions and requirements that involve the 
+provision, use, and cost of transmission service.  Among other things, as relevant to this filing and 
+the PJM Governance Filing implementing the Members Term Sheet, the Tariff includes rules 
+governing the PJM capacity market, known as the Reliability Pricing Model (Attachment DD), 
+and the PJM Day-ahead and Real-time Energy Markets, ancillary services markets (e.g., Reserves, 
+ 
+43Operating Agreement sched. 6, § 1.1. 
+44Id. § 18.6(a). 
+45Id. § 8.4(b). 
+46Id. §§ 8.4(c), 18.6(a).  Changes to the Planning Protocol are considered by the Markets and Reliability 
+Committee before coming before the Members Committee.  Id. § 8.6.1(b).  Endorsement by either 
+committee requires an affirmative Sector Vote sum greater than two-thirds of the number of sectors.  Id. § 
+8.4(c). 
+47PJM Tariff, § 9.2(a) covers matters not reserved to the PJM Transmission Owners under Tariff, § 9.1 and 
+CTOA §§ 7.1–7.3, consistent with the Atlantic City Settlement.  See Pennsylvania-New Jersey-Maryland 
+Interconnection, 105 FERC ¶ 61,294, at P 11 (2003) (“Atlantic City Settlement Order”) (describing PJM’s 
+exclusive Section 205 filing rights, subject to consultation with the Transmission Owners and the PJM 
+Members Committee, concerning PJM OATT terms and conditions and recovery of the RTO’s own costs).
+--- PAGE 10 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 10 
+ 
+ 
+Regulation), and market settlements rules (Tariff, Attachment K-Appendix).  These functions fall 
+within PJM’s exclusive and unilateral filing rights over Tariff terms and conditions. 
+D. 
+PJM Independence — The Atlantic City Litigation and Settlement and the 
+Creation of the CTOA 
+PJM was formed in 1927, when three of the current PJM Transmission Owners, PPL 
+Electric Utilities, PECO Energy (now part of Exelon Corporation), and Public Service Electric and 
+Gas established a transmission-level interconnection among themselves to enhance the reliability 
+of their electric operations.  As PJM expanded to encompass the Mid-Atlantic Region it was 
+governed by a succession of agreements among its transmission owners that supported reliability, 
+reduced the cost of energy, and facilitated joint transmission planning.  Eventually PJM was 
+established as a separate organization to coordinate these activities.  In 1996 and 1997, in response 
+to Order No. 888,48 the public utilities that then constituted PJM proposed to the Commission that 
+PJM become an Independent System Operator (“ISO”) – a new structure to facilitate the provision 
+of open access transmission service, the principal objective of that rulemaking.49  By becoming an 
+ISO, PJM would open membership beyond its utility members and elect an independent governing 
+board.50  That proposal resulted in the first Transmission Owners Agreement (“1997 TOA”),51 
+which provided for the Office of the Interconnection to prepare the RTEP and for the PJM 
+Transmission Owners to provide PJM with information, cooperate in the preparation of the plan, 
+and build the projects PJM included in the RTEP.52 
+ 
+48Promoting Wholesale Competition Through Open Access Non-Discriminatory Transmission Servs. by 
+Pub. Utils.; Recovery of Stranded Costs by Pub. Utils.  & Transmitting Utils., Order No. 888, FERC Stats. 
+& Regs. ¶ 31,036 (1996), aff’d in relevant part sub nom.  Transmission Access Policy Study Grp. v. FERC, 
+225 F.3d 667 (D.C. Cir. 2000), aff’d sub nom. New York v. FERC, 535 U.S. 1 (2002). 
+49See Order No. 888, FERC Stats. & Regs. ¶ 31,036, at 31,655 (1996) (encouraging utilities to consider 
+ISOs as a tool to meet the demands of the competitive marketplace); id. at 31,730–31 (encouraging 
+formation of properly structured ISOs and explaining that an ISO’s “primary purpose” is to ensure “fair 
+and non-discriminatory access to transmission services and ancillary services for all users of the system”). 
+50Atl. City Elec. Co., 77 FERC ¶ 61,148, at 61,578 (1996) (“1996 Guidance Order”); Pennsylvania-New 
+Jersey-Maryland Interconnection, 81 FERC ¶ 61,257, at 62,275 (1997) (“PJM ISO Order”), vacated in 
+part, Atl. City Elec. Co. v. FERC, 295 F.3d 1 (D.C. Cir. 2002). 
+51Atl. City Elec. Co., Transmission Owners Agreement dated as of June 2, 1997, as amended, First Revised 
+Rate Schedule FERC No. 29, Docket Nos. EC97-38-000 et al.  (filed June 2, 1997) (“Supporting 
+Companies’ Revised Proposal”).  As discussed below, the Commission considered two competing 
+transmission owner proposals in the November 1997 Order and accepted the Supporting Companies’ 
+Revised Proposal, which included the 1997 TOA to govern the Transmission Facilities within PJM.   
+521997 TOA §§ 2.3.7, 4.1; PJM ISO Order, 81 FERC ¶ 61,257, slip op. at 5–6 (1997) (describing the 
+owners’ transfer to the ISO of responsibility for Tariff administration and regional transmission planning 
+and operations).  The 1997 TOA also created an Administrative Committee that could make 
+recommendations but was “expressly denied the ability to exercise any control” over the transferred 
+functions.  Id., slip op. at 5–6.
+--- PAGE 11 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 11 
+ 
+ 
+Under the 1997 TOA, the PJM Transmission Owners retained filing rights over the entirety 
+of the PJM Tariff, although the PJM Board could veto proposed PJM Tariff changes in certain 
+limited circumstances.  However, in the PJM ISO Order, the Commission required the PJM 
+Transmission Owners to cede their Section 205 rights over the PJM Tariff to PJM.53  The PJM 
+Transmission Owners appealed this requirement to the D.C. Circuit, which reversed the 
+Commission in Atlantic City v. FERC,54 holding that under the FPA, the Commission could not 
+force the PJM Transmission Owners to give up their Section 205 rights as a condition of joining 
+an ISO.55 
+While the PJM ISO Order was on appeal, the Commission issued Order No. 2000 
+clarifying the principles of RTO independence but retaining the principle that public utility 
+participation in RTOs was voluntary.56  In response, PJM applied for and was granted status as an 
+RTO.57  It was in the context of the Atlantic City decision and Order No. 2000 that in 2003, the 
+PJM Transmission Owners and PJM entered into negotiations to reorganize their contractual 
+relationship and specific responsibilities, resulting in the Atlantic City Settlement. 
+In the Atlantic City Settlement, PJM and the PJM Transmission Owners agreed that each 
+would independently exercise their responsibilities, with each exercising “exclusive and 
+unilateral” filing rights over certain parts of the PJM Tariff, limited only by the obligation to 
+consult in advance with each other and with the PJM Members.58  The PJM Transmission Owners 
+retained Section 205 filing rights with respect to transmission rate design, cost recovery, and 
+certain other rights, and transferred to PJM Section 205 filing rights with respect to Tariff terms 
+and conditions.  By providing PJM with exclusive and unilateral filing rights over Tariff terms and 
+conditions, the settlement secured PJM’s independence to carry out its delegated responsibilities, 
+thus complying with the principles of Order No. 2000.  To underscore the settling parties’ intent 
+that each should act independently59 within their retained or delegated roles, the settlement 
+ 
+53PJM ISO Order, 81 FERC at 62,279 (requiring elimination of the provision allowing owners to 
+“unilaterally file to make changes in rate design, terms or conditions of jurisdictional services”). 
+54Atl. City Elec. Co. v. FERC, 295 F.3d 1, 10–11 (D.C. Cir. 2002) (“Atlantic City I”), petition to enforce 
+mandate granted, 329 F.3d 856 (D.C. Cir. 2003) (“Atlantic City II”). 
+55Atlantic City I, 295 F.3d at 11. 
+56Regional Transmission Organizations, Order No. 2000, FERC Stats. & Regs. ¶ 31,089, at 31,033–34 
+(1999) (continuing the Commission’s voluntary approach to RTO participation); see Pub. Util. Dist. No. 1 
+of Snohomish Cnty. v. FERC, 272 F.3d 607, 614–16 (D.C. Cir. 2001) (explaining that Order No. 2000 
+mandates filings, not RTO participation). 
+57PJM Interconnection, L.L.C., 96 FERC ¶ 61,061 (2001) (provisionally granting RTO status); PJM 
+Interconnection, L.L.C., 101 FERC ¶ 61,345, at PP 1–3, 15 & ordering para.  (A) (2002) (granting full, 
+rather than provisional, RTO status, subject to the conditions specified in the order). 
+58The Commission accepted the Atlantic City Settlement without further modification, effective October 6, 
+2003.  Pennsylvania-New Jersey-Maryland Interconnection, 108 FERC ¶ 61,033, at PP 1–5 (2004).  See 
+also Tariff §§ 9.1–9.2 (setting out the respective filing rights of the PJM Transmission Owners and PJM). 
+59See Atlantic City Settlement Explanatory Statement at 4 (“[P]ermit PJM to perform its required functions 
+independently in a manner that PJM has determined is acceptable. . . . PJM has determined that the
+--- PAGE 12 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 12 
+ 
+ 
+included a Mobile-Sierra clause, the highest form of contractual protection under the FPA.  Neither 
+PJM nor the PJM Transmission Owners could seek to unilaterally amend the specific provisions 
+of the CTOA or PJM Tariff governing the exercise of their respective rights and commitments 
+absent a showing that such change is required by the public interest.  This provided PJM with the 
+certainty that in exercising its responsibilities within the scope delegated to it, PJM would act fully 
+independently of the PJM Transmission Owners.60  The Commission approved the Settlement in 
+2003.61  Thus the Atlantic City Settlement has provided and continues to provide PJM with solid 
+protection of its ability to exercise its delegated responsibilities with respect to the PJM Tariff, 
+fully independently, and “exclusively and unilaterally.”62  Indeed, as discussed below, the Atlantic 
+City Settlement’s protection of PJM’s rights to act independently within its delegated 
+responsibilities requires that any change to filing rights over Tariff terms and conditions, including 
+the term from the Members Term Sheet requiring PJM to share some of its Section 205 filing rights 
+with the Organization of PJM States, Inc. (“OPSI”) and the PJM Members Committee, be 
+specifically enabled by written amendment to Tariff, Section 9.2, agreed to by PJM and the PJM 
+Transmission Owners.63  
+After the Commission approved PJM as an ISO and, later, as an RTO, PJM expanded to 
+include additional PJM Transmission Owners.  With each expansion, a new TOA was executed 
+with PJM as a party.64  At the Commission’s urging, in 2006 the PJM Transmission Owners and 
+ 
+Settlement Agreement preserves PJM’s ability to provide non-discriminatory transmission service and 
+administer the PJM markets in an independent manner.”). 
+60Atlantic City Settlement Agreement §§ 4.4–4.5, at 19, Docket Nos. OA97-261-006 et al. 
+61Atlantic City Settlement Order, 105 FERC ¶ 61,294, at PP 28, 30–34 (2003) (approving the settlement 
+subject to modifications to its dispute-resolution provision), order accepting compliance filing, 108 FERC 
+¶ 61,033, at PP 1–5 (2004) (accepting the modified settlement without further revision, effective October 
+6, 2003). 
+62Indeed, in the more than two decades since the Atlantic City Settlement there has been no instance in 
+which PJM has complained that the PJM Transmission Owners have sought to violate PJM’s independence 
+or even unduly attempt to influence PJM’s actions through the TOA-AC or other means not available to 
+the broader PJM Membership. 
+63This protection of PJM’s filing rights is also codified in Tariff, Section 9.4, which states that “Sections 
+9.1 through 9.4 of this Tariff shall be subject to change solely by written amendment executed by PJM and 
+the Transmission Owners, with the Transmission Owners acting by vote in accordance with Section 8.5.1 
+of the Consolidated Transmission Owners Agreement.” 
+64On July 12, 2001, the Commission conditionally approved the expansion of PJM to include “PJM West,” 
+including Allegheny Power’s Transmission Facilities, and the West Transmission Owners Agreement dated 
+as of March 13, 2001, Rate Schedule FERC No. 33 (“PJM West TOA”).  PJM Interconnection, L.L.C., 96 
+FERC ¶ 61,060 (2001).  Commonwealth Edison, AEP, and Dayton Power & Light subsequently joined 
+PJM as parties to the PJM West TOA.   See Alliance Cos., 100 FERC ¶ 61,137 (2002); Am. Elec. Power 
+Serv. Corp., 103 FERC ¶ 61,008 (2003).  On October 5, 2004, the Commission authorized the PJM South 
+expansion, subject to conditions, to include Dominion Virginia Power’s Transmission Facilities and 
+accepted the PJM South Transmission Owner Agreement dated May 11, 2004, Rate Schedule FERC No.
+--- PAGE 13 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 13 
+ 
+ 
+PJM consolidated the three outstanding TOAs into the CTOA with PJM as a party “for the purpose 
+of establishing the [respective] rights and commitments of the [PJM Transmission Owners] and 
+PJM identified [t]herein.”65  As noted above, the CTOA has been largely unchanged since then. 
+E. 
+The Location of the Planning Protocol 
+Since PJM’s formation as an ISO in 1997, the Planning Protocol has been located at 
+Schedule 6 of the Operating Agreement.  This was the result of the Commission’s discussion in 
+the 1996 Guidance Order on the two competing proposals to convert PJM into an ISO: one that 
+sought to include the Planning Protocol as a schedule to the proposed TOA, and to make planning 
+subject to approval by a transmission owner advisory board;66 and one that sought to make the 
+Planning Protocol an attachment to the Tariff (“PECO’s Proposal”).67   
+In the 1996 Guidance Order, the Commission found that the Supporting Companies’ 
+Proposal was inconsistent with ISO Principle No. 4 (“An ISO should have the primary 
+responsibility in ensuring short-term reliability of grid operations.”).68  Specifically, it did not 
+provide PJM with sufficient independence because it would have required transmission planning 
+to be approved by an advisory committee under the TOA.69  While the Commission initially agreed 
+that PECO’s Proposal to include the Planning Protocol in the Tariff was an appropriate means to 
+provide PJM with necessary independence, it had other concerns with PECO’s Proposal.70   
+In response to the 1996 Guidance Order, the Supporting Companies submitted a revised 
+proposal that retained transmission owner control over the PJM Tariff – including Section 205 
+filing rights – with only limited PJM Board veto rights.71  Because the Supporting Companies 
+proposed to retain Section 205 filing rights with respect to the PJM Tariff, the Supporting 
+Companies’ Revised Proposal did not include the Planning Protocol in the PJM Tariff as proposed 
+by PECO.  Instead, to comply with the 1996 Guidance Order regarding PJM’s independence to 
+ 
+39 (“PJM South TOA”).  PJM Interconnection, L.L.C., 109 FERC ¶ 61,012 (2004).  As PJM was not yet 
+an independent separate entity at the time of the creation of the 1997 TOA, it was not a party. 
+65CTOA pmbl.; PJM Interconnection, L.L.C., 114 FERC ¶ 61,283 (2006). 
+66Pennsylvania-New Jersey-Maryland Interconnection, Restructuring of the Pennsylvania-New Jersey-
+Maryland Interconnection, Transmittal Letter, Docket Nos. EC96-28-000, EL96-69-000, ER96-2516-000, 
+at Attachment VI (filed July 24, 1996) (proposing a RTEP Protocol as Schedule 2 to the TOA) (“Supporting 
+Companies’ Proposal”).   
+67In re Pennsylvania-New Jersey-Maryland Interconnection Restructuring, PECO’s Open Market Plan for 
+restructuring the Pennsylvania-New Jersey-Maryland Interconnection, Docket No. ER96-2668-000 et al.  
+(filed Aug. 8, 1996). 
+681996 Guidance Order, 77 FERC at 61,577. 
+69Id. at 61,577–78. 
+70Under PECO’s Proposal, the executive board of MAAC, the then-governing regional reliability entity, 
+would review the PJM expansion plan.  1996 Guidance Order, 77 FERC at 61,578. 
+711997 TOA §§ 5.1.2, 5.2.1.
+--- PAGE 14 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 14 
+ 
+ 
+conduct planning, the Supporting Companies proposed that the Planning Protocol be a schedule to 
+the Operating Agreement.  Thus, any change to the Planning Protocol would be subject to the 
+Operating Agreement’s sector voting in which the PJM Transmission Owner sector held only a 
+twenty percent share.  By doing so, it removed PJM Transmission Owner review of the RTEP.72  
+The Supporting Companies assured the Commission that:  
+The Operating Agreement establishes an ISO with responsibility for 
+system operations, administration of the PJM Tariff, and regional 
+transmission planning.  No stakeholder or industry segment has the 
+ability to control the ISO’s functions or to prevent the ISO from 
+acting. . . . In addition, for those few matters that come before the 
+members for action, the voting rights continue to be structured so 
+that no one industry segment can either force or block action.73   
+The Commission adopted the Supporting Companies’ Revised Proposal subject to certain 
+modifications, finding that the Planning Protocol as proposed was reasonable.74   
+Although the Planning Protocol was located in a schedule to the Operating Agreement to 
+satisfy the Commission’s guidance regarding PJM’s independence, since that time, it has become 
+clear that making the Planning Protocol a schedule to the Operating Agreement has not fully 
+addressed the concern the Commission expressed in 1996 in the Guidance Order, and that through 
+the stakeholder process culminating in the requirement for a Members Committee vote, 
+stakeholders and/or industry segments have, in fact, been able “to prevent [PJM] from acting.”75  
+Moreover, many, not the expected “few matters,” come before the PJM Members for action.  As 
+a result, PJM’s ability to propose important changes to the way PJM conducts regional planning 
+has been stymied.  This fact, along with restraints on PJM’s ability to swiftly act on other important 
+priorities, was recognized by all five Commissioners at the PJM Governance Technical 
+Conference,76 and was a major concern of PJM and other participants in the Commission-
+facilitated PJM Governance Reform Process.  
+ 
+72Under the Supporting Companies’ initial proposal, PJM’s transmission planning would be reviewed and 
+approved by an advisory committee under the TOA.  See 1996 Guidance Order at 61,577-578. 
+73Supporting Companies’ Revised Proposal Transmittal Letter at 3. 
+74PJM ISO Order, 81 FERC at 62,275.   
+75Supporting Companies’ Revised Proposal Transmittal Letter at 3. 
+76See PJM Governance and Stakeholder Reforms, Docket No. AD26-7-000, Technical Conference Tr. at 
+10:1–3 (July 23, 2026) (Chairman Swett: “To do that, we have to fix the cracks in the foundational 
+governance structure.”); id. at 28:11–17 (Commissioner LaCerte: “Transmission planning is also becoming 
+more complex, as PJM must better anticipate where new generation and load will emerge, accelerate needed 
+upgrades, and coordinate long term regional planning with greater speed and certainty. Addressing these 
+challenges requires an effective and inclusive stakeholder process, and a board that is responsive, decisive, 
+and accountable.”); id. at 19:13–17 (Commissioner See: “PJM’s unique stakeholder process and system of 
+voting may work in many contexts, but it hasn’t led to results in some of the most consequential questions
+--- PAGE 15 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 15 
+ 
+ 
+F. 
+The Commission-Facilitated PJM Governance Reform Process 
+On July 23, 2026, the Commission held a technical conference “to discuss [PJM’s] 
+governance and stakeholder processes, with a particular focus on identifying and evaluating 
+concrete, actionable reforms to improve PJM’s ability to address operational and market needs in 
+a timely and efficient manner.”77  It became apparent at the PJM Governance Technical 
+Conference that all five Commissioners, and the vast majority of the participants, viewed 
+governance reforms as critical to PJM’s ability to meet the challenges it currently faces.   
+The Commissioners repeatedly linked governance reform to PJM’s ability to deliver 
+substantive results.  Chairman Swett explained that PJM needed to “act decisively” to attract 
+investment in generation and infrastructure and, to do so, had to “fix the cracks in the foundational 
+governance structure.”78  Commissioner Rosner similarly emphasized that “effective governance 
+processes, are critical, for PJM to continue delivering for the region.”79  Commissioner See 
+identified the consequences of the existing voting structure: it “hasn’t led to results in some of the 
+most consequential questions PJM is grappling with now.  We need action, not stalemates.”80  
+Commissioner Chang likewise described the answer to PJM’s “process-related challenges” as 
+“swift decision-making,” asking, “[h]ow can we help PJM make decisions [] more swiftly?”81 
+Addressing transmission planning specifically, Commissioner LaCerte explained that meeting 
+increasingly complex planning challenges required “an effective and inclusive stakeholder 
+process, and a board that is responsive, decisive, and accountable.”82 
+Participants likewise connected governance changes to reliability, affordability, and the 
+ability to respond to new generation and load.  American Electric Power’s representative explained 
+that strengthening PJM governance “is not a partisan issue; it is a reliability, affordability, and 
+national competitiveness issue,” and described the practical concern as “whether we can meet the 
+needs to bring on new generation quickly and interconnect load.”  She identified the obstacle 
+ 
+PJM is grappling with now. We need action, not stalemates.”); id. at 26:14–27:1 (Commissioner Chang: 
+“The second is stakeholder process. Ultimately, it’s about speed to making decisions. . . . I’m very interested 
+in how either PJM or its stakeholders bring ideas about how we can, sort of, get through this gridlock and 
+trying to get on with some of the reform that’s necessary for the markets.”); id. at 269:14–19 (Commissioner 
+Rosner: “The way I see it is that the board has not acted on this statement of principles regarding PJM, that 
+the governors agreed to, along with the White House. And that’s because you all don’t agree on how to 
+close the 6,800 megawatt resource adequacy gap, what the best way to do that is.”). 
+77PJM Governance and Stakeholder Reforms, Docket No. AD26-7-000, Third Supplemental Notice of 
+Commission-Led Technical Conference at 1 (July 16, 2026). 
+78See PJM Governance and Stakeholder Reforms, Docket No. AD26-7-000, Technical Conference Tr. at 
+9:23–10:3 (July 23, 2026) (Chairman Swett). 
+79Id. at 13:6–8 (Commissioner Rosner). 
+80Id. at 19:13–17 (Commissioner See). 
+81Id. at 25:7–11 (Commissioner Chang). 
+82Id. at 28:11–17 (Commissioner LaCerte).
+--- PAGE 16 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 16 
+ 
+ 
+directly: “[w]e also see the stakeholder process in PJM not driving forth solutions.  There is 
+continued deadlock,” and supported a structure in which “stakeholders should have a voice but not 
+a veto.”83  Virginia State Corporation Commission Chair Kelsey Bagot emphasized that PJM must 
+have “the authority to carry that mandate out,” explaining: “[a]nd that means independence, and 
+that means the ability to make filings and bring[] positions before the Commission, to the extent 
+that they view that as the optimal or the appropriate path forward.”84  Maria Gulluni of ISO New 
+England similarly called for “205 rights to PJM,” explaining that “[w]ith the 205 rights, 
+management should be making the market and planning changes and prioritizing their work.”85  
+These remarks underscored that governance reform was a means of enabling timely decisions on 
+the operational and investment challenges facing the PJM Region. 
+On August 10, 2026, the Commission ordered the Director of Dispute Resolution Services 
+(“DRS”) to “convene a forum to facilitate interest-based discussions on proposed reforms to PJM’s 
+governance and stakeholder processes,” with the stated goal “to reach consensus on a package of 
+reforms that PJM can take to its full membership and subsequently file with the Commission.”86  
+Over the course of several weeks, the PJM Transmission Owner representatives engaged 
+with PJM, representatives from the other four sectors of the PJM Membership, and states to 
+negotiate a set of reforms for PJM’s governance and stakeholder process.  Going into those 
+discussions, the PJM Transmission Owners’ clearly articulated position was that any 
+modernization of PJM’s governance and stakeholder processes would require corresponding 
+modernization of the CTOA. 
+After a month of negotiation sessions aided by members of the Commission’s DRS,87 as 
+well as individual meetings and discussions among the participants, several principal proposals 
+emerged.  Principal among these proposals was the Members Term Sheet, which was supported 
+by the representatives of all five PJM Member sectors with an 85% sector-weighted vote in favor.   
+The Members Term Sheet proposed a package of reforms designed to facilitate PJM’s ability to 
+address the challenges it faces more expeditiously and efficiently.  Among its reforms, the 
+Members Term Sheet called for PJM to have unilateral (but not exclusive) filing rights to propose 
+changes to Schedules 1 and 2 of the Operating Agreement governing PJM’s energy and ancillary 
+services markets and settlements rules;88 move PJM’s Planning Protocol from the Operating 
+ 
+83Id. at 55:14–22, 56:1–4, 57:8–13 (Stacey Burbure, American Electric Power). 
+84Id. at 137:9–16 (Chair Kelsey Bagot, Virginia State Corporation Commission). 
+85Id. at 138:24–139:5 (Maria Gulluni, ISO New England). 
+86August 10 Notice at 1. 
+87The PJM Transmission Owners note the agreement that was reached was aided in no small part by the 
+able assistance of the DRS staff. 
+88Identical provisions governing PJM’s energy market and settlements rules are also located in Tariff, 
+Attachment K – Appendix.  As a Tariff term and condition, under Tariff, Section 9.2(a) and CTOA § 
+7.5.1(i), PJM has “exclusive and unilateral” rights to file changes to those provisions.  However, because 
+identical provisions remained in Schedule 1 of the Operating Agreement, Members Committee approval 
+was required for any changes.  See Operating Agreement § 18.6(a).  Under the Members Term Sheet, the
+--- PAGE 17 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 17 
+ 
+ 
+Agreement to the Tariff; improve PJM’s committee structure and stakeholder processes; extend 
+the term of members of the PJM Board of Managers and enhance the transparency of independent 
+Board decision making; provide a “jump ball” process under which the PJM Members could either 
+propose for filing their own proposal to address the adequacy of PJM’s capacity resources or 
+advance a proposal from OPSI; and enhance OPSI participation in PJM processes, including 
+adding a state representative to the Nominating Committee for PJM Board Members.89 
+Most relevant for this filing are: (i) the proposal to move the PJM Planning Protocol, 
+currently located at Operating Agreement Schedules 6, 6-A, and 6-B,90 to the PJM Tariff as a 
+Tariff term and condition, thereby affording PJM exclusive and unilateral filing rights to propose 
+changes to the Planning Protocol without seeking approval from the Members Committee 
+(including the 20% of the Members Committee represented by the PJM Transmission Owners); 
+and (ii) the resource adequacy “jump ball” provisions, which require authorization for PJM to 
+share its otherwise “exclusive” filing rights with the Members Committee or through the Members 
+Committee with OPSI, to propose changes to Tariff, Attachment DD, the Reliability Pricing 
+Model, addressing resource adequacy.91  As discussed above, both changes require the concurrence 
+of PJM and the PJM Transmission Owners under the CTOA and Tariff, Section 9.4.  As part of 
+the PJM Transmission Owners’ commitment to the necessary CTOA and Tariff changes, the PJM 
+Transmission Owners also need to update the CTOA to reflect changes that have occurred over 
+the more than two decades since it was developed and to improve its processes, just as the Members 
+Term Sheet proposed improvements to the governing processes under the Operating Agreement. 
+On September 30, 2026, the Members Committee approved the Members Term Sheet by 
+the requisite two-thirds sector-weighted majority (4.231/5), receiving a majority of every sector 
+and 85 percent or more from four of the five sectors.92  After PJM converted the Members Term 
+Sheet into governing document language suitable for filing with the Commission, the Members 
+ 
+Members Committee would retain the ability to separately propose changes to the market rules.  See 
+Members Term Sheet, Term 1, at 1. 
+89See Members Term Sheet, Terms 1–8, at 1–5 (approved Sept. 30, 2026). 
+90PJM has also proposed a Schedule 6-C, containing the Long-Term Regional Transmission Planning 
+Protocol, in response to Order No. 1920.  See PJM Interconnection, L.L.C., Docket No. ER26-751-000, 
+Order Nos. 1920, 1920-A, and 1920-B Compliance Filing of PJM Interconnection, L.L.C. and Request for 
+Extension of Comment Period § II.A.1, at 38 & n.116 (Dec. 12, 2025) (proposing new Operating Agreement 
+Schedule 6-C, the “Long-Term Regional Transmission Planning Protocol”).  This would also become part 
+of Tariff, Schedule 19-C. 
+91The resource adequacy “jump ball” proposals included the right to file for changes to the Reliability 
+Assurance Agreement.  See Members Term Sheet, Term 6, at 4–5. 
+92See PJM Members Committee, Supplemental Voting Results, Item 01-5.1, at 3 (Sept. 30, 2026) (sector 
+summary vote breakdown), available here: mc-voting-results---agenda-item-01-51---members-amended-
+term-sheet.pdf
+--- PAGE 18 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 18 
+ 
+ 
+Committee voted its approval by acclamation on November 18, 2026.  This is the subject of the 
+PJM Governance Filing.93 
+The PJM Transmission Owners initiated consultation with PJM and the PJM Members 
+Committee on October 26, 2026, and proposed changes to the PJM Tariff required to implement 
+the Members Term Sheet.94  The PJM Transmission Owners proposed to change Tariff, Section 
+9.2 (which, as noted above, requires agreement between PJM and the PJM Transmission Owners 
+under Tariff, Section 9.4 and the Atlantic City Settlement).  Also on October 26, 2026, five PJM 
+Transmission Owners proposed amendments to the CTOA required to implement the Members 
+Term Sheet and to update the CTOA, which were circulated to all PJM Transmission Owners and 
+made available to the broader PJM Membership.95  In response to feedback from PJM, Members, 
+and other stakeholders, the PJM Transmission Owner sponsors of the proposed CTOA 
+Amendments modified their proposal on November 9, 2026, streamlining the amendments and 
+tying them more closely to amendments to the other governing documents in the PJM Governance 
+Filing.96  The TOA-AC approved the proposed changes to Tariff, Section 9.2 and the CTOA 
+Amendments on November 30, 2026, in accordance with CTOA Sections 8.5.1(a) and 8.5.1(e).97 
+ 
+93On December 16, 2026, the several Governors and other state officials of OPSI filed a complaint against 
+PJM objecting to the Members Term Sheet and provisions of the proposed CTOA Amendments as noticed 
+to the PJM Members Committee. Gov. Josh Shapiro et al. v. PJM Interconnection, L.L.C., Docket No. 
+EL27-27 (filed Dec. 16, 2026) (“Governors Complaint”).  The PJM Transmission Owners acknowledge the 
+concerns raised in the Governors Complaint and agree that PJM governance is in need of reform.  Any 
+reforms, however, should be pursued thoughtfully, collaboratively, and with careful consideration of the 
+implications for reliability, affordability, and the long-term interests of customers.  Since the Governors 
+Complaint asserts objections to certain provisions of the proposed amendments without waiting for this 
+filing or the Commission to set a formal comment date, the PJM Transmission Owners respond to those 
+objections here, demonstrating that the proposed amendments are supportive of governance reform efforts 
+and that the Governors Complaint’s objections are misguided. 
+94See Tariff, § 9.1(b); CTOA § 7.3.2; Notice of the PJM Transmission Owners’ Consultation with the 
+Members Committee and Proposed Amendments to the Consolidated Transmission Owners Agreement at 
+1–2 
+(Oct. 
+26, 
+2026), 
+available 
+here: 
+https://www.pjm.com/-/media/DotCom/committees-
+groups/committees/toa-ac/2026/20261130/20261130-notice-of-the-pjm-transmission-owners-
+consultation-with-the-members-committee.pdf 
+95See CTOA § 8.5.1(a); Notice of the PJM Transmission Owners’ Consultation with the Members 
+Committee and Proposed Amendments to the Consolidated Transmission Owners Agreement at 1–2 & 
+attachments (Oct. 26, 2026). 
+96See Update Regarding October 26, 2026 Request to Convene a Meeting of the TOA-AC to Consider 
+Amendments to the Consolidated Transmission Owners Agreement at 1–2 (Nov. 9, 2026), available here: 
+https://www.pjm.com/-/media/DotCom/committees-groups/committees/toa-ac/2026/20261130/20261130-
+amendments-to-the-consolidated-transmission-owners-agreement---redline.pdf. 
+97PJM is filing the proposed changes to Tariff § 9.2 because that provision addresses PJM’s filing rights, 
+along with written documentation evidencing the agreement between PJM and the PJM Transmission 
+Owners acting pursuant to CTOA § 8.5.1, as required by Tariff, § 9.4.
+--- PAGE 19 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 19 
+ 
+ 
+III. 
+THE CTOA AMENDMENTS  
+As noted above, the CTOA Amendments can be broadly divided into four categories: 
+A. amendments that directly implement the Members Term Sheet approved on 
+September 30, 2026, and in particular the transfer of the Planning Protocol from 
+the Operating Agreement to the PJM Tariff and the effectuation of “jump ball” FPA 
+Section 205 resource adequacy filings;  
+B. amendments that support the Members Term Sheet by enhancing the independence 
+of PJM and strengthening PJM as an institution; 
+C. amendments that modernize and improve the efficiency of certain processes under 
+the CTOA; and  
+D. amendments that make certain technical, conforming changes including those 
+required by the prior three categories. 
+Each of these categories is described seriatim below, in Section III, subsections A through 
+D. 
+A. Amendments that Implement the Members Term Sheet Approved on September 30, 
+2026, and in Particular the Transfer of the Planning Protocol to the PJM Tariff and 
+the Effectuation of “Jump Ball” FPA Section 205 Filings. 
+1. Description of Amendments 
+The CTOA Amendments implement Terms 1 and 6 of the Members Term Sheet through 
+several revised and new provisions.  Term 1 requires, among other things, the transfer of the 
+Planning Protocol from Schedule 6 of the Operating Agreement to the PJM Tariff.  Term 6 
+provides for alternative proposals to accompany certain PJM FPA Section 205 filings, as described 
+below. 
+First, the definition of “Regional Transmission Expansion Planning Protocol” replaces 
+“Schedule 6 of the Operating Agreement” with “PJM Tariff, Schedule 19,”98 the proposed new 
+location of the Planning Protocol. 
+Second, Section 4.1.4, which governs the preparation of the RTEP, has similarly been 
+amended to remove the reference to the Operating Agreement.99 
+ 
+98CTOA Amendments art.  1 (definition of “Regional Transmission Expansion Planning Protocol”). 
+99Id. § 4.1.4(a).
+--- PAGE 20 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 20 
+ 
+ 
+Third, Section 6.3.3 has been amended to require that PJM maintain and administer the 
+Planning Protocol “as a Schedule to the PJM Tariff,” and that PJM develop and file pursuant to its 
+“exclusive and unilateral rights under Tariff, Section 9.2” changes to the Planning Protocol.100   
+Fourth, Section 6.3.4 has been updated to include new references to PJM Tariff, Schedule 
+19, and now explicitly identifies Tariff, Schedule 19 as the place where the Planning Protocol will 
+be “exclusively” set forth.101   
+Fifth, new Section 9.23 requires PJM to continue to prepare the RTEP in accordance with 
+Schedule 6 of the Operating Agreement, without interruption, “[u]ntil the effective date” of the 
+new PJM Tariff provisions containing the Planning Protocol.102 
+Finally, revised Section 7.5.1(i) acknowledges that PJM’s exclusive and unilateral FPA 
+Section 205 filing rights are subject to the provisions for “jump ball” filings in Tariff, Section 
+9.2(a)(ii).  This directly implements Term 6 of the Members Term Sheet, which requires PJM, 
+when submitting an FPA Section 205 filing to amend the Reliability Assurance Agreement Among 
+Load-Serving Entities in the PJM Region (“RAA”) or Tariff, Attachment DD, to include as an 
+alternative to its own proposal any proposal: (i) supported by a two-thirds sector-weighted 
+supermajority of the Members Committee; or (ii) supported by OPSI, subject to certain conditions.  
+Because Attachment DD is part of the PJM Tariff, implementing Term 6 also requires 
+modifications to Tariff, Section 9.2.  The PJM Transmission Owners have agreed with PJM to 
+those modifications in accordance with the Atlantic City Settlement and Tariff, Section 9.4, as 
+further discussed below and in the PJM Governance Filing. 
+2. Why the Amendments are Just and Reasonable  
+The CTOA Amendments described above are just and reasonable under FPA Section 205 
+because they implement the Members Term Sheet, support independent PJM planning, and 
+facilitate consideration of alternative resource-adequacy proposals.  These changes advance the 
+terms proposed by the PJM Members to achieve the Commission’s stated objective of “concrete, 
+actionable reforms to improve PJM’s ability to address operational and market needs in a timely 
+and efficient manner.”103  In particular, transferring the Planning Protocol to the PJM Tariff allows 
+PJM to propose changes to the regional planning rules under FPA Section 205 without first 
+obtaining the Members Committee approval required under the existing Operating Agreement 
+structure.104 
+ 
+100Id. § 6.3.3(i)–(ii). 
+101Id. § 6.3.4(a). 
+102Id. § 9.23. 
+103PJM Governance and Stakeholder Reforms, Docket No. AD26-7-000, Third Supplemental Notice of 
+Commission-Led Technical Conference at 1 (July 16, 2026). 
+104Currently, to propose changes to the Planning Protocol under Section 205, PJM must obtain Members 
+Committee approval after consideration by the Markets and Reliability Committee.  The required
+--- PAGE 21 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 21 
+ 
+ 
+First, moving the Planning Protocol to the PJM Tariff better supports the independence in 
+transmission planning that the Planning Protocol’s original placement in the Operating Agreement 
+was intended to secure.  Under the existing structure, the need for Members Committee approval 
+has prevented PJM from proposing, and, by extension, the Commission from considering, 
+important changes to the rules and processes governing transmission planning under FPA Section 
+205.105  The Atlantic City Settlement gave PJM “exclusive and unilateral rights” to file changes to 
+Tariff terms and conditions, and by locating the Planning Protocol in the PJM Tariff, PJM can 
+independently exercise those rights and respond more promptly to the Commission’s policy 
+objectives.  This reform, long sought by PJM, addresses the growing inability of the existing 
+structure to address emerging and emergent issues facing PJM.  It was this concern that led the 
+Commission to initiate the DRS-led discussions that resulted in the Members Term Sheet.106  Each 
+sector voluntarily agreed to surrender its rights to vote on Planning Protocol changes in the name 
+of enhancing PJM independence and efficiency.107  Moreover, the exclusive right to propose 
+changes to the planning process will enhance PJM’s ability to address the changes necessary to 
+implement BAAJA. 
+Because PJM’s planning authority is a function that the PJM Transmission Owners 
+transferred to PJM in the CTOA to be conducted “in accordance with the Operating Agreement,”108 
+amending the CTOA as described above is a prerequisite to accomplishing the transfer.  More 
+importantly, transferring the Planning Protocol to the Tariff ensures that protections already in the 
+Tariff over PJM’s filing rights apply to the Planning Protocol.  This further strengthens PJM’s 
+independence by requiring any third-party effort to curtail PJM’s filing rights to demonstrate the 
+change is required by the public interest.109 
+ 
+affirmative Sector Vote sum is greater than two-thirds of the number of sectors.  See Operating Agreement 
+§§ 8.4(c), 8.6.1(b), 18.6(a). 
+105See PJM Transmission Owners, Amendments to the Consolidated Transmission Owners Agreement, Exh. 
+C (Declaration of Pulin Shah) ¶¶ 3–4, 10–25 (filed June 21, 2024) (describing stakeholder impediments to 
+proposed Planning Protocol reforms concerning storage as a transmission asset, critical-facility mitigation, 
+and regional Targeted Market Efficiency Projects); see also Governors Complaint, Exh. 1 (Affidavit of 
+Stephen M. DeFrank) ¶¶ 47–49 (describing PJM’s failure to establish OPSI’s proposed coordinated process 
+for evaluating near-term transmission, generation, and interconnection solutions); id. ¶ 50 (describing 
+OPSI’s support for giving PJM exclusive Section 205 filing rights over regional transmission planning and 
+the Members’ rejection of the proposed 2024 transfer of the Planning Protocol to the Tariff). 
+106See August 10 Notice at 1–2 (convening DRS-facilitated discussions to develop consensus reforms and 
+identifying PJM Board independence, allocation and exercise of FPA Section 205 filing rights, and 
+stakeholder processes as subjects for reform). 
+107By affording PJM the ultimate authority to make Section 205 filings to change the Planning Protocol, the 
+Transmission Owners do not intend to change the stakeholder processes by which PJM develops and 
+considers such changes.  See CTOA Amendments § 7.5.1(v). 
+108CTOA, § 4.1.4. 
+109Tariff, § 9.4 (requiring Commission changes to Sections 9.1–9.4 to accord with the Mobile-Sierra public-
+interest standard).
+--- PAGE 22 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 22 
+ 
+ 
+Second, independent FPA Section 205 filing rights over regional transmission planning 
+rules are consistent with arrangements the Commission has already found just and reasonable for 
+other large, multi-state RTOs.  For example, both the Southwest Power Pool, Inc. (“SPP”) and the 
+Midcontinent Independent System Operator, Inc. (“MISO”) maintain their transmission planning 
+protocols in their tariffs and exercise independent filing rights over those provisions.110 
+Finally, the CTOA Amendments also facilitate the changes to Tariff, Section 9.2 
+implementing “jump ball” FPA Section 205 filings.  Those changes provide a path for qualifying 
+Members Committee or OPSI resource-adequacy proposals to be submitted to the Commission as 
+alternatives accompanying PJM’s filings in specified circumstances, with the latter alternative 
+addressing the concern identified at the PJM Governance Technical Conference regarding the 
+states’ role in resource adequacy.111 
+The need for amending Tariff, Section 9.2 to permit “jump ball” Section 205 filings is 
+illustrative of the strong PJM independence guarantee approved by the Commission in the Atlantic 
+City Settlement.  Section 9.2, added to the Tariff by the Settlement, guarantees PJM “exclusive 
+and unilateral” rights to file to make changes to Tariff terms and conditions.  The “jump ball” 
+proposal would permit alternative proposals to change Attachment DD of the Tariff to be 
+considered under Section 205 filings, which would be inconsistent with PJM’s exclusive and 
+unilateral filing rights.  Accordingly, to effectuate that change, a written agreement by the PJM 
+Transmission Owners and PJM was required pursuant to Tariff, Section 9.4.  The Members Term 
+Sheet, which the PJM Transmission Owners supported,112 called for instituting the “jump ball” 
+with respect to resource adequacy, but that change could not be implemented under Section 205 
+by either the PJM Transmission Owners or the Members Committee acting alone; it required the 
+agreement of PJM. 
+ 
+110See, e.g., Southwest Power Pool, Inc., OATT, Sixth Revised Vol. No. 1, Attach.  O, Transmission 
+Planning Process (setting forth SPP’s transmission planning process as an Attachment to the SPP Tariff); 
+SPP Membership Agreement § 2.1.1(h) (With respect to Operation and Planning, “SPP shall propose and 
+file with FERC pursuant to Section 205 of the Federal Power Act modifications to the OATT and make any 
+other necessary filings subject to approval by the Board of Directors.”); Midcontinent Independent System 
+Operator, Inc., Open Access Transmission, Energy and Operating Reserve Markets Tariff, Attach.  FF, 
+Transmission Expansion Planning Protocol (setting forth MISO’s Transmission Planning Protocol as an 
+Attachment to the MISO Tariff); Agreement of the Transmission Facilities Owners to Organize the 
+Midcontinent Indep.  Sys. Operator, Inc., App. K, § II.L (“Except as provided herein, MISO shall have the 
+full and exclusive right to submit filings under FPA section 205 with regard to its Tariff and related 
+documents”); see also id. (preserving the Appendix’s allocations and exceptions and disclaiming additional 
+authority to revise agreements to which MISO is not a party). 
+111See, e.g., PJM Governance and Stakeholder Reforms, Docket No. AD26-7-000, Technical Conference 
+Tr. at 14:9–13 (July 23, 2026) (“States are critical partners in ensuring resource adequacy, because states 
+are ultimately responsible for siting and permitting the generation and transmission that is needed to ensure 
+reliable and affordable power.”). 
+112See PJM Members Committee, Supplemental Voting Results, Item 01-5.1, at 3 (Sept. 30, 2026) (sector 
+summary vote breakdown).
+--- PAGE 23 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 23 
+ 
+ 
+3. What the Amendments Do Not Do 
+Contrary to various assertions in the Governors Complaint, the CTOA Amendments do not 
+in any way diminish PJM’s independence or undermine the protections of the Atlantic City 
+Settlement giving PJM exclusive and unilateral filing rights over Tariff terms and conditions, 
+including the Planning Protocol once it is transferred to the Tariff.  The only exception to PJM’s 
+authority is the provision implementing the “jump ball” that was endorsed by the Members 
+Committee.  Even the proposed amendment to Tariff, Section 9.2 requires the explicit written 
+agreement of PJM, which is being submitted with the PJM Governance Filing.113 
+The Governors Complaint asserts that the PJM Transmission Owners can prevent PJM 
+from filing needed changes to the Planning Protocol because the CTOA provides, along with 
+several other necessary requirements, that those changes be consistent with “the terms of [the 
+CTOA].”114  But this allegation ignores the fact that the CTOA is the document by which the PJM 
+Transmission Owners must transfer to PJM any right they intend to give to it.  Those rights are set 
+forth in the CTOA and the CTOA specifically acknowledges their transfer to PJM by the PJM 
+Transmission Owners.  Thus, without the amendment to the CTOA requiring PJM to prepare the 
+RTEP “under the Regional Transmission Expansion Planning Protocol, PJM Tariff, Schedule 19,” 
+PJM would have no Section 205 right to file any changes to the Planning Protocol absent approval 
+by the Members Committee.  That PJM’s planning responsibility is a function of what the PJM 
+Transmission Owners transferred to PJM is nothing new.  It has been part of PJM since the 
+beginning of its existence as an independent entity.  It has been recognized by the Commission115 
+and the courts.116  Given that PJM’s ability to be a “Regional Transmission Organization” is based 
+on the voluntary transfer to it of functional control over assets it does not own117 it would be 
+illogical for the contract making that possible not to spell out the parameters of those rights 
+transferred to PJM.  What the Governors Complaint ignores is the unusual breadth of the 
+responsibilities being transferred to PJM given that PJM will have the exclusive and unilateral 
+ 
+113See Tariff, § 9.4 (requiring changes to Tariff, §§ 9.1–9.4 to be made solely by written amendment 
+executed by PJM and the PJM Transmission Owners).  See also PJM Governance Filing. 
+114See Governors Complaint at 100 & n.374, 101–02 & n.385 (challenging proposed requirements that PJM 
+conduct regional transmission planning and file changes to the Planning Protocol consistent with the CTOA, 
+and citing proposed CTOA §§ 4.1.4(a), 6.3.3(ii), 6.3.4(a)(iii)). 
+115See Monongahela Power Co., 164 FERC ¶ 61,217, at P 14 (2018) (“Unlike the RTEP transmission 
+projects, for which the PJM Transmission Owners have ceded planning to PJM as part of establishing an 
+RTO, the PJM Transmission Owners remain responsible for planning Supplemental Projects . . . .”). 
+116Am. Mun. Power, Inc., 86 F.4th at 927 (“PJM’s authority to oversee and operate the electrical grid is 
+limited to that granted to it by transmission owners in the [CTOA].”). 
+117See Atlantic City I, 295 F.3d at 10–12 (recognizing voluntary contractual relinquishment of Section 205 
+filing rights and explaining that the utilities retained ownership and physical control of their facilities while 
+transferring certain operational responsibilities to PJM).
+--- PAGE 24 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 24 
+ 
+ 
+right to propose changes to the planning within the parameters of the delegation—a right that 
+cannot be changed absent PJM’s voluntary consent.118 
+The Governors Complaint asserts that the use of the phrase the “Parties’ Transmission 
+Facilities” in Sections 4.1.4(a) and 6.3.4(a) somehow limits what PJM can plan.119  The 2006 
+CTOA simply transferred to PJM the “responsibility to prepare a [RTEP]” without specifying what 
+the RTEP was supposed to plan and for what purpose.  It simply assumed that PJM was supposed 
+to plan the enhancement and expansion of the Parties’ Transmission Facilities.120  The added 
+language is intended to articulate more precisely the responsibility transferred.  This addition was 
+also proposed in the 2024 Amendments and the Commission did not identify it as concerning 
+language.121  The Governors Complaint’s unsupported assertion instantly falls apart, given that the 
+“Parties” referred to are all of the PJM Transmission Owners (all owners of Transmission Facilities 
+that have transferred functional control of their Transmission Facilities to PJM must be Parties to 
+the CTOA122) and they cannot transfer to PJM any more authority than they have to give—to plan 
+the enhancement and expansion of their own Transmission Facilities.  It also follows from this that 
+every enhancement and expansion that PJM plans is an expansion or enhancement of the Parties’ 
+Transmission Facilities, since it must interconnect to some Party’s Transmission Facilities to be 
+integrated with the PJM Region.123  Even a PJM-planned new transmission line bringing an 
+offshore network to PJM constructed completely by a non-incumbent must interconnect with the 
+Parties’ Transmission Facilities to be of any use, and once it does, its owner must become a Party 
+to the CTOA.  
+ 
+118Tariff, § 9.4.  The Governors Complaint also ignores that the same contract of which they complain 
+requires each PJM Transmission Owner to construct, own or finance whatever new Transmission Facilities 
+PJM designates.  See CTOA § 4.2.1. 
+119See Governors Complaint at 103 & n.392 (challenging proposed language concerning the expansion and 
+enhancement of the Parties’ Transmission Facilities). 
+120Someone reading the CTOA would have to first go to the Tariff and then the Operating Agreement to 
+find out what PJM was given the responsibility to plan. 
+121See Duquesne Light Co., 189 FERC ¶ 61,181, at P 28 (2024) (quoting proposed language requiring PJM 
+to plan for “the expansion and enhancement of the Parties’ Transmission Facilities.”); id. at P 47. 
+122See CTOA § 3.1 (requiring an entity that owns, or leases with rights equivalent to ownership, 
+Transmission Facilities, has the equipment and facilities necessary for their safe and reliable operation, and 
+has committed to transfer functional control to PJM to become a Party, subject to the specified prerequisites 
+for effectiveness). 
+123See CTOA Amendments art. 1 (definitions of “Transmission Facilities” and “Transmission System”).  
+“Transmission Facilities” must be demonstrated to PJM’s satisfaction to be integrated with the PJM 
+Region’s Transmission System and its planning and operation; “Transmission System” means the Parties’ 
+Transmission Facilities in the PJM Region.  See also id. §§ 3.1, 6.1 (addressing Party status and conditioning 
+transfer of functional control on becoming a Party).
+--- PAGE 25 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 25 
+ 
+ 
+B. Amendments that Enhance the Independence of PJM and Strengthen PJM as an 
+Institution. 
+1. Description of Amendments  
+The CTOA Amendments enhance the independence of PJM and strengthen PJM as an 
+institution through several new and revised provisions.  
+First, the CTOA Amendments add definitions of the PJM Board and the Office of the 
+Interconnection, which for the last twenty years have not been defined under the CTOA, leading 
+to confusion of roles when the CTOA assigns roles and responsibilities to PJM.124  Consistent with 
+these new definitions, new Section 2.2 provides that PJM’s responsibilities and commitments 
+under the CTOA shall be exercised “exclusively and unilaterally by the PJM Board or by the PJM 
+Office of the Interconnection subject to the supervision and oversight of the PJM Board,” in the 
+same manner as PJM acts to file changes in or relating to the terms and conditions of the PJM 
+Tariff.125  This allocation is consistent with the Office of the Interconnection’s existing duties and 
+responsibilities under Operating Agreement, Section 10.4(xviii).126 
+Second, new Section 2.2 includes a prior-authorization requirement for delegation or 
+assignment of PJM’s responsibilities and commitments under the CTOA.  This provision reflects 
+that the CTOA transfers to PJM critical utility functions that, in the absence of PJM’s assumption, 
+would have to be undertaken by the PJM Transmission Owners individually.  However, the 
+provision does provide a means to allow the sub-delegation or assignment, if approved by a TOA-
+AC vote.127 
+Third, revised Section 6.2 grants PJM the “exclusive” right to seek enforcement of a PJM 
+Transmission Owner’s obligations under the CTOA.128 
+Fourth, new Section 7.5.1(v) provides that nothing in the CTOA is intended to “prevent 
+PJM from utilizing processes under the Operating Agreement and the PJM Manuals to develop or 
+ 
+124CTOA Amendments art.  1 (definitions of “PJM Board” and “Office of the Interconnection”). 
+125Id. § 2.2. 
+126Operating Agreement § 10.4(xviii) (requiring the Office of the Interconnection to “[p]erform those 
+functions and undertake those responsibilities transferred to it under the Consolidated Transmission Owners 
+Agreement including (A) directing the operation of the transmission facilities of the parties to the 
+Consolidated Transmission Owners Agreement (B) administering the PJM Tariff, and (C) administering 
+the Regional Transmission Expansion Planning Protocol set forth in Operating Agreement, Schedule 6.”). 
+127CTOA Amendments § 2.2.  PJM retains the ability to use contractors or consultants in performing the 
+functions transferred to it under the CTOA, provided they are under PJM’s supervision in accordance with 
+Operating Agreement § 18.17. 
+128CTOA Amendments § 6.2.
+--- PAGE 26 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 26 
+ 
+ 
+revise terms and conditions to be set forth in the PJM Tariff and to consult with PJM Members 
+and others with respect thereto.”129   
+Finally, revised Section 8.1 confirms that the TOA-AC does not exercise any control over 
+functions and responsibilities transferred “exclusively” to PJM and may only recommend, but not 
+compel, the adoption of policies.130 
+2. Why the Amendments are Just and Reasonable  
+The CTOA Amendments described above are just and reasonable under FPA Section 205, 
+because they enhance PJM’s independence and strengthen PJM as an institution in several 
+important ways.   
+First, the CTOA Amendments memorialize the primacy of PJM as the entity with the 
+exclusive right to exercise the specific functions transferred to it under the CTOA.  This is 
+consistent with PJM’s existing duties and responsibilities under Operating Agreement, Sections 
+7.7(i)(C) and 10.4(xviii),131 and with the foundational intent of the PJM Transmission Owners 
+under the CTOA.  Specifically, by identifying the PJM Board and the Office of the Interconnection, 
+acting under the supervision of the PJM Board, as the counterparty to which the PJM Transmission 
+Owners transferred specific functions and responsibilities, the CTOA makes clear that PJM is to 
+exercise those functions free and clear of any undue stakeholder interference, which, of course, 
+would include the PJM Transmission Owners.  This is not only consistent with the Operating 
+Agreement, but also with the intent of the Atlantic City Settlement.   
+The PJM Transmission Owners, of course, are free to express their views on PJM proposals 
+just as any other stakeholders can.  They are PJM Members and can participate in Members 
+Committee discussions.132  They can also express their views through the TOA-AC as provided in 
+the Atlantic City Settlement.133  However, they are forbidden by the CTOA from exercising any 
+control over functions and responsibilities transferred to PJM.134 
+ 
+129Id. § 7.5.1(v). 
+130Id. § 8.1. 
+131Operating Agreement §§ 7.7(i)(C), 10.4(xviii).  Section 10.4(xviii) requires the Office of the 
+Interconnection, “under the direction of the President as supervised and overseen by the PJM Board,” to 
+“[p]erform those functions and undertake those responsibilities transferred to it under the Consolidated 
+Transmission Owners Agreement.” 
+132See Tariff, § 9.2(b); CTOA § 7.5.1(ii). 
+133Id. 
+134CTOA § 8.1.  The CTOA Amendments add the word “exclusively” to this prohibition recognizing that 
+there are some functions that require approval of both PJM and the PJM Transmission Owners, such as 
+compliance with NERC requirements.  However, this addition does not and cannot change PJM’s 
+transferred exclusive and unilateral rights.  See Tariff, § 9.4.
+--- PAGE 27 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 27 
+ 
+ 
+Second, the prior-authorization requirement for delegation or assignment in Section 2.2 
+provides important protections to the PJM Transmission Owners consistent with the Atlantic City 
+Settlement.  All of the functions transferred from the PJM Transmission Owners to PJM through 
+the CTOA are functions that, absent the PJM Transmission Owners’ membership in PJM, would 
+be functions and duties that they individually would be required to meet as public utilities under 
+the FPA, as NERC registered entities, and as utilities regulated under state law.  These are 
+important obligations and functions which, if not appropriately carried out, could result in legal 
+consequences and financial penalties135 for the PJM Transmission Owners.  Each PJM 
+Transmission Owner made a careful and consequential decision to join PJM, and to transfer to 
+PJM the functions needed to meet its state and federal obligations.  It was a decision made with 
+the full knowledge and understanding of its state regulators and, in some cases, their specific 
+approval.  It stands to reason that before PJM redelegates any of those responsibilities, the PJM 
+Transmission Owners need to have the opportunity to review any such proposal and consent to the 
+redelegation.  However, that requirement in no way interferes with PJM’s independence to conduct 
+its delegated responsibilities.  Rather, it is consistent with the fact that the delegation was to 
+conduct those activities “exclusively and unilaterally.”  Also, prior approval is a common feature 
+of business-to-business transactions and is an inherently just and reasonable business practice.  
+Moreover, Section 2.2 supports PJM continuing to invest in the people and facilities necessary to 
+continue performing the responsibilities with which PJM has been entrusted.  However, it is 
+important to recognize that Section 2.2 does not prevent PJM from delegating its functions.  It 
+simply requires PJM to make the case that doing so makes sense. 
+Third, revised Section 6.2 strengthens accountability by clarifying that the continuing 
+obligations of the PJM Transmission Owners under the CTOA are to PJM, and PJM holds the 
+corresponding authority to enforce those obligations.  Section 6.2 memorializes PJM’s “exclusive” 
+right to seek enforcement of PJM Transmission Owner obligations under the CTOA.  This 
+provision reinforces the commitments that mutually bind PJM and the PJM Transmission Owners 
+under the CTOA.  The ability of PJM to control how the PJM Transmission Owners’ obligations 
+are enforced enhances its independence and protects it from undue influence by other stakeholders 
+seeking to impose their own views, rather than PJM’s views, on how the PJM Transmission 
+Owners’ obligations under the CTOA should be interpreted. 
+3. What the Amendments Do Not Do 
+The DeFrank affidavit in the Governors Complaint asserts that Section 2.2, which requires 
+the responsibilities and commitments assigned to PJM under the CTOA be exercised exclusively 
+by the PJM Board or the Office of the Interconnection, could constrain PJM’s ability to provide 
+ 
+135See 16 U.S.C. § 825o-1(b) (authorizing civil penalties for violations of Part II of the FPA, or rules or 
+orders thereunder, of up to $1 million for each day a violation continues, subject to inflation adjustment); 
+18 C.F.R. § 385.1602(d); Civil Monetary Penalty Inflation Adjustments, Order No. 906, 190 FERC ¶ 
+61,006, 90 Fed. Reg. 2,932 (Jan. 14, 2025) (adjusting that maximum to $1,584,648 per violation, per day); 
+16 U.S.C. § 824o(e)(1)–(3); 18 C.F.R. § 39.7 (authorizing NERC to impose penalties for violations of 
+Commission-approved Reliability Standards, subject to Commission review, and authorizing the 
+Commission to impose penalties independently).
+--- PAGE 28 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 28 
+ 
+ 
+states the formal role advocated for in the Governors Complaint.  First, the DeFrank Affidavit 
+misunderstands the purpose of Section 2.2 and the need for the change.  The responsibilities 
+covered by Section 2.2 are for PJM to, among other things, provide open access transmission 
+service, direct the operation of PJM Transmission Facilities, administer the PJM Tariff, prepare 
+the RTEP, or coordinate transmission outages.136  The states do not seek these responsibilities.  
+Rather, the Governors Complaint advocates for the states to have a greater role in the governance 
+of PJM, as set forth in the Operating Agreement, and to reduce the role of the Members Committee 
+to advisory only.  None of those objectives are covered by the CTOA, and therefore are not affected 
+by the CTOA Amendments.  Second, as noted above, Section 2.2 does not prevent an assignment 
+or delegation of PJM’s commitments and responsibilities.  It provides a process for the approval 
+of such a delegation, which, before the CTOA Amendments, did not exist.137  Third, even if the 
+DeFrank affidavit’s concerns were relevant to PJM responsibilities and commitments under the 
+CTOA, those concerns are not supported by either the facts or the text of Section 2.2.  The only 
+time a delegation of any of PJM’s responsibilities under the CTOA has arisen is in the context of 
+implementing the Members Term Sheet resource adequacy “jump ball” provisions associated with 
+the current governance initiative.  There, the PJM Transmission Owners supported and fully 
+cooperated with making the delegation possible, developing and proposing the necessary changes 
+to make it happen.  Finally, what the DeFrank affidavit is suggesting is that critical utility 
+obligations, such as planning the needed transmission to continue to serve load reliably, which 
+state law and regulation impose on the PJM Transmission Owners as regulated utilities and which 
+have been delegated to PJM with approval by those states, can be re-delegated without the express 
+approval of the utilities charged with those responsibilities.  The PJM Transmission Owners are 
+unaware of any basis in well-established state and federal public utility law for such a re-delegation 
+concept, and no justification or explanation has been given as to why this would be good business 
+practice or good public policy. 
+C. Amendments that Modernize and Improve the Efficiency of Certain Processes 
+Under the CTOA. 
+1. Description of Amendments 
+The CTOA Amendments clarify, modernize, and improve the efficiency of certain 
+processes under the CTOA through several revised and new provisions. 
+First, revised Section 6.3.4(a) acknowledges the reality of how the RTEP must be 
+planned—namely, in accordance with: (i) the PJM Tariff, including new Schedule 19; (ii) Tariff, 
+Attachment M-3; and (iii) the CTOA.138 
+ 
+136See, e.g., CTOA §§ 4.1.1–4.1.4, 4.8. 
+137Of course, any sub-delegation of PJM responsibilities would likely require approval by FERC either of 
+an agreement or possibly a CTOA amendment. 
+138CTOA Amendments § 6.3.4(a).
+--- PAGE 29 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 29 
+ 
+ 
+Second, Sections 4.1.4(b) and 6.3.4(b) confirm that planning responsibilities not 
+transferred to PJM remain with the PJM Transmission Owners, notwithstanding the transfer of 
+responsibility to direct operation of the same facilities.139 
+Third, revised Section 6.3.8 expands PJM’s existing obligation to furnish information and 
+reports to the TOA-AC to include matters arising under the PJM Tariff, and requires PJM, at a 
+Party’s request, to participate in conversations concerning matters arising under the CTOA.140   
+Fourth, new Section 6.3.10 formalizes the longstanding practice of PJM assisting the PJM 
+Transmission Owners in developing Tariff changes within their retained filing authority under 
+Tariff, Section 9.1 and CTOA, Section 7.3.141   
+Fifth, revised Section 7.5.1(ii) clarifies that PJM’s consultation with the PJM Transmission 
+Owners for purposes of FPA Section 205 filings occurs through the TOA-AC, while preserving 
+consultation with the Members Committee and the existing provisions governing advance notice 
+and emergency filings.142 
+Sixth, revised Section 8.5 provides that, except for Parties that are Affiliates, no 
+representative, alternate, or duly designated substitute of a Party may also serve in any of those 
+capacities for another Party.  The amendment does not change the existing Individual Vote and 
+Weighted Vote requirements.143 
+Seventh, revised Section 9.15.2 expressly includes PJM in the obligation to treat designated 
+confidential information in accordance with the nondisclosure agreement adopted by the TOA-
+AC.  The provision continues to require that information subject to the Commission’s Standards 
+of Conduct or Critical Energy Infrastructure Information requirements be disclosed or shared only 
+as permitted by those requirements.144 
+Finally, revised Section 9.19 and new Attachment B establish a commercially standard 
+dedicated process for resolving disputes concerning matters governed by the CTOA.145  
+Attachment B first requires prompt, good-faith discussions among designated executives with 
+authority to resolve the dispute, followed, if necessary, by discussions involving the relevant PJM 
+Transmission Owner president or comparable senior executive and PJM’s President.  Unresolved 
+disputes may proceed to non-binding mediation under procedures addressing mediator selection, 
+conflicts of interest, technical or business assistance, and a confidential, non-binding 
+ 
+139Id. §§ 4.1.4(b), 6.3.4(b). 
+140Id. § 6.3.8. 
+141Id. § 6.3.10. 
+142Id. § 7.5.1(ii). 
+143Id. § 8.5. 
+144Id. § 9.15.2. 
+145Id. § 9.19 & attach.  B, §§ A–D.
+--- PAGE 30 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 30 
+ 
+ 
+recommendation.  Attachment B also addresses protection of dispute-resolution communications 
+and preservation of applicable privileges.  Importantly, Section D expressly reserves the Parties’ 
+and PJM’s rights to make filings under FPA Sections 205 and 206 before resolution of the dispute.  
+Related revisions to Sections 3.1, 4.10, and 9.7.1 direct the CTOA disputes addressed in those 
+provisions to the CTOA’s own dispute-resolution procedures rather than those of the Operating 
+Agreement.  Section 7.6 remains the separate process for disputes over the allocation of Section 
+205 filing rights. 
+2. Why the Amendments are Just and Reasonable  
+The CTOA Amendments described above are just and reasonable under FPA Section 205 
+because they clarify and modernize the administration of the CTOA, facilitate and update effective 
+coordination between PJM and the PJM Transmission Owners, and provide a practical means of 
+resolving contractual disputes without displacing their respective responsibilities. 
+First, the planning-related revisions acknowledge the modern reality of the exercise of 
+PJM’s transferred planning responsibilities under the CTOA.  Revised Section 6.3.4(a) requires 
+that PJM prepare the RTEP to address several planning criteria: (i) the Planning Protocol to be set 
+forth in Tariff, Schedule 19; (ii) Tariff, Attachment M-3; and (iii) the CTOA.  Regarding the Tariff, 
+because the Planning Protocol will now reside in Tariff, Schedule 19, it follows that planning must 
+occur within the parameters established under that section.  Regarding Attachment M-3, this 
+Attachment did not exist in 2006 and was added to the PJM Tariff in 2018.  There the Commission 
+recognized that the PJM Transmission Owners retained planning authority with respect to local 
+projects, known as Supplemental Projects.146  Among other things, Attachment M-3 sets forth the 
+Commission-approved planning responsibilities of the PJM Transmission Owners and PJM.147  
+Attachment M-3 was also amended in 2020 to establish procedures by which the PJM 
+Transmission Owners publish their criteria for replacing facilities that had reached the end of their 
+useful lives, including procedures to resolve situations in which a Transmission Owner-proposed 
+replacement project might be rendered unnecessary by a PJM-planned RTEP project.148  PJM plays 
+ 
+146See Monongahela Power Co., 162 FERC ¶ 61,129, at PP 100, 105 (2018), order on reh’g and compliance, 
+164 FERC ¶ 61,217, at P 14 (2018) (“The PJM Transmission Owners have primary responsibility for 
+planning Supplemental Projects and, therefore, retain the filing rights to make modifications to these 
+provisions.”); Tariff, Attachment M-3, § (a) (assigning each Transmission Owner responsibility for 
+planning and constructing Supplemental Projects and other specified projects not planned by PJM). 
+147See Monongahela Power Co., 162 FERC ¶ 61,129, order on reh’g, 164 FERC ¶ 61,217 (2018) (accepting 
+Attachment M-3’s local transmission planning procedures); Tariff, Attachment M-3, §§ (a), (b)(9) 
+(delineating Transmission Owner planning responsibilities and identifying PJM’s planning criteria, 
+including reliability standards, individual Transmission Owner planning criteria, economic constraints, 
+State Agreement Approach projects, and specified needs addressed through the regional transmission 
+expansion planning process). 
+148See PJM Interconnection, L.L.C., 172 FERC ¶ 61,136, at PP 21–22, 88 (2020), order on reh’g, 173 FERC 
+¶ 61,225, at PP 16–18 (2020), aff’d sub nom. Am. Mun. Power, Inc. v. FERC, 86 F.4th 922, 933–34, 936–
+37 (D.C. Cir. 2023); Tariff, Attachment M-3, § (d)(1)–(2) (providing for documentation and annual
+--- PAGE 31 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 31 
+ 
+ 
+a number of important roles under Attachment M-3 not previously recognized in the CTOA, 
+including facilitating Subregional RTEP meetings,149 reviewing whether Attachment M-3 Projects 
+create any reliability concerns, or determining whether the need addressed by an Attachment M-3 
+Project may be addressed by an RTEP project.150  Attachment M-3 Projects also become part of 
+the starting point which PJM uses to plan future expansions and enhancements of the PJM 
+Region’s transmission system.151 
+Finally, regarding the CTOA, because PJM’s legal authority to plan the Transmission 
+Facilities of the PJM Transmission Owners derives exclusively from the CTOA, as discussed 
+above, planning must respect certain specific limits and objectives set out in the CTOA.  As the 
+court ruled in Am. Mun. Power, Inc. v. FERC, “PJM’s authority to oversee and operate the 
+electrical grid is limited to that granted to it by transmission owners in the [CTOA].”152  However, 
+the fact that planning must be done respecting certain CTOA requirements does not in any way 
+infringe upon PJM’s independence, or upon PJM’s “exclusive and unilateral” exercise of the 
+authorities delegated to it under the CTOA.  Specifically, the CTOA Amendments contain several 
+important safeguards in this respect, including: 
+ 
+presentation of end-of-life planning criteria and coordination of end-of-life needs with PJM planning 
+criteria needs). 
+149Operating Agreement, Schedule 6, § 1.3(c)–(h). 
+150Tariff, Attachment M-3, § (d)(2); PJM Manual 14B, PJM Region Transmission Planning Process §§ 1.1, 
+1.4.2.2 (rev. 59, effective Apr. 22, 2026). 
+151Operating Agreement, Schedule 6, § 1.6(a); PJM Manual 14B §§ 1.1, 1.3.4 (rev.  59, effective Apr. 22, 
+2026). 
+152Am. Mun. Power, 86 F.4th at 927.
+--- PAGE 32 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 32 
+ 
+ 
+1. The fact that any change to the delegation and extent of PJM’s planning responsibility 
+under the CTOA cannot be effectuated absent PJM’s agreement, and acceptance of that 
+change by the Commission.153 
+2. The fact that PJM’s exercise of the responsibilities transferred to it is protected by the 
+Atlantic City Settlement and Section 9.4 of the Tariff, including the right to propose 
+changes as to how PJM’s planning responsibilities are carried out. 
+3. The addition of “exclusive and unilateral” to the description of PJM’s filing rights in 
+Sections 6.3.3(ii) and 6.3.4(a)(i).154 
+4. CTOA, Section 8.1, which states that “the Administrative Committee shall not exercise 
+any control over functions and responsibilities transferred exclusively to PJM pursuant 
+to this Agreement, the PJM Tariff or the Operating Agreement.”155  
+5. CTOA, Section 7.5.1(v), which states that “[n]othing in this Agreement is intended to 
+prevent PJM from utilizing processes under the Operating Agreement and the PJM 
+Manuals to develop or revise terms and conditions to be set forth in the PJM Tariff and 
+to consult with PJM Members and others with respect thereto.”156 
+Taken together, the three planning criteria identified in Section 6.3.4(a) do not identify or 
+make new policy in any way—they simply acknowledge the existing reality that planning for the 
+expansion of the Transmission Facilities of the PJM Transmission Owners may not occur outside 
+of the Tariff (which will now also include the Planning Protocol), Attachment M-3, and the CTOA.   
+Importantly, each of the planning criteria set forth in Section 6.3.4 (the Tariff, Attachment M-3, 
+and the CTOA) contains a recognition of how changes to those criteria can be proposed.  Thus, 
+the proposed language explicitly recognizes PJM’s “exclusive and unilateral” right to file changes 
+to the Planning Protocol, along with the PJM Transmission Owners’ parallel right to file to amend 
+Attachment M-3, and the acknowledgement that any CTOA change affecting PJM’s planning 
+responsibilities requires the agreement of PJM.  And again, any changes to any of these documents 
+must be accepted by the Commission.  These provisions do not in any way weaken, but rather 
+strengthen existing Planning Protocol processes, stakeholder participation, and other substantive 
+procedures set forth in the applicable Tariff provisions.  Nor do they change the way these 
+provisions can be modified in the future, other than enhancing PJM’s independence by giving PJM 
+the “exclusive and unilateral” right to file proposed changes to the Planning Protocol. 
+Second, the CTOA Amendments build on the existing coordination already required under 
+the CTOA and the Commission’s regulations.  For example, Section 6.3.8 already requires that 
+ 
+153CTOA Amendments § 6.3.4(a)(iii). 
+154See CTOA Amendments §§ 6.3.3(ii), 6.3.4(a)(i) (expressly recognizing PJM’s “exclusive and unilateral” 
+rights under Tariff, § 9.2 to file changes to the Planning Protocol). 
+155CTOA Amendments § 8.1. 
+156CTOA Amendments § 7.5.1(v).
+--- PAGE 33 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 33 
+ 
+ 
+PJM participate in scheduled meetings of the TOA-AC and “furnish appropriate information and 
+reports to keep the Parties regularly informed as to matters arising under this Agreement.”  Revised 
+Section 6.3.8 similarly requires PJM’s engagement, upon request, on matters arising under the 
+CTOA.  The PJM Transmission Owners view this as a critical avenue to provide PJM staff with 
+feedback on PJM decisions that may impact matters arising under the CTOA.  This concept is 
+notably consistent with the “Ongoing Responsiveness” requirement under the Commission’s 
+regulations, Section 35.28(g)(6)(iv), which requires that an RTO’s “business practices and 
+procedures must provide for stakeholder input into the Commission-approved independent system 
+operator’s or regional transmission organization’s decisions as well as mechanisms to provide 
+feedback to stakeholders to ensure that information exchange and communication continue over 
+time.”157  In the same vein, new Section 6.3.10 acknowledges that PJM, as the Tariff administrator, 
+possesses information and administrative expertise that may be required for the PJM Transmission 
+Owners to develop workable proposals within their retained filing authority that will not contradict 
+areas within PJM’s own purview.  Providing for that assistance and for focused discussions can 
+reduce incomplete proposals and inconsistent Tariff revisions, avoid disputes, and improve the 
+efficiency of PJM’s responsibility for Tariff administration.  Importantly, assistance does not 
+require PJM to endorse a Transmission Owner proposal or surrender its independent judgment, 
+and Section 7.5.1(ii) continues to provide that neither the PJM Transmission Owners, except as 
+provided in existing Section 7.6, nor the Members Committee may veto or delay PJM’s Section 
+205 filings. 
+Third, revised Section 8.5 promotes direct participation and accountability in the TOA-AC 
+by ensuring that unaffiliated PJM Transmission Owners do not act through a common 
+representative, alternate, or substitute.  Maintaining and physically operating the transmission 
+assets integrated with the PJM Region – the criteria for becoming a PJM Transmission Owner and 
+a party to the CTOA – is a serious and important responsibility, even if that function is a relatively 
+small part of the entity’s business.  It is reasonable to expect PJM Transmission Owners 
+individually to attend, at least virtually, the meetings of the TOA-AC where business is conducted 
+and changes to the PJM transmission rate design may be approved.158  At the same time, the 
+amendment retains the existing limitation that affiliated Parties collectively may cast only one 
+Individual Vote.159 
+Fourth, expressly including PJM in the confidentiality obligation via revised Section 9.15.2 
+closes a textual gap in the mutual information-sharing framework and supports the exchange of 
+information needed to administer the CTOA.  The amendment does not displace the applicable 
+Standards of Conduct or Critical Energy Infrastructure Information requirements, which remain 
+express limitations on disclosure.  Notably, this revision to the CTOA aligns with an existing, 
+ 
+15718 C.F.R. § 35.28(g)(6)(iv) (2026). 
+158The TOA-AC meets quarterly and rarely holds more than three or four special meetings.  All meetings 
+may be attended virtually and generally do not last more than one or two hours.  The proposed amendment 
+to Section 8.5 applies only to the TOA-AC itself.  It does not apply to participation in TOA-AC committees 
+or working groups.  
+159See CTOA Amendments art.  1 (definition of “Individual Vote”); CTOA § 1.11.
+--- PAGE 34 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 34 
+ 
+ 
+parallel obligation of PJM under Section 18.17 of the Operating Agreement, whereby PJM is 
+required to maintain the confidentiality of Member confidential information. 
+Finally, a dispute-resolution process tailored to the CTOA’s counterparties and subject 
+matter offers a more efficient means of addressing contractual disagreements.  Requiring the 
+officials with authority to resolve a dispute to discuss it promptly, escalating unresolved matters 
+to senior management, and providing access to neutral, non-binding mediation can avoid 
+unnecessary litigation and its associated costs and distraction.  Directing specified CTOA disputes 
+to that process also reduces uncertainty over which PJM Governing Agreement supplies the 
+applicable procedures.  The new mediation provision is designed to operate under the CTOA rather 
+than under procedures laid out in external agreements which may be changed by non-parties to the 
+CTOA.  This will permit the PJM Transmission Owners and PJM to agree to changes improving 
+the provision as experience warrants.  The express reservation in Attachment B, Section D is 
+critical: the negotiation and mediation provisions must be administered consistently with the 
+preserved rights to make filings under FPA Sections 205 and 206 even before a dispute is resolved.  
+Thus, the new process provides an opportunity for settlement without making resolution of a 
+CTOA dispute a prerequisite to those filings or converting the mediator’s recommendation into a 
+binding determination.  In this regard, it provides better protection to the Parties’ and PJM’s 
+Section 205 rights than the previously applicable Operating Agreement Dispute Resolution 
+Procedures which require going through the mediation process prior to bringing the dispute to the 
+Commission.160   It does not replace the separate, existing Section 7.6 and Tariff, Section 9.3 
+process addressing filing rights disputes or the applicable Tariff procedures for substantive 
+planning and interconnection disputes. 
+3.  What the Amendments Do Not Do 
+The Governors Complaint finds fault with the requirement that PJM develop the RTEP in 
+accordance with Attachment M-3.161  However, as explained above, PJM plays an important role 
+in the Attachment M-3 process, and projects that emerge from the Attachment M-3 process become 
+part of the baseline upon which future RTEP projects are planned.  PJM transmission planning has 
+been taking into account Attachment M-3 since the Commission recognized the PJM Transmission 
+Owners’ role in planning local projects and directed Attachment M-3 be added to the Tariff.  
+Adding this requirement to the CTOA, while recognizing the respective exclusive and unilateral 
+roles of PJM and the PJM Transmission Owners, is simply a memorialization of PJM and the PJM 
+Transmission Owners’ existing practices and existing law. 
+ 
+160Operating Agreement, Schedule 5, § 3.1 (“Any dispute as to a matter governed by one of the Related 
+PJM Agreements that has not been resolved through good-faith negotiation shall be subject to non-binding 
+mediation prior to the initiation of arbitral, regulatory, judicial, or other dispute resolution proceedings as 
+may be appropriate as provided by these PJM Dispute Resolution Procedures.”). 
+161Governors Complaint at 102.
+--- PAGE 35 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 35 
+ 
+ 
+The Governors Complaint next attacks the requirement that PJM assist the PJM 
+Transmission Owners in developing changes to the PJM Tariff under Section 6.3.10.162  Again, 
+this change memorializes a practice that exists today and is necessary for both PJM and the PJM 
+Transmission Owners to carry out their respective responsibilities under the PJM Tariff.  PJM must 
+administer the PJM Tariff as part of its responsibilities under the CTOA and the Commission’s 
+RTO regulations.163  Thus it is critical that PJM work with the PJM Transmission Owners to ensure 
+any tariff changes proposed by the PJM Transmission Owners are efficient and workable.  
+Providing that assistance does not make PJM a “partner” to the PJM Transmission Owners.164  
+PJM is a separate public utility that makes its own decisions supported by the protections under 
+the Atlantic City Settlement, and there is nothing in the CTOA that prevents PJM from opposing 
+the PJM Transmission Owners when it disagrees with their Tariff proposals or on any other 
+subject.165  Nor is there anything nefarious about PJM working with the PJM Transmission Owners 
+in litigation when their interests coincide.166  
+The Governors Complaint asserts the Attachment B mediation process could be used by 
+the PJM Transmission Owners to prevent PJM from exercising its rights.167  However, as discussed 
+above, unlike the Operating Agreement, Attachment B explicitly provides that “[n]othing in this 
+Attachment B is intended to limit the Parties’ and PJM’s rights to make filings subject to this 
+dispute resolution provision pursuant to Sections 205 or 206 of the Federal Power Act prior to 
+resolution of such dispute.”168  Moreover, the assertion in the Governors Complaint that 
+Attachment B’s provisions are inferior to those of the Operating Agreement does not hold up under 
+scrutiny,169 and ignores the fact that those provisions were voluntarily negotiated by PJM and the 
+ 
+162Governors Complaint at 102. 
+163CTOA § 6.3.2; 18 C.F.R. Part 35, Subpart F. 
+164Governors Complaint at 102. 
+165See CTOA § 7.3.3 (“Nothing in this Section 7.3 [governing Transmission Owner joint rate or rate design 
+section 205 filings] is intended to limit the rights of any Party or other person to oppose such a Section 205 
+filing pursuant to Section 206 or any other applicable provision of the Federal Power Act, or to limit the 
+right of any Party or other person to make filings under Section 206 of the Federal Power Act.”). 
+166Governors Complaint at 102. 
+167Governors Complaint at 100-101. 
+168See CTOA Amendments, attach. B, § D. 
+169First, there is no substantive difference between the confidentiality protections of Attachment B and 
+Operating Agreement, Sch. 5, § 3.2.5(b), other than the fact that the former cites the Commission’s 
+comparable rule 606 and other federal rules, which contain or have been interpreted to contain limits and 
+exceptions, while the Operating Agreement purports to state a rule with no exceptions.  Second, while the 
+Governors Complaint correctly acknowledges that Sch. 5, § 1.1 allows the Office of the Interconnection 
+(alone) to designate the Alternative Dispute Resolution Coordinator, this is for a practical purpose - 
+obtaining the consensus of 1,100 Operating Agreement signatories would be infeasible.  But it is unclear 
+why, for matters arising under the CTOA, it would be just and reasonable for PJM alone to select the 
+Alternative Dispute Resolution Coordinator, which notably has the limited function of recommending a list 
+of mediators.  Finally, the Governors Complaint cites to Sch. 5, § 4.1 for the proposition that “non-
+--- PAGE 36 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 36 
+ 
+ 
+PJM Transmission Owners.  Finally, the Governors Complaint mistakenly relies on CTOA, 
+Section 7.6.3 to argue that in any event the PJM Transmission Owners can still delay a PJM filing 
+by 10 days.  But that provision has nothing to do with the disputes covered by Attachment B and 
+is not being modified in the CTOA Amendments.  Section 7.6.3 applies to filing rights disputes 
+and was added to the CTOA by the Atlantic City Settlement.  In the CTOA Rehearing Order, the 
+Commission concluded that disputes covered by Attachment B are clearly different from those 
+covered by section 7.6.170 
+D. Amendments that Make Certain Technical, Conforming, and Clarifying Changes 
+1. Description of the Amendments 
+The CTOA Amendments also make a number of technical and conforming changes to align 
+the CTOA’s definitions, references, and related provisions with the amendments described above, 
+and to improve the clarity and internal consistency of the Agreement. 
+First, Article 1 removes the numerical labels assigned to definitions, corrects the name of 
+the Agreement to the “Consolidated Transmission Owners Agreement,” and updates NERC’s 
+name to the North American Electric Reliability Corporation.  The amendments also delete the 
+“Electric Distributor” and “Zone” definitions, add a definition of “PJM Zone” referring to Tariff, 
+Attachment J, and define the PJM Region by reference to the aggregate of those PJM Zones.  
+Corresponding references in the Joint Transmission Rate, PJM Regional Rate Design, and 
+Attachment H definitions, and in Sections 7.1, 7.4, and 7.8, are conformed to that terminology.171 
+Second, the RTEP and Transmission System definitions are revised to describe those terms 
+expressly rather than relying on general Tariff cross-references.  The Transmission Facilities 
+definition and Section 4.5 replace the reference to the PJM Designated Facilities List in a particular 
+Manual (which no longer exists) with a reference to the transmission facilities list maintained by 
+PJM.  The RTO definition expressly refers to the applicable FERC regulations, the Good Utility 
+Practice definition includes relevant practices required by the FPA, and the Transmission Planned 
+Outage definition refers to the notification requirements in the PJM Manuals.  The statement 
+ 
+arbitration dispute resolution pathways” exist.  But § 4.1 says the opposite - requiring that all disputes under 
+$1,000,000 “shall be subject to binding arbitration.” 
+170In the CTOA Rehearing Order, the Commission was addressing the then-proposed section 7.9 which 
+invoked binding arbitration and a 10-day hold on a challenged filing under the version of Attachment B 
+proposed there.  No such provision exists in Attachment B or anywhere else in the proposed CTOA 
+Amendments, except with respect to the previously Commission-approved § 7.6.  See Duquesne Light Co., 
+192 FERC ¶ 61,051, at P 47 (2025) (“CTOA Rehearing Order”) (“While section 7.6 and section 7.9 contain 
+similar procedures, section 7.9 covers a broader range of potential filings and so will provide PJM TOs 
+with more opportunities to unduly influence, delay or block filings.”).   
+171CTOA Amendments art.  1, §§ 7.1.1, 7.1.3–7.1.4, 7.4, 7.8.
+--- PAGE 37 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 37 
+ 
+ 
+identifying Attachment A as the list of Parties is relocated from the Transmission Owners 
+definition to Section 3.1.172 
+Third, revised Section 3.2 clarifies that withdrawal from the CTOA does not terminate a 
+PJM Transmission Owner’s membership under the Operating Agreement or the RAA.173  Sections 
+4.1.2, 4.1.3, and 4.1.5 conform the agreement references governing transferred operations, Tariff 
+administration, and operations support.  Sections 4.8.2 and 4.8.4 remove Operating Agreement 
+references and use the defined Regional Transmission Expansion Plan term consistently in the 
+outage provisions.  Section 5.5 substitutes FERC regulations for the Operating Agreement 
+reference governing enforcement, and Section 8.3.2 removes an Operating Agreement reference 
+from the TOA-AC officers’ duties.  Revised Section 7.5 directs Transmission Owner proposals to 
+revise non-rate Tariff terms and conditions to the processes PJM uses to develop those terms and 
+conditions under the Tariff, a recognition that the Planning Protocol will become a Tariff schedule, 
+and Sections 7.5.1(iv) and 7.6 contain related citation corrections.174 
+Fourth, Section 4.2.1 adds a descriptive construction-designation heading and clarifies that 
+designations to construct and own or finance RTEP enhancements and expansions, including 
+designation of an entity that is not a CTOA Party, are pursuant to that provision.  Related 
+descriptive headings are added to Sections 4.2.3, 8.5.3, and 8.5.4.  Section 5.2 adds “replace” to 
+the enumeration of rights retained by each PJM Transmission Owner with respect to its facilities.175 
+Fifth, revised Section 6.3.1 expressly requires PJM to provide for safe and reliable 
+operation of the PJM Region by directing operation and coordinating maintenance in accordance 
+with the PJM Tariff, Good Utility Practice, applicable laws and regulations, and the relevant 
+reliability standards.  Revised Section 3.5 conforms the cessation-of-effectiveness provision to the 
+responsibilities transferred to PJM and expressly references termination under Section 9.3.  Section 
+9.2 corrects an oversight in the drafting of the CTOA in 2006, which added PJM as a party to the 
+CTOA, but retained the definition of “Party” as only PJM Transmission Owners, requiring PJM 
+to be identified separately where appropriate.176 
+Sixth, Sections 8.5.1(a) and 9.3 are revised to align the provisions governing termination.  
+Section 8.5.1(a) adds the reference to the termination provision, Section 9.3, which does not apply 
+to CTOA amendments, and thus the two processes are distinguished, although they continue to be 
+governed by the same notice requirements.  The amendments also delete the specific Mobile-Sierra 
+provision in Section 9.20 concerning changes to an Applicable Regional Reliability Council and 
+ 
+172Id. art. 1, §§ 3.1, 4.5. 
+173Id. § 3.2. 
+174Id. §§ 4.1.2–4.1.3, 4.1.5, 4.8.2, 4.8.4, 5.5, 7.5, 7.5.1(iv), 7.6, 8.3.2. 
+175Id. §§ 4.2.1, 4.2.3, 5.2, 8.5.3–8.5.4.  The right of PJM Transmission Owners to replace their own 
+Transmission Facilities was upheld in Am. Mun. Power.  The procedures under which they do so are set 
+forth in Tariff, Attachment M-3, § (d). 
+176CTOA Amendments §§ 3.5, 6.3.1, 9.2.
+--- PAGE 38 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 38 
+ 
+ 
+reserve that section.  The separate affirmative-vote requirement in Section 8.5.4 remains 
+unchanged.177 
+Finally, the CTOA has been reformatted such that each article, rather than each section and 
+subsection, is a separate Tariff record, in order to make the document more accessible and readable. 
+2. Why the Amendments are Just and Reasonable 
+The CTOA Amendments described above are just and reasonable under FPA Section 205 
+because they provide a coherent and internally consistent contractual framework for implementing 
+the reforms described above in Section III, subsections A through C, and administering the 
+respective responsibilities of PJM and the PJM Transmission Owners.  In doing so, the CTOA 
+Amendments also enhance compliance with Section 35.1(a) of the Commission’s regulations, 
+which require that rate schedules “clearly and specifically” set forth their rates, terms, and 
+conditions.178 
+First, the revised definitions and terminology make the CTOA more precise and easier to 
+administer.  By internalizing definitions, PJM and the PJM Transmission Owners retain control 
+over the meaning of terms that are important to defining their respective commitments and 
+responsibilities.  The CTOA also adopts PJM’s move away from individually numbered 
+definitions.   Expressly identifying the applicable Governing Agreements, using a single defined 
+term for PJM Zones, and referring to the transmission facilities list maintained by PJM reduce 
+uncertainty over the provisions and facilities to which the CTOA applies.  These changes also 
+avoid perpetuating outdated terminology as the Planning Protocol moves to the PJM Tariff.  The 
+amendments do not themselves revise the PJM Zones shown in Tariff, Attachment J or establish a 
+new transmission rate or cost-allocation methodology.179 
+Second, conforming the operational, construction, and filing references ensures that the 
+CTOA accurately describes the framework under which PJM and the PJM Transmission Owners 
+carry out their responsibilities.  Updating an agreement reference should not create uncertainty 
+concerning outage coordination, the provision of operating information, or the procedures 
+applicable to a construction designation.  The revised outage provisions retain their stated notice 
+requirements and allocation of incremental dispatch costs, and Section 4.2.1 retains its express 
+qualifications concerning applicable law, permits, financing, rights-of-way, cost recovery, and the 
+Planning Protocol.  Similarly, expressly recognizing the right to replace facilities does not dispense 
+with applicable planning or regulatory requirements.180 
+ 
+177Id. §§ 8.5.1(a), 8.5.4, 9.3, 9.20. 
+17818 C.F.R. § 35.1(a) (2026) (requiring “full and complete rate schedules and tariffs” that “clearly and 
+specifically” set forth the specified rates, charges, classifications, practices, rules, and regulations); 16 
+U.S.C. § 824d(c). 
+179See CTOA Amendments art.  1, §§ 4.5, 7.1.1, 7.1.3–7.1.4, 7.4, 7.8. 
+180See id. §§ 4.2.1, 4.8.1–4.8.6, 5.2, 7.5.
+--- PAGE 39 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 39 
+ 
+ 
+Third, the related reliability and participation provisions make the contractual framework 
+more certain without diminishing the regulatory obligations of PJM and the PJM Transmission 
+Owners.  For example, Section 6.3.1 expressly connects PJM’s operational responsibilities to safe 
+and reliable service, applicable law, and the relevant reliability standards.  Section 3.2 recognizes 
+that a PJM Transmission Owner’s withdrawal from the CTOA does not terminate its or its 
+affiliates’ participation in PJM’s energy and capacity markets.  Section 3.5 correspondingly ties 
+cessation of effectiveness to the responsibilities PJM is authorized to perform and the CTOA’s 
+withdrawal and termination mechanisms, subject to the existing survival provisions.  Importantly, 
+Section 6.3.5 is unchanged and continues to require PJM to maintain its status as an RTO without 
+qualification.  The clarification in Section 9.2 likewise corrects an oversight in the 2006 CTOA 
+which inadvertently did not identify PJM as covered by that section.181 
+Finally, aligning Sections 8.5.1(a) and 9.3 simply clarifies the language recognizing that 
+any decision to terminate the CTOA is also governed by Section 9.3.  Deleting Section 9.20 also 
+removes an outdated provision, while preserving the separate affirmative-vote protection in 
+Section 8.5.4.182  Taken together, these revisions improve the clarity of the CTOA and its 
+implementation without treating changes to operative contractual protections as mere corrections 
+of terminology. 
+IV. 
+EFFECTIVE DATE AND COMMENT DATE 
+The PJM Transmission Owners respectfully request that the Commission accept the CTOA 
+Amendments effective March 31, 2027, the proposed common effective date for the coordinated 
+implementation of the governance package, and the effective date requested by PJM in the PJM 
+Governance Filing.   
+The PJM Transmission Owners also request the Commission establish the same comment 
+date for this submission as established for the PJM Governance Filing, which is requesting a 
+comment date of January 29, 2027. 
+V. 
+REQUEST FOR COMPLIANCE DIRECTIVE ON CONFORMING CHANGES 
+If accepted by the Commission, the CTOA Amendments and the PJM Governance Filing 
+will require additional ministerial and conforming changes throughout the PJM Governing 
+Agreements.   
+The PJM Transmission Owners respectfully request that, upon acceptance, the 
+Commission direct PJM and the PJM Transmission Owners to make these conforming revisions 
+on compliance. 
+ 
+181See id. §§ 3.2, 3.5, 6.3.1, 6.3.5, 9.2. 
+182See id. §§ 8.5.1(a), 8.5.4, 9.3, 9.20.
+--- PAGE 40 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 40 
+ 
+ 
+VI. 
+CORRESPONDENCE AND COMMUNICATIONS 
+Pursuant to Rule 203, correspondence and communications concerning this filing should 
+be directed to the following persons:183 
+ 
+Pulin Shah 
+Vice President, Transmission Development 
+Exelon Corporation 
+2301 Market Street 
+Philadelphia, PA 19103 
+Pulin.Shah@exeloncorp.com 
+   
+Chair of the Transmission Owners Agreement 
+Administrative Committee   
+Donald A. Kaplan 
+Thomas S. DeVita 
+K&L Gates LLP 
+1601 K Street, N.W.  
+Washington, DC 20006 
+Tel: (202) 661-6266 
+don.kaplan@klgates.com 
+thomas.devita@klgates.com 
+ 
+ 
+Alejandro Bautista 
+Associate General Counsel 
+Exelon Corporation 
+2301 Market Street 
+Philadelphia, PA 19103 
+Alejandro.Bautista@exeloncorp.com 
+ 
+Counsel for Exelon Corporation   
+ 
+William M. Keyser 
+Megan McDowell  
+Steptoe LLP 
+1330 Connecticut Avenue, N.W.  
+Washington, DC 20036  
+Tel: (202) 429-8186  
+wkeyser@steptoe.com 
+mmcdowell@steptoe.com 
+ 
+Counsel for PPL Electric Utilities 
+Corporation on behalf of the PJM 
+Transmission Owners  
+ 
+VII. 
+ADDITIONAL INFORMATION REQUIRED BY SECTION 35.13 
+A. 
+Documents Submitted with this Filing 
+This filing consists of the following components: 
+1. This Transmittal Letter; 
+2. Exhibit A - Redlined tariff records showing the CTOA Amendments; and 
+3. Exhibit B - Clean tariff records of the CTOA Amendments. 
+ 
+18318 C.F.R. § 385.203(b) (2026).
+--- PAGE 41 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 41 
+ 
+ 
+B. 
+Service 
+On behalf of the PJM Transmission Owners, PJM has served a copy of this filing on all 
+Members and on all state utility regulatory commissions in the PJM Region by posting this filing 
+electronically.  In accordance with the Commission’s regulations, PJM will post a copy of this 
+filing to the FERC filings section of its internet site, located at the following link: 
+https://www.pjm.com/library/filing-order, with a specific link to the newly-filed document, and 
+will send an email on the same date as this filing to all PJM Members and all state utility regulatory 
+commissions in the PJM Region,  alerting them that this filing has been made by PJM and is 
+available by following such link.  If the document is not immediately available by using the 
+referenced link, the document will be available through the referenced link within 24 hours of the 
+filing.  Also, a copy of this filing will be available on the Commission’s eLibrary website located 
+at the following link: http://www.ferc.gov/docs-filing/elibrary.asp, in accordance with the 
+Commission’s regulations and Order No. 714. 
+C. 
+Description of and Reason for Rate Change 
+A detailed description of the rate change is provided above. 
+D. 
+Agreement Required for Rate Change 
+The CTOA Amendments have been authorized pursuant to a vote of the TOA-AC pursuant 
+to CTOA § 8.5.1, held on November 30, 2026.  In addition, PJM has agreed to the changes to 
+Articles 2, 4, 5, 6, and 7 and Attachment B and any definitions relevant to those sections.184  
+E. 
+Request for Waiver 
+The information submitted with this filing substantially complies with the requirements of 
+Part 35 of the Commission’s rules and regulations applicable to filings of this type.  To the extent 
+necessary, the PJM Transmission Owners request waiver of the requirement to submit the cost-of-
+service data required by 18 C.F.R. § 35.13.  Further, the PJM Transmission Owners request waiver 
+of any applicable requirement of Part 35 for which a waiver is not specifically requested, if 
+necessary, in order to permit this filing to become effective as proposed. 
+ 
+184The specific reference to the Tariff, Part I, Section 9.2(a)(ii) exception to section 7.5.1(i) is supported by 
+the written agreement in accordance with Tariff, Section 9.4 filed with the PJM Governance Filing.
+--- PAGE 42 ---
+Debbie-Anne A. Reese, Secretary 
+December 30, 2026 
+Page 42 
+ 
+ 
+VIII. CONCLUSION 
+For the foregoing reasons, the PJM Transmission Owners respectfully request that the 
+Commission find the CTOA Amendments just and reasonable and not unduly discriminatory or 
+preferential, accept them as proposed, effective March 31, 2027, establish the same comment date 
+for this submission as established for the PJM Governance Filing, which is requesting a comment 
+date of January 29, 2027, and coordinate its action with its ruling on the PJM Governance Filing.   
+Respectfully submitted, 
+ 
+/s/ Donald Kaplan 
+Donald A. Kaplan 
+Thomas S. DeVita 
+K&L Gates LLP 
+1601 K Street, N.W.  
+Washington, DC 20006 
+Tel: (202) 661-6266 
+don.kaplan@klgates.com 
+thomas.devita@klgates.com 
+ 
+William M. Keyser 
+Megan McDowell  
+Steptoe LLP 
+1330 Connecticut Avenue, N.W.  
+Washington, DC 20036  
+Tel: (202) 429-8186  
+wkeyser@steptoe.com 
+mmcdowell@steptoe.com 
+ 
+ 
+Counsel for PPL Electric 
+Utilities Corporation on behalf 
+of the PJM Transmission 
+Owners 
+ 
+December 30, 2026

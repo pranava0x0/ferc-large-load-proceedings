@@ -1,0 +1,75 @@
+{
+  "accession": "20261023-5088",
+  "filer": "Base Electron, Corp.",
+  "org_type": "generator_ipp",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Base Electron, which builds power plants for data centers, supports quick acceptance. It asks MISO to confirm that the 150% limit on generator size is measured against the load's full planned size, so a plant is not sized only for the first phase.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "If the 150% limit on Interconnection Service is measured by a load’s first phase, and not the expected and anticipated future load size, the interconnecting generator would be precluded from adequately sizing its facility",
+      "concern": "A first-phase limit would undersize the power plant.",
+      "bins": [
+        "topic:associated-resource-eligibility"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "any remaining generator Interconnection Service to serve a full build-out of the load could then be required to go through MISO’s Definitive Planning Phase process, which includes a longer study timeline.",
+      "concern": "Later phases would fall back into the slow line.",
+      "bins": [
+        "topic:associated-resource-eligibility"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "At the outset, Base Electron supports timely acceptance of MISO’s LARS Tariff proposal.",
+      "concern": "The company wants the plan in place soon.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Accept the plan promptly",
+      "stance": "support",
+      "description": "The developer supports the joint study process.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:associated-resource-eligibility",
+      "name": "Size limit should count later phases",
+      "stance": "mixed",
+      "description": "Measuring the limit by the first phase would leave the generator too small for the finished campus.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261023-5088",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/filings/text/20261023-5088_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

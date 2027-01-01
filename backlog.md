@@ -6,14 +6,12 @@
   extract in batches of at most five. Keep new unreviewed records out of the existing stance denominator.
 - **Human review of RM26-4 comment summaries (2026-09-24, medium; carried from closed PR #21).** Quote and style
   checks cannot prove completeness or stance. Start with conditions and objections that would change policy.
-- **Comment analysis, next chunks (2026-11-29, medium).** Chunk 1 is done: 36 filings across the six show cause
-  dockets, three response dockets and NERC RR27-1, about 707K agent tokens. Sized and waiting for a go-ahead:
-  MISO LARS (24 filings, 107K body tokens), MISO ZGIA (11, 45K), MISO IRR (14, 76K), ATC (5, 19K); then the PJM
-  rounds, which are an order of magnitude larger: co-location (161 filings, 1.07M), large load definition
-  (73, 475K), backstop (63, 386K), governance AD26-7 (108, 453K). Add each id to `ROUNDS` in
-  `tools/filing-comments.mjs`. Comments on the November response filings are mostly due Dec 7 to mid-January;
-  rerun `corpus` and `worklist` after each ingest.
-- **A person should review the 36 comment summaries (2026-11-29, medium).** They are model-read with
+- **Comment analysis, next chunks (2027-01-01, medium).** 19 rounds are done, 331 filings: the show cause dockets,
+  the operators' response dockets, NERC RR27-1, and MISO LARS, zero-injection, reliability rules and ATC. The PJM rounds
+  are left and are much larger: co-location (about 1.07M body tokens), large load definition (475K), backstop (386K)
+  and governance AD26-7 (453K). Add each id to `ROUNDS` in `tools/filing-comments.mjs`. A protest whose `kind` in `pipeline/filings/refresh-documents.json`
+  is `filing` is skipped without a warning, so check titles that start with "Protest" after each ingest.
+- **A person should review the comment summaries (2026-11-29, medium).** They are model-read with
   `verified: false`. Quotes are checked against the text by code; stance and bin choice are not.
 - **Parameter table gaps (2026-11-29, low).** MISO's behind-the-meter rule is "None read". PJM's Readiness
   Deposit amount and NYISO's security terms were not found in the transmittal pages searched and may sit in the
@@ -268,9 +266,8 @@ Recommended next steps, in order:
   the newest documents in 1 to 3.
 - **Low (2026-11-18): tag reform keys on the remaining Nov 16 transmission owner filings** (NYTOs ER27-529, LSPGNY
   ER27-518, the 15 California TOs) once their readings exist, so the crosswalk counts them.
-- **Medium (2026-11-21): read the remaining positional filings outside the watched proceedings.** `node tools/curation-queue.mjs`
-  counts them: PJM co-location 147 of 148 unread, governance 75, registry 59, backstop 48, MISO IRR 8, ZGIA 5, ATC 5.
-  Mostly settled history; work in chunks per proceeding with the same position format.
+- **Done (2027-01-01): positions for the older PJM filings.** Co-location 152, governance 75, large load definition 63
+  and backstop 49 now have a speaker, stance, summary and checked quote. `node tools/curation-queue.mjs` counts any new ones.
 - **Low (2026-11-23): three positions need a human call on their stance.** Constellation's and FirstEnergy's
   rehearing requests of the Sep 29 backstop order (ER26-3380-001) seek rehearing of specific determinations,
   which reads as "opposes in part", but tenets.json labels both "against". Pick one and set both files. Rep.

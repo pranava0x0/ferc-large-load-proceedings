@@ -1,0 +1,98 @@
+{
+  "accession": "20260908-5257",
+  "filer": "Solar Energy Industries Association",
+  "org_type": "trade_assoc",
+  "target": "MISO's zero-injection interconnection service (ER26-3552)",
+  "overall_summary": "The solar trade group supports MISO's fast study path for generators that serve only a load at the same substation. It says the guardrails stop these projects from skipping the checks other generators face, and that capacity credit is limited to the load actually served.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO’s proposal represents a just and reasonable step toward addressing the resource adequacy issues posed by the rapid addition of large loads.",
+      "concern": "The plan helps supply keep up with demand.",
+      "bins": [
+        "pr:proximate",
+        "th:adequacy"
+      ],
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "These guardrails prevent ZG Resources from bypassing the deliverability requirements that apply to all other interconnecting generation",
+      "concern": "Projects cannot dodge the usual checks.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "ZG Resources receive capacity credit only for the load they actually serve, rather than competing with fully deliverable Planning Resources for transferable capacity value.",
+      "concern": "Credit is limited to the paired load.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "MISO has designed the ZGIA study track to operate independently of the DPP.",
+      "concern": "The new track is separate from the main queue.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:proximate",
+      "name": "A sound path for on-site supply",
+      "stance": "support",
+      "description": "Letting generators serve a neighboring load helps meet demand that is growing fast.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Capacity credit matches load served",
+      "stance": "support",
+      "description": "Projects earn credit only for the load they serve, so they do not crowd out other resources.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Separate study track avoids queue conflict",
+      "stance": "support",
+      "description": "The new studies run apart from MISO's main generator queue.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260908-5257",
+  "proceeding": "miso-zgia",
+  "docket": "ER26-3552-000",
+  "filed": "2026-09-08",
+  "source_text": "sources/filings/text/20260908-5257_001.txt",
+  "lenses": {
+    "pr": [
+      "proximate",
+      "study"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": []
+  }
+}

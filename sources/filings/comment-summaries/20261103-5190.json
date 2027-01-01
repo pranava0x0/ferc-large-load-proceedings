@@ -1,0 +1,141 @@
+{
+  "accession": "20261103-5190",
+  "filer": "Data Center Coalition",
+  "org_type": "data_center",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "The data center trade group says MISO's answer confirms its concern that the rules could change without FERC review. It warns that unfiled limits may not be enforceable. It also says MISO already relies on signed contracts in other programs, so it could use them to decide exemptions here.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO’s proposed tariff language does not constrain discretion; it reserves it.",
+      "concern": "MISO keeps too much control.",
+      "bins": [
+        "topic:utility-discretion",
+        "topic:tariff-or-manual"
+      ],
+      "page": 8
+    },
+    {
+      "id": 2,
+      "text": "Large Loads can only make the investments needed to maintain reliability if they understand the requirements that will apply to them.",
+      "concern": "Clear rules help reliability.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "raises serious questions as to whether these standards are enforceable against transmission customers at all.",
+      "concern": "Manual rules may not hold up.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 5
+    },
+    {
+      "id": 4,
+      "text": "nothing in proposed Section 37A would prevent MISO from tightening the ramp limit",
+      "concern": "Limits could change overnight.",
+      "bins": [
+        "topic:utility-discretion"
+      ],
+      "page": 10
+    },
+    {
+      "id": 5,
+      "text": "Independent tenants therefore could be aggregated merely because they lease facilities from a common owner, even when their operations and load profiles are unrelated.",
+      "concern": "Neighbors could be grouped.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 14
+    },
+    {
+      "id": 6,
+      "text": "MISO regularly requires customers to provide evidence of contractual commitments to demonstrate commercial viability and maturity.",
+      "concern": "MISO already checks contracts.",
+      "bins": [
+        "topic:existing-load-exemptions"
+      ],
+      "page": 17
+    },
+    {
+      "id": 7,
+      "text": "the Commission should reject the IRR proposal without prejudice to MISO filing a revised proposal",
+      "concern": "Send the plan back.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:tariff-or-manual",
+      "name": "Unfiled limits may not be enforceable",
+      "stance": "oppose",
+      "description": "Courts have declined to enforce key terms that sit only in a manual.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:utility-discretion",
+      "name": "MISO could tighten limits alone",
+      "stance": "oppose",
+      "description": "A ramp limit could drop after customers have already bought equipment to meet it.",
+      "quote_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "key": "topic:large-load-definition",
+      "name": "Definition is still unclear",
+      "stance": "oppose",
+      "description": "Unrelated tenants could be grouped because they share a landlord.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "topic:existing-load-exemptions",
+      "name": "Use contracts to judge readiness",
+      "stance": "oppose",
+      "description": "MISO already asks for signed agreements in its fast-track generator and large load studies.",
+      "quote_ids": [
+        6
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Reject and invite a new filing",
+      "stance": "oppose",
+      "description": "A better filing would put limits, definitions and exemptions in the tariff.",
+      "quote_ids": [
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "filing-20261103-5190",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-11-03",
+  "source_text": "sources/text/abeyance/filing-20261103-5190.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

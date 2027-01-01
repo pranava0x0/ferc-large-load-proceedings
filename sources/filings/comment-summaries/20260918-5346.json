@@ -1,0 +1,111 @@
+{
+  "accession": "20260918-5346",
+  "filer": "Large Energy Users, a group of six industrial customer associations",
+  "org_type": "industrial",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "Six associations of large industrial customers ask for two fixes. Existing plants should stay exempt until they grow by 25 MW, and factories should not have to send new forecasts every five minutes. They say the five-minute rule is not even stated in the filed text.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the proposed tariff language in Section 37A II.2(a) lacks an explicit exemption for existing loads in service that experience incremental growth of less than 25 MW in total.",
+      "concern": "Small expansions are not clearly exempt.",
+      "bins": [
+        "topic:existing-load-exemptions"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "would impose a substantial continuous operational, analytical, and costly burden for Large Loads",
+      "concern": "Five-minute forecasts are a heavy lift.",
+      "bins": [
+        "topic:load-forecasting"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "the details regarding the real time forecasting requirement should be detailed in the Tariff, not in the Business Practices Manual.",
+      "concern": "File the forecast rule.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 8
+    },
+    {
+      "id": 4,
+      "text": "the Commission must avoid approving unnecessary new regulations and requirements for traditional manufacturing loads and non-computational loads.",
+      "concern": "Leave factories out of data center rules.",
+      "bins": [
+        "topic:non-computational-load-requirements"
+      ],
+      "page": 4
+    },
+    {
+      "id": 5,
+      "text": "it must do so in a separate new filing with the Commission explicitly requesting such a requirement",
+      "concern": "A five-minute rule needs its own case.",
+      "bins": [
+        "topic:load-forecasting",
+        "topic:tariff-or-manual"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:existing-load-exemptions",
+      "name": "Exempt growth below 25 MW",
+      "stance": "mixed",
+      "description": "The filed wording does not clearly protect existing plants that expand a little.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "topic:load-forecasting",
+      "name": "No five-minute forecasts for factories",
+      "stance": "oppose",
+      "description": "Constant forecasting would need new staff and systems with no shown reliability gain.",
+      "quote_ids": [
+        2,
+        5
+      ]
+    },
+    {
+      "key": "topic:tariff-or-manual",
+      "name": "Forecast details belong in the tariff",
+      "stance": "oppose",
+      "description": "A costly duty should be filed with FERC instead of set in a manual.",
+      "quote_ids": [
+        3,
+        5
+      ]
+    },
+    {
+      "key": "topic:non-computational-load-requirements",
+      "name": "Spare traditional manufacturing",
+      "stance": "oppose",
+      "description": "Rules aimed at data centers should not add burdens for ordinary industrial plants.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260918-5346",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-09-18",
+  "source_text": "sources/filings/text/20260918-5346_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "accession": "20261223-5349",
+  "filer": "Data Center Coalition",
+  "org_type": "trade_assoc",
+  "target": "NERC's petition to register computational load entities (RR27-1)",
+  "overall_summary": "The Data Center Coalition answers NERC and asks FERC to reject or narrow its plan to register data centers. It says federal reliability law does not reach retail customers, and that the rules do not say which company at a data center must register.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "the Commission and NERC could use Section 215 of the FPA to dictate to retail customers how they design, equip, operate, and manage their facilities",
+      "concern": "NERC's view would let it set rules for retail customers' buildings.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "NERC’s argument that the term “user” should extend to any entity that has the potential to impact the Bulk Power System lacks any meaningful limit.",
+      "concern": "The reading has no stopping point.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "nothing in principle would keep NERC and the Commission from reaching the owners of office towers, hospitals, manufacturing plants",
+      "concern": "The same logic would cover offices and hospitals.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "Approving criteria that reach retail customers while deferring whether those customers are “users” gets it backwards",
+      "concern": "The legal question comes first.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 7
+    },
+    {
+      "id": 5,
+      "text": "The Commission could direct NERC to require these entities to adopt measures to mitigate identified reliability risks.",
+      "concern": "Utilities already registered could carry the duties.",
+      "bins": [
+        "topic:existing-registered-utilities"
+      ],
+      "page": 8
+    },
+    {
+      "id": 6,
+      "text": "a registration process is no substitute for clear and unambiguous criteria.",
+      "concern": "Process does not cure vague rules.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 9
+    },
+    {
+      "id": 7,
+      "text": "A landlord and its tenants cannot negotiate a transfer of Computational Load Owner or Operator obligations when none of them can tell which of them meets the definition.",
+      "concern": "Parties cannot trade duties they cannot identify.",
+      "bins": [
+        "th:registry"
+      ],
+      "page": 10
+    },
+    {
+      "id": 8,
+      "text": "every month an entity spends waiting for a registration determination is a month taken out of an already inadequate compliance window.",
+      "concern": "Slow registration eats into compliance time.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 13
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "Federal law does not reach retail customers",
+      "stance": "oppose",
+      "description": "Registering retail customers takes over state authority, and NERC's reading of a grid user has no limit.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "th:registry",
+      "name": "The rules do not say who registers",
+      "stance": "oppose",
+      "description": "Landlords, tenants and managers all run parts of a site, and a case-by-case process is no substitute for clear criteria.",
+      "quote_ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "key": "topic:existing-registered-utilities",
+      "name": "Put the duties on utilities already registered",
+      "stance": "oppose",
+      "description": "FERC could direct NERC to work through the utilities that serve data centers, which it already regulates.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Settle jurisdiction before registration",
+      "stance": "oppose",
+      "description": "FERC should decide whether these companies are grid users first, and deadlines should allow time for registration decisions.",
+      "quote_ids": [
+        4,
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261223-5349",
+  "proceeding": "nerc-computational-load",
+  "docket": "RR27-1-000",
+  "filed": "2026-12-23",
+  "source_text": "sources/filings/text/20261223-5349_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "registry",
+      "retail"
+    ],
+    "rg": []
+  }
+}

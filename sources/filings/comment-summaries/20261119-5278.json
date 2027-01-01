@@ -1,0 +1,96 @@
+{
+  "accession": "20261119-5278",
+  "filer": "Southern Minnesota Municipal Power Agency and WPPI Energy",
+  "org_type": "other",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "The two municipal power groups answer MISO. They say FERC asked about loads and generators that are close together, not the widest possible choice, and that state regulators cannot protect every wholesale customer from costs in FERC-approved rates.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "An overbroad scope thus undermines the benefits LARS is intended to achieve.",
+      "concern": "Too wide a reach weakens the plan.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "state regulators cannot protect all wholesale transmission customers from cost shifting that occurs through Commission-jurisdictional transmission rates.",
+      "concern": "State rules do not reach all affected customers.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 10
+    },
+    {
+      "id": 3,
+      "text": "This presents the Commission with a false choice between protecting against cost shifting and delaying implementation of LARS.",
+      "concern": "FERC can have both speed and protection.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 10
+    },
+    {
+      "id": 4,
+      "text": "the proposed Tariff provisions before the Commission are incomplete and wrongly suggest a level of protection against cost shifting that does not (yet) exist.",
+      "concern": "The protections described are not in place yet.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:proximate",
+      "name": "The scope is too broad",
+      "stance": "oppose",
+      "description": "Distant pairs weaken the benefits the joint study is meant to bring.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "States cannot stop wholesale cost shifts",
+      "stance": "oppose",
+      "description": "Costs in federal transmission rates reach customers outside any one state's control.",
+      "quote_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Protection and speed can go together",
+      "stance": "mixed",
+      "description": "Tying approval to later cost rules would not delay the process.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261119-5278",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-11-19",
+  "source_text": "sources/filings/text/20261119-5278_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "proximate"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

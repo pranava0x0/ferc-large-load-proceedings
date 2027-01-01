@@ -1,0 +1,134 @@
+{
+  "accession": "20260923-5140",
+  "filer": "American Transmission Company",
+  "org_type": "transmission_owner",
+  "target": "American Transmission Company's large load planning rules (ER26-3531)",
+  "overall_summary": "American Transmission Company answers MISO and Microsoft. It agrees to lower its threshold to 50 MW for operating rules but keeps 100 MW for cost sharing, to match Wisconsin's retail rules. It says its contracts will be posted as templates and that its planning process is already open.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "a one-size-fits-all approach can result in unnecessarily onerous requirements and costly equipment specifications.",
+      "concern": "One regional rule could cost too much.",
+      "bins": [
+        "topic:overlap-with-regional-rules"
+      ],
+      "page": 7
+    },
+    {
+      "id": 2,
+      "text": "ATC recognizes MISO’s need for regional visibility into, and operational authority over, loads of 50 MW or more.",
+      "concern": "The company accepts MISO's 50 MW line for operations.",
+      "bins": [
+        "topic:large-load-definition",
+        "topic:overlap-with-regional-rules"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "any upgrade costs for large loads between 50 and 100 MW would be spread to the LDC’s other customers.",
+      "concern": "A lower cost threshold would hit other customers.",
+      "bins": [
+        "pr:cost",
+        "topic:large-load-definition"
+      ],
+      "page": 4
+    },
+    {
+      "id": 4,
+      "text": "These mechanisms protect against other ATC customers paying for stranded costs if the large load projects are canceled before entering service.",
+      "concern": "Others are protected if a project is canceled.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 11
+    },
+    {
+      "id": 5,
+      "text": "These template agreements achieve comparable transparency and consistency to a pro forma agreement without foreclosing project-specific adjustments",
+      "concern": "Templates do the job of standard forms.",
+      "bins": [
+        "topic:standard-agreement-terms"
+      ],
+      "page": 12
+    },
+    {
+      "id": 6,
+      "text": "It is up to the LDC making an interconnection request to determine what information to share with its retail customer.",
+      "concern": "The local utility decides what the customer sees.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 13
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:overlap-with-regional-rules",
+      "name": "Local rules fit local conditions",
+      "stance": "support",
+      "description": "The company has studied large loads for years, and one regional rule could add needless cost.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:large-load-definition",
+      "name": "50 MW for operations, 100 MW for costs",
+      "stance": "support",
+      "description": "The split answers MISO's concern and follows the Wisconsin regulator's threshold.",
+      "quote_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Two contracts guard against stranded costs",
+      "stance": "support",
+      "description": "One covers canceled projects during construction. The other sets a minimum charge once service begins.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "topic:standard-agreement-terms",
+      "name": "Posted templates are enough",
+      "stance": "support",
+      "description": "Templates give consistency and leave room for each project's needs.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Retail customers work through their utility",
+      "stance": "support",
+      "description": "State law keeps the company from serving retail customers, so their utility decides what to share.",
+      "quote_ids": [
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260923-5140",
+  "proceeding": "atc-large-load",
+  "docket": "ER26-3531-000",
+  "filed": "2026-09-23",
+  "source_text": "sources/filings/text/20260923-5140_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

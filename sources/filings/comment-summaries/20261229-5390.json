@@ -1,0 +1,161 @@
+{
+  "accession": "20261229-5390",
+  "filer": "GridCARE",
+  "org_type": "demand_flex",
+  "target": "NYISO's large load filing (ER27-517)",
+  "overall_summary": "GridCARE supports NYISO's non-firm service with changes. It asks FERC to let a customer's own curtailment terms replace the $200 per MWh price cap, count batteries and generators that relieve grid limits, and open the service to projects already close to operating.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "A price is not a system condition. A customer cannot know in advance how many hours the cap will bind, and neither can its lender.",
+      "concern": "A price trigger cannot be planned for.",
+      "bins": [
+        "pr:flex",
+        "rg:nyiso"
+      ],
+      "page": 6
+    },
+    {
+      "id": 2,
+      "text": "large loads will not choose a service that they cannot depend on, and a service that they do not choose cannot deliver that positive outcome.",
+      "concern": "Uncertain curtailment terms will keep loads away from the service.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "it should ensure that contractual terms for non-firm service will be honored.",
+      "concern": "FERC should protect negotiated curtailment terms.",
+      "bins": [
+        "pr:flex",
+        "rg:nyiso"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "A load that is non-firm only because of a local transmission constraint should not be curtailed for an unrelated statewide condition, and it should not have to buy resources for both.",
+      "concern": "Curtailment should match the problem the load causes.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 7
+    },
+    {
+      "id": 5,
+      "text": "When NYISO studies a new request, it should model the curtailment limits in existing non-firm customers’ agreements.",
+      "concern": "New requests should not erode terms already agreed.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 7
+    },
+    {
+      "id": 6,
+      "text": "A battery, a generator, or a controllable load that reduces flow on the limiting element relieves that constraint, whichever side of the meter it is on.",
+      "concern": "Any resource that relieves the limit should count.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 8
+    },
+    {
+      "id": 7,
+      "text": "A Transition Group A project would keep its queue position and its path to firm service under the existing rules.",
+      "concern": "Projects near operation should get interim service without losing their place.",
+      "bins": [
+        "pr:flex",
+        "rg:nyiso"
+      ],
+      "page": 9
+    },
+    {
+      "id": 8,
+      "text": "the incentive works only if the non-firm service is usable.",
+      "concern": "A lower price helps only if the service can be used.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 11
+    },
+    {
+      "id": 9,
+      "text": "More load on the existing grid means more revenue to help pay for it, which delivers net benefits to existing customers.",
+      "concern": "Extra use of existing lines spreads their cost.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 11
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Contract terms should replace the price cap",
+      "stance": "mixed",
+      "description": "Non-firm service should stay, with curtailment tied to stated grid conditions, because a price trigger cannot be planned for or financed.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "Count resources that relieve constraints",
+      "stance": "mixed",
+      "description": "Batteries, generators and controllable load should be credited in the transmission test, and new requests should not use up headroom already promised.",
+      "quote_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "key": "pr:cost",
+      "name": "Non-firm service should cost less",
+      "stance": "support",
+      "description": "FERC and Congress both favor a lower rate for lower quality service, and more load on existing lines helps pay for them.",
+      "quote_ids": [
+        8,
+        9
+      ]
+    },
+    {
+      "key": "rg:nyiso",
+      "name": "Accept NYISO's service with modifications",
+      "stance": "mixed",
+      "description": "GridCARE asks FERC to accept the service subject to changes in curtailment, studies and transition rules.",
+      "quote_ids": [
+        1,
+        3,
+        7
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261229-5390",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-517-000",
+  "filed": "2026-12-29",
+  "source_text": "sources/filings/text/20261229-5390_001.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "flex",
+      "study"
+    ],
+    "th": [],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

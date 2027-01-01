@@ -1,0 +1,162 @@
+{
+  "accession": "20260918-5412",
+  "filer": "Data Center Coalition",
+  "org_type": "data_center",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "The data center trade group supports the goal but asks FERC to reject the plan so MISO can file a clearer one. It says the real limits are left to a manual, the large load definition could sweep in small or unrelated businesses, and exemptions depend on grid project paperwork instead of customer commitments.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "leaves customers in the dark about the substance of their compliance obligations",
+      "concern": "Customers cannot see what they must do.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 8
+    },
+    {
+      "id": 2,
+      "text": "the limit is both known and realistically susceptible to specification.",
+      "concern": "MISO already knows the number.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 10
+    },
+    {
+      "id": 3,
+      "text": "risks sweeping in relatively small commercial and industrial loads that do not present the reliability concerns that the Commission sought to address in the Show Cause Order.",
+      "concern": "Small businesses could be caught.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 21
+    },
+    {
+      "id": 4,
+      "text": "neither the tariff nor the transmittal letter defines what constitutes coordination or provides objective criteria for making that determination.",
+      "concern": "Coordination is never defined.",
+      "bins": [
+        "topic:large-load-definition",
+        "topic:utility-discretion"
+      ],
+      "page": 23
+    },
+    {
+      "id": 5,
+      "text": "MISO’s proposed grandfathering framework turns entirely on the status of an associated transmission project in the MTEP or EPR process rather than on the commitments or progress made by Large Load customers.",
+      "concern": "Exemptions track the wrong milestone.",
+      "bins": [
+        "topic:existing-load-exemptions"
+      ],
+      "page": 26
+    },
+    {
+      "id": 6,
+      "text": "the Commission is being asked to approve a framework for protecting settled expectations without knowing the criteria under which those protections may be withdrawn.",
+      "concern": "The rules for losing an exemption are unknown.",
+      "bins": [
+        "topic:utility-discretion",
+        "topic:existing-load-exemptions"
+      ],
+      "page": 13
+    },
+    {
+      "id": 7,
+      "text": "Classifying distribution-connected loads as Large Loads would be particularly problematic in MISO where most retail customers continue to receive service under traditional bundled retail rates.",
+      "concern": "States regulate that service.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 20
+    },
+    {
+      "id": 8,
+      "text": "DCC respectfully requests that the Commission decline to accept MISO’s proposed tariff revisions as filed, without prejudice to a future filing",
+      "concern": "Send the plan back.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:tariff-or-manual",
+      "name": "Real limits must be in the tariff",
+      "stance": "oppose",
+      "description": "Customers would be bound by ramp and ride-through rules they cannot see in the filed text.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:large-load-definition",
+      "name": "Definition reaches too far",
+      "stance": "oppose",
+      "description": "Tenants sharing a landlord and a substation could be counted as one large load.",
+      "quote_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": "topic:existing-load-exemptions",
+      "name": "Base exemptions on signed commitments",
+      "stance": "oppose",
+      "description": "A nearly finished site could miss out while a project years away qualifies.",
+      "quote_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "key": "topic:utility-discretion",
+      "name": "MISO could revoke exemptions freely",
+      "stance": "oppose",
+      "description": "The tariff gives no standard, process or timeline for taking an exemption away.",
+      "quote_ids": [
+        4,
+        6
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "Distribution loads belong to states",
+      "stance": "oppose",
+      "description": "Most MISO customers on local lines get state-regulated bundled service.",
+      "quote_ids": [
+        7
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Reject and invite a new filing",
+      "stance": "oppose",
+      "description": "MISO should return with objective, open rules.",
+      "quote_ids": [
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "filing-20260918-5412",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-09-18",
+  "source_text": "sources/text/abeyance/filing-20260918-5412.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "procedure",
+      "retail"
+    ],
+    "rg": []
+  }
+}

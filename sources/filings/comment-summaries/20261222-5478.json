@@ -1,0 +1,133 @@
+{
+  "accession": "20261222-5478",
+  "filer": "Potomac Economics, MISO’s independent market monitor",
+  "org_type": "market_monitor",
+  "target": "MISO's large load filing (ER27-526)",
+  "overall_summary": "MISO's market monitor supports letting large loads start on non-firm service while their transmission upgrades are built, and supports giving them equal standing in a capacity shortage. It asks FERC to drop MISO's ban on paying those loads to cut demand, which it calls inefficient and discriminatory.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Potomac Economics supports MISO’s proposal to allow large loads to begin taking service on a non-firm basis while the transmission upgrades necessary to provide firm Network Integration Transmission Service (“NITS”) are being completed.",
+      "concern": "Letting loads start before upgrades finish makes sense.",
+      "bins": [
+        "pr:flex",
+        "rg:miso"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "it would be inefficient to delay serving the load in all hours because it cannot be served in a few hours.",
+      "concern": "A problem in a few hours should not hold up service in every hour.",
+      "bins": [
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 3,
+      "text": "there would be no justification to curtail this customer first simply because the transmission upgrade has yet to be completed.",
+      "concern": "A load with capacity behind it should share shortages equally.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 3
+    },
+    {
+      "id": 4,
+      "text": "it would prevent MISO from economically dispatching these loads to manage the very congestion to which they contribute.",
+      "concern": "The ban removes a cheap way to manage congestion.",
+      "bins": [
+        "topic:congestion-costs",
+        "pr:flex"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "there is a fundamental difference between compelling a customer to curtail to relieve congestion and allowing the customer to offer to curtail when it is economic to do so.",
+      "concern": "Voluntary, paid curtailment differs from forced curtailment.",
+      "bins": [
+        "topic:congestion-costs",
+        "pr:flex"
+      ],
+      "page": 5
+    },
+    {
+      "id": 6,
+      "text": "we believe the proposed restriction has no reliability or economic basis and is, therefore, unduly discriminatory.",
+      "concern": "The ban has no sound basis.",
+      "bins": [
+        "pr:flex",
+        "rg:miso"
+      ],
+      "page": 5
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:flex",
+      "name": "Interim service supported, demand response ban opposed",
+      "stance": "mixed",
+      "description": "Interim service gets loads running sooner. Barring them from offering to curtail for pay has no reliability or economic basis.",
+      "quote_ids": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Equal treatment in capacity shortages is right",
+      "stance": "support",
+      "description": "A load with capacity bought for it should not be cut first only because its transmission upgrade is unfinished.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:congestion-costs",
+      "name": "Paid curtailment lowers congestion costs",
+      "stance": "oppose",
+      "description": "MISO's restriction stops it from using the loads that add to congestion to relieve it at least cost.",
+      "quote_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "key": "rg:miso",
+      "name": "Accept the service, revise the restriction",
+      "stance": "mixed",
+      "description": "The monitor supports MISO's interim service and asks FERC to require new demand response definitions.",
+      "quote_ids": [
+        1,
+        6
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261222-5478",
+  "proceeding": "miso-large-load",
+  "docket": "ER27-526-000",
+  "filed": "2026-12-22",
+  "source_text": "sources/filings/text/20261222-5478_001.txt",
+  "lenses": {
+    "pr": [
+      "flex"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": [
+      "miso"
+    ]
+  }
+}

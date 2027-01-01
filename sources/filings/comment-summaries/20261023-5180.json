@@ -1,0 +1,57 @@
+{
+  "accession": "20261023-5180",
+  "filer": "Arkansas Public Service Commission",
+  "org_type": "state_commission",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "The Arkansas regulator supports the plan and agrees with the comments of the Mississippi and Louisiana regulators. It says the plan fits what FERC asked for in its June order.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "LARS should be accepted by the Commission because it is just and reasonable.",
+      "concern": "FERC should accept the plan.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": null
+    },
+    {
+      "id": 2,
+      "text": "LARS is a reasonable response to and aligns with the requirements of the Commission’s Show Cause Order.",
+      "concern": "The plan answers FERC's order.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": null
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Accept the joint study process",
+      "stance": "support",
+      "description": "The process is reasonable and answers FERC's June order.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "comments-er27-25-arkansas-psc",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/text/abeyance/comments-er27-25-arkansas-psc.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

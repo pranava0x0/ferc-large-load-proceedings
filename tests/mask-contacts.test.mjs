@@ -42,6 +42,7 @@ test("service lists: a private filer's own domain and eLibrary's \"Person or Cou
 test("in a private person's own filing every contact detail is masked, and data is left alone", () => {
   assert.equal(mask("I live at 12 Sample Road North in Springfield. Call 555.010.1234 or pat@example.org.", true),
     "I live at [street address removed] in Springfield. Call [phone removed] or [email removed].");
+  assert.equal(mask("Pat Example\nP.O. Box 12\nSpringfield, Missouri 00000\nDated: 1/1/2026", true), "Pat Example\n[street address removed]\nDated: 1/1/2026");
   const data = "Docket No. EL26-67-000, 195 FERC ¶ 61,211; 102 Gas CT units; $176 billion drawn by State Street; accession 20260126-5075";
   assert.equal(mask(data, true), data);
 });
@@ -71,4 +72,12 @@ with tempfile.TemporaryDirectory() as d:
         assert got == want, (tool, got)
 `], { cwd: ROOT, encoding: "utf8" });
   assert.equal(run.status, 0, run.stderr);
+});
+
+test("a named filing loses the passage about the filer's family and keeps its page marker", () => {
+  const run = spawnSync("python3", ["-c",
+    "import sys; sys.path.insert(0, 'tools'); import mask_contacts as m; acc = next(iter(m.PRIVATE_PASSAGES)); first, last = m.PRIVATE_PASSAGES[acc]; t = f'Before. {first} x\\n--- PAGE 5 ---\\ny {last} After.'; print(m.drop_private_passage(t, acc)); print(m.drop_private_passage(t, '20000101-0000') == t)"],
+  { cwd: ROOT, encoding: "utf8" });
+  assert.equal(run.status, 0, run.stderr);
+  assert.equal(run.stdout, "Before. [personal circumstances removed]\n--- PAGE 5 ---\n After.\nTrue\n");
 });

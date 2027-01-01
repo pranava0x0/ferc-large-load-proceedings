@@ -1,0 +1,91 @@
+{
+  "accession": "20261028-5128",
+  "filer": "Central Municipal Power Agency/Services, Indiana Municipal Power Agency, Missouri Joint Municipal Electric Utility Commission and WPPI Energy",
+  "org_type": "transmission_owner",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "The public power agencies say MISO's answer did not settle their concerns. MISO said the rules are for loads on the transmission system, but the filed wording still does not say so. They also want large loads to send information straight to MISO, and a firm list of consequences.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO’s explanation underscores the need for further specificity in the proposed Tariff language.",
+      "concern": "The wording needs work.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "an Eligible Customer can take Transmission Service on behalf of load interconnected to either the MISO Transmission System or a distribution system.",
+      "concern": "MISO's test does not settle the point.",
+      "bins": [
+        "topic:large-load-definition"
+      ],
+      "page": 4
+    },
+    {
+      "id": 3,
+      "text": "MISO should not encumber that compliance by insisting that the Transmission Customer act as a middleman.",
+      "concern": "Cut out the go-between.",
+      "bins": [
+        "topic:compliance-responsibility-chain"
+      ],
+      "page": 6
+    },
+    {
+      "id": 4,
+      "text": "MISO’s Answer stops short of confirming that the list of potential consequences in proposed section 37A is the exclusive list of consequences for noncompliance",
+      "concern": "Other penalties remain possible.",
+      "bins": [
+        "topic:curtailment-noncompliance-penalties"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:large-load-definition",
+      "name": "Write the transmission limit into the rules",
+      "stance": "mixed",
+      "description": "MISO's stated intent is helpful, but the filed definition is still unclear.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "topic:compliance-responsibility-chain",
+      "name": "Let large loads report directly",
+      "stance": "mixed",
+      "description": "Passing every item through the utility slows compliance down.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:curtailment-noncompliance-penalties",
+      "name": "Settle the list of consequences",
+      "stance": "mixed",
+      "description": "MISO has not ruled out penalties that the tariff does not name.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "filing-20261028-5128",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-10-28",
+  "source_text": "sources/text/abeyance/filing-20261028-5128.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

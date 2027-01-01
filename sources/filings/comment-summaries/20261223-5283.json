@@ -1,0 +1,156 @@
+{
+  "accession": "20261223-5283",
+  "filer": "LS Power Grid New York",
+  "org_type": "transmission_owner",
+  "target": "Protests of its large load filing (ER27-518)",
+  "overall_summary": "LS Power Grid New York defends its plan to recover large load upgrade costs through a 20-year minimum payment. It tells NYISO it will work out billing details, tells state regulators that large loads will pay toward both old and new lines, and says it cannot sign contracts with retail customers as the other utilities want.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Those system limitations warrant a coordinated implementation solution; they do not, without more, establish that the filed cost recovery framework is unjust and unreasonable.",
+      "concern": "Billing system limits are not a legal flaw.",
+      "bins": [
+        "topic:billing-implementation"
+      ],
+      "page": 16
+    },
+    {
+      "id": 2,
+      "text": "The absence of a presently designated upgrade provides time for that work; it does not itself resolve NYISO’s implementation concerns.",
+      "concern": "There is time to settle the details.",
+      "bins": [
+        "topic:billing-implementation"
+      ],
+      "page": 12
+    },
+    {
+      "id": 3,
+      "text": "Each dollar collected under the CRA therefore reduces what the Responsible LSEs pay.",
+      "concern": "Collections lower other utilities' bills.",
+      "bins": [
+        "th:credit",
+        "pr:cost"
+      ],
+      "page": 17
+    },
+    {
+      "id": 4,
+      "text": "Those existing project revenues are not Qualifying Transmission Revenues for the Covered Upgrade and do not reduce the $10 million upgrade-specific Annual MTRC.",
+      "concern": "Paying for old lines does not count toward the new one.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 19
+    },
+    {
+      "id": 5,
+      "text": "The Annual MTRC then operates as a floor on the upgrade-specific contribution.",
+      "concern": "The minimum applies to the upgrade alone.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 18
+    },
+    {
+      "id": 6,
+      "text": "LS Power Grid has no state-law relationship with any retail large load.",
+      "concern": "The company cannot contract with retail customers.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 27
+    },
+    {
+      "id": 7,
+      "text": "The NYTOs’ request would convert an alternative on which the Commission sought briefing into a requirement.",
+      "concern": "FERC only asked about direct contracts and did not require them.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 26
+    },
+    {
+      "id": 8,
+      "text": "LS Power Grid opposes the request for a technical conference as unnecessary.",
+      "concern": "No conference is needed.",
+      "bins": [
+        "rg:nyiso"
+      ],
+      "page": 23
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Large loads pay for old and new lines",
+      "stance": "support",
+      "description": "Only revenue tied to the upgrade counts toward the minimum, and payments reduce what other utilities pay.",
+      "quote_ids": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "th:retail",
+      "name": "The wholesale customer should sign",
+      "stance": "support",
+      "description": "The company has no retail customers, and FERC built its findings around the wholesale customer.",
+      "quote_ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "key": "th:credit",
+      "name": "Security protects other customers",
+      "stance": "support",
+      "description": "Any shortfall falls on other load-serving utilities, so they gain from the security and collection rules.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "topic:billing-implementation",
+      "name": "NYISO's billing limits are fixable",
+      "stance": "support",
+      "description": "No upgrade is listed yet, so there is time to work out billing with NYISO.",
+      "quote_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "rg:nyiso",
+      "name": "Accept the filing without a conference",
+      "stance": "support",
+      "description": "FERC should accept the plan effective Jan 16, 2027 and deny the requests to reject it.",
+      "quote_ids": [
+        8
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261223-5283",
+  "proceeding": "nyiso-large-load",
+  "docket": "ER27-518-000",
+  "filed": "2026-12-23",
+  "source_text": "sources/filings/text/20261223-5283_001.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "credit",
+      "retail"
+    ],
+    "rg": [
+      "nyiso"
+    ]
+  }
+}

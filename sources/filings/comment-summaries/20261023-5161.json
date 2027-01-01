@@ -1,0 +1,77 @@
+{
+  "accession": "20261023-5161",
+  "filer": "DTE Electric",
+  "org_type": "transmission_owner",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "DTE Electric asks FERC to accept the plan as filed. It says the deposit, size, land and contract requirements limit the process to lasting pairs of load and generation and protect other customers.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "These requirements provide reasonable assurance that participating projects represent durable load-generation relationships and help mitigate potential impacts to the transmission system and other customers.",
+      "concern": "Entry rules protect the grid and other customers.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "The LARS filing is a just and reasonable solution to integrate new large loads while maintaining resource adequacy and reliability",
+      "concern": "New loads can join without hurting reliability.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "DTE Electric supports the LARS filing and respectfully requests that the Commission accept the filing as proposed.",
+      "concern": "FERC should accept the plan unchanged.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 2
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "Entry rules screen for real projects",
+      "stance": "support",
+      "description": "Deposits, minimum size, land rights and a long-term contract show that a pair is serious.",
+      "quote_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Helps add load while staying reliable",
+      "stance": "support",
+      "description": "The plan brings on new large loads along with supply to serve them.",
+      "quote_ids": [
+        2
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "comments-er27-25-dte",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/text/abeyance/comments-er27-25-dte.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": []
+  }
+}

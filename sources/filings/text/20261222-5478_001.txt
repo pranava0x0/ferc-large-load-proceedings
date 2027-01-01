@@ -1,0 +1,272 @@
+--- PAGE 1 ---
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+Midcontinent Independent System 
+) 
+Operator, Inc. 
+) 
+Docket No. ER27-526-000 
+ 
+) 
+ 
+MOTION FOR LEAVE TO FILE COMMENTS OUT OF TIME 
+AND COMMENTS OF THE  
+INDEPENDENT MARKET MONITOR FOR MISO 
+ 
+Potomac Economics, Ltd. (“Potomac Economics”) timely filed a doc-less motion to 
+intervene in the above-captioned proceeding.  Pursuant to Rule 212 of the Rules of Practice and 
+Procedure of the Federal Energy Regulatory Commission (“Commission”), 18 C.F.R. § 385.212, 
+Potomac Economics respectfully requests leave to file these comments out of time on the 
+November 16, 2026 filing by the Midcontinent Independent System Operator, Inc. (“MISO”) and 
+the MISO Transmission Owners regarding the integration of large loads.1 
+Potomac Economics is the Independent Market Monitor (“IMM”) for MISO and is 
+responsible for monitoring its electricity markets and evaluating proposed changes to the rules 
+governing these markets. 
+We believe good cause exists to accept these comments out of time.  The IMM’s 
+assessment of MISO’s proposed resource adequacy requirements for large loads and the effect of 
+restricting demand response on the cost of managing congestion will assist the Commission in 
+evaluating MISO’s proposal.  Accepting these comments will neither delay the proceeding nor 
+prejudice any party. 
+ 
+1   
+16 U.S.C. § 824d; Midcontinent Indep. Sys. Operator, Inc., Large Load Review, Cost Recovery and 
+Transmission Services Filing, Docket No. ER27-526-000 (filed Nov. 16, 2026) (“Omnibus Filing”).
+--- PAGE 2 ---
+ER27-526-000 
+ 
+ 
+       
+Comments of MISO IMM 
+2 
+I. 
+NOTICE AND COMMUNICATIONS 
+All correspondence and communications in this matter should be addressed to: 
+Dr. David B. Patton  
+ 
+ 
+ 
+Potomac Economics, Ltd. 
+ 
+ 
+ 
+3050 Chain Bridge Road, Suite 500  
+ 
+Fairfax, VA  22030 
+ 
+ 
+ 
+ 
+(703) 383-0720 
+ 
+ 
+ 
+ 
+dpatton@potomaceconomics.com 
+ 
+ 
+II. 
+INTRODUCTION AND SUMMARY 
+The development of sound market rules governing the integration of large loads is one of 
+the most important issues currently facing the Commission and the RTOs. The magnitude of the 
+large load additions supported by MISO’s Expedited Project Review process has increased more 
+than tenfold in just two years, from 0.9 GW in 2023 to 9.7 GW in 2025.2 Further, MISO’s 
+recently approved 2026 Transmission Expansion Plan includes transmission investments to 
+accommodate nearly 27 GW of load expected to come online by 2030.3  
+Given the unprecedented magnitude and pace of this growth, even relatively modest 
+inefficiencies in the rules governing the integration and operation of large loads could impose 
+substantial costs on the electricity markets for years to come. Hence, it is particularly important 
+that the Commission establish sound economic principles to guide the development of these 
+rules, promote efficient investment and consumption decisions, and facilitate the integration of 
+large loads at the lowest overall cost consistent with maintaining reliability.  
+Potomac Economics supports MISO’s proposal to allow large loads to begin taking 
+service on a non-firm basis while the transmission upgrades necessary to provide firm Network 
+Integration Transmission Service (“NITS”) are being completed.  To the extent the transmission 
+ 
+2    
+MISO, Reliability Imperative – Transmission Evolution, System Planning Committee of the Board of 
+Directors, December 9, 2025, at 5. 
+3    
+MISO, 2026 MISO Transmission Expansion Plan (MTEP26), December 2026.
+--- PAGE 3 ---
+ER27-526-000 
+ 
+ 
+       
+Comments of MISO IMM 
+3 
+system can reliably accommodate the load in most hours, it would be inefficient to delay serving 
+the load in all hours because it cannot be served in a few hours. 
+We particularly support MISO’s treatment of loads taking Interim NITS for purposes of 
+resource adequacy. However, we believe MISO’s proposal to prohibit the portion of a large load 
+taking Interim NITS from participating as a Demand Response Resource (“DRR”) is inefficient 
+and discriminatory.  This restriction is particularly problematic because it would prevent MISO 
+from economically dispatching these loads to manage the very congestion to which they 
+contribute. 
+III. 
+RESOURCE ADEQUACY REQUIREMENTS FOR INTERIM NITS 
+We commend MISO for distinguishing between the need to curtail a large load because 
+of transmission limitations and the need to curtail it because of a shortage of capacity.  Under 
+MISO’s proposal, load taking Interim NITS is included in the Coincident Peak Demand forecast 
+and is subject to the same resource adequacy requirements as firm load.  Consistent with these 
+requirements, MISO affords the load the same curtailment priority as firm load during a Capacity 
+Emergency, subject to any applicable transmission limitations.4 
+For example, until a transmission upgrade is completed, a large load may have to curtail 
+when a particular transmission facility is out of service.  Suppose MISO experiences a capacity 
+shortage on a day when the facility is in service and the transmission system can readily 
+accommodate the load.  If the load serving entity has procured capacity to serve this customer on 
+the same basis as its other firm customers, there would be no justification to curtail this customer 
+first simply because the transmission upgrade has yet to be completed. 
+ 
+4   
+MISO Omnibus Filing Transmittal Letter at 38 and n. 176, citing Xie Testimony at 24.
+--- PAGE 4 ---
+ER27-526-000 
+ 
+ 
+       
+Comments of MISO IMM 
+4 
+This distinction is a particularly positive aspect of MISO’s proposal that sets it apart from 
+proposals by other RTOs.  For example, ISO New England proposes to exclude curtailable load 
+from its Installed Capacity Requirement and to curtail it prior to capacity scarcity conditions.5 
+We agree that it is reasonable to curtail loads for which capacity has not been procured 
+before curtailing firm loads in a capacity shortage.  However, we see no reason why a customer 
+awaiting transmission upgrades should have to accept non-firm service for resource adequacy 
+purposes as well.  MISO appropriately allows the customer to obtain the same protection against 
+potential load shedding during capacity shortages as other customers bearing comparable 
+capacity obligations. 
+IV. 
+COMMENTS ON MISO’S PROPOSED RESTRICTION ON DRRs 
+A. 
+The Firm Transmission Service Requirement 
+MISO proposes to require both Type I and Type II DRRs to have Firm Transmission 
+Service.  Hence, a customer taking both firm service and Interim NITS could register the portion 
+of its load taking firm service as a DRR, but could not register the portion taking Interim NITS.6 
+MISO indicates that the restrictions on market participation and the allocation of Auction 
+Revenue Rights (“ARRs”) preserve the relationship between firm transmission service and the 
+benefits associated with such service.  An ARR entitles its holder to a share of the revenues from 
+the auction of Financial Transmission Rights.  Dispatching a DRR, on the other hand, can reduce 
+the cost of managing the congestion itself.  Allowing a customer to offer to curtail confers no 
+right to auction revenues and does not increase its transmission priority.7 
+ 
+5   
+See Comments of ISO New England’s External Market Monitor, Docket No. ER27-484-000, at 9 (Dec. 7, 
+2026). 
+6   
+Proposed MISO Tariff, Module A, §§ 1.D and 1.F, and Module C, §§ 38.6 and 38.7.2. 
+7   
+MISO Transmittal Letter at 38–39 and n. 177 (Nov. 16, 2026).
+--- PAGE 5 ---
+ER27-526-000 
+ 
+ 
+       
+Comments of MISO IMM 
+5 
+Consider two large loads at the same location, one taking firm service and the other 
+taking Interim NITS.  Assume that both can be served reliably and each is willing and able to 
+reduce its consumption by 10 MW at MISO’s direction.  A 10 MW reduction by either load will 
+have precisely the same effect on the flows over every transmission facility.  If the customer 
+taking Interim NITS is willing to curtail at a lower price, it would be economically inefficient to 
+curtail the higher-value load solely because it purchased firm transmission service. 
+The distinction between the two customers is relevant in determining which load MISO 
+should curtail first when it can no longer reliably serve both loads.  It provides no basis for 
+distinguishing between the two customers when both can be served reliably and MISO is 
+determining the least costly means of doing so.  Under these circumstances, we believe the 
+proposed restriction has no reliability or economic basis and is, therefore, unduly discriminatory. 
+Of course, this does not prevent MISO from curtailing the Interim NITS customer first when 
+transmission-related reliability concerns in the area and neither customer is offering to curtail 
+voluntarily. 
+B. 
+Economic Curtailments Can Reduce the Cost of Managing Congestion 
+MISO expressly indicates that it will not curtail a load taking Interim NITS solely to 
+manage economic congestion.  We agree.  However, there is a fundamental difference between 
+compelling a customer to curtail to relieve congestion and allowing the customer to offer to 
+curtail when it is economic to do so.8 
+When a transmission constraint binds, MISO generally must increase the output of 
+higher-cost generation on the constrained side of the facility and reduce the output of lower-cost 
+generation elsewhere.  A load whose consumption increases the flow on the constrained facility 
+ 
+8   
+MISO Transmittal Letter at 38 and n. 175.
+--- PAGE 6 ---
+ER27-526-000 
+ 
+ 
+       
+Comments of MISO IMM 
+6 
+may be particularly effective in relieving the constraint.  By allowing the load to participate as a 
+DRR, MISO can compare the cost of curtailing the load to the cost of redispatching generation, 
+taking account of the relief each provides. 
+For example, suppose an area is importing power up to its transmission limit.  Generation 
+outside the area costs $30 per MWh and the marginal generator inside the area costs $150 per 
+MWh.  Serving an additional 20 MW of load in the area for one hour would require MISO to 
+produce an additional 20 MWh from the local generator.  The cost of serving this load would be 
+$3,000, of which $2,400 is attributable to congestion. 
+Suppose the customer values the energy at $100 per MWh and offers to curtail at this 
+price.  By accepting the offer, MISO would avoid $3,000 in production costs at a cost to the 
+customer of $2,000 in foregone consumption.  Dispatching the DRR would result in a net 
+economic benefit of $1,000 in this hour.  In the absence of congestion, it would be efficient to 
+serve the same load at a cost of $600.  Hence, allowing the load to offer its curtailment in 
+MISO’s energy market would allow MISO to serve the load when it is economic and curtail it 
+when the cost of managing congestion makes it uneconomic to serve. 
+Allowing such offers would in no way alter MISO’s authority to curtail a load taking 
+Interim NITS.  If MISO limits its consumption for reliability, we are not advocating for the 
+customer to receive a DRR payment for the required reduction.  If MISO subsequently curtails 
+the customer further down based on its offer, only the additional curtailment should be eligible 
+for compensation.  For a DRR measured against a baseline, MISO can accomplish this by 
+limiting the baseline used to measure the response to the lesser of the otherwise applicable 
+baseline and the customer’s permitted withdrawal.
+--- PAGE 7 ---
+ER27-526-000 
+ 
+ 
+       
+Comments of MISO IMM 
+7 
+V. 
+CONCLUSION 
+For the foregoing reasons, Potomac Economics respectfully requests that the Commission 
+accept these comments out of time. We respectfully recommend that the Commission require 
+MISO to revise the DRR definitions and related registration provisions to allow otherwise 
+qualified loads taking Interim NITS to offer voluntary economic curtailments as Type I or Type 
+II DRRs, subject to the limitations described above. 
+Respectfully submitted, 
+/s/  David B. Patton 
+David Patton 
+President 
+Potomac Economics, Ltd. 
+ 
+ 
+December 22, 2026
+--- PAGE 8 ---
+ER27-526-000 
+ 
+ 
+       
+Comments of MISO IMM 
+8 
+ 
+CERTIFICATE OF SERVICE 
+ 
+ 
+I hereby certify that I have this day e-served a copy of this document upon all parties 
+listed on the official service list compiled by the Secretary in the above-captioned proceeding, in 
+accordance with the requirements of Rule 2010 of the Commission’s Rules of Practice and 
+Procedure (18 C.F.R. § 385.2010). 
+ 
+Dated this 22nd of December, 2026 in Fairfax, VA. 
+ 
+ 
+ 
+/s/ David B. Patton 
+ 
+ 
+ 
+ 
+ 
+ 
+_________________________________

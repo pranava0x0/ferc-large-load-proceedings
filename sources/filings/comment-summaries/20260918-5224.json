@@ -1,0 +1,93 @@
+{
+  "accession": "20260918-5224",
+  "filer": "MISO Transmission Owners",
+  "org_type": "transmission_owner",
+  "target": "MISO's reliability rules for connecting large loads (ER26-3650)",
+  "overall_summary": "MISO's transmission owners support the reliability rules and the December 2026 start date. They say the plan protects the grid without disrupting projects that are far along. They want MISO to keep working with stakeholders on the technical details in its manuals.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO’s proposal represents a critical step in addressing the unprecedented, accelerated influx of large-scale facilities that seek to interconnect in the region.",
+      "concern": "The plan answers fast load growth.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "This distinction is important because it reflects a more targeted and risk-informed approach",
+      "concern": "Tougher rules go where risk is higher.",
+      "bins": [
+        "topic:operating-requirements",
+        "topic:large-load-definition"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "MISO’s proposal also minimizes disruptions to late-stage commercial projects.",
+      "concern": "Projects near completion are spared.",
+      "bins": [
+        "topic:operating-requirements"
+      ],
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "MISO’s IRR Proposal can be a successful framework",
+      "concern": "The owners back the plan but expect more work.",
+      "bins": [
+        "topic:tariff-or-manual"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:operating-requirements",
+      "name": "Sound framework for reliable connection",
+      "stance": "support",
+      "description": "Rules are tailored, with tougher ones for data centers whose demand can move fast.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "topic:large-load-definition",
+      "name": "50 MW is a reasonable threshold",
+      "stance": "support",
+      "description": "Counting full demand gives MISO a view of the whole facility.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "topic:tariff-or-manual",
+      "name": "Technical details still need clear drafting",
+      "stance": "mixed",
+      "description": "Ramp rates, ride-through and monitoring limits need open specification in manuals or the tariff.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20260918-5224",
+  "proceeding": "miso-irr",
+  "docket": "ER26-3650-000",
+  "filed": "2026-09-18",
+  "source_text": "sources/filings/text/20260918-5224_001.txt",
+  "lenses": {
+    "pr": [],
+    "th": [],
+    "rg": []
+  }
+}

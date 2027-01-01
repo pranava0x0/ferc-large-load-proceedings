@@ -1,0 +1,85 @@
+{
+  "accession": "20261023-5143",
+  "filer": "MISO Transmission Owners",
+  "org_type": "transmission_owner",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "MISO's transmission owners ask FERC to accept the plan as filed. They call it narrow but useful, say its limits keep out speculative projects, and say a permanent process sends a lasting signal to investors.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The LARS proposal is a narrowly tailored but valuable tool",
+      "concern": "The plan is limited and useful.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 5
+    },
+    {
+      "id": 2,
+      "text": "The LARS process is also designed to avoid disrupting MISO’s existing load and generator interconnection study processes.",
+      "concern": "Existing studies should carry on as before.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 8
+    },
+    {
+      "id": 3,
+      "text": "LARS is a permanent, rather than temporary, proposal that will provide a long-term market signal and certainty to new large loads and generation",
+      "concern": "Permanence helps long-term planning.",
+      "bins": [
+        "topic:permanent-or-temporary-process"
+      ],
+      "page": 7
+    },
+    {
+      "id": 4,
+      "text": "LARS includes various safeguards to deter customers from gaming the LARS process and speculative applications.",
+      "concern": "Entry rules discourage weak projects.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:study",
+      "name": "A narrow tool that leaves queues alone",
+      "stance": "support",
+      "description": "The study is built to run beside the existing load and generator studies without disrupting them.",
+      "quote_ids": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "key": "topic:permanent-or-temporary-process",
+      "name": "Permanence sends a long-term signal",
+      "stance": "support",
+      "description": "New loads and generators can plan around a process that will not expire.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261023-5143",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/filings/text/20261023-5143_001.txt",
+  "lenses": {
+    "pr": [
+      "study"
+    ],
+    "th": [],
+    "rg": []
+  }
+}

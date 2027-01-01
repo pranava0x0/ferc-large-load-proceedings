@@ -1,0 +1,156 @@
+{
+  "accession": "20261023-5163",
+  "filer": "Sierra Club, NRDC and other clean energy and community groups",
+  "org_type": "clean_energy",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Clean energy and community groups ask FERC to reject the plan. They say it moves upgrade costs that generators normally pay onto other customers, favors large loads over everyone else waiting to connect, and lets utilities decide which generators may take part.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO’s LARS proposal is a new, permanent parallel interconnection study process that will shift costs from large loads to other existing and future transmission customers",
+      "concern": "The process moves costs to other customers.",
+      "bins": [
+        "pr:cost",
+        "pr:study"
+      ],
+      "page": 3
+    },
+    {
+      "id": 2,
+      "text": "LARS, therefore, takes a category of costs usually assigned to generators and assigns them to existing load.",
+      "concern": "Existing customers would pay what generators usually pay.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 14
+    },
+    {
+      "id": 3,
+      "text": "Yet the Tariff contains no mechanism through which a Transmission Customer pays for the BRP or an Other project.",
+      "concern": "No rule makes the large load pay for these projects.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 16
+    },
+    {
+      "id": 4,
+      "text": "The customers who will bear those costs in year sixteen are the same customers the Show Cause Order is meant to shield from paying the costs of data centers.",
+      "concern": "Costs return to ordinary customers after the contract ends.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 22
+    },
+    {
+      "id": 5,
+      "text": "LARS generators are studied as though the DPP queue does not exist.",
+      "concern": "The study ignores projects already waiting.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 18
+    },
+    {
+      "id": 6,
+      "text": "MISO provides no permissible justification for allowing only larger customers to skip the ordinary interconnection line.",
+      "concern": "Size alone does not justify a faster line.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 27
+    },
+    {
+      "id": 7,
+      "text": "MISO offers no meaningful reliability distinction between the two generators",
+      "concern": "Similar generators would be treated differently.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 27
+    },
+    {
+      "id": 8,
+      "text": "the LSE is the gatekeeper for participation in LARS",
+      "concern": "The local utility controls entry.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 30
+    },
+    {
+      "id": 9,
+      "text": "MISO’s failure to address the governing standard is itself sufficient reason to reject the filing.",
+      "concern": "The filing lacks the required legal showing.",
+      "bins": [
+        "th:procedure"
+      ],
+      "page": 35
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "Upgrade costs land on other customers",
+      "stance": "oppose",
+      "description": "Upgrades caused by a pair can be spread across a zone, and the tariff has no way to collect them from the large load.",
+      "quote_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "A separate fast line is discriminatory",
+      "stance": "oppose",
+      "description": "The joint study ignores generators already waiting and gives only the largest customers a shorter path.",
+      "quote_ids": [
+        1,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "topic:independent-generator-access",
+      "name": "Utilities decide who may apply",
+      "stance": "oppose",
+      "description": "A generator needs the local utility's sponsorship, even when that utility is a competitor.",
+      "quote_ids": [
+        8
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Filing skips the legal standard",
+      "stance": "oppose",
+      "description": "MISO did not show that its departure from FERC's standard connection rules is justified.",
+      "quote_ids": [
+        9
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "protest-er27-25-clean-energy-advocates",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/text/abeyance/protest-er27-25-clean-energy-advocates.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

@@ -1,0 +1,991 @@
+--- PAGE 1 ---
+i 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+LS Power Grid New York Corporation I 
+) 
+Docket No. ER27-518-000 
+New York Independent System Operator, Inc. 
+) 
+ 
+ 
+MOTION FOR LEAVE TO ANSWER AND ANSWER OF 
+LS POWER GRID NEW YORK CORPORATION I 
+ 
+TABLE OF CONTENTS 
+ 
+I. 
+MOTION FOR LEAVE TO ANSWER ............................................................................. 2 
+II. 
+INTRODUCTION AND SUMMARY ............................................................................... 3 
+III. 
+BACKGROUND ................................................................................................................ 6 
+A. 
+The Filing ................................................................................................................ 6 
+B. 
+The Protests ............................................................................................................. 7 
+IV. 
+ANSWER TO NYISO: THE IMPLEMENTATION CONCERNS CALL FOR A 
+WORKABLE SCHEDULE, NOT REJECTION ............................................................... 9 
+A. 
+LS Power Grid Will Work with NYISO on Implementation, and That 
+Work Does Not Require Rejection ......................................................................... 9 
+B. 
+NYISO’s Participation Is Necessary to Administer the Proposed 
+Framework ............................................................................................................ 10 
+C. 
+NYISO’s System Limits Describe the Tariff Deficiency the Commission 
+Identified ............................................................................................................... 13 
+D. 
+The Security and Collection Functions Protect Other Transmission 
+Customers ............................................................................................................. 14 
+V. 
+ANSWER TO THE NYSPSC: THE CRA MAKES THE ELIGIBLE 
+CUSTOMER RESPONSIBLE FOR THE UPGRADE AND CREDITS OTHER 
+CUSTOMERS................................................................................................................... 16 
+A. 
+Qualifying Transmission Revenues Reflect Upgrade-Specific RTFC 
+Payments ............................................................................................................... 16 
+B. 
+The Formula Rate Credit Reduces the RTFC Generally Applicable to 
+Responsible LSEs ................................................................................................. 17 
+C. 
+The Filing Requires Contributions to Both Existing Facilities and Covered 
+Upgrades ............................................................................................................... 19 
+D. 
+The Applicable Study and Allocation Methodology Address Shared 
+Upgrades and Other System Needs....................................................................... 20 
+E. 
+A Technical Conference Is Unnecessary .............................................................. 21 
+VI. 
+ANSWER TO THE NYTOs: THE ELIGIBLE CUSTOMER IS THE PROPER 
+COUNTERPARTY........................................................................................................... 22
+--- PAGE 2 ---
+Docket No. ER27-518-000 
+ii 
+A. 
+The RTFC Allocates and Collects Costs; the CRA Assigns a Minimum 
+Contribution to the Eligible Customer .................................................................. 22 
+B. 
+The Commission Framed Its Preliminary Findings Around the Eligible 
+Customer ............................................................................................................... 23 
+C. 
+LS Power Grid Has No Retail Relationship Through Which to Contract 
+with a Large Load Customer ................................................................................. 25 
+D. 
+FPA Section 212(h) Is Not Implicated.................................................................. 27 
+E. 
+BAAJA Does Not Establish That the Eligible Customer Framework Must 
+Be Rejected ........................................................................................................... 28 
+F. 
+The Filing Does Not Address Retail Delivery Rates ............................................ 29 
+VII. 
+CONCLUSION ................................................................................................................. 30
+--- PAGE 3 ---
+1 
+UNITED STATES OF AMERICA 
+BEFORE THE 
+FEDERAL ENERGY REGULATORY COMMISSION 
+ 
+LS Power Grid New York Corporation I 
+) 
+Docket No. ER27-518-000 
+New York Independent System Operator, Inc. 
+) 
+ 
+ 
+MOTION FOR LEAVE TO ANSWER AND ANSWER OF 
+LS POWER GRID NEW YORK CORPORATION I 
+ 
+Pursuant to Rules 212 and 213 of the Commission’s Rules of Practice and Procedure,1 LS 
+Power Grid New York Corporation I (“LS Power Grid”) moves for leave to answer, and answers, 
+the protests filed on December 7, 2026, by the New York Independent System Operator, Inc. 
+(“NYISO”),2 the New York Transmission Owners (“NYTOs”),3 and the New York State Public 
+Service Commission (“NYSPSC”)4 in response to LS Power Grid’s November 16, 2026 filing in 
+this docket (“Filing”).5 
+ 
+1 18 C.F.R. §§ 385.212, 385.213 (2026). 
+2 Motion to Intervene and Limited Protest of the New York Independent System Operator, Inc., Docket No. ER27-
+518-000 (filed Dec. 7, 2026) (“NYISO Protest”). 
+3 Conditional Protest of the New York Transmission Owners, Docket No. ER27-518-000 (filed Dec. 7, 2026) 
+(“NYTOs Protest”).  For purposes of their protest, the NYTOs include the New York Power Authority (“NYPA”) and 
+the Long Island Power Authority (“LIPA”) in addition to the six transmission owners that submitted the filing in 
+Docket No. ER27-529-000.  Id. at 1 n.2. 
+4 Notice of Intervention and Protest of the New York State Public Service Commission, Docket No. ER27-518-000 
+(filed Dec. 7, 2026) (“NYSPSC Protest”). 
+5 LS Power Grid New York Corporation I, Proposed Revisions to Rate Schedule 10 of the NYISO OATT to Provide 
+for Large Load-Driven Upgrade Cost Recovery, Docket No. ER27-518-000 (filed Nov. 16, 2026).  This answer cites 
+the transmittal letter to the Filing as “Transmittal Letter.”  NYISO submitted the Filing through eTariff on LS Power 
+Grid’s behalf solely in its role as tariff administrator.  Transmittal Letter at 1 n.4.  Capitalized terms not defined in this 
+answer have the meanings given in the NYISO Open Access Transmission Tariff (“NYISO OATT”), including the 
+tariff revisions and the pro forma Large Load Cost Recovery Agreement proposed in the Filing.  See id. at 2 n.6.
+--- PAGE 4 ---
+Docket No. ER27-518-000 
+2 
+I. 
+MOTION FOR LEAVE TO ANSWER 
+Rule 213(a)(2) does not permit an answer to a protest unless the decisional authority orders 
+otherwise.6  The Commission accepts answers that provide information that assists its decision-
+making.7  Good cause exists to accept this answer for four reasons. 
+First, the NYTOs styled their protest as conditional “because LS Power Grid may be able 
+to clarify how its Filing would operate in a manner that adequately addresses the issues raised in 
+this protest.”8  This answer provides that clarification. 
+Second, the NYSPSC’s protest rests on a reading of the Supplemental MTRC calculation 
+that the Filing does not support, and the NYSPSC refers to “ambiguities” and to “clarifications 
+that may cure deficiencies in the proposal.”9  This answer explains, with citations to the Filing, 
+how Qualifying Transmission Revenues are counted and who receives the Formula Rate Credits. 
+Third, NYISO’s protest describes features of its billing, settlement, and credit systems that 
+were not part of the record when LS Power Grid submitted the Filing,10 and NYISO offers to work 
+with LS Power Grid on an implementable version of the proposal.11  This answer states LS Power 
+Grid’s response to that offer, which bears directly on the relief the Commission should order. 
+Fourth, the NYTOs rely on section 212(h) of the Federal Power Act (“FPA”) and on a 
+statute that they report was signed into law on December 3, 2026, after the Filing was submitted.12  
+This answer is LS Power Grid’s first opportunity to address either argument. 
+ 
+6 18 C.F.R. § 385.213(a)(2). 
+7 See, e.g., N.Y. Transco, LLC, 185 FERC ¶ 61,222, at P 17 (2023) (accepting an answer “because it has provided 
+information that assisted us in our decision-making process”). 
+8 NYTOs Protest at 2. 
+9 NYSPSC Protest at 3, 5. 
+10 NYISO Protest at 6–13. 
+11 Id. at 14–15. 
+12 NYTOs Protest at 7, 12, 14–15.
+--- PAGE 5 ---
+Docket No. ER27-518-000 
+3 
+II. 
+INTRODUCTION AND SUMMARY 
+As relevant here, the Filing responds to a specific preliminary finding of the Commission.  
+The Commission preliminarily found that the NYISO OATT appears unjust and unreasonable 
+because it lacks a pro forma cost recovery agreement under which the Eligible Customer taking 
+transmission service on behalf of a large load makes a minimum contribution to the transmission 
+owner’s transmission revenue requirement, backed by financial security, with payments credited 
+to that revenue requirement.13  The Filing supplies each element for LS Power Grid’s facilities: a 
+pro forma Large Load Cost Recovery Agreement (“CRA”) between LS Power Grid and the 
+Eligible Customer; an estimated, and ultimately final, Annual Minimum Transmission Revenue 
+Contribution (“Annual MTRC”) for a 20-year MTRC Term, subject to the adjustments specified 
+in the CRA; Construction Security and Operational Security; a Termination Fee; and a Formula 
+Rate Credit that applies Actual Large Load CRA Revenue dollar-for-dollar against LS Power 
+Grid’s revenue requirement.14 
+No protestor disputes that LS Power Grid needs a mechanism of this kind.  NYISO 
+“recognizes LS Power Grid’s need to have cost recovery provisions on file to address Network 
+Upgrades associated with Large Loads” and takes no position on the substance of the CRA, the 
+Formula Rate Template, or the Formula Rate Implementation Protocols (“Protocols”).15  The 
+NYTOs “do not dispute LS Power Grid’s right to recover its costs.”16  The NYSPSC refers to tariff 
+provisions that would “better address cost recovery for LS Power.”17  The protests concern how 
+ 
+13 N.Y. Indep. Sys. Operator, Inc., 195 FERC ¶ 61,216, at PP 3, 83, 87, 89, 91 (2026) (“Show Cause Order”). 
+14 Transmittal Letter at 4–6, 8, 10. 
+15 NYISO Protest at 3, 4. 
+16 NYTOs Protest at 2; see also id. at 7. 
+17 NYSPSC Protest at 5.
+--- PAGE 6 ---
+Docket No. ER27-518-000 
+4 
+the mechanism is implemented, who signs the CRA, and how the Filing’s calculations work.  None 
+warrants rejection. 
+NYISO’s protest concerns implementation.  NYISO states that its concerns “have more to 
+do with implementation than with the substance of LS Power Grid’s proposals” and that it “is 
+willing to work promptly with LS Power Grid to establish an appropriate and implementable 
+version of its proposals.”18  LS Power Grid requests acceptance of its Rate Schedule 10-based 
+proposal contained in the Filing and will work with NYISO and interested stakeholders on any 
+additional or revised implementation provisions, including a separate rate schedule if determined 
+necessary or appropriate.  NYISO’s participation, however, will be necessary to coordinate the 
+billing, settlement, and data needed to administer the framework.  LS Power Grid has no franchised 
+retail service territory and no Transmission Service Charge under Attachment H of the NYISO 
+OATT; it recovers its revenue requirement only through the Regulated Transmission Facilities 
+Charge (“RTFC”), which NYISO bills and collects.19  If NYISO’s systems cannot bill, settle, or 
+exchange data for such a transmission owner, then implementation of the proposed cost recovery 
+mechanism for LS Power Grid’s facilities requires additional coordination and potentially further 
+tariff changes, which would need to be filed with the Commission in the future.  In LS Power 
+Grid’s view, those limitations would leave other transmission customers exposed to the risk of cost 
+shifting that the Commission identified.20  Those limitations are not a reason to reject the Filing in 
+this proceeding. 
+The NYSPSC’s concerns can be addressed by clarifying how the Filing treats Qualifying 
+Transmission Revenues.  They reduce the Supplemental MTRC only to the extent qualifying 
+ 
+18 NYISO Protest at 14, 15. 
+19 Transmittal Letter at 3; NYISO Protest at 4, 6. 
+20 Show Cause Order, 195 FERC ¶ 61,216 at PP 83, 86–87, 89.
+--- PAGE 7 ---
+Docket No. ER27-518-000 
+5 
+upgrade-specific RTFC revenues have already been collected and remitted.  They are RTFC 
+revenues that the Responsible load-serving entity (“LSE”) serving the Large Load Facility pays 
+on that facility’s Actual Energy Withdrawals, and only the portion attributable to the Covered 
+Upgrade counts toward the Annual MTRC.21  When that portion is less than the Annual MTRC, 
+the Eligible Customer pays the difference as Supplemental MTRC.22  The Formula Rate Credits 
+reduce the RTFC generally applicable to Responsible LSEs; they are not customer-specific refunds 
+to a Large Load Customer or Eligible Customer.23  The structure follows the Show Cause Order, 
+and it provides separate contributions to existing facilities and Covered Upgrades. 
+The NYTOs ask the Commission to require LS Power Grid to contract with the retail Large 
+Load Customer in place of the Eligible Customer.24  The Commission declined to preliminarily 
+find such agreements necessary and framed its preliminary findings around the Eligible 
+Customer.25  LS Power Grid has no franchised retail service territory, no retail customers, and, as 
+the NYTOs note, no authorization to serve retail load in New York.26  The CRA nonetheless 
+addresses two of the NYTOs’ practical concerns.  Qualifying Retail Security Support reduces the 
+Operational Security requirement dollar-for-dollar, and a Large Load Customer that is itself an 
+Eligible Customer executes the CRA directly.  Neither FPA section 212(h) nor the recently enacted 
+statute on which the NYTOs rely requires a different result.27 
+The Commission should accept the Filing as proposed, effective January 16, 2027, and 
+deny the requests to reject it and to convene a technical conference. 
+ 
+21 Transmittal Letter at 6–7. 
+22 Id. at 5. 
+23 Id. at 8, 10. 
+24 NYTOs Protest at 15. 
+25 Show Cause Order, 195 FERC ¶ 61,216 at PP 87–89. 
+26 Transmittal Letter at 3, 10; NYTOs Protest at 16. 
+27 See infra Parts VI.D, VI.E.
+--- PAGE 8 ---
+Docket No. ER27-518-000 
+6 
+III. 
+BACKGROUND 
+A. 
+The Filing 
+LS Power Grid is a non-incumbent Transmission Owner in the NYISO region.  It has no 
+franchised retail service territory and no Transmission Service Charge under Attachment H of the 
+NYISO OATT, and it recovers its Commission-accepted revenue requirement exclusively under 
+Rate Schedule 10, through its Formula Rate and the associated RTFC.28  On November 16, 2026, 
+LS Power Grid submitted revisions to Rate Schedule 10 and to its company-specific provisions in 
+Attachment 1 to Rate Schedule 10.29  The revisions have four principal parts. 
+First, new Section 6.10.1.1(xii) adds, as an eligible project category under Rate Schedule 
+10, a Large Load-Driven Upgrade of a Transmission Owner or Other Developer that does not 
+recover a transmission revenue requirement through an Attachment H Transmission Service 
+Charge or NYPA Transmission Adjustment Charge.30  An upgrade becomes an Eligible Project, 
+and may be included in the RTFC, only after the Commission accepts a separate FPA section 205 
+filing adding it to Table 1;31 none is listed, so the Filing does not change currently effective RTFC 
+rates or impose a Large Load Charge on any customer upon effectiveness.32 
+Second, the pro forma CRA (Section 6.10.7.5.1) is an agreement between LS Power Grid 
+and the Eligible Customer that takes or requests transmission service on behalf of the Large Load 
+Facility; the Large Load Customer executes a Limited Acknowledgment, and NYISO is not a 
+party.33  For each Covered Upgrade, the Eligible Customer owes a Supplemental MTRC to the 
+ 
+28 Transmittal Letter at 3. 
+29 Id. at 1. 
+30 Id. at 3–4. 
+31 Id. at 2, 4 (describing proposed NYISO OATT §§ 6.10.3.7.2, 6.10.7.3.2). 
+32 Id. at 2, 10. 
+33 Id. at 2, 4.
+--- PAGE 9 ---
+Docket No. ER27-518-000 
+7 
+extent Qualifying Transmission Revenues attributable to the Large Load Facility are less than the 
+applicable Annual MTRC during a 20-year MTRC Term.  The Annual MTRC is initially estimated 
+and established on a final basis subject to the exceptions in CRA Section 6.3.1.34  Construction 
+Security, Operational Security equal to 100% of the nominal Remaining Cumulative Revenue 
+Responsibility, subject to Qualifying Retail Security Support, and a Termination Fee back the 
+obligation.35 
+Third, new Section 6.10.7.4 directs NYISO to bill Large Load Charges based on LS Power 
+Grid Charge Statements, to hold, draw, and apply Security, to hold and remit Termination Fees, to 
+provide load and settlement data, and to remit collected amounts to LS Power Grid.36 
+Fourth, the Formula Rate Template and Protocols credit Large Load CRA Revenue against 
+LS Power Grid’s revenue requirement, as projected in the Annual Projection and as actually 
+received in the Annual Update, with any difference addressed through the Formula Rate true-up 
+in the next Rate Year.37  LS Power Grid requested an effective date of January 16, 2027.38 
+B. 
+The Protests 
+NYISO takes no position on the substance of the CRA, the Formula Rate Template, or the 
+Protocols, and it “believes that two-party CRAs are appropriate in the NYISO region.”39  It protests 
+the functions that proposed Section 6.10.7.4 assigns to NYISO.  NYISO contends that those 
+provisions exceed LS Power Grid’s filing rights under Article 3.08(a) of its Operating Agreement 
+and cannot practicably be implemented in NYISO’s billing, settlement, and credit systems, and it 
+ 
+34 Id. at 4–5. 
+35 Id. at 5–6, 9. 
+36 Id. at 8. 
+37 Id. 
+38 Id. at 1, 10. 
+39 NYISO Protest at 1, 3.
+--- PAGE 10 ---
+Docket No. ER27-518-000 
+8 
+objects to recovering its implementation costs through Rate Schedule 1.40  NYISO asks the 
+Commission to reject the Filing without prejudice and to encourage LS Power Grid to work with 
+NYISO on a resubmission.41 
+The NYTOs filed a conditional protest directed at two elements of the Filing: the 
+application of the Rate Schedule 10 cost allocation to upgrade costs not recovered from Large 
+Load Customers, and the designation of the Eligible Customer, in place of the Large Load 
+Customer, as the CRA counterparty and the party that posts Security.42  Absent clarification, they 
+ask the Commission to reject the Filing or condition its acceptance on modifications, and to make 
+clear that no LSE may be required to enter into agreements with LS Power Grid to assume, 
+guarantee, or secure a large load’s financial responsibilities.43 
+The NYSPSC contends that the CRA does not hold large loads responsible for the costs of 
+existing facilities in addition to upgrade costs, which it characterizes as free ridership that could 
+encourage rate shopping, and it questions why any portion of an upgrade would be unallocated.44  
+It asks the Commission to reject the Filing and recommends that a technical conference be 
+convened.45 
+ 
+40 Id. at 5–14. 
+41 Id. at 2, 15–16. 
+42 NYTOs Protest at 1–3. 
+43 Id. at 2, 18. 
+44 NYSPSC Protest at 3–5. 
+45 Id. at 3, 5.
+--- PAGE 11 ---
+Docket No. ER27-518-000 
+9 
+IV. 
+ANSWER TO NYISO: THE IMPLEMENTATION CONCERNS CALL FOR A 
+WORKABLE SCHEDULE, NOT REJECTION 
+A. 
+LS Power Grid Will Work with NYISO on Implementation, and That Work 
+Does Not Require Rejection 
+NYISO does not dispute LS Power Grid’s authority, in principle, to submit an FPA section 
+205 proposal for the recovery of costs incurred for Network Upgrades related to the integration of 
+large loads.46  It takes no position on the CRA or the sufficiency of its safeguards against cost 
+shifting, and it considers two-party CRAs appropriate in the NYISO region.47  NYISO describes 
+its concerns as having “more to do with implementation than with the substance of LS Power 
+Grid’s proposals,” and it attributes its opposition to the proposed use of “the existing structure for 
+the recovery of the Regulated Transmission Facility Charge under Rate Schedule 10” and to the 
+new data reporting, security, and termination fee requirements.48 
+NYISO states that it “is willing to work promptly with LS Power Grid to establish an 
+appropriate and implementable version of its proposals.”49  LS Power Grid requests acceptance of 
+the Rate Schedule 10 provisions as filed and will work promptly with NYISO and interested 
+stakeholders to develop any additional or revised provisions necessary to implement the accepted 
+framework, including through a subsequent filing pursuant to FPA section 205, as appropriate.  
+That work may include consideration of a separate rate schedule if determined necessary or 
+appropriate, as well as the billing interval, invoicing, default, data exchange, and collateral 
+mechanics that NYISO identifies in its protest.50  The parties may consider whether LS Power 
+Grid, NYISO, or another appropriate entity should perform particular Security or Termination Fee 
+ 
+46 NYISO Protest at 3. 
+47 Id. 
+48 Id. at 14–15. 
+49 Id. at 15. 
+50 Id. at 7–12.
+--- PAGE 12 ---
+Docket No. ER27-518-000 
+10 
+administration functions, subject to applicable tariff provisions, operational requirements, and 
+Commission authorization. 
+That work does not require rejection of the Filing.  No Large Load-Driven Upgrade is listed 
+in Table 1, the Filing does not change currently effective RTFC rates, and no Large Load Charge 
+is imposed on any customer upon effectiveness.51  An individual Large Load-Driven Upgrade may 
+be included in the RTFC only after a separate FPA section 205 filing adds it to Table 1 and the 
+Commission accepts the designation.52 
+LS Power Grid recognizes that the proposed Large Load Charges and related Security and 
+Termination Fee functions differ from NYISO’s existing administration of the generally applicable 
+RTFC and does not suggest that NYISO necessarily can perform those functions using its current 
+systems without modification.  The parties should identify a workable approach, including the 
+allocation of functions and any necessary system, data exchange, or tariff changes, before those 
+provisions are implemented.  The absence of a presently designated upgrade provides time for that 
+work; it does not itself resolve NYISO’s implementation concerns.  If the Commission finds 
+additional tariff provisions necessary, LS Power Grid requests that the Commission consider 
+accepting the filed framework subject to an appropriate compliance filing addressing identified 
+implementation matters. 
+B. 
+NYISO’s Participation Is Necessary to Administer the Proposed Framework 
+Implementing the CRA will require coordination with NYISO on billing, settlement, and 
+data exchange.  The need for coordination is structural.  LS Power Grid has no franchised retail 
+service territory and no Attachment H Transmission Service Charge, and it recovers its revenue 
+ 
+51 Transmittal Letter at 2, 10. 
+52 Id. at 2, 4.
+--- PAGE 13 ---
+Docket No. ER27-518-000 
+11 
+requirement exclusively through the RTFC.53  NYISO bills and collects the RTFC.54  NYISO 
+acknowledges that the NYTOs’ proposals in Docket No. ER27-529-000 avoid its implementation 
+concerns because the NYTOs can build on their own billing and settlement mechanisms, which 
+they use for their wholesale Transmission Service Charges, and that “these mechanisms do not 
+currently exist for LS Power Grid.”55  NYISO also “understands LS Power Grid’s need to have at 
+least somewhat different cost recovery mechanisms” from those the NYTOs propose.56 
+NYISO suggests that it would have no concerns had LS Power Grid taken “an approach 
+similar to the NYTOs,” in which the Transmission Owner itself bills and settles, collects data, 
+holds security, and addresses a termination fee.57  That suggestion does not eliminate the need for 
+NYISO’s participation.  The Supplemental MTRC is owed to the extent Qualifying Transmission 
+Revenues attributable to the Large Load Facility are less than the applicable Annual MTRC.58  
+Qualifying Transmission Revenues are RTFC revenues assessed on the Actual Energy 
+Withdrawals of the Large Load Facility and collected from the Responsible LSE or LSEs serving 
+that facility,59 and NYISO is the entity that bills and collects the RTFC.60  Administration of the 
+CRA therefore requires access to the relevant NYISO settlement and billing data. 
+Because NYISO administers the RTFC and possesses billing and settlement information 
+needed to determine Qualifying Transmission Revenues, NYISO’s participation is necessary.  The 
+ 
+53 Id. at 3. 
+54 NYISO Protest at 6 (describing the RTFC as “one example of the NYISO billing and collecting transmission facility 
+charges”). 
+55 Id. at 12. 
+56 Id. at 4. 
+57 Id. at 12–13. 
+58 Transmittal Letter at 5. 
+59 Id. at 6–7. 
+60 NYISO Protest at 6.
+--- PAGE 14 ---
+Docket No. ER27-518-000 
+12 
+parties should determine the most efficient allocation of responsibility for invoicing, settlement, 
+data exchange, Security administration, and Termination Fee administration. 
+The same structural fact bears on NYISO’s contention that the Section 6.10.7.4 functions 
+exceed LS Power Grid’s reserved filing rights.  As NYISO quotes it, Article 3.08(a) of LS Power 
+Grid’s Operating Agreement reserves the right to file under FPA section 205 to change the NYISO 
+OATT “to the extent necessary:  (i) to recover all of its reasonably incurred costs, plus a reasonable 
+return on investment related to services under the ISO OATT.”61  The Filing establishes a 
+company-specific mechanism for recovery and crediting of LS Power Grid’s jurisdictional revenue 
+requirement.  The proposed NYISO functions are tied to administering that mechanism, including 
+calculating, billing, collecting, and crediting amounts that affect the RTFC.  LS Power Grid 
+submits that the functions are within its reserved rights to the extent necessary to implement its 
+cost recovery proposal; it recognizes NYISO’s separate objection and is willing to address the 
+allocation of those functions in further implementation work. 
+The court in Central Hudson Gas & Electric Corp. v. FERC62 addressed transmission 
+owners’ “filing attempts to enact a major policy shift” in which they attempted to “change the rules 
+of the road to allow them to make a new category of ‘future investment.’”63  Furthermore, the court 
+stated that a transmission owner “need not secure the NYISO Board’s and Management 
+Committee’s approval before pursuing relief” if a transmission owner “believes its FERC-
+approved rate does not accurately capture its ‘incurred costs’ . . . .”64  In this way, the court 
+distinguished that policy change from a filing seeking to correct a rate that inadequately recovers 
+ 
+61 Id. at 5 (quoting LS Power Grid Operating Agreement, art. 3.08(a)). 
+62 138 F.4th 531, 535–37 (D.C. Cir. 2025) (construing the reservation in Article 3.10(a) of the NYISO-TO Agreement). 
+63 Id. at 536–37. 
+64 Id. at 535.
+--- PAGE 15 ---
+Docket No. ER27-518-000 
+13 
+incurred costs or provides an inadequate return on investment.65  Rather than taking it upon itself 
+to change upgrade funding rules to address prospective risks, LS Power Grid has proposed a direct 
+response to the Commission’s concern that costs incurred to accommodate a large load may be 
+shifted to other transmission customers if the load does not materialize as anticipated.66  The scope 
+of LS Power Grid’s rights must be determined under its own Operating Agreement and the nature 
+of the particular provisions filed here. 
+C. 
+NYISO’s System Limits Describe the Tariff Deficiency the Commission 
+Identified 
+The Commission directed the Show Cause Order to NYISO as well as to the Transmission 
+Owners.67  It preliminarily found that the NYISO OATT appears unjust and unreasonable because 
+it lacks a pro forma cost recovery agreement “between NYISO, the relevant transmission owner, 
+and the Eligible Customer,” with financial security and a mechanism to credit payments toward 
+the transmission owner’s revenue requirement.68  NYISO’s own FPA section 205 filing addresses 
+the issues raised by the Show Cause Order “to the extent that they fall within the scope of the 
+NYISO’s responsibilities.”69 
+NYISO states that, under its current systems, it cannot practicably bill a charge to an 
+individual customer below the subzonal level, calculate charges monthly, remit a charge without 
+netting, hold segregated Security, or hold a Termination Fee for LS Power Grid.70  If NYISO 
+ 
+65 Id. 
+66 Show Cause Order, 195 FERC ¶ 61,216 at PP 85–86.  LS Power Grid has attempted to address the concerns that 
+the Commission has raised by proposing revisions under FPA section 205, including through a CRA and 
+corresponding tariff revisions. 
+67 Id. PP 3, 38. 
+68 Id. PP 3, 83, 86–87, 89, 91. 
+69 NYISO Protest at 2. 
+70 Id. at 7–8, 11–12.
+--- PAGE 16 ---
+Docket No. ER27-518-000 
+14 
+cannot bill, settle, or exchange data for a Transmission Owner that has no retail or Attachment H 
+billing channel, then additional implementation work is necessary to administer the proposed 
+minimum contribution for LS Power Grid’s facilities.  In LS Power Grid’s view, those limitations 
+would leave other transmission customers exposed to the risk of cost shifting that the Commission 
+identified.71  Those system limitations warrant a coordinated implementation solution; they do not, 
+without more, establish that the filed cost recovery framework is unjust and unreasonable. 
+D. 
+The Security and Collection Functions Protect Other Transmission 
+Customers 
+NYISO characterizes the Security and Termination Fee functions as “principally for the 
+purpose of reducing the risks to LS Power Grid” and the Section 6.10.7.4 regime as one “solely 
+for LS Power Grid’s benefit.”72  The Show Cause Order identifies a different beneficiary.  The 
+Commission preliminarily found a cost recovery agreement and financial security necessary so 
+that the costs of large load-driven transmission are paid by the Eligible Customer, “rather than 
+having those costs paid by other transmission customers that neither caused the need for nor benefit 
+commensurately from those Network Upgrades,” if the large load does not materialize as 
+planned.73 
+The Filing works the same way.  Once the Commission accepts the designation of a 
+Covered Upgrade, the RTFC is the mechanism for collecting LS Power Grid’s Commission-
+authorized revenue requirement for that facility, and the Formula Rate credits Actual Large Load 
+CRA Revenue dollar-for-dollar against that revenue requirement.74  LS Power Grid’s revenue 
+ 
+71 Show Cause Order, 195 FERC ¶ 61,216 at PP 83, 86–87. 
+72 NYISO Protest at 11, 12. 
+73 Show Cause Order, 195 FERC ¶ 61,216 at P 87; see also id. PP 85, 89. 
+74 Transmittal Letter at 10.
+--- PAGE 17 ---
+Docket No. ER27-518-000 
+15 
+requirement remains subject to recovery through the RTFC whether or not the Eligible Customer 
+pays; the actual Formula Rate Credit reflects only qualifying amounts actually received.75  If an 
+obligation is not secured and collected, the shortfall is reflected in the Formula Rate true-up and 
+included in the amount to be recovered through the RTFC from Responsible LSEs, while 
+remaining owed by the Eligible Customer.  Each dollar collected under the CRA therefore reduces 
+what the Responsible LSEs pay.  The Responsible LSEs that pay the RTFC, and ultimately New 
+York ratepayers, are the beneficiaries of the Security and collection functions.76 
+NYISO invokes the cost-causation principle that allocated costs must be “at least roughly 
+commensurate” with benefits.77  That principle, which the court has described as ensuring that 
+“burden is matched with benefit,”78 supports the Filing.  The benefit of securing and collecting the 
+Eligible Customer’s obligation accrues to the LSEs that pay the RTFC.  In evaluating NYISO’s 
+objection to recovery of implementation costs through Rate Schedule 1, the Commission should 
+consider that the functionality also protects Responsible LSEs against cost shifts and should assess 
+the allocation of those implementation costs in light of the scope of the functions ultimately 
+adopted.79  The appropriate allocation of those costs can be addressed as part of the implementation 
+work with NYISO. 
+ 
+75 Id. at 8, 10. 
+76 See Show Cause Order, 195 FERC ¶ 61,216 at P 85 (noting that costs shifted to other transmission customers may 
+be “passed through to residential customers, among others”). 
+77 NYISO Protest at 11 n.24 (citing Old Dominion Elec. Coop. v. FERC, 898 F.3d 1254, 1256 (D.C. Cir. 2018)). 
+78 Old Dominion Elec. Coop. v. FERC, 898 F.3d at 1255. 
+79 NYISO Protest at 14.
+--- PAGE 18 ---
+Docket No. ER27-518-000 
+16 
+V. 
+ANSWER TO THE NYSPSC: THE CRA MAKES THE ELIGIBLE CUSTOMER 
+RESPONSIBLE FOR THE UPGRADE AND CREDITS OTHER CUSTOMERS 
+A. 
+Qualifying Transmission Revenues Reflect Upgrade-Specific RTFC 
+Payments 
+The NYSPSC reads the Filing’s illustrative calculation to mean that “the Eligible Customer 
+would only be responsible for either the MTRC for the large load-triggered upgrade or the QTR 
+attributable to the large load, whichever is greatest,” and concludes that the calculation “fails to 
+allocate the costs of existing facilities, as well as the large load-driven upgrade costs, to the large 
+loads.”80  The concern is understandable, but it rests on a mistaken premise about what Qualifying 
+Transmission Revenues are. 
+Qualifying Transmission Revenues reduce the Supplemental MTRC because they 
+represent qualifying RTFC revenues already collected and remitted that are attributable to the 
+Covered Upgrade.  They are RTFC revenues: amounts assessed on the Actual Energy Withdrawals 
+of the Large Load Facility, collected from the Responsible LSE or LSEs serving that facility, and 
+remitted to LS Power Grid.81  Only the portion attributable to a Covered Upgrade qualifies; 
+revenues attributable to the existing AC Transmission Project or any other Eligible Project that is 
+not a Covered Upgrade are expressly excluded.  The RTFC is a single charge through which each 
+designated Large Load-Driven Upgrade is recovered together with the AC Transmission Project.82 
+The Annual MTRC then operates as a floor on the upgrade-specific contribution.  The 
+Eligible Customer owes a Supplemental MTRC to the extent the Qualifying Transmission 
+Revenues attributable to the Large Load Facility are less than the applicable Annual MTRC.83  To 
+ 
+80 NYSPSC Protest at 3–4. 
+81 Transmittal Letter at 6–7. 
+82 Id. at 4. 
+83 Id. at 5.
+--- PAGE 19 ---
+Docket No. ER27-518-000 
+17 
+illustrate, if the Annual MTRC for a Covered Upgrade were $10 million and the Qualifying 
+Transmission Revenues for a Rate Year were $6 million, the Eligible Customer would owe 
+$4 million in Supplemental MTRC, in addition to the RTFC paid by the Responsible LSE on the 
+facility’s withdrawals.  The facility’s withdrawals also produce the applicable RTFC revenues 
+attributable to LS Power Grid’s existing AC Transmission Project and other Eligible Projects.  
+Those existing project revenues are not Qualifying Transmission Revenues for the Covered 
+Upgrade and do not reduce the $10 million upgrade-specific Annual MTRC.  If the Large Load 
+Facility took no service, Qualifying Transmission Revenues would be zero and, subject to the 
+CRA’s applicable termination and other provisions, the Eligible Customer would owe the full 
+$10 million.84 
+B. 
+The Formula Rate Credit Reduces the RTFC Generally Applicable to 
+Responsible LSEs 
+The NYSPSC is concerned that the arrangement “would provide opportunities for 
+preferential treatment to large loads.”85  The Formula Rate Credit reflects Actual Large Load CRA 
+Revenue actually received by LS Power Grid during the Rate Year: Supplemental MTRC 
+payments collected and remitted by NYISO, Applied Security Proceeds applied and remitted to 
+LS Power Grid, direct recoveries from an Eligible Customer applied to Supplemental MTRC 
+obligations, and Annual Termination Fee Remittances.86  These amounts are credited dollar-for-
+dollar against LS Power Grid’s revenue requirement, reducing the RTFC for all Responsible LSEs, 
+including the LSE serving the Large Load Facility.87  These are general revenue credits, not 
+ 
+84 The Filing includes an illustrative MTRC Calculation (Exhibit No. GNY-101) and an example Reconciliation 
+Statement (Exhibit No. GNY-102).  Id. at 8–9.  The NYSPSC cites the Supplemental MTRC attachment to Exhibit 
+Nos. GNY-204 and GNY-205.  NYSPSC Protest at 3 n.9. 
+85 NYSPSC Protest at 4. 
+86 Transmittal Letter at 8. 
+87 Id. at 8, 10.
+--- PAGE 20 ---
+Docket No. ER27-518-000 
+18 
+customer-specific refunds or credits paid to the Large Load Customer or Eligible Customer.  
+Whether any RTFC reduction is reflected in retail rates or charges is governed by the applicable 
+retail arrangements and state law. 
+The Eligible Customer carries the revenue responsibility for the Covered Upgrade during 
+the 20-year MTRC Term, subject to earlier satisfaction under the CRA.88  That responsibility is 
+backed by Operational Security equal to 100% of the nominal Remaining Cumulative Revenue 
+Responsibility, subject to Qualifying Retail Security Support, and a termination or permanent 
+cessation of service after the upgrade enters service triggers a Termination Fee equal to the 
+Remaining Cumulative Revenue Responsibility less any Supplemental MTRC already billed and 
+unpaid, which remains separately payable.89 
+For upgrade costs allocated to the Large Load Facility, the other Responsible LSEs are 
+protected to the extent Large Load CRA Revenue is received, and receipt is supported by Security, 
+NYISO billing and collection, mandatory Security draws, LS Power Grid’s direct collection rights, 
+and the Termination Fee.90  Any shortfall is reconciled through the Formula Rate true-up and 
+remains owed by the Eligible Customer.91  The other Responsible LSEs also pay less as the Large 
+Load Facility’s Actual Energy Withdrawals grow, because the RTFC revenues assessed on those 
+withdrawals reduce the RTFC otherwise collected from them.92 
+If a billed Supplemental MTRC is not collected, remitted, or satisfied through Applied 
+Security Proceeds, it is not treated as Actual Large Load CRA Revenue.  The resulting difference 
+is reflected in the Formula Rate true-up and remains due from the Eligible Customer. 
+ 
+88 Id. at 5. 
+89 Id. at 5–6, 9. 
+90 Id. at 5, 8–10. 
+91 Id. at 8. 
+92 Id. at 6–7.
+--- PAGE 21 ---
+Docket No. ER27-518-000 
+19 
+C. 
+The Filing Requires Contributions to Both Existing Facilities and Covered 
+Upgrades 
+The NYSPSC predicts that the CRA “could result in uneconomic upgrades at no additional 
+cost to large loads and encourage rate shopping for the more favorable terms of LS Power’s CRA 
+in comparison to that of other Transmission Owners.”93  The Filing addresses those concerns 
+through the separate contributions and safeguards described below. 
+First, the Filing establishes an upgrade-specific revenue responsibility for the Eligible 
+Customer.  When the Qualifying Transmission Revenues attributable to a Large Load Facility fall 
+short of the Annual MTRC, the Eligible Customer pays the difference,94 and that payment is 
+credited against the revenue requirement collected from the other Responsible LSEs.95 
+Second, LS Power Grid’s CRA governs LS Power Grid’s facilities only.  It “does not 
+displace the separate arrangements that an Eligible Customer must enter into with the owner of an 
+Affected System for an Affected System Upgrade.”96  The NYTOs’ protest, moreover, states that 
+a large load interconnecting to LS Power Grid’s facilities “remains subject to the applicable 
+franchise utility’s delivery rates and charges at its point of withdrawal, in addition to any Large 
+Load-Driven Upgrade costs it is assigned.”97 
+Third, a developer may consider applicable transmission and interconnection requirements 
+when selecting a location.  The applicable CRA, however, is determined by the facilities and 
+transmission owners involved in the project, and the need for Network Upgrades is determined 
+ 
+93 NYSPSC Protest at 4. 
+94 Transmittal Letter at 5. 
+95 Id. at 8, 10. 
+96 Id. at 3. 
+97 NYTOs Protest at 17.
+--- PAGE 22 ---
+Docket No. ER27-518-000 
+20 
+through the applicable study process.98  A customer cannot avoid another transmission owner’s 
+otherwise applicable requirements merely by electing LS Power Grid’s CRA; an Affected System 
+Upgrade remains subject to the applicable owner’s requirements.99 
+D. 
+The Applicable Study and Allocation Methodology Address Shared 
+Upgrades and Other System Needs 
+The NYSPSC states that it is unclear why an upgrade driven by large loads would have 
+unallocated costs, and that, because LS Power Grid’s existing transmission line is a public policy 
+transmission project, the need for upgrades and their costs must be determined through NYISO’s 
+Public Policy Transmission Planning Process.100 
+Large Load-Driven Upgrades are not planned through Attachment Y.  They are identified 
+through the transmission service study process, which determines what Network Upgrades are 
+needed to provide the requested service.101  The Filing therefore adds them to Rate Schedule 10 as 
+a separate eligible project category, in new Section 6.10.1.1(xii), and Section 6.10.1.2 is written 
+such that the otherwise applicable exclusion for projects outside Attachment Y does not exclude 
+an eligible Large Load-Driven Upgrade.102 
+Schedule 1 to the CRA identifies an Initial Allocation Percentage for each Large Load 
+Customer based on the applicable final study and allocation methodology.  That allocation 
+accounts for large loads studied individually, jointly, or in a cluster and for “any portion of the 
+facility that serves other system needs or customers,” as determined at the outset.103  The aggregate 
+ 
+98 Show Cause Order, 195 FERC ¶ 61,216 at P 52 (“This transmission service study process determines what Network 
+Upgrades are needed to provide transmission service to Eligible Customers on behalf of large loads . . . .”). 
+99 Transmittal Letter at 3. 
+100 NYSPSC Protest at 4–5. 
+101 Show Cause Order, 195 FERC ¶ 61,216 at P 52; Transmittal Letter at 3. 
+102 Transmittal Letter at 3–4. 
+103 Id. at 7; see CRA § 6.3.2(d) & Schedule 1.
+--- PAGE 23 ---
+Docket No. ER27-518-000 
+21 
+allocation to all Large Load Customers may not exceed 100%, and any unallocated portion remains 
+subject to the otherwise applicable Rate Schedule 10 cost-allocation and recovery rules.104 
+Commission review of an upgrade-specific Table 1 filing provides an opportunity to 
+examine the supporting study record and the proposed allocation and CRA protections before the 
+upgrade is included in the RTFC.  A Large Load-Driven Upgrade becomes an Eligible Project 
+only after the Commission accepts an FPA section 205 filing adding it to Table 1, and that filing 
+“will provide the appropriate opportunity to evaluate the particular upgrade, the supporting study 
+record, and the application of the CRA protections before the upgrade is included in the RTFC.”105 
+Using Rate Schedule 10 for an eligible upgrade allows the cost of facilities owned by LS 
+Power Grid to be recovered through its established NYISO-administered revenue requirement, 
+while the CRA assigns a minimum contribution and associated Security to the Eligible Customer 
+serving the Large Load Facility.  Where a study and the applicable allocation methodology identify 
+a share that serves other system needs or customers, Rate Schedule 10 provides the proposed means 
+of collecting that share from Responsible LSEs.  The justness and reasonableness of applying that 
+allocation depend on the nature and beneficiaries of the facilities and the supporting record; the 
+subsequent Table 1 filing supplies a project-specific opportunity for that review. 
+E. 
+A Technical Conference Is Unnecessary 
+LS Power Grid opposes the request for a technical conference as unnecessary.  The Filing 
+is limited, and the issues the NYSPSC raises are discrete: how Qualifying Transmission Revenues 
+are counted, who receives the Formula Rate Credits, and when a portion of an upgrade may be 
+unallocated.  The Filing’s testimony and exhibits, including the illustrative MTRC Calculation, 
+ 
+104 Transmittal Letter at 7. 
+105 Id. at 4.
+--- PAGE 24 ---
+Docket No. ER27-518-000 
+22 
+the example Reconciliation Statement, and the example Charge Statement,106 together with this 
+answer, provide the information needed to resolve them.  The Filing lists no Large Load-Driven 
+Upgrade and changes no currently effective rate, and each upgrade will receive its own FPA 
+section 205 review before its costs are included in the RTFC.107 
+VI. 
+ANSWER TO THE NYTOs: THE ELIGIBLE CUSTOMER IS THE PROPER 
+COUNTERPARTY 
+A. 
+The RTFC Allocates and Collects Costs; the CRA Assigns a Minimum 
+Contribution to the Eligible Customer 
+The NYTOs’ first concern is that the Filing does not demonstrate that all costs of a Large 
+Load-Driven Upgrade will be recovered from the Large Load Customers that cause them, and that 
+the Rate Schedule 10 allocation, which they describe as designed for NYISO-selected transmission 
+solutions, would apply to any remainder.108 
+Rate Schedule 10, as proposed, provides the mechanism for allocating and collecting LS 
+Power Grid’s authorized revenue requirement from Responsible LSEs.  The CRA supplements 
+that mechanism by establishing a minimum revenue responsibility for the Eligible Customer and 
+by requiring Security and a Termination Fee.  Qualifying Transmission Revenues and actual CRA 
+receipts mitigate amounts otherwise borne by Responsible LSEs.  The Filing states that the use of 
+the existing Rate Schedule 10 RTFC allocation “does not assign responsibility for a Large Load-
+Driven Upgrade to Responsible LSEs on the theory that those LSEs caused the underlying Large 
+Load Facility or its service request.”109  Once the Commission accepts the designation of a Covered 
+Upgrade, the RTFC is the established mechanism for collecting LS Power Grid’s Commission-
+ 
+106 Id. at 8–9 (describing Exhibit Nos. GNY-100 through GNY-103 and GNY-200 through GNY-207). 
+107 Id. at 2, 4, 10. 
+108 NYTOs Protest at 2–3, 5–7. 
+109 Transmittal Letter at 10.
+--- PAGE 25 ---
+Docket No. ER27-518-000 
+23 
+authorized revenue requirement for that facility.  The CRA separately requires the Eligible 
+Customer to provide the Annual MTRC through Qualifying Transmission Revenues and 
+Supplemental MTRC payments, and the Formula Rate credits Actual Large Load CRA Revenue 
+dollar-for-dollar against LS Power Grid’s revenue requirement.110  This is the structure the Show 
+Cause Order describes: the upgrade’s costs are included in the transmission owner’s transmission 
+revenue requirement, and the cost recovery agreement protects other transmission customers.111 
+As explained in Part V.D, the applicable study and allocation methodology account for any 
+portion of an upgrade determined at the outset to serve other transmission system needs or 
+customers.  The upgrade-specific FPA section 205 filing to add the project to Table 1 provides an 
+opportunity to evaluate the proposed allocation and supporting record before the upgrade is 
+included in the RTFC.112 
+B. 
+The Commission Framed Its Preliminary Findings Around the Eligible 
+Customer 
+The NYTOs ask the Commission to “require LS Power Grid to enter into the CRA and 
+associated security arrangements with the Large Load Customer.”113  The Commission has already 
+addressed the counterparty question.  It preliminarily found it necessary for “the Eligible Customer 
+taking transmission service on behalf of a large load” to enter into the cost recovery agreement 
+and make the minimum contribution.114  It described the required credit support as securing “the 
+obligations of the Eligible Customer.”115  And it “decline[d] to preliminarily find that cost recovery 
+ 
+110 Id. 
+111 Show Cause Order, 195 FERC ¶ 61,216 at PP 85, 87. 
+112 Transmittal Letter at 4, 7. 
+113 NYTOs Protest at 15. 
+114 Show Cause Order, 195 FERC ¶ 61,216 at P 87. 
+115 Id. P 89.
+--- PAGE 26 ---
+Docket No. ER27-518-000 
+24 
+agreements between the transmission owner and the large load customer (rather than the Eligible 
+Customer) are necessary to ensure just and reasonable transmission rates.”116  The Commission 
+sought briefing only on whether an agreement with the large load customer could “substitute” for 
+the Eligible Customer’s agreement if it “provided comparable or greater protection against cost 
+shifting among transmission customers.”117  The NYTOs’ request would convert an alternative on 
+which the Commission sought briefing into a requirement. 
+LS Power Grid’s proposal uses the Eligible Customer as the wholesale counterparty 
+consistent with the Commission’s preliminary findings.  Whether a different agreement with a 
+Large Load Customer could provide comparable or greater protection in particular circumstances 
+would depend on its terms and the applicable jurisdictional framework; the NYTOs have not 
+shown that such an agreement must replace the Eligible Customer CRA here. 
+The NYTOs point to the pending NYISO and NYTO filings in Docket Nos. ER27-517-
+000 and ER27-529-000, under which cost recovery and security agreements would be entered into 
+with the Large Load Customer, and they contend that a different approach for LS Power Grid 
+would create conflicting rules and “could raise undue discrimination concerns.”118  Different 
+treatment is unduly discriminatory only if the entities are similarly situated.119  LS Power Grid and 
+the NYTOs are not.  NYISO recognizes that LS Power Grid needs “at least somewhat different 
+cost recovery mechanisms” because, unlike the NYTOs, it has no franchised retail service territory 
+and no wholesale Transmission Service Charge under Attachment H.120 
+ 
+116 Id. P 88. 
+117 Id. 
+118 NYTOs Protest at 3, 8–9, 11–12. 
+119 Mo. River Energy Servs. v. FERC, 918 F.3d 954, 958 (D.C. Cir. 2019). 
+120 NYISO Protest at 4.
+--- PAGE 27 ---
+Docket No. ER27-518-000 
+25 
+C. 
+LS Power Grid Has No Retail Relationship Through Which to Contract with 
+a Large Load Customer 
+LS Power Grid’s choice of counterparty reflects the wholesale service relationship 
+addressed in the Filing and the Commission’s preliminary findings.  LS Power Grid recovers its 
+Commission-accepted revenue requirement exclusively under Rate Schedule 10 of the NYISO 
+OATT.  It has no franchised retail service territory and no retail customers.121  As the NYTOs note, 
+LS Power Grid “is not authorized by the NYPSC under Section 68 to serve retail load in New 
+York.”122 
+The Show Cause Order preserves the line between wholesale transmission service and 
+retail service.  The Commission recognized that states “will continue to regulate” the specific terms 
+of retail sales to large loads and “which entities may make retail sales within their borders, 
+including which entities are legally permitted to provide electricity to retail large load 
+customers.”123  A retail end user is itself an Eligible Customer under the NYISO OATT only where 
+it takes unbundled transmission service “pursuant to a state requirement that the Transmission 
+Owner offer the transmission service, or pursuant to a voluntary offer of such service by the 
+Transmission Owner.”124  The Commission likewise described a direct cost recovery agreement 
+between a transmission owner and a large load customer as one entered into “voluntarily or 
+pursuant to state law.”125 
+LS Power Grid has no state-law relationship with any retail large load.126  The large loads 
+at issue are retail customers of the entities that serve them, and the NYTOs state that the LSEs 
+ 
+121 Transmittal Letter at 3, 10. 
+122 NYTOs Protest at 16. 
+123 Show Cause Order, 195 FERC ¶ 61,216 at P 53. 
+124 Id. P 3 n.12 (quoting NYISO OATT § 1.5); see also id. PP 50, 54. 
+125 Id. P 88. 
+126 Transmittal Letter at 3, 10; NYTOs Protest at 16.
+--- PAGE 28 ---
+Docket No. ER27-518-000 
+26 
+serving them will, in many cases, be the NYTOs, LIPA, and NYPA themselves.127  The customer 
+that takes Commission-jurisdictional transmission service on a large load’s behalf is the Eligible 
+Customer, and the CRA assigns the wholesale payment obligation to that customer.128  The Filing 
+does not require LS Power Grid to provide retail service or determine the terms of retail service to 
+the Large Load Customer. 
+LS Power Grid recognizes that a Large Load Customer may not yet have selected an 
+Eligible Customer when an upgrade is identified.  The Filing does not resolve the Large Load 
+Customer’s retail service arrangements or require LS Power Grid to commence specified 
+construction or incur material noncancelable commitments before the CRA, Limited 
+Acknowledgment, and applicable Construction Security requirements are satisfied.  Where an 
+Eligible Customer requests or takes transmission service on behalf of the Large Load Facility, the 
+Filing assigns the wholesale revenue and Security obligations to that Eligible Customer.  Its 
+arrangements for allocating those obligations to the Large Load Customer remain subject to 
+applicable state law and retail arrangements.  The sequencing of CRA tender and Security when 
+no Eligible Customer has yet been identified warrants further coordination with NYISO and 
+stakeholders.129 
+The NYTOs’ proposed direct-contract model addresses jurisdictional questions in a 
+different way.  They describe that model as addressing “any concern the Commission may have 
+regarding its jurisdiction over security and cost recovery agreements between a FERC-
+jurisdictional transmission owner and a Large Load Customer,” and they reserve the right to file 
+ 
+127 NYTOs Protest at 3, 12. 
+128 Transmittal Letter at 2, 4. 
+129 See proposed NYISO OATT § 6.10.7.4.2(a)–(c); CRA § 6.1.
+--- PAGE 29 ---
+Docket No. ER27-518-000 
+27 
+their agreements with the NYSPSC.130  The NYTOs’ model builds on their position as retail 
+franchise utilities and their practice of dealing directly with their retail large load customers.131  LS 
+Power Grid has no comparable position. 
+D. 
+FPA Section 212(h) Is Not Implicated 
+The NYTOs assert that requiring a utility with default supply obligations to assume 
+obligations or enter into contracts on behalf of retail customers “would raise troubling issues under 
+section 212(h) of the FPA.”132 
+Section 212(h) provides that no Commission order “shall be conditioned upon or require 
+the transmission of electric energy” either “directly to an ultimate consumer” or “to, or for the 
+benefit of, an entity if such electric energy would be sold by such entity directly to an ultimate 
+consumer,” subject to exceptions.133  Both prongs reach only orders that require or condition the 
+transmission of electric energy.  The Commission has so construed the provision, and it has 
+declined to apply the provision where it ordered no transmission.134  An order accepting the Filing 
+would not require or be conditioned on the transmission of electric energy to anyone.  It would 
+accept tariff provisions and a form of agreement governing cost responsibility for Network 
+Upgrades. 
+ 
+130 NYTOs Protest at 13 & n.18; see also New York Transmission Owners, Section 205 Filing in Response to the 
+Large Load Show Cause Order, Transmittal Letter at 14, Docket No. ER27-529-000 (filed Nov. 16, 2026) (“NYTOs 
+Transmittal Letter”). 
+131 NYTOs Protest at 13; NYTOs Transmittal Letter at 11–12. 
+132 NYTOs Protest at 12. 
+133 16 U.S.C. § 824k(h)(1)–(2). 
+134 Laguna Irrigation Dist., 95 FERC ¶ 61,305, at 62,038 (2001) (explaining that the Commission’s interconnection 
+order did not require transmission service), aff’d sub nom. Pac. Gas & Elec. Co. v. FERC, 44 F. App’x 170, 171–73 
+& n.2 (9th Cir. 2002) (unpublished).
+--- PAGE 30 ---
+Docket No. ER27-518-000 
+28 
+E. 
+BAAJA Does Not Establish That the Eligible Customer Framework Must Be 
+Rejected 
+The NYTOs invoke the Bipartisan American Affordability and Jobs Act of 2026 
+(“BAAJA”) and its protections against shifting computational-load costs to other customers.135  In 
+its December 17, 2026 order addressing co-located large loads in PJM, the Commission recognized 
+that BAAJA directs it to establish transmission charges for “eligible computational load 
+customers” reflecting embedded costs and a reasonable assessment of incremental transmission 
+costs, while ensuring that computational-load owners and operators ultimately bear the costs of 
+service and infrastructure built to serve them, whether or not they take the requested service.136  
+The distinction between the wholesale customer’s payment obligation and the underlying load’s 
+ultimate cost responsibility is therefore important.  The NYTOs have not shown that the statutory 
+objective, by itself, requires rejection of an agreement with the Eligible Customer taking 
+transmission service on the load’s behalf. 
+BAAJA was enacted on December 3, 2026, after LS Power Grid submitted the Filing on 
+November 16, 2026.137  The Commission should act on the Filing as made.  LS Power Grid will 
+make a conforming filing once the Commission implements the statute, to the extent the statute 
+and/or the associated implementing regulations require changes.  The Filing addresses the statutory 
+objective through an upgrade-specific minimum revenue contribution, financial security, 
+termination obligations, and credits against LS Power Grid’s revenue requirement.  Only RTFC 
+revenues attributable to a Covered Upgrade count toward its minimum contribution; revenues 
+ 
+135 NYTOs Protest at 7, 14–15; see also PJM Interconnection, L.L.C., 197 FERC ¶ 61,193, at P 10 n.17 (2026) (citing 
+Pub. L. No. 119-155, § 2107, 140 Stat. 1142, 1244–45 (2026)). 
+136 PJM Interconnection, L.L.C., 197 FERC ¶ 61,193 at P 10 & nn.17–18. 
+137 Bipartisan American Affordability and Jobs Act of 2026, Pub. L. No. 119-155, § 2107, 140 Stat. 1142, 1244–45 
+(2026).
+--- PAGE 31 ---
+Docket No. ER27-518-000 
+29 
+attributable to the existing AC Transmission Project are expressly excluded.138  The mechanism 
+therefore does not permit payments attributable to the existing project to satisfy the upgrade 
+minimum. 
+BAAJA Section 2107(a) addresses wholesale transmission pricing for eligible 
+computational load customers, while section 2107(b) adds FPA section 229 concerning retail 
+incremental cost recovery and financial assurances.  LS Power Grid’s Filing assigns the wholesale 
+obligation to the Eligible Customer and preserves applicable retail arrangements and state 
+authority.  Qualifying Retail Security Support may reduce direct Operational Security when the 
+CRA’s requirements are satisfied; application of the statute’s separate retail assurance and 
+crediting provisions depends on their terms and the relevant arrangements.  The Commission has 
+recognized the new statutory directives in the PJM co-location proceeding while reserving further 
+evaluation of transmission rates.139 
+F. 
+The Filing Does Not Address Retail Delivery Rates 
+The NYTOs ask that nothing in the Filing or in Commission action on it be construed to 
+alter the franchise utility’s role or the application of its delivery rates to a large load that 
+interconnects to LS Power Grid’s facilities.140  The Filing does not address retail delivery rates.  It 
+“does not disturb . . . the retail arrangements between an Eligible Customer and a Large Load 
+Customer.”141 
+ 
+138 Transmittal Letter at 4–9; CRA §§ 6.2, 6.8 & Schedule 2 § 1. 
+139 PJM Interconnection, L.L.C., 197 FERC ¶ 61,193 at P 10 & n.17. 
+140 NYTOs Protest at 16–17. 
+141 Transmittal Letter at 10.
+--- PAGE 32 ---
+Docket No. ER27-518-000 
+30 
+VII. 
+CONCLUSION 
+For the reasons stated above, LS Power Grid respectfully requests that the Commission 
+grant its motion for leave to answer, accept the Filing as proposed, effective January 16, 2027, and 
+deny the requests to reject the Filing and to convene a technical conference.  LS Power Grid will 
+work with NYISO and interested stakeholders to address the implementation issues identified by 
+NYISO and, as appropriate, submit or support a subsequent filing to implement the accepted 
+framework.  If the Commission determines that additional tariff provisions are necessary, LS 
+Power Grid requests that it consider acceptance subject to an appropriate compliance filing 
+addressing the identified implementation matters. 
+ 
+Respectfully submitted, 
+ 
+/s/ Blake R. Urban 
+Blake R. Urban 
+Senior Regulatory Counsel 
+Seth Yeazel 
+Associate Regulatory Counsel 
+LS Power Development, LLC 
+16150 Main Circle Drive 
+Suite 310 
+Chesterfield, MO 63017 
+Tel: (636) 231-0475 
+Tel: (240) 904-5109 
+burban@lspower.com 
+syeazel@lspower.com 
+ 
+Attorneys for LS Power Grid New York 
+Corporation I 
+ 
+Dated: December 23, 2026
+--- PAGE 33 ---
+CERTIFICATE OF SERVICE 
+ 
+I hereby certify that I have this day served the foregoing document upon each person 
+designated on the official service list compiled by the Secretary in this proceeding, in accordance 
+with Rule 2010 of the Commission’s Rules of Practice and Procedure, 18 C.F.R. § 385.2010 
+(2026). 
+Dated at Silver Spring, Maryland this 23rd day of December 2026. 
+ 
+/s/ Seth Yeazel 
+Seth Yeazel 
+Associate Regulatory Counsel 
+LS Power Development, LLC

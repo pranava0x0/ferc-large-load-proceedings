@@ -1,0 +1,67 @@
+{
+  "accession": "20260908-5329",
+  "filer": "Consumers Energy Company",
+  "org_type": "transmission_owner",
+  "target": "MISO's zero-injection interconnection service (ER26-3552)",
+  "overall_summary": "Consumers Energy takes no side on whether MISO's plan is fair. It asks FERC to say plainly that approving the service does not change state authority over retail service, so utilities and customers know which rules apply.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Consumers Energy takes no position on whether MISO’s proposal is just and reasonable.",
+      "concern": "It neither supports nor opposes the plan.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "a clear and direct Order from FERC will provide much needed regulatory certainty.",
+      "concern": "FERC should say so directly.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 2
+    },
+    {
+      "id": 3,
+      "text": "An express finding would provide needed certainty without impacting the Proposed ZGIA Framework.",
+      "concern": "The plan itself would not change.",
+      "bins": [
+        "th:retail"
+      ],
+      "page": 4
+    }
+  ],
+  "bins": [
+    {
+      "key": "th:retail",
+      "name": "State plainly that state authority stands",
+      "stance": "neutral",
+      "description": "An express finding would give certainty without changing MISO's plan.",
+      "quote_ids": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "filing-20260908-5329",
+  "proceeding": "miso-zgia",
+  "docket": "ER26-3552-000",
+  "filed": "2026-09-08",
+  "source_text": "sources/text/abeyance/filing-20260908-5329.txt",
+  "lenses": {
+    "pr": [],
+    "th": [
+      "retail"
+    ],
+    "rg": []
+  }
+}

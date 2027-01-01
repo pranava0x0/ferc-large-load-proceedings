@@ -1,0 +1,97 @@
+{
+  "accession": "20261023-5177",
+  "filer": "Google",
+  "org_type": "data_center",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Google supports studying loads and generators together but says the filing is not lawful as written. It lacks protection against shifting costs to other customers, makes utilities the gatekeepers, and leaves out rules FERC needs to see. Google asks FERC to reject it with guidance, or suspend it and review it with MISO's other filings.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "MISO has filed LARS without accompanying and necessary protections against cost shifting, which prevents the Commission from finding that LARS is just and reasonable.",
+      "concern": "The plan lacks needed cost protections.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 2
+    },
+    {
+      "id": 2,
+      "text": "residential and other commercial customers could be left holding the bag for transmission projects needed to interconnect LARS generators",
+      "concern": "Ordinary customers could be left with the bill.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 6
+    },
+    {
+      "id": 3,
+      "text": "making LSEs gatekeepers for the LARS process will unnecessarily restrict supply available to serve new large loads",
+      "concern": "Utility control would shrink the choice of supply.",
+      "bins": [
+        "topic:independent-generator-access"
+      ],
+      "page": 9
+    },
+    {
+      "id": 4,
+      "text": "the Commission cannot determine that LARS is just and reasonable because the record lacks such a key piece of the puzzle.",
+      "concern": "A key part of the plan is missing from the record.",
+      "bins": [
+        "th:procedure",
+        "pr:cost"
+      ],
+      "page": 8
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "No protection against shifting costs",
+      "stance": "oppose",
+      "description": "Without a cost recovery rule, homes and businesses could pay for projects built for others.",
+      "quote_ids": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "key": "topic:independent-generator-access",
+      "name": "Utilities should not be gatekeepers",
+      "stance": "oppose",
+      "description": "Requiring a utility's sponsorship narrows the supply that can serve new loads.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Review it with the related filings",
+      "stance": "mixed",
+      "description": "FERC cannot judge the plan alone when the cost rules sit in another docket.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "protest-er27-25-google",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/text/abeyance/protest-er27-25-google.txt",
+  "lenses": {
+    "pr": [
+      "cost"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

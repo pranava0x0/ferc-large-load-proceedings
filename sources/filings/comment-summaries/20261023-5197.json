@@ -1,0 +1,117 @@
+{
+  "accession": "20261023-5197",
+  "filer": "Iowa Office of Consumer Advocate and 8 consumer advocates",
+  "org_type": "consumer_advocate",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Nine consumer advocates protest the plan. They say it does not charge the large load for all the upgrades it causes, lets these projects pass others already in line, and leaves out the customer protections FERC told MISO to add.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "The LARS Process does not assign the cost of all network upgrades to the cost-causer.",
+      "concern": "Some costs fall on other customers.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 6
+    },
+    {
+      "id": 2,
+      "text": "the cost-causer, not other ratepayers, should be responsible for all network upgrades resulting from the Large Load.",
+      "concern": "Whoever causes an upgrade should pay for it.",
+      "bins": [
+        "pr:cost"
+      ],
+      "page": 7
+    },
+    {
+      "id": 3,
+      "text": "any LARS project will be studied before the DPP projects that have waited through multiple phases of study.",
+      "concern": "Projects already waiting would be passed.",
+      "bins": [
+        "pr:study"
+      ],
+      "page": 11
+    },
+    {
+      "id": 4,
+      "text": "the exemptions could deprive electric consumers of the cost-shifting and other consumer protections MISO has been directed to address in the Show Cause Order.",
+      "concern": "Early projects could avoid new protections.",
+      "bins": [
+        "th:procedure",
+        "pr:cost"
+      ],
+      "page": 3
+    },
+    {
+      "id": 5,
+      "text": "MISO’s LRZ proposal does not meaningfully engage with the Show Cause Order.",
+      "concern": "The zone test misses FERC's point.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 9
+    }
+  ],
+  "bins": [
+    {
+      "key": "pr:cost",
+      "name": "The large load should pay for everything",
+      "stance": "oppose",
+      "description": "Some upgrade costs would be spread over a zone and paid by other customers.",
+      "quote_ids": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "key": "pr:study",
+      "name": "New projects would jump the line",
+      "stance": "oppose",
+      "description": "Joint studies go ahead of projects that have waited through several study phases.",
+      "quote_ids": [
+        3
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "Same zone does not mean close",
+      "stance": "oppose",
+      "description": "MISO's zone test does not answer FERC's question about loads and generators near each other.",
+      "quote_ids": [
+        5
+      ]
+    },
+    {
+      "key": "th:procedure",
+      "name": "Exemptions weaken FERC's June order",
+      "stance": "oppose",
+      "description": "Projects let in early could escape protections that are still being written.",
+      "quote_ids": [
+        4
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "protest-er27-25-consumer-advocates",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/text/abeyance/protest-er27-25-consumer-advocates.txt",
+  "lenses": {
+    "pr": [
+      "cost",
+      "proximate",
+      "study"
+    ],
+    "th": [
+      "procedure"
+    ],
+    "rg": []
+  }
+}

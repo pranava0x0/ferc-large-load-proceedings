@@ -1,0 +1,38 @@
+{
+ "slug": "rec-20261222-5135",
+ "plain": "The PJM grid operator defends its plan for paying for emergency purchases of new power plants. Areas that report growth in data centers and other very large users would pay, in proportion to that growth, and areas with none would pay nothing. It asks for a decision by the end of January 2027 so buying can start in March.",
+ "summary": "PJM answers protests to its refiled reliability backstop rules. It defends allocating charges by reported large-load growth, its default split where a state does not act, and its collateral formula, and repeats that FERC may modify or sever pieces. It asks for an order by Jan 29, 2027 so the procurement starts Mar 1.",
+ "ask": "Accept the Nov 9 filing by Jan 29, 2027, severing pieces if needed, so the procurement starts Mar 1.",
+ "points": [
+  {
+   "point": "An area that reports no large-load growth pays nothing.",
+   "quote": "to the extent no expected incremental Large Load growth is reported for a zone/area, that zone/area would not be assigned any cost responsibility for the RBP",
+   "pg": 5
+  },
+  {
+   "point": "PJM invites FERC to strike single pieces and accept the rest.",
+   "quote": "to modify, reject, or sever discrete elements of the Proposed Tariff revisions while accepting the remainder of the filing",
+   "pg": 3
+  },
+  {
+   "point": "The fallback split applies only where a state chooses not to act.",
+   "quote": "the default allocation approach only would apply in the event a relevant state elects not to act for a given zone/area",
+   "pg": 12
+  },
+  {
+   "point": "PJM says its model found the lowest combined cost at collateral of 40% of the payment obligation.",
+   "quote": "the combined modeled cost was minimized at 40% of the net present value of the total RBP payment obligation",
+   "pg": 30
+  }
+ ],
+ "throughLine": {
+  "relation": "context",
+  "anchors": [],
+  "text": "PJM’s defense of who pays for the backstop procurement FERC suspended on Sept 29. The procurement runs outside the show cause clock."
+ },
+ "themes": [
+  "retail",
+  "credit",
+  "adequacy"
+ ]
+}

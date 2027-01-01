@@ -7,12 +7,13 @@
 The filings are public, and eLibrary keeps the originals. This site does not need a private person's email,
 phone number or street address, so its text drops them. Law firm, company and agency contacts stay.
 
-Two rules:
+Three rules:
   1. In every filing, an address at a personal mail provider is masked, with any phone number or street
      address in the same signature block, unless the block names a firm. An address at a private filer's own
      domain (OWN_DOMAIN) is masked the same way, whether or not the block names a firm.
   2. In a filing eLibrary lists under "Individual No Affiliation", every email, phone number and street
      address is masked, except those of agencies and grid operators.
+  3. A passage on a private person's family or health is dropped from the filings in PRIVATE_PASSAGES.
 
 A private person who appears in someone else's filing with an address at their own domain is not
 caught until that domain is added to OWN_DOMAIN.
@@ -60,6 +61,14 @@ FILED_BY_ORGANIZATIONS = {
     "20251110-5121",  # Texas Blockchain Council
     "20251114-5063",  # VEIR
 }
+# Passages on a private person's family or health, dropped from the named filings: accession -> (first words, last words).
+PRIVATE_MASK = "[personal circumstances removed]"
+PRIVATE_PASSAGES = {
+    "20261228-5354": ("An unexpected family", "intervention on time."),
+    "20261228-5362": ("Extraordinary circumstances prevented", "my protest on time."),
+}
+# A private filer's P.O. box, with the town and ZIP code that follow it.
+PO_BOX = re.compile(r"\bP\.? ?O\.? Box \d+(?:,?\s+[A-Z][A-Za-z.' -]+,? [A-Z][A-Za-z.]+ \d{5}(?:-\d{4})?)?", re.I)
 UNAFFILIATED = re.compile(r"Individual No Affiliation", re.I)
 
 
@@ -89,7 +98,7 @@ def mask(text: str, individual: bool = False) -> str:
     """Return text with private contact details replaced. Running it twice changes nothing."""
     if individual:
         text = EMAIL.sub(lambda m: m[0] if PUBLIC_BODY.search(m[0]) else EMAIL_MASK, text)
-        return _streets(PHONE.sub(PHONE_MASK, text))
+        return _streets(PO_BOX.sub(STREET_MASK, PHONE.sub(PHONE_MASK, text)))
     lines = text.split("\n")
     hits = [i for i, line in enumerate(lines) if any(_private(e) for e in EMAIL.findall(line))]
     for i in hits:
@@ -112,8 +121,16 @@ def mask(text: str, individual: bool = False) -> str:
     return "\n".join(lines)
 
 
+def drop_private_passage(text: str, accession: str | None) -> str:
+    """Cut the passage named for this accession, keeping any page marker inside it."""
+    if accession not in PRIVATE_PASSAGES:
+        return text
+    first, last = (r"\s+".join(map(re.escape, words.split())) for words in PRIVATE_PASSAGES[accession])
+    return re.sub(rf"{first}.*?{last}", lambda m: PRIVATE_MASK + "".join(f"\n{mark}\n" for mark in re.findall(r"^--- PAGE \d+ ---$", m[0], re.M)), text, flags=re.S)
+
+
 def mask_filing(text: str, accession: str | None) -> str:
-    return mask(text, accession in individual_accessions())
+    return mask(drop_private_passage(text, accession), accession in individual_accessions())
 
 
 def committed_text() -> list[tuple[Path, str | None]]:

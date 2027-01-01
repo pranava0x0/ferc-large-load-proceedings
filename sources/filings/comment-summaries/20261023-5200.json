@@ -1,0 +1,85 @@
+{
+  "accession": "20261023-5200",
+  "filer": "Invenergy Transmission",
+  "org_type": "generator_ipp",
+  "target": "MISO's large load study filing (ER27-25)",
+  "overall_summary": "Invenergy Transmission asks MISO to let privately funded long-distance power lines, and the plants that feed them, use the joint study. It says such a line can serve a large load as reliably as a plant in the same zone.",
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Restricting LARS eligibility to Generating Facilities alone would arbitrarily exclude other resource types equally capable of delivering capacity",
+      "concern": "Generators are not the only source of supply.",
+      "bins": [
+        "topic:associated-resource-eligibility"
+      ],
+      "page": 4
+    },
+    {
+      "id": 2,
+      "text": "the large load and the MHVDC transmission line are electrically proximate under the LARS framework.",
+      "concern": "The line itself is close to the load.",
+      "bins": [
+        "pr:proximate"
+      ],
+      "page": 5
+    },
+    {
+      "id": 3,
+      "text": "all sources of generation must be available to serve large load.",
+      "concern": "Growth calls for every kind of supply.",
+      "bins": [
+        "th:adequacy"
+      ],
+      "page": 6
+    }
+  ],
+  "bins": [
+    {
+      "key": "topic:associated-resource-eligibility",
+      "name": "Let power lines qualify as supply",
+      "stance": "mixed",
+      "description": "The rule counts only generators, which shuts out other ways of delivering capacity.",
+      "quote_ids": [
+        1
+      ]
+    },
+    {
+      "key": "pr:proximate",
+      "name": "The line connects near the load",
+      "stance": "mixed",
+      "description": "The point where the line meets MISO's grid is close to the load, even if the plants are far away.",
+      "quote_ids": [
+        2
+      ]
+    },
+    {
+      "key": "th:adequacy",
+      "name": "Every source is needed for growth",
+      "stance": "mixed",
+      "description": "New large loads will need all available supply.",
+      "quote_ids": [
+        3
+      ]
+    }
+  ],
+  "provenance": {
+    "model": "model-read",
+    "generated_at": "2027-01-01",
+    "method": "body text only",
+    "verified": false
+  },
+  "slug": "rec-20261023-5200",
+  "proceeding": "miso-lars",
+  "docket": "ER27-25-000",
+  "filed": "2026-10-23",
+  "source_text": "sources/filings/text/20261023-5200_001.txt",
+  "lenses": {
+    "pr": [
+      "proximate"
+    ],
+    "th": [
+      "adequacy"
+    ],
+    "rg": []
+  }
+}
