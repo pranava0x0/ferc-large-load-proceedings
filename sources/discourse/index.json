@@ -15366,6 +15366,315 @@
    "themes": [
     "cost"
    ]
+  },
+  {
+   "id": "filed-7b73866f2e",
+   "kind": "filed",
+   "who": "Easton Utilities Commission",
+   "title": "Easton Utilities asks FERC to deny a prompt auction without wider reforms",
+   "text": "Easton, a Maryland municipal utility, says easier auctions are not enough to show that the forward period is unlawful. It warns of no price signal between December 2026 and May 2030 and says the New England and MISO cases do not fit PJM's shortage. It asks FERC to pursue broader reform.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5231",
+   "locator": "PDF p. 2",
+   "docs": [
+    {
+     "slug": "complaint-el27-11-exelon",
+     "group": "exelon-prompt-auction"
+    },
+    {
+     "slug": "rec-20261221-5231",
+     "group": "exelon-prompt-auction"
+    }
+   ],
+   "groups": [
+    "exelon-prompt-auction",
+    "sc-pjm",
+    "sc-miso"
+   ],
+   "date": null,
+   "themes": [
+    "adequacy"
+   ]
+  },
+  {
+   "id": "filed-44e1450399",
+   "kind": "filed",
+   "who": "Southern Maryland Electric Cooperative",
+   "title": "SMECO says a later auction date alone leaves a 39-month gap and no hedge",
+   "text": "SMECO agrees the three-year forward period rests on outdated forecasts and does not oppose a prompt auction within a full reform. It objects to changing the date alone, with no interim supply check, no protection for cooperatives that hedge, and no transition plan. It asks FERC to weigh the complaint with PJM's expected reform filing.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5352",
+   "locator": "PDF p. 2",
+   "docs": [
+    {
+     "slug": "complaint-el27-11-exelon",
+     "group": "exelon-prompt-auction"
+    },
+    {
+     "slug": "rec-20261221-5352",
+     "group": "exelon-prompt-auction"
+    }
+   ],
+   "groups": [
+    "exelon-prompt-auction",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "registry",
+    "adequacy"
+   ]
+  },
+  {
+   "id": "filed-84f7e012b5",
+   "kind": "filed",
+   "who": "American Electric Power Service Corporation",
+   "title": "AEP asks that self-supply deadlines move if PJM auction dates move",
+   "text": "AEP takes no position on the length of the forward period or on delaying the May 2027 auction. If FERC changes auction timing, it asks that elections, terminations and capacity plans under the Fixed Resource Requirement, PJM's self-supply option, move with it so those customers do not carry older forecasts.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5375",
+   "locator": "PDF p. 7",
+   "docs": [
+    {
+     "slug": "complaint-el27-11-exelon",
+     "group": "exelon-prompt-auction"
+    },
+    {
+     "slug": "rec-20261221-5375",
+     "group": "exelon-prompt-auction"
+    }
+   ],
+   "groups": [
+    "exelon-prompt-auction",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "proximate",
+    "registry",
+    "adequacy",
+    "procedure"
+   ]
+  },
+  {
+   "id": "filed-d56e267434",
+   "kind": "filed",
+   "who": "East Kentucky Power Cooperative",
+   "title": "East Kentucky says auction timing alone will not fix PJM supply",
+   "text": "East Kentucky takes no position for or against prompt auctions. It says changing the date alone is not enough and could bring unexpected results, and asks FERC to consider planning reforms and state retail rules together with the market design.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5461",
+   "locator": "PDF p. 4",
+   "docs": [
+    {
+     "slug": "complaint-el27-11-exelon",
+     "group": "exelon-prompt-auction"
+    },
+    {
+     "slug": "rec-20261221-5461",
+     "group": "exelon-prompt-auction"
+    }
+   ],
+   "groups": [
+    "exelon-prompt-auction",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "adequacy",
+    "retail"
+   ]
+  },
+  {
+   "id": "filed-2c823d3ae0",
+   "kind": "filed",
+   "who": "CPV Power Holdings",
+   "title": "CPV asks FERC to reject Exelon’s complaint, citing weaker investment signals",
+   "text": "CPV, which builds gas and renewable plants in PJM, says forecast uncertainty and long construction times do not prove the forward period unlawful. It warns that a prompt market with no transition plan would weaken the signals needed to build. If FERC disagrees, it offers an alternative design.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261221-5479",
+   "locator": "PDF p. 1",
+   "docs": [
+    {
+     "slug": "complaint-el27-11-exelon",
+     "group": "exelon-prompt-auction"
+    },
+    {
+     "slug": "rec-20261221-5479",
+     "group": "exelon-prompt-auction"
+    }
+   ],
+   "groups": [
+    "exelon-prompt-auction",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "registry"
+   ]
+  },
+  {
+   "id": "filed-12ad702329",
+   "kind": "filed",
+   "who": "The Ohio Manufacturers’ Association",
+   "title": "Ohio manufacturers ask FERC to make data centers pay for their own supply",
+   "text": "The association says PJM's forecasts of data center growth are uncertain or overstated and that other customers carry the risk. It asks FERC to require new demand to pay for its own infrastructure, and says the backstop could commit regular customers to 15-year capacity agreements.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-4000",
+   "locator": "PDF p. 2",
+   "docs": [
+    {
+     "slug": "complaint-el27-11-exelon",
+     "group": "exelon-prompt-auction"
+    },
+    {
+     "slug": "rec-20261210-4000",
+     "group": "exelon-prompt-auction"
+    }
+   ],
+   "groups": [
+    "exelon-prompt-auction",
+    "pjm-backstop",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "registry",
+    "adequacy"
+   ]
+  },
+  {
+   "id": "filed-a9b676aa8c",
+   "kind": "filed",
+   "who": "Buckeye Power",
+   "title": "Buckeye asks PJM to let every cooperative report its large load growth",
+   "text": "Buckeye backs American Municipal Power's request for clearer reporting rules. It says a cooperative with no large load growth could be charged if a transmission owner reports on its behalf, and asks that every Electric Distributor be allowed to report, including those that do not submit forecasts today.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261215-5164",
+   "locator": "PDF p. 6",
+   "docs": [
+    {
+     "slug": "refiling-er27-454-pjm-backstop",
+     "group": "pjm-backstop"
+    },
+    {
+     "slug": "rec-20261215-5164",
+     "group": "pjm-backstop"
+    }
+   ],
+   "groups": [
+    "pjm-backstop",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "registry"
+   ]
+  },
+  {
+   "id": "filed-8caff99e10",
+   "kind": "filed",
+   "who": "New Jersey Board of Public Utilities",
+   "title": "New Jersey asks FERC to ease backstop rules for customer-side resources",
+   "text": "The Board says PJM's earlier deadline for demand response backed by on-site equipment, and its rule that customer locations be named by March 2027, shut out resources the region needs. It says the limits conflict with Order No. 2222, the new federal law and New Jersey policy.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261211-5216",
+   "locator": "PDF p. 2",
+   "docs": [
+    {
+     "slug": "refiling-er27-454-pjm-backstop",
+     "group": "pjm-backstop"
+    },
+    {
+     "slug": "rec-20261211-5216",
+     "group": "pjm-backstop"
+    }
+   ],
+   "groups": [
+    "pjm-backstop",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "flex",
+    "adequacy",
+    "procedure"
+   ]
+  },
+  {
+   "id": "filed-0192235cf4",
+   "kind": "filed",
+   "who": "Kentucky Attorney General",
+   "title": "Kentucky Attorney General seeks a guarantee against backstop cost shifts",
+   "text": "The Attorney General supports East Kentucky's protest. The office says utilities that planned ahead should not pay when others default, and asks FERC not to let the backstop proceed without reasonable assurance that Kentucky customers are protected.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261210-5056",
+   "locator": "PDF p. 3",
+   "docs": [
+    {
+     "slug": "refiling-er27-454-pjm-backstop",
+     "group": "pjm-backstop"
+    },
+    {
+     "slug": "rec-20261210-5056",
+     "group": "pjm-backstop"
+    }
+   ],
+   "groups": [
+    "pjm-backstop"
+   ],
+   "date": null,
+   "themes": [
+    "cost",
+    "adequacy"
+   ]
+  },
+  {
+   "id": "filed-456cdc590d",
+   "kind": "filed",
+   "who": "Tesla, Sunrun and Renew Home VPP",
+   "title": "Tesla, Sunrun and Renew Home ask PJM to count home batteries in forecasts",
+   "text": "The companies say PJM's load forecast treats large new loads as flat and leaves out more than 1 GW of batteries and flexible home demand. They ask FERC to have PJM subtract verified resources of this kind before it sets how much capacity the backstop buys.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261020-5159",
+   "locator": "PDF p. 4",
+   "docs": [
+    {
+     "slug": "order-er26-3380-pjm-backstop",
+     "group": "pjm-backstop"
+    },
+    {
+     "slug": "rec-20261020-5159",
+     "group": "pjm-backstop"
+    }
+   ],
+   "groups": [
+    "pjm-backstop",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "flex",
+    "registry",
+    "adequacy"
+   ]
+  },
+  {
+   "id": "filed-bd75739e3e",
+   "kind": "filed",
+   "who": "Northern Virginia Electric Cooperative",
+   "title": "NOVEC supports pausing the backstop paper hearing for PJM’s new filing",
+   "text": "NOVEC says a pause lets everyone focus on PJM's planned October 29 filing and avoids briefs that may never be needed.",
+   "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261014-5184",
+   "locator": "PDF p. 2",
+   "docs": [
+    {
+     "slug": "motion-er26-3380-pjm-abeyance",
+     "group": "pjm-backstop"
+    },
+    {
+     "slug": "rec-20261014-5184",
+     "group": "pjm-backstop"
+    }
+   ],
+   "groups": [
+    "pjm-backstop",
+    "sc-pjm"
+   ],
+   "date": null,
+   "themes": [
+    "adequacy"
+   ]
   }
  ]
 }
