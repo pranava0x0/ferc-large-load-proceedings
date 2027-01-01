@@ -2120,7 +2120,7 @@ window.FERC_DATA = (function () {
       venue: "FERC Docket RM26-4-000 (the DOE §403 rulemaking)",
       what: "The rulemaking DOE’s §403 directive opened, and the 3,500-plus pages of comment the orders were built on.",
       whySeparate: "Still open. Everything the six orders left unaddressed stays live here, which is what the record-to-rule crosswalk tracks.",
-      status: { asOf: "2026-12-19", line: "Open with no dated next step. FERC has issued nothing in the docket since the June 18 orders: through Dec 19 the docket sheet adds only individual and consultant comments and two interventions cross-filed from MISO’s ER27-527. FERC answered the directive with the six §206 orders and has proposed no rule. The record's substance now moves through the regional §205 filings the orders invited; the crosswalk in the ANOPR comments tracks which of the record's issues each order reached." },
+      status: { asOf: "2027-01-01", line: "Open with no dated next step. FERC has issued nothing in the docket since the June 18 orders: through Jan 1 the docket sheet adds only individual and consultant comments and two interventions cross-filed from MISO’s ER27-527. FERC answered the directive with the six §206 orders and has proposed no rule. The record's substance now moves through the regional §205 filings the orders invited; the crosswalk in the ANOPR comments tracks which of the record's issues each order reached." },
       next: { date: null, label: "No dated step" },
       src: ["fercRM264", "elibraryRM264sheet", "doe403"],
     },

@@ -266,9 +266,8 @@ Recommended next steps, in order:
   the newest documents in 1 to 3.
 - **Low (2026-11-18): tag reform keys on the remaining Nov 16 transmission owner filings** (NYTOs ER27-529, LSPGNY
   ER27-518, the 15 California TOs) once their readings exist, so the crosswalk counts them.
-- **Medium (2026-11-21): read the remaining positional filings outside the watched proceedings.** `node tools/curation-queue.mjs`
-  counts them (2027-01-01): PJM co-location 152 unread, governance 75, large load definition 63, backstop 49.
-  Mostly settled history; work in chunks per proceeding with the same position format.
+- **Done (2027-01-01): positions for the older PJM filings.** Co-location 152, governance 75, large load definition 63
+  and backstop 49 now have a speaker, stance, summary and checked quote. `node tools/curation-queue.mjs` counts any new ones.
 - **Low (2026-11-23): three positions need a human call on their stance.** Constellation's and FirstEnergy's
   rehearing requests of the Sep 29 backstop order (ER26-3380-001) seek rehearing of specific determinations,
   which reads as "opposes in part", but tenets.json labels both "against". Pick one and set both files. Rep.
